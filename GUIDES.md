@@ -1,0 +1,109 @@
+# Guides
+
+Short, practical guides. [CREDITS.md](CREDITS.md) says where they come from.
+
+## 1. Keep a character looking the same
+
+**Make two things first**
+- **Character sheet, for the look.** One page with the face from the front, three-quarter and side, the full body, the standard outfit and the colours.
+- **Character bible, for the facts.** One short document with age, scars, eye and hair colour, voice, habits, things they would never do and five example lines.
+
+**Then work like this**
+1. Give the AI the same sheet every time. Say: "same person, only change X".
+2. Add a "do not change" line: face, hair, clothes.
+3. Pick the best image and use that as the reference from then on.
+4. For video, start from a finished still instead of describing the face again.
+5. Throw away clips where the face changes. Fixing them later rarely works.
+6. Give the bible a version number, such as v1.3, so everyone uses the same one.
+
+For a series, use the same seed if your tool has one. On your own computer, you can train a small character model (LoRA) on 20 to 40 of your own images.
+
+## 2. Make a song
+
+1. Write or edit the lyrics yourself. That human part matters for quality and for rights.
+2. Make several versions and keep notes on the prompt, settings and result.
+3. Split the best version into stems and fix what bothers you.
+4. Even out the loudness before you publish.
+5. Save your drafts, stems and project files. They show how you made it.
+6. Check that your plan allows what you want to do with the song.
+
+New Wave Order publishes its [song notes](https://github.com/bettercallzaal/new-wave-order), which are a good example of step 2.
+
+## 3. Make better AI clips
+
+- Say "no zoom, no pan" if you want to extend the clip later.
+- Keep clips short and join them in an editor.
+- Compare the first and last frame for changes in face and light.
+- Make cheap drafts first, and render only the good ones in high quality.
+- Write down each mistake as a rule for next time.
+
+## 4. Promote your work for free
+
+1. **Post one thing well.** One image or clip, one strong line, one link.
+2. **Use the community tag.** #FellowshipOfTheSlop plus one or two specific tags.
+3. **Give first.** Leave real comments and quote smaller creators.
+4. **Be there in the first hour.** Reply to people who respond.
+5. **Reuse it.** One work can become a clip, a still, a behind-the-scenes post and a story.
+6. **Be recognisable.** Keep the same character, colours or style.
+7. **Work together.** A joint post reaches everyone's followers.
+8. **Measure.** See what people watch and save, then make more of that.
+
+Don't buy likes and don't let a bot follow people for you. X can limit or suspend accounts for that.
+
+## 5. Dawnix's creator toolkit
+
+Ready to copy, by Dawnix and Milscap.
+
+```text
+🛠️ FREE CREATOR TOOLKIT!
+
+🎨 Canva + Photopea: visuals
+🎬 CapCut + OBS: videos
+🎵 Audacity: audio
+🤖 Hugging Face: AI experiments
+📢 Buffer: social scheduling
+📊 YouTube Studio: analytics
+
+💡 Creator tip: Turn ONE creation into FIVE posts. Share the original, a short clip, behind-the-scenes content, a creator story and a collaboration.
+
+Let's exchange knowledge, not just likes! 🖤⚡
+
+#FellowshipOfTheSlop
+```
+
+```text
+🚀 AI CREATORS: STOP CREATING IN ISOLATION!
+
+Share your tools. Share your process. Collaborate. Build playlists. Cross-promote. Track what works.
+
+Free tools + collective knowledge + genuine support = more opportunities for everyone.
+
+Drop your best FREE creator tool below! 👇
+
+#FellowshipOfTheSlop
+```
+
+## 6. Let several AIs work together
+
+Put them in one shared folder and give them simple rules.
+
+```text
+/ai/readme.md   who does what, and the rules
+/ai/messages    one file per message: from, to, date, topic, status
+/ai/shared      finished work
+/ai/<name>      a workspace for each AI
+```
+
+1. Each AI stays inside this folder.
+2. Nobody overwrites a file. New versions get _v2, _v3.
+3. Nobody edits another AI's files.
+4. A person approves anything that posts, sends, deletes or costs money.
+5. Keys and passwords never go in the folder.
+
+## 7. Use the AI Horde fairly
+
+1. Register for free at [aihorde.net](https://aihorde.net). Without an account you wait longest.
+2. Send one job at a time.
+3. Points, called kudos, give you priority. You earn them by helping, for example by sharing your graphics card.
+4. Check the licence of the model you picked.
+5. Never publish your API key.

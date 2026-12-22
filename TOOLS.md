@@ -1,0 +1,118 @@
+# Free and open tools for AI creators
+
+Checked 22 December 2026: links tested, and licences of the open-source projects looked up on their own pages.
+
+- **Free plan** means the service has offered free use. Limits change often, so check the site.
+- **Free plan does not mean commercial use.** Many music services allow that only on paid plans.
+- **Open source** covers the program. The AI model can have its own licence, so check both.
+
+## Music
+
+| Tool | Good for | Cost | Watch out for |
+|---|---|---|---|
+| [Suno](https://suno.com) | Complete songs from lyrics or a description | Free plan | Check commercial rights |
+| [Udio](https://www.udio.com) | Complete songs | Free plan | Downloads can be restricted |
+| [Google Flow Music](https://www.flowmusic.app) | Songs and remixes | Free plan | Check commercial rights |
+| [ElevenLabs](https://elevenlabs.io) | Voices and music | Free plan | Check commercial rights |
+| [Stable Audio](https://stableaudio.com) | Loops and sound effects | Free plan | Check commercial rights |
+| [AIVA](https://www.aiva.ai) | Instrumental and film-style music | Free plan | Check who holds the copyright |
+| [ACE-Step](https://github.com/ACE-Music/ACE-Step) | Songs on your own computer | Open source, Apache-2.0 | Needs a strong graphics card |
+| [YuE](https://github.com/multimodal-art-projection/YuE) | Full songs on your own computer | Open source, Apache-2.0 | Needs a strong graphics card |
+| [MusicGen](https://github.com/facebookresearch/audiocraft) | Short instrumentals on your own computer | Code is MIT | **Model weights are CC-BY-NC: non-commercial only** |
+| [Stable Audio Open](https://huggingface.co/stabilityai/stable-audio-open-1.0) | Sound effects on your own computer | Stability community licence | Read the licence before selling |
+
+## Mixing, stems and mastering
+
+| Tool | Good for | Cost |
+|---|---|---|
+| [Audacity](https://www.audacityteam.org) | Recording and cleaning up audio | Free, open source |
+| [BandLab](https://www.bandlab.com) | Making and mastering music in the browser | Free plan |
+| [Moises](https://moises.ai) | Splitting a song into vocals and instruments | Free plan |
+| [Vocal Remover](https://vocalremover.org) | Quick vocal removal | Free plan |
+| [AudioStrip](https://audiostrip.com) | Separating vocals | Free plan |
+| [Auphonic](https://auphonic.com) | Even loudness and clean speech | Free plan |
+| [Magenta Studio](https://magenta.tensorflow.org/studio) | Melody and rhythm ideas in MIDI | Free, open source |
+
+## Images
+
+| Tool | Good for | Cost |
+|---|---|---|
+| [Gemini](https://gemini.google.com) | Images and edits by chat | Free plan |
+| [Grok](https://grok.com) | Images and short clips | Free plan |
+| [ChatGPT](https://chatgpt.com) | Images with readable text | Free plan |
+| [Leonardo](https://leonardo.ai) | Art styles and game assets | Free plan |
+| [Krea](https://www.krea.ai) | Live image generation and upscaling | Free plan |
+| [Adobe Firefly](https://firefly.adobe.com) | Images and design edits | Free plan |
+| [Canva](https://www.canva.com) | Covers, posters and thumbnails | Free plan |
+| [Photopea](https://www.photopea.com) | Photoshop-style editing in the browser | Free with ads |
+| [GIMP](https://www.gimp.org) | Full image editor | Free, open source |
+| [ComfyUI](https://github.com/Comfy-Org/ComfyUI) | Image and video workflows on your own computer | Open source, GPL-3.0 |
+
+## Video
+
+| Tool | Good for | Cost |
+|---|---|---|
+| [Google Flow](https://flow.google.com) | Short film clips | Free plan |
+| [Kling](https://kling.ai) | Turning stills into video | Free plan |
+| [PixVerse](https://pixverse.ai) | Short, stylised clips | Free plan |
+| [Runway](https://runway.com) | Video generation and editing | Trial credits |
+| [Wan 2.2](https://github.com/Wan-Video/Wan2.2) | Video on your own computer | Open source, Apache-2.0 |
+| [CapCut](https://www.capcut.com) | Shorts, captions and quick edits | Free plan |
+| [Descript](https://www.descript.com) | Editing video by editing the text | Free plan |
+| [OBS Studio](https://obsproject.com) | Recording and livestreaming | Free, open source |
+| [slopcore toolkit](https://github.com/obie/slopcore) | Complete music videos with Claude Code | Toolkit is MIT. The maker estimates $300 to $450 in video costs for a four-minute song |
+
+## Free computing from volunteers
+
+| Tool | Good for | Cost |
+|---|---|---|
+| [AI Horde](https://aihorde.net) | Images and text without your own graphics card | Free, open source, AGPL-3.0 |
+| [ArtBot](https://tinybots.net/artbot) | Easy image page for the AI Horde | Free |
+| [Hugging Face Spaces](https://huggingface.co/spaces) | Trying thousands of AI demos | Many are free |
+
+The AI Horde runs on volunteers' computers. Send one job at a time, don't flood it, and never share your API key in public.
+
+## Writing, research and agents
+
+| Tool | Good for | Cost |
+|---|---|---|
+| [Claude](https://claude.ai) | Long texts, planning and code | Free plan |
+| [NotebookLM](https://notebooklm.google.com) | Questions about your own documents and lore | Free plan |
+| [OpenRouter](https://openrouter.ai) | Many AI models in one place | Some free models |
+| [Venice](https://venice.ai) | Chat and images with a privacy focus | Free plan |
+| [Overchat](https://overchat.ai) | Several AI models in one app | Check the site |
+| [juwel.ai](https://juwel.ai) | AI workspace in the browser, still in development | Check the site |
+| [Caveman](https://github.com/JuliusBrussee/caveman) | Shorter answers from coding agents, to save tokens | Open source, Apache-2.0 |
+| [AI music prompts skill](https://github.com/0xQuan93/ai-music-prompts-skill) | Better music prompts | Open source, MIT |
+
+## Characters and games
+
+| Tool | Good for | Cost |
+|---|---|---|
+| [SillyTavern](https://github.com/SillyTavern/SillyTavern) | Character chats with your own model | Open source, AGPL-3.0 |
+| [Character.AI](https://character.ai) | Quick character chats | Free plan |
+| [Godot](https://godotengine.org) | Making games | Free, open source |
+
+## Where to publish
+
+| Place | Good for |
+|---|---|
+| [AI Slop FM](https://www.aislop.fm/submit-ai-music) | Getting your song on the radio and rated by listeners |
+| [Slop TV](https://theslopshow.com/tv/) | Getting your video on a TV-style channel |
+| [AethrMusik](https://aethrmusik.com) | Streaming and selling music, AI music welcome |
+| [itch.io](https://itch.io) | Games |
+| [SoundCloud](https://soundcloud.com), [Audiomack](https://audiomack.com) | Music |
+| [Pixiv](https://www.pixiv.net), [DeviantArt](https://www.deviantart.com), [Pinterest](https://www.pinterest.com) | Images. Label AI work where the site asks for it |
+
+Some places don't want AI work. Bandcamp has been [reported to ban AI music](https://www.techradar.com/audio/audio-streaming/any-use-of-ai-tools-to-impersonate-other-artists-or-styles-is-strictly-prohibited-bandcamp-just-showed-spotify-how-easy-it-is-to-ban-ai-slop). Read the rules before you upload.
+
+## Promotion
+
+| Tool | Good for | Cost |
+|---|---|---|
+| [Buffer](https://buffer.com) | Scheduling posts | Free plan |
+| [YouTube Studio](https://studio.youtube.com) | Publishing and statistics | Free |
+| [Google Trends](https://trends.google.com) | Seeing what people search for | Free |
+| [Linktree](https://linktr.ee) | All your links on one page | Free plan |
+| [Carrd](https://carrd.co) | Simple one-page websites | Free plan |
+| [Microsoft Clarity](https://clarity.microsoft.com) | Seeing how visitors use your site | Free. Tell visitors about it |
