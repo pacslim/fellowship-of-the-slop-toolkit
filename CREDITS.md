@@ -8,6 +8,7 @@
 | Creator toolkit posts in guide 5, promotion network idea | Dawnix, who works with Milscap |
 | Community building on X | [@PostHuman_Swarm](https://x.com/PostHuman_Swarm), see [this post](https://x.com/PostHuman_Swarm/status/2135153297401270761) |
 | Membership cards | [@OwKewl](https://x.com/OwKewl/status/2135375642485268569) |
+| Guide 8, YouTube playlist | Milscap |
 | Guides 1 to 4, 6 and 7, and WHICH_TOOL.md | Written by Claude for Milscap. Guides 1 and 4 build on answers Grok gave Milscap |
 | Tool list | Started by Grok and Dawnix for Milscap, extended and checked by Claude |
 | Projects | Their makers, named in [PROJECTS.md](PROJECTS.md) |

@@ -27,6 +27,8 @@ For a series, use the same seed if your tool has one. On your own computer, you 
 5. Save your drafts, stems and project files. They show how you made it.
 6. Check that your plan allows what you want to do with the song.
 
+**Download a whole album from Suno:** on a computer, hold Ctrl (Cmd on a Mac) and click the songs in your Library, then right-click and choose Download All. You get one ZIP file. Each new song [counts towards your monthly limit](https://help.suno.com/en/articles/13926209). [Suno's instructions](https://help.suno.com/en/articles/2409921). Tip by Dawnix.
+
 New Wave Order publishes its [song notes](https://github.com/bettercallzaal/new-wave-order), which are a good example of step 2.
 
 ## 3. Make better AI clips
@@ -107,3 +109,18 @@ Put them in one shared folder and give them simple rules.
 3. Points, called kudos, give you priority. You earn them by helping, for example by sharing your graphics card.
 4. Check the licence of the model you picked.
 5. Never publish your API key.
+
+## 8. Listen to and join the YouTube playlist
+
+By Milscap. The playlist is called [AI ART(ist)](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE).
+
+**Listen**
+1. Open the link and press Play all.
+2. Press shuffle, the two crossing arrows above the video list.
+3. Press the loop button next to it if you want it to keep running.
+
+**Add your own**
+1. Ask [@RecognizesReal](https://x.com/RecognizesReal) for the invite link, and open it while you're signed in to YouTube.
+2. Open your video, press Save and pick AI ART(ist).
+
+Add only your own original AI work, and credit your tools. Want it taken out? Just ask.

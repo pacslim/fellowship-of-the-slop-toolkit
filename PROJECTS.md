@@ -23,7 +23,7 @@ Radio, TV, games, music and shows by makers around the Fellowship. Every entry h
 | Project | By | What it is |
 |---|---|---|
 | [Fellowship Gallery](https://x.com/i/lists/2135037124755730730) | Milscap, [@RecognizesReal](https://x.com/RecognizesReal) | An X feed with only AI makers. |
-| [AI artists collab playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE) | Milscap | Open YouTube playlist. Add your own video. |
+| [AI artists collab playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE) | Milscap | More than 1,300 videos: AI music, music videos and short films. [How to join](GUIDES.md#8-listen-to-and-join-the-youtube-playlist). |
 
 ## Games
 
@@ -37,6 +37,10 @@ Radio, TV, games, music and shows by makers around the Fellowship. Every entry h
 | Project | By | What it is |
 |---|---|---|
 | [Rap Matrix Rewired](https://music.amazon.com/albums/B0H11595ZX) | Mr. Loco, [@locdasmoke](https://x.com/locdasmoke) | West Coast rap album set in a fictional cyber world, with a [music video](https://youtu.be/Zzz8phoqPkI). |
+| [Where the Road Becomes the Sky](https://suno.com/album/caa06040-0880-43b1-a774-6ce83fdb9a7b) | Adam Howe, [@DjLaunchpad](https://x.com/DjLaunchpad) | Album of psychedelic blues and prog rock. [Announcement](https://x.com/DjLaunchpad/status/2135495195521421707). |
+| [Fade to Dust](https://www.youtube.com/@FadetoDustAimusic) | [@FadetoDustAi](https://x.com/FadetoDustAi) | Fictional AI rock band with vampires and heartbreak. |
+| [Thumb on the Glass](https://youtu.be/stsI5bQr3NM) | Ron Kollar | Heavy metal music video. |
+| [Sloptown Boy](https://youtu.be/Zu00SbZhTQs) | [@OwKewl](https://x.com/OwKewl) | Fellowship Edit, on YouTube. |
 | [Ave Violentia](https://www.youtube.com/playlist?list=PLbl0sF8eewJY) | Thomas Duder | Companion album to Killer Clicker. |
 | [Japan AI Music Hub](https://x.com/aimusichubJP) | [@aimusichubJP](https://x.com/aimusichubJP) | J-pop, city pop and chill R&B made with Suno. |
 | [Video by Wizard](https://x.com/StoneyBoi97/status/2130302402263949600) | [@StoneyBoi97](https://x.com/StoneyBoi97) | Posted on X. |
