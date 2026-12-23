@@ -48,7 +48,9 @@ The charts need a free YouTube API key. Without one, the page shows the makers w
 4. On GitHub, open Settings, Secrets and variables, Actions. Press New repository secret, name it `YOUTUBE_API_KEY` and paste the key there. Never put it in a file.
 5. In the Actions tab, open "Update the charts" and press Run workflow.
 
-The daily run uses about 35 of the 10,000 free units. The makers are listed in `charts/makers.json`: add or remove someone there. `video` is the one their turn at "Start together" on the home page opens with. Leave it out if YouTube doesn't let it play on other sites.
+The daily run uses about 55 of the 10,000 free units. The makers are listed in `charts/makers.json`: add or remove someone there. `video` is the one their turn at "Start together" on the home page opens with. Leave it out if YouTube doesn't let it play on other sites.
+
+The daily run also warns about playlist videos that may not play on other sites. Our player stops at them, so take them out and write it in `CHANGELOG.md`. You find the warnings in the Actions tab, on the page of the run.
 
 **Keep to the YouTube rules.** Show YouTube's numbers as they are, without adding makers together or inventing scores. Replace them at least every 30 days and don't keep old ones. The full rules are in the [developer policies](https://developers.google.com/youtube/terms/developer-policies).
 

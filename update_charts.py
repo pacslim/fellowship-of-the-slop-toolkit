@@ -1,7 +1,7 @@
 """Reads YouTube's own numbers for the Fellowship charts and writes them to one file.
 
 Run: YOUTUBE_API_KEY=... python update_charts.py charts-data.json
-It uses about 35 of the 10,000 free units a day. The rules of the YouTube API (developers.google.com/youtube/terms/developer-policies)
+It uses about 55 of the 10,000 free units a day. The rules of the YouTube API (developers.google.com/youtube/terms/developer-policies)
 decide what this script may do, so keep it like this:
 - show YouTube's numbers as they are: no totals over several makers, no growth scores
 - replace the numbers at least every 30 days and don't keep old ones, so don't commit the file to the main branch
@@ -34,14 +34,15 @@ def read(makers):
     while page is not None:
         d = api("playlistItems", part="snippet", playlistId=PLAYLIST, maxResults=50, pageToken=page)
         for i in d["items"]:
-            s = i["snippet"]
-            if s.get("videoOwnerChannelId") in makers:
-                ids[s["resourceId"]["videoId"]] = 1
+            ids[i["snippet"]["resourceId"]["videoId"]] = 1
         page = d.get("nextPageToken")
     want, videos, channels = list(ids), [], []
     for i in range(0, len(want), 50):
-        for v in api("videos", part="snippet,statistics", id=",".join(want[i:i + 50]))["items"]:
-            if "viewCount" in v["statistics"]:
+        for v in api("videos", part="snippet,statistics,status", id=",".join(want[i:i + 50]))["items"]:
+            if not v["status"].get("embeddable", True):
+                # our player stops for good at such a video, so it has to leave the playlist
+                print("::warning title=Blocked on other sites::https://youtu.be/" + v["id"], " ".join(v["snippet"]["title"].split()), "by", " ".join(v["snippet"]["channelTitle"].split()))
+            if v["snippet"]["channelId"] in makers and "viewCount" in v["statistics"]:
                 videos.append(dict(id=v["id"], title=v["snippet"]["title"], channel=v["snippet"]["channelId"], views=int(v["statistics"]["viewCount"])))
     for i in range(0, len(makers), 50):
         for c in api("channels", part="statistics", id=",".join(list(makers)[i:i + 50]), maxResults=50)["items"]:
