@@ -120,7 +120,7 @@ addEventListener('click', e => {
 // footer: the year keeps itself up to date
 const year = new Date().getFullYear(); if (year > 2026) $('[data-years]').textContent = '2026–' + year;
 // visitor counter (folder counter): the address of our own counter, empty means off. One count per visit, nothing else
-const COUNTER = '';
+const COUNTER = 'https://slop-counter.pacslim.workers.dev';
 if (COUNTER && location.origin === new URL(SITE).origin) {
   let seen; try { seen = sessionStorage.counted; sessionStorage.counted = 1 } catch {}
   fetch(COUNTER + (navigator.webdriver ? '/slobber' : '/'), { method: seen ? 'GET' : 'POST', credentials: 'omit', referrerPolicy: 'no-referrer' }).then(r => r.ok ? r.json() : Promise.reject()).then(n => {
