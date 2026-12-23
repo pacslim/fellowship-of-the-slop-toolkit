@@ -23,6 +23,10 @@
 
 Several tips came from members in private conversation. They are not named here. If one is yours and you want credit, [let us know](CONTRIBUTING.md).
 
+## Licence of this toolkit
+
+Our code is under [MIT](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE) and our own texts are under [CC BY 4.0](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE-CC-BY): use them freely and credit *Milscap, WSFM*. Pictures, fonts, quotes, and the characters, lore and projects of others are not included.
+
 ## Sources
 
 **AI Slop FM**

@@ -43,6 +43,15 @@ They run in your browser. Your pictures and characters are not uploaded.
 
 The Fellowship was started on X by [@PostHuman_Swarm](https://x.com/PostHuman_Swarm). This toolkit is made by one of its members, Milscap ([@RecognizesReal](https://x.com/RecognizesReal)), with Dawnix.
 
+## Licence
+
+Use, change and share it, also commercially, as long as you keep the credit.
+
+- **Code** of the website and tools: [MIT](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE)
+- **Our own texts**, including MIRA-V, REINA and KAIRO: [CC BY 4.0](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE-CC-BY). Credit: *Milscap, WSFM*, with a link to this page
+
+**Not included:** the pictures, the fonts (they have [their own licence](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/site/assets/FONT-LICENCES.txt)), quotes, and the names, characters, lore and projects of others. Those belong to their makers, so ask them first. Dawnix isn't included either.
+
 ## Privacy
 
 This repository contains only public information and Milscap's own material. Messages by other members of the private group chat are not in it. To add, correct or remove something about you, [read how](CONTRIBUTING.md).
