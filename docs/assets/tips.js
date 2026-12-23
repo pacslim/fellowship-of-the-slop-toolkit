@@ -51,6 +51,7 @@ const TIPS = {
   // charts and vault
   '[data-gem]': 'Picks a random video that deserves more viewers.',
   '[data-play]': 'Loads the playlist. Only then do you connect to YouTube.',
+  '[data-together]': 'Starts the same video for everyone who presses this in the same minute.',
   '.door button': 'Knock with five words. The hums know where to look.',
   // character card maker and converter
   '.filebtn:has(#img)': 'The picture your character will live in.',

@@ -131,6 +131,7 @@ ol.top li{counter-increment:n;display:grid;grid-template-columns:3.2rem minmax(0
 ol.top li::before{content:counter(n);font:1.5rem/1 Wet,Atkinson,sans-serif;color:var(--slime)}
 ol.top a{font-weight:700;overflow-wrap:anywhere}ol.top small{display:block;font-size:.95rem;color:var(--soft)}ol.top small a{font-weight:400}
 .live .go,.door{display:flex;flex-wrap:wrap;gap:.7rem 1rem;align-items:center;margin:1.4rem 0}
+.player{display:flex;flex-wrap:wrap;gap:.6rem}.player p{flex:1 0 100%;margin:0}
 .player iframe{width:100%;max-width:60rem;aspect-ratio:16/9;border:0;border-radius:12px;display:block}
 .door label{flex:1 0 100%}.door input{flex:1 1 18rem;width:auto;max-width:32rem}
 .said{color:var(--soft);min-height:1.7rem}

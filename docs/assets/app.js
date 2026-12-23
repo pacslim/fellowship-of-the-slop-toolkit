@@ -275,13 +275,31 @@ function initPage() {
       .catch(() => say.textContent = navigator.onLine ? 'There are no view counts at the moment. The makers and their channels are below.' : 'You are offline. The numbers appear when you have internet.');
   }
 
-  // the playlist player: nothing connects to YouTube until a visitor presses its button
+  // the playlist player: nothing connects to YouTube until a visitor presses a button
   const LIST = 'PLZc0aQXOYoTE';
+  const play = (box, video) => {
+    const f = document.createElement('iframe'); f.title = 'Playlist AI ART(ist) on YouTube'; f.allow = 'autoplay; encrypted-media; fullscreen; picture-in-picture'; f.referrerPolicy = 'strict-origin-when-cross-origin';
+    f.src = `https://www.youtube-nocookie.com/embed/${video}?list=${LIST}`;
+    $$('iframe, [data-play], .small', box).forEach(e => e.remove()); box.prepend(f); return f;
+  };
   $$('[data-play]').forEach(b => b.onclick = () => {
     if (location.protocol === 'file:') return window.open('https://www.youtube.com/playlist?list=' + LIST, '_blank', 'noopener');
-    const f = document.createElement('iframe'); f.title = 'Playlist AI ART(ist) on YouTube'; f.allow = 'encrypted-media; fullscreen; picture-in-picture'; f.referrerPolicy = 'strict-origin-when-cross-origin';
-    f.src = 'https://www.youtube-nocookie.com/embed/videoseries?list=' + LIST; b.closest('.player').replaceChildren(f);
+    play(b.closest('.player'), 'videoseries');
   });
+  // watching together without a server: every full minute has its own maker to open with, so whoever presses in the same minute gets the same video at the same moment
+  $$('[data-together]').forEach(b => { let timer; b.onclick = () => {
+    if (location.protocol === 'file:') return window.open(SITE + '#watch', '_blank', 'noopener');
+    const box = b.closest('.player'), say = $('[role=timer]', box), minute = Math.floor(Date.now() / 6e4) + 1;
+    const makers = MAKERS.filter(m => m.video), maker = makers[minute % makers.length], f = play(box, maker.video);
+    const tick = () => {
+      if (!f.isConnected) return clearInterval(timer);
+      const left = minute * 60 - Math.floor(Date.now() / 1e3);
+      if (left > 0) return say.textContent = `Starts in ${left} s with ${maker.name}. Does a friend see another name? Then all press the button again.`;
+      clearInterval(timer); say.textContent = 'Did somebody pause or get an ad? Then all press the button again.';
+      if (!document.hidden) { f.scrollIntoView({ block: 'center' }); f.src += '&autoplay=1' }
+    };
+    clearInterval(timer); timer = setInterval(tick, 200); tick();
+  } });
 
   // the lost page and the vault
   const pip = $('.pip'); let pokes = 0;
