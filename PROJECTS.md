@@ -60,6 +60,8 @@ Radio, TV, games, music and shows by makers around the Fellowship. Every entry h
 | [Rap Matrix Rewired](https://music.amazon.com/albums/B0H11595ZX) | Mr. Loco, [@locdasmoke](https://x.com/locdasmoke) | West Coast rap album set in a fictional cyber world, with a [music video](https://youtu.be/Zzz8phoqPkI). |
 | [Where the Road Becomes the Sky](https://suno.com/album/caa06040-0880-43b1-a774-6ce83fdb9a7b) | Adam Howe, [@DjLaunchpad](https://x.com/DjLaunchpad) | Album of psychedelic blues and prog rock. [Announcement](https://x.com/DjLaunchpad/status/2135495195521421707). |
 | [Fade to Dust](https://www.youtube.com/@FadetoDustAimusic) | [@FadetoDustAi](https://x.com/FadetoDustAi) | Fictional AI rock band with vampires and heartbreak. |
+| [Fire Kat loves](https://suno.com/album/d587ca7b-966a-4c5f-81e3-0cdc1b032bf4) | Fire Kat, [@FireKatAI](https://x.com/FireKatAI) | Fifteen love songs, from vocal trance and deep house to a Celtic ballad. Ten AI songs are also on [YouTube](https://www.youtube.com/@FireKatVR/videos). Posts on X can contain adult work. |
+| [The Queen of Slop](https://x.com/FireKatAI/status/2135206526000287751) | Fire Kat | Song made with Grok Bot and Suno. |
 | [Thumb on the Glass](https://youtu.be/stsI5bQr3NM) | Ron Kollar | Heavy metal music video. |
 | [Sloptown Boy](https://youtu.be/Zu00SbZhTQs) | [@OwKewl](https://x.com/OwKewl) | Fellowship Edit, on YouTube. |
 | [Ave Violentia](https://www.youtube.com/playlist?list=PLbl0sF8eewJY) | Thomas Duder | Companion album to Killer Clicker. |

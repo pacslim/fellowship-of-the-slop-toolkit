@@ -177,6 +177,9 @@ From Dawnix and Milscap.
 Act as [composer | producer | story editor | critical listener] for my album [title and theme]. My sound: [instruments, mood, texture]. Here is the track list with one line each: [list]. Name the weakest transition, one motif worth repeating, and one song that adds nothing new. Ask me before you change the story.
 ```
 
+### Let a chatbot prepare your Suno song
+[Fire Kat describes](https://x.com/FireKatAI/status/2133232783778611387) how they work: they tell Grok Bot what the song should be, Grok Bot writes the lyrics and the style, and Suno makes the music. Fire Kat [thanks @tetsuoai](https://x.com/FireKatAI/status/2131525838562861295) for the set-up. Not tested by us.
+
 ### Same song, different version
 [@PostHuman_Swarm explains](https://x.com/PostHuman_Swarm/status/2128614332141285654) a Suno trick for songs where nothing may change. Not tested by us.
 
