@@ -38,7 +38,7 @@ def main():
     css = re.sub(r"url\(([\w-]+\.woff2)\)", lambda m: f"url(data:font/woff2;base64,{b64('assets/' + m[1])})", text("assets/style.css"))
     css += ".app{border:0;width:100%;height:calc(100vh - 6rem);display:block;background:#fff;border-radius:12px;margin-top:1rem}\n"
     used, store, apps, frame = {}, [], {}, text("index.html")
-    for f in sorted(DOCS.glob("*.html")):
+    for f in sorted(DOCS.glob("*.html"), key=lambda f: f.name):
         t = f.read_text("utf-8")
         if f.name == NAME:
             continue

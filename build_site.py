@@ -152,7 +152,7 @@ def main():
         body = render((ROOT / md).read_text("utf-8"), page, index)
         edit = f'<p class="edit"><a href="{REPO}/blob/main/{md}">See this page on GitHub</a></p>'
         frame(page, name + " · Fellowship of the Slop", desc, f'<article class="doc">{body}{edit}</article>')
-    for f in (ROOT / "site").glob("page-*.html"):
+    for f in sorted((ROOT / "site").glob("page-*.html"), key=lambda f: f.name):
         page = f.stem[5:]
         first, body = f.read_text("utf-8").split("\n", 1)
         title, desc = first.strip("<!-> ").split(" | ")
@@ -160,7 +160,7 @@ def main():
         if page not in ("vault", "404"):
             index.append([page, "", title.split(" · ")[0], desc])
         frame(page, title, desc, body)
-    for f in (ROOT / "tools").glob("*.html"):
+    for f in sorted((ROOT / "tools").glob("*.html"), key=lambda f: f.name):
         shutil.copy2(f, OUT / f.name)
         index.append([f.stem, "", re.search(r"<title>(.*?)</title>", f.read_text("utf-8"))[1], "Free tool that runs in your browser."])
     (OUT / "assets" / "search.js").write_text("window.INDEX=" + json.dumps(index, ensure_ascii=False, separators=(",", ":")), "utf-8", newline="\n")
