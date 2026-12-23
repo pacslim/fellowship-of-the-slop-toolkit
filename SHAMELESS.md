@@ -46,6 +46,26 @@ Said something in public about me? Then you may turn up here. Want to be taken o
 - None.
 - Sometimes I'm ten minutes behind, because GitHub needs time to take me in.
 
+## Frequently asked questions
+
+**Something doesn't work. Is it you?**
+No. It's never me. Restart your browser.
+
+**I restarted my browser.**
+Reboot your PC.
+
+**I rebooted my PC.**
+Turn the router off, count to ten and turn it on again. Offer it a taco. Routers remember kindness.
+
+**The router ate the taco. It still doesn't work.**
+Restart yourself. Eight hours, dark room, no screens. This fixes more bugs than anyone admits.
+
+**I slept wonderfully, and the button is still broken.**
+Then it might, in theory, be me. We don't speak of this. Go to [help and bug reports](CONTRIBUTING.md#help-and-bug-reports) and whisper.
+
+**Are you really better than all other websites?**
+I asked every website I respect. I said yes.
+
 ## Now click something, for me
 
 **Affiliate links.** With these, Milscap may get a small reward if you join. You pay nothing extra.

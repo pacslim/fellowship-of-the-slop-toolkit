@@ -14,6 +14,16 @@ Your characters, lore and projects stay yours. Code you add to this repository i
 
 Please don't post private chat messages, personal details or API keys. GitHub issues are public. The [house rules](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/rules.md) are short. Found a security problem? Read [security policy](https://github.com/pacslim/fellowship-of-the-slop-toolkit/security/policy) first.
 
+## Help and bug reports
+
+Something broken, or are you stuck?
+
+1. Reload the page. If that doesn't help, close the browser and open it again.
+2. Still broken? **[Report it](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/new?template=5-bug.yml)**. Say which page it is, what you did and what happened.
+3. No GitHub account? Tag or message [@RecognizesReal](https://x.com/RecognizesReal) on X.
+
+This is a hobby project, so an answer can take a while.
+
 ## Change the pages yourself
 
 1. Edit a Markdown file, such as [TOOLS.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md).

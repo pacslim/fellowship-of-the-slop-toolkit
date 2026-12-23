@@ -74,6 +74,11 @@ ICONS = {
 }
 PLAYLIST = "https://www.youtube.com/playlist?list=PLZc0aQXOYoTE"
 
+# the line at the bottom of every page; {} is where the link starts
+SLOP = ("This page is experimental. We are not responsible for runaway muffins, sudden taco cravings, slime in your keyboard, penguins licking your trophies, "
+        "or saying \"just one more picture\" at 3 a.m. We don't guarantee results, or that everything works. "
+        'Lucky for you, there is a <a href="{}contributing.html#help-and-bug-reports">support and bug report section</a> ;-)')
+
 
 def icon(name):
     return f'<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="{ICONS[name]}"/></svg>'
@@ -233,7 +238,7 @@ def frame(page, title, desc, body, extra=""):
     if page in NAMES_BY_PAGE:
         extra += f'<link rel="alternate" type="text/markdown" href="{SITE}ai/{page}.md" title="This page as Markdown">\n'
     t = (ROOT / "site" / "frame.html").read_text("utf-8")
-    for k, v in dict(TITLE=html.escape(title), DESC=html.escape(desc), URL=url, SITE=SITE, MENU=menu, FOOT=foot, REPO=REPO, PAGE=page, ISEARCH=icon("search"), EXTRA=extra, BODY=body).items():
+    for k, v in dict(TITLE=html.escape(title), DESC=html.escape(desc), URL=url, SITE=SITE, MENU=menu, FOOT=foot, REPO=REPO, PAGE=page, SLOP=SLOP.format(""), ISEARCH=icon("search"), EXTRA=extra, BODY=body).items():
         t = t.replace("{{" + k + "}}", v)
     (OUT / f"{page}.html").write_text(with_csp(t), "utf-8", newline="\n")
 
@@ -262,6 +267,7 @@ def main():
     for f in sorted((ROOT / "tools").glob("*.html"), key=lambda f: f.name):
         # shared scripts go inside, so every tool stays one file
         page = re.sub(r'<script src="\.\./site/assets/([\w.-]+)"></script>', lambda m: "<script>\n" + (ROOT / "site" / "assets" / m[1]).read_text("utf-8") + "</script>", f.read_text("utf-8"))
+        page = page.replace("</body>", f'<p style="max-width:60rem;margin:2rem auto;padding:0 1rem;font-size:.8rem;opacity:.75">{SLOP.format(SITE).replace("<a ", '<a style="color:inherit" ')}</p>\n</body>')
         (OUT / f.name).write_text(with_csp(page), "utf-8", newline="\n")
         index.append([f.stem, "", re.search(r"<title>(.*?)</title>", f.read_text("utf-8"))[1], "Free tool that runs in your browser."])
     (OUT / "assets" / "search.js").write_text("window.INDEX=" + js_json(index), "utf-8", newline="\n")
