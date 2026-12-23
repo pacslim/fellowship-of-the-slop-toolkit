@@ -20,7 +20,7 @@ jobs:
         run: |
           if [ -n "$YOUTUBE_API_KEY" ]; then echo "ok=yes" >> "$GITHUB_OUTPUT"
           else echo "There is no YOUTUBE_API_KEY secret yet, so the charts stay empty. See MAINTAINING.md." >> "$GITHUB_STEP_SUMMARY"; fi
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         if: steps.key.outputs.ok == 'yes'
       - name: Read YouTube and publish the numbers
         if: steps.key.outputs.ok == 'yes'
