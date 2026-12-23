@@ -25,6 +25,7 @@ Things we'd like to see for AI creators. Pick one up, improve it, or [add your o
 | A MySpace-style site where creators design their own page | Pixie, @pixieofficially | [Slopcore Academy](https://x.com/SlopcoreAcademy) |
 
 ## Open: who wants to start?
+- **AI slop virtual festival**, an idea from Milscap: a multi-day online festival with only AI slop artists, musicians and groups. All the VR performers play together, in collabs.
 - **Feedback round:** post one work, ask one question, and get honest answers. Only for people who want critique.
 - **Release day:** one fixed day to listen to each other's new songs and leave real comments.
 - **Promo corner:** a separate place for self-promotion, so conversations stay conversations.

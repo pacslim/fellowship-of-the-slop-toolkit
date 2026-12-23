@@ -1050,6 +1050,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 - **This page**, so you can see what changed and why.
 - **[How to help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md):** a new page about free computing from volunteers, how to share your graphics card, privacy in sloppy words, and small ways to help the Fellowship.
 - **Hashtags for beginners**, with the tags that at least two members use, are in the [promotion guide](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#hashtags-for-beginners).
+- **New idea to pick up:** an AI slop virtual festival, on the [Ideas page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/ideas.md#open-who-wants-to-start).
 - **Help and bug reports:** there is now a [section and a form](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md#help-and-bug-reports) for when something breaks. Every page has a small, silly warning about it at the bottom.
 - **Something is wearing a crown.** We asked it to be modest. It returned a 404.
 - **More characters you may use:** Joshua, PurpleDraGoth and The Witch Saphire share theirs too. See [Characters](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#shared-by-other-fellows).
@@ -1194,6 +1195,7 @@ Things we'd like to see for AI creators. Pick one up, improve it, or [add your o
 | A MySpace-style site where creators design their own page | Pixie, @pixieofficially | [Slopcore Academy](https://x.com/SlopcoreAcademy) |
 
 ## Open: who wants to start?
+- **AI slop virtual festival**, an idea from Milscap: a multi-day online festival with only AI slop artists, musicians and groups. All the VR performers play together, in collabs.
 - **Feedback round:** post one work, ask one question, and get honest answers. Only for people who want critique.
 - **Release day:** one fixed day to listen to each other's new songs and leave real comments.
 - **Promo corner:** a separate place for self-promotion, so conversations stay conversations.
