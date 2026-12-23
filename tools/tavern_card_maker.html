@@ -176,5 +176,6 @@ $('make').addEventListener('click', async () => {
 $('makejson').addEventListener('click', () => { const data = buildData(); if (!data.name) return status('Give the character a name first.', 'warn');
   download(new Blob([JSON.stringify({ spec:'chara_card_v2', spec_version:'2.0', data }, null, 2)], {type:'application/json'}), safe(data.name) + '.json'); status('JSON saved.', 'ok'); });
 </script>
+<script src="../site/assets/tips.js"></script>
 </body>
 </html>
