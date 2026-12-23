@@ -14,7 +14,7 @@ Free tools, prompts, guides, projects and lore for people who make art, music, v
 
 [![AI ART(ist) playlist cover: small slimy creatures in front of a big play button](images/playlist-cover.jpg)](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE)
 
-**[AI ART(ist) on YouTube](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE)**: more than 1,300 AI music videos and films. The [Fellowship charts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/charts.html) show our own stars.
+**[AI ART(ist) on YouTube](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE)**: about 1,300 AI music videos and films. The [Fellowship charts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/charts.html) show our own stars.
 
 ## Try it now
 
@@ -43,6 +43,7 @@ They run in your browser. Your pictures and characters are not uploaded. Only Ma
 | [LORE.md](LORE.md) | HOME ∞, Admiral Grok, the AI Multiverse and the Great Muffin War |
 | [CHARACTERS.md](CHARACTERS.md) | Four [free characters](CHARACTERS.md#free-to-use) with cards, lore and lyrics, and who made the others |
 | [HISTORY.md](HISTORY.md) | How the Fellowship began, with a source for every step |
+| [CHANGELOG.md](CHANGELOG.md) | What changed on the site and in the playlist, and why |
 | [IDEAS.md](IDEAS.md) | What we would like to build next |
 | [CREDITS.md](CREDITS.md) | Who made what, and where the information comes from |
 | [MAINTAINING.md](MAINTAINING.md) | How to run, copy or continue all of this yourself |

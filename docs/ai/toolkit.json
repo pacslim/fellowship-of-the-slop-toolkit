@@ -2154,7 +2154,7 @@
        {
         "Project": "AI artists collab playlist",
         "By": "Milscap",
-        "What it is": "More than 1,300 videos: AI music, music videos and short films. How to join.",
+        "What it is": "About 1,300 videos: AI music, music videos and short films. How to join.",
         "links": [
          {
           "text": "AI artists collab playlist",
@@ -3280,6 +3280,916 @@
    ]
   },
   {
+   "page": "updates",
+   "title": "Updates",
+   "description": "What changed on the site and in the playlist, and why.",
+   "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/updates.html",
+   "sections": [
+    {
+     "heading": "Updates",
+     "level": 1,
+     "text": "What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE), newest first. Small fixes are in the [list of commits](https://github.com/pacslim/fellowship-of-the-slop-toolkit/commits/main).",
+     "tables": []
+    },
+    {
+     "heading": "23 December 2026",
+     "level": 2,
+     "text": "",
+     "tables": []
+    },
+    {
+     "heading": "On the site",
+     "level": 3,
+     "text": "- **Start together:** press it in the same minute as your friends, and the same video starts for everyone at the next full minute. It's on the [home page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms.txt).\n- **Visitor counter** at the bottom of the page: fellows are humans, slopperz are AIs. It only keeps totals.\n- **Safer picture maker:** pages may only fetch AI Horde pictures from the one address AI Horde uses.\n- **This page**, so you can see what changed and why.",
+     "tables": []
+    },
+    {
+     "heading": "In the playlist",
+     "level": 3,
+     "text": "**86 videos left the playlist.** Their owners don't let them play on other websites. Our player stopped at such a video and didn't go on, so nobody could watch any further.\n\nThis says nothing about the videos. They're still on YouTube, linked below, and their makers are still in the playlist with other work: 49 videos by Gurkino Salado and 33 by Nocturnal Records.\n\n**Is one of these yours?** In YouTube Studio, open the video, choose Show more, tick \"Allow embedding\" and save. Then [tell us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md) and it can come back.",
+     "tables": []
+    },
+    {
+     "heading": "Gurkino Salado: 19 videos",
+     "level": 4,
+     "text": "",
+     "tables": [
+      [
+       {
+        "Video": "Non Stop Caily (2026 Remaster)",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Non Stop Caily (2026 Remaster)",
+          "url": "https://youtu.be/oaZN595Czes"
+         }
+        ]
+       },
+       {
+        "Video": "Rosenkranzmacher (The Rosary Man)",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Rosenkranzmacher (The Rosary Man)",
+          "url": "https://youtu.be/7gOCgfmoM7w"
+         }
+        ]
+       },
+       {
+        "Video": "The Hangman’s Day (Bill Doolin)",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "The Hangman’s Day (Bill Doolin)",
+          "url": "https://youtu.be/4zJvP-0vCW0"
+         }
+        ]
+       },
+       {
+        "Video": "Nine Lives",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Nine Lives",
+          "url": "https://youtu.be/_7P5oK6rsSI"
+         }
+        ]
+       },
+       {
+        "Video": "Old Dusky",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Old Dusky",
+          "url": "https://youtu.be/Y_kZjcbnz3E"
+         }
+        ]
+       },
+       {
+        "Video": "In the Heartlands",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "In the Heartlands",
+          "url": "https://youtu.be/yyIU_tQah-s"
+         }
+        ]
+       },
+       {
+        "Video": "Cathys Ride",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Cathys Ride",
+          "url": "https://youtu.be/_YF4vCNp7ZQ"
+         }
+        ]
+       },
+       {
+        "Video": "Eagle Take me Far (2026)",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Eagle Take me Far (2026)",
+          "url": "https://youtu.be/VbhSAxxhRw4"
+         }
+        ]
+       },
+       {
+        "Video": "Pippilotta Verkel",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Pippilotta Verkel",
+          "url": "https://youtu.be/YSRfS15yYdU"
+         }
+        ]
+       },
+       {
+        "Video": "Pete Loves Ya",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Pete Loves Ya",
+          "url": "https://youtu.be/3PfSMaCsOZ8"
+         }
+        ]
+       },
+       {
+        "Video": "ITAVA (2026)",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "ITAVA (2026)",
+          "url": "https://youtu.be/HpH2yc7AWkU"
+         }
+        ]
+       },
+       {
+        "Video": "Ride and Hyde",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Ride and Hyde",
+          "url": "https://youtu.be/9w6xMeieuJk"
+         }
+        ]
+       },
+       {
+        "Video": "Cerise Matrix - Petals Like Snow",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Cerise Matrix - Petals Like Snow",
+          "url": "https://youtu.be/tIAknejbCao"
+         }
+        ]
+       },
+       {
+        "Video": "Wundersamer (Nik by Name)",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Wundersamer (Nik by Name)",
+          "url": "https://youtu.be/-fg7ukh_loM"
+         }
+        ]
+       },
+       {
+        "Video": "It’s Simply Skill",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "It’s Simply Skill",
+          "url": "https://youtu.be/hMJpO4YeVxg"
+         }
+        ]
+       },
+       {
+        "Video": "Kitty Mietze",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Kitty Mietze",
+          "url": "https://youtu.be/i8rO4-z5ZYA"
+         }
+        ]
+       },
+       {
+        "Video": "Astral Flare & Lillith",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Astral Flare & Lillith",
+          "url": "https://youtu.be/G9ooB1woy90"
+         }
+        ]
+       },
+       {
+        "Video": "Don't Go Yet",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Don't Go Yet",
+          "url": "https://youtu.be/tuln1T2vbP0"
+         }
+        ]
+       },
+       {
+        "Video": "Rebel",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Rebel",
+          "url": "https://youtu.be/XQ8akGYADGY"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "heading": "Nocturnal Records: 67 videos",
+     "level": 4,
+     "text": "",
+     "tables": [
+      [
+       {
+        "Video": "Frozen Horizon - Night Out 25",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Frozen Horizon - Night Out 25",
+          "url": "https://youtu.be/osUTVCD08bc"
+         }
+        ]
+       },
+       {
+        "Video": "Obsidian Chants - Cold Embrace",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Obsidian Chants - Cold Embrace",
+          "url": "https://youtu.be/VkVSsi-6gW4"
+         }
+        ]
+       },
+       {
+        "Video": "Dorian Tears - Gothic Girl",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Dorian Tears - Gothic Girl",
+          "url": "https://youtu.be/uGVTEwXHZkY"
+         }
+        ]
+       },
+       {
+        "Video": "The Pale Mourning - Graveyard Hearts",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "The Pale Mourning - Graveyard Hearts",
+          "url": "https://youtu.be/EAMHQvzAbtA"
+         }
+        ]
+       },
+       {
+        "Video": "Stamina - Fading Away",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Stamina - Fading Away",
+          "url": "https://youtu.be/_EcNvRwzzYg"
+         }
+        ]
+       },
+       {
+        "Video": "Vampyr - Eternal Lullaby",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Vampyr - Eternal Lullaby",
+          "url": "https://youtu.be/3KWbwOV4pJs"
+         }
+        ]
+       },
+       {
+        "Video": "Cold MØde - Sinful Saint",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Cold MØde - Sinful Saint",
+          "url": "https://youtu.be/Q-KlNUB18bQ"
+         }
+        ]
+       },
+       {
+        "Video": "Cold MØde - Shadow",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Cold MØde - Shadow",
+          "url": "https://youtu.be/uh0RbKI8jZc"
+         }
+        ]
+       },
+       {
+        "Video": "The Pale Mourning - A Silent Vow",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "The Pale Mourning - A Silent Vow",
+          "url": "https://youtu.be/0-odv_YuC8A"
+         }
+        ]
+       },
+       {
+        "Video": "Nihil - Gothic Princess",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Nihil - Gothic Princess",
+          "url": "https://youtu.be/dTATjUrGM9Q"
+         }
+        ]
+       },
+       {
+        "Video": "Obsidian Chants - Ghost",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Obsidian Chants - Ghost",
+          "url": "https://youtu.be/5r3g2PMLz9Y"
+         }
+        ]
+       },
+       {
+        "Video": "Neuropulse - Succubus",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Neuropulse - Succubus",
+          "url": "https://youtu.be/OtqqbjY8jw0"
+         }
+        ]
+       },
+       {
+        "Video": "Cold MØde - Static Heart",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Cold MØde - Static Heart",
+          "url": "https://youtu.be/bnCOTbzuPnc"
+         }
+        ]
+       },
+       {
+        "Video": "Nyx - Count Dracula",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Nyx - Count Dracula",
+          "url": "https://youtu.be/EpkwmRCQBr0"
+         }
+        ]
+       },
+       {
+        "Video": "Bleak Cadence - Crimson Devotion",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Bleak Cadence - Crimson Devotion",
+          "url": "https://youtu.be/k0gGGylYn4A"
+         }
+        ]
+       },
+       {
+        "Video": "Moonbound - Temple Of Shadows",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Moonbound - Temple Of Shadows",
+          "url": "https://youtu.be/uzbqwUTgZlY"
+         }
+        ]
+       },
+       {
+        "Video": "Luara - Poison",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Luara - Poison",
+          "url": "https://youtu.be/jg1YZdqP8iM"
+         }
+        ]
+       },
+       {
+        "Video": "Bleak Cadence - Velvet Venom",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Bleak Cadence - Velvet Venom",
+          "url": "https://youtu.be/Dkc1cpt22jQ"
+         }
+        ]
+       },
+       {
+        "Video": "Nyx - Hunter Girl",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Nyx - Hunter Girl",
+          "url": "https://youtu.be/xvYHh-7QOb4"
+         }
+        ]
+       },
+       {
+        "Video": "Moonbound - In the Dark We Rise",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Moonbound - In the Dark We Rise",
+          "url": "https://youtu.be/3r0kYVMiYKQ"
+         }
+        ]
+       },
+       {
+        "Video": "Saphira - Hearts That Burn",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Saphira - Hearts That Burn",
+          "url": "https://youtu.be/ngIPM67QGgk"
+         }
+        ]
+       },
+       {
+        "Video": "Neuropulse - Apex Codex",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Neuropulse - Apex Codex",
+          "url": "https://youtu.be/Njiz9FbpMrs"
+         }
+        ]
+       },
+       {
+        "Video": "Moonbound - Persephone's Sorrow",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Moonbound - Persephone's Sorrow",
+          "url": "https://youtu.be/-4nrT8w-7Mg"
+         }
+        ]
+       },
+       {
+        "Video": "Crimson Moth - Banquet of Decay",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Crimson Moth - Banquet of Decay",
+          "url": "https://youtu.be/EQM_m2p0PGc"
+         }
+        ]
+       },
+       {
+        "Video": "Dark Pearl - OBSIDIA",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Dark Pearl - OBSIDIA",
+          "url": "https://youtu.be/5mLuqGNXLUg"
+         }
+        ]
+       },
+       {
+        "Video": "The Pale Mourning - Broken Angels",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "The Pale Mourning - Broken Angels",
+          "url": "https://youtu.be/kxqgWMgCN0M"
+         }
+        ]
+       },
+       {
+        "Video": "Bleak Cadence - Vampire",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Bleak Cadence - Vampire",
+          "url": "https://youtu.be/KDq5xJKFMJ4"
+         }
+        ]
+       },
+       {
+        "Video": "Midnight Orchid - No Apology",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Midnight Orchid - No Apology",
+          "url": "https://youtu.be/0bPkqS9BbI4"
+         }
+        ]
+       },
+       {
+        "Video": "Dreamed in Circuits - Cold Touch",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Dreamed in Circuits - Cold Touch",
+          "url": "https://youtu.be/pl4ihPMlza0"
+         }
+        ]
+       },
+       {
+        "Video": "Lune Blue - Connected",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Lune Blue - Connected",
+          "url": "https://youtu.be/iYJ5oyqDaxk"
+         }
+        ]
+       },
+       {
+        "Video": "Neuropulse - Cyberpunk Darkness",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Neuropulse - Cyberpunk Darkness",
+          "url": "https://youtu.be/A3JBpEv3uwc"
+         }
+        ]
+       },
+       {
+        "Video": "Neuropulse - Infected Awakening pt. 1",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Neuropulse - Infected Awakening pt. 1",
+          "url": "https://youtu.be/QVJXKCNWWFc"
+         }
+        ]
+       },
+       {
+        "Video": "Lunar Ashes - Dance Of Stars",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Lunar Ashes - Dance Of Stars",
+          "url": "https://youtu.be/p_THR5FUk2U"
+         }
+        ]
+       },
+       {
+        "Video": "Black Hoodies - Sundays",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Black Hoodies - Sundays",
+          "url": "https://youtu.be/MQeC2seM0_s"
+         }
+        ]
+       },
+       {
+        "Video": "Nyx - Breathless Sky",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Nyx - Breathless Sky",
+          "url": "https://youtu.be/QcKrALS4aEI"
+         }
+        ]
+       },
+       {
+        "Video": "Dark Pearl - CYBERGAL",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Dark Pearl - CYBERGAL",
+          "url": "https://youtu.be/SzRkldj_nQw"
+         }
+        ]
+       },
+       {
+        "Video": "Ravenlore - Black Vengeance",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Ravenlore - Black Vengeance",
+          "url": "https://youtu.be/Jeteda-u3_Q"
+         }
+        ]
+       },
+       {
+        "Video": "Opaline Moon - Don't Let Me Go",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Opaline Moon - Don't Let Me Go",
+          "url": "https://youtu.be/ioxC8GW9GL8"
+         }
+        ]
+       },
+       {
+        "Video": "Nyx - Through the Cracks",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Nyx - Through the Cracks",
+          "url": "https://youtu.be/0Galg5g_mYg"
+         }
+        ]
+       },
+       {
+        "Video": "Dorian Tears - Sweetest Pain",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Dorian Tears - Sweetest Pain",
+          "url": "https://youtu.be/MrzpoWcs0Ow"
+         }
+        ]
+       },
+       {
+        "Video": "The Pale Mourning - Move With Me",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "The Pale Mourning - Move With Me",
+          "url": "https://youtu.be/tHRlop0bkHc"
+         }
+        ]
+       },
+       {
+        "Video": "Moonbound - Selena's Mourning",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Moonbound - Selena's Mourning",
+          "url": "https://youtu.be/40OVQQy-xfY"
+         }
+        ]
+       },
+       {
+        "Video": "Elaria - Ashes In The Cathedral",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Elaria - Ashes In The Cathedral",
+          "url": "https://youtu.be/3lw5iy8NQdE"
+         }
+        ]
+       },
+       {
+        "Video": "Cold MØde - Still I'm in",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Cold MØde - Still I'm in",
+          "url": "https://youtu.be/QKe9KOzEydA"
+         }
+        ]
+       },
+       {
+        "Video": "Kitty Noir - Toxic Lullaby",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Kitty Noir - Toxic Lullaby",
+          "url": "https://youtu.be/rGp11mdhEPE"
+         }
+        ]
+       },
+       {
+        "Video": "Nightshift - Vampire Girls",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Nightshift - Vampire Girls",
+          "url": "https://youtu.be/pfmv2Wj4Plc"
+         }
+        ]
+       },
+       {
+        "Video": "Ravenlore - Dark Love",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Ravenlore - Dark Love",
+          "url": "https://youtu.be/pBAhAjLSu_s"
+         }
+        ]
+       },
+       {
+        "Video": "Dorian Tears - Dark Angel",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Dorian Tears - Dark Angel",
+          "url": "https://youtu.be/xERA9rwIM80"
+         }
+        ]
+       },
+       {
+        "Video": "Thorns for Roses - Mirror",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Thorns for Roses - Mirror",
+          "url": "https://youtu.be/uniiVIl9jTY"
+         }
+        ]
+       },
+       {
+        "Video": "Luara - Addictive",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Luara - Addictive",
+          "url": "https://youtu.be/H-vq851b5Ik"
+         }
+        ]
+       },
+       {
+        "Video": "Sangrium - Love Me In The Dark",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Sangrium - Love Me In The Dark",
+          "url": "https://youtu.be/DdjIr_hnRbU"
+         }
+        ]
+       },
+       {
+        "Video": "Absinthe Kiss - Cathedral Of Rust",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Absinthe Kiss - Cathedral Of Rust",
+          "url": "https://youtu.be/BLQcLdk9ZTg"
+         }
+        ]
+       },
+       {
+        "Video": "Cold MØde - Set Me Free",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Cold MØde - Set Me Free",
+          "url": "https://youtu.be/MXoBPrC5tuk"
+         }
+        ]
+       },
+       {
+        "Video": "Dark Pearl - Take My Hand",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Dark Pearl - Take My Hand",
+          "url": "https://youtu.be/2-Aeo6aniPQ"
+         }
+        ]
+       },
+       {
+        "Video": "Crimson Moth - Veins Of Light",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Crimson Moth - Veins Of Light",
+          "url": "https://youtu.be/ZstX_qoDb-c"
+         }
+        ]
+       },
+       {
+        "Video": "Kitty Noir – Butcher",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Kitty Noir – Butcher",
+          "url": "https://youtu.be/bl75NGqK5FQ"
+         }
+        ]
+       },
+       {
+        "Video": "Nyx - Phantoms in the Mist",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Nyx - Phantoms in the Mist",
+          "url": "https://youtu.be/mD2tVI3cYnM"
+         }
+        ]
+       },
+       {
+        "Video": "Obsidian Chants - Don't Let Me Wake",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Obsidian Chants - Don't Let Me Wake",
+          "url": "https://youtu.be/LpwUOxkuAm4"
+         }
+        ]
+       },
+       {
+        "Video": "Dorian Tears - Lady Absinthe",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Dorian Tears - Lady Absinthe",
+          "url": "https://youtu.be/YzIbrMmyuzs"
+         }
+        ]
+       },
+       {
+        "Video": "Luara - Trick or Threat",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Luara - Trick or Threat",
+          "url": "https://youtu.be/RMJ4yYjhAJE"
+         }
+        ]
+       },
+       {
+        "Video": "Dorian Tears - Carmilla",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Dorian Tears - Carmilla",
+          "url": "https://youtu.be/gM_9VtvGHSY"
+         }
+        ]
+       },
+       {
+        "Video": "The Pale Mourning - Fading Dreams",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "The Pale Mourning - Fading Dreams",
+          "url": "https://youtu.be/XWuIJL22BQc"
+         }
+        ]
+       },
+       {
+        "Video": "Black Hana - Transparent Season",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Black Hana - Transparent Season",
+          "url": "https://youtu.be/DGOjSfg8fF8"
+         }
+        ]
+       },
+       {
+        "Video": "Black Hana - Black Rose",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Black Hana - Black Rose",
+          "url": "https://youtu.be/jLJzMthgHZo"
+         }
+        ]
+       },
+       {
+        "Video": "Black Hana - After The Storm",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Black Hana - After The Storm",
+          "url": "https://youtu.be/M38i4eecoSc"
+         }
+        ]
+       },
+       {
+        "Video": "Vampyr - BLOODLINES (feat.Lord Drakul)",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Vampyr - BLOODLINES (feat.Lord Drakul)",
+          "url": "https://youtu.be/gGC3AmmvNnI"
+         }
+        ]
+       },
+       {
+        "Video": "Nyx - Lost In Your Maze",
+        "Why": "Blocked on other sites",
+        "links": [
+         {
+          "text": "Nyx - Lost In Your Maze",
+          "url": "https://youtu.be/R5uZ2qOxNTg"
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
    "page": "ideas",
    "title": "Ideas",
    "description": "What makers would like to build next.",
@@ -3732,7 +4642,7 @@
     {
      "heading": "Rules for the content",
      "level": 2,
-     "text": "- Only use public information or your own work, with a source. Nothing from private chats.\n- Remove somebody's part when they ask.\n- The pictures, and the names, characters and lore of others, belong to their makers. Ask before you use them somewhere else.\n- The vault's story is stored locked. Its key isn't in the repository, because that would spoil it.",
+     "text": "- Only use public information or your own work, with a source. Nothing from private chats.\n- Remove somebody's part when they ask.\n- Write changes that visitors notice in `CHANGELOG.md`, newest first. Did a video leave the playlist? Name the video, the maker and the reason.\n- The pictures, and the names, characters and lore of others, belong to their makers. Ask before you use them somewhere else.\n- The vault's story is stored locked. Its key isn't in the repository, because that would spoil it.",
      "tables": []
     },
     {

@@ -56,6 +56,7 @@ The daily run uses about 35 of the 10,000 free units. The makers are listed in `
 
 - Only use public information or your own work, with a source. Nothing from private chats.
 - Remove somebody's part when they ask.
+- Write changes that visitors notice in `CHANGELOG.md`, newest first. Did a video leave the playlist? Name the video, the maker and the reason.
 - The pictures, and the names, characters and lore of others, belong to their makers. Ask before you use them somewhere else.
 - The vault's story is stored locked. Its key isn't in the repository, because that would spoil it.
 

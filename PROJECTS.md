@@ -43,7 +43,7 @@ Radio, TV, games, music and shows by makers around the Fellowship. Every entry h
 |---|---|---|
 | [Weird Science 'N Freakin' Magick](https://www.youtube.com/@pacslim) | Milscap | YouTube channel with AI music videos, original characters and story worlds, including NEON//SYNTAX. |
 | [Fellowship Gallery](https://x.com/i/lists/2135037124755730730) | Milscap, [@RecognizesReal](https://x.com/RecognizesReal) | An X feed with only AI makers. |
-| [AI artists collab playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE) | Milscap | More than 1,300 videos: AI music, music videos and short films. [How to join](GUIDES.md#8-listen-to-and-join-the-youtube-playlist). |
+| [AI artists collab playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE) | Milscap | About 1,300 videos: AI music, music videos and short films. [How to join](GUIDES.md#8-listen-to-and-join-the-youtube-playlist). |
 
 ## Games
 

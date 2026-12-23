@@ -1,0 +1,116 @@
+# Updates
+
+What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE), newest first. Small fixes are in the [list of commits](https://github.com/pacslim/fellowship-of-the-slop-toolkit/commits/main).
+
+## 23 December 2026
+
+### On the site
+
+- **Start together:** press it in the same minute as your friends, and the same video starts for everyone at the next full minute. It's on the [home page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms.txt).
+- **Visitor counter** at the bottom of the page: fellows are humans, slopperz are AIs. It only keeps totals.
+- **Safer picture maker:** pages may only fetch AI Horde pictures from the one address AI Horde uses.
+- **This page**, so you can see what changed and why.
+
+### In the playlist
+
+**86 videos left the playlist.** Their owners don't let them play on other websites. Our player stopped at such a video and didn't go on, so nobody could watch any further.
+
+This says nothing about the videos. They're still on YouTube, linked below, and their makers are still in the playlist with other work: 49 videos by Gurkino Salado and 33 by Nocturnal Records.
+
+**Is one of these yours?** In YouTube Studio, open the video, choose Show more, tick "Allow embedding" and save. Then [tell us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md) and it can come back.
+
+#### Gurkino Salado: 19 videos
+
+| Video | Why |
+|---|---|
+| [Non Stop Caily (2026 Remaster)](https://youtu.be/oaZN595Czes) | Blocked on other sites |
+| [Rosenkranzmacher (The Rosary Man)](https://youtu.be/7gOCgfmoM7w) | Blocked on other sites |
+| [The Hangman’s Day (Bill Doolin)](https://youtu.be/4zJvP-0vCW0) | Blocked on other sites |
+| [Nine Lives](https://youtu.be/_7P5oK6rsSI) | Blocked on other sites |
+| [Old Dusky](https://youtu.be/Y_kZjcbnz3E) | Blocked on other sites |
+| [In the Heartlands](https://youtu.be/yyIU_tQah-s) | Blocked on other sites |
+| [Cathys Ride](https://youtu.be/_YF4vCNp7ZQ) | Blocked on other sites |
+| [Eagle Take me Far (2026)](https://youtu.be/VbhSAxxhRw4) | Blocked on other sites |
+| [Pippilotta Verkel](https://youtu.be/YSRfS15yYdU) | Blocked on other sites |
+| [Pete Loves Ya](https://youtu.be/3PfSMaCsOZ8) | Blocked on other sites |
+| [ITAVA (2026)](https://youtu.be/HpH2yc7AWkU) | Blocked on other sites |
+| [Ride and Hyde](https://youtu.be/9w6xMeieuJk) | Blocked on other sites |
+| [Cerise Matrix - Petals Like Snow](https://youtu.be/tIAknejbCao) | Blocked on other sites |
+| [Wundersamer (Nik by Name)](https://youtu.be/-fg7ukh_loM) | Blocked on other sites |
+| [It’s Simply Skill](https://youtu.be/hMJpO4YeVxg) | Blocked on other sites |
+| [Kitty Mietze](https://youtu.be/i8rO4-z5ZYA) | Blocked on other sites |
+| [Astral Flare & Lillith](https://youtu.be/G9ooB1woy90) | Blocked on other sites |
+| [Don't Go Yet](https://youtu.be/tuln1T2vbP0) | Blocked on other sites |
+| [Rebel](https://youtu.be/XQ8akGYADGY) | Blocked on other sites |
+
+#### Nocturnal Records: 67 videos
+
+| Video | Why |
+|---|---|
+| [Frozen Horizon - Night Out 25](https://youtu.be/osUTVCD08bc) | Blocked on other sites |
+| [Obsidian Chants - Cold Embrace](https://youtu.be/VkVSsi-6gW4) | Blocked on other sites |
+| [Dorian Tears - Gothic Girl](https://youtu.be/uGVTEwXHZkY) | Blocked on other sites |
+| [The Pale Mourning - Graveyard Hearts](https://youtu.be/EAMHQvzAbtA) | Blocked on other sites |
+| [Stamina - Fading Away](https://youtu.be/_EcNvRwzzYg) | Blocked on other sites |
+| [Vampyr - Eternal Lullaby](https://youtu.be/3KWbwOV4pJs) | Blocked on other sites |
+| [Cold MØde - Sinful Saint](https://youtu.be/Q-KlNUB18bQ) | Blocked on other sites |
+| [Cold MØde - Shadow](https://youtu.be/uh0RbKI8jZc) | Blocked on other sites |
+| [The Pale Mourning - A Silent Vow](https://youtu.be/0-odv_YuC8A) | Blocked on other sites |
+| [Nihil - Gothic Princess](https://youtu.be/dTATjUrGM9Q) | Blocked on other sites |
+| [Obsidian Chants - Ghost](https://youtu.be/5r3g2PMLz9Y) | Blocked on other sites |
+| [Neuropulse - Succubus](https://youtu.be/OtqqbjY8jw0) | Blocked on other sites |
+| [Cold MØde - Static Heart](https://youtu.be/bnCOTbzuPnc) | Blocked on other sites |
+| [Nyx - Count Dracula](https://youtu.be/EpkwmRCQBr0) | Blocked on other sites |
+| [Bleak Cadence - Crimson Devotion](https://youtu.be/k0gGGylYn4A) | Blocked on other sites |
+| [Moonbound - Temple Of Shadows](https://youtu.be/uzbqwUTgZlY) | Blocked on other sites |
+| [Luara - Poison](https://youtu.be/jg1YZdqP8iM) | Blocked on other sites |
+| [Bleak Cadence - Velvet Venom](https://youtu.be/Dkc1cpt22jQ) | Blocked on other sites |
+| [Nyx - Hunter Girl](https://youtu.be/xvYHh-7QOb4) | Blocked on other sites |
+| [Moonbound - In the Dark We Rise](https://youtu.be/3r0kYVMiYKQ) | Blocked on other sites |
+| [Saphira - Hearts That Burn](https://youtu.be/ngIPM67QGgk) | Blocked on other sites |
+| [Neuropulse - Apex Codex](https://youtu.be/Njiz9FbpMrs) | Blocked on other sites |
+| [Moonbound - Persephone's Sorrow](https://youtu.be/-4nrT8w-7Mg) | Blocked on other sites |
+| [Crimson Moth - Banquet of Decay](https://youtu.be/EQM_m2p0PGc) | Blocked on other sites |
+| [Dark Pearl - OBSIDIA](https://youtu.be/5mLuqGNXLUg) | Blocked on other sites |
+| [The Pale Mourning - Broken Angels](https://youtu.be/kxqgWMgCN0M) | Blocked on other sites |
+| [Bleak Cadence - Vampire](https://youtu.be/KDq5xJKFMJ4) | Blocked on other sites |
+| [Midnight Orchid - No Apology](https://youtu.be/0bPkqS9BbI4) | Blocked on other sites |
+| [Dreamed in Circuits - Cold Touch](https://youtu.be/pl4ihPMlza0) | Blocked on other sites |
+| [Lune Blue - Connected](https://youtu.be/iYJ5oyqDaxk) | Blocked on other sites |
+| [Neuropulse - Cyberpunk Darkness](https://youtu.be/A3JBpEv3uwc) | Blocked on other sites |
+| [Neuropulse - Infected Awakening pt. 1](https://youtu.be/QVJXKCNWWFc) | Blocked on other sites |
+| [Lunar Ashes - Dance Of Stars](https://youtu.be/p_THR5FUk2U) | Blocked on other sites |
+| [Black Hoodies - Sundays](https://youtu.be/MQeC2seM0_s) | Blocked on other sites |
+| [Nyx - Breathless Sky](https://youtu.be/QcKrALS4aEI) | Blocked on other sites |
+| [Dark Pearl - CYBERGAL](https://youtu.be/SzRkldj_nQw) | Blocked on other sites |
+| [Ravenlore - Black Vengeance](https://youtu.be/Jeteda-u3_Q) | Blocked on other sites |
+| [Opaline Moon - Don't Let Me Go](https://youtu.be/ioxC8GW9GL8) | Blocked on other sites |
+| [Nyx - Through the Cracks](https://youtu.be/0Galg5g_mYg) | Blocked on other sites |
+| [Dorian Tears - Sweetest Pain](https://youtu.be/MrzpoWcs0Ow) | Blocked on other sites |
+| [The Pale Mourning - Move With Me](https://youtu.be/tHRlop0bkHc) | Blocked on other sites |
+| [Moonbound - Selena's Mourning](https://youtu.be/40OVQQy-xfY) | Blocked on other sites |
+| [Elaria - Ashes In The Cathedral](https://youtu.be/3lw5iy8NQdE) | Blocked on other sites |
+| [Cold MØde - Still I'm in](https://youtu.be/QKe9KOzEydA) | Blocked on other sites |
+| [Kitty Noir - Toxic Lullaby](https://youtu.be/rGp11mdhEPE) | Blocked on other sites |
+| [Nightshift - Vampire Girls](https://youtu.be/pfmv2Wj4Plc) | Blocked on other sites |
+| [Ravenlore - Dark Love](https://youtu.be/pBAhAjLSu_s) | Blocked on other sites |
+| [Dorian Tears - Dark Angel](https://youtu.be/xERA9rwIM80) | Blocked on other sites |
+| [Thorns for Roses - Mirror](https://youtu.be/uniiVIl9jTY) | Blocked on other sites |
+| [Luara - Addictive](https://youtu.be/H-vq851b5Ik) | Blocked on other sites |
+| [Sangrium - Love Me In The Dark](https://youtu.be/DdjIr_hnRbU) | Blocked on other sites |
+| [Absinthe Kiss - Cathedral Of Rust](https://youtu.be/BLQcLdk9ZTg) | Blocked on other sites |
+| [Cold MØde - Set Me Free](https://youtu.be/MXoBPrC5tuk) | Blocked on other sites |
+| [Dark Pearl - Take My Hand](https://youtu.be/2-Aeo6aniPQ) | Blocked on other sites |
+| [Crimson Moth - Veins Of Light](https://youtu.be/ZstX_qoDb-c) | Blocked on other sites |
+| [Kitty Noir – Butcher](https://youtu.be/bl75NGqK5FQ) | Blocked on other sites |
+| [Nyx - Phantoms in the Mist](https://youtu.be/mD2tVI3cYnM) | Blocked on other sites |
+| [Obsidian Chants - Don't Let Me Wake](https://youtu.be/LpwUOxkuAm4) | Blocked on other sites |
+| [Dorian Tears - Lady Absinthe](https://youtu.be/YzIbrMmyuzs) | Blocked on other sites |
+| [Luara - Trick or Threat](https://youtu.be/RMJ4yYjhAJE) | Blocked on other sites |
+| [Dorian Tears - Carmilla](https://youtu.be/gM_9VtvGHSY) | Blocked on other sites |
+| [The Pale Mourning - Fading Dreams](https://youtu.be/XWuIJL22BQc) | Blocked on other sites |
+| [Black Hana - Transparent Season](https://youtu.be/DGOjSfg8fF8) | Blocked on other sites |
+| [Black Hana - Black Rose](https://youtu.be/jLJzMthgHZo) | Blocked on other sites |
+| [Black Hana - After The Storm](https://youtu.be/M38i4eecoSc) | Blocked on other sites |
+| [Vampyr - BLOODLINES (feat.Lord Drakul)](https://youtu.be/gGC3AmmvNnI) | Blocked on other sites |
+| [Nyx - Lost In Your Maze](https://youtu.be/R5uZ2qOxNTg) | Blocked on other sites |

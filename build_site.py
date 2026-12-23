@@ -16,6 +16,7 @@ PAGES = [
     ("LORE.md", "lore", "Lore", "The stories the Fellowship tells in public."),
     ("CHARACTERS.md", "characters", "Characters", "Characters you may use, and who made the others."),
     ("HISTORY.md", "history", "History", "How the Fellowship of the Slop began, with a source for every step."),
+    ("CHANGELOG.md", "updates", "Updates", "What changed on the site and in the playlist, and why."),
     ("IDEAS.md", "ideas", "Ideas", "What makers would like to build next."),
     ("CREDITS.md", "credits", "Credits", "Who made what, and where the information comes from."),
     ("CONTRIBUTING.md", "contributing", "Join in", "Add, correct or remove something."),
@@ -35,6 +36,7 @@ DECKS = {
     "which-tool": ("deck-which-tool.jpg", "A wall of switches and sockets with a glowing green cable looking for the right plug"),
     "characters": ("deck-characters.jpg", "Small robots and creatures side by side on a worn leather couch"),
     "history": ("deck-history.jpg", "An old film projector throwing green light over piles of photo albums, watched by a small green creature"),
+    "updates": ("deck-maintaining.jpg", "A small rusty repair robot standing inside an open machine"),
     "ideas": ("deck-ideas.jpg", "A glowing light bulb in a glass jar on a messy electronics workbench"),
     "credits": ("deck-credits.jpg", "An alley wall full of framed portraits of small smiling creatures, with candles and roses"),
     "contributing": ("deck-contributing.jpg", "A friendly green slime creature waving from a bright open door in a dark alley"),
@@ -53,6 +55,7 @@ ICONS = {
     "lore": "M12 2c1 5 6 6 6 12a6 6 0 0 1-12 0c0-3 2-4 2-7 2 1 3 2 3 4 1-2 2-5 1-9z",
     "characters": "M5 7h14v12H5zM12 7V3M9 11v2M15 11v2M9 16h6M2 11v4M22 11v4",
     "history": "M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 7v5l4 2",
+    "updates": "M20 12a8 8 0 1 1-3-6M20 3v5h-5M12 8v4l3 2",
     "ideas": "M9 18h6M10 21h4M8 15c-2-2-3-3-3-6a7 7 0 0 1 14 0c0 3-1 4-3 6z",
     "credits": "M12 20L4 12a5 5 0 0 1 8-6 5 5 0 0 1 8 6z",
     "contributing": "M12 4v16M4 12h16",
@@ -112,7 +115,7 @@ def with_csp(page, extra=()):
     found = re.findall(r"<script>(.*?)</script>", page, re.S) + list(extra)
     scripts = " ".join(sorted({"'sha256-" + base64.b64encode(hashlib.sha256(s.encode()).digest()).decode() + "'" for s in found}))
     counter = re.search(r"const COUNTER = '(https://[^/']+)", (ROOT / "site" / "assets" / "app.js").read_text("utf-8"))
-    hosts = ["'self'", "https://aihorde.net", "https://*.r2.cloudflarestorage.com", "https://raw.githubusercontent.com"] + ([counter[1]] if counter else [])
+    hosts = ["'self'", "https://aihorde.net", "https://a223539ccf6caa2d76459c9727d276e6.r2.cloudflarestorage.com", "https://raw.githubusercontent.com"] + ([counter[1]] if counter else [])
     policy = CSP.format(scripts=scripts, connect=" ".join(hosts))
     return page.replace("<head>", '<head>\n<meta http-equiv="Content-Security-Policy" content="' + policy + '">', 1)
 
