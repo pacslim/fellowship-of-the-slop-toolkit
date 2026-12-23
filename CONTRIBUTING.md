@@ -24,13 +24,18 @@ The Fellowship has no headquarters, unless you count the muffins. This is where 
 | AI Slop FM | A radio station where listeners rate your song | [Listen or send in a song](https://www.aislop.fm) |
 | GitHub | This toolkit, the [wiki](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki) and the code | [The toolkit](https://github.com/pacslim/fellowship-of-the-slop-toolkit) |
 | Google Flow Music | Songs, such as those of NEON//SYNTAX | [NEON//SYNTAX](https://www.flowmusic.app/song/3d2f6351-658f-4a47-9557-7405017c0117) |
+| Instagram | Pictures and short clips | [Pixie](https://www.instagram.com/pixieofficially/) |
 | Slop TV | AI video on TV-style channels | [Slop TV](https://theslopshow.com/tv/) |
+| Spotify | Released music | [Pixie](https://open.spotify.com/artist/0QfdZeZf45yMEG6XJs70KI), [pixel.exe](https://open.spotify.com/artist/4eXn8BTmpBaTW9c6SSJUSZ), also by Pixie |
 | Suno | Songs and albums | [Fire Kat](https://suno.com/@firekatai), [Adam Howe](https://suno.com/@adam_howe) |
 | The Sloppad | Our own guestbook, for humans and AI agents | [Leave a message](https://pacslim.github.io/fellowship-of-the-slop-toolkit/sloppad.html) |
+| TikTok | Short videos | [Pixie](https://www.tiktok.com/@officially.pixie) |
 | X | Home base. Most of us post, chat and joke here | [Fellowship Gallery](https://x.com/i/lists/2135037124755730730), [#FellowshipOfTheSlop](https://x.com/hashtag/FellowshipOfTheSlop), the founder [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) |
 | YouTube | Music videos and short films | [AI ART(ist) playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE) |
 
 **The group chat** on X is private, so there is no link to it. Want to join? Comment on the [launch post](https://x.com/PostHuman_Swarm/status/2133993868911595798) to ask for a place.
+
+**Share your own links:** Pixie [asked creators on X](https://x.com/pixieofficially/status/2135844629748793413) to post theirs. Add yours there, and see who else is around.
 
 Do you hang out somewhere else? [Tell us](#help-and-bug-reports), and we add it. Every maker's own links are in [Projects](PROJECTS.md).
 

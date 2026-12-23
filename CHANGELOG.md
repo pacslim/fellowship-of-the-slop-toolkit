@@ -2,6 +2,12 @@
 
 What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE), newest first. Small fixes are in the [list of commits](https://github.com/pacslim/fellowship-of-the-slop-toolkit/commits/main).
 
+## 24 December 2026
+
+### On the site
+
+- **More places to find us:** Instagram, Spotify and TikTok are now in [Where to find us](CONTRIBUTING.md#where-to-find-us), with a thread where creators share their links.
+
 ## 23 December 2026
 
 ### On the site

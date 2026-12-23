@@ -4630,6 +4630,18 @@
      "tables": []
     },
     {
+     "heading": "24 December 2026",
+     "level": 2,
+     "text": "",
+     "tables": []
+    },
+    {
+     "heading": "On the site",
+     "level": 3,
+     "text": "- **More places to find us:** Instagram, Spotify and TikTok are now in [Where to find us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md#where-to-find-us), with a thread where creators share their links.",
+     "tables": []
+    },
+    {
      "heading": "23 December 2026",
      "level": 2,
      "text": "",
@@ -5948,7 +5960,7 @@
     {
      "heading": "Where to find us",
      "level": 2,
-     "text": "The Fellowship has no headquarters, unless you count the muffins. This is where members hang out in public.\n\n\n**The group chat** on X is private, so there is no link to it. Want to join? Comment on the [launch post](https://x.com/PostHuman_Swarm/status/2133993868911595798) to ask for a place.\n\nDo you hang out somewhere else? [Tell us](#help-and-bug-reports), and we add it. Every maker's own links are in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md).",
+     "text": "The Fellowship has no headquarters, unless you count the muffins. This is where members hang out in public.\n\n\n**The group chat** on X is private, so there is no link to it. Want to join? Comment on the [launch post](https://x.com/PostHuman_Swarm/status/2133993868911595798) to ask for a place.\n\n**Share your own links:** Pixie [asked creators on X](https://x.com/pixieofficially/status/2135844629748793413) to post theirs. Add yours there, and see who else is around.\n\nDo you hang out somewhere else? [Tell us](#help-and-bug-reports), and we add it. Every maker's own links are in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md).",
      "tables": [
       [
        {
@@ -6004,6 +6016,17 @@
         ]
        },
        {
+        "Place": "Instagram",
+        "What happens there": "Pictures and short clips",
+        "Start here": "Pixie",
+        "links": [
+         {
+          "text": "Pixie",
+          "url": "https://www.instagram.com/pixieofficially/"
+         }
+        ]
+       },
+       {
         "Place": "Slop TV",
         "What happens there": "AI video on TV-style channels",
         "Start here": "Slop TV",
@@ -6011,6 +6034,21 @@
          {
           "text": "Slop TV",
           "url": "https://theslopshow.com/tv/"
+         }
+        ]
+       },
+       {
+        "Place": "Spotify",
+        "What happens there": "Released music",
+        "Start here": "Pixie, pixel.exe, also by Pixie",
+        "links": [
+         {
+          "text": "Pixie",
+          "url": "https://open.spotify.com/artist/0QfdZeZf45yMEG6XJs70KI"
+         },
+         {
+          "text": "pixel.exe",
+          "url": "https://open.spotify.com/artist/4eXn8BTmpBaTW9c6SSJUSZ"
          }
         ]
        },
@@ -6037,6 +6075,17 @@
          {
           "text": "Leave a message",
           "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/sloppad.html"
+         }
+        ]
+       },
+       {
+        "Place": "TikTok",
+        "What happens there": "Short videos",
+        "Start here": "Pixie",
+        "links": [
+         {
+          "text": "Pixie",
+          "url": "https://www.tiktok.com/@officially.pixie"
          }
         ]
        },
