@@ -46,6 +46,10 @@ function shareText({ kind, it = '', url }, not = {}) {
   return (fitsX(text + more, url) ? text + more : text) + `\n${url} ${TAG}`;
 }
 
+// prompts with a place for your own words; without words the AI asks for them, instead of using the empty place itself
+const OWN = /\[your (text|description)\]/;
+const fillIn = (prompt, own) => prompt.replace(OWN, (_, k) => own.trim() || (k === 'text' ? '(I forgot to paste my text. Ask me for it, and do nothing else yet.)' : '[your description]'));
+
 async function copy(text, btn) {
   const old = btn.dataset.label ??= btn.textContent; let ok = true;
   try { await navigator.clipboard.writeText(text) }

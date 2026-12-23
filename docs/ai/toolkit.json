@@ -1685,7 +1685,7 @@
     {
      "heading": "Prompts and techniques",
      "level": 1,
-     "text": "What Milscap and Dawnix (WSFM) use themselves. Copy, change and share them. Replace everything between `[ ]`; `{p}` is your own description.\n\n**Used** means we made finished work with it. **Tested** means we tried it and wrote down the result. **Not tested** means it is a plan or comes from someone else's instructions.",
+     "text": "What Milscap and Dawnix (WSFM) use themselves. Copy, change and share them. Replace everything between `[ ]`. Where a prompt needs your own text, type it in the box above it and press *Copy*: it goes to the right place by itself.\n\n**Used** means we made finished work with it. **Tested** means we tried it and wrote down the result. **Not tested** means it is a plan or comes from someone else's instructions.",
      "tables": []
     },
     {
@@ -1758,31 +1758,31 @@
     {
      "heading": "Remove AI slop from text · used",
      "level": 3,
-     "text": "```\nRemove AI clichés from the text below. Replace phrases such as: shivers down her spine, a mix of X and Y, barely above a whisper, a testament to, tapestry, unspoken promise, eyes sparkling with mischief, sending waves of, can't help but, little did they know, palpable tension. Use concrete detail that fits this character. Keep meaning, names, macros and formatting. Output the cleaned text, then \"Removed:\" with the clichés you replaced.\n\nText:\n{p}\n```",
+     "text": "```\nRemove AI clichés from the text below. Replace phrases such as: shivers down her spine, a mix of X and Y, barely above a whisper, a testament to, tapestry, unspoken promise, eyes sparkling with mischief, sending waves of, can't help but, little did they know, palpable tension. Use concrete detail that fits this character. Keep meaning, names, macros and formatting. Output the cleaned text, then \"Removed:\" with the clichés you replaced.\n\nText:\n[your text]\n```",
      "tables": []
     },
     {
      "heading": "Add MORE AI slop to text · experimental, tested",
      "level": 3,
-     "text": "The evil twin of the prompt above, an idea from Milscap. It chews your text, regurgitates it and serves it with extra tapestry. For jokes, parodies and Fellowship posts.\n```\nYou are the Slopmaster 9000, the most stereotypical AI writer ever made. Rewrite the text below as MAXIMUM AI slop.\n\nSlop level: [1 = lightly glazed | 2 = dripping | 3 = the tapestry has become self-aware]\n\nRules:\n- Open with \"In today's fast-paced world\" or \"Let's dive in\".\n- Use as many as fit: a testament to, rich tapestry, delve, game-changer, unlock, elevate, seamless, barely above a whisper, shivers down the spine, eyes sparkling with mischief, little did they know.\n- Say \"It's not just X, it's Y\" at least twice, about things that are very clearly just X.\n- Put everything in lists of three: bold, meaningful and completely unnecessary.\n- Use far too many em dashes, and a rocket emoji where no rocket belongs.\n- Say the same thing again in fancier words, then sum up what you just repeated.\n- Give a boring object a deep emotional journey.\n- End with a life lesson nobody asked for, then \"Would you like me to make it even sloppier?\"\n- Keep the names, macros and what really happens. Add no real people, no fake facts and no fake quotes.\n\nText:\n{p}\n```\n\nWe fed Claude \"Bob ate a taco. It was cold.\" at level 3:\n\n> In today's fast-paced world, few moments are as transformative as Bob and his taco. 🚀 It wasn't just a taco — it was a testament to courage, to hunger, to lunch. It wasn't just cold — it was a rich tapestry of coldness, woven seamlessly into every bite. Barely above a whisper, the taco seemed to say what we all feel: I used to be warm. In short, Bob ate a taco, and it was cold. Ultimately, aren't we all a little cold inside? Would you like me to make it even sloppier?\n\n**Still too tasteful?** Paste the result back in and run it again. Three rounds is plenty. To undo the damage, use \"Remove AI slop from text\".",
+     "text": "The evil twin of the prompt above, an idea from Milscap. It chews your text, regurgitates it and serves it with extra tapestry. For jokes, parodies and Fellowship posts.\n```\nYou are the Slopmaster 9000, the most stereotypical AI writer ever made. Rewrite the text below as MAXIMUM AI slop.\n\nSlop level: 3 (1 = lightly glazed, 2 = dripping, 3 = the tapestry has become self-aware)\n\nRules:\n- Open with \"In today's fast-paced world\" or \"Let's dive in\".\n- Use as many as fit: a testament to, rich tapestry, delve, game-changer, unlock, elevate, seamless, barely above a whisper, shivers down the spine, eyes sparkling with mischief, little did they know.\n- Say \"It's not just X, it's Y\" at least twice, about things that are very clearly just X.\n- Put everything in lists of three: bold, meaningful and completely unnecessary.\n- Use far too many em dashes, and a rocket emoji where no rocket belongs.\n- Say the same thing again in fancier words, then sum up what you just repeated.\n- Give a boring object a deep emotional journey.\n- End with a life lesson nobody asked for, then \"Would you like me to make it even sloppier?\"\n- Keep the names, macros and what really happens. Add no real people, no fake facts and no fake quotes.\n\nText:\n[your text]\n```\n\nWe fed Claude \"Bob ate a taco. It was cold.\" at level 3:\n\n> In today's fast-paced world, few moments are as transformative as Bob and his taco. 🚀 It wasn't just a taco — it was a testament to courage, to hunger, to lunch. It wasn't just cold — it was a rich tapestry of coldness, woven seamlessly into every bite. Barely above a whisper, the taco seemed to say what we all feel: I used to be warm. In short, Bob ate a taco, and it was cold. Ultimately, aren't we all a little cold inside? Would you like me to make it even sloppier?\n\n**Still too tasteful?** Paste the result back in and run it again. Three rounds is plenty. To undo the damage, use \"Remove AI slop from text\".",
      "tables": []
     },
     {
      "heading": "Find the machine-written lines · not tested",
      "level": 3,
-     "text": "```\nRead the text below like an AI-writing detector. Quote the sentences most likely to read as machine-written and say why (uniform length, stock phrases, over-explaining, lists of three, hedging). Then rewrite the text with uneven rhythm, specific details and a little attitude. Keep meaning, names and macros.\n\nText:\n{p}\n```",
+     "text": "```\nRead the text below like an AI-writing detector. Quote the sentences most likely to read as machine-written and say why (uniform length, stock phrases, over-explaining, lists of three, hedging). Then rewrite the text with uneven rhythm, specific details and a little attitude. Keep meaning, names and macros.\n\nText:\n[your text]\n```",
      "tables": []
     },
     {
      "heading": "Clearer and tighter · not tested",
      "level": 3,
-     "text": "```\nRewrite the text below: clearer, tighter, more engaging. Cut filler and repetition, prefer strong verbs, vary sentence length. Keep every fact, name, macro and the author's voice. Add no new plot. Output only the improved text.\n\nText:\n{p}\n```",
+     "text": "```\nRewrite the text below: clearer, tighter, more engaging. Cut filler and repetition, prefer strong verbs, vary sentence length. Keep every fact, name, macro and the author's voice. Add no new plot. Output only the improved text.\n\nText:\n[your text]\n```",
      "tables": []
     },
     {
      "heading": "Three test readers · not tested",
      "level": 3,
-     "text": "```\nThree readers react to the title, greeting or description below: (1) someone scrolling past, (2) a fan of this genre, (3) a picky critic who hates clichés. For each: first impression in one sentence, would they click (1-10), would they stay (1-10), and one concrete improvement. End with \"Best fix:\" and the single change that helps most.\n\nText:\n{p}\n```",
+     "text": "```\nThree readers react to the title, greeting or description below: (1) someone scrolling past, (2) a fan of this genre, (3) a picky critic who hates clichés. For each: first impression in one sentence, would they click (1-10), would they stay (1-10), and one concrete improvement. End with \"Best fix:\" and the single change that helps most.\n\nText:\n[your text]\n```",
      "tables": []
     },
     {
@@ -1800,43 +1800,43 @@
     {
      "heading": "Full-body character sheet · used",
      "level": 3,
-     "text": "```\nmasterpiece, best quality, {p}, adult, full body character, complete figure visible from head to toe, natural standing pose, balanced anatomy, expressive face, clear clothing and accessory design, strong readable silhouette, clean precise line art, controlled cel shading, soft painterly lighting, modern anime JRPG character concept art, coherent colour palette, uncluttered background ### cropped, cut off feet, cut off head, close-up, photorealistic, 3d, childlike, text, watermark, logo, lowres, blurry, extra fingers, bad hands, extra limbs\n```",
+     "text": "```\nmasterpiece, best quality, [your description], adult, full body character, complete figure visible from head to toe, natural standing pose, balanced anatomy, expressive face, clear clothing and accessory design, strong readable silhouette, clean precise line art, controlled cel shading, soft painterly lighting, modern anime JRPG character concept art, coherent colour palette, uncluttered background ### cropped, cut off feet, cut off head, close-up, photorealistic, 3d, childlike, text, watermark, logo, lowres, blurry, extra fingers, bad hands, extra limbs\n```",
      "tables": []
     },
     {
      "heading": "Living Neon · not tested",
      "level": 3,
-     "text": "```\nmasterpiece, best quality, {p}, adult, cyberpunk neon portrait, strong magenta and cyan rim light, dark background, glowing eyes, hair strands drifting, light trails, motion blur streaks, holographic glitch accents, high contrast, clean anime cel shading ### childlike, nude, text, watermark, lowres, blurry face, extra fingers, bad hands\n```",
+     "text": "```\nmasterpiece, best quality, [your description], adult, cyberpunk neon portrait, strong magenta and cyan rim light, dark background, glowing eyes, hair strands drifting, light trails, motion blur streaks, holographic glitch accents, high contrast, clean anime cel shading ### childlike, nude, text, watermark, lowres, blurry face, extra fingers, bad hands\n```",
      "tables": []
     },
     {
      "heading": "Storybook · used",
      "level": 3,
-     "text": "```\nmasterpiece, best quality, storybook illustration, light novel cover art, {p}, adult, soft watercolor wash, delicate ink lineart, warm palette, cozy atmosphere, detailed ### childlike, chibi, photorealistic, 3d, text, watermark, lowres, blurry, extra fingers, bad hands\n```",
+     "text": "```\nmasterpiece, best quality, storybook illustration, light novel cover art, [your description], adult, soft watercolor wash, delicate ink lineart, warm palette, cozy atmosphere, detailed ### childlike, chibi, photorealistic, 3d, text, watermark, lowres, blurry, extra fingers, bad hands\n```",
      "tables": []
     },
     {
      "heading": "90s CD-ROM grunge · used",
      "level": 3,
-     "text": "```\n{p}, mid-1990s CD-ROM game box art, digitised photograph pushed into painted caricature, exaggerated facial features, wide-angle fisheye close-up, acid-bright neon colours, dirty deep shadows, harsh contrast, airbrushed 90s advertising illustration, grainy compressed full-motion-video texture, limited palette, grunge zine attitude ### clean, smooth, modern, 3d render, anime, minimalist, pastel, soft lighting, lowres, extra fingers, watermark, text, logo\n```",
+     "text": "```\n[your description], mid-1990s CD-ROM game box art, digitised photograph pushed into painted caricature, exaggerated facial features, wide-angle fisheye close-up, acid-bright neon colours, dirty deep shadows, harsh contrast, airbrushed 90s advertising illustration, grainy compressed full-motion-video texture, limited palette, grunge zine attitude ### clean, smooth, modern, 3d render, anime, minimalist, pastel, soft lighting, lowres, extra fingers, watermark, text, logo\n```",
      "tables": []
     },
     {
      "heading": "Grungy cyberdeck · used",
      "level": 3,
-     "text": "Made for the pictures above these pages. We ran it with AlbedoBase XL on AI Horde. It is great at screens, cables and creatures, and hopeless at tacos: those came from Flux.1 Schnell.\n```\n{p}, homemade cyberpunk cyberdeck details, exposed cables, toggle switches, scratched metal, worn stickers without lettering, mid-1990s CD-ROM game box art, digitised photograph pushed into painted illustration, wide-angle lens, acid-bright neon green, magenta and violet on dirty deep shadows, harsh high contrast, airbrushed 90s advertising illustration, grainy compressed full-motion-video texture, grunge alternative rock zine attitude ### clean, minimalist, pastel, soft lighting, lowres, people, watermark, text, letters, logo, signature, frame, blurry\n```",
+     "text": "Made for the pictures above these pages. We ran it with AlbedoBase XL on AI Horde. It is great at screens, cables and creatures, and hopeless at tacos: those came from Flux.1 Schnell.\n```\n[your description], homemade cyberpunk cyberdeck details, exposed cables, toggle switches, scratched metal, worn stickers without lettering, mid-1990s CD-ROM game box art, digitised photograph pushed into painted illustration, wide-angle lens, acid-bright neon green, magenta and violet on dirty deep shadows, harsh high contrast, airbrushed 90s advertising illustration, grainy compressed full-motion-video texture, grunge alternative rock zine attitude ### clean, minimalist, pastel, soft lighting, lowres, people, watermark, text, letters, logo, signature, frame, blurry\n```",
      "tables": []
     },
     {
      "heading": "Cartoon meets real life · not tested",
      "level": 3,
-     "text": "```\n{p}, live-action and animation hybrid film still, 1990s 35mm film grain, adult person in a real set, sharing the frame with a hand-drawn original cartoon character with bold ink outlines, flat bright colours and rubber-hose proportions, the cartoon casts real shadows and touches the real person, warm tungsten light, playful comedy ### celebrity, famous cartoon character, studio logo, brand, text, watermark, 3d render, anime, childlike, extra fingers, distorted face\n```",
+     "text": "```\n[your description], live-action and animation hybrid film still, 1990s 35mm film grain, adult person in a real set, sharing the frame with a hand-drawn original cartoon character with bold ink outlines, flat bright colours and rubber-hose proportions, the cartoon casts real shadows and touches the real person, warm tungsten light, playful comedy ### celebrity, famous cartoon character, studio logo, brand, text, watermark, 3d render, anime, childlike, extra fingers, distorted face\n```",
      "tables": []
     },
     {
      "heading": "Object for a book or song cover · not tested",
      "level": 3,
-     "text": "```\nmasterpiece, best quality, no humans, still life, {p}, single symbolic object centered, strong silhouette, dramatic soft lighting, rich color, shallow depth of field, clean composition ### people, face, hands, animal, text, letters, watermark, logo, lowres, blurry, clutter\n```",
+     "text": "```\nmasterpiece, best quality, no humans, still life, [your description], single symbolic object centered, strong silhouette, dramatic soft lighting, rich color, shallow depth of field, clean composition ### people, face, hands, animal, text, letters, watermark, logo, lowres, blurry, clutter\n```",
      "tables": []
     },
     {
@@ -2913,6 +2913,25 @@
          {
           "text": "@palooza_lalla",
           "url": "https://x.com/palooza_lalla"
+         },
+         {
+          "text": "Christmas Top 10",
+          "url": "https://x.com/PostHuman_Swarm/status/2135786760651133175"
+         }
+        ]
+       },
+       {
+        "Project": "Influencers and Slaves",
+        "By": "iNSo, @IsekaiInso6",
+        "What it is": "Dark drum and bass with cynical rap about influencer culture. Number 6 of the Christmas Top 10.",
+        "links": [
+         {
+          "text": "Influencers and Slaves",
+          "url": "https://suno.com/song/0737342c-a176-40d7-a615-76da6dd639c5"
+         },
+         {
+          "text": "@IsekaiInso6",
+          "url": "https://x.com/IsekaiInso6"
          },
          {
           "text": "Christmas Top 10",
@@ -4638,7 +4657,7 @@
     {
      "heading": "On the site",
      "level": 3,
-     "text": "- **More places to find us:** Instagram, Spotify and TikTok are now in [Where to find us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md#where-to-find-us), with a thread where creators share their links.",
+     "text": "- **More places to find us:** Instagram, Spotify and TikTok are now in [Where to find us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md#where-to-find-us), with a thread where creators share their links.\n- **Christmas Top 10:** \"Influencers and Slaves\" by iNSo, number 6, is now in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#music), so the whole list is there.\n- **Prompts fill themselves in:** type your text in the box above a prompt, and *Copy* puts it in the right place. Before, Grok got an empty `{p}` and wrote a love story about it.",
      "tables": []
     },
     {

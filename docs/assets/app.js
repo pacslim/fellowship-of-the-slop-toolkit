@@ -121,7 +121,10 @@ function initPage() {
   if (calm) $$('#main video').forEach(v => v.pause());
   $$('.doc pre').forEach(p => {
     const b = document.createElement('button'), text = $('code', p).textContent;
-    b.textContent = 'Copy'; b.onclick = () => copy(text, b); p.append(b);
+    b.textContent = 'Copy'; p.append(b);
+    const own = text.match(OWN), box = own && document.createElement(own[1] === 'text' ? 'textarea' : 'input');
+    if (own) { box.className = 'own'; box.placeholder = box.ariaLabel = own[1] === 'text' ? 'Paste your text here, then press Copy' : 'Describe your picture here, then press Copy'; p.before(box); box.oninput = () => $('code', p).textContent = box.value.trim() ? fillIn(text, box.value) : text }
+    b.onclick = () => copy(own ? fillIn(text, box.value) : text, b);
   });
   $$('.doc h2[id], .doc h3[id]').forEach(h => {
     const a = document.createElement('a'); a.href = '#' + h.id; a.className = 'here'; a.textContent = '#';

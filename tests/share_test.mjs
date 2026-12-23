@@ -1,7 +1,7 @@
 // Checks the ready texts of share.js: they fit on X, name what was made, change every time and keep the links whole
 import fs from 'fs';
 const src = fs.readFileSync(process.argv[2], 'utf8'), app = fs.readFileSync(process.argv[2].replace('share.js', 'app.js'), 'utf8');
-const { LINES, PEOPLE, PAGES_ONLY, SITE, shareText } = new Function(src + ';return { LINES, PEOPLE, PAGES_ONLY, SITE, shareText }')();
+const { LINES, PEOPLE, PAGES_ONLY, SITE, shareText, OWN, fillIn } = new Function(src + ';return { LINES, PEOPLE, PAGES_ONLY, SITE, shareText, OWN, fillIn }')();
 const R = new Function('return ' + app.match(/const R = (\{[\s\S]*?\n    \});/)[1])();
 const t = (name, ok, got = '') => { console.log(ok ? 'PASS' : 'FAIL', name, ok ? '' : got); if (!ok) process.exitCode = 1 };
 const size = s => s.replace(/https:\/\/\S+/g, 'x'.repeat(23)).length;
@@ -30,3 +30,7 @@ for (const [name, link] of Object.entries({ ...PEOPLE, ...PAGES_ONLY })) {
   t(name + ' gets the link' + (/Facebook|LinkedIn/.test(name) ? '' : ' and the text'), all.split(SITE.slice(0, -1)).length >= 2 && (/Facebook|LinkedIn/.test(name) || all.includes('Tacos & muffins #1')), all);
 }
 console.log(process.exitCode ? 'SOME FAIL' : 'ALL PASS');
+const prompts = [...fs.readFileSync(new URL('../PROMPTS.md', import.meta.url), 'utf8').matchAll(/```\r?\n([\s\S]*?)```/g)].map(m => m[1]), mine = prompts.filter(p => OWN.test(p));
+t('your own words land in every prompt', mine.length === 12 && mine.every(p => { const s = fillIn(p, "Bob's taco $& $1"); return s.includes("Bob's taco $& $1") && !OWN.test(s) }), mine.length);
+t('an empty box asks for the text', fillIn('Text:\n[your text]', ' ').includes('Ask me for it'));
+t('no code marks such as {p} are left in the prompts', !prompts.some(p => /\{p\}/.test(p)));

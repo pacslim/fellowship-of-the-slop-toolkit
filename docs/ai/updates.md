@@ -7,6 +7,8 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 ### On the site
 
 - **More places to find us:** Instagram, Spotify and TikTok are now in [Where to find us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md#where-to-find-us), with a thread where creators share their links.
+- **Christmas Top 10:** "Influencers and Slaves" by iNSo, number 6, is now in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#music), so the whole list is there.
+- **Prompts fill themselves in:** type your text in the box above a prompt, and *Copy* puts it in the right place. Before, Grok got an empty `{p}` and wrote a love story about it.
 
 ## 23 December 2026
 

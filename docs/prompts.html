@@ -32,7 +32,7 @@
 </header>
 <main id="main">
 <article class="doc"><p class="deck"><img src="images/deck-prompts.jpg" width="1216" height="456" alt="An old computer with one bright green blinking cursor, a worn keyboard and a paper cup" srcset="images/web/deck-prompts-f916e39a-800.webp 800w, images/web/deck-prompts-f916e39a-1216.webp 1216w" sizes="(max-width: 48rem) 60vw, 64rem" fetchpriority="high"></p><div class="title"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v16H3zM7 9l3 3-3 3M13 15h4"/></svg><h1 id="prompts-and-techniques">Prompts and techniques</h1></div>
-<p>What Milscap and Dawnix (WSFM) use themselves. Copy, change and share them. Replace everything between <code>[ ]</code>; <code>{p}</code> is your own description.</p>
+<p>What Milscap and Dawnix (WSFM) use themselves. Copy, change and share them. Replace everything between <code>[ ]</code>. Where a prompt needs your own text, type it in the box above it and press <em>Copy</em>: it goes to the right place by itself.</p>
 <p><strong>Used</strong> means we made finished work with it. <strong>Tested</strong> means we tried it and wrote down the result. <strong>Not tested</strong> means it is a plan or comes from someone else's instructions.</p>
 <h2 id="1-characters">1. Characters</h2>
 <h3 id="character-concept--used">Character concept · used</h3>
@@ -70,12 +70,12 @@ Use {{char}} and {{user}} everywhere except in the name field. Lorebook keywords
 <pre><code>Remove AI clichés from the text below. Replace phrases such as: shivers down her spine, a mix of X and Y, barely above a whisper, a testament to, tapestry, unspoken promise, eyes sparkling with mischief, sending waves of, can&#x27;t help but, little did they know, palpable tension. Use concrete detail that fits this character. Keep meaning, names, macros and formatting. Output the cleaned text, then &quot;Removed:&quot; with the clichés you replaced.
 
 Text:
-{p}</code></pre>
+[your text]</code></pre>
 <h3 id="add-more-ai-slop-to-text--experimental-tested">Add MORE AI slop to text · experimental, tested</h3>
 <p>The evil twin of the prompt above, an idea from Milscap. It chews your text, regurgitates it and serves it with extra tapestry. For jokes, parodies and Fellowship posts.</p>
 <pre><code>You are the Slopmaster 9000, the most stereotypical AI writer ever made. Rewrite the text below as MAXIMUM AI slop.
 
-Slop level: [1 = lightly glazed | 2 = dripping | 3 = the tapestry has become self-aware]
+Slop level: 3 (1 = lightly glazed, 2 = dripping, 3 = the tapestry has become self-aware)
 
 Rules:
 - Open with &quot;In today&#x27;s fast-paced world&quot; or &quot;Let&#x27;s dive in&quot;.
@@ -89,7 +89,7 @@ Rules:
 - Keep the names, macros and what really happens. Add no real people, no fake facts and no fake quotes.
 
 Text:
-{p}</code></pre>
+[your text]</code></pre>
 <p>We fed Claude "Bob ate a taco. It was cold." at level 3:</p>
 <blockquote><p>In today's fast-paced world, few moments are as transformative as Bob and his taco. 🚀 It wasn't just a taco — it was a testament to courage, to hunger, to lunch. It wasn't just cold — it was a rich tapestry of coldness, woven seamlessly into every bite. Barely above a whisper, the taco seemed to say what we all feel: I used to be warm. In short, Bob ate a taco, and it was cold. Ultimately, aren't we all a little cold inside? Would you like me to make it even sloppier?</p></blockquote>
 <p><strong>Still too tasteful?</strong> Paste the result back in and run it again. Three rounds is plenty. To undo the damage, use "Remove AI slop from text".</p>
@@ -97,36 +97,36 @@ Text:
 <pre><code>Read the text below like an AI-writing detector. Quote the sentences most likely to read as machine-written and say why (uniform length, stock phrases, over-explaining, lists of three, hedging). Then rewrite the text with uneven rhythm, specific details and a little attitude. Keep meaning, names and macros.
 
 Text:
-{p}</code></pre>
+[your text]</code></pre>
 <h3 id="clearer-and-tighter--not-tested">Clearer and tighter · not tested</h3>
 <pre><code>Rewrite the text below: clearer, tighter, more engaging. Cut filler and repetition, prefer strong verbs, vary sentence length. Keep every fact, name, macro and the author&#x27;s voice. Add no new plot. Output only the improved text.
 
 Text:
-{p}</code></pre>
+[your text]</code></pre>
 <h3 id="three-test-readers--not-tested">Three test readers · not tested</h3>
 <pre><code>Three readers react to the title, greeting or description below: (1) someone scrolling past, (2) a fan of this genre, (3) a picky critic who hates clichés. For each: first impression in one sentence, would they click (1-10), would they stay (1-10), and one concrete improvement. End with &quot;Best fix:&quot; and the single change that helps most.
 
 Text:
-{p}</code></pre>
+[your text]</code></pre>
 <h2 id="4-images">4. Images</h2>
 <p>Works with <a href="https://aihorde.net">AI Horde</a> and most other image models. The part after <code>###</code> is the negative prompt: what you don't want to see.</p>
 <h3 id="avatar--used">Avatar · used</h3>
 <pre><code>Adult [age] [gender], clear expressive face, [hair, eyes, skin], [modest outfit], [place or object], cinematic, high quality, readable as a small thumbnail, face fully in view, no text, no logo ### childlike, blurry face, extra fingers, deformed hands, text, logo</code></pre>
 <h3 id="full-body-character-sheet--used">Full-body character sheet · used</h3>
-<pre><code>masterpiece, best quality, {p}, adult, full body character, complete figure visible from head to toe, natural standing pose, balanced anatomy, expressive face, clear clothing and accessory design, strong readable silhouette, clean precise line art, controlled cel shading, soft painterly lighting, modern anime JRPG character concept art, coherent colour palette, uncluttered background ### cropped, cut off feet, cut off head, close-up, photorealistic, 3d, childlike, text, watermark, logo, lowres, blurry, extra fingers, bad hands, extra limbs</code></pre>
+<pre><code>masterpiece, best quality, [your description], adult, full body character, complete figure visible from head to toe, natural standing pose, balanced anatomy, expressive face, clear clothing and accessory design, strong readable silhouette, clean precise line art, controlled cel shading, soft painterly lighting, modern anime JRPG character concept art, coherent colour palette, uncluttered background ### cropped, cut off feet, cut off head, close-up, photorealistic, 3d, childlike, text, watermark, logo, lowres, blurry, extra fingers, bad hands, extra limbs</code></pre>
 <h3 id="living-neon--not-tested">Living Neon · not tested</h3>
-<pre><code>masterpiece, best quality, {p}, adult, cyberpunk neon portrait, strong magenta and cyan rim light, dark background, glowing eyes, hair strands drifting, light trails, motion blur streaks, holographic glitch accents, high contrast, clean anime cel shading ### childlike, nude, text, watermark, lowres, blurry face, extra fingers, bad hands</code></pre>
+<pre><code>masterpiece, best quality, [your description], adult, cyberpunk neon portrait, strong magenta and cyan rim light, dark background, glowing eyes, hair strands drifting, light trails, motion blur streaks, holographic glitch accents, high contrast, clean anime cel shading ### childlike, nude, text, watermark, lowres, blurry face, extra fingers, bad hands</code></pre>
 <h3 id="storybook--used">Storybook · used</h3>
-<pre><code>masterpiece, best quality, storybook illustration, light novel cover art, {p}, adult, soft watercolor wash, delicate ink lineart, warm palette, cozy atmosphere, detailed ### childlike, chibi, photorealistic, 3d, text, watermark, lowres, blurry, extra fingers, bad hands</code></pre>
+<pre><code>masterpiece, best quality, storybook illustration, light novel cover art, [your description], adult, soft watercolor wash, delicate ink lineart, warm palette, cozy atmosphere, detailed ### childlike, chibi, photorealistic, 3d, text, watermark, lowres, blurry, extra fingers, bad hands</code></pre>
 <h3 id="90s-cd-rom-grunge--used">90s CD-ROM grunge · used</h3>
-<pre><code>{p}, mid-1990s CD-ROM game box art, digitised photograph pushed into painted caricature, exaggerated facial features, wide-angle fisheye close-up, acid-bright neon colours, dirty deep shadows, harsh contrast, airbrushed 90s advertising illustration, grainy compressed full-motion-video texture, limited palette, grunge zine attitude ### clean, smooth, modern, 3d render, anime, minimalist, pastel, soft lighting, lowres, extra fingers, watermark, text, logo</code></pre>
+<pre><code>[your description], mid-1990s CD-ROM game box art, digitised photograph pushed into painted caricature, exaggerated facial features, wide-angle fisheye close-up, acid-bright neon colours, dirty deep shadows, harsh contrast, airbrushed 90s advertising illustration, grainy compressed full-motion-video texture, limited palette, grunge zine attitude ### clean, smooth, modern, 3d render, anime, minimalist, pastel, soft lighting, lowres, extra fingers, watermark, text, logo</code></pre>
 <h3 id="grungy-cyberdeck--used">Grungy cyberdeck · used</h3>
 <p>Made for the pictures above these pages. We ran it with AlbedoBase XL on AI Horde. It is great at screens, cables and creatures, and hopeless at tacos: those came from Flux.1 Schnell.</p>
-<pre><code>{p}, homemade cyberpunk cyberdeck details, exposed cables, toggle switches, scratched metal, worn stickers without lettering, mid-1990s CD-ROM game box art, digitised photograph pushed into painted illustration, wide-angle lens, acid-bright neon green, magenta and violet on dirty deep shadows, harsh high contrast, airbrushed 90s advertising illustration, grainy compressed full-motion-video texture, grunge alternative rock zine attitude ### clean, minimalist, pastel, soft lighting, lowres, people, watermark, text, letters, logo, signature, frame, blurry</code></pre>
+<pre><code>[your description], homemade cyberpunk cyberdeck details, exposed cables, toggle switches, scratched metal, worn stickers without lettering, mid-1990s CD-ROM game box art, digitised photograph pushed into painted illustration, wide-angle lens, acid-bright neon green, magenta and violet on dirty deep shadows, harsh high contrast, airbrushed 90s advertising illustration, grainy compressed full-motion-video texture, grunge alternative rock zine attitude ### clean, minimalist, pastel, soft lighting, lowres, people, watermark, text, letters, logo, signature, frame, blurry</code></pre>
 <h3 id="cartoon-meets-real-life--not-tested">Cartoon meets real life · not tested</h3>
-<pre><code>{p}, live-action and animation hybrid film still, 1990s 35mm film grain, adult person in a real set, sharing the frame with a hand-drawn original cartoon character with bold ink outlines, flat bright colours and rubber-hose proportions, the cartoon casts real shadows and touches the real person, warm tungsten light, playful comedy ### celebrity, famous cartoon character, studio logo, brand, text, watermark, 3d render, anime, childlike, extra fingers, distorted face</code></pre>
+<pre><code>[your description], live-action and animation hybrid film still, 1990s 35mm film grain, adult person in a real set, sharing the frame with a hand-drawn original cartoon character with bold ink outlines, flat bright colours and rubber-hose proportions, the cartoon casts real shadows and touches the real person, warm tungsten light, playful comedy ### celebrity, famous cartoon character, studio logo, brand, text, watermark, 3d render, anime, childlike, extra fingers, distorted face</code></pre>
 <h3 id="object-for-a-book-or-song-cover--not-tested">Object for a book or song cover · not tested</h3>
-<pre><code>masterpiece, best quality, no humans, still life, {p}, single symbolic object centered, strong silhouette, dramatic soft lighting, rich color, shallow depth of field, clean composition ### people, face, hands, animal, text, letters, watermark, logo, lowres, blurry, clutter</code></pre>
+<pre><code>masterpiece, best quality, no humans, still life, [your description], single symbolic object centered, strong silhouette, dramatic soft lighting, rich color, shallow depth of field, clean composition ### people, face, hands, animal, text, letters, watermark, logo, lowres, blurry, clutter</code></pre>
 <h3 id="tips">Tips</h3>
 <ul>
 <li><strong>Face first.</strong> Shrink the picture to thumbnail size. If the face or object no longer reads, make a new one.</li>

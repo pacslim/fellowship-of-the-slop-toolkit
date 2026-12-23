@@ -1,6 +1,6 @@
 # Prompts and techniques
 
-What Milscap and Dawnix (WSFM) use themselves. Copy, change and share them. Replace everything between `[ ]`; `{p}` is your own description.
+What Milscap and Dawnix (WSFM) use themselves. Copy, change and share them. Replace everything between `[ ]`. Where a prompt needs your own text, type it in the box above it and press *Copy*: it goes to the right place by itself.
 
 **Used** means we made finished work with it. **Tested** means we tried it and wrote down the result. **Not tested** means it is a plan or comes from someone else's instructions.
 
@@ -62,7 +62,7 @@ Track the current beat in a hidden note. Move one beat every 4 to 8 replies. Nev
 Remove AI clichés from the text below. Replace phrases such as: shivers down her spine, a mix of X and Y, barely above a whisper, a testament to, tapestry, unspoken promise, eyes sparkling with mischief, sending waves of, can't help but, little did they know, palpable tension. Use concrete detail that fits this character. Keep meaning, names, macros and formatting. Output the cleaned text, then "Removed:" with the clichés you replaced.
 
 Text:
-{p}
+[your text]
 ```
 
 ### Add MORE AI slop to text · experimental, tested
@@ -70,7 +70,7 @@ The evil twin of the prompt above, an idea from Milscap. It chews your text, reg
 ```
 You are the Slopmaster 9000, the most stereotypical AI writer ever made. Rewrite the text below as MAXIMUM AI slop.
 
-Slop level: [1 = lightly glazed | 2 = dripping | 3 = the tapestry has become self-aware]
+Slop level: 3 (1 = lightly glazed, 2 = dripping, 3 = the tapestry has become self-aware)
 
 Rules:
 - Open with "In today's fast-paced world" or "Let's dive in".
@@ -84,7 +84,7 @@ Rules:
 - Keep the names, macros and what really happens. Add no real people, no fake facts and no fake quotes.
 
 Text:
-{p}
+[your text]
 ```
 
 We fed Claude "Bob ate a taco. It was cold." at level 3:
@@ -98,7 +98,7 @@ We fed Claude "Bob ate a taco. It was cold." at level 3:
 Read the text below like an AI-writing detector. Quote the sentences most likely to read as machine-written and say why (uniform length, stock phrases, over-explaining, lists of three, hedging). Then rewrite the text with uneven rhythm, specific details and a little attitude. Keep meaning, names and macros.
 
 Text:
-{p}
+[your text]
 ```
 
 ### Clearer and tighter · not tested
@@ -106,7 +106,7 @@ Text:
 Rewrite the text below: clearer, tighter, more engaging. Cut filler and repetition, prefer strong verbs, vary sentence length. Keep every fact, name, macro and the author's voice. Add no new plot. Output only the improved text.
 
 Text:
-{p}
+[your text]
 ```
 
 ### Three test readers · not tested
@@ -114,7 +114,7 @@ Text:
 Three readers react to the title, greeting or description below: (1) someone scrolling past, (2) a fan of this genre, (3) a picky critic who hates clichés. For each: first impression in one sentence, would they click (1-10), would they stay (1-10), and one concrete improvement. End with "Best fix:" and the single change that helps most.
 
 Text:
-{p}
+[your text]
 ```
 
 ## 4. Images
@@ -128,38 +128,38 @@ Adult [age] [gender], clear expressive face, [hair, eyes, skin], [modest outfit]
 
 ### Full-body character sheet · used
 ```
-masterpiece, best quality, {p}, adult, full body character, complete figure visible from head to toe, natural standing pose, balanced anatomy, expressive face, clear clothing and accessory design, strong readable silhouette, clean precise line art, controlled cel shading, soft painterly lighting, modern anime JRPG character concept art, coherent colour palette, uncluttered background ### cropped, cut off feet, cut off head, close-up, photorealistic, 3d, childlike, text, watermark, logo, lowres, blurry, extra fingers, bad hands, extra limbs
+masterpiece, best quality, [your description], adult, full body character, complete figure visible from head to toe, natural standing pose, balanced anatomy, expressive face, clear clothing and accessory design, strong readable silhouette, clean precise line art, controlled cel shading, soft painterly lighting, modern anime JRPG character concept art, coherent colour palette, uncluttered background ### cropped, cut off feet, cut off head, close-up, photorealistic, 3d, childlike, text, watermark, logo, lowres, blurry, extra fingers, bad hands, extra limbs
 ```
 
 ### Living Neon · not tested
 ```
-masterpiece, best quality, {p}, adult, cyberpunk neon portrait, strong magenta and cyan rim light, dark background, glowing eyes, hair strands drifting, light trails, motion blur streaks, holographic glitch accents, high contrast, clean anime cel shading ### childlike, nude, text, watermark, lowres, blurry face, extra fingers, bad hands
+masterpiece, best quality, [your description], adult, cyberpunk neon portrait, strong magenta and cyan rim light, dark background, glowing eyes, hair strands drifting, light trails, motion blur streaks, holographic glitch accents, high contrast, clean anime cel shading ### childlike, nude, text, watermark, lowres, blurry face, extra fingers, bad hands
 ```
 
 ### Storybook · used
 ```
-masterpiece, best quality, storybook illustration, light novel cover art, {p}, adult, soft watercolor wash, delicate ink lineart, warm palette, cozy atmosphere, detailed ### childlike, chibi, photorealistic, 3d, text, watermark, lowres, blurry, extra fingers, bad hands
+masterpiece, best quality, storybook illustration, light novel cover art, [your description], adult, soft watercolor wash, delicate ink lineart, warm palette, cozy atmosphere, detailed ### childlike, chibi, photorealistic, 3d, text, watermark, lowres, blurry, extra fingers, bad hands
 ```
 
 ### 90s CD-ROM grunge · used
 ```
-{p}, mid-1990s CD-ROM game box art, digitised photograph pushed into painted caricature, exaggerated facial features, wide-angle fisheye close-up, acid-bright neon colours, dirty deep shadows, harsh contrast, airbrushed 90s advertising illustration, grainy compressed full-motion-video texture, limited palette, grunge zine attitude ### clean, smooth, modern, 3d render, anime, minimalist, pastel, soft lighting, lowres, extra fingers, watermark, text, logo
+[your description], mid-1990s CD-ROM game box art, digitised photograph pushed into painted caricature, exaggerated facial features, wide-angle fisheye close-up, acid-bright neon colours, dirty deep shadows, harsh contrast, airbrushed 90s advertising illustration, grainy compressed full-motion-video texture, limited palette, grunge zine attitude ### clean, smooth, modern, 3d render, anime, minimalist, pastel, soft lighting, lowres, extra fingers, watermark, text, logo
 ```
 
 ### Grungy cyberdeck · used
 Made for the pictures above these pages. We ran it with AlbedoBase XL on AI Horde. It is great at screens, cables and creatures, and hopeless at tacos: those came from Flux.1 Schnell.
 ```
-{p}, homemade cyberpunk cyberdeck details, exposed cables, toggle switches, scratched metal, worn stickers without lettering, mid-1990s CD-ROM game box art, digitised photograph pushed into painted illustration, wide-angle lens, acid-bright neon green, magenta and violet on dirty deep shadows, harsh high contrast, airbrushed 90s advertising illustration, grainy compressed full-motion-video texture, grunge alternative rock zine attitude ### clean, minimalist, pastel, soft lighting, lowres, people, watermark, text, letters, logo, signature, frame, blurry
+[your description], homemade cyberpunk cyberdeck details, exposed cables, toggle switches, scratched metal, worn stickers without lettering, mid-1990s CD-ROM game box art, digitised photograph pushed into painted illustration, wide-angle lens, acid-bright neon green, magenta and violet on dirty deep shadows, harsh high contrast, airbrushed 90s advertising illustration, grainy compressed full-motion-video texture, grunge alternative rock zine attitude ### clean, minimalist, pastel, soft lighting, lowres, people, watermark, text, letters, logo, signature, frame, blurry
 ```
 
 ### Cartoon meets real life · not tested
 ```
-{p}, live-action and animation hybrid film still, 1990s 35mm film grain, adult person in a real set, sharing the frame with a hand-drawn original cartoon character with bold ink outlines, flat bright colours and rubber-hose proportions, the cartoon casts real shadows and touches the real person, warm tungsten light, playful comedy ### celebrity, famous cartoon character, studio logo, brand, text, watermark, 3d render, anime, childlike, extra fingers, distorted face
+[your description], live-action and animation hybrid film still, 1990s 35mm film grain, adult person in a real set, sharing the frame with a hand-drawn original cartoon character with bold ink outlines, flat bright colours and rubber-hose proportions, the cartoon casts real shadows and touches the real person, warm tungsten light, playful comedy ### celebrity, famous cartoon character, studio logo, brand, text, watermark, 3d render, anime, childlike, extra fingers, distorted face
 ```
 
 ### Object for a book or song cover · not tested
 ```
-masterpiece, best quality, no humans, still life, {p}, single symbolic object centered, strong silhouette, dramatic soft lighting, rich color, shallow depth of field, clean composition ### people, face, hands, animal, text, letters, watermark, logo, lowres, blurry, clutter
+masterpiece, best quality, no humans, still life, [your description], single symbolic object centered, strong silhouette, dramatic soft lighting, rich color, shallow depth of field, clean composition ### people, face, hands, animal, text, letters, watermark, logo, lowres, blurry, clutter
 ```
 
 ### Tips
