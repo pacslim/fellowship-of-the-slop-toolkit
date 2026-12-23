@@ -1,0 +1,56 @@
+"""Puts the lists in the Markdown pages in order from A to Z, so nobody stands above anybody else.
+
+A, An and The at the start don't count. build_site.py runs this by itself.
+History stays in order of time, and the charts follow YouTube's numbers.
+"""
+import re
+from pathlib import Path
+
+ROOT = Path(__file__).parent
+# page: the headings whose tables are sorted, or None for every table
+TABLES = {"PROJECTS.md": None, "TOOLS.md": None, "CHARACTERS.md": None, "IDEAS.md": None, "CREDITS.md": None,
+          "GUIDES.md": ["Hashtags for beginners"], "VOLUNTEER.md": ["Other good causes for a spare computer"]}
+BULLETS = {"IDEAS.md": ["Open: who wants to start?"]}
+SECTIONS = ["LORE.md"]
+
+
+def key(text):
+    text = re.sub(r"\]\([^)]*\)", "", text.lstrip("|-# ").split("|")[0])
+    text = re.sub(r"^[^\w]+", "", text).casefold().replace("*", "").strip()
+    return re.sub(r"^(a|an|the) ", "", text)
+
+
+def order(name, text):
+    lines, head, i = text.split("\n"), "", 0
+    while i < len(lines):
+        if lines[i].startswith("#"):
+            head = lines[i].lstrip("# ").strip()
+        start = end = i
+        if re.match(r"\|[ :|-]+\|\s*$", lines[i]) and name in TABLES and (TABLES[name] is None or head in TABLES[name]):
+            start = end = i + 1
+            while end < len(lines) and lines[end].startswith("|"):
+                end += 1
+        elif lines[i].startswith("- ") and head in BULLETS.get(name, []):
+            while end < len(lines) and lines[end].startswith("- "):
+                end += 1
+        lines[start:end] = sorted(lines[start:end], key=key)
+        i = max(i + 1, end)
+    text = "\n".join(lines)
+    if name in SECTIONS:
+        top, *parts = re.split(r"(?m)^(?=## )", text)
+        text = top + "\n\n".join(p.rstrip("\n") for p in sorted(parts, key=lambda p: key(p.split("\n")[0]))) + "\n"
+    return text
+
+
+def run():
+    for name in {*TABLES, *BULLETS, *SECTIONS}:
+        raw = (ROOT / name).read_bytes().decode("utf-8")
+        end = "\r\n" if "\r\n" in raw else "\n"
+        new = order(name, raw.replace("\r\n", "\n")).replace("\n", end)
+        if new != raw:
+            (ROOT / name).write_bytes(new.encode("utf-8"))
+            print("sorted", name)
+
+
+if __name__ == "__main__":
+    run()

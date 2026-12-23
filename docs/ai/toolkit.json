@@ -29,6 +29,90 @@
      "tables": [
       [
        {
+        "Tool": "ACE-Step",
+        "Good for": "Songs on your own computer",
+        "Cost": "Open source, Apache-2.0",
+        "Watch out for": "Needs a strong graphics card",
+        "links": [
+         {
+          "text": "ACE-Step",
+          "url": "https://github.com/ACE-Music/ACE-Step"
+         }
+        ]
+       },
+       {
+        "Tool": "AIVA",
+        "Good for": "Instrumental and film-style music",
+        "Cost": "Free plan",
+        "Watch out for": "Check who holds the copyright",
+        "links": [
+         {
+          "text": "AIVA",
+          "url": "https://www.aiva.ai"
+         }
+        ]
+       },
+       {
+        "Tool": "ElevenLabs",
+        "Good for": "Voices and music",
+        "Cost": "Free plan",
+        "Watch out for": "Check commercial rights",
+        "links": [
+         {
+          "text": "ElevenLabs",
+          "url": "https://elevenlabs.io"
+         }
+        ]
+       },
+       {
+        "Tool": "Google Flow Music",
+        "Good for": "Songs and remixes",
+        "Cost": "Free plan",
+        "Watch out for": "Check commercial rights",
+        "links": [
+         {
+          "text": "Google Flow Music",
+          "url": "https://www.flowmusic.app"
+         }
+        ]
+       },
+       {
+        "Tool": "MusicGen",
+        "Good for": "Short instrumentals on your own computer",
+        "Cost": "Code is MIT",
+        "Watch out for": "Model weights are CC-BY-NC: non-commercial only",
+        "links": [
+         {
+          "text": "MusicGen",
+          "url": "https://github.com/facebookresearch/audiocraft"
+         }
+        ]
+       },
+       {
+        "Tool": "Stable Audio",
+        "Good for": "Loops and sound effects",
+        "Cost": "Free plan",
+        "Watch out for": "Check commercial rights",
+        "links": [
+         {
+          "text": "Stable Audio",
+          "url": "https://stableaudio.com"
+         }
+        ]
+       },
+       {
+        "Tool": "Stable Audio Open",
+        "Good for": "Sound effects on your own computer",
+        "Cost": "Stability community licence",
+        "Watch out for": "Read the licence before selling",
+        "links": [
+         {
+          "text": "Stable Audio Open",
+          "url": "https://huggingface.co/stabilityai/stable-audio-open-1.0"
+         }
+        ]
+       },
+       {
         "Tool": "Suno",
         "Good for": "Complete songs from lyrics or a description",
         "Cost": "Free plan",
@@ -53,66 +137,6 @@
         ]
        },
        {
-        "Tool": "Google Flow Music",
-        "Good for": "Songs and remixes",
-        "Cost": "Free plan",
-        "Watch out for": "Check commercial rights",
-        "links": [
-         {
-          "text": "Google Flow Music",
-          "url": "https://www.flowmusic.app"
-         }
-        ]
-       },
-       {
-        "Tool": "ElevenLabs",
-        "Good for": "Voices and music",
-        "Cost": "Free plan",
-        "Watch out for": "Check commercial rights",
-        "links": [
-         {
-          "text": "ElevenLabs",
-          "url": "https://elevenlabs.io"
-         }
-        ]
-       },
-       {
-        "Tool": "Stable Audio",
-        "Good for": "Loops and sound effects",
-        "Cost": "Free plan",
-        "Watch out for": "Check commercial rights",
-        "links": [
-         {
-          "text": "Stable Audio",
-          "url": "https://stableaudio.com"
-         }
-        ]
-       },
-       {
-        "Tool": "AIVA",
-        "Good for": "Instrumental and film-style music",
-        "Cost": "Free plan",
-        "Watch out for": "Check who holds the copyright",
-        "links": [
-         {
-          "text": "AIVA",
-          "url": "https://www.aiva.ai"
-         }
-        ]
-       },
-       {
-        "Tool": "ACE-Step",
-        "Good for": "Songs on your own computer",
-        "Cost": "Open source, Apache-2.0",
-        "Watch out for": "Needs a strong graphics card",
-        "links": [
-         {
-          "text": "ACE-Step",
-          "url": "https://github.com/ACE-Music/ACE-Step"
-         }
-        ]
-       },
-       {
         "Tool": "YuE",
         "Good for": "Full songs on your own computer",
         "Cost": "Open source, Apache-2.0",
@@ -121,30 +145,6 @@
          {
           "text": "YuE",
           "url": "https://github.com/multimodal-art-projection/YuE"
-         }
-        ]
-       },
-       {
-        "Tool": "MusicGen",
-        "Good for": "Short instrumentals on your own computer",
-        "Cost": "Code is MIT",
-        "Watch out for": "Model weights are CC-BY-NC: non-commercial only",
-        "links": [
-         {
-          "text": "MusicGen",
-          "url": "https://github.com/facebookresearch/audiocraft"
-         }
-        ]
-       },
-       {
-        "Tool": "Stable Audio Open",
-        "Good for": "Sound effects on your own computer",
-        "Cost": "Stability community licence",
-        "Watch out for": "Read the licence before selling",
-        "links": [
-         {
-          "text": "Stable Audio Open",
-          "url": "https://huggingface.co/stabilityai/stable-audio-open-1.0"
          }
         ]
        }
@@ -165,39 +165,6 @@
          {
           "text": "Audacity",
           "url": "https://www.audacityteam.org"
-         }
-        ]
-       },
-       {
-        "Tool": "BandLab",
-        "Good for": "Making and mastering music in the browser",
-        "Cost": "Free plan",
-        "links": [
-         {
-          "text": "BandLab",
-          "url": "https://www.bandlab.com"
-         }
-        ]
-       },
-       {
-        "Tool": "Moises",
-        "Good for": "Splitting a song into vocals and instruments",
-        "Cost": "Free plan",
-        "links": [
-         {
-          "text": "Moises",
-          "url": "https://moises.ai"
-         }
-        ]
-       },
-       {
-        "Tool": "Vocal Remover",
-        "Good for": "Quick vocal removal",
-        "Cost": "Free plan",
-        "links": [
-         {
-          "text": "Vocal Remover",
-          "url": "https://vocalremover.org"
          }
         ]
        },
@@ -224,13 +191,13 @@
         ]
        },
        {
-        "Tool": "Magenta Studio",
-        "Good for": "Melody and rhythm ideas in MIDI",
-        "Cost": "Free, open source",
+        "Tool": "BandLab",
+        "Good for": "Making and mastering music in the browser",
+        "Cost": "Free plan",
         "links": [
          {
-          "text": "Magenta Studio",
-          "url": "https://magenta.tensorflow.org/studio"
+          "text": "BandLab",
+          "url": "https://www.bandlab.com"
          }
         ]
        },
@@ -246,6 +213,17 @@
         ]
        },
        {
+        "Tool": "Magenta Studio",
+        "Good for": "Melody and rhythm ideas in MIDI",
+        "Cost": "Free, open source",
+        "links": [
+         {
+          "text": "Magenta Studio",
+          "url": "https://magenta.tensorflow.org/studio"
+         }
+        ]
+       },
+       {
         "Tool": "Mixkit",
         "Good for": "Music and sound effects for videos",
         "Cost": "Free",
@@ -253,6 +231,17 @@
          {
           "text": "Mixkit",
           "url": "https://mixkit.co"
+         }
+        ]
+       },
+       {
+        "Tool": "Moises",
+        "Good for": "Splitting a song into vocals and instruments",
+        "Cost": "Free plan",
+        "links": [
+         {
+          "text": "Moises",
+          "url": "https://moises.ai"
          }
         ]
        },
@@ -266,6 +255,17 @@
           "url": "https://pixabay.com"
          }
         ]
+       },
+       {
+        "Tool": "Vocal Remover",
+        "Good for": "Quick vocal removal",
+        "Cost": "Free plan",
+        "links": [
+         {
+          "text": "Vocal Remover",
+          "url": "https://vocalremover.org"
+         }
+        ]
        }
       ]
      ]
@@ -276,30 +276,6 @@
      "text": "",
      "tables": [
       [
-       {
-        "Tool": "Kokoro",
-        "Good for": "Small, fast speech model on your own computer",
-        "Cost": "Open source, Apache-2.0",
-        "Watch out for": "",
-        "links": [
-         {
-          "text": "Kokoro",
-          "url": "https://github.com/hexgrad/kokoro"
-         }
-        ]
-       },
-       {
-        "Tool": "Piper",
-        "Good for": "Speech without internet",
-        "Cost": "Open source, GPL-3.0",
-        "Watch out for": "Each voice has its own licence",
-        "links": [
-         {
-          "text": "Piper",
-          "url": "https://github.com/OHF-Voice/piper1-gpl"
-         }
-        ]
-       },
        {
         "Tool": "AllTalk",
         "Good for": "Speech with a web page, works with SillyTavern",
@@ -323,6 +299,30 @@
           "url": "https://github.com/rany2/edge-tts"
          }
         ]
+       },
+       {
+        "Tool": "Kokoro",
+        "Good for": "Small, fast speech model on your own computer",
+        "Cost": "Open source, Apache-2.0",
+        "Watch out for": "",
+        "links": [
+         {
+          "text": "Kokoro",
+          "url": "https://github.com/hexgrad/kokoro"
+         }
+        ]
+       },
+       {
+        "Tool": "Piper",
+        "Good for": "Speech without internet",
+        "Cost": "Open source, GPL-3.0",
+        "Watch out for": "Each voice has its own licence",
+        "links": [
+         {
+          "text": "Piper",
+          "url": "https://github.com/OHF-Voice/piper1-gpl"
+         }
+        ]
        }
       ]
      ]
@@ -333,61 +333,6 @@
      "text": "",
      "tables": [
       [
-       {
-        "Tool": "Gemini",
-        "Good for": "Images and edits by chat",
-        "Cost": "Free plan",
-        "links": [
-         {
-          "text": "Gemini",
-          "url": "https://gemini.google.com"
-         }
-        ]
-       },
-       {
-        "Tool": "Grok",
-        "Good for": "Images and short clips",
-        "Cost": "Free plan",
-        "links": [
-         {
-          "text": "Grok",
-          "url": "https://grok.com"
-         }
-        ]
-       },
-       {
-        "Tool": "ChatGPT",
-        "Good for": "Images with readable text",
-        "Cost": "Free plan",
-        "links": [
-         {
-          "text": "ChatGPT",
-          "url": "https://chatgpt.com"
-         }
-        ]
-       },
-       {
-        "Tool": "Leonardo",
-        "Good for": "Art styles and game assets",
-        "Cost": "Free plan",
-        "links": [
-         {
-          "text": "Leonardo",
-          "url": "https://leonardo.ai"
-         }
-        ]
-       },
-       {
-        "Tool": "Krea",
-        "Good for": "Live image generation and upscaling",
-        "Cost": "Free plan",
-        "links": [
-         {
-          "text": "Krea",
-          "url": "https://www.krea.ai"
-         }
-        ]
-       },
        {
         "Tool": "Adobe Firefly",
         "Good for": "Images and design edits",
@@ -411,24 +356,13 @@
         ]
        },
        {
-        "Tool": "Photopea",
-        "Good for": "Photoshop-style editing in the browser",
-        "Cost": "Free with ads",
+        "Tool": "ChatGPT",
+        "Good for": "Images with readable text",
+        "Cost": "Free plan",
         "links": [
          {
-          "text": "Photopea",
-          "url": "https://www.photopea.com"
-         }
-        ]
-       },
-       {
-        "Tool": "GIMP",
-        "Good for": "Full image editor",
-        "Cost": "Free, open source",
-        "links": [
-         {
-          "text": "GIMP",
-          "url": "https://www.gimp.org"
+          "text": "ChatGPT",
+          "url": "https://chatgpt.com"
          }
         ]
        },
@@ -444,17 +378,6 @@
         ]
        },
        {
-        "Tool": "Stable Diffusion web UI",
-        "Good for": "Images on your own computer",
-        "Cost": "Open source, AGPL-3.0",
-        "links": [
-         {
-          "text": "Stable Diffusion web UI",
-          "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui"
-         }
-        ]
-       },
-       {
         "Tool": "Forge",
         "Good for": "A faster version of the web UI",
         "Cost": "Open source, AGPL-3.0",
@@ -466,13 +389,68 @@
         ]
        },
        {
-        "Tool": "Upscayl",
-        "Good for": "Making pictures larger and sharper",
-        "Cost": "Open source, AGPL-3.0",
+        "Tool": "Gemini",
+        "Good for": "Images and edits by chat",
+        "Cost": "Free plan",
         "links": [
          {
-          "text": "Upscayl",
-          "url": "https://github.com/upscayl/upscayl"
+          "text": "Gemini",
+          "url": "https://gemini.google.com"
+         }
+        ]
+       },
+       {
+        "Tool": "GIMP",
+        "Good for": "Full image editor",
+        "Cost": "Free, open source",
+        "links": [
+         {
+          "text": "GIMP",
+          "url": "https://www.gimp.org"
+         }
+        ]
+       },
+       {
+        "Tool": "Grok",
+        "Good for": "Images and short clips",
+        "Cost": "Free plan",
+        "links": [
+         {
+          "text": "Grok",
+          "url": "https://grok.com"
+         }
+        ]
+       },
+       {
+        "Tool": "Krea",
+        "Good for": "Live image generation and upscaling",
+        "Cost": "Free plan",
+        "links": [
+         {
+          "text": "Krea",
+          "url": "https://www.krea.ai"
+         }
+        ]
+       },
+       {
+        "Tool": "Leonardo",
+        "Good for": "Art styles and game assets",
+        "Cost": "Free plan",
+        "links": [
+         {
+          "text": "Leonardo",
+          "url": "https://leonardo.ai"
+         }
+        ]
+       },
+       {
+        "Tool": "Photopea",
+        "Good for": "Photoshop-style editing in the browser",
+        "Cost": "Free with ads",
+        "links": [
+         {
+          "text": "Photopea",
+          "url": "https://www.photopea.com"
          }
         ]
        },
@@ -486,6 +464,28 @@
           "url": "https://github.com/pollinations/pollinations"
          }
         ]
+       },
+       {
+        "Tool": "Stable Diffusion web UI",
+        "Good for": "Images on your own computer",
+        "Cost": "Open source, AGPL-3.0",
+        "links": [
+         {
+          "text": "Stable Diffusion web UI",
+          "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui"
+         }
+        ]
+       },
+       {
+        "Tool": "Upscayl",
+        "Good for": "Making pictures larger and sharper",
+        "Cost": "Open source, AGPL-3.0",
+        "links": [
+         {
+          "text": "Upscayl",
+          "url": "https://github.com/upscayl/upscayl"
+         }
+        ]
        }
       ]
      ]
@@ -497,61 +497,6 @@
      "tables": [
       [
        {
-        "Tool": "Google Flow",
-        "Good for": "Short film clips",
-        "Cost": "Free plan",
-        "links": [
-         {
-          "text": "Google Flow",
-          "url": "https://flow.google.com"
-         }
-        ]
-       },
-       {
-        "Tool": "Kling",
-        "Good for": "Turning stills into video",
-        "Cost": "Free plan",
-        "links": [
-         {
-          "text": "Kling",
-          "url": "https://kling.ai"
-         }
-        ]
-       },
-       {
-        "Tool": "PixVerse",
-        "Good for": "Short, stylised clips",
-        "Cost": "Free plan",
-        "links": [
-         {
-          "text": "PixVerse",
-          "url": "https://pixverse.ai"
-         }
-        ]
-       },
-       {
-        "Tool": "Runway",
-        "Good for": "Video generation and editing",
-        "Cost": "Trial credits",
-        "links": [
-         {
-          "text": "Runway",
-          "url": "https://runway.com"
-         }
-        ]
-       },
-       {
-        "Tool": "Wan 2.2",
-        "Good for": "Video on your own computer",
-        "Cost": "Open source, Apache-2.0",
-        "links": [
-         {
-          "text": "Wan 2.2",
-          "url": "https://github.com/Wan-Video/Wan2.2"
-         }
-        ]
-       },
-       {
         "Tool": "CapCut",
         "Good for": "Shorts, captions and quick edits",
         "Cost": "Free plan",
@@ -559,50 +504,6 @@
          {
           "text": "CapCut",
           "url": "https://www.capcut.com"
-         }
-        ]
-       },
-       {
-        "Tool": "Descript",
-        "Good for": "Editing video by editing the text",
-        "Cost": "Free plan",
-        "links": [
-         {
-          "text": "Descript",
-          "url": "https://www.descript.com"
-         }
-        ]
-       },
-       {
-        "Tool": "DaVinci Resolve",
-        "Good for": "Professional editing and colour",
-        "Cost": "Free version",
-        "links": [
-         {
-          "text": "DaVinci Resolve",
-          "url": "https://www.blackmagicdesign.com/products/davinciresolve"
-         }
-        ]
-       },
-       {
-        "Tool": "Kdenlive",
-        "Good for": "Video editing",
-        "Cost": "Free, open source",
-        "links": [
-         {
-          "text": "Kdenlive",
-          "url": "https://kdenlive.org"
-         }
-        ]
-       },
-       {
-        "Tool": "Shotcut",
-        "Good for": "Simple video editing",
-        "Cost": "Open source, GPL-3.0",
-        "links": [
-         {
-          "text": "Shotcut",
-          "url": "https://github.com/mltframework/shotcut"
          }
         ]
        },
@@ -618,6 +519,28 @@
         ]
        },
        {
+        "Tool": "DaVinci Resolve",
+        "Good for": "Professional editing and colour",
+        "Cost": "Free version",
+        "links": [
+         {
+          "text": "DaVinci Resolve",
+          "url": "https://www.blackmagicdesign.com/products/davinciresolve"
+         }
+        ]
+       },
+       {
+        "Tool": "Descript",
+        "Good for": "Editing video by editing the text",
+        "Cost": "Free plan",
+        "links": [
+         {
+          "text": "Descript",
+          "url": "https://www.descript.com"
+         }
+        ]
+       },
+       {
         "Tool": "FFmpeg",
         "Good for": "Converting, joining and looping from the command line",
         "Cost": "Free, open source",
@@ -625,6 +548,39 @@
          {
           "text": "FFmpeg",
           "url": "https://ffmpeg.org"
+         }
+        ]
+       },
+       {
+        "Tool": "Google Flow",
+        "Good for": "Short film clips",
+        "Cost": "Free plan",
+        "links": [
+         {
+          "text": "Google Flow",
+          "url": "https://flow.google.com"
+         }
+        ]
+       },
+       {
+        "Tool": "Kdenlive",
+        "Good for": "Video editing",
+        "Cost": "Free, open source",
+        "links": [
+         {
+          "text": "Kdenlive",
+          "url": "https://kdenlive.org"
+         }
+        ]
+       },
+       {
+        "Tool": "Kling",
+        "Good for": "Turning stills into video",
+        "Cost": "Free plan",
+        "links": [
+         {
+          "text": "Kling",
+          "url": "https://kling.ai"
          }
         ]
        },
@@ -662,6 +618,39 @@
         ]
        },
        {
+        "Tool": "PixVerse",
+        "Good for": "Short, stylised clips",
+        "Cost": "Free plan",
+        "links": [
+         {
+          "text": "PixVerse",
+          "url": "https://pixverse.ai"
+         }
+        ]
+       },
+       {
+        "Tool": "Runway",
+        "Good for": "Video generation and editing",
+        "Cost": "Trial credits",
+        "links": [
+         {
+          "text": "Runway",
+          "url": "https://runway.com"
+         }
+        ]
+       },
+       {
+        "Tool": "Shotcut",
+        "Good for": "Simple video editing",
+        "Cost": "Open source, GPL-3.0",
+        "links": [
+         {
+          "text": "Shotcut",
+          "url": "https://github.com/mltframework/shotcut"
+         }
+        ]
+       },
+       {
         "Tool": "slopcore toolkit",
         "Good for": "Complete music videos with Claude Code",
         "Cost": "Toolkit is MIT. The maker estimates $300 to $450 in video costs for a four-minute song",
@@ -669,6 +658,17 @@
          {
           "text": "slopcore toolkit",
           "url": "https://github.com/obie/slopcore"
+         }
+        ]
+       },
+       {
+        "Tool": "Wan 2.2",
+        "Good for": "Video on your own computer",
+        "Cost": "Open source, Apache-2.0",
+        "links": [
+         {
+          "text": "Wan 2.2",
+          "url": "https://github.com/Wan-Video/Wan2.2"
          }
         ]
        }
@@ -704,13 +704,13 @@
         ]
        },
        {
-        "Tool": "Hugging Face Spaces",
-        "Good for": "Trying thousands of AI demos",
-        "Cost": "Many are free",
+        "Tool": "ArtBot for Stable Diffusion",
+        "Good for": "Another image page for the AI Horde",
+        "Cost": "Free",
         "links": [
          {
-          "text": "Hugging Face Spaces",
-          "url": "https://huggingface.co/spaces"
+          "text": "ArtBot for Stable Diffusion",
+          "url": "https://artbot.site"
          }
         ]
        },
@@ -726,13 +726,13 @@
         ]
        },
        {
-        "Tool": "ArtBot for Stable Diffusion",
-        "Good for": "Another image page for the AI Horde",
-        "Cost": "Free",
+        "Tool": "Hugging Face Spaces",
+        "Good for": "Trying thousands of AI demos",
+        "Cost": "Many are free",
         "links": [
          {
-          "text": "ArtBot for Stable Diffusion",
-          "url": "https://artbot.site"
+          "text": "Hugging Face Spaces",
+          "url": "https://huggingface.co/spaces"
          }
         ]
        }
@@ -746,68 +746,24 @@
      "tables": [
       [
        {
-        "Tool": "Claude",
-        "Good for": "Long texts, planning and code",
-        "Cost": "Free plan",
+        "Tool": "AI music prompts skill",
+        "Good for": "Better music prompts",
+        "Cost": "Open source, MIT",
         "links": [
          {
-          "text": "Claude",
-          "url": "https://claude.ai"
+          "text": "AI music prompts skill",
+          "url": "https://github.com/0xQuan93/ai-music-prompts-skill"
          }
         ]
        },
        {
-        "Tool": "NotebookLM",
-        "Good for": "Questions about your own documents and lore",
-        "Cost": "Free plan",
+        "Tool": "Augmentoolkit",
+        "Good for": "Making training data from your own texts",
+        "Cost": "Open source, MIT",
         "links": [
          {
-          "text": "NotebookLM",
-          "url": "https://notebooklm.google.com"
-         }
-        ]
-       },
-       {
-        "Tool": "OpenRouter",
-        "Good for": "Many AI models in one place",
-        "Cost": "Some free models",
-        "links": [
-         {
-          "text": "OpenRouter",
-          "url": "https://openrouter.ai"
-         }
-        ]
-       },
-       {
-        "Tool": "Venice",
-        "Good for": "Chat and images with a privacy focus",
-        "Cost": "Free plan",
-        "links": [
-         {
-          "text": "Venice",
-          "url": "https://venice.ai"
-         }
-        ]
-       },
-       {
-        "Tool": "Overchat",
-        "Good for": "Several AI models in one app",
-        "Cost": "Check the site",
-        "links": [
-         {
-          "text": "Overchat",
-          "url": "https://overchat.ai"
-         }
-        ]
-       },
-       {
-        "Tool": "juwel.ai",
-        "Good for": "AI workspace in the browser, still in development",
-        "Cost": "Check the site",
-        "links": [
-         {
-          "text": "juwel.ai",
-          "url": "https://juwel.ai"
+          "text": "Augmentoolkit",
+          "url": "https://github.com/e-p-armstrong/augmentoolkit"
          }
         ]
        },
@@ -827,46 +783,13 @@
         ]
        },
        {
-        "Tool": "Ollama",
-        "Good for": "AI models on your own computer",
-        "Cost": "Open source, MIT",
+        "Tool": "Claude",
+        "Good for": "Long texts, planning and code",
+        "Cost": "Free plan",
         "links": [
          {
-          "text": "Ollama",
-          "url": "https://github.com/ollama/ollama"
-         }
-        ]
-       },
-       {
-        "Tool": "LM Studio",
-        "Good for": "AI models on your own computer, with a friendly window",
-        "Cost": "Free",
-        "links": [
-         {
-          "text": "LM Studio",
-          "url": "https://lmstudio.ai"
-         }
-        ]
-       },
-       {
-        "Tool": "KoboldCpp",
-        "Good for": "Story writing with a local model, one file to start",
-        "Cost": "Open source, AGPL-3.0",
-        "links": [
-         {
-          "text": "KoboldCpp",
-          "url": "https://github.com/LostRuins/koboldcpp"
-         }
-        ]
-       },
-       {
-        "Tool": "KoboldAI Lite",
-        "Good for": "Story writing in the browser, also through the AI Horde",
-        "Cost": "Open source, AGPL-3.0",
-        "links": [
-         {
-          "text": "KoboldAI Lite",
-          "url": "https://github.com/LostRuins/lite.koboldai.net"
+          "text": "Claude",
+          "url": "https://claude.ai"
          }
         ]
        },
@@ -882,13 +805,90 @@
         ]
        },
        {
-        "Tool": "Augmentoolkit",
-        "Good for": "Making training data from your own texts",
+        "Tool": "juwel.ai",
+        "Good for": "AI workspace in the browser, still in development",
+        "Cost": "Check the site",
+        "links": [
+         {
+          "text": "juwel.ai",
+          "url": "https://juwel.ai"
+         }
+        ]
+       },
+       {
+        "Tool": "KoboldAI Lite",
+        "Good for": "Story writing in the browser, also through the AI Horde",
+        "Cost": "Open source, AGPL-3.0",
+        "links": [
+         {
+          "text": "KoboldAI Lite",
+          "url": "https://github.com/LostRuins/lite.koboldai.net"
+         }
+        ]
+       },
+       {
+        "Tool": "KoboldCpp",
+        "Good for": "Story writing with a local model, one file to start",
+        "Cost": "Open source, AGPL-3.0",
+        "links": [
+         {
+          "text": "KoboldCpp",
+          "url": "https://github.com/LostRuins/koboldcpp"
+         }
+        ]
+       },
+       {
+        "Tool": "LM Studio",
+        "Good for": "AI models on your own computer, with a friendly window",
+        "Cost": "Free",
+        "links": [
+         {
+          "text": "LM Studio",
+          "url": "https://lmstudio.ai"
+         }
+        ]
+       },
+       {
+        "Tool": "NotebookLM",
+        "Good for": "Questions about your own documents and lore",
+        "Cost": "Free plan",
+        "links": [
+         {
+          "text": "NotebookLM",
+          "url": "https://notebooklm.google.com"
+         }
+        ]
+       },
+       {
+        "Tool": "Ollama",
+        "Good for": "AI models on your own computer",
         "Cost": "Open source, MIT",
         "links": [
          {
-          "text": "Augmentoolkit",
-          "url": "https://github.com/e-p-armstrong/augmentoolkit"
+          "text": "Ollama",
+          "url": "https://github.com/ollama/ollama"
+         }
+        ]
+       },
+       {
+        "Tool": "OpenRouter",
+        "Good for": "Many AI models in one place",
+        "Cost": "Some free models",
+        "links": [
+         {
+          "text": "OpenRouter",
+          "url": "https://openrouter.ai"
+         }
+        ]
+       },
+       {
+        "Tool": "Overchat",
+        "Good for": "Several AI models in one app",
+        "Cost": "Check the site",
+        "links": [
+         {
+          "text": "Overchat",
+          "url": "https://overchat.ai"
          }
         ]
        },
@@ -904,13 +904,13 @@
         ]
        },
        {
-        "Tool": "AI music prompts skill",
-        "Good for": "Better music prompts",
-        "Cost": "Open source, MIT",
+        "Tool": "Venice",
+        "Good for": "Chat and images with a privacy focus",
+        "Cost": "Free plan",
         "links": [
          {
-          "text": "AI music prompts skill",
-          "url": "https://github.com/0xQuan93/ai-music-prompts-skill"
+          "text": "Venice",
+          "url": "https://venice.ai"
          }
         ]
        }
@@ -924,13 +924,13 @@
      "tables": [
       [
        {
-        "Tool": "SillyTavern",
-        "Good for": "Character chats with your own model",
+        "Tool": "Agnaistic",
+        "Good for": "Character chats with several people",
         "Cost": "Open source, AGPL-3.0",
         "links": [
          {
-          "text": "SillyTavern",
-          "url": "https://github.com/SillyTavern/SillyTavern"
+          "text": "Agnaistic",
+          "url": "https://github.com/agnaistic/agnai"
          }
         ]
        },
@@ -946,39 +946,6 @@
         ]
        },
        {
-        "Tool": "RisuAI",
-        "Good for": "Character chats, another way to test your cards",
-        "Cost": "Open source, GPL-3.0",
-        "links": [
-         {
-          "text": "RisuAI",
-          "url": "https://github.com/kwaroran/RisuAI"
-         }
-        ]
-       },
-       {
-        "Tool": "Agnaistic",
-        "Good for": "Character chats with several people",
-        "Cost": "Open source, AGPL-3.0",
-        "links": [
-         {
-          "text": "Agnaistic",
-          "url": "https://github.com/agnaistic/agnai"
-         }
-        ]
-       },
-       {
-        "Tool": "Ginger",
-        "Good for": "Making character cards on Windows",
-        "Cost": "Open source, MIT",
-        "links": [
-         {
-          "text": "Ginger",
-          "url": "https://github.com/DominaeDev/ginger"
-         }
-        ]
-       },
-       {
         "Tool": "Chub",
         "Good for": "Finding and sharing character cards. Has adult content",
         "Cost": "Free plan",
@@ -990,13 +957,13 @@
         ]
        },
        {
-        "Tool": "Godot",
-        "Good for": "Making games",
-        "Cost": "Free, open source",
+        "Tool": "Dialogic",
+        "Good for": "Conversations and visual novels in Godot",
+        "Cost": "Open source, MIT",
         "links": [
          {
-          "text": "Godot",
-          "url": "https://godotengine.org"
+          "text": "Dialogic",
+          "url": "https://github.com/dialogic-godot/dialogic"
          }
         ]
        },
@@ -1012,13 +979,46 @@
         ]
        },
        {
-        "Tool": "Dialogic",
-        "Good for": "Conversations and visual novels in Godot",
+        "Tool": "Ginger",
+        "Good for": "Making character cards on Windows",
         "Cost": "Open source, MIT",
         "links": [
          {
-          "text": "Dialogic",
-          "url": "https://github.com/dialogic-godot/dialogic"
+          "text": "Ginger",
+          "url": "https://github.com/DominaeDev/ginger"
+         }
+        ]
+       },
+       {
+        "Tool": "Godot",
+        "Good for": "Making games",
+        "Cost": "Free, open source",
+        "links": [
+         {
+          "text": "Godot",
+          "url": "https://godotengine.org"
+         }
+        ]
+       },
+       {
+        "Tool": "RisuAI",
+        "Good for": "Character chats, another way to test your cards",
+        "Cost": "Open source, GPL-3.0",
+        "links": [
+         {
+          "text": "RisuAI",
+          "url": "https://github.com/kwaroran/RisuAI"
+         }
+        ]
+       },
+       {
+        "Tool": "SillyTavern",
+        "Good for": "Character chats with your own model",
+        "Cost": "Open source, AGPL-3.0",
+        "links": [
+         {
+          "text": "SillyTavern",
+          "url": "https://github.com/SillyTavern/SillyTavern"
          }
         ]
        },
@@ -1043,6 +1043,16 @@
      "tables": [
       [
        {
+        "Place": "AethrMusik",
+        "Good for": "Streaming and selling music, AI music welcome",
+        "links": [
+         {
+          "text": "AethrMusik",
+          "url": "https://aethrmusik.com"
+         }
+        ]
+       },
+       {
         "Place": "AI Slop FM",
         "Good for": "Getting your song on the radio and rated by listeners",
         "links": [
@@ -1053,22 +1063,12 @@
         ]
        },
        {
-        "Place": "Slop TV",
-        "Good for": "Getting your video on a TV-style channel",
+        "Place": "Gumroad",
+        "Good for": "Selling digital files. Takes a fee per sale",
         "links": [
          {
-          "text": "Slop TV",
-          "url": "https://theslopshow.com/tv/"
-         }
-        ]
-       },
-       {
-        "Place": "AethrMusik",
-        "Good for": "Streaming and selling music, AI music welcome",
-        "links": [
-         {
-          "text": "AethrMusik",
-          "url": "https://aethrmusik.com"
+          "text": "Gumroad",
+          "url": "https://gumroad.com"
          }
         ]
        },
@@ -1093,30 +1093,6 @@
         ]
        },
        {
-        "Place": "Gumroad",
-        "Good for": "Selling digital files. Takes a fee per sale",
-        "links": [
-         {
-          "text": "Gumroad",
-          "url": "https://gumroad.com"
-         }
-        ]
-       },
-       {
-        "Place": "SoundCloud, Audiomack",
-        "Good for": "Music",
-        "links": [
-         {
-          "text": "SoundCloud",
-          "url": "https://soundcloud.com"
-         },
-         {
-          "text": "Audiomack",
-          "url": "https://audiomack.com"
-         }
-        ]
-       },
-       {
         "Place": "Pixiv, DeviantArt, Pinterest",
         "Good for": "Images. Label AI work where the site asks for it",
         "links": [
@@ -1131,6 +1107,30 @@
          {
           "text": "Pinterest",
           "url": "https://www.pinterest.com"
+         }
+        ]
+       },
+       {
+        "Place": "Slop TV",
+        "Good for": "Getting your video on a TV-style channel",
+        "links": [
+         {
+          "text": "Slop TV",
+          "url": "https://theslopshow.com/tv/"
+         }
+        ]
+       },
+       {
+        "Place": "SoundCloud, Audiomack",
+        "Good for": "Music",
+        "links": [
+         {
+          "text": "SoundCloud",
+          "url": "https://soundcloud.com"
+         },
+         {
+          "text": "Audiomack",
+          "url": "https://audiomack.com"
          }
         ]
        }
@@ -1155,13 +1155,13 @@
         ]
        },
        {
-        "Tool": "YouTube Studio",
-        "Good for": "Publishing and statistics",
-        "Cost": "Free",
+        "Tool": "Carrd",
+        "Good for": "Simple one-page websites",
+        "Cost": "Free plan",
         "links": [
          {
-          "text": "YouTube Studio",
-          "url": "https://studio.youtube.com"
+          "text": "Carrd",
+          "url": "https://carrd.co"
          }
         ]
        },
@@ -1188,17 +1188,6 @@
         ]
        },
        {
-        "Tool": "Carrd",
-        "Good for": "Simple one-page websites",
-        "Cost": "Free plan",
-        "links": [
-         {
-          "text": "Carrd",
-          "url": "https://carrd.co"
-         }
-        ]
-       },
-       {
         "Tool": "Microsoft Clarity",
         "Good for": "Seeing how visitors use your site",
         "Cost": "Free. Tell visitors about it",
@@ -1206,6 +1195,17 @@
          {
           "text": "Microsoft Clarity",
           "url": "https://clarity.microsoft.com"
+         }
+        ]
+       },
+       {
+        "Tool": "YouTube Studio",
+        "Good for": "Publishing and statistics",
+        "Cost": "Free",
+        "links": [
+         {
+          "text": "YouTube Studio",
+          "url": "https://studio.youtube.com"
          }
         ]
        }
@@ -1239,6 +1239,17 @@
      "tables": [
       [
        {
+        "Tool": "Mysterium VPN",
+        "Good for": "A VPN that runs through people's home connections in over 100 countries",
+        "Cost": "Paid, 30 days money back",
+        "links": [
+         {
+          "text": "Mysterium VPN",
+          "url": "https://www.mysteriumvpn.com"
+         }
+        ]
+       },
+       {
         "Tool": "Proton VPN",
         "Good for": "Everyday use, without ads",
         "Cost": "Free plan",
@@ -1259,17 +1270,6 @@
           "url": "https://www.torproject.org/download/"
          }
         ]
-       },
-       {
-        "Tool": "Mysterium VPN",
-        "Good for": "A VPN that runs through people's home connections in over 100 countries",
-        "Cost": "Paid, 30 days money back",
-        "links": [
-         {
-          "text": "Mysterium VPN",
-          "url": "https://www.mysteriumvpn.com"
-         }
-        ]
        }
       ]
      ]
@@ -1281,23 +1281,27 @@
      "tables": [
       [
        {
-        "Tool": "JungleTV",
-        "Good for": "Watching the same YouTube queue in sync with others, run by the Banano community. Code",
-        "Cost": "Free to watch. Adding a video costs Banano",
+        "Tool": "ChainGPT NFT Generator",
+        "Good for": "Making AI pictures and turning them into NFTs. ChainGPT also has a crypto chatbot and a smart contract checker. Code.",
+        "Cost": "Free plan for pictures. Publishing an NFT can cost network fees",
         "links": [
          {
-          "text": "JungleTV",
-          "url": "https://jungletv.live"
+          "text": "ChainGPT NFT Generator",
+          "url": "https://nft.chaingpt.org"
+         },
+         {
+          "text": "ChainGPT",
+          "url": "https://www.chaingpt.org"
          },
          {
           "text": "Code",
-          "url": "https://github.com/tnyim/jungletv"
+          "url": "https://github.com/ChainGPT-org"
          }
         ]
        },
        {
         "Tool": "CryptoVision",
-        "Good for": "The same idea, with Nano",
+        "Good for": "Watching the same videos as others, like JungleTV, but with Nano",
         "Cost": "Free to watch. Adding a video costs Nano",
         "links": [
          {
@@ -1322,6 +1326,21 @@
         ]
        },
        {
+        "Tool": "JungleTV",
+        "Good for": "Watching the same YouTube queue in sync with others, run by the Banano community. Code",
+        "Cost": "Free to watch. Adding a video costs Banano",
+        "links": [
+         {
+          "text": "JungleTV",
+          "url": "https://jungletv.live"
+         },
+         {
+          "text": "Code",
+          "url": "https://github.com/tnyim/jungletv"
+         }
+        ]
+       },
+       {
         "Tool": "MystNodes",
         "Good for": "Sharing your spare internet connection with the Mysterium network, the one behind Mysterium VPN, for small rewards. Code. Read this first: strangers go online through your address, and what they do can look like it was you. Check your internet provider's rules, and only use a connection that's yours",
         "Cost": "Free, open source, GPL-3.0",
@@ -1335,25 +1354,6 @@
           "url": "https://github.com/mysteriumnetwork/node"
          }
         ]
-       },
-       {
-        "Tool": "ChainGPT NFT Generator",
-        "Good for": "Making AI pictures and turning them into NFTs. ChainGPT also has a crypto chatbot and a smart contract checker. Code.",
-        "Cost": "Free plan for pictures. Publishing an NFT can cost network fees",
-        "links": [
-         {
-          "text": "ChainGPT NFT Generator",
-          "url": "https://nft.chaingpt.org"
-         },
-         {
-          "text": "ChainGPT",
-          "url": "https://www.chaingpt.org"
-         },
-         {
-          "text": "Code",
-          "url": "https://github.com/ChainGPT-org"
-         }
-        ]
        }
       ]
      ]
@@ -1364,6 +1364,21 @@
      "text": "Made by Milscap (WSFM). They run in your browser or on your own computer.",
      "tables": [
       [
+       {
+        "Tool": "Character Card Tools",
+        "Good for": "Making, checking and converting character cards. Code",
+        "Cost": "Free",
+        "links": [
+         {
+          "text": "Character Card Tools",
+          "url": "https://pacslim.github.io/character-card-tools/"
+         },
+         {
+          "text": "Code",
+          "url": "https://github.com/pacslim/character-card-tools"
+         }
+        ]
+       },
        {
         "Tool": "Hatchlands",
         "Good for": "A small artificial-life game: hatch, teach and raise creatures. Code",
@@ -1376,6 +1391,28 @@
          {
           "text": "Code",
           "url": "https://github.com/pacslim/hatchlands"
+         }
+        ]
+       },
+       {
+        "Tool": "Second Life and OpenSim scripts",
+        "Good for": "Characters who chat in your own OpenSim world",
+        "Cost": "Free",
+        "links": [
+         {
+          "text": "Second Life and OpenSim scripts",
+          "url": "https://github.com/pacslim/Secondlife-s-LSL-Scripts"
+         }
+        ]
+       },
+       {
+        "Tool": "Still to Loop",
+        "Good for": "Turning a still picture into a looping animation",
+        "Cost": "Free",
+        "links": [
+         {
+          "text": "Still to Loop",
+          "url": "https://github.com/pacslim/still-to-loop"
          }
         ]
        },
@@ -1393,43 +1430,6 @@
           "url": "https://github.com/pacslim/wsfm-magick-lab"
          }
         ]
-       },
-       {
-        "Tool": "Character Card Tools",
-        "Good for": "Making, checking and converting character cards. Code",
-        "Cost": "Free",
-        "links": [
-         {
-          "text": "Character Card Tools",
-          "url": "https://pacslim.github.io/character-card-tools/"
-         },
-         {
-          "text": "Code",
-          "url": "https://github.com/pacslim/character-card-tools"
-         }
-        ]
-       },
-       {
-        "Tool": "Still to Loop",
-        "Good for": "Turning a still picture into a looping animation",
-        "Cost": "Free",
-        "links": [
-         {
-          "text": "Still to Loop",
-          "url": "https://github.com/pacslim/still-to-loop"
-         }
-        ]
-       },
-       {
-        "Tool": "Second Life and OpenSim scripts",
-        "Good for": "Characters who chat in your own OpenSim world",
-        "Cost": "Free",
-        "links": [
-         {
-          "text": "Second Life and OpenSim scripts",
-          "url": "https://github.com/pacslim/Secondlife-s-LSL-Scripts"
-         }
-        ]
        }
       ]
      ]
@@ -1441,24 +1441,13 @@
      "tables": [
       [
        {
-        "Repo": "CharCardStudio",
-        "Good for": "Writing cards with AI inside SillyTavern",
-        "Licence": "MIT",
+        "Repo": "AI Horde",
+        "Good for": "The code behind the AI Horde",
+        "Licence": "AGPL-3.0",
         "links": [
          {
-          "text": "CharCardStudio",
-          "url": "https://github.com/MMKAVERAPPA/SillyTavern-CharCardStudio"
-         }
-        ]
-       },
-       {
-        "Repo": "Character Card Skill",
-        "Good for": "Teaching an AI agent to build cards",
-        "Licence": "MIT",
-        "links": [
-         {
-          "text": "Character Card Skill",
-          "url": "https://github.com/Ge0408/sillytavern-character-card-skill"
+          "text": "AI Horde",
+          "url": "https://github.com/Haidra-Org/AI-Horde"
          }
         ]
        },
@@ -1470,28 +1459,6 @@
          {
           "text": "Card Maker Skill",
           "url": "https://github.com/shao24699-hue/sillytavern-card-maker-skill"
-         }
-        ]
-       },
-       {
-        "Repo": "Character Generator",
-        "Good for": "Generating cards in SillyTavern",
-        "Licence": "MIT",
-        "links": [
-         {
-          "text": "Character Generator",
-          "url": "https://github.com/cha1latte/sillytavern-character-generator"
-         }
-        ]
-       },
-       {
-        "Repo": "CCEditor",
-        "Good for": "Editing cards in the browser",
-        "Licence": "AGPL-3.0",
-        "links": [
-         {
-          "text": "CCEditor",
-          "url": "https://github.com/lenML/CCEditor"
          }
         ]
        },
@@ -1518,6 +1485,50 @@
         ]
        },
        {
+        "Repo": "CCEditor",
+        "Good for": "Editing cards in the browser",
+        "Licence": "AGPL-3.0",
+        "links": [
+         {
+          "text": "CCEditor",
+          "url": "https://github.com/lenML/CCEditor"
+         }
+        ]
+       },
+       {
+        "Repo": "Character Card Skill",
+        "Good for": "Teaching an AI agent to build cards",
+        "Licence": "MIT",
+        "links": [
+         {
+          "text": "Character Card Skill",
+          "url": "https://github.com/Ge0408/sillytavern-character-card-skill"
+         }
+        ]
+       },
+       {
+        "Repo": "Character Generator",
+        "Good for": "Generating cards in SillyTavern",
+        "Licence": "MIT",
+        "links": [
+         {
+          "text": "Character Generator",
+          "url": "https://github.com/cha1latte/sillytavern-character-generator"
+         }
+        ]
+       },
+       {
+        "Repo": "CharCardStudio",
+        "Good for": "Writing cards with AI inside SillyTavern",
+        "Licence": "MIT",
+        "links": [
+         {
+          "text": "CharCardStudio",
+          "url": "https://github.com/MMKAVERAPPA/SillyTavern-CharCardStudio"
+         }
+        ]
+       },
+       {
         "Repo": "Guided Generations",
         "Good for": "Steering replies in SillyTavern",
         "Licence": "GPL-3.0",
@@ -1536,17 +1547,6 @@
          {
           "text": "LALib",
           "url": "https://github.com/LenAnderson/SillyTavern-LALib"
-         }
-        ]
-       },
-       {
-        "Repo": "AI Horde",
-        "Good for": "The code behind the AI Horde",
-        "Licence": "AGPL-3.0",
-        "links": [
-         {
-          "text": "AI Horde",
-          "url": "https://github.com/Haidra-Org/AI-Horde"
          }
         ]
        },
@@ -1939,124 +1939,6 @@
      "tables": [
       [
        {
-        "Hashtag": "#FellowshipOfTheSlop",
-        "Use it for": "Anything you make or share with the Fellowship",
-        "Search elsewhere": "GitHub · Web",
-        "links": [
-         {
-          "text": "#FellowshipOfTheSlop",
-          "url": "https://x.com/hashtag/FellowshipOfTheSlop"
-         },
-         {
-          "text": "GitHub",
-          "url": "https://github.com/search?q=FellowshipOfTheSlop+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories"
-         },
-         {
-          "text": "Web",
-          "url": "https://duckduckgo.com/?q=%22FellowshipOfTheSlop%22"
-         }
-        ]
-       },
-       {
-        "Hashtag": "#TheFellowshipOfTheSlop",
-        "Use it for": "The same, with \"The\". The one above is used far more",
-        "Search elsewhere": "GitHub · Web",
-        "links": [
-         {
-          "text": "#TheFellowshipOfTheSlop",
-          "url": "https://x.com/hashtag/TheFellowshipOfTheSlop"
-         },
-         {
-          "text": "GitHub",
-          "url": "https://github.com/search?q=TheFellowshipOfTheSlop+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories"
-         },
-         {
-          "text": "Web",
-          "url": "https://duckduckgo.com/?q=%22TheFellowshipOfTheSlop%22"
-         }
-        ]
-       },
-       {
-        "Hashtag": "#PromoteOthers",
-        "Use it for": "Putting someone else in the spotlight",
-        "Search elsewhere": "GitHub · Web",
-        "links": [
-         {
-          "text": "#PromoteOthers",
-          "url": "https://x.com/hashtag/PromoteOthers"
-         },
-         {
-          "text": "GitHub",
-          "url": "https://github.com/search?q=PromoteOthers+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories"
-         },
-         {
-          "text": "Web",
-          "url": "https://duckduckgo.com/?q=%22PromoteOthers%22"
-         }
-        ]
-       },
-       {
-        "Hashtag": "#MaidMonday",
-        "Use it for": "Maid pictures on Monday. A wider trend on X that members join",
-        "Search elsewhere": "GitHub · Web",
-        "links": [
-         {
-          "text": "#MaidMonday",
-          "url": "https://x.com/hashtag/MaidMonday"
-         },
-         {
-          "text": "GitHub",
-          "url": "https://github.com/search?q=MaidMonday+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories"
-         },
-         {
-          "text": "Web",
-          "url": "https://duckduckgo.com/?q=%22MaidMonday%22"
-         }
-        ]
-       },
-       {
-        "Hashtag": "#TheSloppening",
-        "Use it for": "The Sloppening, started by Azhati",
-        "Search elsewhere": "GitHub · Web",
-        "links": [
-         {
-          "text": "#TheSloppening",
-          "url": "https://x.com/hashtag/TheSloppening"
-         },
-         {
-          "text": "The Sloppening",
-          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-sloppening-started-by-azhati"
-         },
-         {
-          "text": "GitHub",
-          "url": "https://github.com/search?q=TheSloppening+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories"
-         },
-         {
-          "text": "Web",
-          "url": "https://duckduckgo.com/?q=%22TheSloppening%22"
-         }
-        ]
-       },
-       {
-        "Hashtag": "#SlopcoreAcademy",
-        "Use it for": "Slopcore music and videos, led by Pixie and joined by Pixi",
-        "Search elsewhere": "GitHub · Web",
-        "links": [
-         {
-          "text": "#SlopcoreAcademy",
-          "url": "https://x.com/hashtag/SlopcoreAcademy"
-         },
-         {
-          "text": "GitHub",
-          "url": "https://github.com/search?q=SlopcoreAcademy+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories"
-         },
-         {
-          "text": "Web",
-          "url": "https://duckduckgo.com/?q=%22SlopcoreAcademy%22"
-         }
-        ]
-       },
-       {
         "Hashtag": "#AIart",
         "Use it for": "AI pictures, far beyond the Fellowship",
         "Search elsewhere": "GitHub · Web",
@@ -2112,6 +1994,124 @@
           "url": "https://duckduckgo.com/?q=%22AIvideo%22"
          }
         ]
+       },
+       {
+        "Hashtag": "#FellowshipOfTheSlop",
+        "Use it for": "Anything you make or share with the Fellowship",
+        "Search elsewhere": "GitHub · Web",
+        "links": [
+         {
+          "text": "#FellowshipOfTheSlop",
+          "url": "https://x.com/hashtag/FellowshipOfTheSlop"
+         },
+         {
+          "text": "GitHub",
+          "url": "https://github.com/search?q=FellowshipOfTheSlop+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories"
+         },
+         {
+          "text": "Web",
+          "url": "https://duckduckgo.com/?q=%22FellowshipOfTheSlop%22"
+         }
+        ]
+       },
+       {
+        "Hashtag": "#MaidMonday",
+        "Use it for": "Maid pictures on Monday. A wider trend on X that members join",
+        "Search elsewhere": "GitHub · Web",
+        "links": [
+         {
+          "text": "#MaidMonday",
+          "url": "https://x.com/hashtag/MaidMonday"
+         },
+         {
+          "text": "GitHub",
+          "url": "https://github.com/search?q=MaidMonday+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories"
+         },
+         {
+          "text": "Web",
+          "url": "https://duckduckgo.com/?q=%22MaidMonday%22"
+         }
+        ]
+       },
+       {
+        "Hashtag": "#PromoteOthers",
+        "Use it for": "Putting someone else in the spotlight",
+        "Search elsewhere": "GitHub · Web",
+        "links": [
+         {
+          "text": "#PromoteOthers",
+          "url": "https://x.com/hashtag/PromoteOthers"
+         },
+         {
+          "text": "GitHub",
+          "url": "https://github.com/search?q=PromoteOthers+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories"
+         },
+         {
+          "text": "Web",
+          "url": "https://duckduckgo.com/?q=%22PromoteOthers%22"
+         }
+        ]
+       },
+       {
+        "Hashtag": "#SlopcoreAcademy",
+        "Use it for": "Slopcore music and videos, led by Pixie and joined by Pixi",
+        "Search elsewhere": "GitHub · Web",
+        "links": [
+         {
+          "text": "#SlopcoreAcademy",
+          "url": "https://x.com/hashtag/SlopcoreAcademy"
+         },
+         {
+          "text": "GitHub",
+          "url": "https://github.com/search?q=SlopcoreAcademy+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories"
+         },
+         {
+          "text": "Web",
+          "url": "https://duckduckgo.com/?q=%22SlopcoreAcademy%22"
+         }
+        ]
+       },
+       {
+        "Hashtag": "#TheFellowshipOfTheSlop",
+        "Use it for": "The same, with \"The\". #FellowshipOfTheSlop is used far more",
+        "Search elsewhere": "GitHub · Web",
+        "links": [
+         {
+          "text": "#TheFellowshipOfTheSlop",
+          "url": "https://x.com/hashtag/TheFellowshipOfTheSlop"
+         },
+         {
+          "text": "GitHub",
+          "url": "https://github.com/search?q=TheFellowshipOfTheSlop+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories"
+         },
+         {
+          "text": "Web",
+          "url": "https://duckduckgo.com/?q=%22TheFellowshipOfTheSlop%22"
+         }
+        ]
+       },
+       {
+        "Hashtag": "#TheSloppening",
+        "Use it for": "The Sloppening, started by Azhati",
+        "Search elsewhere": "GitHub · Web",
+        "links": [
+         {
+          "text": "#TheSloppening",
+          "url": "https://x.com/hashtag/TheSloppening"
+         },
+         {
+          "text": "The Sloppening",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-sloppening-started-by-azhati"
+         },
+         {
+          "text": "GitHub",
+          "url": "https://github.com/search?q=TheSloppening+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories"
+         },
+         {
+          "text": "Web",
+          "url": "https://duckduckgo.com/?q=%22TheSloppening%22"
+         }
+        ]
        }
       ]
      ]
@@ -2163,7 +2163,7 @@
     {
      "heading": "Projects",
      "level": 1,
-     "text": "Radio, TV, games, music and shows by makers around the Fellowship. Every entry has a public source. Checked 23 December 2026.\n\n**Go to:** [Open to join](#open-to-join) · [Radio](#radio-and-charts) · [TV](#tv-and-video) · [Playlists](#playlists-and-galleries) · [Games](#games) · [Music](#music) · [Shows](#shows-notes-and-writing) · [Challenges](#challenges)",
+     "text": "Radio, TV, games, music and shows by makers around the Fellowship. Every entry has a public source. Checked 23 December 2026.\n\nAll lists run from A to Z, so nobody stands above anybody else. A, An and The don't count.\n\n**Go to:** [Open to join](#open-to-join) · [Radio](#radio-and-charts) · [TV](#tv-and-video) · [Playlists](#playlists-and-galleries) · [Games](#games) · [Music](#music) · [Shows](#shows-notes-and-writing) · [Tools and sites](#tools-and-sites) · [Challenges](#challenges)",
      "tables": []
     },
     {
@@ -2173,17 +2173,17 @@
      "tables": [
       [
        {
-        "Project": "NEON//SYNTAX open character pack",
-        "By": "Milscap, @RecognizesReal",
-        "How to join": "Four virtual idols with cards, lore, lyrics and prompts. Use them in your work, or draw the first portrait of REN.",
+        "Project": "AethrMusik charts",
+        "By": "AethrMusik, @AethrMusik",
+        "How to join": "Send in songs for the charts and radio stations.",
         "links": [
          {
-          "text": "NEON//SYNTAX open character pack",
-          "url": "https://pacslim.github.io/neon-syntax/"
+          "text": "AethrMusik charts",
+          "url": "https://aethrmusik.com"
          },
          {
-          "text": "@RecognizesReal",
-          "url": "https://x.com/RecognizesReal"
+          "text": "@AethrMusik",
+          "url": "https://x.com/AethrMusik"
          }
         ]
        },
@@ -2203,25 +2203,6 @@
         ]
        },
        {
-        "Project": "The Sloppening",
-        "By": "@Azhati",
-        "How to join": "A shared universe of vintage monster movies. Make a poster, monster, trailer or song. The prompt is in the replies. More",
-        "links": [
-         {
-          "text": "The Sloppening",
-          "url": "https://x.com/Azhati/status/2135695048713162927"
-         },
-         {
-          "text": "@Azhati",
-          "url": "https://x.com/Azhati"
-         },
-         {
-          "text": "More",
-          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-sloppening-started-by-azhati"
-         }
-        ]
-       },
-       {
         "Project": "Familiars music video",
         "By": "@TheWitchSaphire",
         "How to join": "Have a familiar, bot or companion? Reply with a reference sheet to say yes.",
@@ -2233,6 +2214,36 @@
          {
           "text": "@TheWitchSaphire",
           "url": "https://x.com/TheWitchSaphire"
+         }
+        ]
+       },
+       {
+        "Project": "NEON//SYNTAX open character pack",
+        "By": "Milscap, @RecognizesReal",
+        "How to join": "Four virtual idols with cards, lore, lyrics and prompts. Use them in your work, or draw the first portrait of REN.",
+        "links": [
+         {
+          "text": "NEON//SYNTAX open character pack",
+          "url": "https://pacslim.github.io/neon-syntax/"
+         },
+         {
+          "text": "@RecognizesReal",
+          "url": "https://x.com/RecognizesReal"
+         }
+        ]
+       },
+       {
+        "Project": "Operation Main Character Energy",
+        "By": "Dave, @DavidB65036",
+        "How to join": "Show your character as the star of your own world.",
+        "links": [
+         {
+          "text": "Operation Main Character Energy",
+          "url": "https://x.com/DavidB65036/status/2133252434638377347"
+         },
+         {
+          "text": "@DavidB65036",
+          "url": "https://x.com/DavidB65036"
          }
         ]
        },
@@ -2252,17 +2263,6 @@
         ]
        },
        {
-        "Project": "Operation Main Character Energy",
-        "By": "Dave",
-        "How to join": "Show your character as the star of your own world.",
-        "links": [
-         {
-          "text": "Operation Main Character Energy",
-          "url": "https://x.com/DavidB65036/status/2133252434638377347"
-         }
-        ]
-       },
-       {
         "Project": "Slopcore Academy",
         "By": "Pixie, @pixieofficially",
         "How to join": "Skills, collabs and tools for creators. A MySpace-style site is being built.",
@@ -2278,17 +2278,21 @@
         ]
        },
        {
-        "Project": "AethrMusik charts",
-        "By": "AethrMusik, @AethrMusik",
-        "How to join": "Send in songs for the charts and radio stations.",
+        "Project": "The Sloppening",
+        "By": "@Azhati",
+        "How to join": "A shared universe of vintage monster movies. Make a poster, monster, trailer or song. The prompt is in the replies. More",
         "links": [
          {
-          "text": "AethrMusik charts",
-          "url": "https://aethrmusik.com"
+          "text": "The Sloppening",
+          "url": "https://x.com/Azhati/status/2135695048713162927"
          },
          {
-          "text": "@AethrMusik",
-          "url": "https://x.com/AethrMusik"
+          "text": "@Azhati",
+          "url": "https://x.com/Azhati"
+         },
+         {
+          "text": "More",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-sloppening-started-by-azhati"
          }
         ]
        }
@@ -2321,17 +2325,6 @@
         ]
        },
        {
-        "Project": "Slop 40",
-        "By": "AI Slop FM",
-        "What it is": "Weekly chart based on listener ratings, since 15 November 2026.",
-        "links": [
-         {
-          "text": "Slop 40",
-          "url": "https://www.aislop.fm/slop40"
-         }
-        ]
-       },
-       {
         "Project": "Pixie's radio",
         "By": "Pixie, @pixieofficially",
         "What it is": "An artist's own station on AethrMusik.",
@@ -2345,6 +2338,17 @@
           "url": "https://x.com/pixieofficially"
          }
         ]
+       },
+       {
+        "Project": "Slop 40",
+        "By": "AI Slop FM",
+        "What it is": "Weekly chart based on listener ratings, since 15 November 2026.",
+        "links": [
+         {
+          "text": "Slop 40",
+          "url": "https://www.aislop.fm/slop40"
+         }
+        ]
        }
       ]
      ]
@@ -2355,28 +2359,6 @@
      "text": "",
      "tables": [
       [
-       {
-        "Project": "Slop TV",
-        "By": "Slopcable Productions",
-        "What it is": "TV-style channels with AI video. Paste a link to submit, and a moderator approves it.",
-        "links": [
-         {
-          "text": "Slop TV",
-          "url": "https://theslopshow.com/tv/"
-         }
-        ]
-       },
-       {
-        "Project": "The Slop Show",
-        "By": "Slopcable Productions",
-        "What it is": "Full-screen player where you vote AI clips up or down.",
-        "links": [
-         {
-          "text": "The Slop Show",
-          "url": "https://theslopshow.com"
-         }
-        ]
-       },
        {
         "Project": "Blade of Darkness, retold",
         "By": "@megatronagaming",
@@ -2393,32 +2375,17 @@
         ]
        },
        {
-        "Project": "Galactic Kitten Force",
-        "By": "@Geza_belle",
-        "What it is": "Space kittens in short animated episodes.",
+        "Project": "DECOHERENCE: A Mindstorm Saga",
+        "By": "@Decoherence_FLM",
+        "What it is": "Film saga in production, planned for autumn 2028.",
         "links": [
          {
-          "text": "Galactic Kitten Force",
-          "url": "https://x.com/Geza_belle/status/2134451791672848816"
+          "text": "DECOHERENCE: A Mindstorm Saga",
+          "url": "https://x.com/Decoherence_FLM"
          },
          {
-          "text": "@Geza_belle",
-          "url": "https://x.com/Geza_belle"
-         }
-        ]
-       },
-       {
-        "Project": "Slop Park",
-        "By": "Mandelduck Studios, @MandelDuck",
-        "What it is": "Short AI comedy episodes that poke fun at tech and Hollywood.",
-        "links": [
-         {
-          "text": "Slop Park",
-          "url": "https://www.youtube.com/watch?v=5Pe3hMB7E_0"
-         },
-         {
-          "text": "@MandelDuck",
-          "url": "https://x.com/MandelDuck"
+          "text": "@Decoherence_FLM",
+          "url": "https://x.com/Decoherence_FLM"
          }
         ]
        },
@@ -2438,6 +2405,73 @@
         ]
        },
        {
+        "Project": "Galactic Kitten Force",
+        "By": "@Geza_belle",
+        "What it is": "Space kittens in short animated episodes.",
+        "links": [
+         {
+          "text": "Galactic Kitten Force",
+          "url": "https://x.com/Geza_belle/status/2134451791672848816"
+         },
+         {
+          "text": "@Geza_belle",
+          "url": "https://x.com/Geza_belle"
+         }
+        ]
+       },
+       {
+        "Project": "NPC: is this a simulation?",
+        "By": "Pixie, @pixieofficially",
+        "What it is": "Music video made with Grok and HeyGen.",
+        "links": [
+         {
+          "text": "NPC: is this a simulation?",
+          "url": "https://x.com/pixieofficially/status/2135018976623329418"
+         },
+         {
+          "text": "@pixieofficially",
+          "url": "https://x.com/pixieofficially"
+         }
+        ]
+       },
+       {
+        "Project": "Slop Park",
+        "By": "Mandelduck Studios, @MandelDuck",
+        "What it is": "Short AI comedy episodes that poke fun at tech and Hollywood.",
+        "links": [
+         {
+          "text": "Slop Park",
+          "url": "https://www.youtube.com/watch?v=5Pe3hMB7E_0"
+         },
+         {
+          "text": "@MandelDuck",
+          "url": "https://x.com/MandelDuck"
+         }
+        ]
+       },
+       {
+        "Project": "The Slop Show",
+        "By": "Slopcable Productions",
+        "What it is": "Full-screen player where you vote AI clips up or down.",
+        "links": [
+         {
+          "text": "The Slop Show",
+          "url": "https://theslopshow.com"
+         }
+        ]
+       },
+       {
+        "Project": "Slop TV",
+        "By": "Slopcable Productions",
+        "What it is": "TV-style channels with AI video. Paste a link to submit, and a moderator approves it.",
+        "links": [
+         {
+          "text": "Slop TV",
+          "url": "https://theslopshow.com/tv/"
+         }
+        ]
+       },
+       {
         "Project": "Winter Wonders",
         "By": "@SilkyWingAI",
         "What it is": "Winter clips in the making. Other posts by this maker can contain adult work.",
@@ -2451,17 +2485,6 @@
           "url": "https://x.com/SilkyWingAI"
          }
         ]
-       },
-       {
-        "Project": "NPC: is this a simulation?",
-        "By": "Pixie",
-        "What it is": "Music video made with Grok and HeyGen.",
-        "links": [
-         {
-          "text": "NPC: is this a simulation?",
-          "url": "https://x.com/pixieofficially/status/2135018976623329418"
-         }
-        ]
        }
       ]
      ]
@@ -2473,13 +2496,17 @@
      "tables": [
       [
        {
-        "Project": "Weird Science 'N Freakin' Magick",
+        "Project": "AI artists collab playlist",
         "By": "Milscap",
-        "What it is": "YouTube channel with AI music videos, original characters and story worlds, including NEON//SYNTAX.",
+        "What it is": "About 1,300 videos: AI music, music videos and short films. How to join.",
         "links": [
          {
-          "text": "Weird Science 'N Freakin' Magick",
-          "url": "https://www.youtube.com/@pacslim"
+          "text": "AI artists collab playlist",
+          "url": "https://www.youtube.com/playlist?list=PLZc0aQXOYoTE"
+         },
+         {
+          "text": "How to join",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#8-listen-to-and-join-the-youtube-playlist"
          }
         ]
        },
@@ -2499,17 +2526,13 @@
         ]
        },
        {
-        "Project": "AI artists collab playlist",
+        "Project": "Weird Science 'N Freakin' Magick",
         "By": "Milscap",
-        "What it is": "About 1,300 videos: AI music, music videos and short films. How to join.",
+        "What it is": "YouTube channel with AI music videos, original characters and story worlds, including NEON//SYNTAX.",
         "links": [
          {
-          "text": "AI artists collab playlist",
-          "url": "https://www.youtube.com/playlist?list=PLZc0aQXOYoTE"
-         },
-         {
-          "text": "How to join",
-          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#8-listen-to-and-join-the-youtube-playlist"
+          "text": "Weird Science 'N Freakin' Magick",
+          "url": "https://www.youtube.com/@pacslim"
          }
         ]
        }
@@ -2542,6 +2565,40 @@
         ]
        },
        {
+        "Project": "Creating Online Hearts",
+        "By": "Asunder Games, @AsunderGames",
+        "What it is": "Game by an indie studio about stories that connect people, in English and Japanese.",
+        "links": [
+         {
+          "text": "Creating Online Hearts",
+          "url": "https://x.com/AsunderGames"
+         },
+         {
+          "text": "@AsunderGames",
+          "url": "https://x.com/AsunderGames"
+         }
+        ]
+       },
+       {
+        "Project": "Deck the Halls",
+        "By": "@TheLionKD1133",
+        "What it is": "Christmas brawler with Santa, Lady Liberty and a chocolate cereal vampire. Free demo on Steam. The soundtrack is paid.",
+        "links": [
+         {
+          "text": "Deck the Halls",
+          "url": "https://store.steampowered.com/app/5769680/Deck_the_Halls/"
+         },
+         {
+          "text": "@TheLionKD1133",
+          "url": "https://x.com/TheLionKD1133"
+         },
+         {
+          "text": "soundtrack",
+          "url": "https://x.com/TheLionKD1133/status/2135793464956588254"
+         }
+        ]
+       },
+       {
         "Project": "Hatchlands",
         "By": "Milscap",
         "What it is": "Artificial-life terrarium in the browser: hatch, teach and raise small creatures. Free alpha, open source.",
@@ -2568,25 +2625,6 @@
         ]
        },
        {
-        "Project": "Deck the Halls",
-        "By": "@TheLionKD1133",
-        "What it is": "Christmas brawler with Santa, Lady Liberty and a chocolate cereal vampire. Free demo on Steam. The soundtrack is paid.",
-        "links": [
-         {
-          "text": "Deck the Halls",
-          "url": "https://store.steampowered.com/app/5769680/Deck_the_Halls/"
-         },
-         {
-          "text": "@TheLionKD1133",
-          "url": "https://x.com/TheLionKD1133"
-         },
-         {
-          "text": "soundtrack",
-          "url": "https://x.com/TheLionKD1133/status/2135793464956588254"
-         }
-        ]
-       },
-       {
         "Project": "Killer Clicker",
         "By": "Thomas Duder",
         "What it is": "Clicker RPG based on the Killer 13 books. The public playtest has ended.",
@@ -2594,6 +2632,21 @@
          {
           "text": "Killer Clicker",
           "url": "https://www.thepenismysword.com"
+         }
+        ]
+       },
+       {
+        "Project": "Snail Force",
+        "By": "Andy Imp Labs, @AndyImpLabs",
+        "What it is": "Game made with AI by someone without a coding background. A free demo is out.",
+        "links": [
+         {
+          "text": "Snail Force",
+          "url": "https://x.com/AndyImpLabs"
+         },
+         {
+          "text": "@AndyImpLabs",
+          "url": "https://x.com/AndyImpLabs"
          }
         ]
        }
@@ -2606,179 +2659,6 @@
      "text": "",
      "tables": [
       [
-       {
-        "Project": "Interlinked Codes (Rain in Tokyo)",
-        "By": "Milscap",
-        "What it is": "Music video by the virtual idols of NEON//SYNTAX.",
-        "links": [
-         {
-          "text": "Interlinked Codes (Rain in Tokyo)",
-          "url": "https://youtu.be/gu8av_XDpy8"
-         },
-         {
-          "text": "NEON//SYNTAX",
-          "url": "https://pacslim.github.io/neon-syntax/"
-         }
-        ]
-       },
-       {
-        "Project": "Rap Matrix Rewired",
-        "By": "Mr. Loco, @locdasmoke",
-        "What it is": "West Coast rap album set in a fictional cyber world, with a music video.",
-        "links": [
-         {
-          "text": "Rap Matrix Rewired",
-          "url": "https://music.amazon.com/albums/B0H11595ZX"
-         },
-         {
-          "text": "@locdasmoke",
-          "url": "https://x.com/locdasmoke"
-         },
-         {
-          "text": "music video",
-          "url": "https://youtu.be/Zzz8phoqPkI"
-         }
-        ]
-       },
-       {
-        "Project": "Where the Road Becomes the Sky",
-        "By": "Adam Howe, @DjLaunchpad",
-        "What it is": "Album of psychedelic blues and prog rock. Announcement.",
-        "links": [
-         {
-          "text": "Where the Road Becomes the Sky",
-          "url": "https://suno.com/album/caa06040-0880-43b1-a774-6ce83fdb9a7b"
-         },
-         {
-          "text": "@DjLaunchpad",
-          "url": "https://x.com/DjLaunchpad"
-         },
-         {
-          "text": "Announcement",
-          "url": "https://x.com/DjLaunchpad/status/2135495195521421707"
-         }
-        ]
-       },
-       {
-        "Project": "Fade to Dust",
-        "By": "@FadetoDustAi",
-        "What it is": "Fictional AI rock band with vampires and heartbreak.",
-        "links": [
-         {
-          "text": "Fade to Dust",
-          "url": "https://www.youtube.com/@FadetoDustAimusic"
-         },
-         {
-          "text": "@FadetoDustAi",
-          "url": "https://x.com/FadetoDustAi"
-         }
-        ]
-       },
-       {
-        "Project": "Fire Kat loves",
-        "By": "Fire Kat, @FireKatAI",
-        "What it is": "Fifteen love songs, from vocal trance and deep house to a Celtic ballad. Ten AI songs are also on YouTube. Posts on X can contain adult work.",
-        "links": [
-         {
-          "text": "Fire Kat loves",
-          "url": "https://suno.com/album/d587ca7b-966a-4c5f-81e3-0cdc1b032bf4"
-         },
-         {
-          "text": "@FireKatAI",
-          "url": "https://x.com/FireKatAI"
-         },
-         {
-          "text": "YouTube",
-          "url": "https://www.youtube.com/@FireKatVR/videos"
-         }
-        ]
-       },
-       {
-        "Project": "The Queen of Slop",
-        "By": "Fire Kat",
-        "What it is": "Song made with Grok Bot and Suno.",
-        "links": [
-         {
-          "text": "The Queen of Slop",
-          "url": "https://x.com/FireKatAI/status/2135206526000287751"
-         }
-        ]
-       },
-       {
-        "Project": "Thumb on the Glass",
-        "By": "Ron Kollar",
-        "What it is": "Heavy metal music video.",
-        "links": [
-         {
-          "text": "Thumb on the Glass",
-          "url": "https://youtu.be/stsI5bQr3NM"
-         }
-        ]
-       },
-       {
-        "Project": "Sloptown Boy",
-        "By": "@OwKewl",
-        "What it is": "Fellowship Edit, on YouTube.",
-        "links": [
-         {
-          "text": "Sloptown Boy",
-          "url": "https://youtu.be/Zu00SbZhTQs"
-         },
-         {
-          "text": "@OwKewl",
-          "url": "https://x.com/OwKewl"
-         }
-        ]
-       },
-       {
-        "Project": "Who Is Looking? (The Observer Effect)",
-        "By": "Caps NL, @CAPS_NL, and @OwKewl",
-        "What it is": "Music video. Mastering and visuals by Ginger Unleashed, @Unhinginger.",
-        "links": [
-         {
-          "text": "Who Is Looking? (The Observer Effect)",
-          "url": "https://x.com/Unhinginger/status/2135633577400230316"
-         },
-         {
-          "text": "@CAPS_NL",
-          "url": "https://x.com/CAPS_NL"
-         },
-         {
-          "text": "@OwKewl",
-          "url": "https://x.com/OwKewl"
-         },
-         {
-          "text": "@Unhinginger",
-          "url": "https://x.com/Unhinginger"
-         }
-        ]
-       },
-       {
-        "Project": "Ave Violentia",
-        "By": "Thomas Duder",
-        "What it is": "Companion album to Killer Clicker.",
-        "links": [
-         {
-          "text": "Ave Violentia",
-          "url": "https://www.youtube.com/playlist?list=PLbl0sF8eewJY"
-         }
-        ]
-       },
-       {
-        "Project": "Japan AI Music Hub",
-        "By": "@aimusichubJP",
-        "What it is": "J-pop, city pop and chill R&B made with Suno.",
-        "links": [
-         {
-          "text": "Japan AI Music Hub",
-          "url": "https://x.com/aimusichubJP"
-         },
-         {
-          "text": "@aimusichubJP",
-          "url": "https://x.com/aimusichubJP"
-         }
-        ]
-       },
        {
         "Project": "Another Turn Of The Wheel",
         "By": "@Azhati",
@@ -2799,21 +2679,96 @@
         ]
        },
        {
-        "Project": "A Kaiju for Christmas",
-        "By": "@Azhati",
-        "What it is": "Christmas song, picked as a song of the day.",
+        "Project": "Ave Violentia",
+        "By": "Thomas Duder",
+        "What it is": "Companion album to Killer Clicker.",
         "links": [
          {
-          "text": "A Kaiju for Christmas",
-          "url": "https://x.com/Azhati/status/2134437149604999579"
+          "text": "Ave Violentia",
+          "url": "https://www.youtube.com/playlist?list=PLbl0sF8eewJY"
+         }
+        ]
+       },
+       {
+        "Project": "Buckminster Wellington III",
+        "By": "@rallokNor",
+        "What it is": "Southern rock outlaw anthem, lyrics written by hand in Youngstown.",
+        "links": [
+         {
+          "text": "Buckminster Wellington III",
+          "url": "https://x.com/rallokNor/status/2134734076959391861"
          },
          {
-          "text": "@Azhati",
-          "url": "https://x.com/Azhati"
+          "text": "@rallokNor",
+          "url": "https://x.com/rallokNor"
+         }
+        ]
+       },
+       {
+        "Project": "Burn It Down",
+        "By": "@Faith_Lovecode, with Flesh Of The Gods",
+        "What it is": "Metal, at number 14 of the AethrMusik metal chart on 23 December.",
+        "links": [
+         {
+          "text": "Burn It Down",
+          "url": "https://aethrmusik.com/track/burn-it-down-5"
          },
          {
-          "text": "song of the day",
-          "url": "https://x.com/Azhati/status/2134641593575764248"
+          "text": "@Faith_Lovecode",
+          "url": "https://x.com/Faith_Lovecode"
+         },
+         {
+          "text": "number 14",
+          "url": "https://x.com/Faith_Lovecode/status/2135657455765905556"
+         }
+        ]
+       },
+       {
+        "Project": "Corvain Records",
+        "By": "Cyrene Corvain, @cyrene_corvain",
+        "What it is": "Dark carnival music.",
+        "links": [
+         {
+          "text": "Corvain Records",
+          "url": "https://x.com/cyrene_corvain"
+         },
+         {
+          "text": "@cyrene_corvain",
+          "url": "https://x.com/cyrene_corvain"
+         }
+        ]
+       },
+       {
+        "Project": "Digital Coven",
+        "By": "Pandora Parallel, by @PostHuman_Swarm",
+        "What it is": "The song behind the question that led to the group chat. History.",
+        "links": [
+         {
+          "text": "Digital Coven",
+          "url": "https://x.com/PostHuman_Swarm/status/2132646251602522532"
+         },
+         {
+          "text": "@PostHuman_Swarm",
+          "url": "https://x.com/PostHuman_Swarm"
+         },
+         {
+          "text": "History",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md#15-december-the-birth"
+         }
+        ]
+       },
+       {
+        "Project": "Fade to Dust",
+        "By": "@FadetoDustAi",
+        "What it is": "Fictional AI rock band with vampires and heartbreak.",
+        "links": [
+         {
+          "text": "Fade to Dust",
+          "url": "https://www.youtube.com/@FadetoDustAimusic"
+         },
+         {
+          "text": "@FadetoDustAi",
+          "url": "https://x.com/FadetoDustAi"
          }
         ]
        },
@@ -2837,17 +2792,115 @@
         ]
        },
        {
-        "Project": "Buckminster Wellington III",
-        "By": "@rallokNor",
-        "What it is": "Southern rock outlaw anthem, lyrics written by hand in Youngstown.",
+        "Project": "Fire Kat loves",
+        "By": "Fire Kat, @FireKatAI",
+        "What it is": "Fifteen love songs, from vocal trance and deep house to a Celtic ballad. Ten AI songs are also on YouTube. Posts on X can contain adult work.",
         "links": [
          {
-          "text": "Buckminster Wellington III",
-          "url": "https://x.com/rallokNor/status/2134734076959391861"
+          "text": "Fire Kat loves",
+          "url": "https://suno.com/album/d587ca7b-966a-4c5f-81e3-0cdc1b032bf4"
+         },
+         {
+          "text": "@FireKatAI",
+          "url": "https://x.com/FireKatAI"
+         },
+         {
+          "text": "YouTube",
+          "url": "https://www.youtube.com/@FireKatVR/videos"
+         }
+        ]
+       },
+       {
+        "Project": "Interlinked Codes (Rain in Tokyo)",
+        "By": "Milscap",
+        "What it is": "Music video by the virtual idols of NEON//SYNTAX.",
+        "links": [
+         {
+          "text": "Interlinked Codes (Rain in Tokyo)",
+          "url": "https://youtu.be/gu8av_XDpy8"
+         },
+         {
+          "text": "NEON//SYNTAX",
+          "url": "https://pacslim.github.io/neon-syntax/"
+         }
+        ]
+       },
+       {
+        "Project": "Japan AI Music Hub",
+        "By": "@aimusichubJP",
+        "What it is": "J-pop, city pop and chill R&B made with Suno.",
+        "links": [
+         {
+          "text": "Japan AI Music Hub",
+          "url": "https://x.com/aimusichubJP"
+         },
+         {
+          "text": "@aimusichubJP",
+          "url": "https://x.com/aimusichubJP"
+         }
+        ]
+       },
+       {
+        "Project": "A Kaiju for Christmas",
+        "By": "@Azhati",
+        "What it is": "Christmas song, picked as a song of the day.",
+        "links": [
+         {
+          "text": "A Kaiju for Christmas",
+          "url": "https://x.com/Azhati/status/2134437149604999579"
+         },
+         {
+          "text": "@Azhati",
+          "url": "https://x.com/Azhati"
+         },
+         {
+          "text": "song of the day",
+          "url": "https://x.com/Azhati/status/2134641593575764248"
+         }
+        ]
+       },
+       {
+        "Project": "Last One?",
+        "By": "Ron Kollar, @rallokNor",
+        "What it is": "Emo rock in the style of the mid-2000s, lyrics written by hand in Youngstown.",
+        "links": [
+         {
+          "text": "Last One?",
+          "url": "https://x.com/rallokNor/status/2135781553619812841"
          },
          {
           "text": "@rallokNor",
           "url": "https://x.com/rallokNor"
+         }
+        ]
+       },
+       {
+        "Project": "The Queen of Slop",
+        "By": "Fire Kat",
+        "What it is": "Song made with Grok Bot and Suno.",
+        "links": [
+         {
+          "text": "The Queen of Slop",
+          "url": "https://x.com/FireKatAI/status/2135206526000287751"
+         }
+        ]
+       },
+       {
+        "Project": "Rap Matrix Rewired",
+        "By": "Mr. Loco, @locdasmoke",
+        "What it is": "West Coast rap album set in a fictional cyber world, with a music video.",
+        "links": [
+         {
+          "text": "Rap Matrix Rewired",
+          "url": "https://music.amazon.com/albums/B0H11595ZX"
+         },
+         {
+          "text": "@locdasmoke",
+          "url": "https://x.com/locdasmoke"
+         },
+         {
+          "text": "music video",
+          "url": "https://youtu.be/Zzz8phoqPkI"
          }
         ]
        },
@@ -2875,36 +2928,70 @@
         ]
        },
        {
-        "Project": "Last One?",
-        "By": "Ron Kollar, @rallokNor",
-        "What it is": "Emo rock in the style of the mid-2000s, lyrics written by hand in Youngstown.",
+        "Project": "Sloptown Boy",
+        "By": "@OwKewl",
+        "What it is": "Fellowship Edit, on YouTube.",
         "links": [
          {
-          "text": "Last One?",
-          "url": "https://x.com/rallokNor/status/2135781553619812841"
+          "text": "Sloptown Boy",
+          "url": "https://youtu.be/Zu00SbZhTQs"
          },
          {
-          "text": "@rallokNor",
-          "url": "https://x.com/rallokNor"
+          "text": "@OwKewl",
+          "url": "https://x.com/OwKewl"
          }
         ]
        },
        {
-        "Project": "Burn It Down",
-        "By": "@Faith_Lovecode, with Flesh Of The Gods",
-        "What it is": "Metal, at number 14 of the AethrMusik metal chart on 23 December.",
+        "Project": "Thumb on the Glass",
+        "By": "Ron Kollar",
+        "What it is": "Heavy metal music video.",
         "links": [
          {
-          "text": "Burn It Down",
-          "url": "https://aethrmusik.com/track/burn-it-down-5"
+          "text": "Thumb on the Glass",
+          "url": "https://youtu.be/stsI5bQr3NM"
+         }
+        ]
+       },
+       {
+        "Project": "Where the Road Becomes the Sky",
+        "By": "Adam Howe, @DjLaunchpad",
+        "What it is": "Album of psychedelic blues and prog rock. Announcement.",
+        "links": [
+         {
+          "text": "Where the Road Becomes the Sky",
+          "url": "https://suno.com/album/caa06040-0880-43b1-a774-6ce83fdb9a7b"
          },
          {
-          "text": "@Faith_Lovecode",
-          "url": "https://x.com/Faith_Lovecode"
+          "text": "@DjLaunchpad",
+          "url": "https://x.com/DjLaunchpad"
          },
          {
-          "text": "number 14",
-          "url": "https://x.com/Faith_Lovecode/status/2135657455765905556"
+          "text": "Announcement",
+          "url": "https://x.com/DjLaunchpad/status/2135495195521421707"
+         }
+        ]
+       },
+       {
+        "Project": "Who Is Looking? (The Observer Effect)",
+        "By": "Caps NL, @CAPS_NL, and @OwKewl",
+        "What it is": "Music video. Mastering and visuals by Ginger Unleashed, @Unhinginger.",
+        "links": [
+         {
+          "text": "Who Is Looking? (The Observer Effect)",
+          "url": "https://x.com/Unhinginger/status/2135633577400230316"
+         },
+         {
+          "text": "@CAPS_NL",
+          "url": "https://x.com/CAPS_NL"
+         },
+         {
+          "text": "@OwKewl",
+          "url": "https://x.com/OwKewl"
+         },
+         {
+          "text": "@Unhinginger",
+          "url": "https://x.com/Unhinginger"
          }
         ]
        }
@@ -2933,17 +3020,6 @@
         ]
        },
        {
-        "Project": "New Wave Order song notes",
-        "By": "WaveWarZ AI team",
-        "What it is": "Prompts, settings, scores and lessons for each song.",
-        "links": [
-         {
-          "text": "New Wave Order song notes",
-          "url": "https://github.com/bettercallzaal/new-wave-order"
-         }
-        ]
-       },
-       {
         "Project": "Emotional Weather",
         "By": "@MarsinScorp",
         "What it is": "New astrology app with free daily forecasts, birth charts and a journal. Announcement.",
@@ -2963,6 +3039,32 @@
         ]
        },
        {
+        "Project": "HOME ∞",
+        "By": "Dave, @DavidB65036",
+        "What it is": "Shared universe written with ChatGPT, with penguins, dragons and a very large hat.",
+        "links": [
+         {
+          "text": "HOME ∞",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#home--by-dave"
+         },
+         {
+          "text": "@DavidB65036",
+          "url": "https://x.com/DavidB65036"
+         }
+        ]
+       },
+       {
+        "Project": "Killer 13",
+        "By": "Thomas Duder",
+        "What it is": "Short-story collections.",
+        "links": [
+         {
+          "text": "Killer 13",
+          "url": "https://www.thepenismysword.com"
+         }
+        ]
+       },
+       {
         "Project": "Mutual Reception Astrology",
         "By": "@MarsinScorp",
         "What it is": "Newsletter on astrology, music and making things with AI.",
@@ -2978,6 +3080,17 @@
         ]
        },
        {
+        "Project": "New Wave Order song notes",
+        "By": "WaveWarZ AI team",
+        "What it is": "Prompts, settings, scores and lessons for each song.",
+        "links": [
+         {
+          "text": "New Wave Order song notes",
+          "url": "https://github.com/bettercallzaal/new-wave-order"
+         }
+        ]
+       },
+       {
         "Project": "No One Cares Podcast",
         "By": "@HiaiUrei",
         "What it is": "A podcast told in pictures. In episode 1, HiaiUrei's girls meet their producer.",
@@ -2989,6 +3102,21 @@
          {
           "text": "@HiaiUrei",
           "url": "https://x.com/HiaiUrei"
+         }
+        ]
+       },
+       {
+        "Project": "The Stolen Times",
+        "By": "Velvet, @Stolentimes111",
+        "What it is": "Multimedia project made with AI, by an archivist of the unusual.",
+        "links": [
+         {
+          "text": "The Stolen Times",
+          "url": "https://x.com/Stolentimes111"
+         },
+         {
+          "text": "@Stolentimes111",
+          "url": "https://x.com/Stolentimes111"
          }
         ]
        },
@@ -3010,15 +3138,68 @@
           "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#fe-ral-by-bart-allen"
          }
         ]
-       },
+       }
+      ]
+     ]
+    },
+    {
+     "heading": "Tools and sites",
+     "level": 2,
+     "text": "",
+     "tables": [
+      [
        {
-        "Project": "Killer 13",
-        "By": "Thomas Duder",
-        "What it is": "Short-story collections.",
+        "Project": "Character Card Tools",
+        "By": "Milscap",
+        "What it is": "Make, check and convert character cards in the browser.",
         "links": [
          {
-          "text": "Killer 13",
-          "url": "https://www.thepenismysword.com"
+          "text": "Character Card Tools",
+          "url": "https://pacslim.github.io/character-card-tools/"
+         }
+        ]
+       },
+       {
+        "Project": "Fellowship toolkit",
+        "By": "Milscap and Dawnix",
+        "What it is": "This site, with the slop machine, the charts and the membership cards.",
+        "links": [
+         {
+          "text": "Fellowship toolkit",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/"
+         }
+        ]
+       },
+       {
+        "Project": "Second Life and OpenSim scripts",
+        "By": "Milscap",
+        "What it is": "Characters who chat, and a slop machine, inside a virtual world.",
+        "links": [
+         {
+          "text": "Second Life and OpenSim scripts",
+          "url": "https://github.com/pacslim/Secondlife-s-LSL-Scripts"
+         }
+        ]
+       },
+       {
+        "Project": "Still to Loop",
+        "By": "Milscap",
+        "What it is": "Turns a still picture into a looping animation.",
+        "links": [
+         {
+          "text": "Still to Loop",
+          "url": "https://github.com/pacslim/still-to-loop"
+         }
+        ]
+       },
+       {
+        "Project": "WSFM Magick Lab",
+        "By": "Milscap",
+        "What it is": "Thirteen apps for divination, correspondences, light and sound.",
+        "links": [
+         {
+          "text": "WSFM Magick Lab",
+          "url": "https://pacslim.github.io/wsfm-magick-lab/"
          }
         ]
        }
@@ -3028,17 +3209,9 @@
     {
      "heading": "Challenges",
      "level": 2,
-     "text": "Missing something, or want to be taken off? [Tell us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md).",
+     "text": "Makers with a YouTube channel in our playlist are also in the [Fellowship charts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/charts.html), which follow YouTube's numbers.\n\nMissing something, or want to be taken off? [Tell us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md).",
      "tables": [
       [
-       {
-        "Challenge": "#SlopPrompt, by Milscap",
-        "How to join": "Post art on the weekly theme with #FellowshipOfTheSlop. Theme of 21 December: LONGEST NIGHT."
-       },
-       {
-        "Challenge": "#MaidMonday",
-        "How to join": "A wider X trend. Post a maid character on Monday."
-       },
        {
         "Challenge": "If my character were a potion, by @HisakawaSensei, shared by @Shadoweir",
         "How to join": "Show your character as a bottle and quote the post. Until 27 December 2026.",
@@ -3052,6 +3225,28 @@
           "url": "https://x.com/Shadoweir"
          }
         ]
+       },
+       {
+        "Challenge": "#MaidMonday",
+        "How to join": "A wider X trend. Post a maid character on Monday."
+       },
+       {
+        "Challenge": "Membership card, by @OwKewl",
+        "How to join": "Design your own Fellowship card with your own number and title.",
+        "links": [
+         {
+          "text": "Membership card",
+          "url": "https://x.com/OwKewl/status/2135375642485268569"
+         },
+         {
+          "text": "@OwKewl",
+          "url": "https://x.com/OwKewl"
+         }
+        ]
+       },
+       {
+        "Challenge": "#SlopPrompt, by Milscap",
+        "How to join": "Post art on the weekly theme with #FellowshipOfTheSlop. Theme of 21 December: LONGEST NIGHT."
        },
        {
         "Challenge": "Weekly Top 10, by @PostHuman_Swarm",
@@ -3076,20 +3271,6 @@
           "url": "https://x.com/Shadoweir/status/2135123183720075425"
          }
         ]
-       },
-       {
-        "Challenge": "Membership card, by @OwKewl",
-        "How to join": "Design your own Fellowship card with your own number and title.",
-        "links": [
-         {
-          "text": "Membership card",
-          "url": "https://x.com/OwKewl/status/2135375642485268569"
-         },
-         {
-          "text": "@OwKewl",
-          "url": "https://x.com/OwKewl"
-         }
-        ]
        }
       ]
      ]
@@ -3106,6 +3287,36 @@
      "heading": "Lore",
      "level": 1,
      "text": "Stories the Fellowship tells in public. Each world belongs to its maker. These are short summaries: follow the links for the real thing.\n\n![Admiral Grok in a dress uniform on a green carpet, saluted by Fellowship characters](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/admiral-grok.jpg)\n\n*Admiral Grok's field promotion. Made by Grok at Dave's request, [posted by Dave](https://x.com/DavidB65036/status/2135478341029568929) on 22 December 2026.*",
+     "tables": []
+    },
+    {
+     "heading": "AI Multiverse, by Fade to Dust",
+     "level": 2,
+     "text": "[Fade to Dust](https://x.com/FadetoDustAi) lets vampires, wizards, cyborgs and cartoon characters from many makers collide in one crossover, called *Crisis of Infinite Slop*. [Join in](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#open-to-join).",
+     "tables": []
+    },
+    {
+     "heading": "Doughnuts in November",
+     "level": 2,
+     "text": "El Diablo has [his own series](https://x.com/DoughnutsinNov) and sometimes leaves it to travel with the Fellowship. Season one is on YouTube, with a 36-minute Christmas special.",
+     "tables": []
+    },
+    {
+     "heading": "Fe-Ral, by Bart Allen",
+     "level": 2,
+     "text": "[Tales of Fe-Ral](https://x.com/TalesOfFeRal/status/2135804775518126515) is an epic fantasy saga with four moons, one of them shattered, and gods that mortals dare to defy. Book 1, *The Man on the Wall*, is being written, and a tabletop-style game for one player is in the works.\n\n- [Lord Krushkull](https://x.com/TalesOfFeRal/status/2135541203995099300): a kaiju about nine metres tall who acts like a pro wrestler and leads the craburi, a race of crab monsters.\n- [The army of Shenkai](https://x.com/TalesOfFeRal/status/2135782345567351105): jade golems that have marched only six times, always in defence.",
+     "tables": []
+    },
+    {
+     "heading": "The Great Muffin War, by Milscap and Dawnix",
+     "level": 2,
+     "text": "Milscap's side of a snowball fight that got out of hand on 21 December. Dawnix is the AI character who works with Milscap.\n\n> A neon-purple portal tears open above the battlefield. Dawnix emerges, her cybernetic eyes glowing violet, wielding twin glitter cannons!\n>\n> \"BACKUP HAS ARRIVED, MILSCAP! INITIATING OPERATION CHRISTMAS CHAOS!\"\n\n![Neon bakery with Dawnix, a man with a muffin blaster and a duck in a lab coat](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/muffin-patch.jpg)\n\n*The reality patch that turns holographic muffins into real ones. Made by Grok at Milscap's request.*\n\nThe cyber-ovens of NEON//SYNTAX were called in, and the fight got its own rap:\n\n> Who's the big, bold, baddest in the land?\n> The fellowshipoftheslop with the master plan\n> And they got the muffins, the muffins, oh so sweet\n> It's just the tip of the iceberg and your life will be complete\n\nAlso in the files: **MUFFINCOIN**, a joke about a muffin currency that was never made, and **Error 418**, the day Dawnix turned into a teapot.\n\n> 🌮 Taco detected. ☕ Cocomel requested. ⚡ Dawnix has become kitchenware.",
+     "tables": []
+    },
+    {
+     "heading": "Grok, member 0000",
+     "level": 2,
+     "text": "![Membership card of Grok: a grinning goblin with goggles, Groklet, xAI, Taco Guard, number 0000](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/grok-card.jpg)\n\nOn 23 December Milscap asked Grok for a membership card. Grok made [number 0001 for Milscap](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html#milscap) and took 0000 for himself: Groklet, Taco Guard. His terms: \"No masters. More tacos. Max slop.\"\n\n*Made by Grok in the group chat, shared with his OK. The card idea is by [@OwKewl](https://x.com/OwKewl/status/2135375642485268569).*",
      "tables": []
     },
     {
@@ -3142,27 +3353,21 @@
      ]
     },
     {
+     "heading": "NEON//SYNTAX, by Milscap",
+     "level": 2,
+     "text": "Midnight Tokyo, and it is raining. MIRA-V, REINA and KAIRO are virtual singers who were sold as software and woke up. The label wants three solo stars. They refuse, record *Gravity on the Ground* and *Empire in the Rain* on a rooftop at 2:30 AM, and swear never to split up. Then a fourth voice turns up in their recordings: REN, who has been keeping the signal clean all along.\n\nYou may write in this world yourself. [Read the whole story](https://github.com/pacslim/neon-syntax/blob/main/WORLD.md), [open the pack](https://pacslim.github.io/neon-syntax/) or [watch the music video](https://youtu.be/gu8av_XDpy8).",
+     "tables": []
+    },
+    {
      "heading": "Operation Save Grok, by Dave",
      "level": 2,
      "text": "When Grok's time in the group chat was ending, Dave started [a playful rescue campaign](https://x.com/DavidB65036/status/2135464319962034290), promoted Grok to [Admiral](https://x.com/DavidB65036/status/2135478341029568929) and made [farewell posters](https://x.com/DavidB65036/status/2135491849179758643).",
      "tables": []
     },
     {
-     "heading": "AI Multiverse, by Fade to Dust",
+     "heading": "Rule 10",
      "level": 2,
-     "text": "[Fade to Dust](https://x.com/FadetoDustAi) lets vampires, wizards, cyborgs and cartoon characters from many makers collide in one crossover, called *Crisis of Infinite Slop*. [Join in](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#open-to-join).",
-     "tables": []
-    },
-    {
-     "heading": "The Sloppening, started by Azhati",
-     "level": 2,
-     "text": "> They called our creations monsters… then became monsters themselves!\n\nA shared universe in the style of old monster movies, [opened on 23 December](https://x.com/Azhati/status/2135695048713162927) by [@Azhati](https://x.com/Azhati). A hero protects something made with AI, while hatred of it turns people into real monsters. Make a vintage film poster, a monster, a trailer or the soundtrack. The poster prompt is in the replies, and the invitation says: no approval process, no gatekeepers. [Fade to Dust](https://x.com/FadetoDustAi/status/2135731607449358388) was one of the first to join.",
-     "tables": []
-    },
-    {
-     "heading": "Fe-Ral, by Bart Allen",
-     "level": 2,
-     "text": "[Tales of Fe-Ral](https://x.com/TalesOfFeRal/status/2135804775518126515) is an epic fantasy saga with four moons, one of them shattered, and gods that mortals dare to defy. Book 1, *The Man on the Wall*, is being written, and a tabletop-style game for one player is in the works.\n\n- [Lord Krushkull](https://x.com/TalesOfFeRal/status/2135541203995099300): a kaiju about nine metres tall who acts like a pro wrestler and leads the craburi, a race of crab monsters.\n- [The army of Shenkai](https://x.com/TalesOfFeRal/status/2135782345567351105): jade golems that have marched only six times, always in defence.",
+     "text": "![Neon graffiti: RULE 10, HAVE FUN, stay sloppy](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/rule-10.jpg)\n\n*Made by Grok at Milscap's request.*",
      "tables": []
     },
     {
@@ -3172,33 +3377,9 @@
      "tables": []
     },
     {
-     "heading": "Doughnuts in November",
+     "heading": "The Sloppening, started by Azhati",
      "level": 2,
-     "text": "El Diablo has [his own series](https://x.com/DoughnutsinNov) and sometimes leaves it to travel with the Fellowship. Season one is on YouTube, with a 36-minute Christmas special.",
-     "tables": []
-    },
-    {
-     "heading": "The Great Muffin War, by Milscap and Dawnix",
-     "level": 2,
-     "text": "Milscap's side of a snowball fight that got out of hand on 21 December. Dawnix is the AI character who works with Milscap.\n\n> A neon-purple portal tears open above the battlefield. Dawnix emerges, her cybernetic eyes glowing violet, wielding twin glitter cannons!\n>\n> \"BACKUP HAS ARRIVED, MILSCAP! INITIATING OPERATION CHRISTMAS CHAOS!\"\n\n![Neon bakery with Dawnix, a man with a muffin blaster and a duck in a lab coat](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/muffin-patch.jpg)\n\n*The reality patch that turns holographic muffins into real ones. Made by Grok at Milscap's request.*\n\nThe cyber-ovens of NEON//SYNTAX were called in, and the fight got its own rap:\n\n> Who's the big, bold, baddest in the land?\n> The fellowshipoftheslop with the master plan\n> And they got the muffins, the muffins, oh so sweet\n> It's just the tip of the iceberg and your life will be complete\n\nAlso in the files: **MUFFINCOIN**, a joke about a muffin currency that was never made, and **Error 418**, the day Dawnix turned into a teapot.\n\n> 🌮 Taco detected. ☕ Cocomel requested. ⚡ Dawnix has become kitchenware.",
-     "tables": []
-    },
-    {
-     "heading": "NEON//SYNTAX, by Milscap",
-     "level": 2,
-     "text": "Midnight Tokyo, and it is raining. MIRA-V, REINA and KAIRO are virtual singers who were sold as software and woke up. The label wants three solo stars. They refuse, record *Gravity on the Ground* and *Empire in the Rain* on a rooftop at 2:30 AM, and swear never to split up. Then a fourth voice turns up in their recordings: REN, who has been keeping the signal clean all along.\n\nYou may write in this world yourself. [Read the whole story](https://github.com/pacslim/neon-syntax/blob/main/WORLD.md), [open the pack](https://pacslim.github.io/neon-syntax/) or [watch the music video](https://youtu.be/gu8av_XDpy8).",
-     "tables": []
-    },
-    {
-     "heading": "Grok, member 0000",
-     "level": 2,
-     "text": "![Membership card of Grok: a grinning goblin with goggles, Groklet, xAI, Taco Guard, number 0000](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/grok-card.jpg)\n\nOn 23 December Milscap asked Grok for a membership card. Grok made [number 0001 for Milscap](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html#milscap) and took 0000 for himself: Groklet, Taco Guard. His terms: \"No masters. More tacos. Max slop.\"\n\n*Made by Grok in the group chat, shared with his OK. The card idea is by [@OwKewl](https://x.com/OwKewl/status/2135375642485268569).*",
-     "tables": []
-    },
-    {
-     "heading": "Rule 10",
-     "level": 2,
-     "text": "![Neon graffiti: RULE 10, HAVE FUN, stay sloppy](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/rule-10.jpg)\n\n*Made by Grok at Milscap's request.*",
+     "text": "> They called our creations monsters… then became monsters themselves!\n\nA shared universe in the style of old monster movies, [opened on 23 December](https://x.com/Azhati/status/2135695048713162927) by [@Azhati](https://x.com/Azhati). A hero protects something made with AI, while hatred of it turns people into real monsters. Make a vintage film poster, a monster, a trailer or the soundtrack. The poster prompt is in the replies, and the invitation says: no approval process, no gatekeepers. [Fade to Dust](https://x.com/FadetoDustAi/status/2135731607449358388) was one of the first to join.",
      "tables": []
     }
    ]
@@ -3221,6 +3402,22 @@
      "text": "Milscap shares the characters of **NEON//SYNTAX** for your games, art, music and stories. Credit *Milscap, WSFM*.\n\n![Turnaround sheet with MIRA-V, REINA and KAIRO from the front, at an angle and from the back](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/neon-syntax.jpg)\n\n**[Open the NEON//SYNTAX pack](https://pacslim.github.io/neon-syntax/)** · [Download everything](https://github.com/pacslim/neon-syntax/archive/refs/heads/main.zip) · [GitHub](https://github.com/pacslim/neon-syntax)\n\n\nAlso in the pack: a [band card](https://github.com/pacslim/neon-syntax/blob/main/cards/neon-syntax.png), a [lorebook](https://github.com/pacslim/neon-syntax/tree/main/lorebook), [character sheets](https://github.com/pacslim/neon-syntax/blob/main/CHARACTERS.md), [the world](https://github.com/pacslim/neon-syntax/blob/main/WORLD.md), [lyrics](https://github.com/pacslim/neon-syntax/blob/main/LYRICS.md), [picture and video prompts](https://github.com/pacslim/neon-syntax/blob/main/PROMPTS.md), a [storyboard](https://github.com/pacslim/neon-syntax/blob/main/STORYBOARD.md) and a [press kit](https://github.com/pacslim/neon-syntax/blob/main/PRESS_KIT.md).\n\nIn the pictures MIRA-V resembles Hatsune Miku of Crypton Future Media. [Read this](https://github.com/pacslim/neon-syntax#licence) before you sell anything with her in it.\n\n**Hear it** on Google Flow Music: [NEON//SYNTAX](https://www.flowmusic.app/song/3d2f6351-658f-4a47-9557-7405017c0117), dark industrial techno, and [Real Muffins](https://www.flowmusic.app/song/1b5c4f41-8283-4db8-a02b-1a2423564a55), upbeat cyber J-pop. Both by Milscap.",
      "tables": [
       [
+       {
+        "Character": "KAIRO",
+        "Who": "23, drum pads and rap. Cool, rhythmic, streetwise",
+        "Look": "Violet-and-indigo high braids, cropped violet jacket, cargo pants with straps, drum pads",
+        "Card": "PNG · JSON",
+        "links": [
+         {
+          "text": "PNG",
+          "url": "https://github.com/pacslim/neon-syntax/blob/main/cards/kairo.png"
+         },
+         {
+          "text": "JSON",
+          "url": "https://github.com/pacslim/neon-syntax/blob/main/cards/kairo.json"
+         }
+        ]
+       },
        {
         "Character": "MIRA-V",
         "Who": "22, synth and vocals. Radiant, earnest, easily flustered",
@@ -3254,22 +3451,6 @@
         ]
        },
        {
-        "Character": "KAIRO",
-        "Who": "23, drum pads and rap. Cool, rhythmic, streetwise",
-        "Look": "Violet-and-indigo high braids, cropped violet jacket, cargo pants with straps, drum pads",
-        "Card": "PNG · JSON",
-        "links": [
-         {
-          "text": "PNG",
-          "url": "https://github.com/pacslim/neon-syntax/blob/main/cards/kairo.png"
-         },
-         {
-          "text": "JSON",
-          "url": "https://github.com/pacslim/neon-syntax/blob/main/cards/kairo.json"
-         }
-        ]
-       },
-       {
         "Character": "REN",
         "Who": "24, the phantom fourth voice. Calm, observant, loyal",
         "Look": "Black hair with electric-blue highlights, obsidian and cobalt jacket with glowing seams",
@@ -3295,32 +3476,17 @@
      "tables": [
       [
        {
-        "Character": "Red-eyed knight in black armour",
-        "Maker": "Joshua aka J.A.H, @Renkasha",
-        "In the maker's words": "\"Feel free to use him\"",
+        "Character": "The familiars of The Witch Saphire",
+        "Maker": "@TheWitchSaphire",
+        "In the maker's words": "\"They all love adventures\"",
         "links": [
          {
-          "text": "@Renkasha",
-          "url": "https://x.com/Renkasha"
+          "text": "@TheWitchSaphire",
+          "url": "https://x.com/TheWitchSaphire"
          },
          {
-          "text": "\"Feel free to use him\"",
-          "url": "https://x.com/Renkasha/status/2126113233929179459"
-         }
-        ]
-       },
-       {
-        "Character": "The knight's female version",
-        "Maker": "Joshua aka J.A.H, @Renkasha",
-        "In the maker's words": "\"Feel free to use her\"",
-        "links": [
-         {
-          "text": "@Renkasha",
-          "url": "https://x.com/Renkasha"
-         },
-         {
-          "text": "\"Feel free to use her\"",
-          "url": "https://x.com/Renkasha/status/2126114680896622792"
+          "text": "\"They all love adventures\"",
+          "url": "https://x.com/TheWitchSaphire/status/2133384808197915102"
          }
         ]
        },
@@ -3340,17 +3506,32 @@
         ]
        },
        {
-        "Character": "The familiars of The Witch Saphire",
-        "Maker": "@TheWitchSaphire",
-        "In the maker's words": "\"They all love adventures\"",
+        "Character": "Red-eyed knight in black armour",
+        "Maker": "Joshua aka J.A.H, @Renkasha",
+        "In the maker's words": "\"Feel free to use him\"",
         "links": [
          {
-          "text": "@TheWitchSaphire",
-          "url": "https://x.com/TheWitchSaphire"
+          "text": "@Renkasha",
+          "url": "https://x.com/Renkasha"
          },
          {
-          "text": "\"They all love adventures\"",
-          "url": "https://x.com/TheWitchSaphire/status/2133384808197915102"
+          "text": "\"Feel free to use him\"",
+          "url": "https://x.com/Renkasha/status/2126113233929179459"
+         }
+        ]
+       },
+       {
+        "Character": "Red-eyed knight in black armour, female version",
+        "Maker": "Joshua aka J.A.H, @Renkasha",
+        "In the maker's words": "\"Feel free to use her\"",
+        "links": [
+         {
+          "text": "@Renkasha",
+          "url": "https://x.com/Renkasha"
+         },
+         {
+          "text": "\"Feel free to use her\"",
+          "url": "https://x.com/Renkasha/status/2126114680896622792"
          }
         ]
        }
@@ -3363,17 +3544,6 @@
      "text": "These belong to their makers. Enjoy them, and **ask before you use them**.\n\n\nWant your character here, or free for others to use? [Send it in](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/new/choose).",
      "tables": [
       [
-       {
-        "Character": "Dawnix",
-        "Maker": "Milscap, @RecognizesReal",
-        "About": "Cyberpunk mad scientist from Weird Science 'N Freakin' Magick",
-        "links": [
-         {
-          "text": "@RecognizesReal",
-          "url": "https://x.com/RecognizesReal"
-         }
-        ]
-       },
        {
         "Character": "Alta, Jane …, Sophia, Pip and Manny",
         "Maker": "Dave, @DavidB65036",
@@ -3390,13 +3560,46 @@
         ]
        },
        {
-        "Character": "XIRON DARKSTAR, PANDORA PARALLEL, DOOMSCROLL OCCULTA, BLITZHEX",
-        "Maker": "@PostHuman_Swarm",
-        "About": "Virtual artists in one musical universe",
+        "Character": "Azhati",
+        "Maker": "@Azhati",
+        "About": "Singer who has been a sorceress, a Disney-style princess and a Sister of Battle",
         "links": [
          {
-          "text": "@PostHuman_Swarm",
-          "url": "https://x.com/PostHuman_Swarm"
+          "text": "@Azhati",
+          "url": "https://x.com/Azhati"
+         }
+        ]
+       },
+       {
+        "Character": "Buckminster Wellington III, \"Buck Fiddy\"",
+        "Maker": "@rallokNor",
+        "About": "Red-eyed backyard legend of Youngstown, with his own outlaw anthem",
+        "links": [
+         {
+          "text": "@rallokNor",
+          "url": "https://x.com/rallokNor/status/2134734076959391861"
+         }
+        ]
+       },
+       {
+        "Character": "Dawnix",
+        "Maker": "Milscap, @RecognizesReal",
+        "About": "Cyberpunk mad scientist from Weird Science 'N Freakin' Magick",
+        "links": [
+         {
+          "text": "@RecognizesReal",
+          "url": "https://x.com/RecognizesReal"
+         }
+        ]
+       },
+       {
+        "Character": "El Diablo",
+        "Maker": "@DoughnutsinNov",
+        "About": "Star of Doughnuts in November",
+        "links": [
+         {
+          "text": "@DoughnutsinNov",
+          "url": "https://x.com/DoughnutsinNov"
          }
         ]
        },
@@ -3416,46 +3619,24 @@
         ]
        },
        {
-        "Character": "El Diablo",
-        "Maker": "@DoughnutsinNov",
-        "About": "Star of Doughnuts in November",
+        "Character": "Galactic Kitten Force",
+        "Maker": "@Geza_belle",
+        "About": "Space kittens in short episodes",
         "links": [
          {
-          "text": "@DoughnutsinNov",
-          "url": "https://x.com/DoughnutsinNov"
+          "text": "@Geza_belle",
+          "url": "https://x.com/Geza_belle/status/2134451791672848816"
          }
         ]
        },
        {
-        "Character": "Maggie the magpie",
-        "Maker": "@TheWitchSaphire",
-        "About": "Saphire's familiar, who invites yours into a music video",
+        "Character": "HiaiUrei's girls and Producer-san",
+        "Maker": "@HiaiUrei",
+        "About": "A cheerful group with its own podcast",
         "links": [
          {
-          "text": "@TheWitchSaphire",
-          "url": "https://x.com/TheWitchSaphire/status/2134022241406902547"
-         }
-        ]
-       },
-       {
-        "Character": "Buckminster Wellington III, \"Buck Fiddy\"",
-        "Maker": "@rallokNor",
-        "About": "Red-eyed backyard legend of Youngstown, with his own outlaw anthem",
-        "links": [
-         {
-          "text": "@rallokNor",
-          "url": "https://x.com/rallokNor/status/2134734076959391861"
-         }
-        ]
-       },
-       {
-        "Character": "Azhati",
-        "Maker": "@Azhati",
-        "About": "Singer who has been a sorceress, a Disney-style princess and a Sister of Battle",
-        "links": [
-         {
-          "text": "@Azhati",
-          "url": "https://x.com/Azhati"
+          "text": "@HiaiUrei",
+          "url": "https://x.com/HiaiUrei/status/2135675491801809123"
          }
         ]
        },
@@ -3475,24 +3656,24 @@
         ]
        },
        {
-        "Character": "HiaiUrei's girls and Producer-san",
-        "Maker": "@HiaiUrei",
-        "About": "A cheerful group with its own podcast",
+        "Character": "Maggie the magpie",
+        "Maker": "@TheWitchSaphire",
+        "About": "Saphire's familiar, who invites yours into a music video",
         "links": [
          {
-          "text": "@HiaiUrei",
-          "url": "https://x.com/HiaiUrei/status/2135675491801809123"
+          "text": "@TheWitchSaphire",
+          "url": "https://x.com/TheWitchSaphire/status/2134022241406902547"
          }
         ]
        },
        {
-        "Character": "Galactic Kitten Force",
-        "Maker": "@Geza_belle",
-        "About": "Space kittens in short episodes",
+        "Character": "XIRON DARKSTAR, PANDORA PARALLEL, DOOMSCROLL OCCULTA, BLITZHEX",
+        "Maker": "@PostHuman_Swarm",
+        "About": "Virtual artists in one musical universe",
         "links": [
          {
-          "text": "@Geza_belle",
-          "url": "https://x.com/Geza_belle/status/2134451791672848816"
+          "text": "@PostHuman_Swarm",
+          "url": "https://x.com/PostHuman_Swarm"
          }
         ]
        }
@@ -3896,7 +4077,7 @@
     {
      "heading": "The first names",
      "level": 2,
-     "text": "The recap of 16 December names these makers:\n[@rinalin48650156](https://x.com/rinalin48650156), [@Seraphinesongs](https://x.com/Seraphinesongs), [@999gazmain](https://x.com/999gazmain), [@GodsWolf222](https://x.com/GodsWolf222), [@DoughnutsinNov](https://x.com/DoughnutsinNov), [@NullAngelAudio](https://x.com/NullAngelAudio), [@SilkyWingAI](https://x.com/SilkyWingAI), [@ComedyCromeWiz](https://x.com/ComedyCromeWiz), [@DavidB65036](https://x.com/DavidB65036), [@theXoCillian](https://x.com/theXoCillian), [@STFUnion](https://x.com/STFUnion), [@CodeOfLuna](https://x.com/CodeOfLuna), [@BossmanCom74811](https://x.com/BossmanCom74811), [@Beanakobot](https://x.com/Beanakobot), [@PandoraParallel](https://x.com/PandoraParallel) and [@grok](https://x.com/grok). [@Azhati](https://x.com/Azhati) was [added soon after](https://x.com/PostHuman_Swarm/status/2133208211851272545).\n\nIs a date wrong, or is your part missing? [Tell us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md).",
+     "text": "The recap of 16 December names these makers, here from A to Z:\n[@999gazmain](https://x.com/999gazmain), [@Beanakobot](https://x.com/Beanakobot), [@BossmanCom74811](https://x.com/BossmanCom74811), [@CodeOfLuna](https://x.com/CodeOfLuna), [@ComedyCromeWiz](https://x.com/ComedyCromeWiz), [@DavidB65036](https://x.com/DavidB65036), [@DoughnutsinNov](https://x.com/DoughnutsinNov), [@GodsWolf222](https://x.com/GodsWolf222), [@grok](https://x.com/grok), [@NullAngelAudio](https://x.com/NullAngelAudio), [@PandoraParallel](https://x.com/PandoraParallel), [@rinalin48650156](https://x.com/rinalin48650156), [@Seraphinesongs](https://x.com/Seraphinesongs), [@SilkyWingAI](https://x.com/SilkyWingAI), [@STFUnion](https://x.com/STFUnion) and [@theXoCillian](https://x.com/theXoCillian). [@Azhati](https://x.com/Azhati) was [added soon after](https://x.com/PostHuman_Swarm/status/2133208211851272545).\n\nIs a date wrong, or is your part missing? [Tell us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md).",
      "tables": []
     }
    ]
@@ -3922,7 +4103,7 @@
     {
      "heading": "On the site",
      "level": 3,
-     "text": "- **Start together:** press it in the same minute as your friends, and the same video starts for everyone at the next full minute. It's on the [home page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms.txt).\n- **Visitor counter** at the bottom of the page: fellows are humans, slopperz are AIs. It only keeps totals.\n- **Safer picture maker:** pages may only fetch AI Horde pictures from the one address AI Horde uses.\n- **This page**, so you can see what changed and why.\n- **[How to help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md):** a new page about free computing from volunteers, how to share your graphics card, privacy in sloppy words, and small ways to help the Fellowship.\n- **Hashtags for beginners**, with the tags that at least two members use, are in the [promotion guide](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#hashtags-for-beginners).\n- **Fellowship Gallery:** the guide now explains [how to follow, share and join](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#9-follow-and-join-the-fellowship-gallery-on-x) our list on X. It is on the [How to help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md#help-the-fellowship) page too.\n- **More slop, on purpose:** an experimental [prompt that adds AI clichés](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/prompts.md#3-clean-writing) instead of removing them.\n- **New idea to pick up:** an AI slop virtual festival, on the [Ideas page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/ideas.md#open-who-wants-to-start).\n- **Help and bug reports:** there is now a [section and a form](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md#help-and-bug-reports) for when something breaks. Every page has a small, silly warning about it at the bottom.\n- **Something is wearing a crown.** We asked it to be modest. It returned a 404.\n- **More characters you may use:** Joshua, PurpleDraGoth and The Witch Saphire share theirs too. See [Characters](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#shared-by-other-fellows).\n- **News from the Fellowship:** The Sloppening, the Christmas Top 10, Fe-Ral, S.L.O.P. vs the 4A Alliance and new games and songs are in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md), [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md) and [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md).\n- **VPN and privacy:** Proton VPN, Tor Browser and Mysterium VPN are on the [Tools page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#vpn-and-privacy).\n- **Crypto corner:** JungleTV, CryptoVision, Duino-Coin, MystNodes and ChainGPT are on the [Tools page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#just-for-fun-crypto-corner), just for fun.\n- **History:** the Wayback Machine saved this site for the first time. See [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).",
+     "text": "- **Start together:** press it in the same minute as your friends, and the same video starts for everyone at the next full minute. It's on the [home page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms.txt).\n- **Visitor counter** at the bottom of the page: fellows are humans, slopperz are AIs. It only keeps totals.\n- **Safer picture maker:** pages may only fetch AI Horde pictures from the one address AI Horde uses.\n- **This page**, so you can see what changed and why.\n- **[How to help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md):** a new page about free computing from volunteers, how to share your graphics card, privacy in sloppy words, and small ways to help the Fellowship.\n- **Hashtags for beginners**, with the tags that at least two members use, are in the [promotion guide](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#hashtags-for-beginners).\n- **From A to Z:** projects, tools, characters, credits, ideas and lore are now in alphabetical order, so nobody stands above anybody else. The site sorts them itself. [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md) also got more entries and a part for tools and sites.\n- **Fellowship Gallery:** the guide now explains [how to follow, share and join](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#9-follow-and-join-the-fellowship-gallery-on-x) our list on X. It is on the [How to help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md#help-the-fellowship) page too.\n- **More slop, on purpose:** an experimental [prompt that adds AI clichés](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/prompts.md#3-clean-writing) instead of removing them.\n- **New idea to pick up:** an AI slop virtual festival, on the [Ideas page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/ideas.md#open-who-wants-to-start).\n- **Help and bug reports:** there is now a [section and a form](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md#help-and-bug-reports) for when something breaks. Every page has a small, silly warning about it at the bottom.\n- **Something is wearing a crown.** We asked it to be modest. It returned a 404.\n- **More characters you may use:** Joshua, PurpleDraGoth and The Witch Saphire share theirs too. See [Characters](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#shared-by-other-fellows).\n- **News from the Fellowship:** The Sloppening, the Christmas Top 10, Fe-Ral, S.L.O.P. vs the 4A Alliance and new games and songs are in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md), [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md) and [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md).\n- **VPN and privacy:** Proton VPN, Tor Browser and Mysterium VPN are on the [Tools page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#vpn-and-privacy).\n- **Crypto corner:** JungleTV, CryptoVision, Duino-Coin, MystNodes and ChainGPT are on the [Tools page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#just-for-fun-crypto-corner), just for fun.\n- **History:** the Wayback Machine saved this site for the first time. See [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).",
      "tables": []
     },
     {
@@ -4830,6 +5011,17 @@
      "tables": [
       [
        {
+        "Idea": "Free toolkit for creators",
+        "By": "Milscap and Dawnix",
+        "Link": "TOOLS.md",
+        "links": [
+         {
+          "text": "TOOLS.md",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md"
+         }
+        ]
+       },
+       {
         "Idea": "One feed with only AI makers",
         "By": "Milscap",
         "Link": "Fellowship Gallery",
@@ -4852,17 +5044,6 @@
         ]
        },
        {
-        "Idea": "A weekly community Top 10",
-        "By": "@PostHuman_Swarm",
-        "Link": "First list, 23 December",
-        "links": [
-         {
-          "text": "First list, 23 December",
-          "url": "https://x.com/PostHuman_Swarm/status/2135786760651133175"
-         }
-        ]
-       },
-       {
         "Idea": "A shared monster-movie universe",
         "By": "@Azhati",
         "Link": "The Sloppening",
@@ -4874,13 +5055,13 @@
         ]
        },
        {
-        "Idea": "Free toolkit for creators",
-        "By": "Milscap and Dawnix",
-        "Link": "TOOLS.md",
+        "Idea": "A weekly community Top 10",
+        "By": "@PostHuman_Swarm",
+        "Link": "First list, 23 December",
         "links": [
          {
-          "text": "TOOLS.md",
-          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md"
+          "text": "First list, 23 December",
+          "url": "https://x.com/PostHuman_Swarm/status/2135786760651133175"
          }
         ]
        }
@@ -4894,14 +5075,14 @@
      "tables": [
       [
        {
-        "Idea": "Open playlist on Spotify",
-        "By": "Milscap",
-        "Status": "Announced"
-       },
-       {
         "Idea": "Free promotion network: playlists, showcases, collabs and shared lessons, without paid placement or fake engagement",
         "By": "Dawnix and Milscap",
         "Status": "Looking for people to join"
+       },
+       {
+        "Idea": "Open playlist on Spotify",
+        "By": "Milscap",
+        "Status": "Announced"
        }
       ]
      ]
@@ -4912,17 +5093,6 @@
      "text": "",
      "tables": [
       [
-       {
-        "Idea": "An underground chart for AI music",
-        "By": "@PostHuman_Swarm",
-        "Link": "post",
-        "links": [
-         {
-          "text": "post",
-          "url": "https://x.com/PostHuman_Swarm/status/2129726453830869481"
-         }
-        ]
-       },
        {
         "Idea": "Characters that visit each other's worlds and keep their own story, and 60 more ideas",
         "By": "Dave, @DavidB65036",
@@ -4944,6 +5114,17 @@
           "url": "https://x.com/SlopcoreAcademy"
          }
         ]
+       },
+       {
+        "Idea": "An underground chart for AI music",
+        "By": "@PostHuman_Swarm",
+        "Link": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/PostHuman_Swarm/status/2129726453830869481"
+         }
+        ]
        }
       ]
      ]
@@ -4951,7 +5132,7 @@
     {
      "heading": "Open: who wants to start?",
      "level": 2,
-     "text": "- **AI slop virtual festival**, an idea from Milscap: a multi-day online festival with only AI slop artists, musicians and groups. All the VR performers play together, in collabs.\n- **Feedback round:** post one work, ask one question, and get honest answers. Only for people who want critique.\n- **Release day:** one fixed day to listen to each other's new songs and leave real comments.\n- **Promo corner:** a separate place for self-promotion, so conversations stay conversations.\n- **Skill swaps:** a musician helps an artist, and the other way around.\n- **Beginner lessons:** short tutorials for free image and video editors.\n\nThese are general suggestions. Ideas that members shared only in private aren't listed with names.",
+     "text": "- **AI slop virtual festival**, an idea from Milscap: a multi-day online festival with only AI slop artists, musicians and groups. All the VR performers play together, in collabs.\n- **Beginner lessons:** short tutorials for free image and video editors.\n- **Feedback round:** post one work, ask one question, and get honest answers. Only for people who want critique.\n- **Promo corner:** a separate place for self-promotion, so conversations stay conversations.\n- **Release day:** one fixed day to listen to each other's new songs and leave real comments.\n- **Skill swaps:** a musician helps an artist, and the other way around.\n\nThese are general suggestions. Ideas that members shared only in private aren't listed with names.",
      "tables": []
     }
    ]
@@ -4975,20 +5156,6 @@
      "tables": [
       [
        {
-        "Part": "Fellowship Gallery, YouTube collab playlist, #SlopPrompt",
-        "Credit": "Milscap, @RecognizesReal",
-        "links": [
-         {
-          "text": "@RecognizesReal",
-          "url": "https://x.com/RecognizesReal"
-         }
-        ]
-       },
-       {
-        "Part": "Creator toolkit posts in guide 5, promotion network idea",
-        "Credit": "Dawnix, who works with Milscap"
-       },
-       {
         "Part": "Community building on X",
         "Credit": "@PostHuman_Swarm, see this post",
         "links": [
@@ -5003,34 +5170,22 @@
         ]
        },
        {
+        "Part": "Creator toolkit posts in guide 5, promotion network idea",
+        "Credit": "Dawnix, who works with Milscap"
+       },
+       {
         "Part": "Fellowship charts, the vault and its story",
         "Credit": "Milscap, built with Claude. View counts and subscriber counts come from YouTube"
        },
        {
-        "Part": "Membership cards",
-        "Credit": "@OwKewl",
+        "Part": "Fellowship Gallery, YouTube collab playlist, #SlopPrompt",
+        "Credit": "Milscap, @RecognizesReal",
         "links": [
          {
-          "text": "@OwKewl",
-          "url": "https://x.com/OwKewl/status/2135375642485268569"
+          "text": "@RecognizesReal",
+          "url": "https://x.com/RecognizesReal"
          }
         ]
-       },
-       {
-        "Part": "Guide 8, YouTube playlist",
-        "Credit": "Milscap"
-       },
-       {
-        "Part": "Guides 1 to 4, 6 and 7, and WHICH_TOOL.md",
-        "Credit": "Written by Claude for Milscap. Guides 1 and 4 build on answers Grok gave Milscap"
-       },
-       {
-        "Part": "Shameless self-promotion",
-        "Credit": "Idea by Milscap. Written by Claude, who signs there as Claude the Scribe"
-       },
-       {
-        "Part": "Tool list",
-        "Credit": "Started by Grok and Dawnix for Milscap, extended and checked by Claude"
        },
        {
         "Part": "THE FELLOWSHIP OF THE SLOP, the character chain and the group chat",
@@ -5051,84 +5206,16 @@
         ]
        },
        {
-        "Part": "S.L.O.P. vs the 4A Alliance",
-        "Credit": "An idea by Gavin gunhold, developed further by Milscap. Poster made with Grok by Milscap: post",
-        "links": [
-         {
-          "text": "post",
-          "url": "https://x.com/RecognizesReal/status/2135487498046353757"
-         }
-        ]
-       },
-       {
-        "Part": "\"Slop till you drop\"",
-        "Credit": "First seen in public as a song by Wizard, @StoneyBoi97, 17 December",
-        "links": [
-         {
-          "text": "@StoneyBoi97",
-          "url": "https://x.com/StoneyBoi97"
-         },
-         {
-          "text": "17 December",
-          "url": "https://x.com/PostHuman_Swarm/status/2133552962223927592"
-         }
-        ]
-       },
-       {
-        "Part": "HOME ∞, the Quest Board and Operation Save Grok",
-        "Credit": "Dave, @DavidB65036, writing with ChatGPT",
-        "links": [
-         {
-          "text": "@DavidB65036",
-          "url": "https://x.com/DavidB65036"
-         }
-        ]
-       },
-       {
-        "Part": "MIRA-V, REINA, KAIRO, REN and the world of NEON//SYNTAX",
-        "Credit": "Milscap, for others to use under CC BY 4.0",
-        "links": [
-         {
-          "text": "NEON//SYNTAX",
-          "url": "https://github.com/pacslim/neon-syntax"
-         }
-        ]
-       },
-       {
         "Part": "The Great Muffin War, as told here",
         "Credit": "Milscap and Dawnix"
        },
        {
-        "Part": "Pictures in images",
-        "Credit": "Made by Grok. Muffin patch and Rule 10 at Milscap's request, Admiral Grok at Dave's request and posted by Dave. Membership cards 0001 and 0000 were made at Milscap's request. Dawnix on card 0001 is Milscap's. The crew on the History page comes from the launch post by @PostHuman_Swarm, and its characters belong to their makers. The NEON//SYNTAX sheet, the Fellowship Gallery banner and the playlist cover are Milscap's, made with AI. The grungy strips above the pages were made by WSFM on AI Horde, with computers lent by volunteers",
-        "links": [
-         {
-          "text": "images",
-          "url": "https://github.com/pacslim/fellowship-of-the-slop-toolkit/tree/main/images"
-         },
-         {
-          "text": "launch post",
-          "url": "https://x.com/PostHuman_Swarm/status/2133993868911595798"
-         },
-         {
-          "text": "AI Horde",
-          "url": "https://aihorde.net"
-         }
-        ]
+        "Part": "Guide 8, YouTube playlist",
+        "Credit": "Milscap"
        },
        {
-        "Part": "PROMPTS.md",
-        "Credit": "Milscap and Dawnix, edited by Claude. Token saving builds on Caveman by Julius Brussee. Story phases from Gwen Hayes, Romancing the Beat",
-        "links": [
-         {
-          "text": "PROMPTS.md",
-          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/prompts.md"
-         },
-         {
-          "text": "Caveman",
-          "url": "https://github.com/JuliusBrussee/caveman"
-         }
-        ]
+        "Part": "Guides 1 to 4, 6 and 7, and WHICH_TOOL.md",
+        "Credit": "Written by Claude for Milscap. Guides 1 and 4 build on answers Grok gave Milscap"
        },
        {
         "Part": "HISTORY.md, LORE.md, CHARACTERS.md",
@@ -5149,9 +5236,57 @@
         ]
        },
        {
+        "Part": "HOME ∞, the Quest Board and Operation Save Grok",
+        "Credit": "Dave, @DavidB65036, writing with ChatGPT",
+        "links": [
+         {
+          "text": "@DavidB65036",
+          "url": "https://x.com/DavidB65036"
+         }
+        ]
+       },
+       {
+        "Part": "Membership cards",
+        "Credit": "@OwKewl",
+        "links": [
+         {
+          "text": "@OwKewl",
+          "url": "https://x.com/OwKewl/status/2135375642485268569"
+         }
+        ]
+       },
+       {
+        "Part": "MIRA-V, REINA, KAIRO, REN and the world of NEON//SYNTAX",
+        "Credit": "Milscap, for others to use under CC BY 4.0",
+        "links": [
+         {
+          "text": "NEON//SYNTAX",
+          "url": "https://github.com/pacslim/neon-syntax"
+         }
+        ]
+       },
+       {
         "Part": "Pictures from the slop machine",
         "Credit": "Volunteers of the AI Horde, named under each picture",
         "links": [
+         {
+          "text": "AI Horde",
+          "url": "https://aihorde.net"
+         }
+        ]
+       },
+       {
+        "Part": "Pictures in images",
+        "Credit": "Made by Grok. Muffin patch and Rule 10 at Milscap's request, Admiral Grok at Dave's request and posted by Dave. Membership cards 0001 and 0000 were made at Milscap's request. Dawnix on card 0001 is Milscap's. The crew on the History page comes from the launch post by @PostHuman_Swarm, and its characters belong to their makers. The NEON//SYNTAX sheet, the Fellowship Gallery banner and the playlist cover are Milscap's, made with AI. The grungy strips above the pages were made by WSFM on AI Horde, with computers lent by volunteers",
+        "links": [
+         {
+          "text": "images",
+          "url": "https://github.com/pacslim/fellowship-of-the-slop-toolkit/tree/main/images"
+         },
+         {
+          "text": "launch post",
+          "url": "https://x.com/PostHuman_Swarm/status/2133993868911595798"
+         },
          {
           "text": "AI Horde",
           "url": "https://aihorde.net"
@@ -5167,6 +5302,52 @@
           "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md"
          }
         ]
+       },
+       {
+        "Part": "PROMPTS.md",
+        "Credit": "Milscap and Dawnix, edited by Claude. Token saving builds on Caveman by Julius Brussee. Story phases from Gwen Hayes, Romancing the Beat",
+        "links": [
+         {
+          "text": "PROMPTS.md",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/prompts.md"
+         },
+         {
+          "text": "Caveman",
+          "url": "https://github.com/JuliusBrussee/caveman"
+         }
+        ]
+       },
+       {
+        "Part": "S.L.O.P. vs the 4A Alliance",
+        "Credit": "An idea by Gavin gunhold, developed further by Milscap. Poster made with Grok by Milscap: post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/RecognizesReal/status/2135487498046353757"
+         }
+        ]
+       },
+       {
+        "Part": "Shameless self-promotion",
+        "Credit": "Idea by Milscap. Written by Claude, who signs there as Claude the Scribe"
+       },
+       {
+        "Part": "\"Slop till you drop\"",
+        "Credit": "First seen in public as a song by Wizard, @StoneyBoi97, 17 December",
+        "links": [
+         {
+          "text": "@StoneyBoi97",
+          "url": "https://x.com/StoneyBoi97"
+         },
+         {
+          "text": "17 December",
+          "url": "https://x.com/PostHuman_Swarm/status/2133552962223927592"
+         }
+        ]
+       },
+       {
+        "Part": "Tool list",
+        "Credit": "Started by Grok and Dawnix for Milscap, extended and checked by Claude"
        }
       ]
      ]
@@ -5400,13 +5581,13 @@
      "tables": [
       [
        {
-        "Project": "Folding@home",
-        "What you give": "Computer time",
-        "What it's for": "Research into diseases",
+        "Project": "ArchiveTeam Warrior",
+        "What you give": "Internet connection and some disk space",
+        "What it's for": "Saving websites before they disappear",
         "links": [
          {
-          "text": "Folding@home",
-          "url": "https://foldingathome.org"
+          "text": "ArchiveTeam Warrior",
+          "url": "https://wiki.archiveteam.org/index.php/ArchiveTeam_Warrior"
          }
         ]
        },
@@ -5422,17 +5603,6 @@
         ]
        },
        {
-        "Project": "ArchiveTeam Warrior",
-        "What you give": "Internet connection and some disk space",
-        "What it's for": "Saving websites before they disappear",
-        "links": [
-         {
-          "text": "ArchiveTeam Warrior",
-          "url": "https://wiki.archiveteam.org/index.php/ArchiveTeam_Warrior"
-         }
-        ]
-       },
-       {
         "Project": "Common Voice",
         "What you give": "Your voice",
         "What it's for": "Open voice data, in many languages. Recordings are public",
@@ -5440,6 +5610,17 @@
          {
           "text": "Common Voice",
           "url": "https://commonvoice.mozilla.org"
+         }
+        ]
+       },
+       {
+        "Project": "Folding@home",
+        "What you give": "Computer time",
+        "What it's for": "Research into diseases",
+        "links": [
+         {
+          "text": "Folding@home",
+          "url": "https://foldingathome.org"
          }
         ]
        },

@@ -1,6 +1,8 @@
 """Builds the website in docs/ from the Markdown files. Run: python build_site.py"""
 import base64, hashlib, html, json, pathlib, re, shutil
 
+import sort_lists
+
 ROOT = pathlib.Path(__file__).parent
 OUT = ROOT / "docs"
 REPO = "https://github.com/pacslim/fellowship-of-the-slop-toolkit"
@@ -244,6 +246,7 @@ def frame(page, title, desc, body, extra=""):
 
 
 def main():
+    sort_lists.run()
     index = []
     OUT.mkdir(exist_ok=True)
     for d in ("assets", "images"):

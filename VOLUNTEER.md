@@ -96,10 +96,10 @@ These aren't about AI art. They're well known, free and run on volunteers.
 
 | Project | What you give | What it's for |
 |---|---|---|
-| [Folding@home](https://foldingathome.org) | Computer time | Research into diseases |
-| [BOINC](https://boinc.berkeley.edu) | Computer time | About 30 science projects, from climate to pulsars |
 | [ArchiveTeam Warrior](https://wiki.archiveteam.org/index.php/ArchiveTeam_Warrior) | Internet connection and some disk space | Saving websites before they disappear |
+| [BOINC](https://boinc.berkeley.edu) | Computer time | About 30 science projects, from climate to pulsars |
 | [Common Voice](https://commonvoice.mozilla.org) | Your voice | Open voice data, in many languages. Recordings are public |
+| [Folding@home](https://foldingathome.org) | Computer time | Research into diseases |
 | [Zooniverse](https://www.zooniverse.org) | Your eyes | Helping researchers sort pictures and texts |
 
 Want to share your internet connection for a VPN? Read about [MystNodes](TOOLS.md#just-for-fun-crypto-corner) first, the risks included.

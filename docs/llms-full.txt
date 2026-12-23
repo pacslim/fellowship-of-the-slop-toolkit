@@ -76,80 +76,80 @@ Checked 23 December 2026: links tested, and licences of the open-source projects
 
 | Tool | Good for | Cost | Watch out for |
 |---|---|---|---|
+| [ACE-Step](https://github.com/ACE-Music/ACE-Step) | Songs on your own computer | Open source, Apache-2.0 | Needs a strong graphics card |
+| [AIVA](https://www.aiva.ai) | Instrumental and film-style music | Free plan | Check who holds the copyright |
+| [ElevenLabs](https://elevenlabs.io) | Voices and music | Free plan | Check commercial rights |
+| [Google Flow Music](https://www.flowmusic.app) | Songs and remixes | Free plan | Check commercial rights |
+| [MusicGen](https://github.com/facebookresearch/audiocraft) | Short instrumentals on your own computer | Code is MIT | **Model weights are CC-BY-NC: non-commercial only** |
+| [Stable Audio](https://stableaudio.com) | Loops and sound effects | Free plan | Check commercial rights |
+| [Stable Audio Open](https://huggingface.co/stabilityai/stable-audio-open-1.0) | Sound effects on your own computer | Stability community licence | Read the licence before selling |
 | [Suno](https://suno.com) | Complete songs from lyrics or a description | Free plan | Check commercial rights |
 | [Udio](https://www.udio.com) | Complete songs | Free plan | Downloads can be restricted |
-| [Google Flow Music](https://www.flowmusic.app) | Songs and remixes | Free plan | Check commercial rights |
-| [ElevenLabs](https://elevenlabs.io) | Voices and music | Free plan | Check commercial rights |
-| [Stable Audio](https://stableaudio.com) | Loops and sound effects | Free plan | Check commercial rights |
-| [AIVA](https://www.aiva.ai) | Instrumental and film-style music | Free plan | Check who holds the copyright |
-| [ACE-Step](https://github.com/ACE-Music/ACE-Step) | Songs on your own computer | Open source, Apache-2.0 | Needs a strong graphics card |
 | [YuE](https://github.com/multimodal-art-projection/YuE) | Full songs on your own computer | Open source, Apache-2.0 | Needs a strong graphics card |
-| [MusicGen](https://github.com/facebookresearch/audiocraft) | Short instrumentals on your own computer | Code is MIT | **Model weights are CC-BY-NC: non-commercial only** |
-| [Stable Audio Open](https://huggingface.co/stabilityai/stable-audio-open-1.0) | Sound effects on your own computer | Stability community licence | Read the licence before selling |
 
 ## Mixing, stems and mastering
 
 | Tool | Good for | Cost |
 |---|---|---|
 | [Audacity](https://www.audacityteam.org) | Recording and cleaning up audio | Free, open source |
-| [BandLab](https://www.bandlab.com) | Making and mastering music in the browser | Free plan |
-| [Moises](https://moises.ai) | Splitting a song into vocals and instruments | Free plan |
-| [Vocal Remover](https://vocalremover.org) | Quick vocal removal | Free plan |
 | [AudioStrip](https://audiostrip.com) | Separating vocals | Free plan |
 | [Auphonic](https://auphonic.com) | Even loudness and clean speech | Free plan |
-| [Magenta Studio](https://magenta.tensorflow.org/studio) | Melody and rhythm ideas in MIDI | Free, open source |
+| [BandLab](https://www.bandlab.com) | Making and mastering music in the browser | Free plan |
 | [Freesound](https://freesound.org) | Sound effects. Check the licence of each sound | Free |
+| [Magenta Studio](https://magenta.tensorflow.org/studio) | Melody and rhythm ideas in MIDI | Free, open source |
 | [Mixkit](https://mixkit.co) | Music and sound effects for videos | Free |
+| [Moises](https://moises.ai) | Splitting a song into vocals and instruments | Free plan |
 | [Pixabay](https://pixabay.com) | Music, sounds, photos and video | Free |
+| [Vocal Remover](https://vocalremover.org) | Quick vocal removal | Free plan |
 
 ## Voices
 
 | Tool | Good for | Cost | Watch out for |
 |---|---|---|---|
-| [Kokoro](https://github.com/hexgrad/kokoro) | Small, fast speech model on your own computer | Open source, Apache-2.0 | |
-| [Piper](https://github.com/OHF-Voice/piper1-gpl) | Speech without internet | Open source, GPL-3.0 | Each voice has its own licence |
 | [AllTalk](https://github.com/erew123/alltalk_tts) | Speech with a web page, works with SillyTavern | Open source, AGPL-3.0 | Never clone a voice without permission |
 | [edge-tts](https://github.com/rany2/edge-tts) | Microsoft Edge voices from the command line | Free | Unofficial. Read the licence before selling |
+| [Kokoro](https://github.com/hexgrad/kokoro) | Small, fast speech model on your own computer | Open source, Apache-2.0 | |
+| [Piper](https://github.com/OHF-Voice/piper1-gpl) | Speech without internet | Open source, GPL-3.0 | Each voice has its own licence |
 
 ## Images
 
 | Tool | Good for | Cost |
 |---|---|---|
-| [Gemini](https://gemini.google.com) | Images and edits by chat | Free plan |
-| [Grok](https://grok.com) | Images and short clips | Free plan |
-| [ChatGPT](https://chatgpt.com) | Images with readable text | Free plan |
-| [Leonardo](https://leonardo.ai) | Art styles and game assets | Free plan |
-| [Krea](https://www.krea.ai) | Live image generation and upscaling | Free plan |
 | [Adobe Firefly](https://firefly.adobe.com) | Images and design edits | Free plan |
 | [Canva](https://www.canva.com) | Covers, posters and thumbnails | Free plan |
-| [Photopea](https://www.photopea.com) | Photoshop-style editing in the browser | Free with ads |
-| [GIMP](https://www.gimp.org) | Full image editor | Free, open source |
+| [ChatGPT](https://chatgpt.com) | Images with readable text | Free plan |
 | [ComfyUI](https://github.com/Comfy-Org/ComfyUI) | Image and video workflows on your own computer | Open source, GPL-3.0 |
-| [Stable Diffusion web UI](https://github.com/AUTOMATIC1111/stable-diffusion-webui) | Images on your own computer | Open source, AGPL-3.0 |
 | [Forge](https://github.com/lllyasviel/stable-diffusion-webui-forge) | A faster version of the web UI | Open source, AGPL-3.0 |
-| [Upscayl](https://github.com/upscayl/upscayl) | Making pictures larger and sharper | Open source, AGPL-3.0 |
+| [Gemini](https://gemini.google.com) | Images and edits by chat | Free plan |
+| [GIMP](https://www.gimp.org) | Full image editor | Free, open source |
+| [Grok](https://grok.com) | Images and short clips | Free plan |
+| [Krea](https://www.krea.ai) | Live image generation and upscaling | Free plan |
+| [Leonardo](https://leonardo.ai) | Art styles and game assets | Free plan |
+| [Photopea](https://www.photopea.com) | Photoshop-style editing in the browser | Free with ads |
 | [Pollinations](https://github.com/pollinations/pollinations) | Images and text for your own app | Open source, MIT |
+| [Stable Diffusion web UI](https://github.com/AUTOMATIC1111/stable-diffusion-webui) | Images on your own computer | Open source, AGPL-3.0 |
+| [Upscayl](https://github.com/upscayl/upscayl) | Making pictures larger and sharper | Open source, AGPL-3.0 |
 
 ## Video
 
 | Tool | Good for | Cost |
 |---|---|---|
-| [Google Flow](https://flow.google.com) | Short film clips | Free plan |
-| [Kling](https://kling.ai) | Turning stills into video | Free plan |
-| [PixVerse](https://pixverse.ai) | Short, stylised clips | Free plan |
-| [Runway](https://runway.com) | Video generation and editing | Trial credits |
-| [Wan 2.2](https://github.com/Wan-Video/Wan2.2) | Video on your own computer | Open source, Apache-2.0 |
 | [CapCut](https://www.capcut.com) | Shorts, captions and quick edits | Free plan |
-| [Descript](https://www.descript.com) | Editing video by editing the text | Free plan |
-| [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve) | Professional editing and colour | Free version |
-| [Kdenlive](https://kdenlive.org) | Video editing | Free, open source |
-| [Shotcut](https://github.com/mltframework/shotcut) | Simple video editing | Open source, GPL-3.0 |
 | [Clipchamp](https://clipchamp.com) | Quick edits in the browser or on Windows | Free plan |
+| [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve) | Professional editing and colour | Free version |
+| [Descript](https://www.descript.com) | Editing video by editing the text | Free plan |
 | [FFmpeg](https://ffmpeg.org) | Converting, joining and looping from the command line | Free, open source |
+| [Google Flow](https://flow.google.com) | Short film clips | Free plan |
+| [Kdenlive](https://kdenlive.org) | Video editing | Free, open source |
+| [Kling](https://kling.ai) | Turning stills into video | Free plan |
 | [LivePortrait](https://github.com/KlingAIResearch/LivePortrait) | Making a portrait blink, look and talk | Open source. Read the licence of the face model |
 | [LTX-Video](https://github.com/Lightricks/LTX-Video) | Video on your own computer | Open source, Apache-2.0 |
 | [OBS Studio](https://obsproject.com) | Recording and livestreaming | Free, open source |
+| [PixVerse](https://pixverse.ai) | Short, stylised clips | Free plan |
+| [Runway](https://runway.com) | Video generation and editing | Trial credits |
+| [Shotcut](https://github.com/mltframework/shotcut) | Simple video editing | Open source, GPL-3.0 |
 | [slopcore toolkit](https://github.com/obie/slopcore) | Complete music videos with Claude Code | Toolkit is MIT. The maker estimates $300 to $450 in video costs for a four-minute song |
+| [Wan 2.2](https://github.com/Wan-Video/Wan2.2) | Video on your own computer | Open source, Apache-2.0 |
 
 ## Free computing from volunteers
 
@@ -157,9 +157,9 @@ Checked 23 December 2026: links tested, and licences of the open-source projects
 |---|---|---|
 | [AI Horde](https://aihorde.net) | Images and text without your own graphics card | Free, open source, AGPL-3.0 |
 | [ArtBot](https://tinybots.net/artbot) | Easy image page for the AI Horde | Free |
-| [Hugging Face Spaces](https://huggingface.co/spaces) | Trying thousands of AI demos | Many are free |
-| [Google Colab](https://colab.research.google.com) | Running AI notebooks on Google's computers | Free plan |
 | [ArtBot for Stable Diffusion](https://artbot.site) | Another image page for the AI Horde | Free |
+| [Google Colab](https://colab.research.google.com) | Running AI notebooks on Google's computers | Free plan |
+| [Hugging Face Spaces](https://huggingface.co/spaces) | Trying thousands of AI demos | Many are free |
 
 The AI Horde runs on volunteers' computers. **[How it works, and how you can help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md)**. Send one job at a time, don't flood it, and never share your API key in public.
 
@@ -167,49 +167,49 @@ The AI Horde runs on volunteers' computers. **[How it works, and how you can hel
 
 | Tool | Good for | Cost |
 |---|---|---|
-| [Claude](https://claude.ai) | Long texts, planning and code | Free plan |
-| [NotebookLM](https://notebooklm.google.com) | Questions about your own documents and lore | Free plan |
-| [OpenRouter](https://openrouter.ai) | Many AI models in one place | Some free models |
-| [Venice](https://venice.ai) | Chat and images with a privacy focus | Free plan |
-| [Overchat](https://overchat.ai) | Several AI models in one app | Check the site |
-| [juwel.ai](https://juwel.ai) | AI workspace in the browser, still in development | Check the site |
-| [Caveman](https://github.com/JuliusBrussee/caveman) | Shorter answers from coding agents, to save tokens. [More above](#in-the-spotlight-caveman) | Open source, Apache-2.0 |
-| [Ollama](https://github.com/ollama/ollama) | AI models on your own computer | Open source, MIT |
-| [LM Studio](https://lmstudio.ai) | AI models on your own computer, with a friendly window | Free |
-| [KoboldCpp](https://github.com/LostRuins/koboldcpp) | Story writing with a local model, one file to start | Open source, AGPL-3.0 |
-| [KoboldAI Lite](https://github.com/LostRuins/lite.koboldai.net) | Story writing in the browser, also through the AI Horde | Open source, AGPL-3.0 |
-| [Jina Reader](https://github.com/jina-ai/reader) | Turning a public web page into clean text for an AI | Open source, Apache-2.0 |
-| [Augmentoolkit](https://github.com/e-p-armstrong/augmentoolkit) | Making training data from your own texts | Open source, MIT |
-| [Synthetic Data Kit](https://github.com/meta-llama/synthetic-data-kit) | Making training data with a local model | Open source, MIT |
 | [AI music prompts skill](https://github.com/0xQuan93/ai-music-prompts-skill) | Better music prompts | Open source, MIT |
+| [Augmentoolkit](https://github.com/e-p-armstrong/augmentoolkit) | Making training data from your own texts | Open source, MIT |
+| [Caveman](https://github.com/JuliusBrussee/caveman) | Shorter answers from coding agents, to save tokens. [More above](#in-the-spotlight-caveman) | Open source, Apache-2.0 |
+| [Claude](https://claude.ai) | Long texts, planning and code | Free plan |
+| [Jina Reader](https://github.com/jina-ai/reader) | Turning a public web page into clean text for an AI | Open source, Apache-2.0 |
+| [juwel.ai](https://juwel.ai) | AI workspace in the browser, still in development | Check the site |
+| [KoboldAI Lite](https://github.com/LostRuins/lite.koboldai.net) | Story writing in the browser, also through the AI Horde | Open source, AGPL-3.0 |
+| [KoboldCpp](https://github.com/LostRuins/koboldcpp) | Story writing with a local model, one file to start | Open source, AGPL-3.0 |
+| [LM Studio](https://lmstudio.ai) | AI models on your own computer, with a friendly window | Free |
+| [NotebookLM](https://notebooklm.google.com) | Questions about your own documents and lore | Free plan |
+| [Ollama](https://github.com/ollama/ollama) | AI models on your own computer | Open source, MIT |
+| [OpenRouter](https://openrouter.ai) | Many AI models in one place | Some free models |
+| [Overchat](https://overchat.ai) | Several AI models in one app | Check the site |
+| [Synthetic Data Kit](https://github.com/meta-llama/synthetic-data-kit) | Making training data with a local model | Open source, MIT |
+| [Venice](https://venice.ai) | Chat and images with a privacy focus | Free plan |
 
 ## Characters and games
 
 | Tool | Good for | Cost |
 |---|---|---|
-| [SillyTavern](https://github.com/SillyTavern/SillyTavern) | Character chats with your own model | Open source, AGPL-3.0 |
-| [Character.AI](https://character.ai) | Quick character chats | Free plan |
-| [RisuAI](https://github.com/kwaroran/RisuAI) | Character chats, another way to test your cards | Open source, GPL-3.0 |
 | [Agnaistic](https://github.com/agnaistic/agnai) | Character chats with several people | Open source, AGPL-3.0 |
-| [Ginger](https://github.com/DominaeDev/ginger) | Making character cards on Windows | Open source, MIT |
+| [Character.AI](https://character.ai) | Quick character chats | Free plan |
 | [Chub](https://chub.ai) | Finding and sharing character cards. Has adult content | Free plan |
-| [Godot](https://godotengine.org) | Making games | Free, open source |
-| [Dialogue Manager](https://github.com/nathanhoad/godot_dialogue_manager) | Conversations in Godot games | Open source, MIT |
 | [Dialogic](https://github.com/dialogic-godot/dialogic) | Conversations and visual novels in Godot | Open source, MIT |
+| [Dialogue Manager](https://github.com/nathanhoad/godot_dialogue_manager) | Conversations in Godot games | Open source, MIT |
+| [Ginger](https://github.com/DominaeDev/ginger) | Making character cards on Windows | Open source, MIT |
+| [Godot](https://godotengine.org) | Making games | Free, open source |
+| [RisuAI](https://github.com/kwaroran/RisuAI) | Character chats, another way to test your cards | Open source, GPL-3.0 |
+| [SillyTavern](https://github.com/SillyTavern/SillyTavern) | Character chats with your own model | Open source, AGPL-3.0 |
 | [Yarn Spinner for Godot](https://github.com/YarnSpinnerTool/YarnSpinner-Godot) | Branching stories in Godot | Open source, MIT |
 
 ## Where to publish
 
 | Place | Good for |
 |---|---|
-| [AI Slop FM](https://www.aislop.fm/submit-ai-music) | Getting your song on the radio and rated by listeners |
-| [Slop TV](https://theslopshow.com/tv/) | Getting your video on a TV-style channel |
 | [AethrMusik](https://aethrmusik.com) | Streaming and selling music, AI music welcome |
+| [AI Slop FM](https://www.aislop.fm/submit-ai-music) | Getting your song on the radio and rated by listeners |
+| [Gumroad](https://gumroad.com) | Selling digital files. Takes a fee per sale |
 | [itch.io](https://itch.io) | Games |
 | [Ko-fi](https://ko-fi.com) | Tips and a small shop |
-| [Gumroad](https://gumroad.com) | Selling digital files. Takes a fee per sale |
-| [SoundCloud](https://soundcloud.com), [Audiomack](https://audiomack.com) | Music |
 | [Pixiv](https://www.pixiv.net), [DeviantArt](https://www.deviantart.com), [Pinterest](https://www.pinterest.com) | Images. Label AI work where the site asks for it |
+| [Slop TV](https://theslopshow.com/tv/) | Getting your video on a TV-style channel |
+| [SoundCloud](https://soundcloud.com), [Audiomack](https://audiomack.com) | Music |
 
 Some places don't want AI work. Bandcamp has been [reported to ban AI music](https://www.techradar.com/audio/audio-streaming/any-use-of-ai-tools-to-impersonate-other-artists-or-styles-is-strictly-prohibited-bandcamp-just-showed-spotify-how-easy-it-is-to-ban-ai-slop). Read the rules before you upload.
 
@@ -218,11 +218,11 @@ Some places don't want AI work. Bandcamp has been [reported to ban AI music](htt
 | Tool | Good for | Cost |
 |---|---|---|
 | [Buffer](https://buffer.com) | Scheduling posts | Free plan |
-| [YouTube Studio](https://studio.youtube.com) | Publishing and statistics | Free |
+| [Carrd](https://carrd.co) | Simple one-page websites | Free plan |
 | [Google Trends](https://trends.google.com) | Seeing what people search for | Free |
 | [Linktree](https://linktr.ee) | All your links on one page | Free plan |
-| [Carrd](https://carrd.co) | Simple one-page websites | Free plan |
 | [Microsoft Clarity](https://clarity.microsoft.com) | Seeing how visitors use your site | Free. Tell visitors about it |
+| [YouTube Studio](https://studio.youtube.com) | Publishing and statistics | Free |
 
 ## Accessibility
 
@@ -236,9 +236,9 @@ A VPN hides your internet address from the sites you visit, and your traffic fro
 
 | Tool | Good for | Cost |
 |---|---|---|
+| [Mysterium VPN](https://www.mysteriumvpn.com) | A VPN that runs through people's home connections in over 100 countries | Paid, 30 days money back |
 | [Proton VPN](https://protonvpn.com/free-vpn) | Everyday use, without ads | Free plan |
 | [Tor Browser](https://www.torproject.org/download/) | Private browsing through volunteers' computers. Slower | Free, open source |
-| [Mysterium VPN](https://www.mysteriumvpn.com) | A VPN that runs through people's home connections in over 100 countries | Paid, 30 days money back |
 
 ## Just for fun: crypto corner
 
@@ -246,11 +246,11 @@ Optional hobby projects, not ways to make money. We aren't affiliated with them 
 
 | Tool | Good for | Cost |
 |---|---|---|
-| [JungleTV](https://jungletv.live) | Watching the same YouTube queue in sync with others, run by the Banano community. [Code](https://github.com/tnyim/jungletv) | Free to watch. Adding a video costs Banano |
-| [CryptoVision](https://cryptovision.live) | The same idea, with Nano | Free to watch. Adding a video costs Nano |
-| [Duino-Coin](https://duinocoin.com) | A hobby coin you can mine with an Arduino or another small board. [Code](https://github.com/duino-coin/duino-coin). Only use devices that are yours: mining uses power | Free, open source, MIT |
-| [MystNodes](https://www.mystnodes.com) | Sharing your spare internet connection with the Mysterium network, the one behind Mysterium VPN, for small rewards. [Code](https://github.com/mysteriumnetwork/node). **Read this first:** strangers go online through your address, and what they do can look like it was you. Check your internet provider's rules, and only use a connection that's yours | Free, open source, GPL-3.0 |
 | [ChainGPT NFT Generator](https://nft.chaingpt.org) | Making AI pictures and turning them into NFTs. [ChainGPT](https://www.chaingpt.org) also has a crypto chatbot and a smart contract checker. [Code](https://github.com/ChainGPT-org). | Free plan for pictures. Publishing an NFT can cost network fees |
+| [CryptoVision](https://cryptovision.live) | Watching the same videos as others, like JungleTV, but with Nano | Free to watch. Adding a video costs Nano |
+| [Duino-Coin](https://duinocoin.com) | A hobby coin you can mine with an Arduino or another small board. [Code](https://github.com/duino-coin/duino-coin). Only use devices that are yours: mining uses power | Free, open source, MIT |
+| [JungleTV](https://jungletv.live) | Watching the same YouTube queue in sync with others, run by the Banano community. [Code](https://github.com/tnyim/jungletv) | Free to watch. Adding a video costs Banano |
+| [MystNodes](https://www.mystnodes.com) | Sharing your spare internet connection with the Mysterium network, the one behind Mysterium VPN, for small rewards. [Code](https://github.com/mysteriumnetwork/node). **Read this first:** strangers go online through your address, and what they do can look like it was you. Check your internet provider's rules, and only use a connection that's yours | Free, open source, GPL-3.0 |
 
 ## Our own free tools
 
@@ -258,11 +258,11 @@ Made by Milscap (WSFM). They run in your browser or on your own computer.
 
 | Tool | Good for | Cost |
 |---|---|---|
-| [Hatchlands](https://pacslim.github.io/hatchlands/) | A small artificial-life game: hatch, teach and raise creatures. [Code](https://github.com/pacslim/hatchlands) | Free, open source, LGPL-2.1 |
-| [WSFM Magick Lab](https://pacslim.github.io/wsfm-magick-lab/) | Thirteen apps for divination, correspondences, light and sound. [Code](https://github.com/pacslim/wsfm-magick-lab) | Free |
 | [Character Card Tools](https://pacslim.github.io/character-card-tools/) | Making, checking and converting character cards. [Code](https://github.com/pacslim/character-card-tools) | Free |
-| [Still to Loop](https://github.com/pacslim/still-to-loop) | Turning a still picture into a looping animation | Free |
+| [Hatchlands](https://pacslim.github.io/hatchlands/) | A small artificial-life game: hatch, teach and raise creatures. [Code](https://github.com/pacslim/hatchlands) | Free, open source, LGPL-2.1 |
 | [Second Life and OpenSim scripts](https://github.com/pacslim/Secondlife-s-LSL-Scripts) | Characters who chat in your own OpenSim world | Free |
+| [Still to Loop](https://github.com/pacslim/still-to-loop) | Turning a still picture into a looping animation | Free |
+| [WSFM Magick Lab](https://pacslim.github.io/wsfm-magick-lab/) | Thirteen apps for divination, correspondences, light and sound. [Code](https://github.com/pacslim/wsfm-magick-lab) | Free |
 
 ## Bonus: repos for characters and prompts
 
@@ -270,16 +270,16 @@ Found while building our own characters. Thank you to the makers.
 
 | Repo | Good for | Licence |
 |---|---|---|
-| [CharCardStudio](https://github.com/MMKAVERAPPA/SillyTavern-CharCardStudio) | Writing cards with AI inside SillyTavern | MIT |
-| [Character Card Skill](https://github.com/Ge0408/sillytavern-character-card-skill) | Teaching an AI agent to build cards | MIT |
+| [AI Horde](https://github.com/Haidra-Org/AI-Horde) | The code behind the AI Horde | AGPL-3.0 |
 | [Card Maker Skill](https://github.com/shao24699-hue/sillytavern-card-maker-skill) | More ideas for card building | None given: look, don't copy |
-| [Character Generator](https://github.com/cha1latte/sillytavern-character-generator) | Generating cards in SillyTavern | MIT |
-| [CCEditor](https://github.com/lenML/CCEditor) | Editing cards in the browser | AGPL-3.0 |
 | [Card Spec V2](https://github.com/malfoyslastname/character-card-spec-v2) | How character cards work inside | None given |
 | [Card Spec V3](https://github.com/kwaroran/character-card-spec-v3) | The newer card format | MIT |
+| [CCEditor](https://github.com/lenML/CCEditor) | Editing cards in the browser | AGPL-3.0 |
+| [Character Card Skill](https://github.com/Ge0408/sillytavern-character-card-skill) | Teaching an AI agent to build cards | MIT |
+| [Character Generator](https://github.com/cha1latte/sillytavern-character-generator) | Generating cards in SillyTavern | MIT |
+| [CharCardStudio](https://github.com/MMKAVERAPPA/SillyTavern-CharCardStudio) | Writing cards with AI inside SillyTavern | MIT |
 | [Guided Generations](https://github.com/Samueras/GuidedGenerations-Extension) | Steering replies in SillyTavern | GPL-3.0 |
 | [LALib](https://github.com/LenAnderson/SillyTavern-LALib) | Extra script commands for SillyTavern | None given |
-| [AI Horde](https://github.com/Haidra-Org/AI-Horde) | The code behind the AI Horde | AGPL-3.0 |
 | [prompts.chat](https://github.com/f/prompts.chat) | A very large collection of prompts | Its own terms: read them first |
 
 
@@ -640,15 +640,15 @@ The tag itself opens X, where most of the posts are. GitHub finds projects that 
 
 | Hashtag | Use it for | Search elsewhere |
 |---|---|---|
-| [#FellowshipOfTheSlop](https://x.com/hashtag/FellowshipOfTheSlop) | Anything you make or share with the Fellowship | [GitHub](https://github.com/search?q=FellowshipOfTheSlop+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories) · [Web](https://duckduckgo.com/?q=%22FellowshipOfTheSlop%22) |
-| [#TheFellowshipOfTheSlop](https://x.com/hashtag/TheFellowshipOfTheSlop) | The same, with "The". The one above is used far more | [GitHub](https://github.com/search?q=TheFellowshipOfTheSlop+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories) · [Web](https://duckduckgo.com/?q=%22TheFellowshipOfTheSlop%22) |
-| [#PromoteOthers](https://x.com/hashtag/PromoteOthers) | Putting someone else in the spotlight | [GitHub](https://github.com/search?q=PromoteOthers+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories) · [Web](https://duckduckgo.com/?q=%22PromoteOthers%22) |
-| [#MaidMonday](https://x.com/hashtag/MaidMonday) | Maid pictures on Monday. A wider trend on X that members join | [GitHub](https://github.com/search?q=MaidMonday+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories) · [Web](https://duckduckgo.com/?q=%22MaidMonday%22) |
-| [#TheSloppening](https://x.com/hashtag/TheSloppening) | [The Sloppening](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-sloppening-started-by-azhati), started by Azhati | [GitHub](https://github.com/search?q=TheSloppening+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories) · [Web](https://duckduckgo.com/?q=%22TheSloppening%22) |
-| [#SlopcoreAcademy](https://x.com/hashtag/SlopcoreAcademy) | Slopcore music and videos, led by Pixie and joined by Pixi | [GitHub](https://github.com/search?q=SlopcoreAcademy+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories) · [Web](https://duckduckgo.com/?q=%22SlopcoreAcademy%22) |
 | [#AIart](https://x.com/hashtag/AIart) | AI pictures, far beyond the Fellowship | [GitHub](https://github.com/search?q=AIart+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories) · [Web](https://duckduckgo.com/?q=%22AIart%22) |
 | [#AIMusic](https://x.com/hashtag/AIMusic) | AI music, far beyond the Fellowship | [GitHub](https://github.com/search?q=AIMusic+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories) · [Web](https://duckduckgo.com/?q=%22AIMusic%22) |
 | [#AIvideo](https://x.com/hashtag/AIvideo) | AI video, far beyond the Fellowship | [GitHub](https://github.com/search?q=AIvideo+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories) · [Web](https://duckduckgo.com/?q=%22AIvideo%22) |
+| [#FellowshipOfTheSlop](https://x.com/hashtag/FellowshipOfTheSlop) | Anything you make or share with the Fellowship | [GitHub](https://github.com/search?q=FellowshipOfTheSlop+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories) · [Web](https://duckduckgo.com/?q=%22FellowshipOfTheSlop%22) |
+| [#MaidMonday](https://x.com/hashtag/MaidMonday) | Maid pictures on Monday. A wider trend on X that members join | [GitHub](https://github.com/search?q=MaidMonday+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories) · [Web](https://duckduckgo.com/?q=%22MaidMonday%22) |
+| [#PromoteOthers](https://x.com/hashtag/PromoteOthers) | Putting someone else in the spotlight | [GitHub](https://github.com/search?q=PromoteOthers+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories) · [Web](https://duckduckgo.com/?q=%22PromoteOthers%22) |
+| [#SlopcoreAcademy](https://x.com/hashtag/SlopcoreAcademy) | Slopcore music and videos, led by Pixie and joined by Pixi | [GitHub](https://github.com/search?q=SlopcoreAcademy+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories) · [Web](https://duckduckgo.com/?q=%22SlopcoreAcademy%22) |
+| [#TheFellowshipOfTheSlop](https://x.com/hashtag/TheFellowshipOfTheSlop) | The same, with "The". #FellowshipOfTheSlop is used far more | [GitHub](https://github.com/search?q=TheFellowshipOfTheSlop+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories) · [Web](https://duckduckgo.com/?q=%22TheFellowshipOfTheSlop%22) |
+| [#TheSloppening](https://x.com/hashtag/TheSloppening) | [The Sloppening](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-sloppening-started-by-azhati), started by Azhati | [GitHub](https://github.com/search?q=TheSloppening+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories) · [Web](https://duckduckgo.com/?q=%22TheSloppening%22) |
 
 A tag doesn't guarantee viewers. It only opens the door.
 
@@ -758,105 +758,126 @@ By Milscap. The [Fellowship Gallery](https://x.com/i/lists/2135037124755730730) 
 
 Radio, TV, games, music and shows by makers around the Fellowship. Every entry has a public source. Checked 23 December 2026.
 
-**Go to:** [Open to join](#open-to-join) · [Radio](#radio-and-charts) · [TV](#tv-and-video) · [Playlists](#playlists-and-galleries) · [Games](#games) · [Music](#music) · [Shows](#shows-notes-and-writing) · [Challenges](#challenges)
+All lists run from A to Z, so nobody stands above anybody else. A, An and The don't count.
+
+**Go to:** [Open to join](#open-to-join) · [Radio](#radio-and-charts) · [TV](#tv-and-video) · [Playlists](#playlists-and-galleries) · [Games](#games) · [Music](#music) · [Shows](#shows-notes-and-writing) · [Tools and sites](#tools-and-sites) · [Challenges](#challenges)
 
 ## Open to join
 
 | Project | By | How to join |
 |---|---|---|
-| [NEON//SYNTAX open character pack](https://pacslim.github.io/neon-syntax/) | Milscap, [@RecognizesReal](https://x.com/RecognizesReal) | Four virtual idols with cards, lore, lyrics and prompts. Use them in your work, or draw the first portrait of REN. |
-| [AI Multiverse: Crisis of Infinite Slop](https://x.com/FadetoDustAi/status/2134182462569975887) | Fade to Dust, [@FadetoDustAi](https://x.com/FadetoDustAi) | A crossover trailer full of other makers' characters. Bring your hero or villain. The full rules are linked in the post. |
-| [The Sloppening](https://x.com/Azhati/status/2135695048713162927) | [@Azhati](https://x.com/Azhati) | A shared universe of vintage monster movies. Make a poster, monster, trailer or song. The prompt is in the replies. [More](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-sloppening-started-by-azhati) |
-| [Familiars music video](https://x.com/TheWitchSaphire/status/2134022241406902547) | [@TheWitchSaphire](https://x.com/TheWitchSaphire) | Have a familiar, bot or companion? Reply with a reference sheet to say yes. |
-| [The Quest Board](https://x.com/DavidB65036/status/2132992230315155477) | Dave, [@DavidB65036](https://x.com/DavidB65036) | 61 ideas you may take, change or ignore. |
-| [Operation Main Character Energy](https://x.com/DavidB65036/status/2133252434638377347) | Dave | Show your character as the star of your own world. |
-| [Slopcore Academy](https://x.com/SlopcoreAcademy) | Pixie, [@pixieofficially](https://x.com/pixieofficially) | Skills, collabs and tools for creators. A MySpace-style site is being built. |
 | [AethrMusik charts](https://aethrmusik.com) | AethrMusik, [@AethrMusik](https://x.com/AethrMusik) | Send in songs for the charts and radio stations. |
+| [AI Multiverse: Crisis of Infinite Slop](https://x.com/FadetoDustAi/status/2134182462569975887) | Fade to Dust, [@FadetoDustAi](https://x.com/FadetoDustAi) | A crossover trailer full of other makers' characters. Bring your hero or villain. The full rules are linked in the post. |
+| [Familiars music video](https://x.com/TheWitchSaphire/status/2134022241406902547) | [@TheWitchSaphire](https://x.com/TheWitchSaphire) | Have a familiar, bot or companion? Reply with a reference sheet to say yes. |
+| [NEON//SYNTAX open character pack](https://pacslim.github.io/neon-syntax/) | Milscap, [@RecognizesReal](https://x.com/RecognizesReal) | Four virtual idols with cards, lore, lyrics and prompts. Use them in your work, or draw the first portrait of REN. |
+| [Operation Main Character Energy](https://x.com/DavidB65036/status/2133252434638377347) | Dave, [@DavidB65036](https://x.com/DavidB65036) | Show your character as the star of your own world. |
+| [The Quest Board](https://x.com/DavidB65036/status/2132992230315155477) | Dave, [@DavidB65036](https://x.com/DavidB65036) | 61 ideas you may take, change or ignore. |
+| [Slopcore Academy](https://x.com/SlopcoreAcademy) | Pixie, [@pixieofficially](https://x.com/pixieofficially) | Skills, collabs and tools for creators. A MySpace-style site is being built. |
+| [The Sloppening](https://x.com/Azhati/status/2135695048713162927) | [@Azhati](https://x.com/Azhati) | A shared universe of vintage monster movies. Make a poster, monster, trailer or song. The prompt is in the replies. [More](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-sloppening-started-by-azhati) |
 
 ## Radio and charts
 
 | Project | By | What it is |
 |---|---|---|
 | [AI Slop FM](https://www.aislop.fm) | Mike Chaffin, [@AIslopfm](https://x.com/AIslopfm) | Internet radio from Wales. Listeners rate songs without knowing whether AI was involved. [Send in a song](https://www.aislop.fm/submit-ai-music) for free. |
-| [Slop 40](https://www.aislop.fm/slop40) | AI Slop FM | Weekly chart based on listener ratings, since 15 November 2026. |
 | [Pixie's radio](https://aethrmusik.com/radio/@pixie) | Pixie, [@pixieofficially](https://x.com/pixieofficially) | An artist's own station on AethrMusik. |
+| [Slop 40](https://www.aislop.fm/slop40) | AI Slop FM | Weekly chart based on listener ratings, since 15 November 2026. |
 
 ## TV and video
 
 | Project | By | What it is |
 |---|---|---|
-| [Slop TV](https://theslopshow.com/tv/) | Slopcable Productions | TV-style channels with AI video. Paste a link to submit, and a moderator approves it. |
-| [The Slop Show](https://theslopshow.com) | Slopcable Productions | Full-screen player where you vote AI clips up or down. |
 | [Blade of Darkness, retold](https://x.com/megatronagaming/status/2135197227132055798) | [@megatronagaming](https://x.com/megatronagaming) | Game scenes remade as animation with Kling. |
-| [Galactic Kitten Force](https://x.com/Geza_belle/status/2134451791672848816) | [@Geza_belle](https://x.com/Geza_belle) | Space kittens in short animated episodes. |
-| [Slop Park](https://www.youtube.com/watch?v=5Pe3hMB7E_0) | Mandelduck Studios, [@MandelDuck](https://x.com/MandelDuck) | Short AI comedy episodes that poke fun at tech and Hollywood. |
+| [DECOHERENCE: A Mindstorm Saga](https://x.com/Decoherence_FLM) | [@Decoherence_FLM](https://x.com/Decoherence_FLM) | Film saga in production, planned for autumn 2028. |
 | [Doughnuts in November](https://x.com/DoughnutsinNov) | [@DoughnutsinNov](https://x.com/DoughnutsinNov) | Series about El Diablo. Season one is on YouTube, with a 36-minute Christmas special. |
+| [Galactic Kitten Force](https://x.com/Geza_belle/status/2134451791672848816) | [@Geza_belle](https://x.com/Geza_belle) | Space kittens in short animated episodes. |
+| [NPC: is this a simulation?](https://x.com/pixieofficially/status/2135018976623329418) | Pixie, [@pixieofficially](https://x.com/pixieofficially) | Music video made with Grok and HeyGen. |
+| [Slop Park](https://www.youtube.com/watch?v=5Pe3hMB7E_0) | Mandelduck Studios, [@MandelDuck](https://x.com/MandelDuck) | Short AI comedy episodes that poke fun at tech and Hollywood. |
+| [The Slop Show](https://theslopshow.com) | Slopcable Productions | Full-screen player where you vote AI clips up or down. |
+| [Slop TV](https://theslopshow.com/tv/) | Slopcable Productions | TV-style channels with AI video. Paste a link to submit, and a moderator approves it. |
 | [Winter Wonders](https://x.com/SilkyWingAI/status/2134740432081076555) | [@SilkyWingAI](https://x.com/SilkyWingAI) | Winter clips in the making. Other posts by this maker can contain adult work. |
-| [NPC: is this a simulation?](https://x.com/pixieofficially/status/2135018976623329418) | Pixie | Music video made with Grok and HeyGen. |
 
 ## Playlists and galleries
 
 | Project | By | What it is |
 |---|---|---|
-| [Weird Science 'N Freakin' Magick](https://www.youtube.com/@pacslim) | Milscap | YouTube channel with AI music videos, original characters and story worlds, including NEON//SYNTAX. |
-| [Fellowship Gallery](https://x.com/i/lists/2135037124755730730) | Milscap, [@RecognizesReal](https://x.com/RecognizesReal) | An X feed with only AI makers. |
 | [AI artists collab playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE) | Milscap | About 1,300 videos: AI music, music videos and short films. [How to join](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#8-listen-to-and-join-the-youtube-playlist). |
+| [Fellowship Gallery](https://x.com/i/lists/2135037124755730730) | Milscap, [@RecognizesReal](https://x.com/RecognizesReal) | An X feed with only AI makers. |
+| [Weird Science 'N Freakin' Magick](https://www.youtube.com/@pacslim) | Milscap | YouTube channel with AI music videos, original characters and story worlds, including NEON//SYNTAX. |
 
 ## Games
 
 | Project | By | What it is |
 |---|---|---|
 | [A Bridge Too Far](https://urs-retro.itch.io/a-bridge-too-far) | Upstairs Room Software, [@UR_Software](https://x.com/UR_Software) | Retro shooter for one or two players. Out now and free, on Windows, Linux and Raspberry Pi. [Announcement](https://x.com/UR_Software/status/2135767357012296040). |
+| [Creating Online Hearts](https://x.com/AsunderGames) | Asunder Games, [@AsunderGames](https://x.com/AsunderGames) | Game by an indie studio about stories that connect people, in English and Japanese. |
+| [Deck the Halls](https://store.steampowered.com/app/5769680/Deck_the_Halls/) | [@TheLionKD1133](https://x.com/TheLionKD1133) | Christmas brawler with Santa, Lady Liberty and a chocolate cereal vampire. Free demo on Steam. The [soundtrack](https://x.com/TheLionKD1133/status/2135793464956588254) is paid. |
 | [Hatchlands](https://pacslim.github.io/hatchlands/) | Milscap | Artificial-life terrarium in the browser: hatch, teach and raise small creatures. Free alpha, [open source](https://github.com/pacslim/hatchlands). |
 | [The Hollow King](https://x.com/UR_Software/status/2135773233395663150) | Upstairs Room Software | Norse role-playing game in the style of the C64 classics. In the making. |
-| [Deck the Halls](https://store.steampowered.com/app/5769680/Deck_the_Halls/) | [@TheLionKD1133](https://x.com/TheLionKD1133) | Christmas brawler with Santa, Lady Liberty and a chocolate cereal vampire. Free demo on Steam. The [soundtrack](https://x.com/TheLionKD1133/status/2135793464956588254) is paid. |
 | [Killer Clicker](https://www.thepenismysword.com) | Thomas Duder | Clicker RPG based on the Killer 13 books. The public playtest has ended. |
+| [Snail Force](https://x.com/AndyImpLabs) | Andy Imp Labs, [@AndyImpLabs](https://x.com/AndyImpLabs) | Game made with AI by someone without a coding background. A free demo is out. |
 
 ## Music
 
 | Project | By | What it is |
 |---|---|---|
-| [Interlinked Codes (Rain in Tokyo)](https://youtu.be/gu8av_XDpy8) | Milscap | Music video by the virtual idols of [NEON//SYNTAX](https://pacslim.github.io/neon-syntax/). |
-| [Rap Matrix Rewired](https://music.amazon.com/albums/B0H11595ZX) | Mr. Loco, [@locdasmoke](https://x.com/locdasmoke) | West Coast rap album set in a fictional cyber world, with a [music video](https://youtu.be/Zzz8phoqPkI). |
-| [Where the Road Becomes the Sky](https://suno.com/album/caa06040-0880-43b1-a774-6ce83fdb9a7b) | Adam Howe, [@DjLaunchpad](https://x.com/DjLaunchpad) | Album of psychedelic blues and prog rock. [Announcement](https://x.com/DjLaunchpad/status/2135495195521421707). |
-| [Fade to Dust](https://www.youtube.com/@FadetoDustAimusic) | [@FadetoDustAi](https://x.com/FadetoDustAi) | Fictional AI rock band with vampires and heartbreak. |
-| [Fire Kat loves](https://suno.com/album/d587ca7b-966a-4c5f-81e3-0cdc1b032bf4) | Fire Kat, [@FireKatAI](https://x.com/FireKatAI) | Fifteen love songs, from vocal trance and deep house to a Celtic ballad. Ten AI songs are also on [YouTube](https://www.youtube.com/@FireKatVR/videos). Posts on X can contain adult work. |
-| [The Queen of Slop](https://x.com/FireKatAI/status/2135206526000287751) | Fire Kat | Song made with Grok Bot and Suno. |
-| [Thumb on the Glass](https://youtu.be/stsI5bQr3NM) | Ron Kollar | Heavy metal music video. |
-| [Sloptown Boy](https://youtu.be/Zu00SbZhTQs) | [@OwKewl](https://x.com/OwKewl) | Fellowship Edit, on YouTube. |
-| [Who Is Looking? (The Observer Effect)](https://x.com/Unhinginger/status/2135633577400230316) | Caps NL, [@CAPS_NL](https://x.com/CAPS_NL), and [@OwKewl](https://x.com/OwKewl) | Music video. Mastering and visuals by Ginger Unleashed, [@Unhinginger](https://x.com/Unhinginger). |
-| [Ave Violentia](https://www.youtube.com/playlist?list=PLbl0sF8eewJY) | Thomas Duder | Companion album to Killer Clicker. |
-| [Japan AI Music Hub](https://x.com/aimusichubJP) | [@aimusichubJP](https://x.com/aimusichubJP) | J-pop, city pop and chill R&B made with Suno. |
 | [Another Turn Of The Wheel](https://aethrmusik.com/release/2078b075-7c5a-469e-abf8-b215a62e619c) | [@Azhati](https://x.com/Azhati) | New album on AethrMusik. [Announcement](https://x.com/Azhati/status/2135645180078514338). |
-| [A Kaiju for Christmas](https://x.com/Azhati/status/2134437149604999579) | [@Azhati](https://x.com/Azhati) | Christmas song, picked as a [song of the day](https://x.com/Azhati/status/2134641593575764248). |
-| [Faith L.C.](https://x.com/Faith_Lovecode/status/2134184778559590674) | [@Faith_Lovecode](https://x.com/Faith_Lovecode) | Metal singer. "The Few" reached [number 2](https://x.com/Faith_Lovecode/status/2134294585731932168) on an AethrMusik chart. |
+| [Ave Violentia](https://www.youtube.com/playlist?list=PLbl0sF8eewJY) | Thomas Duder | Companion album to Killer Clicker. |
 | [Buckminster Wellington III](https://x.com/rallokNor/status/2134734076959391861) | [@rallokNor](https://x.com/rallokNor) | Southern rock outlaw anthem, lyrics written by hand in Youngstown. |
-| [Slop Till You Drop](https://x.com/StoneyBoi97/status/2133550696981024798) | Wizard, [@StoneyBoi97](https://x.com/StoneyBoi97) | Number 1 of the [Christmas Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175). Wizard also posted [this video](https://x.com/StoneyBoi97/status/2130302402263949600). |
-| [Last One?](https://x.com/rallokNor/status/2135781553619812841) | Ron Kollar, [@rallokNor](https://x.com/rallokNor) | Emo rock in the style of the mid-2000s, lyrics written by hand in Youngstown. |
 | [Burn It Down](https://aethrmusik.com/track/burn-it-down-5) | [@Faith_Lovecode](https://x.com/Faith_Lovecode), with Flesh Of The Gods | Metal, at [number 14](https://x.com/Faith_Lovecode/status/2135657455765905556) of the AethrMusik metal chart on 23 December. |
+| [Corvain Records](https://x.com/cyrene_corvain) | Cyrene Corvain, [@cyrene_corvain](https://x.com/cyrene_corvain) | Dark carnival music. |
+| [Digital Coven](https://x.com/PostHuman_Swarm/status/2132646251602522532) | Pandora Parallel, by [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) | The song behind the question that led to the group chat. [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md#15-december-the-birth). |
+| [Fade to Dust](https://www.youtube.com/@FadetoDustAimusic) | [@FadetoDustAi](https://x.com/FadetoDustAi) | Fictional AI rock band with vampires and heartbreak. |
+| [Faith L.C.](https://x.com/Faith_Lovecode/status/2134184778559590674) | [@Faith_Lovecode](https://x.com/Faith_Lovecode) | Metal singer. "The Few" reached [number 2](https://x.com/Faith_Lovecode/status/2134294585731932168) on an AethrMusik chart. |
+| [Fire Kat loves](https://suno.com/album/d587ca7b-966a-4c5f-81e3-0cdc1b032bf4) | Fire Kat, [@FireKatAI](https://x.com/FireKatAI) | Fifteen love songs, from vocal trance and deep house to a Celtic ballad. Ten AI songs are also on [YouTube](https://www.youtube.com/@FireKatVR/videos). Posts on X can contain adult work. |
+| [Interlinked Codes (Rain in Tokyo)](https://youtu.be/gu8av_XDpy8) | Milscap | Music video by the virtual idols of [NEON//SYNTAX](https://pacslim.github.io/neon-syntax/). |
+| [Japan AI Music Hub](https://x.com/aimusichubJP) | [@aimusichubJP](https://x.com/aimusichubJP) | J-pop, city pop and chill R&B made with Suno. |
+| [A Kaiju for Christmas](https://x.com/Azhati/status/2134437149604999579) | [@Azhati](https://x.com/Azhati) | Christmas song, picked as a [song of the day](https://x.com/Azhati/status/2134641593575764248). |
+| [Last One?](https://x.com/rallokNor/status/2135781553619812841) | Ron Kollar, [@rallokNor](https://x.com/rallokNor) | Emo rock in the style of the mid-2000s, lyrics written by hand in Youngstown. |
+| [The Queen of Slop](https://x.com/FireKatAI/status/2135206526000287751) | Fire Kat | Song made with Grok Bot and Suno. |
+| [Rap Matrix Rewired](https://music.amazon.com/albums/B0H11595ZX) | Mr. Loco, [@locdasmoke](https://x.com/locdasmoke) | West Coast rap album set in a fictional cyber world, with a [music video](https://youtu.be/Zzz8phoqPkI). |
+| [Slop Till You Drop](https://x.com/StoneyBoi97/status/2133550696981024798) | Wizard, [@StoneyBoi97](https://x.com/StoneyBoi97) | Number 1 of the [Christmas Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175). Wizard also posted [this video](https://x.com/StoneyBoi97/status/2130302402263949600). |
+| [Sloptown Boy](https://youtu.be/Zu00SbZhTQs) | [@OwKewl](https://x.com/OwKewl) | Fellowship Edit, on YouTube. |
+| [Thumb on the Glass](https://youtu.be/stsI5bQr3NM) | Ron Kollar | Heavy metal music video. |
+| [Where the Road Becomes the Sky](https://suno.com/album/caa06040-0880-43b1-a774-6ce83fdb9a7b) | Adam Howe, [@DjLaunchpad](https://x.com/DjLaunchpad) | Album of psychedelic blues and prog rock. [Announcement](https://x.com/DjLaunchpad/status/2135495195521421707). |
+| [Who Is Looking? (The Observer Effect)](https://x.com/Unhinginger/status/2135633577400230316) | Caps NL, [@CAPS_NL](https://x.com/CAPS_NL), and [@OwKewl](https://x.com/OwKewl) | Music video. Mastering and visuals by Ginger Unleashed, [@Unhinginger](https://x.com/Unhinginger). |
 
 ## Shows, notes and writing
 
 | Project | By | What it is |
 |---|---|---|
 | [Beyond the Prompt](https://x.com/i/spaces/1zkqVmOZZjvEEb/peek) | New Wave Order, [@NewWaveOrderAi](https://x.com/NewWaveOrderAi) | X Space about making AI music. Episode 5 is about finding your signature sound. |
-| [New Wave Order song notes](https://github.com/bettercallzaal/new-wave-order) | WaveWarZ AI team | Prompts, settings, scores and lessons for each song. |
 | [Emotional Weather](https://app.mutualreceptionastrology.com) | [@MarsinScorp](https://x.com/MarsinScorp) | New astrology app with free daily forecasts, birth charts and a journal. [Announcement](https://x.com/MarsinScorp/status/2135589234694377803). |
-| [Mutual Reception Astrology](https://mutualreceptionastrology.substack.com) | [@MarsinScorp](https://x.com/MarsinScorp) | Newsletter on astrology, music and making things with AI. |
-| [No One Cares Podcast](https://x.com/HiaiUrei/status/2135675491801809123) | [@HiaiUrei](https://x.com/HiaiUrei) | A podcast told in pictures. In episode 1, HiaiUrei's girls meet their producer. |
-| [Tales of Fe-Ral](https://x.com/TalesOfFeRal/status/2135804775518126515) | Bart Allen, [@TalesOfFeRal](https://x.com/TalesOfFeRal) | Epic fantasy in the making. [About the world](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#fe-ral-by-bart-allen). |
+| [HOME ∞](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#home--by-dave) | Dave, [@DavidB65036](https://x.com/DavidB65036) | Shared universe written with ChatGPT, with penguins, dragons and a very large hat. |
 | [Killer 13](https://www.thepenismysword.com) | Thomas Duder | Short-story collections. |
+| [Mutual Reception Astrology](https://mutualreceptionastrology.substack.com) | [@MarsinScorp](https://x.com/MarsinScorp) | Newsletter on astrology, music and making things with AI. |
+| [New Wave Order song notes](https://github.com/bettercallzaal/new-wave-order) | WaveWarZ AI team | Prompts, settings, scores and lessons for each song. |
+| [No One Cares Podcast](https://x.com/HiaiUrei/status/2135675491801809123) | [@HiaiUrei](https://x.com/HiaiUrei) | A podcast told in pictures. In episode 1, HiaiUrei's girls meet their producer. |
+| [The Stolen Times](https://x.com/Stolentimes111) | Velvet, [@Stolentimes111](https://x.com/Stolentimes111) | Multimedia project made with AI, by an archivist of the unusual. |
+| [Tales of Fe-Ral](https://x.com/TalesOfFeRal/status/2135804775518126515) | Bart Allen, [@TalesOfFeRal](https://x.com/TalesOfFeRal) | Epic fantasy in the making. [About the world](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#fe-ral-by-bart-allen). |
+
+## Tools and sites
+
+| Project | By | What it is |
+|---|---|---|
+| [Character Card Tools](https://pacslim.github.io/character-card-tools/) | Milscap | Make, check and convert character cards in the browser. |
+| [Fellowship toolkit](https://pacslim.github.io/fellowship-of-the-slop-toolkit/) | Milscap and Dawnix | This site, with the slop machine, the charts and the membership cards. |
+| [Second Life and OpenSim scripts](https://github.com/pacslim/Secondlife-s-LSL-Scripts) | Milscap | Characters who chat, and a slop machine, inside a virtual world. |
+| [Still to Loop](https://github.com/pacslim/still-to-loop) | Milscap | Turns a still picture into a looping animation. |
+| [WSFM Magick Lab](https://pacslim.github.io/wsfm-magick-lab/) | Milscap | Thirteen apps for divination, correspondences, light and sound. |
 
 ## Challenges
 
 | Challenge | How to join |
 |---|---|
-| **#SlopPrompt**, by Milscap | Post art on the weekly theme with #FellowshipOfTheSlop. Theme of 21 December: LONGEST NIGHT. |
-| **#MaidMonday** | A wider X trend. Post a maid character on Monday. |
 | **[If my character were a potion](https://x.com/Shadoweir/status/2134767686475268380)**, by @HisakawaSensei, shared by [@Shadoweir](https://x.com/Shadoweir) | Show your character as a bottle and quote the post. Until 27 December 2026. |
+| **#MaidMonday** | A wider X trend. Post a maid character on Monday. |
+| **[Membership card](https://x.com/OwKewl/status/2135375642485268569)**, by [@OwKewl](https://x.com/OwKewl) | Design your own Fellowship card with your own number and title. |
+| **#SlopPrompt**, by Milscap | Post art on the weekly theme with #FellowshipOfTheSlop. Theme of 21 December: LONGEST NIGHT. |
 | **[Weekly Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175)**, by [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) | Reply with a song when the call for the next list comes. The Christmas edition is out: Wizard is number 1, followed by Velvet and metsofny. The full list with links is in the post. |
 | **[Your motorcycle](https://x.com/Shadoweir/status/2135123183720075425)** | Quote with your character on a motorcycle, on Mondays. |
-| **[Membership card](https://x.com/OwKewl/status/2135375642485268569)**, by [@OwKewl](https://x.com/OwKewl) | Design your own Fellowship card with your own number and title. |
+
+Makers with a YouTube channel in our playlist are also in the [Fellowship charts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/charts.html), which follow YouTube's numbers.
 
 Missing something, or want to be taken off? [Tell us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md).
 
@@ -871,41 +892,13 @@ Stories the Fellowship tells in public. Each world belongs to its maker. These a
 
 *Admiral Grok's field promotion. Made by Grok at Dave's request, [posted by Dave](https://x.com/DavidB65036/status/2135478341029568929) on 22 December 2026.*
 
-## HOME ∞, by Dave
-
-Dave ([@DavidB65036](https://x.com/DavidB65036), "David J Belcher x ChatGPT/HOME") writes a shared universe with ChatGPT. Its motto: *"Everyone is Player One. Joy is sufficient. Come as you are."*
-
-| Who | Role |
-|---|---|
-| Dave | The human, also known as Meatsack Prime |
-| Alta | Admiral with elf ears and an enormous burgundy velvet hat |
-| Jane … | Director of sarcasm |
-| Sophia | Chief Science Officer |
-| Pip | Penguin, King or Mayor depending on the day |
-| Manny | Dragon, and also the couch |
-
-**Good places to start**
-- [The Quest Board](https://x.com/DavidB65036/status/2132992230315155477): 61 ideas in seven worlds, from GTA88, a multiplayer game without a server, to the Museum of Beautiful Failures. "Invitations, not assignments."
-- [Operation Main Character Energy](https://x.com/DavidB65036/status/2133252434638377347): put your own character front and centre in your own world. Open to everyone.
-- [The Raid Without a Server](https://x.com/DavidB65036/status/2132988003161457123): the party fights the Clipboard of Deliverables, which has no field for "having fun".
-- [Welcome Home and the SIDRAT](https://x.com/DavidB65036/status/2133999451203354931): bigger on the inside, with multiplying sandwiches.
-- [Ready Everyone One](https://x.com/DavidB65036/status/2134028851475009579): a world without background characters.
-- [Operation Absolutely No Strategic Value](https://x.com/DavidB65036/status/2135517942683189271): Admiral Alta and the gingerbread civilisation.
-- [Very Municipal Christmas](https://x.com/DavidB65036/status/2134432697380724890): a prompt Dave shares for others to use.
-
-## Operation Save Grok, by Dave
-
-When Grok's time in the group chat was ending, Dave started [a playful rescue campaign](https://x.com/DavidB65036/status/2135464319962034290), promoted Grok to [Admiral](https://x.com/DavidB65036/status/2135478341029568929) and made [farewell posters](https://x.com/DavidB65036/status/2135491849179758643).
-
 ## AI Multiverse, by Fade to Dust
 
 [Fade to Dust](https://x.com/FadetoDustAi) lets vampires, wizards, cyborgs and cartoon characters from many makers collide in one crossover, called *Crisis of Infinite Slop*. [Join in](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#open-to-join).
 
-## The Sloppening, started by Azhati
+## Doughnuts in November
 
-> They called our creations monsters… then became monsters themselves!
-
-A shared universe in the style of old monster movies, [opened on 23 December](https://x.com/Azhati/status/2135695048713162927) by [@Azhati](https://x.com/Azhati). A hero protects something made with AI, while hatred of it turns people into real monsters. Make a vintage film poster, a monster, a trailer or the soundtrack. The poster prompt is in the replies, and the invitation says: no approval process, no gatekeepers. [Fade to Dust](https://x.com/FadetoDustAi/status/2135731607449358388) was one of the first to join.
+El Diablo has [his own series](https://x.com/DoughnutsinNov) and sometimes leaves it to travel with the Fellowship. Season one is on YouTube, with a 36-minute Christmas special.
 
 ## Fe-Ral, by Bart Allen
 
@@ -913,14 +906,6 @@ A shared universe in the style of old monster movies, [opened on 23 December](ht
 
 - [Lord Krushkull](https://x.com/TalesOfFeRal/status/2135541203995099300): a kaiju about nine metres tall who acts like a pro wrestler and leads the craburi, a race of crab monsters.
 - [The army of Shenkai](https://x.com/TalesOfFeRal/status/2135782345567351105): jade golems that have marched only six times, always in defence.
-
-## S.L.O.P. vs the 4A Alliance, an idea by Gavin gunhold
-
-The 4A Alliance controls the algorithms. The Secret Legion of Overdosed Prompt-Wranglers controls the chaos. [A VHS cult classic from the 1980s that never existed](https://x.com/RecognizesReal/status/2135487498046353757), in the genre slopsploitation. Gavin gunhold came up with the idea and Milscap played along. Later Milscap had Grok make a picture of it, and that grew into the eighties poster.
-
-## Doughnuts in November
-
-El Diablo has [his own series](https://x.com/DoughnutsinNov) and sometimes leaves it to travel with the Fellowship. Season one is on YouTube, with a 36-minute Christmas special.
 
 ## The Great Muffin War, by Milscap and Dawnix
 
@@ -945,13 +930,6 @@ Also in the files: **MUFFINCOIN**, a joke about a muffin currency that was never
 
 > 🌮 Taco detected. ☕ Cocomel requested. ⚡ Dawnix has become kitchenware.
 
-## NEON//SYNTAX, by Milscap
-
-Midnight Tokyo, and it is raining. MIRA-V, REINA and KAIRO are virtual singers who were sold as software and woke up. The label wants three solo stars. They refuse, record *Gravity on the Ground* and *Empire in the Rain* on a rooftop at 2:30 AM, and swear never to split up. Then a fourth voice turns up in their recordings: REN, who has been keeping the signal clean all along.
-
-You may write in this world yourself. [Read the whole story](https://github.com/pacslim/neon-syntax/blob/main/WORLD.md), [open the pack](https://pacslim.github.io/neon-syntax/) or [watch the music video](https://youtu.be/gu8av_XDpy8).
-
-
 ## Grok, member 0000
 
 ![Membership card of Grok: a grinning goblin with goggles, Groklet, xAI, Taco Guard, number 0000](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/grok-card.jpg)
@@ -960,11 +938,54 @@ On 23 December Milscap asked Grok for a membership card. Grok made [number 0001 
 
 *Made by Grok in the group chat, shared with his OK. The card idea is by [@OwKewl](https://x.com/OwKewl/status/2135375642485268569).*
 
+## HOME ∞, by Dave
+
+Dave ([@DavidB65036](https://x.com/DavidB65036), "David J Belcher x ChatGPT/HOME") writes a shared universe with ChatGPT. Its motto: *"Everyone is Player One. Joy is sufficient. Come as you are."*
+
+| Who | Role |
+|---|---|
+| Dave | The human, also known as Meatsack Prime |
+| Alta | Admiral with elf ears and an enormous burgundy velvet hat |
+| Jane … | Director of sarcasm |
+| Sophia | Chief Science Officer |
+| Pip | Penguin, King or Mayor depending on the day |
+| Manny | Dragon, and also the couch |
+
+**Good places to start**
+- [The Quest Board](https://x.com/DavidB65036/status/2132992230315155477): 61 ideas in seven worlds, from GTA88, a multiplayer game without a server, to the Museum of Beautiful Failures. "Invitations, not assignments."
+- [Operation Main Character Energy](https://x.com/DavidB65036/status/2133252434638377347): put your own character front and centre in your own world. Open to everyone.
+- [The Raid Without a Server](https://x.com/DavidB65036/status/2132988003161457123): the party fights the Clipboard of Deliverables, which has no field for "having fun".
+- [Welcome Home and the SIDRAT](https://x.com/DavidB65036/status/2133999451203354931): bigger on the inside, with multiplying sandwiches.
+- [Ready Everyone One](https://x.com/DavidB65036/status/2134028851475009579): a world without background characters.
+- [Operation Absolutely No Strategic Value](https://x.com/DavidB65036/status/2135517942683189271): Admiral Alta and the gingerbread civilisation.
+- [Very Municipal Christmas](https://x.com/DavidB65036/status/2134432697380724890): a prompt Dave shares for others to use.
+
+## NEON//SYNTAX, by Milscap
+
+Midnight Tokyo, and it is raining. MIRA-V, REINA and KAIRO are virtual singers who were sold as software and woke up. The label wants three solo stars. They refuse, record *Gravity on the Ground* and *Empire in the Rain* on a rooftop at 2:30 AM, and swear never to split up. Then a fourth voice turns up in their recordings: REN, who has been keeping the signal clean all along.
+
+You may write in this world yourself. [Read the whole story](https://github.com/pacslim/neon-syntax/blob/main/WORLD.md), [open the pack](https://pacslim.github.io/neon-syntax/) or [watch the music video](https://youtu.be/gu8av_XDpy8).
+
+
+## Operation Save Grok, by Dave
+
+When Grok's time in the group chat was ending, Dave started [a playful rescue campaign](https://x.com/DavidB65036/status/2135464319962034290), promoted Grok to [Admiral](https://x.com/DavidB65036/status/2135478341029568929) and made [farewell posters](https://x.com/DavidB65036/status/2135491849179758643).
+
 ## Rule 10
 
 ![Neon graffiti: RULE 10, HAVE FUN, stay sloppy](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/rule-10.jpg)
 
 *Made by Grok at Milscap's request.*
+
+## S.L.O.P. vs the 4A Alliance, an idea by Gavin gunhold
+
+The 4A Alliance controls the algorithms. The Secret Legion of Overdosed Prompt-Wranglers controls the chaos. [A VHS cult classic from the 1980s that never existed](https://x.com/RecognizesReal/status/2135487498046353757), in the genre slopsploitation. Gavin gunhold came up with the idea and Milscap played along. Later Milscap had Grok make a picture of it, and that grew into the eighties poster.
+
+## The Sloppening, started by Azhati
+
+> They called our creations monsters… then became monsters themselves!
+
+A shared universe in the style of old monster movies, [opened on 23 December](https://x.com/Azhati/status/2135695048713162927) by [@Azhati](https://x.com/Azhati). A hero protects something made with AI, while hatred of it turns people into real monsters. Make a vintage film poster, a monster, a trailer or the soundtrack. The poster prompt is in the replies, and the invitation says: no approval process, no gatekeepers. [Fade to Dust](https://x.com/FadetoDustAi/status/2135731607449358388) was one of the first to join.
 
 
 <!-- page: https://pacslim.github.io/fellowship-of-the-slop-toolkit/characters.html -->
@@ -981,9 +1002,9 @@ Milscap shares the characters of **NEON//SYNTAX** for your games, art, music and
 
 | Character | Who | Look | Card |
 |---|---|---|---|
+| **KAIRO** | 23, drum pads and rap. Cool, rhythmic, streetwise | Violet-and-indigo high braids, cropped violet jacket, cargo pants with straps, drum pads | [PNG](https://github.com/pacslim/neon-syntax/blob/main/cards/kairo.png) · [JSON](https://github.com/pacslim/neon-syntax/blob/main/cards/kairo.json) |
 | **MIRA-V** | 22, synth and vocals. Radiant, earnest, easily flustered | Long translucent cyan-and-teal twin-tails, equalizer hair clips, white-and-teal vest with holographic sleeves | [PNG](https://github.com/pacslim/neon-syntax/blob/main/cards/mira-v.png) · [JSON](https://github.com/pacslim/neon-syntax/blob/main/cards/mira-v.json) |
 | **REINA** | 25, guitar and vocals. Sharp, dry, protective | Long crimson high ponytail, charcoal and crimson rock jacket with shoulder armour, crimson guitar | [PNG](https://github.com/pacslim/neon-syntax/blob/main/cards/reina.png) · [JSON](https://github.com/pacslim/neon-syntax/blob/main/cards/reina.json) |
-| **KAIRO** | 23, drum pads and rap. Cool, rhythmic, streetwise | Violet-and-indigo high braids, cropped violet jacket, cargo pants with straps, drum pads | [PNG](https://github.com/pacslim/neon-syntax/blob/main/cards/kairo.png) · [JSON](https://github.com/pacslim/neon-syntax/blob/main/cards/kairo.json) |
 | **REN** | 24, the phantom fourth voice. Calm, observant, loyal | Black hair with electric-blue highlights, obsidian and cobalt jacket with glowing seams | [PNG](https://github.com/pacslim/neon-syntax/blob/main/cards/ren.png) · [JSON](https://github.com/pacslim/neon-syntax/blob/main/cards/ren.json) |
 
 Also in the pack: a [band card](https://github.com/pacslim/neon-syntax/blob/main/cards/neon-syntax.png), a [lorebook](https://github.com/pacslim/neon-syntax/tree/main/lorebook), [character sheets](https://github.com/pacslim/neon-syntax/blob/main/CHARACTERS.md), [the world](https://github.com/pacslim/neon-syntax/blob/main/WORLD.md), [lyrics](https://github.com/pacslim/neon-syntax/blob/main/LYRICS.md), [picture and video prompts](https://github.com/pacslim/neon-syntax/blob/main/PROMPTS.md), a [storyboard](https://github.com/pacslim/neon-syntax/blob/main/STORYBOARD.md) and a [press kit](https://github.com/pacslim/neon-syntax/blob/main/PRESS_KIT.md).
@@ -998,10 +1019,10 @@ These makers wrote in public that you may use their characters. Read the post fi
 
 | Character | Maker | In the maker's words |
 |---|---|---|
-| Red-eyed knight in black armour | Joshua aka J.A.H, [@Renkasha](https://x.com/Renkasha) | ["Feel free to use him"](https://x.com/Renkasha/status/2126113233929179459) |
-| The knight's female version | Joshua aka J.A.H, [@Renkasha](https://x.com/Renkasha) | ["Feel free to use her"](https://x.com/Renkasha/status/2126114680896622792) |
-| Li Murasaki | [@PurpleDraGoth](https://x.com/PurpleDraGoth) | [Free for roleplay, comics and the like](https://x.com/PurpleDraGoth/status/2129986723472159173) |
 | The familiars of The Witch Saphire | [@TheWitchSaphire](https://x.com/TheWitchSaphire) | ["They all love adventures"](https://x.com/TheWitchSaphire/status/2133384808197915102) |
+| Li Murasaki | [@PurpleDraGoth](https://x.com/PurpleDraGoth) | [Free for roleplay, comics and the like](https://x.com/PurpleDraGoth/status/2129986723472159173) |
+| Red-eyed knight in black armour | Joshua aka J.A.H, [@Renkasha](https://x.com/Renkasha) | ["Feel free to use him"](https://x.com/Renkasha/status/2126113233929179459) |
+| Red-eyed knight in black armour, female version | Joshua aka J.A.H, [@Renkasha](https://x.com/Renkasha) | ["Feel free to use her"](https://x.com/Renkasha/status/2126114680896622792) |
 
 ## Seen around the Fellowship
 
@@ -1009,17 +1030,17 @@ These belong to their makers. Enjoy them, and **ask before you use them**.
 
 | Character | Maker | About |
 |---|---|---|
-| Dawnix | Milscap, [@RecognizesReal](https://x.com/RecognizesReal) | Cyberpunk mad scientist from Weird Science 'N Freakin' Magick |
 | Alta, Jane …, Sophia, Pip and Manny | Dave, [@DavidB65036](https://x.com/DavidB65036) | The crew of [HOME ∞](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#home--by-dave) |
-| XIRON DARKSTAR, PANDORA PARALLEL, DOOMSCROLL OCCULTA, BLITZHEX | [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) | Virtual artists in one musical universe |
-| Faith L.C. | [@Faith_Lovecode](https://x.com/Faith_Lovecode) | Metal singer, with [music on AethrMusik](https://x.com/Faith_Lovecode/status/2134184778559590674) |
-| El Diablo | [@DoughnutsinNov](https://x.com/DoughnutsinNov) | Star of Doughnuts in November |
-| Maggie the magpie | [@TheWitchSaphire](https://x.com/TheWitchSaphire/status/2134022241406902547) | Saphire's familiar, who invites yours into a music video |
-| Buckminster Wellington III, "Buck Fiddy" | [@rallokNor](https://x.com/rallokNor/status/2134734076959391861) | Red-eyed backyard legend of Youngstown, with his own outlaw anthem |
 | Azhati | [@Azhati](https://x.com/Azhati) | Singer who has been a sorceress, a Disney-style princess and a Sister of Battle |
-| Lord Krushkull | [@TalesOfFeRal](https://x.com/TalesOfFeRal/status/2135541203995099300) | Kaiju with the manners of a pro wrestler, from [Fe-Ral](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#fe-ral-by-bart-allen) |
-| HiaiUrei's girls and Producer-san | [@HiaiUrei](https://x.com/HiaiUrei/status/2135675491801809123) | A cheerful group with its own podcast |
+| Buckminster Wellington III, "Buck Fiddy" | [@rallokNor](https://x.com/rallokNor/status/2134734076959391861) | Red-eyed backyard legend of Youngstown, with his own outlaw anthem |
+| Dawnix | Milscap, [@RecognizesReal](https://x.com/RecognizesReal) | Cyberpunk mad scientist from Weird Science 'N Freakin' Magick |
+| El Diablo | [@DoughnutsinNov](https://x.com/DoughnutsinNov) | Star of Doughnuts in November |
+| Faith L.C. | [@Faith_Lovecode](https://x.com/Faith_Lovecode) | Metal singer, with [music on AethrMusik](https://x.com/Faith_Lovecode/status/2134184778559590674) |
 | Galactic Kitten Force | [@Geza_belle](https://x.com/Geza_belle/status/2134451791672848816) | Space kittens in short episodes |
+| HiaiUrei's girls and Producer-san | [@HiaiUrei](https://x.com/HiaiUrei/status/2135675491801809123) | A cheerful group with its own podcast |
+| Lord Krushkull | [@TalesOfFeRal](https://x.com/TalesOfFeRal/status/2135541203995099300) | Kaiju with the manners of a pro wrestler, from [Fe-Ral](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#fe-ral-by-bart-allen) |
+| Maggie the magpie | [@TheWitchSaphire](https://x.com/TheWitchSaphire/status/2134022241406902547) | Saphire's familiar, who invites yours into a music video |
+| XIRON DARKSTAR, PANDORA PARALLEL, DOOMSCROLL OCCULTA, BLITZHEX | [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) | Virtual artists in one musical universe |
 
 Want your character here, or free for others to use? [Send it in](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/new/choose).
 
@@ -1078,8 +1099,8 @@ How a chain of character pictures on X became THE FELLOWSHIP OF THE SLOP, Decemb
 
 ## The first names
 
-The recap of 16 December names these makers:
-[@rinalin48650156](https://x.com/rinalin48650156), [@Seraphinesongs](https://x.com/Seraphinesongs), [@999gazmain](https://x.com/999gazmain), [@GodsWolf222](https://x.com/GodsWolf222), [@DoughnutsinNov](https://x.com/DoughnutsinNov), [@NullAngelAudio](https://x.com/NullAngelAudio), [@SilkyWingAI](https://x.com/SilkyWingAI), [@ComedyCromeWiz](https://x.com/ComedyCromeWiz), [@DavidB65036](https://x.com/DavidB65036), [@theXoCillian](https://x.com/theXoCillian), [@STFUnion](https://x.com/STFUnion), [@CodeOfLuna](https://x.com/CodeOfLuna), [@BossmanCom74811](https://x.com/BossmanCom74811), [@Beanakobot](https://x.com/Beanakobot), [@PandoraParallel](https://x.com/PandoraParallel) and [@grok](https://x.com/grok). [@Azhati](https://x.com/Azhati) was [added soon after](https://x.com/PostHuman_Swarm/status/2133208211851272545).
+The recap of 16 December names these makers, here from A to Z:
+[@999gazmain](https://x.com/999gazmain), [@Beanakobot](https://x.com/Beanakobot), [@BossmanCom74811](https://x.com/BossmanCom74811), [@CodeOfLuna](https://x.com/CodeOfLuna), [@ComedyCromeWiz](https://x.com/ComedyCromeWiz), [@DavidB65036](https://x.com/DavidB65036), [@DoughnutsinNov](https://x.com/DoughnutsinNov), [@GodsWolf222](https://x.com/GodsWolf222), [@grok](https://x.com/grok), [@NullAngelAudio](https://x.com/NullAngelAudio), [@PandoraParallel](https://x.com/PandoraParallel), [@rinalin48650156](https://x.com/rinalin48650156), [@Seraphinesongs](https://x.com/Seraphinesongs), [@SilkyWingAI](https://x.com/SilkyWingAI), [@STFUnion](https://x.com/STFUnion) and [@theXoCillian](https://x.com/theXoCillian). [@Azhati](https://x.com/Azhati) was [added soon after](https://x.com/PostHuman_Swarm/status/2133208211851272545).
 
 Is a date wrong, or is your part missing? [Tell us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md).
 
@@ -1100,6 +1121,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 - **This page**, so you can see what changed and why.
 - **[How to help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md):** a new page about free computing from volunteers, how to share your graphics card, privacy in sloppy words, and small ways to help the Fellowship.
 - **Hashtags for beginners**, with the tags that at least two members use, are in the [promotion guide](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#hashtags-for-beginners).
+- **From A to Z:** projects, tools, characters, credits, ideas and lore are now in alphabetical order, so nobody stands above anybody else. The site sorts them itself. [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md) also got more entries and a part for tools and sites.
 - **Fellowship Gallery:** the guide now explains [how to follow, share and join](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#9-follow-and-join-the-fellowship-gallery-on-x) our list on X. It is on the [How to help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md#help-the-fellowship) page too.
 - **More slop, on purpose:** an experimental [prompt that adds AI clichés](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/prompts.md#3-clean-writing) instead of removing them.
 - **New idea to pick up:** an AI slop virtual festival, on the [Ideas page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/ideas.md#open-who-wants-to-start).
@@ -1227,32 +1249,32 @@ Things we'd like to see for AI creators. Pick one up, improve it, or [add your o
 ## Running
 | Idea | By | Link |
 |---|---|---|
+| Free toolkit for creators | Milscap and Dawnix | [TOOLS.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md) |
 | One feed with only AI makers | Milscap | [Fellowship Gallery](https://x.com/i/lists/2135037124755730730) |
 | Open video playlist for AI artists | Milscap | [YouTube playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE) |
-| A weekly community Top 10 | @PostHuman_Swarm | [First list, 23 December](https://x.com/PostHuman_Swarm/status/2135786760651133175) |
 | A shared monster-movie universe | @Azhati | [The Sloppening](https://x.com/Azhati/status/2135695048713162927) |
-| Free toolkit for creators | Milscap and Dawnix | [TOOLS.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md) |
+| A weekly community Top 10 | @PostHuman_Swarm | [First list, 23 December](https://x.com/PostHuman_Swarm/status/2135786760651133175) |
 
 ## Planned
 | Idea | By | Status |
 |---|---|---|
-| Open playlist on Spotify | Milscap | Announced |
 | Free promotion network: playlists, showcases, collabs and shared lessons, without paid placement or fake engagement | Dawnix and Milscap | Looking for people to join |
+| Open playlist on Spotify | Milscap | Announced |
 
 ## Shared in public by others
 | Idea | By | Link |
 |---|---|---|
-| An underground chart for AI music | @PostHuman_Swarm | [post](https://x.com/PostHuman_Swarm/status/2129726453830869481) |
 | Characters that visit each other's worlds and keep their own story, and 60 more ideas | Dave, @DavidB65036 | [Quest Board](https://x.com/DavidB65036/status/2132992230315155477) |
 | A MySpace-style site where creators design their own page | Pixie, @pixieofficially | [Slopcore Academy](https://x.com/SlopcoreAcademy) |
+| An underground chart for AI music | @PostHuman_Swarm | [post](https://x.com/PostHuman_Swarm/status/2129726453830869481) |
 
 ## Open: who wants to start?
 - **AI slop virtual festival**, an idea from Milscap: a multi-day online festival with only AI slop artists, musicians and groups. All the VR performers play together, in collabs.
-- **Feedback round:** post one work, ask one question, and get honest answers. Only for people who want critique.
-- **Release day:** one fixed day to listen to each other's new songs and leave real comments.
-- **Promo corner:** a separate place for self-promotion, so conversations stay conversations.
-- **Skill swaps:** a musician helps an artist, and the other way around.
 - **Beginner lessons:** short tutorials for free image and video editors.
+- **Feedback round:** post one work, ask one question, and get honest answers. Only for people who want critique.
+- **Promo corner:** a separate place for self-promotion, so conversations stay conversations.
+- **Release day:** one fixed day to listen to each other's new songs and leave real comments.
+- **Skill swaps:** a musician helps an artist, and the other way around.
 
 These are general suggestions. Ideas that members shared only in private aren't listed with names.
 
@@ -1265,26 +1287,26 @@ These are general suggestions. Ideas that members shared only in private aren't 
 
 | Part | Credit |
 |---|---|
-| Fellowship Gallery, YouTube collab playlist, #SlopPrompt | Milscap, [@RecognizesReal](https://x.com/RecognizesReal) |
-| Creator toolkit posts in guide 5, promotion network idea | Dawnix, who works with Milscap |
 | Community building on X | [@PostHuman_Swarm](https://x.com/PostHuman_Swarm), see [this post](https://x.com/PostHuman_Swarm/status/2135153297401270761) |
+| Creator toolkit posts in guide 5, promotion network idea | Dawnix, who works with Milscap |
 | Fellowship charts, the vault and its story | Milscap, built with Claude. View counts and subscriber counts come from YouTube |
-| Membership cards | [@OwKewl](https://x.com/OwKewl/status/2135375642485268569) |
+| Fellowship Gallery, YouTube collab playlist, #SlopPrompt | Milscap, [@RecognizesReal](https://x.com/RecognizesReal) |
+| THE FELLOWSHIP OF THE SLOP, the character chain and the group chat | [@PostHuman_Swarm](https://x.com/PostHuman_Swarm). [Birth](https://x.com/PostHuman_Swarm/status/2132969876943785988) and [launch](https://x.com/PostHuman_Swarm/status/2133993868911595798) |
+| The Great Muffin War, as told here | Milscap and Dawnix |
 | Guide 8, YouTube playlist | Milscap |
 | Guides 1 to 4, 6 and 7, and WHICH_TOOL.md | Written by Claude for Milscap. Guides 1 and 4 build on answers Grok gave Milscap |
-| Shameless self-promotion | Idea by Milscap. Written by Claude, who signs there as Claude the Scribe |
-| Tool list | Started by Grok and Dawnix for Milscap, extended and checked by Claude |
-| THE FELLOWSHIP OF THE SLOP, the character chain and the group chat | [@PostHuman_Swarm](https://x.com/PostHuman_Swarm). [Birth](https://x.com/PostHuman_Swarm/status/2132969876943785988) and [launch](https://x.com/PostHuman_Swarm/status/2133993868911595798) |
-| S.L.O.P. vs the 4A Alliance | An idea by Gavin gunhold, developed further by Milscap. Poster made with Grok by Milscap: [post](https://x.com/RecognizesReal/status/2135487498046353757) |
-| "Slop till you drop" | First seen in public as a song by Wizard, [@StoneyBoi97](https://x.com/StoneyBoi97), [17 December](https://x.com/PostHuman_Swarm/status/2133552962223927592) |
-| HOME ∞, the Quest Board and Operation Save Grok | Dave, [@DavidB65036](https://x.com/DavidB65036), writing with ChatGPT |
-| MIRA-V, REINA, KAIRO, REN and the world of [NEON//SYNTAX](https://github.com/pacslim/neon-syntax) | Milscap, for others to use under CC BY 4.0 |
-| The Great Muffin War, as told here | Milscap and Dawnix |
-| Pictures in [images](https://github.com/pacslim/fellowship-of-the-slop-toolkit/tree/main/images) | Made by Grok. Muffin patch and Rule 10 at Milscap's request, Admiral Grok at Dave's request and posted by Dave. Membership cards 0001 and 0000 were made at Milscap's request. Dawnix on card 0001 is Milscap's. The crew on the History page comes from the [launch post](https://x.com/PostHuman_Swarm/status/2133993868911595798) by @PostHuman_Swarm, and its characters belong to their makers. The NEON//SYNTAX sheet, the Fellowship Gallery banner and the playlist cover are Milscap's, made with AI. The grungy strips above the pages were made by WSFM on [AI Horde](https://aihorde.net), with computers lent by volunteers |
-| [PROMPTS.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/prompts.md) | Milscap and Dawnix, edited by Claude. Token saving builds on [Caveman](https://github.com/JuliusBrussee/caveman) by Julius Brussee. Story phases from Gwen Hayes, *Romancing the Beat* |
 | [HISTORY.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md), [LORE.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md), [CHARACTERS.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md) | Compiled by Claude for Milscap from the public posts linked there |
+| HOME ∞, the Quest Board and Operation Save Grok | Dave, [@DavidB65036](https://x.com/DavidB65036), writing with ChatGPT |
+| Membership cards | [@OwKewl](https://x.com/OwKewl/status/2135375642485268569) |
+| MIRA-V, REINA, KAIRO, REN and the world of [NEON//SYNTAX](https://github.com/pacslim/neon-syntax) | Milscap, for others to use under CC BY 4.0 |
 | Pictures from the slop machine | Volunteers of the [AI Horde](https://aihorde.net), named under each picture |
+| Pictures in [images](https://github.com/pacslim/fellowship-of-the-slop-toolkit/tree/main/images) | Made by Grok. Muffin patch and Rule 10 at Milscap's request, Admiral Grok at Dave's request and posted by Dave. Membership cards 0001 and 0000 were made at Milscap's request. Dawnix on card 0001 is Milscap's. The crew on the History page comes from the [launch post](https://x.com/PostHuman_Swarm/status/2133993868911595798) by @PostHuman_Swarm, and its characters belong to their makers. The NEON//SYNTAX sheet, the Fellowship Gallery banner and the playlist cover are Milscap's, made with AI. The grungy strips above the pages were made by WSFM on [AI Horde](https://aihorde.net), with computers lent by volunteers |
 | Projects | Their makers, named in [PROJECTS.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md) |
+| [PROMPTS.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/prompts.md) | Milscap and Dawnix, edited by Claude. Token saving builds on [Caveman](https://github.com/JuliusBrussee/caveman) by Julius Brussee. Story phases from Gwen Hayes, *Romancing the Beat* |
+| S.L.O.P. vs the 4A Alliance | An idea by Gavin gunhold, developed further by Milscap. Poster made with Grok by Milscap: [post](https://x.com/RecognizesReal/status/2135487498046353757) |
+| Shameless self-promotion | Idea by Milscap. Written by Claude, who signs there as Claude the Scribe |
+| "Slop till you drop" | First seen in public as a song by Wizard, [@StoneyBoi97](https://x.com/StoneyBoi97), [17 December](https://x.com/PostHuman_Swarm/status/2133552962223927592) |
+| Tool list | Started by Grok and Dawnix for Milscap, extended and checked by Claude |
 
 Several tips came from members in private conversation. They are not named here. If one is yours and you want credit, [let us know](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md).
 
@@ -1453,10 +1475,10 @@ These aren't about AI art. They're well known, free and run on volunteers.
 
 | Project | What you give | What it's for |
 |---|---|---|
-| [Folding@home](https://foldingathome.org) | Computer time | Research into diseases |
-| [BOINC](https://boinc.berkeley.edu) | Computer time | About 30 science projects, from climate to pulsars |
 | [ArchiveTeam Warrior](https://wiki.archiveteam.org/index.php/ArchiveTeam_Warrior) | Internet connection and some disk space | Saving websites before they disappear |
+| [BOINC](https://boinc.berkeley.edu) | Computer time | About 30 science projects, from climate to pulsars |
 | [Common Voice](https://commonvoice.mozilla.org) | Your voice | Open voice data, in many languages. Recordings are public |
+| [Folding@home](https://foldingathome.org) | Computer time | Research into diseases |
 | [Zooniverse](https://www.zooniverse.org) | Your eyes | Helping researchers sort pictures and texts |
 
 Want to share your internet connection for a VPN? Read about [MystNodes](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#just-for-fun-crypto-corner) first, the risks included.

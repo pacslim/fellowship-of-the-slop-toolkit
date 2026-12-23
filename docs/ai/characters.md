@@ -10,9 +10,9 @@ Milscap shares the characters of **NEON//SYNTAX** for your games, art, music and
 
 | Character | Who | Look | Card |
 |---|---|---|---|
+| **KAIRO** | 23, drum pads and rap. Cool, rhythmic, streetwise | Violet-and-indigo high braids, cropped violet jacket, cargo pants with straps, drum pads | [PNG](https://github.com/pacslim/neon-syntax/blob/main/cards/kairo.png) · [JSON](https://github.com/pacslim/neon-syntax/blob/main/cards/kairo.json) |
 | **MIRA-V** | 22, synth and vocals. Radiant, earnest, easily flustered | Long translucent cyan-and-teal twin-tails, equalizer hair clips, white-and-teal vest with holographic sleeves | [PNG](https://github.com/pacslim/neon-syntax/blob/main/cards/mira-v.png) · [JSON](https://github.com/pacslim/neon-syntax/blob/main/cards/mira-v.json) |
 | **REINA** | 25, guitar and vocals. Sharp, dry, protective | Long crimson high ponytail, charcoal and crimson rock jacket with shoulder armour, crimson guitar | [PNG](https://github.com/pacslim/neon-syntax/blob/main/cards/reina.png) · [JSON](https://github.com/pacslim/neon-syntax/blob/main/cards/reina.json) |
-| **KAIRO** | 23, drum pads and rap. Cool, rhythmic, streetwise | Violet-and-indigo high braids, cropped violet jacket, cargo pants with straps, drum pads | [PNG](https://github.com/pacslim/neon-syntax/blob/main/cards/kairo.png) · [JSON](https://github.com/pacslim/neon-syntax/blob/main/cards/kairo.json) |
 | **REN** | 24, the phantom fourth voice. Calm, observant, loyal | Black hair with electric-blue highlights, obsidian and cobalt jacket with glowing seams | [PNG](https://github.com/pacslim/neon-syntax/blob/main/cards/ren.png) · [JSON](https://github.com/pacslim/neon-syntax/blob/main/cards/ren.json) |
 
 Also in the pack: a [band card](https://github.com/pacslim/neon-syntax/blob/main/cards/neon-syntax.png), a [lorebook](https://github.com/pacslim/neon-syntax/tree/main/lorebook), [character sheets](https://github.com/pacslim/neon-syntax/blob/main/CHARACTERS.md), [the world](https://github.com/pacslim/neon-syntax/blob/main/WORLD.md), [lyrics](https://github.com/pacslim/neon-syntax/blob/main/LYRICS.md), [picture and video prompts](https://github.com/pacslim/neon-syntax/blob/main/PROMPTS.md), a [storyboard](https://github.com/pacslim/neon-syntax/blob/main/STORYBOARD.md) and a [press kit](https://github.com/pacslim/neon-syntax/blob/main/PRESS_KIT.md).
@@ -27,10 +27,10 @@ These makers wrote in public that you may use their characters. Read the post fi
 
 | Character | Maker | In the maker's words |
 |---|---|---|
-| Red-eyed knight in black armour | Joshua aka J.A.H, [@Renkasha](https://x.com/Renkasha) | ["Feel free to use him"](https://x.com/Renkasha/status/2126113233929179459) |
-| The knight's female version | Joshua aka J.A.H, [@Renkasha](https://x.com/Renkasha) | ["Feel free to use her"](https://x.com/Renkasha/status/2126114680896622792) |
-| Li Murasaki | [@PurpleDraGoth](https://x.com/PurpleDraGoth) | [Free for roleplay, comics and the like](https://x.com/PurpleDraGoth/status/2129986723472159173) |
 | The familiars of The Witch Saphire | [@TheWitchSaphire](https://x.com/TheWitchSaphire) | ["They all love adventures"](https://x.com/TheWitchSaphire/status/2133384808197915102) |
+| Li Murasaki | [@PurpleDraGoth](https://x.com/PurpleDraGoth) | [Free for roleplay, comics and the like](https://x.com/PurpleDraGoth/status/2129986723472159173) |
+| Red-eyed knight in black armour | Joshua aka J.A.H, [@Renkasha](https://x.com/Renkasha) | ["Feel free to use him"](https://x.com/Renkasha/status/2126113233929179459) |
+| Red-eyed knight in black armour, female version | Joshua aka J.A.H, [@Renkasha](https://x.com/Renkasha) | ["Feel free to use her"](https://x.com/Renkasha/status/2126114680896622792) |
 
 ## Seen around the Fellowship
 
@@ -38,16 +38,16 @@ These belong to their makers. Enjoy them, and **ask before you use them**.
 
 | Character | Maker | About |
 |---|---|---|
-| Dawnix | Milscap, [@RecognizesReal](https://x.com/RecognizesReal) | Cyberpunk mad scientist from Weird Science 'N Freakin' Magick |
 | Alta, Jane …, Sophia, Pip and Manny | Dave, [@DavidB65036](https://x.com/DavidB65036) | The crew of [HOME ∞](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#home--by-dave) |
-| XIRON DARKSTAR, PANDORA PARALLEL, DOOMSCROLL OCCULTA, BLITZHEX | [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) | Virtual artists in one musical universe |
-| Faith L.C. | [@Faith_Lovecode](https://x.com/Faith_Lovecode) | Metal singer, with [music on AethrMusik](https://x.com/Faith_Lovecode/status/2134184778559590674) |
-| El Diablo | [@DoughnutsinNov](https://x.com/DoughnutsinNov) | Star of Doughnuts in November |
-| Maggie the magpie | [@TheWitchSaphire](https://x.com/TheWitchSaphire/status/2134022241406902547) | Saphire's familiar, who invites yours into a music video |
-| Buckminster Wellington III, "Buck Fiddy" | [@rallokNor](https://x.com/rallokNor/status/2134734076959391861) | Red-eyed backyard legend of Youngstown, with his own outlaw anthem |
 | Azhati | [@Azhati](https://x.com/Azhati) | Singer who has been a sorceress, a Disney-style princess and a Sister of Battle |
-| Lord Krushkull | [@TalesOfFeRal](https://x.com/TalesOfFeRal/status/2135541203995099300) | Kaiju with the manners of a pro wrestler, from [Fe-Ral](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#fe-ral-by-bart-allen) |
-| HiaiUrei's girls and Producer-san | [@HiaiUrei](https://x.com/HiaiUrei/status/2135675491801809123) | A cheerful group with its own podcast |
+| Buckminster Wellington III, "Buck Fiddy" | [@rallokNor](https://x.com/rallokNor/status/2134734076959391861) | Red-eyed backyard legend of Youngstown, with his own outlaw anthem |
+| Dawnix | Milscap, [@RecognizesReal](https://x.com/RecognizesReal) | Cyberpunk mad scientist from Weird Science 'N Freakin' Magick |
+| El Diablo | [@DoughnutsinNov](https://x.com/DoughnutsinNov) | Star of Doughnuts in November |
+| Faith L.C. | [@Faith_Lovecode](https://x.com/Faith_Lovecode) | Metal singer, with [music on AethrMusik](https://x.com/Faith_Lovecode/status/2134184778559590674) |
 | Galactic Kitten Force | [@Geza_belle](https://x.com/Geza_belle/status/2134451791672848816) | Space kittens in short episodes |
+| HiaiUrei's girls and Producer-san | [@HiaiUrei](https://x.com/HiaiUrei/status/2135675491801809123) | A cheerful group with its own podcast |
+| Lord Krushkull | [@TalesOfFeRal](https://x.com/TalesOfFeRal/status/2135541203995099300) | Kaiju with the manners of a pro wrestler, from [Fe-Ral](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#fe-ral-by-bart-allen) |
+| Maggie the magpie | [@TheWitchSaphire](https://x.com/TheWitchSaphire/status/2134022241406902547) | Saphire's familiar, who invites yours into a music video |
+| XIRON DARKSTAR, PANDORA PARALLEL, DOOMSCROLL OCCULTA, BLITZHEX | [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) | Virtual artists in one musical universe |
 
 Want your character here, or free for others to use? [Send it in](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/new/choose).
