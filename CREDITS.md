@@ -13,6 +13,7 @@
 | Guides 1 to 4, 6 and 7, and WHICH_TOOL.md | Written by Claude for Milscap. Guides 1 and 4 build on answers Grok gave Milscap |
 | Tool list | Started by Grok and Dawnix for Milscap, extended and checked by Claude |
 | THE FELLOWSHIP OF THE SLOP, the character chain and the group chat | [@PostHuman_Swarm](https://x.com/PostHuman_Swarm). [Birth](https://x.com/PostHuman_Swarm/status/2132969876943785988) and [launch](https://x.com/PostHuman_Swarm/status/2133993868911595798) |
+| S.L.O.P. vs the 4A Alliance | An idea by Gavin gunhold, developed further by Milscap. Poster made with Grok by Milscap: [post](https://x.com/RecognizesReal/status/2135487498046353757) |
 | "Slop till you drop" | First seen in public as a song by Wizard, [@StoneyBoi97](https://x.com/StoneyBoi97), [17 December](https://x.com/PostHuman_Swarm/status/2133552962223927592) |
 | HOME ∞, the Quest Board and Operation Save Grok | Dave, [@DavidB65036](https://x.com/DavidB65036), writing with ChatGPT |
 | MIRA-V, REINA, KAIRO, REN and the world of [NEON//SYNTAX](https://github.com/pacslim/neon-syntax) | Milscap, for others to use under CC BY 4.0 |

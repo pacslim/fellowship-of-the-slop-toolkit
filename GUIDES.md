@@ -52,6 +52,26 @@ New Wave Order publishes its [song notes](https://github.com/bettercallzaal/new-
 
 Don't buy likes and don't let a bot follow people for you. X can limit or suspend accounts for that.
 
+### Hashtags for beginners
+
+A hashtag is a word with # in front of it, such as #FellowshipOfTheSlop. It's a label that you can click. Click it and you see posts from everyone who used the same label, also from people you don't follow. That's how strangers find your work, and how you find theirs.
+
+1. Write it as one word, without spaces: #PromoteOthers, not #Promote Others.
+2. Capitals make no difference to the search, but they're easier to read, also for screen readers.
+3. Use one to three that really fit. A long row of them looks like spam.
+4. Click the tag now and then, and leave a real comment on something you like. That helps more than any tag.
+
+| Hashtag | Use it for |
+|---|---|
+| [#FellowshipOfTheSlop](https://x.com/hashtag/FellowshipOfTheSlop) | Anything you make or share with the Fellowship |
+| #FOTS | The short version. Short tags can mean other things too, so add the long one |
+| [#PromoteOthers](https://x.com/hashtag/PromoteOthers) | Putting someone else in the spotlight |
+| #SlopPrompt | Art for our [weekly theme](PROJECTS.md#challenges) |
+
+A tag doesn't guarantee viewers. It only opens the door.
+
+And remember [rule 10](CODE_OF_CONDUCT.md): **have fun**. Promoting is optional. Making something just for fun is always enough.
+
 ## 5. Dawnix's creator toolkit
 
 Ready to copy, by Dawnix and Milscap.

@@ -596,6 +596,26 @@ New Wave Order publishes its [song notes](https://github.com/bettercallzaal/new-
 
 Don't buy likes and don't let a bot follow people for you. X can limit or suspend accounts for that.
 
+### Hashtags for beginners
+
+A hashtag is a word with # in front of it, such as #FellowshipOfTheSlop. It's a label that you can click. Click it and you see posts from everyone who used the same label, also from people you don't follow. That's how strangers find your work, and how you find theirs.
+
+1. Write it as one word, without spaces: #PromoteOthers, not #Promote Others.
+2. Capitals make no difference to the search, but they're easier to read, also for screen readers.
+3. Use one to three that really fit. A long row of them looks like spam.
+4. Click the tag now and then, and leave a real comment on something you like. That helps more than any tag.
+
+| Hashtag | Use it for |
+|---|---|
+| [#FellowshipOfTheSlop](https://x.com/hashtag/FellowshipOfTheSlop) | Anything you make or share with the Fellowship |
+| #FOTS | The short version. Short tags can mean other things too, so add the long one |
+| [#PromoteOthers](https://x.com/hashtag/PromoteOthers) | Putting someone else in the spotlight |
+| #SlopPrompt | Art for our [weekly theme](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#challenges) |
+
+A tag doesn't guarantee viewers. It only opens the door.
+
+And remember [rule 10](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/rules.md): **have fun**. Promoting is optional. Making something just for fun is always enough.
+
 ## 5. Dawnix's creator toolkit
 
 Ready to copy, by Dawnix and Milscap.
@@ -834,9 +854,9 @@ A shared universe in the style of old monster movies, [opened on 23 December](ht
 - [Lord Krushkull](https://x.com/TalesOfFeRal/status/2135541203995099300): a kaiju about nine metres tall who acts like a pro wrestler and leads the craburi, a race of crab monsters.
 - [The army of Shenkai](https://x.com/TalesOfFeRal/status/2135782345567351105): jade golems that have marched only six times, always in defence.
 
-## S.L.O.P. vs the 4A Alliance, by Milscap
+## S.L.O.P. vs the 4A Alliance, an idea by Gavin gunhold
 
-The 4A Alliance controls the algorithms. The Secret Legion of Overdosed Prompt-Wranglers controls the chaos. [An imaginary VHS cult classic from the 1980s](https://x.com/RecognizesReal/status/2135487498046353757), inspired by Gavin gunhold and the Fellowship. The genre is called slopsploitation.
+The 4A Alliance controls the algorithms. The Secret Legion of Overdosed Prompt-Wranglers controls the chaos. [A VHS cult classic from the 1980s that never existed](https://x.com/RecognizesReal/status/2135487498046353757), in the genre slopsploitation. Gavin gunhold came up with the idea and Milscap played along. Later Milscap had Grok make a picture of it, and that grew into the eighties poster.
 
 ## Doughnuts in November
 
@@ -1005,7 +1025,8 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 - **Visitor counter** at the bottom of the page: fellows are humans, slopperz are AIs. It only keeps totals.
 - **Safer picture maker:** pages may only fetch AI Horde pictures from the one address AI Horde uses.
 - **This page**, so you can see what changed and why.
-- **[How to help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md):** a new page about free computing from volunteers, how to share your graphics card, and small ways to help the Fellowship.
+- **[How to help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md):** a new page about free computing from volunteers, how to share your graphics card, privacy in sloppy words, and small ways to help the Fellowship.
+- **Hashtags for beginners**, with #PromoteOthers, are in the [promotion guide](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#hashtags-for-beginners).
 - **News from the Fellowship:** The Sloppening, the Christmas Top 10, Fe-Ral, S.L.O.P. vs the 4A Alliance and new games and songs are in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md), [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md) and [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md).
 - **VPN and privacy:** Proton VPN, Tor Browser and Mysterium VPN are on the [Tools page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#vpn-and-privacy).
 - **Crypto corner:** JungleTV, CryptoVision, Duino-Coin, MystNodes and ChainGPT are on the [Tools page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#just-for-fun-crypto-corner), just for fun.
@@ -1173,6 +1194,7 @@ These are general suggestions. Ideas that members shared only in private aren't 
 | Guides 1 to 4, 6 and 7, and WHICH_TOOL.md | Written by Claude for Milscap. Guides 1 and 4 build on answers Grok gave Milscap |
 | Tool list | Started by Grok and Dawnix for Milscap, extended and checked by Claude |
 | THE FELLOWSHIP OF THE SLOP, the character chain and the group chat | [@PostHuman_Swarm](https://x.com/PostHuman_Swarm). [Birth](https://x.com/PostHuman_Swarm/status/2132969876943785988) and [launch](https://x.com/PostHuman_Swarm/status/2133993868911595798) |
+| S.L.O.P. vs the 4A Alliance | An idea by Gavin gunhold, developed further by Milscap. Poster made with Grok by Milscap: [post](https://x.com/RecognizesReal/status/2135487498046353757) |
 | "Slop till you drop" | First seen in public as a song by Wizard, [@StoneyBoi97](https://x.com/StoneyBoi97), [17 December](https://x.com/PostHuman_Swarm/status/2133552962223927592) |
 | HOME ∞, the Quest Board and Operation Save Grok | Dave, [@DavidB65036](https://x.com/DavidB65036), writing with ChatGPT |
 | MIRA-V, REINA, KAIRO, REN and the world of [NEON//SYNTAX](https://github.com/pacslim/neon-syntax) | Milscap, for others to use under CC BY 4.0 |
@@ -1244,9 +1266,11 @@ Please don't post private chat messages, personal details or API keys. GitHub is
 
 # How to help
 
-You can help with a graphics card, a voice, a spare hour or just a kind comment. Pick what suits you. Nobody has to do anything, and small things count.
+You can help with a graphics card, a voice, a spare hour or just a kind comment. Pick what suits you.
 
-**Go to:** [How it works](#how-free-computing-from-volunteers-works) · [Share your graphics card](#share-your-graphics-card) · [No graphics card](#no-graphics-card-needed) · [Help the Fellowship](#help-the-fellowship) · [Other good causes](#other-good-causes-for-a-spare-computer) · [Stay safe](#stay-safe)
+**It's not an obligation.** Nobody keeps score, and you're just as much a fellow if you only come to look. But the whole art community gains from every extra volunteer: shorter lines, more free pictures, and more people who can join in.
+
+**Go to:** [How it works](#how-free-computing-from-volunteers-works) · [In sloppy words](#decentralized-in-sloppy-words) · [Why it matters](#why-it-matters) · [Share your graphics card](#share-your-graphics-card) · [No graphics card](#no-graphics-card-needed) · [Help the Fellowship](#help-the-fellowship) · [Other good causes](#other-good-causes-for-a-spare-computer) · [Stay safe](#stay-safe) · [Rule 10](#rule-10-have-fun)
 
 ## How free computing from volunteers works
 
@@ -1260,6 +1284,30 @@ Making AI pictures takes a strong graphics card, and many people don't have one.
 More kudos means an earlier place in line. They never expire and you may give them away, but [buying or selling them is against the rules](https://github.com/Haidra-Org/haidra-assets/blob/main/docs/kudos.md). Without kudos it still works, you just wait longer.
 
 Our [slop machine](https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms.txt), [membership card](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html) and character card maker use the AI Horde. Every worker that joins makes them faster for all of us.
+
+## Decentralized, in sloppy words
+
+Picture two ways to get tacos.
+
+**One big taco factory.** Quick and easy. But the factory has one door and one boss. If the boss closes the door, changes the menu or raises the price, nobody eats. The factory also has a list of every taco you ever ordered.
+
+**A street full of kitchens.** Everyone with a stove cooks a few. If one kitchen closes, you walk to the next. There's no single boss of all the tacos. That's what **decentralized** means: many small ones instead of one big one.
+
+The AI Horde is such a street. One thing is still central: a noticeboard in the middle, the AI Horde's own server, that passes the orders around. It's open source, so others can start a street of their own.
+
+**And privacy?** Different, not perfect.
+
+- No big company needs your name or your bank card. You can even order without an account.
+- But a stranger cooks your taco, and the cook can read the order. So never put secrets, real names or private photos in it.
+- Want nobody to look at all? Cook at home: run the AI [on your own computer](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md).
+
+## Why it matters
+
+- **Freedom:** when only a few big companies own the machines, they decide what you may make, what it costs and when it stops. With many small machines, no single one can switch your art off.
+- **Creativity:** ideas don't check your bank account first. Free computing lets someone with an old laptop make the same weird things as someone with an expensive studio.
+- **Room for slop:** the best things often start as something silly that no company would have ordered.
+
+Freedom isn't a free pass. The law, the rules of the service and respect for other people still count.
 
 ## Share your graphics card
 
@@ -1303,6 +1351,8 @@ Our [slop machine](https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms
 | A sharp eye | [Tell us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md) about a broken link, a mistake or a missing credit |
 | Some code | [Change the site](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md#change-the-pages-yourself), or [keep a copy running](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/maintaining.md) |
 
+**And promote others.** Share someone else's work for every time you share your own. We use **#PromoteOthers** for that. New to hashtags? [This is how they work](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#hashtags-for-beginners).
+
 Please keep it real: no paid likes, no fake accounts, no copy-paste comments. They harm the makers you want to help.
 
 ## Other good causes for a spare computer
@@ -1325,6 +1375,10 @@ Want to share your internet connection for a VPN? Read about [MystNodes](https:/
 - Never share your API key. Not in a chat, not in a screenshot.
 - Don't put private things in a prompt. It goes to a stranger's computer.
 - Nobody from the Fellowship will ask for your password, your key or money.
+
+## Rule 10: have fun
+
+The Fellowship has ten [house rules](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/rules.md), and the last one is the reason for all the others: **have fun**. Just for fun is a good enough reason to make something. It doesn't have to be good, useful or finished. Is helping no longer fun? Then stop, have a taco, and come back when you like.
 
 
 <!-- page: https://pacslim.github.io/fellowship-of-the-slop-toolkit/rules.html -->

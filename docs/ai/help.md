@@ -1,8 +1,10 @@
 # How to help
 
-You can help with a graphics card, a voice, a spare hour or just a kind comment. Pick what suits you. Nobody has to do anything, and small things count.
+You can help with a graphics card, a voice, a spare hour or just a kind comment. Pick what suits you.
 
-**Go to:** [How it works](#how-free-computing-from-volunteers-works) · [Share your graphics card](#share-your-graphics-card) · [No graphics card](#no-graphics-card-needed) · [Help the Fellowship](#help-the-fellowship) · [Other good causes](#other-good-causes-for-a-spare-computer) · [Stay safe](#stay-safe)
+**It's not an obligation.** Nobody keeps score, and you're just as much a fellow if you only come to look. But the whole art community gains from every extra volunteer: shorter lines, more free pictures, and more people who can join in.
+
+**Go to:** [How it works](#how-free-computing-from-volunteers-works) · [In sloppy words](#decentralized-in-sloppy-words) · [Why it matters](#why-it-matters) · [Share your graphics card](#share-your-graphics-card) · [No graphics card](#no-graphics-card-needed) · [Help the Fellowship](#help-the-fellowship) · [Other good causes](#other-good-causes-for-a-spare-computer) · [Stay safe](#stay-safe) · [Rule 10](#rule-10-have-fun)
 
 ## How free computing from volunteers works
 
@@ -16,6 +18,30 @@ Making AI pictures takes a strong graphics card, and many people don't have one.
 More kudos means an earlier place in line. They never expire and you may give them away, but [buying or selling them is against the rules](https://github.com/Haidra-Org/haidra-assets/blob/main/docs/kudos.md). Without kudos it still works, you just wait longer.
 
 Our [slop machine](https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms.txt), [membership card](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html) and character card maker use the AI Horde. Every worker that joins makes them faster for all of us.
+
+## Decentralized, in sloppy words
+
+Picture two ways to get tacos.
+
+**One big taco factory.** Quick and easy. But the factory has one door and one boss. If the boss closes the door, changes the menu or raises the price, nobody eats. The factory also has a list of every taco you ever ordered.
+
+**A street full of kitchens.** Everyone with a stove cooks a few. If one kitchen closes, you walk to the next. There's no single boss of all the tacos. That's what **decentralized** means: many small ones instead of one big one.
+
+The AI Horde is such a street. One thing is still central: a noticeboard in the middle, the AI Horde's own server, that passes the orders around. It's open source, so others can start a street of their own.
+
+**And privacy?** Different, not perfect.
+
+- No big company needs your name or your bank card. You can even order without an account.
+- But a stranger cooks your taco, and the cook can read the order. So never put secrets, real names or private photos in it.
+- Want nobody to look at all? Cook at home: run the AI [on your own computer](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md).
+
+## Why it matters
+
+- **Freedom:** when only a few big companies own the machines, they decide what you may make, what it costs and when it stops. With many small machines, no single one can switch your art off.
+- **Creativity:** ideas don't check your bank account first. Free computing lets someone with an old laptop make the same weird things as someone with an expensive studio.
+- **Room for slop:** the best things often start as something silly that no company would have ordered.
+
+Freedom isn't a free pass. The law, the rules of the service and respect for other people still count.
 
 ## Share your graphics card
 
@@ -59,6 +85,8 @@ Our [slop machine](https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms
 | A sharp eye | [Tell us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md) about a broken link, a mistake or a missing credit |
 | Some code | [Change the site](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md#change-the-pages-yourself), or [keep a copy running](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/maintaining.md) |
 
+**And promote others.** Share someone else's work for every time you share your own. We use **#PromoteOthers** for that. New to hashtags? [This is how they work](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#hashtags-for-beginners).
+
 Please keep it real: no paid likes, no fake accounts, no copy-paste comments. They harm the makers you want to help.
 
 ## Other good causes for a spare computer
@@ -81,3 +109,7 @@ Want to share your internet connection for a VPN? Read about [MystNodes](https:/
 - Never share your API key. Not in a chat, not in a screenshot.
 - Don't put private things in a prompt. It goes to a stranger's computer.
 - Nobody from the Fellowship will ask for your password, your key or money.
+
+## Rule 10: have fun
+
+The Fellowship has ten [house rules](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/rules.md), and the last one is the reason for all the others: **have fun**. Just for fun is a good enough reason to make something. It doesn't have to be good, useful or finished. Is helping no longer fun? Then stop, have a taco, and come back when you like.

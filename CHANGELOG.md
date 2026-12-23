@@ -10,7 +10,8 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 - **Visitor counter** at the bottom of the page: fellows are humans, slopperz are AIs. It only keeps totals.
 - **Safer picture maker:** pages may only fetch AI Horde pictures from the one address AI Horde uses.
 - **This page**, so you can see what changed and why.
-- **[How to help](VOLUNTEER.md):** a new page about free computing from volunteers, how to share your graphics card, and small ways to help the Fellowship.
+- **[How to help](VOLUNTEER.md):** a new page about free computing from volunteers, how to share your graphics card, privacy in sloppy words, and small ways to help the Fellowship.
+- **Hashtags for beginners**, with #PromoteOthers, are in the [promotion guide](GUIDES.md#hashtags-for-beginners).
 - **News from the Fellowship:** The Sloppening, the Christmas Top 10, Fe-Ral, S.L.O.P. vs the 4A Alliance and new games and songs are in [History](HISTORY.md), [Lore](LORE.md) and [Projects](PROJECTS.md).
 - **VPN and privacy:** Proton VPN, Tor Browser and Mysterium VPN are on the [Tools page](TOOLS.md#vpn-and-privacy).
 - **Crypto corner:** JungleTV, CryptoVision, Duino-Coin, MystNodes and ChainGPT are on the [Tools page](TOOLS.md#just-for-fun-crypto-corner), just for fun.

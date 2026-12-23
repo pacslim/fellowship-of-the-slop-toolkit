@@ -49,9 +49,9 @@ A shared universe in the style of old monster movies, [opened on 23 December](ht
 - [Lord Krushkull](https://x.com/TalesOfFeRal/status/2135541203995099300): a kaiju about nine metres tall who acts like a pro wrestler and leads the craburi, a race of crab monsters.
 - [The army of Shenkai](https://x.com/TalesOfFeRal/status/2135782345567351105): jade golems that have marched only six times, always in defence.
 
-## S.L.O.P. vs the 4A Alliance, by Milscap
+## S.L.O.P. vs the 4A Alliance, an idea by Gavin gunhold
 
-The 4A Alliance controls the algorithms. The Secret Legion of Overdosed Prompt-Wranglers controls the chaos. [An imaginary VHS cult classic from the 1980s](https://x.com/RecognizesReal/status/2135487498046353757), inspired by Gavin gunhold and the Fellowship. The genre is called slopsploitation.
+The 4A Alliance controls the algorithms. The Secret Legion of Overdosed Prompt-Wranglers controls the chaos. [A VHS cult classic from the 1980s that never existed](https://x.com/RecognizesReal/status/2135487498046353757), in the genre slopsploitation. Gavin gunhold came up with the idea and Milscap played along. Later Milscap had Grok make a picture of it, and that grew into the eighties poster.
 
 ## Doughnuts in November
 
