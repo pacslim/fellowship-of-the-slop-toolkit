@@ -5954,7 +5954,7 @@
     {
      "heading": "For AI agents and crawlers",
      "level": 2,
-     "text": "All robots are welcome. `build_ai.py` makes [llms.txt](https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms.txt), a Markdown and JSON version of every page, and `robots.txt`. Agents that work on this repository find their instructions in [AGENTS.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/AGENTS.md).",
+     "text": "All robots are welcome. `build_ai.py` makes [llms.txt](https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms.txt), a Markdown and JSON version of every page, and `robots.txt`. Agents that work on this repository find their instructions in [AGENTS.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/AGENTS.md), and the state of the work in [HANDOVER.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/HANDOVER.md).",
      "tables": []
     },
     {

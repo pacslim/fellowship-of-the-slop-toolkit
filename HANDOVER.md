@@ -1,0 +1,86 @@
+# Handover for AI agents
+
+For the next agent, whichever AI you are, and for people who take over. Last checked: 23 December 2026.
+
+This file is public, so it holds only public things. Private plans, keys and chats are not here: ask the owner.
+
+## Read in this order
+
+1. [AGENTS.md](AGENTS.md): folders, build and rules. The rules there come first.
+2. This file: what exists, how to work on it and what is easy to break.
+3. [MAINTAINING.md](MAINTAINING.md): what runs by itself, the charts, the counter and how to fork the site.
+4. [CHANGELOG.md](CHANGELOG.md): what changed and why.
+
+## The project in short
+
+- **What:** a free toolkit site for the Fellowship of the Slop, a community on X of people who make things with AI.
+- **Who:** made by Milscap ([@RecognizesReal](https://x.com/RecognizesReal), WSFM). Dawnix is Milscap's AI co-creator, a customised Copilot persona. Claude does the code.
+- **Live:** https://pacslim.github.io/fellowship-of-the-slop-toolkit/
+- **How:** Markdown and Python 3 without packages, built into `docs`, served by GitHub Pages from `main`.
+
+## What the owner wants
+
+- Keep it simple and don't repeat yourself: one place for each fact, small code, no new dependencies.
+- Let it update itself with GitHub Actions or live data, not with a computer at home.
+- Short, plain English. Jokes are welcome, false claims are not.
+- Every page gets matching art. Say who or what made it.
+- Do the work, test it, look at the result, then report honestly what you could not check.
+- Keep the previous version of what you replace. Git does that for this repository, so never force-push `main`.
+- Send requests to free services one at a time, with pauses.
+
+## Make a change
+
+```
+git pull --ff-only
+```
+
+Edit the Markdown or `site/`, then build and run all checks (Node.js is needed for two of them):
+
+```
+python tests/run.py
+```
+
+Continue only after `ALL PASS`. Commit the sources and `docs` together, push, wait a few minutes and look at the live page.
+
+| Check | What it guards |
+|---|---|
+| `blocked_test.py` | The warning for videos that don't play on other sites |
+| `linkcheck.py` | Links and anchors inside the site |
+| `pad_test.mjs` | The Sloppad shows text only, and hides links and spam |
+| `samebuild.py` | A second build changes nothing |
+| `sitecount_test.mjs` | The visitor counter counts once per visit |
+| `xss_test.py` | Text in Markdown can't become code on the site |
+
+## Parts that are more than text
+
+| Part | Where | Good to know |
+|---|---|---|
+| Charts | `update_charts.py`, `charts/makers.json` | Numbers live on the `data` branch, which always has one commit |
+| Picture maker | `site/assets/horde.js` | Uses AI Horde volunteers. No key in the code |
+| Sloppad | `site/page-sloppad.html`, `const pad` in `app.js`, issue form 6 | Messages are GitHub issues. Close one as "not planned" to hide it, after the owner agrees |
+| Sorting A to Z | `sort_lists.py` | Runs at the start of the build and edits the Markdown files |
+| Vault | `site/page-vault.html`, `site/vault.json` | A puzzle. Never write its answers anywhere |
+| Visitor counter | `counter/`, `COUNTER` in `app.js` | Only the owner can deploy it on Cloudflare |
+
+## Easy to break
+
+- **Locked files on Windows:** stop a local preview server before you build.
+- **Old page after a push:** GitHub and browsers keep pages for about 10 minutes. Add `?n=1` to the address to see the new one.
+- **New page:** add a line to `PAGES`, `DECKS` and `ICONS` in `build_site.py`, and to `TITLES` in `build_wiki.py`.
+- **New outside address in a script:** the security policy in `build_site.py` must allow it.
+- **Issue forms:** put quotes around text with a comma or colon, or the form opens empty.
+- **Character terms:** the rules for virtual singers were read on 23 December 2026. Read them again before you change that part.
+
+## Ask the owner first
+
+Releases, repository settings, merging, answering people, closing messages, posting anywhere, and anything that costs money or needs a login.
+
+## Open work
+
+- The YouTube numbers in the charts need the owner's API key, as a repository secret. See [MAINTAINING.md](MAINTAINING.md#turn-on-the-charts).
+- The NEON//SYNTAX teaser can go on the [Characters page](CHARACTERS.md#free-to-use) once the owner makes the video public.
+- Ideas that anyone may pick up are on the [Ideas page](IDEAS.md#open-who-wants-to-start).
+
+## When you stop
+
+Update the date at the top, "Open work" and, if you learned something the hard way, "Easy to break". Put changes that visitors notice in [CHANGELOG.md](CHANGELOG.md).

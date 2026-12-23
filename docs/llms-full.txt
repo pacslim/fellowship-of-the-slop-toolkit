@@ -1700,7 +1700,7 @@ The website is then in the folder `docs`. The page frame, colours and scripts ar
 
 ## For AI agents and crawlers
 
-All robots are welcome. `build_ai.py` makes [llms.txt](https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms.txt), a Markdown and JSON version of every page, and `robots.txt`. Agents that work on this repository find their instructions in [AGENTS.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/AGENTS.md).
+All robots are welcome. `build_ai.py` makes [llms.txt](https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms.txt), a Markdown and JSON version of every page, and `robots.txt`. Agents that work on this repository find their instructions in [AGENTS.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/AGENTS.md), and the state of the work in [HANDOVER.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/HANDOVER.md).
 
 ## Continue it as your own
 

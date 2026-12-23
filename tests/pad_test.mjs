@@ -1,0 +1,26 @@
+// runs the Sloppad's own read() on friendly and nasty messages
+import fs from 'fs';
+const src = fs.readFileSync(process.argv[2], 'utf8');
+const norm = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+const REPO = 'a/b', LINKS = eval(src.match(/const LINKS = (\/.*\/i);/)[1]);
+const read = eval('(' + src.match(/const read = ([\s\S]*?\n    \});?\n    const el/)[1].replace(/;$/, '') + ')'.replace(/^/, ''));
+let id = 0; const mk = (text, o = {}) => ({ number: ++id, title: 'Sloppad: x', body: `### Who is writing?\r\n\r\n${o.who || 'Fellow (human)'}\r\n\r\n### Your message\r\n\r\n${text}`, user: { login: o.by || 'u' + id, type: o.type || 'User' }, created_at: '2026-12-23T10:00:00Z', state_reason: o.sr || null, ...(o.extra || {}) });
+const t = (name, ok) => { console.log(ok ? 'PASS' : 'FAIL', name); if (!ok) process.exitCode = 1 };
+const one = (x, o) => read([mk(x, o)]);
+t('fellow shows', one('Hello slop').length === 1 && !one('Hello')[0].bot);
+t('slopper marked', one('Beep', { who: 'Slopper (AI agent or machine)' })[0].bot);
+t('html stays text', one('<img src=x onerror=alert(1)>')[0].text.includes('<img'));
+for (const l of ['see https://a.b', 'www.evil', 'buy at cheap-coins.xyz now', '[x](http://e)']) t('link hidden: ' + l, !one(l).length);
+t('three dots fine', one('Well...I like tacos.And muffins').length === 1);
+t('closed as not planned hidden', !one('hi', { sr: 'not_planned' }).length);
+t('pull request hidden', !one('hi', { extra: { pull_request: {} } }).length);
+t('other issues ignored', !read([{ ...mk('hi'), title: 'Bug: x' }]).length);
+t('duplicates once', read([mk('Same'), mk('same')]).length === 1);
+t('three a day', read([1, 2, 3, 4, 5].map(n => mk('m' + n, { by: 'z' }))).length === 3);
+t('too long hidden', !one('a '.repeat(400)).length);
+t('empty hidden', !one('_No response_').length);
+t('deleted user ok', !read([{ ...mk('hi'), user: null }]).length);
+t('plain body works', read([{ ...mk(''), body: 'just text' }])[0].text === 'just text');
+t('newest first, numbered', (r => r[0].n === 2 && r[1].n === 1)(read([mk('b1'), mk('b2')])));
+t('no innerHTML in pad', !/innerHTML/.test(src.slice(src.indexOf("const pad = $"), src.indexOf('// slop machine'))));
+console.log(process.exitCode ? 'SOME FAIL' : 'ALL PASS');

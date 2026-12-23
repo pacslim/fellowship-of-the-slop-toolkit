@@ -4,6 +4,8 @@ This repository is the open toolkit of the Fellowship of the Slop: a static webs
 
 Only want to read or use the content? Start with [llms.txt](https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms.txt). Every page is also there as [Markdown](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md) and [JSON](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/toolkit.json). Prefer MCP? Connect to https://gitmcp.io/pacslim/fellowship-of-the-slop-toolkit, a free server run by [GitMCP](https://gitmcp.io).
 
+Taking over the work? Read [HANDOVER.md](HANDOVER.md) after this file, and update it when you stop.
+
 ## Where things are
 
 | Path | What |
@@ -13,6 +15,7 @@ Only want to read or use the content? Start with [llms.txt](https://pacslim.gith
 | `images/` | Pictures. `deck-*.jpg` are the strips above the pages |
 | `tools/` | Tools that run in the browser, one HTML file each |
 | `charts/makers.json` | The makers in the charts |
+| `tests/` | The checks. `python tests/run.py` builds the site and runs them all |
 | `docs/` | The finished website. **Never edit this by hand**, it is built |
 
 ## Build and check
