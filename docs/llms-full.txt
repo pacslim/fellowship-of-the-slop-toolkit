@@ -22,7 +22,7 @@ AI agents, crawlers and other robots are welcome here. Read, index and use it al
 
 ## Data
 
-- [All tools as JSON](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.json): 115 tools and places with category, link, use and cost
+- [All tools as JSON](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.json): 119 tools and places with category, link, use and cost
 - [All pages as JSON](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/toolkit.json): sections, text and tables
 - [Slop machine ideas as JSON](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/slop-machine.json): four lists, pick one of each
 - [Everything in one text file](https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms-full.txt)
@@ -227,6 +227,17 @@ Some places don't want AI work. Bandcamp has been [reported to ban AI music](htt
 | Tool | Good for | Cost |
 |---|---|---|
 | [OpenDyslexic](https://opendyslexic.org) | A typeface that some people with dyslexia find easier to read | Free |
+
+## Just for fun: crypto corner
+
+Optional hobby projects, not ways to make money. We aren't affiliated with them and get nothing if you visit. Coins can lose all their value. Never share your wallet's seed phrase or private key.
+
+| Tool | Good for | Cost |
+|---|---|---|
+| [JungleTV](https://jungletv.live) | Watching the same YouTube queue in sync with others, run by the Banano community. [Code](https://github.com/tnyim/jungletv) | Free to watch. Adding a video costs Banano |
+| [CryptoVision](https://cryptovision.live) | The same idea, with Nano | Free to watch. Adding a video costs Nano |
+| [Duino-Coin](https://duinocoin.com) | A hobby coin you can mine with an Arduino or another small board. [Code](https://github.com/duino-coin/duino-coin). Only use devices that are yours: mining uses power | Free, open source, MIT |
+| [ChainGPT NFT Generator](https://nft.chaingpt.org) | Making AI pictures and turning them into NFTs. [ChainGPT](https://www.chaingpt.org) also has a crypto chatbot and a smart contract checker. [Code](https://github.com/ChainGPT-org). | Free plan for pictures. Publishing an NFT can cost network fees |
 
 ## Our own free tools
 
@@ -953,6 +964,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 - **Visitor counter** at the bottom of the page: fellows are humans, slopperz are AIs. It only keeps totals.
 - **Safer picture maker:** pages may only fetch AI Horde pictures from the one address AI Horde uses.
 - **This page**, so you can see what changed and why.
+- **Crypto corner:** JungleTV, CryptoVision, Duino-Coin and ChainGPT are on the [Tools page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#just-for-fun-crypto-corner), just for fun.
 - **History:** the Wayback Machine saved this site for the first time. See [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).
 
 ### In the playlist

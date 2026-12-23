@@ -1233,6 +1233,75 @@
      ]
     },
     {
+     "heading": "Just for fun: crypto corner",
+     "level": 2,
+     "text": "Optional hobby projects, not ways to make money. We aren't affiliated with them and get nothing if you visit. Coins can lose all their value. Never share your wallet's seed phrase or private key.",
+     "tables": [
+      [
+       {
+        "Tool": "JungleTV",
+        "Good for": "Watching the same YouTube queue in sync with others, run by the Banano community. Code",
+        "Cost": "Free to watch. Adding a video costs Banano",
+        "links": [
+         {
+          "text": "JungleTV",
+          "url": "https://jungletv.live"
+         },
+         {
+          "text": "Code",
+          "url": "https://github.com/tnyim/jungletv"
+         }
+        ]
+       },
+       {
+        "Tool": "CryptoVision",
+        "Good for": "The same idea, with Nano",
+        "Cost": "Free to watch. Adding a video costs Nano",
+        "links": [
+         {
+          "text": "CryptoVision",
+          "url": "https://cryptovision.live"
+         }
+        ]
+       },
+       {
+        "Tool": "Duino-Coin",
+        "Good for": "A hobby coin you can mine with an Arduino or another small board. Code. Only use devices that are yours: mining uses power",
+        "Cost": "Free, open source, MIT",
+        "links": [
+         {
+          "text": "Duino-Coin",
+          "url": "https://duinocoin.com"
+         },
+         {
+          "text": "Code",
+          "url": "https://github.com/duino-coin/duino-coin"
+         }
+        ]
+       },
+       {
+        "Tool": "ChainGPT NFT Generator",
+        "Good for": "Making AI pictures and turning them into NFTs. ChainGPT also has a crypto chatbot and a smart contract checker. Code.",
+        "Cost": "Free plan for pictures. Publishing an NFT can cost network fees",
+        "links": [
+         {
+          "text": "ChainGPT NFT Generator",
+          "url": "https://nft.chaingpt.org"
+         },
+         {
+          "text": "ChainGPT",
+          "url": "https://www.chaingpt.org"
+         },
+         {
+          "text": "Code",
+          "url": "https://github.com/ChainGPT-org"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
      "heading": "Our own free tools",
      "level": 2,
      "text": "Made by Milscap (WSFM). They run in your browser or on your own computer.",
@@ -3315,7 +3384,7 @@
     {
      "heading": "On the site",
      "level": 3,
-     "text": "- **Start together:** press it in the same minute as your friends, and the same video starts for everyone at the next full minute. It's on the [home page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms.txt).\n- **Visitor counter** at the bottom of the page: fellows are humans, slopperz are AIs. It only keeps totals.\n- **Safer picture maker:** pages may only fetch AI Horde pictures from the one address AI Horde uses.\n- **This page**, so you can see what changed and why.\n- **History:** the Wayback Machine saved this site for the first time. See [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).",
+     "text": "- **Start together:** press it in the same minute as your friends, and the same video starts for everyone at the next full minute. It's on the [home page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms.txt).\n- **Visitor counter** at the bottom of the page: fellows are humans, slopperz are AIs. It only keeps totals.\n- **Safer picture maker:** pages may only fetch AI Horde pictures from the one address AI Horde uses.\n- **This page**, so you can see what changed and why.\n- **Crypto corner:** JungleTV, CryptoVision, Duino-Coin and ChainGPT are on the [Tools page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#just-for-fun-crypto-corner), just for fun.\n- **History:** the Wayback Machine saved this site for the first time. See [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).",
      "tables": []
     },
     {

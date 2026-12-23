@@ -10,6 +10,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 - **Visitor counter** at the bottom of the page: fellows are humans, slopperz are AIs. It only keeps totals.
 - **Safer picture maker:** pages may only fetch AI Horde pictures from the one address AI Horde uses.
 - **This page**, so you can see what changed and why.
+- **Crypto corner:** JungleTV, CryptoVision, Duino-Coin and ChainGPT are on the [Tools page](TOOLS.md#just-for-fun-crypto-corner), just for fun.
 - **History:** the Wayback Machine saved this site for the first time. See [History](HISTORY.md).
 
 ### In the playlist

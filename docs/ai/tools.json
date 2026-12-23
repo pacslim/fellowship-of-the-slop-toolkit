@@ -703,6 +703,34 @@
    "cost": "Free"
   },
   {
+   "category": "Just for fun: crypto corner",
+   "name": "JungleTV",
+   "url": "https://jungletv.live",
+   "good_for": "Watching the same YouTube queue in sync with others, run by the Banano community. Code",
+   "cost": "Free to watch. Adding a video costs Banano"
+  },
+  {
+   "category": "Just for fun: crypto corner",
+   "name": "CryptoVision",
+   "url": "https://cryptovision.live",
+   "good_for": "The same idea, with Nano",
+   "cost": "Free to watch. Adding a video costs Nano"
+  },
+  {
+   "category": "Just for fun: crypto corner",
+   "name": "Duino-Coin",
+   "url": "https://duinocoin.com",
+   "good_for": "A hobby coin you can mine with an Arduino or another small board. Code. Only use devices that are yours: mining uses power",
+   "cost": "Free, open source, MIT"
+  },
+  {
+   "category": "Just for fun: crypto corner",
+   "name": "ChainGPT NFT Generator",
+   "url": "https://nft.chaingpt.org",
+   "good_for": "Making AI pictures and turning them into NFTs. ChainGPT also has a crypto chatbot and a smart contract checker. Code.",
+   "cost": "Free plan for pictures. Publishing an NFT can cost network fees"
+  },
+  {
    "category": "Our own free tools",
    "name": "Hatchlands",
    "url": "https://pacslim.github.io/hatchlands/",

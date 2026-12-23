@@ -172,6 +172,17 @@ Some places don't want AI work. Bandcamp has been [reported to ban AI music](htt
 |---|---|---|
 | [OpenDyslexic](https://opendyslexic.org) | A typeface that some people with dyslexia find easier to read | Free |
 
+## Just for fun: crypto corner
+
+Optional hobby projects, not ways to make money. We aren't affiliated with them and get nothing if you visit. Coins can lose all their value. Never share your wallet's seed phrase or private key.
+
+| Tool | Good for | Cost |
+|---|---|---|
+| [JungleTV](https://jungletv.live) | Watching the same YouTube queue in sync with others, run by the Banano community. [Code](https://github.com/tnyim/jungletv) | Free to watch. Adding a video costs Banano |
+| [CryptoVision](https://cryptovision.live) | The same idea, with Nano | Free to watch. Adding a video costs Nano |
+| [Duino-Coin](https://duinocoin.com) | A hobby coin you can mine with an Arduino or another small board. [Code](https://github.com/duino-coin/duino-coin). Only use devices that are yours: mining uses power | Free, open source, MIT |
+| [ChainGPT NFT Generator](https://nft.chaingpt.org) | Making AI pictures and turning them into NFTs. [ChainGPT](https://www.chaingpt.org) also has a crypto chatbot and a smart contract checker. [Code](https://github.com/ChainGPT-org). | Free plan for pictures. Publishing an NFT can cost network fees |
+
 ## Our own free tools
 
 Made by Milscap (WSFM). They run in your browser or on your own computer.
