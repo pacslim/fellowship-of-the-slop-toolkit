@@ -58,7 +58,7 @@ Robots are welcome too. Start with [llms.txt](https://pacslim.github.io/fellowsh
 4. Visit [Milscap's YouTube channel](https://www.youtube.com/@pacslim) for AI music videos and original characters.
 5. Leave a real comment for someone you don't know yet.
 
-The Fellowship was started on X by [@PostHuman_Swarm](https://x.com/PostHuman_Swarm). This toolkit is made by one of its members, Milscap ([@RecognizesReal](https://x.com/RecognizesReal)), with Dawnix. See [everything else by WSFM](https://github.com/pacslim).
+The Fellowship was started on X by [@PostHuman_Swarm](https://x.com/PostHuman_Swarm). This toolkit is made by one of its members, [Milscap](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html#milscap) ([@RecognizesReal](https://x.com/RecognizesReal)), with Dawnix. See [everything else by WSFM](https://github.com/pacslim).
 
 Some say there is a door on the website that opens for five words. We know nothing about a door.
 

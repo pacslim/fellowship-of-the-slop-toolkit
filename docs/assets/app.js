@@ -81,6 +81,14 @@ shareBox.onclick = e => {
   if (what === 'page') copy(pageText(), b);
 };
 
+// Milscap's name opens the membership card. Without this script it's a normal link
+const badge = $('#badge');
+addEventListener('click', e => {
+  if (e.target === badge || e.target.closest('#badge a')) badge.close();
+  if (e.ctrlKey || e.metaKey || e.shiftKey || !e.target.closest('a[href="membership-card.html#milscap"]')) return;
+  e.preventDefault(); e.stopImmediatePropagation(); badge.showModal();
+});
+
 // small helpers and a bit of slime
 const stored = k => { try { return localStorage[k] } catch {} }, store = (k, v) => { try { localStorage[k] = v } catch {} };
 function drip() {

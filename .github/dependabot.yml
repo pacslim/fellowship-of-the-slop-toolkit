@@ -1,0 +1,8 @@
+# Once a month GitHub checks if the building blocks of the workflows have a new version, and opens a pull request.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule: {interval: monthly}
+    groups:
+      actions: {patterns: ["*"]}

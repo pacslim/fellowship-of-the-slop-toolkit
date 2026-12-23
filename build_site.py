@@ -19,6 +19,7 @@ PAGES = [
     ("IDEAS.md", "ideas", "Ideas", "What makers would like to build next."),
     ("CREDITS.md", "credits", "Credits", "Who made what, and where the information comes from."),
     ("CONTRIBUTING.md", "contributing", "Join in", "Add, correct or remove something."),
+    ("CODE_OF_CONDUCT.md", "rules", "House rules", "Ten short rules, and what GitHub asks of everyone."),
     ("MAINTAINING.md", "maintaining", "Keep it running", "How to run, change or continue this site yourself."),
 ]
 NAMES = {md: page + ".html" for md, page, *_ in PAGES} | {"README.md": "index.html"}
@@ -37,10 +38,12 @@ DECKS = {
     "ideas": ("deck-ideas.jpg", "A glowing light bulb in a glass jar on a messy electronics workbench"),
     "credits": ("deck-credits.jpg", "An alley wall full of framed portraits of small smiling creatures, with candles and roses"),
     "contributing": ("deck-contributing.jpg", "A friendly green slime creature waving from a bright open door in a dark alley"),
+    "rules": ("rule-10.jpg", "Neon graffiti: RULE 10, HAVE FUN, stay sloppy"),
     "maintaining": ("deck-maintaining.jpg", "A small rusty repair robot standing inside an open machine"),
 }
 # simple line icons, drawn for this site
 ICONS = {
+    "rules": "M12 2l8 3v6c0 5-3 9-8 11-5-2-8-6-8-11V5zM8 12l3 3 5-6",
     "tools": "M14 4a5 5 0 0 0-1 6L4 19l2 2 9-9a5 5 0 0 0 6-6l-3 3-3-1-1-3z",
     "which-tool": "M12 3v18M5 5h12l3 2.5-3 2.5H5zM19 12H8l-3 2.5L8 17h11z",
     "prompts": "M3 4h18v16H3zM7 9l3 3-3 3M13 15h4",
@@ -95,7 +98,8 @@ def inline(text):
     text = re.sub(r"(?<![\w*])\*([^*]+)\*(?!\w)", r"<em>\1</em>", text)
     while "\0" in text:
         text = re.sub(r"\0(\d+)\0", lambda m: keep[int(m[1])], text)
-    return text
+    # Milscap's name opens the membership card, the X link stays beside it
+    return re.sub(r'Milscap(,? \(?<a href="https://x\.com/RecognizesReal")', r'<a href="membership-card.html#milscap">Milscap</a>\1', text)
 
 
 def plain(text):

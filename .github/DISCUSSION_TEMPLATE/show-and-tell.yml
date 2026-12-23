@@ -1,0 +1,6 @@
+body:
+  - {type: markdown, attributes: {value: "Show your slop! Your work stays yours. Please post only what you made yourself."}}
+  - {type: input, id: name, attributes: {label: What is it called?}, validations: {required: true}}
+  - {type: textarea, id: work, attributes: {label: Show it, description: Drop a picture or video here, or paste a link.}, validations: {required: true}}
+  - {type: input, id: tools, attributes: {label: What did you make it with?}}
+  - {type: dropdown, id: site, attributes: {label: May we put it on the website with your name?, options: ["Yes", "No", "Ask me first"]}, validations: {required: true}}

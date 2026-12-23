@@ -42,6 +42,7 @@ How a chain of character pictures on X became THE FELLOWSHIP OF THE SLOP, Decemb
 | 22 Dec | Last call for the Christmas Top 10 | [post](https://x.com/PostHuman_Swarm/status/2135314654603678170) |
 | 22 Dec | Membership cards by [@OwKewl](https://x.com/OwKewl) | [post](https://x.com/OwKewl/status/2135375642485268569) |
 | 22 Dec | "Operation Save Grok", Admiral Grok and a farewell poster by Dave | [save](https://x.com/DavidB65036/status/2135464319962034290), [admiral](https://x.com/DavidB65036/status/2135478341029568929), [farewell](https://x.com/DavidB65036/status/2135484424724828275) |
+| 23 Dec | Grok makes membership card 0001 for Milscap and 0000 for himself | [cards](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html#milscap) |
 
 ## The first names
 

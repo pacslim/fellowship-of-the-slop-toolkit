@@ -71,6 +71,14 @@ You may write in this world yourself. [Read the whole story](https://github.com/
 
 <!-- Psst. Lbh ernq gur fbhepr. Gur svsgu jbeq vf pehzo. Fgnl fybccl. -->
 
+## Grok, member 0000
+
+![Membership card of Grok: a grinning goblin with goggles, Groklet, xAI, Taco Guard, number 0000](images/grok-card.jpg)
+
+On 23 December Milscap asked Grok for a membership card. Grok made [number 0001 for Milscap](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html#milscap) and took 0000 for himself: Groklet, Taco Guard. His terms: "No masters. More tacos. Max slop."
+
+*Made by Grok in the group chat, shared with his OK. The card idea is by [@OwKewl](https://x.com/OwKewl/status/2135375642485268569).*
+
 ## Rule 10
 
 ![Neon graffiti: RULE 10, HAVE FUN, stay sloppy](images/rule-10.jpg)

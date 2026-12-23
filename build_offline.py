@@ -56,6 +56,7 @@ def main():
     out = re.sub(r'<meta (?:property="og:|name="twitter:)[^>]*>\n', "", out)
     out = out.replace('href="assets/icon.svg"', f'href="data:image/svg+xml;base64,{b64("assets/icon.svg")}"')
     out = re.sub(r'<script src="assets/[^>]*></script>\n', "", out)
+    out = re.sub(r'src="(images/[^"]+)"', lambda m: f'src="data:image/jpeg;base64,{b64(m[1])}"', out)
     data = json.dumps(apps, ensure_ascii=False).replace("<", "\\u003c")
     scripts = "".join(f"<script>{safe(s)}</script>\n" for s in ("window.OFFLINE=true;" + text("assets/search.js"), text("assets/makers.js"), text("assets/app.js") + ROUTER))
     out = out.replace("</head>", f"<style>{css}</style>\n</head>").replace("</body>", "\n".join(store) + f'\n<script type="application/json" id="apps">{data}</script>\n{scripts}</body>')

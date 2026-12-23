@@ -1,0 +1,3 @@
+body:
+  - {type: textarea, id: idea, attributes: {label: Your idea, description: What would you like to see or start?}, validations: {required: true}}
+  - {type: dropdown, id: join, attributes: {label: Do you want to help make it?, options: ["Yes", "Maybe", "No, it's free to take"]}, validations: {required: true}}

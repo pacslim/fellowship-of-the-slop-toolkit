@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: Using our texts? Credit them like this.
+title: "Fellowship of the Slop: open toolkit"
+type: dataset
+authors:
+  - alias: Milscap
+    name: Milscap, WSFM
+    website: https://github.com/pacslim
+url: https://pacslim.github.io/fellowship-of-the-slop-toolkit/
+repository-code: https://github.com/pacslim/fellowship-of-the-slop-toolkit
+license: CC-BY-4.0
+version: "1.1"
+date-released: 2026-12-23

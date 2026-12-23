@@ -52,7 +52,7 @@ The daily run uses about 35 of the 10,000 free units. The makers are listed in `
 
 **Keep to the YouTube rules.** Show YouTube's numbers as they are, without adding makers together or inventing scores. Replace them at least every 30 days and don't keep old ones. The full rules are in the [developer policies](https://developers.google.com/youtube/terms/developer-policies).
 
-## House rules
+## Rules for the content
 
 - Only use public information or your own work, with a source. Nothing from private chats.
 - Remove somebody's part when they ask.

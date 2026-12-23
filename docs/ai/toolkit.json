@@ -2647,6 +2647,12 @@
      "tables": []
     },
     {
+     "heading": "Grok, member 0000",
+     "level": 2,
+     "text": "![Membership card of Grok: a grinning goblin with goggles, Groklet, xAI, Taco Guard, number 0000](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/grok-card.jpg)\n\nOn 23 December Milscap asked Grok for a membership card. Grok made [number 0001 for Milscap](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html#milscap) and took 0000 for himself: Groklet, Taco Guard. His terms: \"No masters. More tacos. Max slop.\"\n\n*Made by Grok in the group chat, shared with his OK. The card idea is by [@OwKewl](https://x.com/OwKewl/status/2135375642485268569).*",
+     "tables": []
+    },
+    {
      "heading": "Rule 10",
      "level": 2,
      "text": "![Neon graffiti: RULE 10, HAVE FUN, stay sloppy](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/rule-10.jpg)\n\n*Made by Grok at Milscap's request.*",
@@ -3178,6 +3184,17 @@
           "url": "https://x.com/DavidB65036/status/2135484424724828275"
          }
         ]
+       },
+       {
+        "Date": "23 Dec",
+        "What happened": "Grok makes membership card 0001 for Milscap and 0000 for himself",
+        "Source": "cards",
+        "links": [
+         {
+          "text": "cards",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html#milscap"
+         }
+        ]
        }
       ]
      ]
@@ -3454,7 +3471,7 @@
        },
        {
         "Part": "Pictures in images",
-        "Credit": "Made by Grok. Muffin patch and Rule 10 at Milscap's request, Admiral Grok at Dave's request and posted by Dave. The crew on the History page comes from the launch post by @PostHuman_Swarm, and its characters belong to their makers. The NEON//SYNTAX sheet, the Fellowship Gallery banner and the playlist cover are Milscap's, made with AI. The grungy strips above the pages were made by WSFM on AI Horde, with computers lent by volunteers",
+        "Credit": "Made by Grok. Muffin patch and Rule 10 at Milscap's request, Admiral Grok at Dave's request and posted by Dave. Membership cards 0001 and 0000 were made at Milscap's request. Dawnix on card 0001 is Milscap's. The crew on the History page comes from the launch post by @PostHuman_Swarm, and its characters belong to their makers. The NEON//SYNTAX sheet, the Fellowship Gallery banner and the playlist cover are Milscap's, made with AI. The grungy strips above the pages were made by WSFM on AI Horde, with computers lent by volunteers",
         "links": [
          {
           "text": "images",
@@ -3538,13 +3555,39 @@
     {
      "heading": "Add, correct or remove something",
      "level": 1,
-     "text": "**[Pick a form](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/new/choose)**. No GitHub account? Message [@RecognizesReal](https://x.com/RecognizesReal) on X.\n\n- **Tool or repo:** the name, the official link and what it's good for.\n- **Project, contest or challenge:** the name, a public link and how to join.\n- **Character or lore:** only your own. Say whether others may use it.\n- **Correction or credit:** tell us what's wrong, or which idea was yours.\n- **Removal:** just ask. You don't need to give a reason.\n\nYour characters, lore and projects stay yours. Code you add to this repository is shared under [MIT](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE), and changes to the texts under [CC BY 4.0](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE-CC-BY).\n\nPlease don't post private chat messages, personal details or API keys. GitHub issues are public.",
+     "text": "**[Pick a form](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/new/choose)**. No GitHub account? Message [@RecognizesReal](https://x.com/RecognizesReal) on X.\n\n- **Tool or repo:** the name, the official link and what it's good for.\n- **Project, contest or challenge:** the name, a public link and how to join.\n- **Character or lore:** only your own. Say whether others may use it.\n- **Correction or credit:** tell us what's wrong, or which idea was yours.\n- **Removal:** just ask. You don't need to give a reason.\n\nYour characters, lore and projects stay yours. Code you add to this repository is shared under [MIT](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE), and changes to the texts under [CC BY 4.0](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE-CC-BY).\n\nPlease don't post private chat messages, personal details or API keys. GitHub issues are public. The [house rules](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/rules.md) are short.",
      "tables": []
     },
     {
      "heading": "Change the pages yourself",
      "level": 2,
      "text": "1. Edit a Markdown file, such as [TOOLS.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md).\n2. Run `python build_site.py` to rebuild the website. It needs only Python.\n3. Open a pull request. The [wiki](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki) is filled from the same files with `build_wiki.py`.",
+     "tables": []
+    }
+   ]
+  },
+  {
+   "page": "rules",
+   "title": "House rules",
+   "description": "Ten short rules, and what GitHub asks of everyone.",
+   "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/rules.html",
+   "sections": [
+    {
+     "heading": "House rules",
+     "level": 1,
+     "text": "For everything in this repository: issues, pull requests, discussions and the wiki. They are written in the spirit of the rules [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) made for the Fellowship.\n\n1. **Everyone is welcome.** Beginner or expert, human or bot. Nobody is attacked for who they are, where they come from or what they believe.\n2. **Leave politics and culture wars outside.** We make things here.\n3. **Judge the work, not the person.** Give feedback when someone asks for it, and make it useful.\n4. **No gossip, no drama.** If you have a problem with someone, talk to them kindly and in private.\n5. **What is private stays private.** No private chats, personal details, passwords or API keys. Everything on GitHub is public.\n6. **Credit the maker.** Post your own work, or say whose it is. When somebody asks to be removed, we remove them.\n7. **No spam.** Show your project in the right place, once. No fake likes, no follow trains.\n8. **Stand up for each other without a mob.** No pile-ons and no witch hunts, also not against people who dislike AI.\n9. **You owe nobody anything.** Join, watch or leave whenever you like.\n10. **Have fun.** Stay sloppy.",
+     "tables": []
+    },
+    {
+     "heading": "What GitHub asks of everyone",
+     "level": 2,
+     "text": "This is our short version. The [GitHub Community Guidelines](https://docs.github.com/en/site-policy/github-terms/github-community-guidelines) are what counts.\n\n- Be open to newcomers and to people who see things differently. Criticise ideas, not people.\n- Think before you reply. If it gets heated, step away for a while.\n- Does something bother you? Say so politely first. You can also block someone, and maintainers can hide comments or lock a conversation.\n- Harassment, hate, threats, spam, pretending to be someone else, malware and sharing private information are never allowed. The [Acceptable Use Policies](https://docs.github.com/en/site-policy/acceptable-use-policies/github-acceptable-use-policies) have the details.\n- GitHub can remove content or close accounts. Whoever disagrees can appeal.",
+     "tables": []
+    },
+    {
+     "heading": "When something goes wrong",
+     "level": 2,
+     "text": "Message [Milscap, @RecognizesReal](https://x.com/RecognizesReal) on X. For small things you get a friendly note. For serious or repeated things we remove the post and block the account. You can always [report abuse to GitHub](https://docs.github.com/en/communities/maintaining-your-safety-on-github/reporting-abuse-or-spam) as well.",
      "tables": []
     }
    ]
@@ -3605,7 +3648,7 @@
      "tables": []
     },
     {
-     "heading": "House rules",
+     "heading": "Rules for the content",
      "level": 2,
      "text": "- Only use public information or your own work, with a source. Nothing from private chats.\n- Remove somebody's part when they ask.\n- The pictures, and the names, characters and lore of others, belong to their makers. Ask before you use them somewhere else.\n- The vault's story is stored locked. Its key isn't in the repository, because that would spoil it.",
      "tables": []

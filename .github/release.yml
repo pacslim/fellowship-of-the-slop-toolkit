@@ -1,0 +1,7 @@
+# How "Generate release notes" sorts the changes.
+changelog:
+  categories:
+    - {title: Tools, labels: [tool]}
+    - {title: Projects and characters, labels: [project, character]}
+    - {title: Corrections, labels: [correction, bug]}
+    - {title: Everything else, labels: ["*"]}
