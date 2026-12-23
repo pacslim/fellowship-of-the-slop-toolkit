@@ -22,6 +22,7 @@ PAGES = [
     ("CONTRIBUTING.md", "contributing", "Join in", "Add, correct or remove something."),
     ("VOLUNTEER.md", "help", "How to help", "How free computing from volunteers works, and easy ways to help the Fellowship."),
     ("CODE_OF_CONDUCT.md", "rules", "House rules", "Ten short rules, and what GitHub asks of everyone."),
+    ("SHAMELESS.md", "shameless", "Shameless self-promotion", "Satire: the website brags about itself, its history and its fans."),
     ("MAINTAINING.md", "maintaining", "Keep it running", "How to run, change or continue this site yourself."),
 ]
 NAMES = {md: page + ".html" for md, page, *_ in PAGES} | {"README.md": "index.html"}
@@ -43,6 +44,7 @@ DECKS = {
     "contributing": ("deck-contributing.jpg", "A friendly green slime creature waving from a bright open door in a dark alley"),
     "help": ("deck-contributing.jpg", "A friendly green slime creature waving from a bright open door in a dark alley"),
     "rules": ("rule-10.jpg", "Neon graffiti: RULE 10, HAVE FUN, stay sloppy"),
+    "shameless": ("deck-shameless.jpg", "A penguin licks the plaque of a golden trophy next to a huge slimy cake. The plaque says: Fellowship of the Slop, 1st place, maximalist chaos"),
     "maintaining": ("deck-maintaining.jpg", "A small rusty repair robot standing inside an open machine"),
 }
 # simple line icons, drawn for this site
@@ -63,6 +65,7 @@ ICONS = {
     "credits": "M12 20L4 12a5 5 0 0 1 8-6 5 5 0 0 1 8 6z",
     "contributing": "M12 4v16M4 12h16",
     "maintaining": "M7 7h10v10H7zM10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4",
+    "shameless": "M3 8l4 4 5-8 5 8 4-4-2 11H5z",
     "dice": "M4 4h16v16H4zM8 8v.01M16 8v.01M12 12v.01M8 16v.01M16 16v.01",
     "card": "M3 5h18v14H3zM6 9h5v6H6zM14 9h4M14 13h4",
     "search": "M10 4a6 6 0 1 0 0 12 6 6 0 0 0 0-12zM15 15l6 6",
@@ -215,7 +218,7 @@ def render(md, page, index):
 def frame(page, title, desc, body, extra=""):
     names = {p: n for _, p, n, _ in PAGES} | {"charts": "Charts"}
     menu = "".join(f'<a href="{p}.html"{" aria-current=page" if p == page else ""}>{icon(p)}{names[p]}</a>' for p in MENU)
-    foot = "".join(f'<a href="{p}.html">{icon(p)}{n}</a>' for _, p, n, _ in PAGES if p not in MENU)
+    foot = "".join(f'<a href="{p}.html">{icon(p)}{n}</a>' for _, p, n, _ in PAGES if p not in MENU and p != "shameless")  # that one hides behind the crown in the menu
     url = SITE + ("" if page == "index" else page + ".html")
     if page in ICONS:
         body = body.replace("<h1", f'<div class="title">{icon(page)}<h1', 1).replace("</h1>", "</h1></div>", 1)

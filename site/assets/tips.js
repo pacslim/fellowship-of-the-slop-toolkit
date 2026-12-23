@@ -12,6 +12,7 @@ const TIPS = {
   '#menu a[href="lore.html"]': 'The stories behind the slop.',
   '#menu a[href="characters.html"]': 'Who is who, and which characters you may borrow.',
   '#menu a[href="history.html"]': 'How it all started, with sources.',
+  '.ego': 'Nothing to see here. Certainly not a website with a crown.',
   '#find, [data-search]': 'Search every page at once. The / key works too.',
   '#share-open': 'Send this page to people, or hand it to your AI.',
   '#theme': 'Switch between dark and light. This device remembers it.',

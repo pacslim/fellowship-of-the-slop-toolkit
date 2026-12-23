@@ -166,3 +166,6 @@ ol.top a{font-weight:700;overflow-wrap:anywhere}ol.top small{display:block;font-
 @media (min-width:66.01rem) and (max-width:76rem){.top{gap:1rem}.top nav{gap:.85rem}.brand{font-size:1.2rem}#find{font-size:0}#find .i{font-size:1.05rem;margin:0}}
 #badge video,.owncard video{width:100%;height:auto;border-radius:12px;display:block}.owncard{max-width:44rem;margin:0}
 .horde{max-width:44rem}.horde figure{margin:1rem 0;max-width:34rem}.horde img{width:100%;height:auto;border-radius:12px;display:block}.horde figure .btn{margin-top:.7rem}.horde summary{cursor:pointer;padding:.4rem 0}.horde button{margin-top:.7rem}
+/* the hidden crown in the menu */
+.top nav .ego{opacity:.3;font-size:.8rem;align-self:center;transition:opacity .2s}
+.top nav .ego:hover,.top nav .ego:focus{opacity:1}

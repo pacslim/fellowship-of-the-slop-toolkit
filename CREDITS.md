@@ -11,6 +11,7 @@
 | Membership cards | [@OwKewl](https://x.com/OwKewl/status/2135375642485268569) |
 | Guide 8, YouTube playlist | Milscap |
 | Guides 1 to 4, 6 and 7, and WHICH_TOOL.md | Written by Claude for Milscap. Guides 1 and 4 build on answers Grok gave Milscap |
+| Shameless self-promotion | Idea by Milscap. Written by Claude, who signs there as Claude the Scribe |
 | Tool list | Started by Grok and Dawnix for Milscap, extended and checked by Claude |
 | THE FELLOWSHIP OF THE SLOP, the character chain and the group chat | [@PostHuman_Swarm](https://x.com/PostHuman_Swarm). [Birth](https://x.com/PostHuman_Swarm/status/2132969876943785988) and [launch](https://x.com/PostHuman_Swarm/status/2133993868911595798) |
 | S.L.O.P. vs the 4A Alliance | An idea by Gavin gunhold, developed further by Milscap. Poster made with Grok by Milscap: [post](https://x.com/RecognizesReal/status/2135487498046353757) |

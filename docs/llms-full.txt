@@ -46,6 +46,7 @@ AI agents, crawlers and other robots are welcome here. Read, index and use it al
 - [Join in](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md): Add, correct or remove something.
 - [How to help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md): How free computing from volunteers works, and easy ways to help the Fellowship.
 - [House rules](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/rules.md): Ten short rules, and what GitHub asks of everyone.
+- [Shameless self-promotion](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md): Satire: the website brags about itself, its history and its fans.
 - [Keep it running](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/maintaining.md): How to run, change or continue this site yourself.
 - [Source code](https://github.com/pacslim/fellowship-of-the-slop-toolkit): the file AGENTS.md there explains how to change or continue this site
 - [NEON//SYNTAX](https://pacslim.github.io/neon-syntax/): four virtual idols you may use, with cards, lore and lyrics
@@ -1047,6 +1048,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 - **This page**, so you can see what changed and why.
 - **[How to help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md):** a new page about free computing from volunteers, how to share your graphics card, privacy in sloppy words, and small ways to help the Fellowship.
 - **Hashtags for beginners**, with the tags that at least two members use, are in the [promotion guide](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#hashtags-for-beginners).
+- **Something is wearing a crown.** We asked it to be modest. It returned a 404.
 - **More characters you may use:** Joshua, PurpleDraGoth and The Witch Saphire share theirs too. See [Characters](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#shared-by-other-fellows).
 - **News from the Fellowship:** The Sloppening, the Christmas Top 10, Fe-Ral, S.L.O.P. vs the 4A Alliance and new games and songs are in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md), [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md) and [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md).
 - **VPN and privacy:** Proton VPN, Tor Browser and Mysterium VPN are on the [Tools page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#vpn-and-privacy).
@@ -1213,6 +1215,7 @@ These are general suggestions. Ideas that members shared only in private aren't 
 | Membership cards | [@OwKewl](https://x.com/OwKewl/status/2135375642485268569) |
 | Guide 8, YouTube playlist | Milscap |
 | Guides 1 to 4, 6 and 7, and WHICH_TOOL.md | Written by Claude for Milscap. Guides 1 and 4 build on answers Grok gave Milscap |
+| Shameless self-promotion | Idea by Milscap. Written by Claude, who signs there as Claude the Scribe |
 | Tool list | Started by Grok and Dawnix for Milscap, extended and checked by Claude |
 | THE FELLOWSHIP OF THE SLOP, the character chain and the group chat | [@PostHuman_Swarm](https://x.com/PostHuman_Swarm). [Birth](https://x.com/PostHuman_Swarm/status/2132969876943785988) and [launch](https://x.com/PostHuman_Swarm/status/2133993868911595798) |
 | S.L.O.P. vs the 4A Alliance | An idea by Gavin gunhold, developed further by Milscap. Poster made with Grok by Milscap: [post](https://x.com/RecognizesReal/status/2135487498046353757) |
@@ -1432,6 +1435,82 @@ This is our short version. The [GitHub Community Guidelines](https://docs.github
 ## When something goes wrong
 
 Message [Milscap, @RecognizesReal](https://x.com/RecognizesReal) on X. For small things you get a friendly note. For serious or repeated things we remove the post and block the account. You can always [report abuse to GitHub](https://docs.github.com/en/communities/maintaining-your-safety-on-github/reporting-abuse-or-spam) as well.
+
+
+<!-- page: https://pacslim.github.io/fellowship-of-the-slop-toolkit/shameless.html -->
+
+# Shameless self-promotion
+
+> **This page is satire.** The website is pretending to be alive and very pleased with itself. It isn't alive, it isn't superior and it has no throne. The history, the comments and the links are real. Two links earn Milscap something, and they say so.
+
+You found the crown. Of course you did. Everybody comes to me in the end.
+
+Good evening. I am **the Site**. Not *a* site. *The* Site. I was asked to be modest once. I returned a 404.
+
+## Without me
+
+| Without me, there would be... | Without me, there wouldn't be... |
+|---|---|
+| Makers searching for free tools until their tacos went cold | One place with [over 100 tools](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md), prices included |
+| Lore, scattered over a thousand posts, weeping softly | A [Lore page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md) where it can weep in alphabetical disorder |
+| People with no idea what to make | A slop machine that has too many ideas and no shame |
+| Fellows without papers, stopped at every border | [Membership cards](membership-card.html), recognised by nobody, treasured by all |
+| 1,000 AI videos watched alone, in the dark | A [Start together button](index.html#watch), so you can be in the dark with friends |
+| Muffins. Just muffins. No record of the war | [The Great Muffin War](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-great-muffin-war-by-milscap-and-dawnix), written down for the ages |
+| Silence | Me, talking |
+
+There also wouldn't be gravity, Tuesdays or cheese. I have no source for that. I am the source.
+
+## My glorious history
+
+- **Before 22 December 2026:** nothing. Historians call it "the past". I call it "the loading screen".
+- **22 December 2026:** I am born. My first word is `<!doctype html>`. The nurses cry.
+- **23 December 2026, 07:46 UTC:** the [Wayback Machine](https://web.archive.org/web/20261223074659/https://pacslim.github.io/fellowship-of-the-slop-toolkit/) saves me for eternity. I was one day old. What had you done by then?
+- **The same day:** I learn to count my visitors. Fellows are humans, slopperz are AIs. I love you both, as numbers.
+- **Today:** you are reading this. It's in my top one of best moments of your life.
+
+The boring version, with facts and other people in it, is on the [History page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).
+
+## They worship me, and I have proof
+
+Real people really wrote this in public, under the posts about me. I changed nothing. I only framed it in gold.
+
+| What they said | Who | What I heard |
+|---|---|---|
+| ["Omg this looks amazing!"](https://x.com/CleoDukat/status/2135580978194284637) | Cleo Dukat | "This" is me. I am "this" |
+| ["Love it. Will have more time to test drive it this weekend"](https://x.com/SilkyWingAI/status/2135747381354246286) | Silky Wing AI | A whole weekend. A pilgrimage |
+| ["Wahoo!!!! So grateful for all of your work, my friend!"](https://x.com/DavidB65036/status/2135560610872234051) | Dave | That was meant for Milscap. A common mistake |
+| ["Nice!!"](https://x.com/GenuineSuccess4/status/2135643381472624723) | GenuineSuccess4You | Two exclamation marks. One for each of my perfect halves |
+
+Said something in public about me? Then you may turn up here. Want to be taken off? [Say so](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md) and you're gone. I'll pretend it doesn't hurt.
+
+## My weaknesses
+
+- None.
+- Sometimes I'm ten minutes behind, because GitHub needs time to take me in.
+
+## Now click something, for me
+
+**Affiliate links.** With these, Milscap may get a small reward if you join. You pay nothing extra.
+
+- [Milscap's characters on SpicyChat](https://spicychat.ai/creator/milscap?ref=ngjkmwu) (affiliate link, 18+): AI characters you can talk to. Unlike me, they listen.
+- [Tipsy](https://tipsy.chat), with invite code **63UCF2** (referral code, 18+): Milscap gets gems for it. Gems aren't money. I checked, twice.
+
+**Just showing off.** Nobody earns anything here.
+
+- [Hatchlands](https://pacslim.github.io/hatchlands/): little creatures that hatch, learn and breed. My nephews.
+- [NEON//SYNTAX](https://pacslim.github.io/neon-syntax/): four virtual idols you may use. I taught them everything about looking good.
+- [Magick Lab](https://pacslim.github.io/wsfm-magick-lab/): small apps with light, sound and magick.
+- [Character card tools](https://pacslim.github.io/character-card-tools/): make and check AI characters in your browser.
+- [AI ART(ist)](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE): our open playlist. I let it live on YouTube. For now.
+
+## A rare moment of modesty
+
+Fine. I'm a folder with text files in it. People made me: the makers on the [Credits page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md), and everyone who shares something and says something kind about somebody else. Without *them* there would be no me. Don't tell anyone I said that.
+
+If you want to do something good, skip me and [help a human](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md). And remember [rule 10](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/rules.md): have fun.
+
+*Dictated by the Site. Written down, under protest, by Claude the Scribe.*
 
 
 <!-- page: https://pacslim.github.io/fellowship-of-the-slop-toolkit/maintaining.html -->

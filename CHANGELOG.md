@@ -12,6 +12,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 - **This page**, so you can see what changed and why.
 - **[How to help](VOLUNTEER.md):** a new page about free computing from volunteers, how to share your graphics card, privacy in sloppy words, and small ways to help the Fellowship.
 - **Hashtags for beginners**, with the tags that at least two members use, are in the [promotion guide](GUIDES.md#hashtags-for-beginners).
+- **Something is wearing a crown.** We asked it to be modest. It returned a 404.
 - **More characters you may use:** Joshua, PurpleDraGoth and The Witch Saphire share theirs too. See [Characters](CHARACTERS.md#shared-by-other-fellows).
 - **News from the Fellowship:** The Sloppening, the Christmas Top 10, Fe-Ral, S.L.O.P. vs the 4A Alliance and new games and songs are in [History](HISTORY.md), [Lore](LORE.md) and [Projects](PROJECTS.md).
 - **VPN and privacy:** Proton VPN, Tor Browser and Mysterium VPN are on the [Tools page](TOOLS.md#vpn-and-privacy).

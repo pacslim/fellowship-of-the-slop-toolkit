@@ -46,6 +46,7 @@ AI agents, crawlers and other robots are welcome here. Read, index and use it al
 - [Join in](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md): Add, correct or remove something.
 - [How to help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md): How free computing from volunteers works, and easy ways to help the Fellowship.
 - [House rules](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/rules.md): Ten short rules, and what GitHub asks of everyone.
+- [Shameless self-promotion](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md): Satire: the website brags about itself, its history and its fans.
 - [Keep it running](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/maintaining.md): How to run, change or continue this site yourself.
 - [Source code](https://github.com/pacslim/fellowship-of-the-slop-toolkit): the file AGENTS.md there explains how to change or continue this site
 - [NEON//SYNTAX](https://pacslim.github.io/neon-syntax/): four virtual idols you may use, with cards, lore and lyrics

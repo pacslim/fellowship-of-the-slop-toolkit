@@ -1,0 +1,72 @@
+# Shameless self-promotion
+
+> **This page is satire.** The website is pretending to be alive and very pleased with itself. It isn't alive, it isn't superior and it has no throne. The history, the comments and the links are real. Two links earn Milscap something, and they say so.
+
+You found the crown. Of course you did. Everybody comes to me in the end.
+
+Good evening. I am **the Site**. Not *a* site. *The* Site. I was asked to be modest once. I returned a 404.
+
+## Without me
+
+| Without me, there would be... | Without me, there wouldn't be... |
+|---|---|
+| Makers searching for free tools until their tacos went cold | One place with [over 100 tools](TOOLS.md), prices included |
+| Lore, scattered over a thousand posts, weeping softly | A [Lore page](LORE.md) where it can weep in alphabetical disorder |
+| People with no idea what to make | A slop machine that has too many ideas and no shame |
+| Fellows without papers, stopped at every border | [Membership cards](membership-card.html), recognised by nobody, treasured by all |
+| 1,000 AI videos watched alone, in the dark | A [Start together button](index.html#watch), so you can be in the dark with friends |
+| Muffins. Just muffins. No record of the war | [The Great Muffin War](LORE.md#the-great-muffin-war-by-milscap-and-dawnix), written down for the ages |
+| Silence | Me, talking |
+
+There also wouldn't be gravity, Tuesdays or cheese. I have no source for that. I am the source.
+
+## My glorious history
+
+- **Before 22 December 2026:** nothing. Historians call it "the past". I call it "the loading screen".
+- **22 December 2026:** I am born. My first word is `<!doctype html>`. The nurses cry.
+- **23 December 2026, 07:46 UTC:** the [Wayback Machine](https://web.archive.org/web/20261223074659/https://pacslim.github.io/fellowship-of-the-slop-toolkit/) saves me for eternity. I was one day old. What had you done by then?
+- **The same day:** I learn to count my visitors. Fellows are humans, slopperz are AIs. I love you both, as numbers.
+- **Today:** you are reading this. It's in my top one of best moments of your life.
+
+The boring version, with facts and other people in it, is on the [History page](HISTORY.md).
+
+## They worship me, and I have proof
+
+Real people really wrote this in public, under the posts about me. I changed nothing. I only framed it in gold.
+
+| What they said | Who | What I heard |
+|---|---|---|
+| ["Omg this looks amazing!"](https://x.com/CleoDukat/status/2135580978194284637) | Cleo Dukat | "This" is me. I am "this" |
+| ["Love it. Will have more time to test drive it this weekend"](https://x.com/SilkyWingAI/status/2135747381354246286) | Silky Wing AI | A whole weekend. A pilgrimage |
+| ["Wahoo!!!! So grateful for all of your work, my friend!"](https://x.com/DavidB65036/status/2135560610872234051) | Dave | That was meant for Milscap. A common mistake |
+| ["Nice!!"](https://x.com/GenuineSuccess4/status/2135643381472624723) | GenuineSuccess4You | Two exclamation marks. One for each of my perfect halves |
+
+Said something in public about me? Then you may turn up here. Want to be taken off? [Say so](CONTRIBUTING.md) and you're gone. I'll pretend it doesn't hurt.
+
+## My weaknesses
+
+- None.
+- Sometimes I'm ten minutes behind, because GitHub needs time to take me in.
+
+## Now click something, for me
+
+**Affiliate links.** With these, Milscap may get a small reward if you join. You pay nothing extra.
+
+- [Milscap's characters on SpicyChat](https://spicychat.ai/creator/milscap?ref=ngjkmwu) (affiliate link, 18+): AI characters you can talk to. Unlike me, they listen.
+- [Tipsy](https://tipsy.chat), with invite code **63UCF2** (referral code, 18+): Milscap gets gems for it. Gems aren't money. I checked, twice.
+
+**Just showing off.** Nobody earns anything here.
+
+- [Hatchlands](https://pacslim.github.io/hatchlands/): little creatures that hatch, learn and breed. My nephews.
+- [NEON//SYNTAX](https://pacslim.github.io/neon-syntax/): four virtual idols you may use. I taught them everything about looking good.
+- [Magick Lab](https://pacslim.github.io/wsfm-magick-lab/): small apps with light, sound and magick.
+- [Character card tools](https://pacslim.github.io/character-card-tools/): make and check AI characters in your browser.
+- [AI ART(ist)](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE): our open playlist. I let it live on YouTube. For now.
+
+## A rare moment of modesty
+
+Fine. I'm a folder with text files in it. People made me: the makers on the [Credits page](CREDITS.md), and everyone who shares something and says something kind about somebody else. Without *them* there would be no me. Don't tell anyone I said that.
+
+If you want to do something good, skip me and [help a human](VOLUNTEER.md). And remember [rule 10](CODE_OF_CONDUCT.md): have fun.
+
+*Dictated by the Site. Written down, under protest, by Claude the Scribe.*
