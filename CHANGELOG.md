@@ -18,6 +18,8 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 
 This says nothing about the videos. They're still on YouTube, linked below, and their makers are still in the playlist with other work: 49 videos by Gurkino Salado and 33 by Nocturnal Records.
 
+After that, 38 other videos moved to the end of the playlist, so the same maker never comes twice in a row.
+
 **Is one of these yours?** In YouTube Studio, open the video, choose Show more, tick "Allow embedding" and save. Then [tell us](CONTRIBUTING.md) and it can come back.
 
 #### Gurkino Salado: 19 videos
