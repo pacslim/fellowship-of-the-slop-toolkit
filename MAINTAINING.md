@@ -1,0 +1,55 @@
+# Keep it running
+
+Everything behind this site is in this repository. If Milscap ever has to stop, anyone may copy it and carry on. The code is under [MIT](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE) and our texts under [CC BY 4.0](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE-CC-BY), so keep the credits.
+
+## What happens by itself
+
+| What | When | How |
+|---|---|---|
+| Website, one-file version and wiki | After every change on the main branch | GitHub runs `.github/workflows/site.yml` |
+| Charts | Once a day | GitHub runs `.github/workflows/charts.yml` and replaces the numbers |
+
+No computer at home has to be on. GitHub pauses the daily charts after 60 days without any change in the repository. Open the Actions tab and press Enable to start them again.
+
+## Change something
+
+1. Open the page's Markdown file, such as [TOOLS.md](TOOLS.md), and press the pencil.
+2. Save the change. A few minutes later it is on the website and the wiki.
+
+To build it on your own computer you only need Python 3:
+
+```
+python build_site.py
+python build_offline.py
+python build_wiki.py ../wiki
+```
+
+The website is then in the folder `docs`. The page frame, colours and scripts are in `site`.
+
+## Continue it as your own
+
+1. Press Fork at the top of the GitHub page.
+2. In Settings, under Pages, choose "Deploy from a branch", then `main` and `/docs`.
+3. In the Actions tab, turn the workflows on.
+4. Search the files for `pacslim` and put your own GitHub name in the links to the website and repository. Leave the credits as they are.
+
+## Turn on the charts
+
+The charts need a free YouTube API key. Without one, the page shows the makers without numbers.
+
+1. Sign in at the [Google Cloud console](https://console.cloud.google.com/) and make a project.
+2. Search for "YouTube Data API v3" and press Enable.
+3. Under Credentials, choose Create credentials, then API key. Restrict it to YouTube Data API v3.
+4. On GitHub, open Settings, Secrets and variables, Actions. Press New repository secret, name it `YOUTUBE_API_KEY` and paste the key there. Never put it in a file.
+5. In the Actions tab, open "Update the charts" and press Run workflow.
+
+The daily run uses about 35 of the 10,000 free units. The makers are listed in `charts/makers.json`: add or remove someone there.
+
+**Keep to the YouTube rules.** Show YouTube's numbers as they are, without adding makers together or inventing scores. Replace them at least every 30 days and don't keep old ones. The full rules are in the [developer policies](https://developers.google.com/youtube/terms/developer-policies).
+
+## House rules
+
+- Only use public information or your own work, with a source. Nothing from private chats.
+- Remove somebody's part when they ask.
+- The pictures, and the names, characters and lore of others, belong to their makers. Ask before you use them somewhere else.
+- The vault's story is stored locked. Its key isn't in the repository, because that would spoil it.

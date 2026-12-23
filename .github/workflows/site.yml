@@ -1,0 +1,35 @@
+# After a change on the main branch: rebuild the website, the one-file version and the wiki.
+name: Build the site
+on:
+  push:
+    branches: [main]
+    paths: ["*.md", "*.py", "site/**", "tools/**", "images/**", "charts/**", ".github/workflows/site.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency: site
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+      BOT: -c user.name=github-actions[bot] -c user.email=41898282+github-actions[bot]@users.noreply.github.com
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 build_site.py && python3 build_offline.py
+      - name: Save the new site
+        run: |
+          git add docs
+          if git diff --cached --quiet; then echo "The site was already up to date."; exit 0; fi
+          git $BOT commit -qm "Rebuild the site"
+          git push
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
+      - name: Copy the pages to the wiki
+        run: |
+          git clone -q "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY.wiki.git" "$RUNNER_TEMP/wiki" || { echo "This repository has no wiki yet."; exit 0; }
+          python3 build_wiki.py "$RUNNER_TEMP/wiki"
+          cd "$RUNNER_TEMP/wiki"
+          git add -A
+          git diff --cached --quiet || { git $BOT commit -qm "Update from the repository" && git push; }

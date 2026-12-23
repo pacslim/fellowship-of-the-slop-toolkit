@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keep it running · Fellowship of the Slop</title>
+<meta name="description" content="How to run, change or continue this site yourself.">
+<link rel="canonical" href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/maintaining.html">
+<meta property="og:title" content="Keep it running · Fellowship of the Slop">
+<meta property="og:description" content="How to run, change or continue this site yourself.">
+<meta property="og:url" content="https://pacslim.github.io/fellowship-of-the-slop-toolkit/maintaining.html">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/muffin-patch.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/atkinson-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+<script>try{const t=localStorage.theme;if(t)document.documentElement.dataset.theme=t}catch{}</script>
+</head>
+<body data-page="maintaining">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="index.html">Fellowship <span>of the</span> Slop</a>
+  <button class="burger" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav id="menu"><a href="tools.html">Tools</a><a href="prompts.html">Prompts</a><a href="guides.html">Guides</a><a href="projects.html">Projects</a><a href="charts.html">Charts</a><a href="lore.html">Lore</a><a href="characters.html">Characters</a><a href="history.html">History</a></nav>
+  <div class="acts"><button id="find" title="Search (press /)">Search</button><button id="theme">Light</button></div>
+</header>
+<main id="main">
+<article class="doc"><h1 id="keep-it-running">Keep it running</h1>
+<p>Everything behind this site is in this repository. If Milscap ever has to stop, anyone may copy it and carry on. The code is under <a href="https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE">MIT</a> and our texts under <a href="https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE-CC-BY">CC BY 4.0</a>, so keep the credits.</p>
+<h2 id="what-happens-by-itself">What happens by itself</h2>
+<div class='table'><table><thead><tr><th>What</th><th>When</th><th>How</th></tr></thead><tbody>
+<tr><td data-label="What">Website, one-file version and wiki</td><td data-label="When">After every change on the main branch</td><td data-label="How">GitHub runs <code>.github/workflows/site.yml</code></td></tr>
+<tr><td data-label="What">Charts</td><td data-label="When">Once a day</td><td data-label="How">GitHub runs <code>.github/workflows/charts.yml</code> and replaces the numbers</td></tr>
+</tbody></table></div>
+<p>No computer at home has to be on. GitHub pauses the daily charts after 60 days without any change in the repository. Open the Actions tab and press Enable to start them again.</p>
+<h2 id="change-something">Change something</h2>
+<ol>
+<li>Open the page's Markdown file, such as <a href="tools.html">TOOLS.md</a>, and press the pencil.</li>
+<li>Save the change. A few minutes later it is on the website and the wiki.</li>
+</ol>
+<p>To build it on your own computer you only need Python 3:</p>
+<pre><code>python build_site.py
+python build_offline.py
+python build_wiki.py ../wiki</code></pre>
+<p>The website is then in the folder <code>docs</code>. The page frame, colours and scripts are in <code>site</code>.</p>
+<h2 id="continue-it-as-your-own">Continue it as your own</h2>
+<ol>
+<li>Press Fork at the top of the GitHub page.</li>
+<li>In Settings, under Pages, choose "Deploy from a branch", then <code>main</code> and <code>/docs</code>.</li>
+<li>In the Actions tab, turn the workflows on.</li>
+<li>Search the files for <code>pacslim</code> and put your own GitHub name in the links to the website and repository. Leave the credits as they are.</li>
+</ol>
+<h2 id="turn-on-the-charts">Turn on the charts</h2>
+<p>The charts need a free YouTube API key. Without one, the page shows the makers without numbers.</p>
+<ol>
+<li>Sign in at the <a href="https://console.cloud.google.com/">Google Cloud console</a> and make a project.</li>
+<li>Search for "YouTube Data API v3" and press Enable.</li>
+<li>Under Credentials, choose Create credentials, then API key. Restrict it to YouTube Data API v3.</li>
+<li>On GitHub, open Settings, Secrets and variables, Actions. Press New repository secret, name it <code>YOUTUBE_API_KEY</code> and paste the key there. Never put it in a file.</li>
+<li>In the Actions tab, open "Update the charts" and press Run workflow.</li>
+</ol>
+<p>The daily run uses about 35 of the 10,000 free units. The makers are listed in <code>charts/makers.json</code>: add or remove someone there.</p>
+<p><strong>Keep to the YouTube rules.</strong> Show YouTube's numbers as they are, without adding makers together or inventing scores. Replace them at least every 30 days and don't keep old ones. The full rules are in the <a href="https://developers.google.com/youtube/terms/developer-policies">developer policies</a>.</p>
+<h2 id="house-rules">House rules</h2>
+<ul>
+<li>Only use public information or your own work, with a source. Nothing from private chats.</li>
+<li>Remove somebody's part when they ask.</li>
+<li>The pictures, and the names, characters and lore of others, belong to their makers. Ask before you use them somewhere else.</li>
+<li>The vault's story is stored locked. Its key isn't in the repository, because that would spoil it.</li>
+</ul><p class="edit"><a href="https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/MAINTAINING.md">See this page on GitHub</a></p></article>
+</main>
+<footer>
+  <p>Free tools, guides and stories, by and for people who make things with AI.</p>
+  <nav><a href="which-tool.html">Which tool?</a><a href="ideas.html">Ideas</a><a href="credits.html">Credits</a><a href="contributing.html">Join in</a><a href="maintaining.html">Keep it running</a><a href="https://github.com/pacslim/fellowship-of-the-slop-toolkit">Code on GitHub</a><a href="https://x.com/i/lists/2135037124755730730">Fellowship Gallery on X</a><a href="https://github.com/pacslim">More by WSFM</a><a class="taco" href="vault.html" aria-label="A suspicious taco" title="Just a taco">🌮</a></nav>
+  <p class="small">Started by Milscap and Dawnix (<a href="https://github.com/pacslim">WSFM</a>). Code: <a href="https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE">MIT</a>. Our own texts: <a href="https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE-CC-BY">CC BY 4.0</a>. Names and characters belong to their makers. This site sets no cookies and has no trackers. The YouTube player on the charts page only loads when you press it.</p>
+</footer>
+<dialog id="search" aria-label="Search">
+  <form method="dialog"><input type="search" id="q" placeholder="Search tools, prompts, guides and lore" autocomplete="off" aria-label="Search"><button>Close</button></form>
+  <ol id="hits"></ol>
+</dialog>
+<script src="assets/search.js" defer></script>
+<script src="assets/makers.js" defer></script>
+<script src="assets/app.js" defer></script>
+</body>
+</html>

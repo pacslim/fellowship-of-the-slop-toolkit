@@ -19,15 +19,6 @@ async function copy(text, btn) {
   }
   setTimeout(() => btn.textContent = old, 1500);
 }
-$$('.doc pre').forEach(p => {
-  const b = document.createElement('button'), text = $('code', p).textContent;
-  b.textContent = 'Copy'; b.onclick = () => copy(text, b); p.append(b);
-});
-$$('.doc h2[id], .doc h3[id]').forEach(h => {
-  const a = document.createElement('a'); a.href = '#' + h.id; a.className = 'here'; a.textContent = '#';
-  a.setAttribute('aria-label', 'Link to ' + h.textContent); h.append(a);
-});
-
 // search
 const box = $('#search'), q = $('#q'), hits = $('#hits');
 const norm = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
@@ -46,92 +37,179 @@ function search() {
     s.textContent = (names[r.page] || r.page[0].toUpperCase() + r.page.slice(1).replace(/[-_]/g, ' ')) + (r.text ? ': ' + r.text : '');
     a.onclick = () => box.close(); a.append(s); li.append(a); hits.append(li);
   }
-  if (!found.length) { const p = document.createElement('p'); p.textContent = 'Nothing found. Try one shorter word.'; hits.append(p) }
+  const egg = atob('NDE4'), teapot = words.join('') === egg;
+  if (teapot) { const p = document.createElement('p'); p.textContent = "☕ Error 418. The second word is what Dawnix turned into that day. The lore knows."; hits.prepend(p) }
+  if (!found.length && !teapot) { const p = document.createElement('p'); p.textContent = 'Nothing found. Try one shorter word.'; hits.append(p) }
 }
 const openSearch = () => { box.showModal(); q.select() };
 $('#find').onclick = openSearch; q.oninput = search;
 q.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); $('#hits a')?.click() } };
 addEventListener('keydown', e => { if (e.key === '/' && !box.open && !/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) { e.preventDefault(); openSearch() } });
-$$('[data-search]').forEach(b => b.onclick = openSearch);
 
-// filter on the tools page
-if (document.body.dataset.page === 'tools') {
-  const rows = $$('.doc tbody tr'), bar = document.createElement('div'); bar.className = 'filter';
-  bar.innerHTML = '<input type="search" placeholder="Filter: music, video, voice…" aria-label="Filter tools"><label><input type="checkbox" value="open"> Open source</label><label><input type="checkbox" value="local"> On your own computer</label><output></output>';
-  $('.doc h2').before(bar);
-  const input = $('input', bar), out = $('output', bar);
-  const heading = r => { let e = r.closest('.table'); while (e && e.tagName !== 'H2') e = e.previousElementSibling; return e };
-  rows.forEach(r => { r.h = heading(r); r.t = norm(r.textContent + ' ' + r.h.textContent) });
-  const run = () => {
-    const words = norm(input.value).split(/\s+/).filter(Boolean), on = v => $(`[value=${v}]`, bar).checked;
-    const active = words.length || on('open') || on('local'); let n = 0;
-    rows.forEach(r => {
-      const ok = words.every(w => r.t.includes(w)) && (!on('open') || /open source|agpl|gpl-|apache-2|\bmit\b/.test(r.t)) && (!on('local') || /own computer|without internet|local model|cards on windows/.test(r.t));
-      r.hidden = !ok; n += ok;
-    });
-    $$('.doc > *').forEach(e => {
-      if (e === bar || e.tagName === 'H1' || e.classList.contains('edit')) return;
-      if (e.classList.contains('table')) e.hidden = !$$('tbody tr', e).some(r => !r.hidden);
-      else if (e.tagName === 'H2') e.hidden = active && !rows.some(r => r.h === e && !r.hidden);
-      else e.hidden = !!active;
-    });
-    out.textContent = n === 1 ? '1 tool' : n + ' tools';
-  };
-  bar.oninput = run; run();
+// small helpers and a bit of slime
+const stored = k => { try { return localStorage[k] } catch {} }, store = (k, v) => { try { localStorage[k] = v } catch {} };
+function drip() {
+  if ($('.drip') || matchMedia('(prefers-reduced-motion:reduce)').matches) return;
+  document.body.insertAdjacentHTML('beforeend', '<svg class="drip" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H100V50Q97 95 94 55 T86 60 Q82 100 78 58 T68 50 Q64 80 60 52 T50 62 Q46 98 42 56 T32 48 Q28 85 24 54 T12 60 Q8 92 5 50 T0 55Z"/></svg>');
+  $('.drip').addEventListener('animationend', e => e.target.remove());
 }
+let typed = ''; addEventListener('keydown', e => { if (e.key.length === 1 && !/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) { typed = (typed + e.key.toLowerCase()).slice(-4); if (typed === 'slop') drip() } });
+console.log('%cStay sloppy.', 'font:700 24px sans-serif;color:#5f9e00', '\nYou read the console. You are our kind of person. Five words are hidden around here. Start with the taco.');
 
-// slop machine
-const machine = $('.machine[data-reels]');
-if (machine) {
-  const R = {
-    Who: ['a penguin mayor', 'a duck in a lab coat', 'a retired space admiral', 'a goth magpie', 'a union electrician who turned wizard', 'a dragon who is also a couch', 'a teapot with opinions', 'a mall Santa with a past', 'a very small knight', 'an accountant from the year 3000', 'a raccoon in a trench coat', 'a neon pop idol on her day off'],
-    Does: ['guards the last muffin', 'opens a hotel for lost ideas', 'conducts an orchestra of kettles', 'loses an argument with a clipboard', 'teaches a robot to waltz', 'smuggles glitter across the border', 'signs autographs for pigeons', 'repairs the moon with tape', 'wins a race by accident', 'delivers tacos through a portal'],
-    Where: ['in a neon bakery at 3 a.m.', 'on a snowed-in space station', 'in a cathedral made of speakers', 'at a flooded amusement park', 'inside a vending machine', 'on the roof of a haunted library', 'in a Dutch canal, underwater', 'at the Christmas market at the end of time', 'in a laundromat on Mars', 'backstage, five minutes before the show'],
-    Style: ['1990s CD-ROM box art', 'watercolour storybook', 'cyberpunk anime, magenta and cyan', 'stop-motion clay', 'velvet blacklight poster', 'old Dutch oil painting', 'claymation Christmas special', 'pixel art, 16 colours', 'black-and-white monster film', 'stained glass']
-  };
-  const pick = (a, not) => { let v; do v = a[Math.floor(Math.random() * a.length)]; while (v === not); return v };
-  const reels = $('.reels', machine), text = $('code', machine), now = {};
-  const show = () => text.textContent = `${now.Who[0].toUpperCase() + now.Who.slice(1)} ${now.Does} ${now.Where}. Style: ${now.Style}. One clear subject, strong lighting, readable as a small picture, no text, no logo.`;
-  for (const k in R) {
-    now[k] = pick(R[k]); const b = document.createElement('button'); b.className = 'reel'; b.setAttribute('aria-pressed', false);
-    b.innerHTML = `<b>${k}<i></i></b><span></span>`; $('span', b).textContent = now[k]; b.dataset.k = k;
-    b.onclick = () => { const h = b.getAttribute('aria-pressed') !== 'true'; b.setAttribute('aria-pressed', h); $('i', b).textContent = h ? 'held' : '' };
-    reels.append(b);
+// everything below runs again for each page in the one-file version
+function initPage() {
+  $$('.doc pre').forEach(p => {
+    const b = document.createElement('button'), text = $('code', p).textContent;
+    b.textContent = 'Copy'; b.onclick = () => copy(text, b); p.append(b);
+  });
+  $$('.doc h2[id], .doc h3[id]').forEach(h => {
+    const a = document.createElement('a'); a.href = '#' + h.id; a.className = 'here'; a.textContent = '#';
+    a.setAttribute('aria-label', 'Link to ' + h.textContent); h.append(a);
+  });
+
+  $$('[data-search]').forEach(b => b.onclick = openSearch);
+
+  // filter on the tools page
+  if (document.body.dataset.page === 'tools') {
+    const rows = $$('.doc tbody tr'), bar = document.createElement('div'); bar.className = 'filter';
+    bar.innerHTML = '<input type="search" placeholder="Filter: music, video, voice…" aria-label="Filter tools"><label><input type="checkbox" value="open"> Open source</label><label><input type="checkbox" value="local"> On your own computer</label><output></output>';
+    $('.doc h2').before(bar);
+    const input = $('input', bar), out = $('output', bar);
+    const heading = r => { let e = r.closest('.table'); while (e && e.tagName !== 'H2') e = e.previousElementSibling; return e };
+    rows.forEach(r => { r.h = heading(r); r.t = norm(r.textContent + ' ' + r.h.textContent) });
+    const run = () => {
+      const words = norm(input.value).split(/\s+/).filter(Boolean), on = v => $(`[value=${v}]`, bar).checked;
+      const active = words.length || on('open') || on('local'); let n = 0;
+      rows.forEach(r => {
+        const ok = words.every(w => r.t.includes(w)) && (!on('open') || /open source|agpl|gpl-|apache-2|\bmit\b/.test(r.t)) && (!on('local') || /own computer|without internet|local model|cards on windows/.test(r.t));
+        r.hidden = !ok; n += ok;
+      });
+      $$('.doc > *').forEach(e => {
+        if (e === bar || e.tagName === 'H1' || e.classList.contains('edit')) return;
+        if (e.classList.contains('table')) e.hidden = !$$('tbody tr', e).some(r => !r.hidden);
+        else if (e.tagName === 'H2') e.hidden = active && !rows.some(r => r.h === e && !r.hidden);
+        else e.hidden = !!active;
+      });
+      out.textContent = n === 1 ? '1 tool' : n + ' tools';
+    };
+    bar.oninput = run; run();
   }
-  show();
-  $('[data-spin]', machine).onclick = () => {
-    $$('.reel', machine).forEach(b => { if (b.getAttribute('aria-pressed') !== 'true') $('span', b).textContent = now[b.dataset.k] = pick(R[b.dataset.k], now[b.dataset.k]) }); show();
-  };
-  $('[data-copy]', machine).onclick = e => copy(text.textContent, e.target);
-}
 
-// membership card
-const form = $('#member');
-if (form) {
-  const cv = $('#card'), g = cv.getContext('2d'); let pic = null;
-  const fit = (t, x, y, max, size, font) => { do g.font = `${size}px ${font}`; while (g.measureText(t).width > max && --size > 14); g.fillText(t, x, y) };
-  const draw = () => {
-    const v = Object.fromEntries(new FormData(form)), W = cv.width, H = cv.height, c = v.color;
-    g.fillStyle = '#17101f'; g.fillRect(0, 0, W, H);
-    g.fillStyle = c; g.beginPath(); g.moveTo(0, 0); g.lineTo(W, 0); g.lineTo(W, 60);
-    for (let i = 12, x = W; i > 0; i--) { const w = W / 12, d = 30 + (i * 53 % 7) * 14; g.lineTo(x, 60); g.bezierCurveTo(x, 60 + d, x - w * .55, 60 + d, x - w * .55, 60); g.quadraticCurveTo(x - w * .78, 40, x - w, 60); x -= w }
-    g.closePath(); g.fill();
-    const px = 70, py = 190, ps = 400; g.save(); g.beginPath(); g.roundRect(px, py, ps, ps, 28); g.clip(); g.fillStyle = '#2c1e3d'; g.fillRect(px, py, ps, ps);
-    if (pic) { const s = Math.max(ps / pic.width, ps / pic.height), w = pic.width * s, h = pic.height * s; g.drawImage(pic, px + (ps - w) / 2, py + (ps - h) / 2, w, h) }
-    else { g.fillStyle = c; g.textAlign = 'center'; g.font = '240px Wet'; g.fillText((v.name.trim() || '?')[0].toUpperCase(), px + ps / 2, py + 285) }
-    g.restore(); g.textAlign = 'left';
-    const x = 530, max = W - x - 70;
-    g.fillStyle = c; fit('Fellowship of the Slop', x, 235, max, 62, 'Wet');
-    g.fillStyle = '#c3b4d3'; g.font = '28px Atkinson'; g.fillText('Official unofficial member', x, 282);
-    g.fillStyle = '#f4eefb'; fit(v.name || 'Your name', x, 385, max, 66, 'Atkinson');
-    g.fillStyle = c; fit(v.title || 'Your title', x, 440, max, 38, 'Atkinson');
-    g.fillStyle = '#c3b4d3'; g.font = '26px Atkinson'; g.fillText('Member no.', x, 520);
-    g.fillStyle = '#f4eefb'; fit(v.number || '000', x, 575, max, 50, 'Atkinson');
-    g.fillStyle = '#c3b4d3'; fit(v.motto, 70, H - 45, W - 140, 30, 'Atkinson');
-  };
-  $('#motto').onchange = draw; form.oninput = draw;
-  $('#photo').onchange = async e => { const f = e.target.files[0]; pic = f ? await createImageBitmap(f).catch(() => null) : null; draw() };
-  form.onsubmit = e => { e.preventDefault(); cv.toBlob(b => { const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = 'fellowship-card.png'; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000) }) };
-  form.elements.number.value = String(Math.floor(Math.random() * 9999)).padStart(4, '0');
-  draw(); Promise.all([document.fonts.load('60px Wet'), document.fonts.load('30px Atkinson')]).then(draw);
+  // slop machine
+  const machine = $('.machine[data-reels]');
+  if (machine) {
+    const R = {
+      Who: ['a penguin mayor', 'a duck in a lab coat', 'a retired space admiral', 'a goth magpie', 'a union electrician who turned wizard', 'a dragon who is also a couch', 'a teapot with opinions', 'a mall Santa with a past', 'a very small knight', 'an accountant from the year 3000', 'a raccoon in a trench coat', 'a neon pop idol on her day off'],
+      Does: ['guards the last muffin', 'opens a hotel for lost ideas', 'conducts an orchestra of kettles', 'loses an argument with a clipboard', 'teaches a robot to waltz', 'smuggles glitter across the border', 'signs autographs for pigeons', 'repairs the moon with tape', 'wins a race by accident', 'delivers tacos through a portal'],
+      Where: ['in a neon bakery at 3 a.m.', 'on a snowed-in space station', 'in a cathedral made of speakers', 'at a flooded amusement park', 'inside a vending machine', 'on the roof of a haunted library', 'in a Dutch canal, underwater', 'at the Christmas market at the end of time', 'in a laundromat on Mars', 'backstage, five minutes before the show'],
+      Style: ['1990s CD-ROM box art', 'watercolour storybook', 'cyberpunk anime, magenta and cyan', 'stop-motion clay', 'velvet blacklight poster', 'old Dutch oil painting', 'claymation Christmas special', 'pixel art, 16 colours', 'black-and-white monster film', 'stained glass']
+    };
+    const pick = (a, not) => { let v; do v = a[Math.floor(Math.random() * a.length)]; while (v === not); return v };
+    const reels = $('.reels', machine), text = $('code', machine), now = {};
+    const show = () => text.textContent = `${now.Who[0].toUpperCase() + now.Who.slice(1)} ${now.Does} ${now.Where}. Style: ${now.Style}. One clear subject, strong lighting, readable as a small picture, no text, no logo.`;
+    for (const k in R) {
+      now[k] = pick(R[k]); const b = document.createElement('button'); b.className = 'reel'; b.setAttribute('aria-pressed', false);
+      b.innerHTML = `<b>${k}<i></i></b><span></span>`; $('span', b).textContent = now[k]; b.dataset.k = k;
+      b.onclick = () => { const h = b.getAttribute('aria-pressed') !== 'true'; b.setAttribute('aria-pressed', h); $('i', b).textContent = h ? 'held' : '' };
+      reels.append(b);
+    }
+    const perfect = () => now.Who.startsWith('a duck') && now.Does.includes('last muffin') && now.Where.includes('bakery');
+    const check = () => { if (perfect()) { text.textContent += '\n\n🦆 Quack. You found the perfect picture. Third word: the first thing the duck does.' } };
+    show();
+    $('[data-spin]', machine).onclick = () => {
+      $$('.reel', machine).forEach(b => { if (b.getAttribute('aria-pressed') !== 'true') $('span', b).textContent = now[b.dataset.k] = pick(R[b.dataset.k], now[b.dataset.k]) }); show(); check();
+    };
+    $('[data-copy]', machine).onclick = e => copy(text.textContent, e.target);
+  }
+
+  // membership card
+  const form = $('#member');
+  if (form) {
+    const cv = $('#card'), g = cv.getContext('2d'), keeper = stored('keeper'); let pic = null;
+    const hint = document.createElement('p'); hint.className = 'said'; hint.setAttribute('role', 'status'); form.append(hint);
+    const fit = (t, x, y, max, size, font) => { do g.font = `${size}px ${font}`; while (g.measureText(t).width > max && --size > 14); g.fillText(t, x, y) };
+    const draw = () => {
+      const v = Object.fromEntries(new FormData(form)), W = cv.width, H = cv.height, c = v.color;
+      g.fillStyle = '#17101f'; g.fillRect(0, 0, W, H);
+      g.fillStyle = c; g.beginPath(); g.moveTo(0, 0); g.lineTo(W, 0); g.lineTo(W, 60);
+      for (let i = 12, x = W; i > 0; i--) { const w = W / 12, d = 30 + (i * 53 % 7) * 14; g.lineTo(x, 60); g.bezierCurveTo(x, 60 + d, x - w * .55, 60 + d, x - w * .55, 60); g.quadraticCurveTo(x - w * .78, 40, x - w, 60); x -= w }
+      g.closePath(); g.fill();
+      const px = 70, py = 190, ps = 400; g.save(); g.beginPath(); g.roundRect(px, py, ps, ps, 28); g.clip(); g.fillStyle = '#2c1e3d'; g.fillRect(px, py, ps, ps);
+      if (pic) { const s = Math.max(ps / pic.width, ps / pic.height), w = pic.width * s, h = pic.height * s; g.drawImage(pic, px + (ps - w) / 2, py + (ps - h) / 2, w, h) }
+      else { g.fillStyle = c; g.textAlign = 'center'; g.font = '240px Wet'; g.fillText((v.name.trim() || '?')[0].toUpperCase(), px + ps / 2, py + 285) }
+      g.restore(); g.textAlign = 'left';
+      const x = 530, max = W - x - 70;
+      g.fillStyle = c; fit('Fellowship of the Slop', x, 235, max, 62, 'Wet');
+      g.fillStyle = '#c3b4d3'; g.font = '28px Atkinson'; g.fillText('Official unofficial member', x, 282);
+      g.fillStyle = '#f4eefb'; fit(v.name || 'Your name', x, 385, max, 66, 'Atkinson');
+      g.fillStyle = c; fit(v.title || 'Your title', x, 440, max, 38, 'Atkinson');
+      g.fillStyle = '#c3b4d3'; g.font = '26px Atkinson'; g.fillText('Member no.', x, 520);
+      g.fillStyle = '#f4eefb'; fit(v.number || '000', x, 575, max, 50, 'Atkinson');
+      g.fillStyle = '#c3b4d3'; fit(v.motto, 70, H - 45, W - 140, 30, 'Atkinson');
+      if (keeper) { g.save(); g.translate(1085, 640); g.fillStyle = '#ffcf40'; g.beginPath(); for (let i = 0; i < 48; i++) { const r = i % 2 ? 62 : 74, t = i * Math.PI / 24; g.lineTo(Math.cos(t) * r, Math.sin(t) * r) } g.fill(); g.fillStyle = '#17101f'; g.textAlign = 'center'; g.font = '700 22px Atkinson'; g.fillText('KEEPER', 0, -2); g.font = '18px Atkinson'; g.fillText('of the 13th', 0, 22); g.restore() }
+      hint.textContent = +v.number === 10 && v.motto.endsWith('Player One') ? '🎮 The card winks at you. Fourth word: everyone is Player … what?' : '';
+    };
+    $('#motto').onchange = draw; form.oninput = draw;
+    $('#photo').onchange = async e => { const f = e.target.files[0]; pic = f ? await createImageBitmap(f).catch(() => null) : null; draw() };
+    form.onsubmit = e => { e.preventDefault(); cv.toBlob(b => { const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = 'fellowship-card.png'; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000) }) };
+    form.elements.number.value = String(Math.floor(Math.random() * 9999)).padStart(4, '0');
+    draw(); Promise.all([document.fonts.load('60px Wet'), document.fonts.load('30px Atkinson')]).then(draw);
+  }
+
+  // charts
+  const charts = $('#charts');
+  if (charts) {
+    const say = $('.said', charts), live = $('.live', charts), num = n => n.toLocaleString('en'), who = Object.fromEntries(MAKERS.map(m => [m.channel, m]));
+    const link = (href, text) => { const a = document.createElement('a'); a.href = href; a.textContent = text; return a };
+    const makers = stats => {
+      const t = document.createElement('table'), row = (tag, ...c) => { const r = document.createElement('tr'); c.forEach((x, i) => { const d = document.createElement(tag); if (tag === 'td' && i) d.dataset.label = head[i]; d.append(x); r.append(d) }); return r };
+      const head = stats ? ['Maker', 'On X', 'Subscribers', 'Channel views'] : ['Maker', 'On X'], s = Object.fromEntries((stats || []).map(c => [c.id, c]));
+      const order = stats ? stats.map(c => who[c.id]).filter(Boolean) : [...MAKERS].sort((a, b) => a.name.localeCompare(b.name));
+      const th = document.createElement('thead'), tb = document.createElement('tbody'); th.append(row('th', ...head));
+      order.forEach(m => tb.append(row('td', link('https://www.youtube.com/channel/' + m.channel, m.name), link('https://x.com/' + m.x, '@' + m.x), ...(stats ? [s[m.channel].subscribers === null ? 'hidden' : num(s[m.channel].subscribers), num(s[m.channel].views)] : []))));
+      t.append(th, tb); $('.makers', charts).replaceChildren(t);
+    };
+    const show = d => {
+      if (Date.now() - new Date(d.updated) > 30 * 864e5) throw 0;
+      const list = d.videos.filter(v => who[v.channel]), top = $('.top', charts), more = $('[data-more]', charts); let n = 0;
+      more.onclick = () => { list.slice(n, n += 20).forEach(v => { const li = document.createElement('li'), t = document.createElement('div'), s = document.createElement('small'), c = document.createElement('span'); s.append(link('https://www.youtube.com/channel/' + v.channel, who[v.channel].name)); t.append(link('https://www.youtube.com/watch?v=' + v.id, v.title), s); c.textContent = num(v.views) + (v.views === 1 ? ' view' : ' views'); li.append(t, c); top.append(li) }); more.hidden = n >= list.length };
+      more.onclick(); makers(d.channels); live.hidden = false;
+      const quiet = list.filter(v => v.views < 100), pool = quiet.length ? quiet : list.slice(-20);
+      $('[data-gem]', charts).onclick = () => { const v = pool[Math.floor(Math.random() * pool.length)]; $('.gem', charts).replaceChildren(link('https://www.youtube.com/watch?v=' + v.id, v.title), ' by ' + who[v.channel].name) };
+      say.textContent = 'Numbers from YouTube, read on ' + new Date(d.updated).toLocaleDateString('en', { day: 'numeric', month: 'long', year: 'numeric' }) + '.';
+    };
+    makers();
+    fetch('https://raw.githubusercontent.com/pacslim/fellowship-of-the-slop-toolkit/data/charts.json').then(r => r.ok ? r.json() : Promise.reject()).then(show)
+      .catch(() => say.textContent = navigator.onLine ? 'There are no view counts at the moment. The makers and their channels are below.' : 'You are offline. The numbers appear when you have internet.');
+    $('[data-play]', charts).onclick = () => {
+      if (location.protocol === 'file:') return window.open('https://www.youtube.com/playlist?list=PLZc0aQXOYoTE');
+      const f = document.createElement('iframe'); f.title = 'Playlist AI ART(ist) on YouTube'; f.allow = 'encrypted-media; fullscreen; picture-in-picture'; f.referrerPolicy = 'strict-origin-when-cross-origin';
+      f.src = 'https://www.youtube-nocookie.com/embed/videoseries?list=PLZc0aQXOYoTE'; $('.player', charts).replaceChildren(f);
+    };
+  }
+
+  // the lost page and the vault
+  const pip = $('.pip'); let pokes = 0;
+  if (pip) pip.onclick = () => { if (++pokes === 3) { const p = document.createElement('p'); p.setAttribute('role', 'status'); p.textContent = '🐧 *burp* A crumb of paper falls out. It says: “First word: ' + atob('ZXZlcnk=') + '.”'; pip.closest('p').after(p) } };
+  const vault = $('#vault');
+  if (vault) {
+    const said = $('.said', vault), open = async words => {
+      const lock = JSON.parse(vault.dataset.lock), bytes = s => Uint8Array.from(atob(s), c => c.charCodeAt(0)), c = crypto.subtle;
+      const base = await c.importKey('raw', new TextEncoder().encode(words), 'PBKDF2', false, ['deriveKey']);
+      const key = await c.deriveKey({ name: 'PBKDF2', salt: bytes(lock.salt), iterations: 200000, hash: 'SHA-256' }, base, { name: 'AES-GCM', length: 256 }, false, ['decrypt']);
+      const text = new TextDecoder().decode(await c.decrypt({ name: 'AES-GCM', iv: bytes(lock.iv) }, key, bytes(lock.data)));
+      store('keeper', words); const p = document.createElement('p');
+      p.innerHTML = 'Your <a href="membership-card.html">membership card</a> now has a gold seal. Tell people you found it, but please don\u2019t tell them how.';
+      vault.innerHTML = '<h1>The door opens</h1>' + text; vault.append(p); drip();
+    };
+    $('form', vault).onsubmit = async e => {
+      e.preventDefault(); const w = $('#words').value.toLowerCase().match(/[a-z]+/g) || [];
+      if (w.length !== 5) return said.textContent = `The door counts ${w.length} ${w.length === 1 ? 'word' : 'words'}. It wants five.`;
+      if (!window.crypto?.subtle) return said.textContent = 'This browser cannot open the door. Try the website, or another browser.';
+      said.textContent = 'The door thinks about it…';
+      try { await open(w.join(' ')) } catch { said.textContent = 'Nothing happens. Somewhere, a duck sighs.' }
+    };
+    const before = stored('keeper'); if (before) open(before).catch(() => {});
+  }
 }
+if (!window.OFFLINE) initPage();

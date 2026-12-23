@@ -4,20 +4,31 @@
 
 Free tools, prompts, guides, projects and lore for people who make art, music, video and games with AI.
 
-**[Open the website](https://pacslim.github.io/fellowship-of-the-slop-toolkit/)** · [Submit something](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/new/choose) · [Wiki](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki) · [Fellowship Gallery on X](https://x.com/i/lists/2135037124755730730)
+**[Open the website](https://pacslim.github.io/fellowship-of-the-slop-toolkit/)** · [Submit something](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/new/choose) · [Wiki](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki) · [Download as one file](https://github.com/pacslim/fellowship-of-the-slop-toolkit/raw/main/docs/fellowship-offline.html)
+
+## Two lists full of makers
+
+[![Fellowship Gallery: five grinning green slime monsters on a graffiti wall](images/fellowship-gallery.jpg)](https://x.com/i/lists/2135037124755730730)
+
+**[Fellowship Gallery on X](https://x.com/i/lists/2135037124755730730)**: one feed with the art and posts of more than 160 members.
+
+[![AI ART(ist) playlist cover: small slimy creatures in front of a big play button](images/playlist-cover.jpg)](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE)
+
+**[AI ART(ist) on YouTube](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE)**: more than 1,300 AI music videos and films. The [Fellowship charts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/charts.html) show our own stars.
 
 ## Try it now
 
 | | |
 |---|---|
 | [Tool finder](https://pacslim.github.io/fellowship-of-the-slop-toolkit/tools.html) | Filter over 100 tools and places by job, licence or "runs on your own computer" |
+| [Fellowship charts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/charts.html) | Our own makers, sorted by YouTube's view counts |
 | [Slop machine](https://pacslim.github.io/fellowship-of-the-slop-toolkit/) | Spin a picture idea when you're stuck |
 | [NEON//SYNTAX](https://pacslim.github.io/neon-syntax/) | Four virtual idols you may use: character cards, sheets, lore, lyrics and prompts |
 | [Membership card maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html) | Your own number, title and picture. After an idea by [@OwKewl](https://x.com/OwKewl/status/2135375642485268569) |
 | [Character card maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/tavern_card_maker.html) | Puts a character inside a picture for SillyTavern and similar apps |
 | [Card converter](https://pacslim.github.io/fellowship-of-the-slop-toolkit/platform_converter.html) | Splits a card into fields, ready to paste |
 
-They run in your browser. Your pictures and characters are not uploaded.
+They run in your browser. Your pictures and characters are not uploaded. The whole site also fits in [one file](https://github.com/pacslim/fellowship-of-the-slop-toolkit/raw/main/docs/fellowship-offline.html) that works without internet: press the download button on that page and open the file in your browser.
 
 ## Read
 
@@ -33,6 +44,7 @@ They run in your browser. Your pictures and characters are not uploaded.
 | [HISTORY.md](HISTORY.md) | How the Fellowship began, with a source for every step |
 | [IDEAS.md](IDEAS.md) | What we would like to build next |
 | [CREDITS.md](CREDITS.md) | Who made what, and where the information comes from |
+| [MAINTAINING.md](MAINTAINING.md) | How to run, copy or continue all of this yourself |
 
 ## Join in
 
@@ -42,7 +54,9 @@ They run in your browser. Your pictures and characters are not uploaded.
 4. Visit [Milscap's YouTube channel](https://www.youtube.com/@pacslim) for AI music videos and original characters.
 5. Leave a real comment for someone you don't know yet.
 
-The Fellowship was started on X by [@PostHuman_Swarm](https://x.com/PostHuman_Swarm). This toolkit is made by one of its members, Milscap ([@RecognizesReal](https://x.com/RecognizesReal)), with Dawnix.
+The Fellowship was started on X by [@PostHuman_Swarm](https://x.com/PostHuman_Swarm). This toolkit is made by one of its members, Milscap ([@RecognizesReal](https://x.com/RecognizesReal)), with Dawnix. See [everything else by WSFM](https://github.com/pacslim).
+
+Some say there is a door on the website that opens for five words. We know nothing about a door.
 
 ## Licence
 

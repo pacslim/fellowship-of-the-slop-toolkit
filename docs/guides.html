@@ -22,7 +22,7 @@
 <header class="top">
   <a class="brand" href="index.html">Fellowship <span>of the</span> Slop</a>
   <button class="burger" aria-expanded="false" aria-controls="menu">Menu</button>
-  <nav id="menu"><a href="tools.html">Tools</a><a href="prompts.html">Prompts</a><a href="guides.html" aria-current=page>Guides</a><a href="projects.html">Projects</a><a href="lore.html">Lore</a><a href="characters.html">Characters</a><a href="history.html">History</a></nav>
+  <nav id="menu"><a href="tools.html">Tools</a><a href="prompts.html">Prompts</a><a href="guides.html" aria-current=page>Guides</a><a href="projects.html">Projects</a><a href="charts.html">Charts</a><a href="lore.html">Lore</a><a href="characters.html">Characters</a><a href="history.html">History</a></nav>
   <div class="acts"><button id="find" title="Search (press /)">Search</button><button id="theme">Light</button></div>
 </header>
 <main id="main">
@@ -138,14 +138,15 @@ Drop your best FREE creator tool below! 👇
 </main>
 <footer>
   <p>Free tools, guides and stories, by and for people who make things with AI.</p>
-  <nav><a href="which-tool.html">Which tool?</a><a href="ideas.html">Ideas</a><a href="credits.html">Credits</a><a href="contributing.html">Join in</a><a href="https://github.com/pacslim/fellowship-of-the-slop-toolkit">GitHub</a><a href="https://x.com/i/lists/2135037124755730730">Fellowship Gallery on X</a></nav>
-  <p class="small">Started by Milscap and Dawnix (WSFM). Code: <a href="https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE">MIT</a>. Our own texts: <a href="https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE-CC-BY">CC BY 4.0</a>. Names and characters belong to their makers. This site sets no cookies and has no trackers.</p>
+  <nav><a href="which-tool.html">Which tool?</a><a href="ideas.html">Ideas</a><a href="credits.html">Credits</a><a href="contributing.html">Join in</a><a href="maintaining.html">Keep it running</a><a href="https://github.com/pacslim/fellowship-of-the-slop-toolkit">Code on GitHub</a><a href="https://x.com/i/lists/2135037124755730730">Fellowship Gallery on X</a><a href="https://github.com/pacslim">More by WSFM</a><a class="taco" href="vault.html" aria-label="A suspicious taco" title="Just a taco">🌮</a></nav>
+  <p class="small">Started by Milscap and Dawnix (<a href="https://github.com/pacslim">WSFM</a>). Code: <a href="https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE">MIT</a>. Our own texts: <a href="https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE-CC-BY">CC BY 4.0</a>. Names and characters belong to their makers. This site sets no cookies and has no trackers. The YouTube player on the charts page only loads when you press it.</p>
 </footer>
 <dialog id="search" aria-label="Search">
   <form method="dialog"><input type="search" id="q" placeholder="Search tools, prompts, guides and lore" autocomplete="off" aria-label="Search"><button>Close</button></form>
   <ol id="hits"></ol>
 </dialog>
 <script src="assets/search.js" defer></script>
+<script src="assets/makers.js" defer></script>
 <script src="assets/app.js" defer></script>
 </body>
 </html>

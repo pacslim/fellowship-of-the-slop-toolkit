@@ -69,6 +69,8 @@ Midnight Tokyo, and it is raining. MIRA-V, REINA and KAIRO are virtual singers w
 
 You may write in this world yourself. [Read the whole story](https://github.com/pacslim/neon-syntax/blob/main/WORLD.md), [open the pack](https://pacslim.github.io/neon-syntax/) or [watch the music video](https://youtu.be/gu8av_XDpy8).
 
+<!-- Psst. Lbh ernq gur fbhepr. Gur svsgu jbeq vf pehzo. Fgnl fybccl. -->
+
 ## Rule 10
 
 ![Neon graffiti: RULE 10, HAVE FUN, stay sloppy](images/rule-10.jpg)

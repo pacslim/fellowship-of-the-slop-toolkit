@@ -1,0 +1,68 @@
+"""Puts the whole website in one file: docs/fellowship-offline.html. Run build_site.py first, then: python build_offline.py"""
+import base64, json, pathlib, re
+
+DOCS = pathlib.Path(__file__).parent / "docs"
+SITE = "https://pacslim.github.io/fellowship-of-the-slop-toolkit/"
+NAME = "fellowship-offline.html"
+b64 = lambda f: base64.b64encode((DOCS / f).read_bytes()).decode()
+text = lambda f: (DOCS / f).read_text("utf-8")
+safe = lambda js: js.replace("</script", "<\\/script")
+
+ROUTER = r"""
+const pages = [...document.querySelectorAll('template[data-page]')].map(t => t.dataset.page), apps = JSON.parse(document.getElementById('apps').textContent);
+let current;
+function go() {
+  let [page, ...rest] = decodeURIComponent(location.hash.slice(1) || 'index').split('/'), spot = rest.join('/');
+  if (page === 'main') return;
+  if (!pages.includes(page) && !apps[page]) page = '404';
+  if (page !== current) {
+    const main = $('#main'); current = page; document.body.dataset.page = page;
+    if (apps[page]) { const f = document.createElement('iframe'); f.className = 'app'; f.title = page.replace(/_/g, ' '); f.srcdoc = apps[page]; main.replaceChildren(f) }
+    else { const t = document.querySelector(`template[data-page="${page}"]`); main.replaceChildren(t.content.cloneNode(true)); document.title = t.dataset.title; initPage() }
+    $$('#menu a').forEach(a => a.getAttribute('href') === page + '.html' ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
+    menu.classList.remove('open'); burger.setAttribute('aria-expanded', false);
+  }
+  const to = spot && document.getElementById(spot); to ? to.scrollIntoView() : scrollTo(0, 0);
+}
+addEventListener('click', e => {
+  const a = e.target.closest('a[href]'); if (!a) return;
+  const h = a.getAttribute('href'), m = h.match(/^([\w-]+)\.html(?:#(.*))?$/);
+  if (h.startsWith('#') && h !== '#main') { e.preventDefault(); const to = '#' + current + '/' + h.slice(1); location.hash === to ? go() : location.hash = to }
+  else if (m && m[1] !== 'fellowship-offline') { e.preventDefault(); const to = '#' + m[1] + (m[2] ? '/' + m[2] : ''); location.hash === to ? go() : location.hash = to }
+});
+addEventListener('hashchange', go); go();
+"""
+
+
+def main():
+    css = re.sub(r"url\(([\w-]+\.woff2)\)", lambda m: f"url(data:font/woff2;base64,{b64('assets/' + m[1])})", text("assets/style.css"))
+    css += ".app{border:0;width:100%;height:calc(100vh - 6rem);display:block;background:#fff;border-radius:12px;margin-top:1rem}\n"
+    used, store, apps, frame = {}, [], {}, text("index.html")
+    for f in sorted(DOCS.glob("*.html")):
+        t = f.read_text("utf-8")
+        if f.name == NAME:
+            continue
+        if '<main id="main">' not in t:
+            apps[f.stem] = t
+            continue
+        body = re.search(r'<main id="main">\n(.*?)\n</main>', t, re.S)[1].replace(SITE + '"', 'index.html"')
+        body = re.sub(r'src="(images/[^"]+)"', lambda m: used.setdefault(m[1], f'src="data:image/jpeg;base64,{b64(m[1])}"'), body)
+        if f.stem == "index":
+            body = re.sub(r'<a href="fellowship-offline\.html" download>.*?</a>\. ', "You are using it now. ", body).replace("Open it in any browser: the", "The")
+        store.append(f'<template data-page="{f.stem}" data-title="{re.search(r"<title>(.*?)</title>", t)[1]}">{body}</template>')
+    out = re.sub(r'(?s)(<main id="main">).*?(</main>)', r"\1\2", frame)
+    out = re.sub(r'<link rel="(?:preload|stylesheet|canonical)"[^>]*>\n', "", out)
+    out = re.sub(r'<meta (?:property="og:|name="twitter:)[^>]*>\n', "", out)
+    out = out.replace('href="assets/icon.svg"', f'href="data:image/svg+xml;base64,{b64("assets/icon.svg")}"')
+    out = re.sub(r'<script src="assets/[^>]*></script>\n', "", out)
+    data = json.dumps(apps, ensure_ascii=False).replace("<", "\\u003c")
+    scripts = "".join(f"<script>{safe(s)}</script>\n" for s in ("window.OFFLINE=true;" + text("assets/search.js"), text("assets/makers.js"), text("assets/app.js") + ROUTER))
+    out = out.replace("</head>", f"<style>{css}</style>\n</head>").replace("</body>", "\n".join(store) + f'\n<script type="application/json" id="apps">{data}</script>\n{scripts}</body>')
+    left = set(re.findall(r'(?:src|href)="((?:assets|images)/[^"]+)"', out))
+    assert not left, f"not packed: {left}"
+    (DOCS / NAME).write_text(out, "utf-8", newline="\n")
+    print(len(store), "pages and", len(apps), "apps in one file,", round(len(out.encode()) / 1e6, 1), "MB")
+
+
+if __name__ == "__main__":
+    main()

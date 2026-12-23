@@ -1,0 +1,34 @@
+# Once a day: read YouTube's numbers and replace the single file on the "data" branch.
+# That branch always has one commit, so no old numbers are kept.
+name: Update the charts
+on:
+  schedule:
+    - cron: "23 5 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: charts
+jobs:
+  charts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+    steps:
+      - name: Is there a key?
+        id: key
+        run: |
+          if [ -n "$YOUTUBE_API_KEY" ]; then echo "ok=yes" >> "$GITHUB_OUTPUT"
+          else echo "There is no YOUTUBE_API_KEY secret yet, so the charts stay empty. See MAINTAINING.md." >> "$GITHUB_STEP_SUMMARY"; fi
+      - uses: actions/checkout@v4
+        if: steps.key.outputs.ok == 'yes'
+      - name: Read YouTube and publish the numbers
+        if: steps.key.outputs.ok == 'yes'
+        run: |
+          python3 update_charts.py "$RUNNER_TEMP/charts.json"
+          git checkout --orphan data
+          git rm -rfq .
+          mv "$RUNNER_TEMP/charts.json" charts.json
+          git add charts.json
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Today's numbers from YouTube"
+          git push -f origin data

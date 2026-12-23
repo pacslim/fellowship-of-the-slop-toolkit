@@ -19,9 +19,11 @@ PAGES = [
     ("IDEAS.md", "ideas", "Ideas", "What makers would like to build next."),
     ("CREDITS.md", "credits", "Credits", "Who made what, and where the information comes from."),
     ("CONTRIBUTING.md", "contributing", "Join in", "Add, correct or remove something."),
+    ("MAINTAINING.md", "maintaining", "Keep it running", "How to run, change or continue this site yourself."),
 ]
 NAMES = {md: page + ".html" for md, page, *_ in PAGES} | {"README.md": "index.html"}
-MENU = ["tools", "prompts", "guides", "projects", "lore", "characters", "history"]
+MENU = ["tools", "prompts", "guides", "projects", "charts", "lore", "characters", "history"]
+PLAYLIST = "https://www.youtube.com/playlist?list=PLZc0aQXOYoTE"
 
 
 def slug(text):
@@ -64,6 +66,7 @@ def cells(line):
 
 
 def render(md, page, index):
+    md = re.sub(r"<!--.*?-->\n?", "", md, flags=re.S)
     lines, out, i, used, here = md.split("\n"), [], 0, {}, ("", "")
     while i < len(lines):
         s = lines[i]
@@ -113,7 +116,7 @@ def render(md, page, index):
             out.append(f"</{tag}>")
         elif s.strip():
             j = i
-            while j < len(lines) and lines[j].strip() and not re.match(r"(#|\||>|```|- |\d+\. )", lines[j]):
+            while j < len(lines) and lines[j].strip() and (j == i or not re.match(r"(#|\||>|```|- |\d+\. )", lines[j])):
                 j += 1
             para = " ".join(lines[i:j])
             out.append(f"<p>{inline(para)}</p>")
@@ -126,7 +129,8 @@ def render(md, page, index):
 
 
 def frame(page, title, desc, body, extra=""):
-    menu = "".join(f'<a href="{p}.html"{" aria-current=page" if p == page else ""}>{n}</a>' for _, p, n, _ in PAGES if p in MENU)
+    names = {p: n for _, p, n, _ in PAGES} | {"charts": "Charts"}
+    menu = "".join(f'<a href="{p}.html"{" aria-current=page" if p == page else ""}>{names[p]}</a>' for p in MENU)
     foot = "".join(f'<a href="{p}.html">{n}</a>' for _, p, n, _ in PAGES if p not in MENU)
     url = SITE + ("" if page == "index" else page + ".html")
     t = (ROOT / "site" / "frame.html").read_text("utf-8")
@@ -152,14 +156,18 @@ def main():
         page = f.stem[5:]
         first, body = f.read_text("utf-8").split("\n", 1)
         title, desc = first.strip("<!-> ").split(" | ")
-        index.append([page, "", title.split(" · ")[0], desc])
+        body = body.replace("{{VAULT}}", (ROOT / "site" / "vault.json").read_text("utf-8").strip()).replace("{{PLAYLIST}}", PLAYLIST)
+        if page not in ("vault", "404"):
+            index.append([page, "", title.split(" · ")[0], desc])
         frame(page, title, desc, body)
     for f in (ROOT / "tools").glob("*.html"):
         shutil.copy2(f, OUT / f.name)
         index.append([f.stem, "", re.search(r"<title>(.*?)</title>", f.read_text("utf-8"))[1], "Free tool that runs in your browser."])
     (OUT / "assets" / "search.js").write_text("window.INDEX=" + json.dumps(index, ensure_ascii=False, separators=(",", ":")), "utf-8", newline="\n")
+    makers = json.loads((ROOT / "charts" / "makers.json").read_text("utf-8"))
+    (OUT / "assets" / "makers.js").write_text("window.MAKERS=" + json.dumps(makers, ensure_ascii=False, separators=(",", ":")), "utf-8", newline="\n")
     (OUT / ".nojekyll").write_text("")
-    urls = sorted(p.name for p in OUT.glob("*.html") if p.name != "404.html")
+    urls = sorted(p.name for p in OUT.glob("*.html") if p.name not in ("404.html", "vault.html", "fellowship-offline.html"))
     (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<url><loc>{SITE}{'' if u == 'index.html' else u}</loc></url>" for u in urls) + "</urlset>\n", "utf-8", newline="\n")
     print(len(urls), "pages,", len(index), "search entries")
 
