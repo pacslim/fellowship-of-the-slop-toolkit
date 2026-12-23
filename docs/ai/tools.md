@@ -1,0 +1,203 @@
+# Free and open tools for AI creators
+
+Checked 23 December 2026: links tested, and licences of the open-source projects looked up on their own pages. Pixabay, Ko-fi and Chub block automatic checks.
+
+- **Free plan** means the service has offered free use. Limits change often, so check the site.
+- **Free plan does not mean commercial use.** Many music services allow that only on paid plans.
+- **Open source** covers the program. The AI model can have its own licence, so check both.
+
+## In the spotlight: Caveman
+
+**[Caveman](https://github.com/JuliusBrussee/caveman)** by Julius Brussee makes AI coding agents answer short and to the point, so you use fewer tokens. The facts stay, the filler goes. Open source, Apache-2.0.
+
+- Install it from [its GitHub page](https://github.com/JuliusBrussee/caveman).
+- [caveman-code](https://github.com/caveman-ai/caveman-code) is a coding agent built on the same idea. Apache-2.0.
+- [Our own mix](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/prompts.md#7-save-tokens) adds Zipf's law, Basic English and a layout that is easy to skim.
+
+## Music
+
+| Tool | Good for | Cost | Watch out for |
+|---|---|---|---|
+| [Suno](https://suno.com) | Complete songs from lyrics or a description | Free plan | Check commercial rights |
+| [Udio](https://www.udio.com) | Complete songs | Free plan | Downloads can be restricted |
+| [Google Flow Music](https://www.flowmusic.app) | Songs and remixes | Free plan | Check commercial rights |
+| [ElevenLabs](https://elevenlabs.io) | Voices and music | Free plan | Check commercial rights |
+| [Stable Audio](https://stableaudio.com) | Loops and sound effects | Free plan | Check commercial rights |
+| [AIVA](https://www.aiva.ai) | Instrumental and film-style music | Free plan | Check who holds the copyright |
+| [ACE-Step](https://github.com/ACE-Music/ACE-Step) | Songs on your own computer | Open source, Apache-2.0 | Needs a strong graphics card |
+| [YuE](https://github.com/multimodal-art-projection/YuE) | Full songs on your own computer | Open source, Apache-2.0 | Needs a strong graphics card |
+| [MusicGen](https://github.com/facebookresearch/audiocraft) | Short instrumentals on your own computer | Code is MIT | **Model weights are CC-BY-NC: non-commercial only** |
+| [Stable Audio Open](https://huggingface.co/stabilityai/stable-audio-open-1.0) | Sound effects on your own computer | Stability community licence | Read the licence before selling |
+
+## Mixing, stems and mastering
+
+| Tool | Good for | Cost |
+|---|---|---|
+| [Audacity](https://www.audacityteam.org) | Recording and cleaning up audio | Free, open source |
+| [BandLab](https://www.bandlab.com) | Making and mastering music in the browser | Free plan |
+| [Moises](https://moises.ai) | Splitting a song into vocals and instruments | Free plan |
+| [Vocal Remover](https://vocalremover.org) | Quick vocal removal | Free plan |
+| [AudioStrip](https://audiostrip.com) | Separating vocals | Free plan |
+| [Auphonic](https://auphonic.com) | Even loudness and clean speech | Free plan |
+| [Magenta Studio](https://magenta.tensorflow.org/studio) | Melody and rhythm ideas in MIDI | Free, open source |
+| [Freesound](https://freesound.org) | Sound effects. Check the licence of each sound | Free |
+| [Mixkit](https://mixkit.co) | Music and sound effects for videos | Free |
+| [Pixabay](https://pixabay.com) | Music, sounds, photos and video | Free |
+
+## Voices
+
+| Tool | Good for | Cost | Watch out for |
+|---|---|---|---|
+| [Kokoro](https://github.com/hexgrad/kokoro) | Small, fast speech model on your own computer | Open source, Apache-2.0 | |
+| [Piper](https://github.com/OHF-Voice/piper1-gpl) | Speech without internet | Open source, GPL-3.0 | Each voice has its own licence |
+| [AllTalk](https://github.com/erew123/alltalk_tts) | Speech with a web page, works with SillyTavern | Open source, AGPL-3.0 | Never clone a voice without permission |
+| [edge-tts](https://github.com/rany2/edge-tts) | Microsoft Edge voices from the command line | Free | Unofficial. Read the licence before selling |
+
+## Images
+
+| Tool | Good for | Cost |
+|---|---|---|
+| [Gemini](https://gemini.google.com) | Images and edits by chat | Free plan |
+| [Grok](https://grok.com) | Images and short clips | Free plan |
+| [ChatGPT](https://chatgpt.com) | Images with readable text | Free plan |
+| [Leonardo](https://leonardo.ai) | Art styles and game assets | Free plan |
+| [Krea](https://www.krea.ai) | Live image generation and upscaling | Free plan |
+| [Adobe Firefly](https://firefly.adobe.com) | Images and design edits | Free plan |
+| [Canva](https://www.canva.com) | Covers, posters and thumbnails | Free plan |
+| [Photopea](https://www.photopea.com) | Photoshop-style editing in the browser | Free with ads |
+| [GIMP](https://www.gimp.org) | Full image editor | Free, open source |
+| [ComfyUI](https://github.com/Comfy-Org/ComfyUI) | Image and video workflows on your own computer | Open source, GPL-3.0 |
+| [Stable Diffusion web UI](https://github.com/AUTOMATIC1111/stable-diffusion-webui) | Images on your own computer | Open source, AGPL-3.0 |
+| [Forge](https://github.com/lllyasviel/stable-diffusion-webui-forge) | A faster version of the web UI | Open source, AGPL-3.0 |
+| [Upscayl](https://github.com/upscayl/upscayl) | Making pictures larger and sharper | Open source, AGPL-3.0 |
+| [Pollinations](https://github.com/pollinations/pollinations) | Images and text for your own app | Open source, MIT |
+
+## Video
+
+| Tool | Good for | Cost |
+|---|---|---|
+| [Google Flow](https://flow.google.com) | Short film clips | Free plan |
+| [Kling](https://kling.ai) | Turning stills into video | Free plan |
+| [PixVerse](https://pixverse.ai) | Short, stylised clips | Free plan |
+| [Runway](https://runway.com) | Video generation and editing | Trial credits |
+| [Wan 2.2](https://github.com/Wan-Video/Wan2.2) | Video on your own computer | Open source, Apache-2.0 |
+| [CapCut](https://www.capcut.com) | Shorts, captions and quick edits | Free plan |
+| [Descript](https://www.descript.com) | Editing video by editing the text | Free plan |
+| [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve) | Professional editing and colour | Free version |
+| [Kdenlive](https://kdenlive.org) | Video editing | Free, open source |
+| [Shotcut](https://github.com/mltframework/shotcut) | Simple video editing | Open source, GPL-3.0 |
+| [Clipchamp](https://clipchamp.com) | Quick edits in the browser or on Windows | Free plan |
+| [FFmpeg](https://ffmpeg.org) | Converting, joining and looping from the command line | Free, open source |
+| [LivePortrait](https://github.com/KlingAIResearch/LivePortrait) | Making a portrait blink, look and talk | Open source. Read the licence of the face model |
+| [LTX-Video](https://github.com/Lightricks/LTX-Video) | Video on your own computer | Open source, Apache-2.0 |
+| [OBS Studio](https://obsproject.com) | Recording and livestreaming | Free, open source |
+| [slopcore toolkit](https://github.com/obie/slopcore) | Complete music videos with Claude Code | Toolkit is MIT. The maker estimates $300 to $450 in video costs for a four-minute song |
+
+## Free computing from volunteers
+
+| Tool | Good for | Cost |
+|---|---|---|
+| [AI Horde](https://aihorde.net) | Images and text without your own graphics card | Free, open source, AGPL-3.0 |
+| [ArtBot](https://tinybots.net/artbot) | Easy image page for the AI Horde | Free |
+| [Hugging Face Spaces](https://huggingface.co/spaces) | Trying thousands of AI demos | Many are free |
+| [Google Colab](https://colab.research.google.com) | Running AI notebooks on Google's computers | Free plan |
+| [ArtBot for Stable Diffusion](https://artbot.site) | Another image page for the AI Horde | Free |
+
+The AI Horde runs on volunteers' computers. Send one job at a time, don't flood it, and never share your API key in public.
+
+## Writing, research and agents
+
+| Tool | Good for | Cost |
+|---|---|---|
+| [Claude](https://claude.ai) | Long texts, planning and code | Free plan |
+| [NotebookLM](https://notebooklm.google.com) | Questions about your own documents and lore | Free plan |
+| [OpenRouter](https://openrouter.ai) | Many AI models in one place | Some free models |
+| [Venice](https://venice.ai) | Chat and images with a privacy focus | Free plan |
+| [Overchat](https://overchat.ai) | Several AI models in one app | Check the site |
+| [juwel.ai](https://juwel.ai) | AI workspace in the browser, still in development | Check the site |
+| [Caveman](https://github.com/JuliusBrussee/caveman) | Shorter answers from coding agents, to save tokens. [More above](#in-the-spotlight-caveman) | Open source, Apache-2.0 |
+| [Ollama](https://github.com/ollama/ollama) | AI models on your own computer | Open source, MIT |
+| [LM Studio](https://lmstudio.ai) | AI models on your own computer, with a friendly window | Free |
+| [KoboldCpp](https://github.com/LostRuins/koboldcpp) | Story writing with a local model, one file to start | Open source, AGPL-3.0 |
+| [KoboldAI Lite](https://github.com/LostRuins/lite.koboldai.net) | Story writing in the browser, also through the AI Horde | Open source, AGPL-3.0 |
+| [Jina Reader](https://github.com/jina-ai/reader) | Turning a public web page into clean text for an AI | Open source, Apache-2.0 |
+| [Augmentoolkit](https://github.com/e-p-armstrong/augmentoolkit) | Making training data from your own texts | Open source, MIT |
+| [Synthetic Data Kit](https://github.com/meta-llama/synthetic-data-kit) | Making training data with a local model | Open source, MIT |
+| [AI music prompts skill](https://github.com/0xQuan93/ai-music-prompts-skill) | Better music prompts | Open source, MIT |
+
+## Characters and games
+
+| Tool | Good for | Cost |
+|---|---|---|
+| [SillyTavern](https://github.com/SillyTavern/SillyTavern) | Character chats with your own model | Open source, AGPL-3.0 |
+| [Character.AI](https://character.ai) | Quick character chats | Free plan |
+| [RisuAI](https://github.com/kwaroran/RisuAI) | Character chats, another way to test your cards | Open source, GPL-3.0 |
+| [Agnaistic](https://github.com/agnaistic/agnai) | Character chats with several people | Open source, AGPL-3.0 |
+| [Ginger](https://github.com/DominaeDev/ginger) | Making character cards on Windows | Open source, MIT |
+| [Chub](https://chub.ai) | Finding and sharing character cards. Has adult content | Free plan |
+| [Godot](https://godotengine.org) | Making games | Free, open source |
+| [Dialogue Manager](https://github.com/nathanhoad/godot_dialogue_manager) | Conversations in Godot games | Open source, MIT |
+| [Dialogic](https://github.com/dialogic-godot/dialogic) | Conversations and visual novels in Godot | Open source, MIT |
+| [Yarn Spinner for Godot](https://github.com/YarnSpinnerTool/YarnSpinner-Godot) | Branching stories in Godot | Open source, MIT |
+
+## Where to publish
+
+| Place | Good for |
+|---|---|
+| [AI Slop FM](https://www.aislop.fm/submit-ai-music) | Getting your song on the radio and rated by listeners |
+| [Slop TV](https://theslopshow.com/tv/) | Getting your video on a TV-style channel |
+| [AethrMusik](https://aethrmusik.com) | Streaming and selling music, AI music welcome |
+| [itch.io](https://itch.io) | Games |
+| [Ko-fi](https://ko-fi.com) | Tips and a small shop |
+| [Gumroad](https://gumroad.com) | Selling digital files. Takes a fee per sale |
+| [SoundCloud](https://soundcloud.com), [Audiomack](https://audiomack.com) | Music |
+| [Pixiv](https://www.pixiv.net), [DeviantArt](https://www.deviantart.com), [Pinterest](https://www.pinterest.com) | Images. Label AI work where the site asks for it |
+
+Some places don't want AI work. Bandcamp has been [reported to ban AI music](https://www.techradar.com/audio/audio-streaming/any-use-of-ai-tools-to-impersonate-other-artists-or-styles-is-strictly-prohibited-bandcamp-just-showed-spotify-how-easy-it-is-to-ban-ai-slop). Read the rules before you upload.
+
+## Promotion
+
+| Tool | Good for | Cost |
+|---|---|---|
+| [Buffer](https://buffer.com) | Scheduling posts | Free plan |
+| [YouTube Studio](https://studio.youtube.com) | Publishing and statistics | Free |
+| [Google Trends](https://trends.google.com) | Seeing what people search for | Free |
+| [Linktree](https://linktr.ee) | All your links on one page | Free plan |
+| [Carrd](https://carrd.co) | Simple one-page websites | Free plan |
+| [Microsoft Clarity](https://clarity.microsoft.com) | Seeing how visitors use your site | Free. Tell visitors about it |
+
+## Accessibility
+
+| Tool | Good for | Cost |
+|---|---|---|
+| [OpenDyslexic](https://opendyslexic.org) | A typeface that some people with dyslexia find easier to read | Free |
+
+## Our own free tools
+
+Made by Milscap (WSFM). They run in your browser or on your own computer.
+
+| Tool | Good for | Cost |
+|---|---|---|
+| [Hatchlands](https://pacslim.github.io/hatchlands/) | A small artificial-life game: hatch, teach and raise creatures. [Code](https://github.com/pacslim/hatchlands) | Free, open source, LGPL-2.1 |
+| [WSFM Magick Lab](https://pacslim.github.io/wsfm-magick-lab/) | Thirteen apps for divination, correspondences, light and sound. [Code](https://github.com/pacslim/wsfm-magick-lab) | Free |
+| [Character Card Tools](https://pacslim.github.io/character-card-tools/) | Making, checking and converting character cards. [Code](https://github.com/pacslim/character-card-tools) | Free |
+| [Still to Loop](https://github.com/pacslim/still-to-loop) | Turning a still picture into a looping animation | Free |
+| [Second Life and OpenSim scripts](https://github.com/pacslim/Secondlife-s-LSL-Scripts) | Characters who chat in your own OpenSim world | Free |
+
+## Bonus: repos for characters and prompts
+
+Found while building our own characters. Thank you to the makers.
+
+| Repo | Good for | Licence |
+|---|---|---|
+| [CharCardStudio](https://github.com/MMKAVERAPPA/SillyTavern-CharCardStudio) | Writing cards with AI inside SillyTavern | MIT |
+| [Character Card Skill](https://github.com/Ge0408/sillytavern-character-card-skill) | Teaching an AI agent to build cards | MIT |
+| [Card Maker Skill](https://github.com/shao24699-hue/sillytavern-card-maker-skill) | More ideas for card building | None given: look, don't copy |
+| [Character Generator](https://github.com/cha1latte/sillytavern-character-generator) | Generating cards in SillyTavern | MIT |
+| [CCEditor](https://github.com/lenML/CCEditor) | Editing cards in the browser | AGPL-3.0 |
+| [Card Spec V2](https://github.com/malfoyslastname/character-card-spec-v2) | How character cards work inside | None given |
+| [Card Spec V3](https://github.com/kwaroran/character-card-spec-v3) | The newer card format | MIT |
+| [Guided Generations](https://github.com/Samueras/GuidedGenerations-Extension) | Steering replies in SillyTavern | GPL-3.0 |
+| [LALib](https://github.com/LenAnderson/SillyTavern-LALib) | Extra script commands for SillyTavern | None given |
+| [AI Horde](https://github.com/Haidra-Org/AI-Horde) | The code behind the AI Horde | AGPL-3.0 |
+| [prompts.chat](https://github.com/f/prompts.chat) | A very large collection of prompts | Its own terms: read them first |

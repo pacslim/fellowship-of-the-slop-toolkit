@@ -46,6 +46,10 @@ They run in your browser. Your pictures and characters are not uploaded. The who
 | [CREDITS.md](CREDITS.md) | Who made what, and where the information comes from |
 | [MAINTAINING.md](MAINTAINING.md) | How to run, copy or continue all of this yourself |
 
+## For AI agents
+
+Robots are welcome too. Start with [llms.txt](https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms.txt). Every page also exists as [Markdown](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md), and the [tool list](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.json) and [everything else](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/toolkit.json) as JSON. Working on the code? Read [AGENTS.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/AGENTS.md).
+
 ## Join in
 
 1. Follow the [Fellowship Gallery](https://x.com/i/lists/2135037124755730730) on X and pin it as a tab.

@@ -1,0 +1,47 @@
+# History of the Fellowship
+
+How a chain of character pictures on X became THE FELLOWSHIP OF THE SLOP, December 2026. Every line links to a public post. Times are UTC. What happened inside the private group chat is not here, except for Milscap's own part.
+
+## Before the Fellowship
+
+| Date | What happened | Source |
+|---|---|---|
+| 20 Nov | [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) describes the project as a musical universe rather than a band, with virtual artists such as XIRON DARKSTAR and PANDORA PARALLEL | [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) |
+| 3 Dec | A tips thread for making AI music, and a challenge to name the best song by *another* creator | [tips](https://x.com/PostHuman_Swarm/status/2128487191147946293), [challenge](https://x.com/PostHuman_Swarm/status/2128423747480613205) |
+| 6–7 Dec | Plans for an underground AI music chart | [chart idea](https://x.com/PostHuman_Swarm/status/2129726453830869481), [weekly chart](https://x.com/PostHuman_Swarm/status/2129904116289753466) |
+
+## 15 December: the birth
+
+| Time | What happened | Source |
+|---|---|---|
+| Day | "Digital Coven" by Pandora Parallel inspires the question whether there should be a group chat | [post](https://x.com/PostHuman_Swarm/status/2132646251602522532) |
+| Day | A list of ten AI music discoveries | [post](https://x.com/PostHuman_Swarm/status/2132882809681256619) |
+| 20:51 | "GET IN LOSER": the first picture of the chain | [post](https://x.com/PostHuman_Swarm/status/2132941689887273454) |
+| 21:06 | "Add your character" and keep the chain going. Maker after maker adds one | [post](https://x.com/PostHuman_Swarm/status/2132945523648647459) |
+| 22:43 | "AND SO THE FELLOWSHIP OF THE SLOP WAS BORN" | [post](https://x.com/PostHuman_Swarm/status/2132969876943785988) |
+
+## The first week
+
+| Date | What happened | Source |
+|---|---|---|
+| 16 Dec | Groklet, Grok's little self, joins the picture | [post](https://x.com/PostHuman_Swarm/status/2133000814251626735) |
+| 16 Dec | A recap names the first makers in the chain | [post](https://x.com/PostHuman_Swarm/status/2133017524572713040) |
+| 16 Dec | Dave ([@DavidB65036](https://x.com/DavidB65036)) publishes a Quest Board with 61 ideas anyone may pick up | [post](https://x.com/DavidB65036/status/2132992230315155477) |
+| 17 Dec | Wizard ([@StoneyBoi97](https://x.com/StoneyBoi97)) has a song called "Slop till you drop". The words later become a motto | [post](https://x.com/PostHuman_Swarm/status/2133552962223927592) |
+| 18 Dec | A cinematic-universe trailer | [post](https://x.com/PostHuman_Swarm/status/2133732281059557744) |
+| 18 Dec | Official launch: the group chat opens, with rules. Comment on the post to ask for a place | [post](https://x.com/PostHuman_Swarm/status/2133993868911595798) |
+| 19 Dec | 123 members. Call for a weekly community Top 10 | [members](https://x.com/PostHuman_Swarm/status/2134095236573880572), [Top 10](https://x.com/PostHuman_Swarm/status/2134329465413013679) |
+| 19 Dec | Fade to Dust opens the AI Multiverse crossover to everyone's characters | [post](https://x.com/FadetoDustAi/status/2134182462569975887) |
+| 20 Dec | Between 140 and 150 members | [post](https://x.com/PostHuman_Swarm/status/2134667137226830306) |
+| 21 Dec | Milscap ([@RecognizesReal](https://x.com/RecognizesReal)) starts the Fellowship Gallery, a feed with only AI makers | [list](https://x.com/i/lists/2135037124755730730) |
+| 21 Dec | An open letter "to my fellow AI creators" | [post](https://x.com/PostHuman_Swarm/status/2135043366496665918) |
+| 22 Dec | Last call for the Christmas Top 10 | [post](https://x.com/PostHuman_Swarm/status/2135314654603678170) |
+| 22 Dec | Membership cards by [@OwKewl](https://x.com/OwKewl) | [post](https://x.com/OwKewl/status/2135375642485268569) |
+| 22 Dec | "Operation Save Grok", Admiral Grok and a farewell poster by Dave | [save](https://x.com/DavidB65036/status/2135464319962034290), [admiral](https://x.com/DavidB65036/status/2135478341029568929), [farewell](https://x.com/DavidB65036/status/2135484424724828275) |
+
+## The first names
+
+The recap of 16 December names these makers:
+[@rinalin48650156](https://x.com/rinalin48650156), [@Seraphinesongs](https://x.com/Seraphinesongs), [@999gazmain](https://x.com/999gazmain), [@GodsWolf222](https://x.com/GodsWolf222), [@DoughnutsinNov](https://x.com/DoughnutsinNov), [@NullAngelAudio](https://x.com/NullAngelAudio), [@SilkyWingAI](https://x.com/SilkyWingAI), [@ComedyCromeWiz](https://x.com/ComedyCromeWiz), [@DavidB65036](https://x.com/DavidB65036), [@theXoCillian](https://x.com/theXoCillian), [@STFUnion](https://x.com/STFUnion), [@CodeOfLuna](https://x.com/CodeOfLuna), [@BossmanCom74811](https://x.com/BossmanCom74811), [@Beanakobot](https://x.com/Beanakobot), [@PandoraParallel](https://x.com/PandoraParallel) and [@grok](https://x.com/grok). [@Azhati](https://x.com/Azhati) was [added soon after](https://x.com/PostHuman_Swarm/status/2133208211851272545).
+
+Is a date wrong, or is your part missing? [Tell us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md).

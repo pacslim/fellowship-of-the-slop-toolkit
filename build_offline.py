@@ -31,6 +31,7 @@ addEventListener('click', e => {
   else if (m && m[1] !== 'fellowship-offline') { e.preventDefault(); const to = '#' + m[1] + (m[2] ? '/' + m[2] : ''); location.hash === to ? go() : location.hash = to }
 });
 addEventListener('hashchange', go); go();
+addEventListener('load', () => { if (!location.hash.includes('/')) setTimeout(() => scrollTo(0, 0), 60) });
 """
 
 
@@ -45,7 +46,7 @@ def main():
         if '<main id="main">' not in t:
             apps[f.stem] = t
             continue
-        body = re.search(r'<main id="main">\n(.*?)\n</main>', t, re.S)[1].replace(SITE + '"', 'index.html"')
+        body = re.search(r'<main id="main">\n(.*?)\n</main>', t, re.S)[1].replace(SITE + '"', 'index.html"').replace(SITE + "images/", "images/")
         body = re.sub(r'src="(images/[^"]+)"', lambda m: used.setdefault(m[1], f'src="data:image/jpeg;base64,{b64(m[1])}"'), body)
         if f.stem == "index":
             body = re.sub(r'<a href="fellowship-offline\.html" download>.*?</a>\. ', "You are using it now. ", body).replace("Open it in any browser: the", "The")

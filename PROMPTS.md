@@ -118,6 +118,12 @@ masterpiece, best quality, storybook illustration, light novel cover art, {p}, a
 {p}, mid-1990s CD-ROM game box art, digitised photograph pushed into painted caricature, exaggerated facial features, wide-angle fisheye close-up, acid-bright neon colours, dirty deep shadows, harsh contrast, airbrushed 90s advertising illustration, grainy compressed full-motion-video texture, limited palette, grunge zine attitude ### clean, smooth, modern, 3d render, anime, minimalist, pastel, soft lighting, lowres, extra fingers, watermark, text, logo
 ```
 
+### Grungy cyberdeck · used
+Made for the pictures above these pages. We ran it with AlbedoBase XL on AI Horde. It is great at screens, cables and creatures, and hopeless at tacos: those came from Flux.1 Schnell.
+```
+{p}, homemade cyberpunk cyberdeck details, exposed cables, toggle switches, scratched metal, worn stickers without lettering, mid-1990s CD-ROM game box art, digitised photograph pushed into painted illustration, wide-angle lens, acid-bright neon green, magenta and violet on dirty deep shadows, harsh high contrast, airbrushed 90s advertising illustration, grainy compressed full-motion-video texture, grunge alternative rock zine attitude ### clean, minimalist, pastel, soft lighting, lowres, people, watermark, text, letters, logo, signature, frame, blurry
+```
+
 ### Cartoon meets real life · not tested
 ```
 {p}, live-action and animation hybrid film still, 1990s 35mm film grain, adult person in a real set, sharing the frame with a hand-drawn original cartoon character with bold ink outlines, flat bright colours and rubber-hose proportions, the cartoon casts real shadows and touches the real person, warm tungsten light, playful comedy ### celebrity, famous cartoon character, studio logo, brand, text, watermark, 3d render, anime, childlike, extra fingers, distorted face

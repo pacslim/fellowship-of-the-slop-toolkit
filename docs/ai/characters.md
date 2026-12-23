@@ -1,0 +1,38 @@
+# Characters
+
+## Free to use
+
+Milscap shares the characters of **NEON//SYNTAX** for your games, art, music and stories. Credit *Milscap, WSFM*.
+
+![Turnaround sheet with MIRA-V, REINA and KAIRO from the front, at an angle and from the back](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/neon-syntax.jpg)
+
+**[Open the NEON//SYNTAX pack](https://pacslim.github.io/neon-syntax/)** · [Download everything](https://github.com/pacslim/neon-syntax/archive/refs/heads/main.zip) · [GitHub](https://github.com/pacslim/neon-syntax)
+
+| Character | Who | Look | Card |
+|---|---|---|---|
+| **MIRA-V** | 22, synth and vocals. Radiant, earnest, easily flustered | Long translucent cyan-and-teal twin-tails, equalizer hair clips, white-and-teal vest with holographic sleeves | [PNG](https://github.com/pacslim/neon-syntax/blob/main/cards/mira-v.png) · [JSON](https://github.com/pacslim/neon-syntax/blob/main/cards/mira-v.json) |
+| **REINA** | 25, guitar and vocals. Sharp, dry, protective | Long crimson high ponytail, charcoal and crimson rock jacket with shoulder armour, crimson guitar | [PNG](https://github.com/pacslim/neon-syntax/blob/main/cards/reina.png) · [JSON](https://github.com/pacslim/neon-syntax/blob/main/cards/reina.json) |
+| **KAIRO** | 23, drum pads and rap. Cool, rhythmic, streetwise | Violet-and-indigo high braids, cropped violet jacket, cargo pants with straps, drum pads | [PNG](https://github.com/pacslim/neon-syntax/blob/main/cards/kairo.png) · [JSON](https://github.com/pacslim/neon-syntax/blob/main/cards/kairo.json) |
+| **REN** | 24, the phantom fourth voice. Calm, observant, loyal | Black hair with electric-blue highlights, obsidian and cobalt jacket with glowing seams | [PNG](https://github.com/pacslim/neon-syntax/blob/main/cards/ren.png) · [JSON](https://github.com/pacslim/neon-syntax/blob/main/cards/ren.json) |
+
+Also in the pack: a [band card](https://github.com/pacslim/neon-syntax/blob/main/cards/neon-syntax.png), a [lorebook](https://github.com/pacslim/neon-syntax/tree/main/lorebook), [character sheets](https://github.com/pacslim/neon-syntax/blob/main/CHARACTERS.md), [the world](https://github.com/pacslim/neon-syntax/blob/main/WORLD.md), [lyrics](https://github.com/pacslim/neon-syntax/blob/main/LYRICS.md), [picture and video prompts](https://github.com/pacslim/neon-syntax/blob/main/PROMPTS.md), a [storyboard](https://github.com/pacslim/neon-syntax/blob/main/STORYBOARD.md) and a [press kit](https://github.com/pacslim/neon-syntax/blob/main/PRESS_KIT.md).
+
+In the pictures MIRA-V resembles Hatsune Miku of Crypton Future Media. [Read this](https://github.com/pacslim/neon-syntax#licence) before you sell anything with her in it.
+
+## Seen around the Fellowship
+
+These belong to their makers. Enjoy them, and **ask before you use them**.
+
+| Character | Maker | About |
+|---|---|---|
+| Dawnix | Milscap, [@RecognizesReal](https://x.com/RecognizesReal) | Cyberpunk mad scientist from Weird Science 'N Freakin' Magick |
+| Alta, Jane …, Sophia, Pip and Manny | Dave, [@DavidB65036](https://x.com/DavidB65036) | The crew of [HOME ∞](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#home--by-dave) |
+| XIRON DARKSTAR, PANDORA PARALLEL, DOOMSCROLL OCCULTA, BLITZHEX | [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) | Virtual artists in one musical universe |
+| Faith L.C. | [@Faith_Lovecode](https://x.com/Faith_Lovecode) | Metal singer, with [music on AethrMusik](https://x.com/Faith_Lovecode/status/2134184778559590674) |
+| El Diablo | [@DoughnutsinNov](https://x.com/DoughnutsinNov) | Star of Doughnuts in November |
+| Maggie the magpie | [@TheWitchSaphire](https://x.com/TheWitchSaphire/status/2134022241406902547) | Saphire's familiar, who invites yours into a music video |
+| Buckminster Wellington III, "Buck Fiddy" | [@rallokNor](https://x.com/rallokNor/status/2134734076959391861) | Red-eyed backyard legend of Youngstown, with his own outlaw anthem |
+| Azhati | [@Azhati](https://x.com/Azhati) | Singer who has been a sorceress, a Disney-style princess and a Sister of Battle |
+| Galactic Kitten Force | [@Geza_belle](https://x.com/Geza_belle/status/2134451791672848816) | Space kittens in short episodes |
+
+Want your character here, or free for others to use? [Send it in](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/new/choose).

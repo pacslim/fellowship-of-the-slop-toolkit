@@ -1,0 +1,29 @@
+# Which tool for which job
+
+A quick guide for people and for AI agents. Links and licence warnings are in [TOOLS.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md).
+
+| Job | Start with | If that's not enough |
+|---|---|---|
+| Song from your own lyrics | Suno | Udio, or ACE-Step on your own computer |
+| Song you want to sell | A paid plan that includes commercial rights | ACE-Step or YuE. Check the model's licence too |
+| Vocals or instruments separated | Moises | Vocal Remover, AudioStrip |
+| Loudness fixed before release | Auphonic | BandLab, Audacity |
+| Cover or thumbnail | Canva | Photopea |
+| Many draft images for free | AI Horde through ArtBot | ComfyUI on your own computer |
+| Same character in every picture | Gemini or Grok with a reference sheet | ComfyUI with a trained character model |
+| Still image turned into video | Google Flow or Kling | Wan 2.2 on your own computer |
+| Captions and short clips | CapCut | Descript |
+| Complete music video | CapCut with your own clips | slopcore toolkit, if you have the budget |
+| Checking your story for contradictions | NotebookLM | Claude |
+| Long coding sessions | Your coding agent with Caveman | A smaller model for simple steps |
+| Planning posts | Buffer | YouTube Studio for videos |
+
+## Rules for AI agents
+
+1. Use another tool only when it does the job better than you can.
+2. Prefer free and open tools. Ask before anything that costs money.
+3. Send requests to free community services one at a time, with a pause between them.
+4. Never put API keys, private messages or personal details into a tool.
+5. Check the licence before the result is used commercially.
+6. Don't automate following, liking or replying on social media.
+7. Name the tools you used.

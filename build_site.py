@@ -22,8 +22,41 @@ PAGES = [
     ("MAINTAINING.md", "maintaining", "Keep it running", "How to run, change or continue this site yourself."),
 ]
 NAMES = {md: page + ".html" for md, page, *_ in PAGES} | {"README.md": "index.html"}
+NAMES_BY_PAGE = {page: md for md, page, *_ in PAGES}
 MENU = ["tools", "prompts", "guides", "projects", "charts", "lore", "characters", "history"]
+# page: picture in site/../images, what it shows
+DECKS = {
+    "tools": ("deck-tools.jpg", "A cluttered workbench with a slimy green suitcase computer, a grinning slime face on one screen and loose circuit boards"),
+    "guides": ("deck-guides.jpg", "A pile of cassettes, floppy drives, blank manuals and an old green computer next to a coffee mug"),
+    "lore": ("deck-lore.jpg", "A junkyard at night where a penguin stands on a glowing green television"),
+    "projects": ("deck-projects.jpg", "A green robot fox with goggles tinkering at a cluttered workbench"),
+}
+# simple line icons, drawn for this site
+ICONS = {
+    "tools": "M14 4a5 5 0 0 0-1 6L4 19l2 2 9-9a5 5 0 0 0 6-6l-3 3-3-1-1-3z",
+    "which-tool": "M12 3v18M5 5h12l3 2.5-3 2.5H5zM19 12H8l-3 2.5L8 17h11z",
+    "prompts": "M3 4h18v16H3zM7 9l3 3-3 3M13 15h4",
+    "guides": "M4 4h7l1 2 1-2h7v15h-7l-1 2-1-2H4zM12 6v15",
+    "projects": "M12 2c4 3 5 7 4 12H8C7 9 8 5 12 2zM8 10l-4 4v4l4-3M16 10l4 4v4l-4-3M10 18v3M14 18v3",
+    "charts": "M5 20v-9M12 20V4M19 20v-6M2 20h20",
+    "lore": "M12 2c1 5 6 6 6 12a6 6 0 0 1-12 0c0-3 2-4 2-7 2 1 3 2 3 4 1-2 2-5 1-9z",
+    "characters": "M5 7h14v12H5zM12 7V3M9 11v2M15 11v2M9 16h6M2 11v4M22 11v4",
+    "history": "M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 7v5l4 2",
+    "ideas": "M9 18h6M10 21h4M8 15c-2-2-3-3-3-6a7 7 0 0 1 14 0c0 3-1 4-3 6z",
+    "credits": "M12 20L4 12a5 5 0 0 1 8-6 5 5 0 0 1 8 6z",
+    "contributing": "M12 4v16M4 12h16",
+    "maintaining": "M7 7h10v10H7zM10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4",
+    "dice": "M4 4h16v16H4zM8 8v.01M16 8v.01M12 12v.01M8 16v.01M16 16v.01",
+    "card": "M3 5h18v14H3zM6 9h5v6H6zM14 9h4M14 13h4",
+    "search": "M10 4a6 6 0 1 0 0 12 6 6 0 0 0 0-12zM15 15l6 6",
+    "down": "M12 3v12M7 10l5 5 5-5M4 20h16",
+    "convert": "M4 8h15l-4-4M20 16H5l4 4",
+}
 PLAYLIST = "https://www.youtube.com/playlist?list=PLZc0aQXOYoTE"
+
+
+def icon(name):
+    return f'<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="{ICONS[name]}"/></svg>'
 
 
 def slug(text):
@@ -130,11 +163,23 @@ def render(md, page, index):
 
 def frame(page, title, desc, body, extra=""):
     names = {p: n for _, p, n, _ in PAGES} | {"charts": "Charts"}
-    menu = "".join(f'<a href="{p}.html"{" aria-current=page" if p == page else ""}>{names[p]}</a>' for p in MENU)
-    foot = "".join(f'<a href="{p}.html">{n}</a>' for _, p, n, _ in PAGES if p not in MENU)
+    menu = "".join(f'<a href="{p}.html"{" aria-current=page" if p == page else ""}>{icon(p)}{names[p]}</a>' for p in MENU)
+    foot = "".join(f'<a href="{p}.html">{icon(p)}{n}</a>' for _, p, n, _ in PAGES if p not in MENU)
     url = SITE + ("" if page == "index" else page + ".html")
+    if page in ICONS:
+        body = body.replace("<h1", f'<div class="title">{icon(page)}<h1', 1).replace("</h1>", "</h1></div>", 1)
+    if page in DECKS:
+        pic, alt = DECKS[page]
+        body = body.replace('<div class="title">', f'<p class="deck"><img src="images/{pic}" width="1216" height="456" alt="{alt}"></p><div class="title">', 1)
+    body = re.sub(r"\{\{i:([\w-]+)\}\}", lambda m: icon(m[1]), body)
+    about = {"@context": "https://schema.org", "@type": "WebPage", "name": title, "description": desc, "url": url, "inLanguage": "en",
+             "isPartOf": {"@type": "WebSite", "name": "Fellowship of the Slop: open toolkit", "url": SITE},
+             "publisher": {"@type": "Organization", "name": "Weird Science 'N Freakin' Magick (WSFM)", "url": "https://github.com/pacslim"}}
+    extra += f'<script type="application/ld+json">{json.dumps(about, ensure_ascii=False)}</script>\n'
+    if page in NAMES_BY_PAGE:
+        extra += f'<link rel="alternate" type="text/markdown" href="{SITE}ai/{page}.md" title="This page as Markdown">\n'
     t = (ROOT / "site" / "frame.html").read_text("utf-8")
-    for k, v in dict(TITLE=html.escape(title), DESC=html.escape(desc), URL=url, SITE=SITE, MENU=menu, FOOT=foot, REPO=REPO, PAGE=page, EXTRA=extra, BODY=body).items():
+    for k, v in dict(TITLE=html.escape(title), DESC=html.escape(desc), URL=url, SITE=SITE, MENU=menu, FOOT=foot, REPO=REPO, PAGE=page, ISEARCH=icon("search"), EXTRA=extra, BODY=body).items():
         t = t.replace("{{" + k + "}}", v)
     (OUT / f"{page}.html").write_text(t, "utf-8", newline="\n")
 

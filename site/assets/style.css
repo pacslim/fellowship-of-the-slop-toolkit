@@ -28,7 +28,7 @@ input[type=color]{padding:.2rem;height:2.7rem}
 .top nav a{color:var(--ink);text-decoration:none;padding:.3rem 0;border-bottom:3px solid transparent}
 .top nav a:hover,.top nav a[aria-current]{border-color:var(--slime)}
 .acts{display:flex;gap:.5rem}
-.acts button,.burger{padding:.3rem .7rem;font-size:.95rem}
+.acts button,.burger{white-space:nowrap;padding:.3rem .7rem;font-size:.95rem}
 .burger{display:none;margin-left:auto}
 
 main{padding:0 clamp(1rem,4vw,3rem) 4rem}
@@ -140,4 +140,22 @@ ol.top a{font-weight:700;overflow-wrap:anywhere}ol.top small{display:block;font-
 .drip{position:fixed;inset:0 0 auto;height:0;z-index:20;pointer-events:none;fill:#b8f53d;width:100%;animation:drip 4.5s ease-in-out}
 @keyframes drip{0%,100%{height:0}35%,65%{height:62vh}}
 @media (max-width:48rem){.lists{grid-template-columns:minmax(0,1fr)}ol.top li{grid-template-columns:2.4rem minmax(0,1fr)}ol.top li>span{grid-column:2}}
-@media print{.top,footer,.filter,pre button,.edit{display:none}}
+.i{width:1.15em;height:1.15em;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:miter;stroke-linecap:square;vertical-align:-.2em;margin-right:.45em}
+.top nav .i{display:none}
+.ways a .i{color:var(--slime)}
+.title{display:flex;align-items:center;gap:.9rem;margin:2.5rem 0 1rem}
+.title h1{margin:0}
+.title>.i{width:clamp(2rem,5vw,3.1rem);height:clamp(2rem,5vw,3.1rem);color:var(--slime);margin:0;stroke-width:1.6}
+.doc>.deck{position:relative;max-width:none;margin:2rem 0 0;border-radius:12px;overflow:hidden}
+.deck img{width:100%;aspect-ratio:8/3;object-fit:cover}
+.deck.tall img{aspect-ratio:2/1}
+.deck::after,.machine pre::after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(#0000 0 3px,#0002 3px 4px)}
+.deck+.title,.deck+h1{margin-top:1.4rem}
+.machine{--screw:radial-gradient(circle,var(--line) 0 4px,#0000 5px);background:var(--screw) 8px 8px/16px 16px no-repeat,var(--screw) calc(100% - 8px) 8px/16px 16px no-repeat,var(--screw) 8px calc(100% - 8px)/16px 16px no-repeat,var(--screw) calc(100% - 8px) calc(100% - 8px)/16px 16px no-repeat,var(--panel)}
+.machine pre{overflow:hidden}.machine pre code{color:var(--slime)}
+.reel{box-shadow:inset 0 3px 0 var(--line)}.reel[aria-pressed=true]{box-shadow:inset 0 3px 0 var(--slime)}
+.door input{font-family:ui-monospace,Consolas,monospace;letter-spacing:.04em}
+.top nav a{white-space:nowrap}
+@media (min-width:86rem){.top nav .i{display:inline-block;margin-right:.35em}}
+@media (max-width:64rem){.top nav .i{display:inline-block;color:var(--slime)}}
+@media print{.deck,.top,footer,.filter,pre button,.edit{display:none}}

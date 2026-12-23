@@ -12,7 +12,9 @@
 <meta property="og:type" content="website">
 <meta property="og:image" content="{{SITE}}images/muffin-patch.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<link rel="alternate" type="text/plain" href="{{SITE}}llms.txt" title="Guide for AI agents">
+{{EXTRA}}<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/atkinson-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/style.css">
 <script>try{const t=localStorage.theme;if(t)document.documentElement.dataset.theme=t}catch{}</script>
@@ -23,14 +25,14 @@
   <a class="brand" href="index.html">Fellowship <span>of the</span> Slop</a>
   <button class="burger" aria-expanded="false" aria-controls="menu">Menu</button>
   <nav id="menu">{{MENU}}</nav>
-  <div class="acts"><button id="find" title="Search (press /)">Search</button><button id="theme">Light</button></div>
+  <div class="acts"><button id="find" title="Search (press /)">{{ISEARCH}}Search</button><button id="theme">Light</button></div>
 </header>
 <main id="main">
 {{BODY}}
 </main>
 <footer>
   <p>Free tools, guides and stories, by and for people who make things with AI.</p>
-  <nav>{{FOOT}}<a href="{{REPO}}">Code on GitHub</a><a href="https://x.com/i/lists/2135037124755730730">Fellowship Gallery on X</a><a href="https://github.com/pacslim">More by WSFM</a><a class="taco" href="vault.html" aria-label="A suspicious taco" title="Just a taco">🌮</a></nav>
+  <nav>{{FOOT}}<a href="{{REPO}}">Code on GitHub</a><a href="https://x.com/i/lists/2135037124755730730">Fellowship Gallery on X</a><a href="https://github.com/pacslim">More by WSFM</a><a href="{{SITE}}llms.txt">For AI agents</a><a class="taco" href="vault.html" aria-label="A suspicious taco" title="Just a taco">🌮</a></nav>
   <p class="small">Started by Milscap and Dawnix (<a href="https://github.com/pacslim">WSFM</a>). Code: <a href="{{REPO}}/blob/main/LICENSE">MIT</a>. Our own texts: <a href="{{REPO}}/blob/main/LICENSE-CC-BY">CC BY 4.0</a>. Names and characters belong to their makers. This site sets no cookies and has no trackers. The YouTube player on the charts page only loads when you press it.</p>
 </footer>
 <dialog id="search" aria-label="Search">

@@ -32,6 +32,7 @@ Radio, TV, games, music and shows by makers around the Fellowship. Every entry h
 | [The Slop Show](https://theslopshow.com) | Slopcable Productions | Full-screen player where you vote AI clips up or down. |
 | [Blade of Darkness, retold](https://x.com/megatronagaming/status/2135197227132055798) | [@megatronagaming](https://x.com/megatronagaming) | Game scenes remade as animation with Kling. |
 | [Galactic Kitten Force](https://x.com/Geza_belle/status/2134451791672848816) | [@Geza_belle](https://x.com/Geza_belle) | Space kittens in short animated episodes. |
+| [Slop Park](https://www.youtube.com/watch?v=5Pe3hMB7E_0) | Mandelduck Studios, [@MandelDuck](https://x.com/MandelDuck) | Short AI comedy episodes that poke fun at tech and Hollywood. |
 | [Doughnuts in November](https://x.com/DoughnutsinNov) | [@DoughnutsinNov](https://x.com/DoughnutsinNov) | Series about El Diablo. Season one is on YouTube, with a 36-minute Christmas special. |
 | [Winter Wonders](https://x.com/SilkyWingAI/status/2134740432081076555) | [@SilkyWingAI](https://x.com/SilkyWingAI) | Winter clips in the making. Other posts by this maker can contain adult work. |
 | [NPC: is this a simulation?](https://x.com/pixieofficially/status/2135018976623329418) | Pixie | Music video made with Grok and HeyGen. |

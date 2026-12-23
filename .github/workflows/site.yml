@@ -18,7 +18,7 @@ jobs:
       BOT: -c user.name=github-actions[bot] -c user.email=41898282+github-actions[bot]@users.noreply.github.com
     steps:
       - uses: actions/checkout@v4
-      - run: python3 build_site.py && python3 build_offline.py
+      - run: python3 build_site.py && python3 build_ai.py && python3 build_offline.py
       - name: Save the new site
         run: |
           git add docs

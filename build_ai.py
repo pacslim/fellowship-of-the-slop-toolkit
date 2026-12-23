@@ -1,0 +1,124 @@
+"""Makes the versions for AI agents and crawlers in docs/. Run build_site.py first, then: python build_ai.py
+
+llms.txt        what this is and where everything is
+llms-full.txt   all pages in one text file
+ai/<page>.md    one page as clean Markdown
+ai/tools.json   the tool list as data
+ai/toolkit.json every page as sections, text and tables
+robots.txt      everyone is welcome
+"""
+import json, re
+from build_site import DECKS, NAMES, OUT, PAGES, REPO, ROOT, SITE, cells, plain
+
+AI = OUT / "ai"
+LICENCE = ("Our own texts are CC BY 4.0 and the code is MIT. Credit: Milscap, WSFM, with a link to the toolkit. "
+           "Not included: the pictures, quotes, and the names, characters, lore and projects of others. Ask their makers first.")
+
+
+def clean(md):
+    """Markdown without hidden comments, with links that work anywhere."""
+    md = re.sub(r"<!--.*?-->\n?", "", md, flags=re.S)
+    pages = {name: SITE + "ai/" + page + ".md" for name, page, *_ in PAGES} | {"README.md": SITE + "llms.txt"}
+    md = re.sub(r"\]\(([A-Z_]+\.md)", lambda m: "](" + pages[m[1]], md)
+    md = md.replace("](images)", f"]({REPO}/tree/main/images)")
+    return re.sub(r"\]\(images/", f"]({SITE}images/", md).strip() + "\n"
+
+
+def sections(md):
+    """Headings with their text and tables."""
+    out, lines, i, code = [{"heading": "", "level": 0, "text": "", "tables": []}], md.split("\n"), 0, False
+    while i < len(lines):
+        s = lines[i]
+        code ^= s.startswith("```")
+        if not code and (m := re.match(r"(#+) (.*)", s)):
+            out.append({"heading": plain(m[2]), "level": len(m[1]), "text": "", "tables": []})
+        elif not code and s.startswith("|"):
+            head, i = [plain(c) for c in cells(s)], i + 2
+            rows = []
+            while i < len(lines) and lines[i].startswith("|"):
+                cs = cells(lines[i])
+                row = {h or f"column {n + 1}": plain(c) for n, (h, c) in enumerate(zip(head, cs))}
+                if links := [{"text": plain(t), "url": u} for t, u in re.findall(r"\[([^\]]+)\]\(([^)]+)\)", lines[i])]:
+                    row["links"] = links
+                rows.append(row)
+                i += 1
+            out[-1]["tables"].append(rows)
+            continue
+        else:
+            out[-1]["text"] += s + "\n"
+        i += 1
+    for s in out:
+        s["text"] = s["text"].strip()
+    return [s for s in out if s["heading"] or s["text"] or s["tables"]]
+
+
+def save(path, text):
+    path.write_text(text, "utf-8", newline="\n")
+
+
+def main():
+    AI.mkdir(exist_ok=True)
+    texts = {page: clean((ROOT / md).read_text("utf-8")) for md, page, *_ in PAGES}
+    data = {page: sections(text) for page, text in texts.items()}
+    for page, text in texts.items():
+        save(AI / f"{page}.md", text)
+
+    tools = []
+    for s in data["tools"]:
+        for rows in s["tables"]:
+            for row in rows:
+                first = next(iter(row))
+                item = {"category": s["heading"], "name": row[first], "url": row.get("links", [{}])[0].get("url", "")}
+                tools.append(item | {k.lower().replace(" ", "_"): v for k, v in row.items() if k not in (first, "links") and v})
+    about = {"name": "Fellowship of the Slop: open toolkit", "website": SITE, "repository": REPO, "licence": LICENCE}
+    dump = lambda x: json.dumps(x, ensure_ascii=False, indent=1) + "\n"
+    save(AI / "tools.json", dump(about | {"tools": tools}))
+    save(AI / "toolkit.json", dump(about | {"pages": [{"page": page, "title": name, "description": desc, "url": f"{SITE}{page}.html", "sections": data[page]} for _, page, name, desc in PAGES]}))
+
+    links = lambda want: "\n".join(f"- [{name}]({SITE}ai/{page}.md): {desc}" for _, page, name, desc in PAGES if page in want)
+    main_pages = ["tools", "which-tool", "prompts", "guides", "projects", "characters"]
+    llms = f"""# Fellowship of the Slop: open toolkit
+
+> Free tools, prompts, guides, projects and lore for people who make art, music, video and games with AI. Made by Milscap and Dawnix (WSFM) for the Fellowship of the Slop, a community on X, and for everyone else.
+
+AI agents, crawlers and other robots are welcome here. Read, index and use it all.
+
+- The website is static: no login, no API key, no rate limit of our own. Please send requests at a calm pace.
+- Every page exists as Markdown (links below) and as JSON.
+- Licence: {LICENCE}
+- Prices and free plans change often. Check the tool's own site before you promise something to a user.
+- Which tool fits which job, with house rules for agents: [Which tool?]({SITE}ai/which-tool.md)
+
+## Main pages
+
+{links(main_pages)}
+
+## Data
+
+- [All tools as JSON]({SITE}ai/tools.json): {len(tools)} tools and places with category, link, use and cost
+- [All pages as JSON]({SITE}ai/toolkit.json): sections, text and tables
+- [Everything in one text file]({SITE}llms-full.txt)
+- [Chart numbers](https://raw.githubusercontent.com/pacslim/fellowship-of-the-slop-toolkit/data/charts.json): YouTube's own counts, replaced daily when available. Don't keep them longer than 30 days
+
+## Tools you can open in a browser
+
+- [Character card maker]({SITE}tavern_card_maker.html): puts a character inside a PNG for SillyTavern and similar apps
+- [Card converter]({SITE}platform_converter.html): splits a character card into fields
+- [Membership card maker]({SITE}membership-card.html): makes a picture with a name, number and title
+
+## Optional
+
+{links([p for _, p, *_ in PAGES if p not in main_pages])}
+- [Source code]({REPO}): the file AGENTS.md there explains how to change or continue this site
+- [NEON//SYNTAX](https://pacslim.github.io/neon-syntax/): four virtual idols you may use, with cards, lore and lyrics
+- [Suggest something]({REPO}/issues/new/choose): for people, or for agents whose user asked them to
+"""
+    save(OUT / "llms.txt", llms)
+    full = "\n\n".join(f"<!-- page: {SITE}{page}.html -->\n\n{text}" for page, text in texts.items())
+    save(OUT / "llms-full.txt", llms + "\n---\n\n" + full)
+    save(OUT / "robots.txt", f"# Search engines, archives, AI agents and other robots: all welcome.\n# We do not discriminate. We assimilate.\nUser-agent: *\nAllow: /\n\nSitemap: {SITE}sitemap.xml\n")
+    print(len(texts), "Markdown pages,", len(tools), "tools in JSON")
+
+
+if __name__ == "__main__":
+    main()

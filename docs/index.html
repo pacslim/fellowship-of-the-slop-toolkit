@@ -12,6 +12,9 @@
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/muffin-patch.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<link rel="alternate" type="text/plain" href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms.txt" title="Guide for AI agents">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Fellowship of the Slop · free toolkit for AI creators", "description": "Free tools, prompts, guides, projects and lore for people who make art, music, video and games with AI.", "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/", "inLanguage": "en", "isPartOf": {"@type": "WebSite", "name": "Fellowship of the Slop: open toolkit", "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/"}, "publisher": {"@type": "Organization", "name": "Weird Science 'N Freakin' Magick (WSFM)", "url": "https://github.com/pacslim"}}</script>
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/atkinson-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/style.css">
@@ -22,15 +25,15 @@
 <header class="top">
   <a class="brand" href="index.html">Fellowship <span>of the</span> Slop</a>
   <button class="burger" aria-expanded="false" aria-controls="menu">Menu</button>
-  <nav id="menu"><a href="tools.html">Tools</a><a href="prompts.html">Prompts</a><a href="guides.html">Guides</a><a href="projects.html">Projects</a><a href="charts.html">Charts</a><a href="lore.html">Lore</a><a href="characters.html">Characters</a><a href="history.html">History</a></nav>
-  <div class="acts"><button id="find" title="Search (press /)">Search</button><button id="theme">Light</button></div>
+  <nav id="menu"><a href="tools.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4a5 5 0 0 0-1 6L4 19l2 2 9-9a5 5 0 0 0 6-6l-3 3-3-1-1-3z"/></svg>Tools</a><a href="prompts.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v16H3zM7 9l3 3-3 3M13 15h4"/></svg>Prompts</a><a href="guides.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7l1 2 1-2h7v15h-7l-1 2-1-2H4zM12 6v15"/></svg>Guides</a><a href="projects.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c4 3 5 7 4 12H8C7 9 8 5 12 2zM8 10l-4 4v4l4-3M16 10l4 4v4l-4-3M10 18v3M14 18v3"/></svg>Projects</a><a href="charts.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20v-9M12 20V4M19 20v-6M2 20h20"/></svg>Charts</a><a href="lore.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c1 5 6 6 6 12a6 6 0 0 1-12 0c0-3 2-4 2-7 2 1 3 2 3 4 1-2 2-5 1-9z"/></svg>Lore</a><a href="characters.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14v12H5zM12 7V3M9 11v2M15 11v2M9 16h6M2 11v4M22 11v4"/></svg>Characters</a><a href="history.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 7v5l4 2"/></svg>History</a></nav>
+  <div class="acts"><button id="find" title="Search (press /)"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 4a6 6 0 1 0 0 12 6 6 0 0 0 0-12zM15 15l6 6"/></svg>Search</button><button id="theme">Light</button></div>
 </header>
 <main id="main">
 <section class="hero">
   <div>
     <h1>Free tools for weird, wonderful AI art</h1>
     <p>Everything the makers around the Fellowship of the Slop share in public: tools, prompts, guides, projects and a lot of lore.</p>
-    <div class="go"><a class="btn main-btn" href="tools.html">Browse the tools</a><button data-search>Search everything</button></div>
+    <div class="go"><a class="btn main-btn" href="tools.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4a5 5 0 0 0-1 6L4 19l2 2 9-9a5 5 0 0 0 6-6l-3 3-3-1-1-3z"/></svg>Browse the tools</a><button data-search><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 4a6 6 0 1 0 0 12 6 6 0 0 0 0-12zM15 15l6 6"/></svg>Search everything</button></div>
   </div>
   <figure><img src="images/muffin-patch.jpg" width="1248" height="832" alt="A neon bakery: Dawnix laughs, a man fires muffins from a toy blaster, a duck in a lab coat panics and Santa joins in"><figcaption>From the <a href="lore.html#the-great-muffin-war-by-milscap-and-dawnix">Great Muffin War</a>. Made by Grok for Milscap.</figcaption></figure>
 </section>
@@ -39,24 +42,24 @@
   <p>Get a picture idea in one click. Press a box to hold it, then spin the rest.</p>
   <div class="reels"></div>
   <pre><code></code></pre>
-  <div class="go"><button class="main-btn" data-spin>Spin</button><button data-copy>Copy the prompt</button></div>
+  <div class="go"><button class="main-btn" data-spin><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4zM8 8v.01M16 8v.01M12 12v.01M8 16v.01M16 16v.01"/></svg>Spin</button><button data-copy>Copy the prompt</button></div>
 </section>
 <section class="wide">
   <h2>Try something</h2>
   <ul class="ways three">
-    <li><a href="membership-card.html">Make your membership card</a><p>Pick a number and a title, add a picture, download it. After an idea by @OwKewl.</p></li>
-    <li><a href="tavern_card_maker.html">Make a character card</a><p>Puts your character inside a picture that SillyTavern and other apps can read.</p></li>
-    <li><a href="platform_converter.html">Convert a character card</a><p>Splits a card into fields, ready to paste.</p></li>
-    <li><a href="characters.html#free-to-use">Borrow a character</a><p>The four idols of NEON//SYNTAX, with cards, lore and lyrics.</p></li>
-    <li><a href="projects.html#open-to-join">Join a project</a><p>Crossovers, music videos and challenges that are open now.</p></li>
-    <li><a href="which-tool.html">Pick a tool for the job</a><p>One table: what you want to make, where to start.</p></li>
+    <li><a href="membership-card.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zM6 9h5v6H6zM14 9h4M14 13h4"/></svg>Make your membership card</a><p>Pick a number and a title, add a picture, download it. After an idea by @OwKewl.</p></li>
+    <li><a href="tavern_card_maker.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14v12H5zM12 7V3M9 11v2M15 11v2M9 16h6M2 11v4M22 11v4"/></svg>Make a character card</a><p>Puts your character inside a picture that SillyTavern and other apps can read.</p></li>
+    <li><a href="platform_converter.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h15l-4-4M20 16H5l4 4"/></svg>Convert a character card</a><p>Splits a card into fields, ready to paste.</p></li>
+    <li><a href="characters.html#free-to-use"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20L4 12a5 5 0 0 1 8-6 5 5 0 0 1 8 6z"/></svg>Borrow a character</a><p>The four idols of NEON//SYNTAX, with cards, lore and lyrics.</p></li>
+    <li><a href="projects.html#open-to-join"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c4 3 5 7 4 12H8C7 9 8 5 12 2zM8 10l-4 4v4l4-3M16 10l4 4v4l-4-3M10 18v3M14 18v3"/></svg>Join a project</a><p>Crossovers, music videos and challenges that are open now.</p></li>
+    <li><a href="which-tool.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M5 5h12l3 2.5-3 2.5H5zM19 12H8l-3 2.5L8 17h11z"/></svg>Pick a tool for the job</a><p>One table: what you want to make, where to start.</p></li>
   </ul>
   <h2>Read</h2>
   <ul class="ways">
-    <li><a href="prompts.html">Prompts and techniques</a><p>What we use ourselves, and what did not work.</p></li>
-    <li><a href="guides.html">Guides</a><p>Consistent characters, songs, clips, free promotion and AI teamwork.</p></li>
-    <li><a href="lore.html">Lore</a><p>HOME ∞, Admiral Grok, the AI Multiverse and Rule 10.</p></li>
-    <li><a href="history.html">History</a><p>From one picture on X to a community, with sources.</p></li>
+    <li><a href="prompts.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v16H3zM7 9l3 3-3 3M13 15h4"/></svg>Prompts and techniques</a><p>What we use ourselves, and what did not work.</p></li>
+    <li><a href="guides.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7l1 2 1-2h7v15h-7l-1 2-1-2H4zM12 6v15"/></svg>Guides</a><p>Consistent characters, songs, clips, free promotion and AI teamwork.</p></li>
+    <li><a href="lore.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c1 5 6 6 6 12a6 6 0 0 1-12 0c0-3 2-4 2-7 2 1 3 2 3 4 1-2 2-5 1-9z"/></svg>Lore</a><p>HOME ∞, Admiral Grok, the AI Multiverse and Rule 10.</p></li>
+    <li><a href="history.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 7v5l4 2"/></svg>History</a><p>From one picture on X to a community, with sources.</p></li>
   </ul>
   <h2>Meet the makers</h2>
   <div class="lists">
@@ -65,13 +68,13 @@
   </div>
   <p>See who is on top in the <a href="charts.html">Fellowship charts</a>, and post your own work with <strong>#FellowshipOfTheSlop</strong>.</p>
   <h2>Take it with you</h2>
-  <p><a href="fellowship-offline.html" download>Download this site as one file</a>. Open it in any browser: the pages, the slop machine and the card makers work without internet. All the code is <a href="https://github.com/pacslim/fellowship-of-the-slop-toolkit">on GitHub</a>, so anyone can <a href="maintaining.html">keep it running</a>.</p>
+  <p><a href="fellowship-offline.html" download><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"/></svg>Download this site as one file</a>. Open it in any browser: the pages, the slop machine and the card makers work without internet. All the code is <a href="https://github.com/pacslim/fellowship-of-the-slop-toolkit">on GitHub</a>, so anyone can <a href="maintaining.html">keep it running</a>.</p>
 </section>
 
 </main>
 <footer>
   <p>Free tools, guides and stories, by and for people who make things with AI.</p>
-  <nav><a href="which-tool.html">Which tool?</a><a href="ideas.html">Ideas</a><a href="credits.html">Credits</a><a href="contributing.html">Join in</a><a href="maintaining.html">Keep it running</a><a href="https://github.com/pacslim/fellowship-of-the-slop-toolkit">Code on GitHub</a><a href="https://x.com/i/lists/2135037124755730730">Fellowship Gallery on X</a><a href="https://github.com/pacslim">More by WSFM</a><a class="taco" href="vault.html" aria-label="A suspicious taco" title="Just a taco">🌮</a></nav>
+  <nav><a href="which-tool.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M5 5h12l3 2.5-3 2.5H5zM19 12H8l-3 2.5L8 17h11z"/></svg>Which tool?</a><a href="ideas.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M8 15c-2-2-3-3-3-6a7 7 0 0 1 14 0c0 3-1 4-3 6z"/></svg>Ideas</a><a href="credits.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20L4 12a5 5 0 0 1 8-6 5 5 0 0 1 8 6z"/></svg>Credits</a><a href="contributing.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M4 12h16"/></svg>Join in</a><a href="maintaining.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10H7zM10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4"/></svg>Keep it running</a><a href="https://github.com/pacslim/fellowship-of-the-slop-toolkit">Code on GitHub</a><a href="https://x.com/i/lists/2135037124755730730">Fellowship Gallery on X</a><a href="https://github.com/pacslim">More by WSFM</a><a href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms.txt">For AI agents</a><a class="taco" href="vault.html" aria-label="A suspicious taco" title="Just a taco">🌮</a></nav>
   <p class="small">Started by Milscap and Dawnix (<a href="https://github.com/pacslim">WSFM</a>). Code: <a href="https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE">MIT</a>. Our own texts: <a href="https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE-CC-BY">CC BY 4.0</a>. Names and characters belong to their makers. This site sets no cookies and has no trackers. The YouTube player on the charts page only loads when you press it.</p>
 </footer>
 <dialog id="search" aria-label="Search">

@@ -6,7 +6,7 @@ Everything behind this site is in this repository. If Milscap ever has to stop, 
 
 | What | When | How |
 |---|---|---|
-| Website, one-file version and wiki | After every change on the main branch | GitHub runs `.github/workflows/site.yml` |
+| Website, version for AI agents, one-file version and wiki | After every change on the main branch | GitHub runs `.github/workflows/site.yml` |
 | Charts | Once a day | GitHub runs `.github/workflows/charts.yml` and replaces the numbers |
 
 No computer at home has to be on. GitHub pauses the daily charts after 60 days without any change in the repository. Open the Actions tab and press Enable to start them again.
@@ -20,11 +20,16 @@ To build it on your own computer you only need Python 3:
 
 ```
 python build_site.py
+python build_ai.py
 python build_offline.py
 python build_wiki.py ../wiki
 ```
 
 The website is then in the folder `docs`. The page frame, colours and scripts are in `site`.
+
+## For AI agents and crawlers
+
+All robots are welcome. `build_ai.py` makes [llms.txt](https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms.txt), a Markdown and JSON version of every page, and `robots.txt`. Agents that work on this repository find their instructions in [AGENTS.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/AGENTS.md).
 
 ## Continue it as your own
 

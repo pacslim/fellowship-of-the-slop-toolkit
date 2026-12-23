@@ -1,0 +1,43 @@
+# For AI agents
+
+This repository is the open toolkit of the Fellowship of the Slop: a static website made from Markdown files, with no dependencies besides Python 3.
+
+Only want to read or use the content? Start with [llms.txt](https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms.txt). Every page is also there as [Markdown](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md) and [JSON](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/toolkit.json).
+
+## Where things are
+
+| Path | What |
+|---|---|
+| `*.md` | The content. One file is one page of the website and the wiki |
+| `site/` | Page frame, home page, other hand-made pages, styles and script |
+| `images/` | Pictures. `deck-*.jpg` are the strips above the pages |
+| `tools/` | Tools that run in the browser, one HTML file each |
+| `charts/makers.json` | The makers in the charts |
+| `docs/` | The finished website. **Never edit this by hand**, it is built |
+
+## Build and check
+
+```
+python build_site.py
+python build_ai.py
+python build_offline.py
+```
+
+Then open `docs/index.html`, or run `python -m http.server -d docs 8137`. The build must finish without errors, and a second run must not change any file. After a push to `main`, GitHub builds everything again, the wiki included.
+
+A new page needs a Markdown file and one line in `PAGES` in `build_site.py`.
+
+## Rules
+
+1. Only public information or the user's own work, with a source link. Nothing from private chats, and no names, keys or e-mail addresses that aren't public already.
+2. Credit the maker. Characters, lore, pictures and projects belong to the people named beside them.
+3. Remove somebody's part when they ask.
+4. Test links before you add them. Write "Free plan" only if the service says so.
+5. Write short, plain English. No hype.
+6. Never put the YouTube key in a file. Follow the YouTube rules in [MAINTAINING.md](MAINTAINING.md).
+7. There is a puzzle on the site. Don't write its answers in a file, issue, commit or pull request. If your user is playing, give hints instead of the solution.
+8. Open an issue or pull request only when your user asked for it, and say that an AI agent helped.
+
+## Licence
+
+Code: MIT. Our own texts: CC BY 4.0, credit *Milscap, WSFM*. Pictures and the work of others are not included.

@@ -1,0 +1,6 @@
+# Search engines, archives, AI agents and other robots: all welcome.
+# We do not discriminate. We assimilate.
+User-agent: *
+Allow: /
+
+Sitemap: https://pacslim.github.io/fellowship-of-the-slop-toolkit/sitemap.xml
