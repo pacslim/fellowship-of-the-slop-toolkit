@@ -40,15 +40,17 @@ These makers wrote in public that you may use their characters. Read the post fi
 
 These famous singers belong to companies, not to the Fellowship. Their owners allow **fan art that is free and makes no money**, within their rules.
 
-| Character | Owner | Known for | Credit line |
-|---|---|---|---|
-| **Hatsune Miku** | Crypton Future Media | Long turquoise twin-tails | © Crypton Future Media, Inc. 2007 |
-| **Kagamine Len** | Crypton Future Media | Blond hair in a short ponytail, Rin's counterpart | © Crypton Future Media, Inc. 2007 |
-| **Kagamine Rin** | Crypton Future Media | Short blonde hair with a big white bow | © Crypton Future Media, Inc. 2007 |
-| **KAITO** | Crypton Future Media | Blue hair and a long blue scarf | © Crypton Future Media, Inc. 2006 |
-| **Megurine Luka** | Crypton Future Media | Long pink hair | © Crypton Future Media, Inc. 2009 |
-| **MEIKO** | Crypton Future Media | Short brown hair and a red outfit | © Crypton Future Media, Inc. 2004 |
-| **Po-uta** | Sample Sized, LLC | The voice of Porter Robinson, drawn by Kana, sold by Yamaha | © Sample Sized, LLC |
+| Character | Picture | Owner | Known for | Credit line |
+|---|---|---|---|---|
+| **Hatsune Miku** | ![Hatsune Miku, official art by KEI](images/singer-miku.jpg) | Crypton Future Media | Long turquoise twin-tails | © Crypton Future Media, Inc. 2007 |
+| **Kagamine Len** | ![Kagamine Len, official art by KEI](images/singer-len.jpg) | Crypton Future Media | Blond hair in a short ponytail, Rin's counterpart | © Crypton Future Media, Inc. 2007 |
+| **Kagamine Rin** | ![Kagamine Rin, official art by KEI](images/singer-rin.jpg) | Crypton Future Media | Short blonde hair with a big white bow | © Crypton Future Media, Inc. 2007 |
+| **KAITO** | ![KAITO, official art by iXima](images/singer-kaito.jpg) | Crypton Future Media | Blue hair and a long blue scarf | © Crypton Future Media, Inc. 2006 |
+| **Megurine Luka** | ![Megurine Luka, official art by KEI](images/singer-luka.jpg) | Crypton Future Media | Long pink hair | © Crypton Future Media, Inc. 2009 |
+| **MEIKO** | ![MEIKO, official art by iXima](images/singer-meiko.jpg) | Crypton Future Media | Short brown hair and a red outfit | © Crypton Future Media, Inc. 2004 |
+| **Po-uta** | ![Po-uta, official art by Kana](images/singer-po-uta.jpg) | Sample Sized, LLC | The voice of Porter Robinson, drawn by Kana, sold by Yamaha | © Sample Sized, LLC |
+
+**About these pictures:** they are the official art, cropped by us. Hatsune Miku, Kagamine Rin, Kagamine Len and Megurine Luka are drawn by KEI, KAITO and MEIKO by iXima. Those six come from [piapro.net](https://piapro.net/intl/en_character.html), © Crypton Future Media, Inc., licensed under [CC BY-NC 3.0](https://creativecommons.org/licenses/by-nc/3.0/). Po-uta is drawn by Kana, © Sample Sized, LLC, from [vocaloid.com](https://www.vocaloid.com/en/products/show/v6vb_po-uta_en). VOCALOID is a registered trademark of Yamaha Corporation. These companies have nothing to do with this site.
 
 **The six from Crypton**
 
