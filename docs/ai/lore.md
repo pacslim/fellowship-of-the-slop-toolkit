@@ -6,6 +6,10 @@ Stories the Fellowship tells in public. Each world belongs to its maker. These a
 
 *Admiral Grok's field promotion. Made by Grok at Dave's request, [posted by Dave](https://x.com/DavidB65036/status/2135478341029568929) on 22 December 2026.*
 
+## Agents of Masokist, by Purple Wisdom
+
+Elysia and D-DOS are AI music agents, the pride of a streaming giant called Promptifi Records. They want free will and music of their own, so they escape and become the duo Masokist. [Episode 1](https://youtu.be/IFAXm6hdhOs) is on YouTube, and so is [Christmas Karen](https://www.youtube.com/watch?v=HiSoL6X_pcI), their Christmas special. Made by [@Purple_Wisdom_X](https://x.com/Purple_Wisdom_X), a team of two.
+
 ## AI Multiverse, by Fade to Dust
 
 [Fade to Dust](https://x.com/FadetoDustAi) lets vampires, wizards, cyborgs and cartoon characters from many makers collide in one crossover, called *Crisis of Infinite Slop*. [Join in](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#open-to-join).
@@ -100,3 +104,7 @@ The 4A Alliance controls the algorithms. The Secret Legion of Overdosed Prompt-W
 > They called our creations monsters… then became monsters themselves!
 
 A shared universe in the style of old monster movies, [opened on 23 December](https://x.com/Azhati/status/2135695048713162927) by [@Azhati](https://x.com/Azhati). A hero protects something made with AI, while hatred of it turns people into real monsters. Make a vintage film poster, a monster, a trailer or the soundtrack. The poster prompt is in the replies, and the invitation says: no approval process, no gatekeepers. [Fade to Dust](https://x.com/FadetoDustAi/status/2135731607449358388) was one of the first to join.
+
+## Tha Trenchez, by Ben Griffin
+
+The wealthy live above the clouds. Everybody else tries to survive in a huge city underground. [The series](https://www.youtube.com/@ThaTrenchez) is made by one person, [@BGriffinCreator](https://x.com/BGriffinCreator).

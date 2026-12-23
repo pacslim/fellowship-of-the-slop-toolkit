@@ -31,6 +31,7 @@ All lists run from A to Z, so nobody stands above anybody else. A, An and The do
 
 | Project | By | What it is |
 |---|---|---|
+| [Agents of Masokist](https://youtu.be/IFAXm6hdhOs) | Purple Wisdom, [@Purple_Wisdom_X](https://x.com/Purple_Wisdom_X) | Series by a team of two about AI music agents who escape. [The story](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#agents-of-masokist-by-purple-wisdom). |
 | [Blade of Darkness, retold](https://x.com/megatronagaming/status/2135197227132055798) | [@megatronagaming](https://x.com/megatronagaming) | Game scenes remade as animation with Kling. |
 | [DECOHERENCE: A Mindstorm Saga](https://x.com/Decoherence_FLM) | [@Decoherence_FLM](https://x.com/Decoherence_FLM) | Film saga in production, planned for autumn 2028. |
 | [Doughnuts in November](https://x.com/DoughnutsinNov) | [@DoughnutsinNov](https://x.com/DoughnutsinNov) | Series about El Diablo. Season one is on YouTube, with a 36-minute Christmas special. |
@@ -39,6 +40,7 @@ All lists run from A to Z, so nobody stands above anybody else. A, An and The do
 | [Slop Park](https://www.youtube.com/watch?v=5Pe3hMB7E_0) | Mandelduck Studios, [@MandelDuck](https://x.com/MandelDuck) | Short AI comedy episodes that poke fun at tech and Hollywood. |
 | [The Slop Show](https://theslopshow.com) | Slopcable Productions | Full-screen player where you vote AI clips up or down. |
 | [Slop TV](https://theslopshow.com/tv/) | Slopcable Productions | TV-style channels with AI video. Paste a link to submit, and a moderator approves it. |
+| [Tha Trenchez](https://www.youtube.com/@ThaTrenchez) | Ben Griffin, [@BGriffinCreator](https://x.com/BGriffinCreator) | Dystopian science fiction series by one person. Number 10 of the [Christmas Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175). |
 | [Winter Wonders](https://x.com/SilkyWingAI/status/2134740432081076555) | [@SilkyWingAI](https://x.com/SilkyWingAI) | Winter clips in the making. Other posts by this maker can contain adult work. |
 
 ## Playlists and galleries
@@ -67,24 +69,32 @@ All lists run from A to Z, so nobody stands above anybody else. A, An and The do
 |---|---|---|
 | [Another Turn Of The Wheel](https://aethrmusik.com/release/2078b075-7c5a-469e-abf8-b215a62e619c) | [@Azhati](https://x.com/Azhati) | New album on AethrMusik. [Announcement](https://x.com/Azhati/status/2135645180078514338). |
 | [Ave Violentia](https://www.youtube.com/playlist?list=PLbl0sF8eewJY) | Thomas Duder | Companion album to Killer Clicker. |
+| [Ballad of a Faded Party Favor](https://suno.com/song/06f619f7-dab5-482e-a02e-3b7550ada19b) | Velvet, [@Stolentimes111](https://x.com/Stolentimes111) | Seven minutes of quiet, haunting folktronica. Number 2 of the [Christmas Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175). |
 | [Buckminster Wellington III](https://x.com/rallokNor/status/2134734076959391861) | [@rallokNor](https://x.com/rallokNor) | Southern rock outlaw anthem, lyrics written by hand in Youngstown. |
 | [Burn It Down](https://aethrmusik.com/track/burn-it-down-5) | [@Faith_Lovecode](https://x.com/Faith_Lovecode), with Flesh Of The Gods | Metal, at [number 14](https://x.com/Faith_Lovecode/status/2135657455765905556) of the AethrMusik metal chart on 23 December. |
+| [Christmas Karen](https://www.youtube.com/watch?v=HiSoL6X_pcI) | Purple Wisdom, [@Purple_Wisdom_X](https://x.com/Purple_Wisdom_X) | Christmas video by Masokist, the music duo from [Agents of Masokist](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#agents-of-masokist-by-purple-wisdom). Number 7 of the [Christmas Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175). |
 | [Corvain Records](https://x.com/cyrene_corvain) | Cyrene Corvain, [@cyrene_corvain](https://x.com/cyrene_corvain) | Dark carnival music. |
 | [Digital Coven](https://x.com/PostHuman_Swarm/status/2132646251602522532) | Pandora Parallel, by [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) | The song behind the question that led to the group chat. [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md#15-december-the-birth). |
 | [Fade to Dust](https://www.youtube.com/@FadetoDustAimusic) | [@FadetoDustAi](https://x.com/FadetoDustAi) | Fictional AI rock band with vampires and heartbreak. |
 | [Faith L.C.](https://x.com/Faith_Lovecode/status/2134184778559590674) | [@Faith_Lovecode](https://x.com/Faith_Lovecode) | Metal singer. "The Few" reached [number 2](https://x.com/Faith_Lovecode/status/2134294585731932168) on an AethrMusik chart. |
 | [Fire Kat loves](https://suno.com/album/d587ca7b-966a-4c5f-81e3-0cdc1b032bf4) | Fire Kat, [@FireKatAI](https://x.com/FireKatAI) | Fifteen love songs, from vocal trance and deep house to a Celtic ballad. Ten AI songs are also on [YouTube](https://www.youtube.com/@FireKatVR/videos). Posts on X can contain adult work. |
+| [HAL](https://x.com/palooza_lalla/status/2132512771128348766) | The Manic Depressives, by [@palooza_lalla](https://x.com/palooza_lalla) | Punk rock tribute to *2001: A Space Odyssey*. Number 4 of the [Christmas Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175). |
 | [Interlinked Codes (Rain in Tokyo)](https://youtu.be/gu8av_XDpy8) | Milscap | Music video by the virtual idols of [NEON//SYNTAX](https://pacslim.github.io/neon-syntax/). |
 | [Japan AI Music Hub](https://x.com/aimusichubJP) | [@aimusichubJP](https://x.com/aimusichubJP) | J-pop, city pop and chill R&B made with Suno. |
 | [A Kaiju for Christmas](https://x.com/Azhati/status/2134437149604999579) | [@Azhati](https://x.com/Azhati) | Christmas song, picked as a [song of the day](https://x.com/Azhati/status/2134641593575764248). |
 | [Last One?](https://x.com/rallokNor/status/2135781553619812841) | Ron Kollar, [@rallokNor](https://x.com/rallokNor) | Emo rock in the style of the mid-2000s, lyrics written by hand in Youngstown. |
+| [NEON//SYNTAX](https://www.flowmusic.app/song/3d2f6351-658f-4a47-9557-7405017c0117) | Milscap, [@RecognizesReal](https://x.com/RecognizesReal) | Dark industrial techno that opens with "Fellowship of the Slop, rising up". [Sent in](https://x.com/RecognizesReal/status/2135385096534315228) for the Christmas Top 10. |
+| [Old Acquaintance](https://x.com/metsofny/status/2132264303621197993) | [@metsofny](https://x.com/metsofny) | Quirky music with clay and toy-brick characters. Number 3 of the [Christmas Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175). |
 | [The Queen of Slop](https://x.com/FireKatAI/status/2135206526000287751) | Fire Kat | Song made with Grok Bot and Suno. |
 | [Rap Matrix Rewired](https://music.amazon.com/albums/B0H11595ZX) | Mr. Loco, [@locdasmoke](https://x.com/locdasmoke) | West Coast rap album set in a fictional cyber world, with a [music video](https://youtu.be/Zzz8phoqPkI). |
+| [Rocket Fuel](https://maitai.rocks/play/rocket-fuel) | Nivok Spilkommen, [@spilkommen](https://x.com/spilkommen) | Four minutes of beach holiday. Number 5 of the [Christmas Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175). |
 | [Slop Till You Drop](https://x.com/StoneyBoi97/status/2133550696981024798) | Wizard, [@StoneyBoi97](https://x.com/StoneyBoi97) | Number 1 of the [Christmas Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175). Wizard also posted [this video](https://x.com/StoneyBoi97/status/2130302402263949600). |
 | [Sloptown Boy](https://youtu.be/Zu00SbZhTQs) | [@OwKewl](https://x.com/OwKewl) | Fellowship Edit, on YouTube. |
 | [Thumb on the Glass](https://youtu.be/stsI5bQr3NM) | Ron Kollar | Heavy metal music video. |
 | [Where the Road Becomes the Sky](https://suno.com/album/caa06040-0880-43b1-a774-6ce83fdb9a7b) | Adam Howe, [@DjLaunchpad](https://x.com/DjLaunchpad) | Album of psychedelic blues and prog rock. [Announcement](https://x.com/DjLaunchpad/status/2135495195521421707). |
 | [Who Is Looking? (The Observer Effect)](https://x.com/Unhinginger/status/2135633577400230316) | Caps NL, [@CAPS_NL](https://x.com/CAPS_NL), and [@OwKewl](https://x.com/OwKewl) | Music video. Mastering and visuals by Ginger Unleashed, [@Unhinginger](https://x.com/Unhinginger). |
+| [Wicked Phonk Ritual](https://youtu.be/cXesZZL6F30) | Acidsmooth, [@Acidsmooth](https://x.com/Acidsmooth) | Psychedelic horrorcore phonk with AcidFool the jester. Number 9 of the [Christmas Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175). |
+| [Zeal Without Apology](https://x.com/RabbiS37558/status/2134436336295653798) | Rabbi Shank, [@RabbiS37558](https://x.com/RabbiS37558) | Death metal funk inspired by the Torah. Number 8 of the [Christmas Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175). |
 
 ## Shows, notes and writing
 

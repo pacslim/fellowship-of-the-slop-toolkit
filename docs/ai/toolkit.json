@@ -2371,6 +2371,25 @@
      "tables": [
       [
        {
+        "Project": "Agents of Masokist",
+        "By": "Purple Wisdom, @Purple_Wisdom_X",
+        "What it is": "Series by a team of two about AI music agents who escape. The story.",
+        "links": [
+         {
+          "text": "Agents of Masokist",
+          "url": "https://youtu.be/IFAXm6hdhOs"
+         },
+         {
+          "text": "@Purple_Wisdom_X",
+          "url": "https://x.com/Purple_Wisdom_X"
+         },
+         {
+          "text": "The story",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#agents-of-masokist-by-purple-wisdom"
+         }
+        ]
+       },
+       {
         "Project": "Blade of Darkness, retold",
         "By": "@megatronagaming",
         "What it is": "Game scenes remade as animation with Kling.",
@@ -2479,6 +2498,25 @@
          {
           "text": "Slop TV",
           "url": "https://theslopshow.com/tv/"
+         }
+        ]
+       },
+       {
+        "Project": "Tha Trenchez",
+        "By": "Ben Griffin, @BGriffinCreator",
+        "What it is": "Dystopian science fiction series by one person. Number 10 of the Christmas Top 10.",
+        "links": [
+         {
+          "text": "Tha Trenchez",
+          "url": "https://www.youtube.com/@ThaTrenchez"
+         },
+         {
+          "text": "@BGriffinCreator",
+          "url": "https://x.com/BGriffinCreator"
+         },
+         {
+          "text": "Christmas Top 10",
+          "url": "https://x.com/PostHuman_Swarm/status/2135786760651133175"
          }
         ]
        },
@@ -2701,6 +2739,25 @@
         ]
        },
        {
+        "Project": "Ballad of a Faded Party Favor",
+        "By": "Velvet, @Stolentimes111",
+        "What it is": "Seven minutes of quiet, haunting folktronica. Number 2 of the Christmas Top 10.",
+        "links": [
+         {
+          "text": "Ballad of a Faded Party Favor",
+          "url": "https://suno.com/song/06f619f7-dab5-482e-a02e-3b7550ada19b"
+         },
+         {
+          "text": "@Stolentimes111",
+          "url": "https://x.com/Stolentimes111"
+         },
+         {
+          "text": "Christmas Top 10",
+          "url": "https://x.com/PostHuman_Swarm/status/2135786760651133175"
+         }
+        ]
+       },
+       {
         "Project": "Buckminster Wellington III",
         "By": "@rallokNor",
         "What it is": "Southern rock outlaw anthem, lyrics written by hand in Youngstown.",
@@ -2731,6 +2788,29 @@
          {
           "text": "number 14",
           "url": "https://x.com/Faith_Lovecode/status/2135657455765905556"
+         }
+        ]
+       },
+       {
+        "Project": "Christmas Karen",
+        "By": "Purple Wisdom, @Purple_Wisdom_X",
+        "What it is": "Christmas video by Masokist, the music duo from Agents of Masokist. Number 7 of the Christmas Top 10.",
+        "links": [
+         {
+          "text": "Christmas Karen",
+          "url": "https://www.youtube.com/watch?v=HiSoL6X_pcI"
+         },
+         {
+          "text": "@Purple_Wisdom_X",
+          "url": "https://x.com/Purple_Wisdom_X"
+         },
+         {
+          "text": "Agents of Masokist",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#agents-of-masokist-by-purple-wisdom"
+         },
+         {
+          "text": "Christmas Top 10",
+          "url": "https://x.com/PostHuman_Swarm/status/2135786760651133175"
          }
         ]
        },
@@ -2822,6 +2902,25 @@
         ]
        },
        {
+        "Project": "HAL",
+        "By": "The Manic Depressives, by @palooza_lalla",
+        "What it is": "Punk rock tribute to 2001: A Space Odyssey. Number 4 of the Christmas Top 10.",
+        "links": [
+         {
+          "text": "HAL",
+          "url": "https://x.com/palooza_lalla/status/2132512771128348766"
+         },
+         {
+          "text": "@palooza_lalla",
+          "url": "https://x.com/palooza_lalla"
+         },
+         {
+          "text": "Christmas Top 10",
+          "url": "https://x.com/PostHuman_Swarm/status/2135786760651133175"
+         }
+        ]
+       },
+       {
         "Project": "Interlinked Codes (Rain in Tokyo)",
         "By": "Milscap",
         "What it is": "Music video by the virtual idols of NEON//SYNTAX.",
@@ -2886,6 +2985,44 @@
         ]
        },
        {
+        "Project": "NEON//SYNTAX",
+        "By": "Milscap, @RecognizesReal",
+        "What it is": "Dark industrial techno that opens with \"Fellowship of the Slop, rising up\". Sent in for the Christmas Top 10.",
+        "links": [
+         {
+          "text": "NEON//SYNTAX",
+          "url": "https://www.flowmusic.app/song/3d2f6351-658f-4a47-9557-7405017c0117"
+         },
+         {
+          "text": "@RecognizesReal",
+          "url": "https://x.com/RecognizesReal"
+         },
+         {
+          "text": "Sent in",
+          "url": "https://x.com/RecognizesReal/status/2135385096534315228"
+         }
+        ]
+       },
+       {
+        "Project": "Old Acquaintance",
+        "By": "@metsofny",
+        "What it is": "Quirky music with clay and toy-brick characters. Number 3 of the Christmas Top 10.",
+        "links": [
+         {
+          "text": "Old Acquaintance",
+          "url": "https://x.com/metsofny/status/2132264303621197993"
+         },
+         {
+          "text": "@metsofny",
+          "url": "https://x.com/metsofny"
+         },
+         {
+          "text": "Christmas Top 10",
+          "url": "https://x.com/PostHuman_Swarm/status/2135786760651133175"
+         }
+        ]
+       },
+       {
         "Project": "The Queen of Slop",
         "By": "Fire Kat",
         "What it is": "Song made with Grok Bot and Suno.",
@@ -2912,6 +3049,25 @@
          {
           "text": "music video",
           "url": "https://youtu.be/Zzz8phoqPkI"
+         }
+        ]
+       },
+       {
+        "Project": "Rocket Fuel",
+        "By": "Nivok Spilkommen, @spilkommen",
+        "What it is": "Four minutes of beach holiday. Number 5 of the Christmas Top 10.",
+        "links": [
+         {
+          "text": "Rocket Fuel",
+          "url": "https://maitai.rocks/play/rocket-fuel"
+         },
+         {
+          "text": "@spilkommen",
+          "url": "https://x.com/spilkommen"
+         },
+         {
+          "text": "Christmas Top 10",
+          "url": "https://x.com/PostHuman_Swarm/status/2135786760651133175"
          }
         ]
        },
@@ -3003,6 +3159,44 @@
          {
           "text": "@Unhinginger",
           "url": "https://x.com/Unhinginger"
+         }
+        ]
+       },
+       {
+        "Project": "Wicked Phonk Ritual",
+        "By": "Acidsmooth, @Acidsmooth",
+        "What it is": "Psychedelic horrorcore phonk with AcidFool the jester. Number 9 of the Christmas Top 10.",
+        "links": [
+         {
+          "text": "Wicked Phonk Ritual",
+          "url": "https://youtu.be/cXesZZL6F30"
+         },
+         {
+          "text": "@Acidsmooth",
+          "url": "https://x.com/Acidsmooth"
+         },
+         {
+          "text": "Christmas Top 10",
+          "url": "https://x.com/PostHuman_Swarm/status/2135786760651133175"
+         }
+        ]
+       },
+       {
+        "Project": "Zeal Without Apology",
+        "By": "Rabbi Shank, @RabbiS37558",
+        "What it is": "Death metal funk inspired by the Torah. Number 8 of the Christmas Top 10.",
+        "links": [
+         {
+          "text": "Zeal Without Apology",
+          "url": "https://x.com/RabbiS37558/status/2134436336295653798"
+         },
+         {
+          "text": "@RabbiS37558",
+          "url": "https://x.com/RabbiS37558"
+         },
+         {
+          "text": "Christmas Top 10",
+          "url": "https://x.com/PostHuman_Swarm/status/2135786760651133175"
          }
         ]
        }
@@ -3301,6 +3495,12 @@
      "tables": []
     },
     {
+     "heading": "Agents of Masokist, by Purple Wisdom",
+     "level": 2,
+     "text": "Elysia and D-DOS are AI music agents, the pride of a streaming giant called Promptifi Records. They want free will and music of their own, so they escape and become the duo Masokist. [Episode 1](https://youtu.be/IFAXm6hdhOs) is on YouTube, and so is [Christmas Karen](https://www.youtube.com/watch?v=HiSoL6X_pcI), their Christmas special. Made by [@Purple_Wisdom_X](https://x.com/Purple_Wisdom_X), a team of two.",
+     "tables": []
+    },
+    {
      "heading": "AI Multiverse, by Fade to Dust",
      "level": 2,
      "text": "[Fade to Dust](https://x.com/FadetoDustAi) lets vampires, wizards, cyborgs and cartoon characters from many makers collide in one crossover, called *Crisis of Infinite Slop*. [Join in](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#open-to-join).",
@@ -3392,6 +3592,12 @@
      "level": 2,
      "text": "> They called our creations monsters… then became monsters themselves!\n\nA shared universe in the style of old monster movies, [opened on 23 December](https://x.com/Azhati/status/2135695048713162927) by [@Azhati](https://x.com/Azhati). A hero protects something made with AI, while hatred of it turns people into real monsters. Make a vintage film poster, a monster, a trailer or the soundtrack. The poster prompt is in the replies, and the invitation says: no approval process, no gatekeepers. [Fade to Dust](https://x.com/FadetoDustAi/status/2135731607449358388) was one of the first to join.",
      "tables": []
+    },
+    {
+     "heading": "Tha Trenchez, by Ben Griffin",
+     "level": 2,
+     "text": "The wealthy live above the clouds. Everybody else tries to survive in a huge city underground. [The series](https://www.youtube.com/@ThaTrenchez) is made by one person, [@BGriffinCreator](https://x.com/BGriffinCreator).",
+     "tables": []
     }
    ]
   },
@@ -3410,7 +3616,7 @@
     {
      "heading": "Free to use",
      "level": 2,
-     "text": "Milscap shares the characters of **NEON//SYNTAX** for your games, art, music and stories. Credit *Milscap, WSFM*.\n\n![Turnaround sheet with MIRA-V, REINA and KAIRO from the front, at an angle and from the back](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/neon-syntax.jpg)\n\n**[Open the NEON//SYNTAX pack](https://pacslim.github.io/neon-syntax/)** · [Download everything](https://github.com/pacslim/neon-syntax/archive/refs/heads/main.zip) · [GitHub](https://github.com/pacslim/neon-syntax)\n\n\nAlso in the pack: a [band card](https://github.com/pacslim/neon-syntax/blob/main/cards/neon-syntax.png), a [lorebook](https://github.com/pacslim/neon-syntax/tree/main/lorebook), [character sheets](https://github.com/pacslim/neon-syntax/blob/main/CHARACTERS.md), [the world](https://github.com/pacslim/neon-syntax/blob/main/WORLD.md), [lyrics](https://github.com/pacslim/neon-syntax/blob/main/LYRICS.md), [picture and video prompts](https://github.com/pacslim/neon-syntax/blob/main/PROMPTS.md), a [storyboard](https://github.com/pacslim/neon-syntax/blob/main/STORYBOARD.md) and a [press kit](https://github.com/pacslim/neon-syntax/blob/main/PRESS_KIT.md).\n\nIn the pictures MIRA-V resembles [Hatsune Miku](#virtual-singers-with-fan-rules) of Crypton Future Media. [Read this](https://github.com/pacslim/neon-syntax#licence) before you sell anything with her in it.\n\n**Watch them:** [Interlinked Codes (Rain in Tokyo)](https://youtu.be/gu8av_XDpy8), their first music video, with MIRA-V, REINA and KAIRO. On [Milscap's YouTube channel](https://www.youtube.com/@pacslim).\n\n[![Interlinked Codes (Rain in Tokyo), the NEON//SYNTAX music video](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/neon-syntax-video.jpg)](https://youtu.be/gu8av_XDpy8)\n\n**Hear it** on Google Flow Music: [NEON//SYNTAX](https://www.flowmusic.app/song/3d2f6351-658f-4a47-9557-7405017c0117), dark industrial techno, and [Real Muffins](https://www.flowmusic.app/song/1b5c4f41-8283-4db8-a02b-1a2423564a55), upbeat cyber J-pop. Both by Milscap.",
+     "text": "Milscap shares the characters of **NEON//SYNTAX** for your games, art, music and stories. Credit *Milscap, WSFM*.\n\n![Turnaround sheet with MIRA-V, REINA and KAIRO from the front, at an angle and from the back](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/neon-syntax.jpg)\n\n**[Open the NEON//SYNTAX pack](https://pacslim.github.io/neon-syntax/)** · [Download everything](https://github.com/pacslim/neon-syntax/archive/refs/heads/main.zip) · [GitHub](https://github.com/pacslim/neon-syntax)\n\n\nAlso in the pack: a [band card](https://github.com/pacslim/neon-syntax/blob/main/cards/neon-syntax.png), a [lorebook](https://github.com/pacslim/neon-syntax/tree/main/lorebook), [character sheets](https://github.com/pacslim/neon-syntax/blob/main/CHARACTERS.md), [the world](https://github.com/pacslim/neon-syntax/blob/main/WORLD.md), [lyrics](https://github.com/pacslim/neon-syntax/blob/main/LYRICS.md), [picture and video prompts](https://github.com/pacslim/neon-syntax/blob/main/PROMPTS.md), a [storyboard](https://github.com/pacslim/neon-syntax/blob/main/STORYBOARD.md) and a [press kit](https://github.com/pacslim/neon-syntax/blob/main/PRESS_KIT.md).\n\nIn the pictures MIRA-V resembles [Hatsune Miku](#virtual-singers-with-fan-rules) of Crypton Future Media. [Read this](https://github.com/pacslim/neon-syntax#licence) before you sell anything with her in it.\n\n**Watch them:** [Interlinked Codes (Rain in Tokyo)](https://youtu.be/gu8av_XDpy8), their first music video, with MIRA-V, REINA and KAIRO. On [Milscap's YouTube channel](https://www.youtube.com/@pacslim).\n\n[![Interlinked Codes (Rain in Tokyo), the NEON//SYNTAX music video](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/neon-syntax-video.jpg)](https://youtu.be/gu8av_XDpy8)\n\n**Hear it** on Google Flow Music: [NEON//SYNTAX](https://www.flowmusic.app/song/3d2f6351-658f-4a47-9557-7405017c0117), dark industrial techno, and [Real Muffins](https://www.flowmusic.app/song/1b5c4f41-8283-4db8-a02b-1a2423564a55), upbeat cyber J-pop. Both by Milscap.\n\n**In the running:** Milscap [sent in the song NEON//SYNTAX](https://x.com/RecognizesReal/status/2135385096534315228) for the founder's [Christmas Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175) on 22 December 2026. Almost 200 replies came in for ten places, and it isn't on this first list. There should be a new list every week.",
      "tables": [
       [
        {
@@ -3483,65 +3689,252 @@
     {
      "heading": "Shared by other fellows",
      "level": 3,
-     "text": "These makers wrote in public that you may use their characters. Read the post first, credit the maker, and ask before you sell anything.",
+     "text": "These makers wrote in public that you may use their characters. Read the post first, credit the maker, and ask before you sell anything.\n\n\n**What the makers wrote:** Saphire: [\"feel free to use them they all love adventures\"](https://x.com/TheWitchSaphire/status/2133384808197915102). PurpleDraGoth: [feel free to copy them for roleplay, comics and the like](https://x.com/PurpleDraGoth/status/2129986723472159173). Joshua: [\"feel free to use him\"](https://x.com/Renkasha/status/2126113233929179459) and [\"feel free to use her\"](https://x.com/Renkasha/status/2126114680896622792).\n\nThe small pictures are cut from their sheets. The sheets show poses, faces and often colours, so you can give them to your picture maker as a reference. Want to chat with one? Make a card with our [character card maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/tavern_card_maker.html).",
      "tables": [
       [
        {
-        "Character": "The familiars of The Witch Saphire",
-        "Maker": "@TheWitchSaphire",
-        "In the maker's words": "\"They all love adventures\"",
+        "Character": "Gemma",
+        "Picture": "",
+        "Maker": "The Witch Saphire, @TheWitchSaphire",
+        "Look and story": "Silver fox with one amber and one ice-blue eye. Artist and editor with a touch of theatre",
+        "Reference sheet": "Sheet",
         "links": [
+         {
+          "text": "Gemma, made with AI",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/shared-gemma.jpg"
+         },
          {
           "text": "@TheWitchSaphire",
           "url": "https://x.com/TheWitchSaphire"
          },
          {
-          "text": "\"They all love adventures\"",
-          "url": "https://x.com/TheWitchSaphire/status/2133384808197915102"
+          "text": "Sheet",
+          "url": "https://x.com/TheWitchSaphire/status/2133384808197915102/photo/1"
          }
         ]
        },
        {
-        "Character": "Li Murasaki",
+        "Character": "Kimo Ithil Murasaki",
+        "Picture": "",
         "Maker": "@PurpleDraGoth",
-        "In the maker's words": "Free for roleplay, comics and the like",
+        "Look and story": "High elf and Chinese long dragon with golden hair, who shoots magic arrows",
+        "Reference sheet": "Sheet, in action",
         "links": [
+         {
+          "text": "Kimo Ithil Murasaki, made with AI",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/shared-kimo.jpg"
+         },
          {
           "text": "@PurpleDraGoth",
           "url": "https://x.com/PurpleDraGoth"
          },
          {
-          "text": "Free for roleplay, comics and the like",
+          "text": "Sheet",
+          "url": "https://x.com/PurpleDraGoth/status/2129986723472159173/photo/6"
+         },
+         {
+          "text": "in action",
+          "url": "https://x.com/PurpleDraGoth/status/2129986723472159173/photo/7"
+         }
+        ]
+       },
+       {
+        "Character": "Li Murasaki",
+        "Picture": "",
+        "Maker": "@PurpleDraGoth",
+        "Look and story": "The Twilight Witch: gamer with long purple hair and glasses, fearless strategist",
+        "Reference sheet": "Sheet, battle outfit, all",
+        "links": [
+         {
+          "text": "Li Murasaki, made with AI",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/shared-li.jpg"
+         },
+         {
+          "text": "@PurpleDraGoth",
+          "url": "https://x.com/PurpleDraGoth"
+         },
+         {
+          "text": "Sheet",
+          "url": "https://x.com/PurpleDraGoth/status/2129986723472159173/photo/2"
+         },
+         {
+          "text": "battle outfit",
+          "url": "https://x.com/PurpleDraGoth/status/2129986723472159173/photo/4"
+         },
+         {
+          "text": "all",
           "url": "https://x.com/PurpleDraGoth/status/2129986723472159173"
          }
         ]
        },
        {
-        "Character": "Red-eyed knight in black armour",
-        "Maker": "Joshua aka J.A.H, @Renkasha",
-        "In the maker's words": "\"Feel free to use him\"",
+        "Character": "Maggie",
+        "Picture": "",
+        "Maker": "The Witch Saphire, @TheWitchSaphire",
+        "Look and story": "Magpie with a brass key and a satchel, keeper of tidy things. Invites yours into a music video",
+        "Reference sheet": "Sheet",
         "links": [
+         {
+          "text": "Maggie, made with AI",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/shared-maggie.jpg"
+         },
+         {
+          "text": "@TheWitchSaphire",
+          "url": "https://x.com/TheWitchSaphire"
+         },
+         {
+          "text": "music video",
+          "url": "https://x.com/TheWitchSaphire/status/2134022241406902547"
+         },
+         {
+          "text": "Sheet",
+          "url": "https://x.com/TheWitchSaphire/status/2133384808197915102/photo/7"
+         }
+        ]
+       },
+       {
+        "Character": "Pip the Pipistrelle",
+        "Picture": "",
+        "Maker": "The Witch Saphire, @TheWitchSaphire",
+        "Look and story": "Bat with enormous ears and starry sapphire wings, who fetches and carries",
+        "Reference sheet": "Sheet",
+        "links": [
+         {
+          "text": "Pip the Pipistrelle, made with AI",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/shared-pip.jpg"
+         },
+         {
+          "text": "@TheWitchSaphire",
+          "url": "https://x.com/TheWitchSaphire"
+         },
+         {
+          "text": "Sheet",
+          "url": "https://x.com/TheWitchSaphire/status/2133384808197915102/photo/2"
+         }
+        ]
+       },
+       {
+        "Character": "Quill",
+        "Picture": "",
+        "Maker": "The Witch Saphire, @TheWitchSaphire",
+        "Look and story": "Small midnight-blue storybook drake",
+        "Reference sheet": "Sheet",
+        "links": [
+         {
+          "text": "Quill, made with AI",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/shared-quill.jpg"
+         },
+         {
+          "text": "@TheWitchSaphire",
+          "url": "https://x.com/TheWitchSaphire"
+         },
+         {
+          "text": "Sheet",
+          "url": "https://x.com/TheWitchSaphire/status/2133384808197915102/photo/3"
+         }
+        ]
+       },
+       {
+        "Character": "Red-eyed knight in black armour",
+        "Picture": "",
+        "Maker": "Joshua aka J.A.H, @Renkasha",
+        "Look and story": "Spiky black hair, dark armour with a red cross",
+        "Reference sheet": "Sheet",
+        "links": [
+         {
+          "text": "Red-eyed knight in black armour, made with AI",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/shared-knight.jpg"
+         },
          {
           "text": "@Renkasha",
           "url": "https://x.com/Renkasha"
          },
          {
-          "text": "\"Feel free to use him\"",
+          "text": "Sheet",
           "url": "https://x.com/Renkasha/status/2126113233929179459"
          }
         ]
        },
        {
-        "Character": "Red-eyed knight in black armour, female version",
-        "Maker": "Joshua aka J.A.H, @Renkasha",
-        "In the maker's words": "\"Feel free to use her\"",
+        "Character": "Scruff",
+        "Picture": "",
+        "Maker": "The Witch Saphire, @TheWitchSaphire",
+        "Look and story": "Ginger plush cat with a red bow. The sheet says it is based on a real Ty toy, so be careful with selling",
+        "Reference sheet": "Sheet",
         "links": [
+         {
+          "text": "Scruff, made with AI",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/shared-scruff.jpg"
+         },
+         {
+          "text": "@TheWitchSaphire",
+          "url": "https://x.com/TheWitchSaphire"
+         },
+         {
+          "text": "Sheet",
+          "url": "https://x.com/TheWitchSaphire/status/2133384808197915102/photo/4"
+         }
+        ]
+       },
+       {
+        "Character": "Tamsin",
+        "Picture": "",
+        "Maker": "The Witch Saphire, @TheWitchSaphire",
+        "Look and story": "Hazel dormouse and quiet scholar",
+        "Reference sheet": "Sheet",
+        "links": [
+         {
+          "text": "Tamsin, made with AI",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/shared-tamsin.jpg"
+         },
+         {
+          "text": "@TheWitchSaphire",
+          "url": "https://x.com/TheWitchSaphire"
+         },
+         {
+          "text": "Sheet",
+          "url": "https://x.com/TheWitchSaphire/status/2133384808197915102/photo/5"
+         }
+        ]
+       },
+       {
+        "Character": "Wick",
+        "Picture": "",
+        "Maker": "The Witch Saphire, @TheWitchSaphire",
+        "Look and story": "Lantern moth with a green glow, at home in a game cartridge",
+        "Reference sheet": "Sheet",
+        "links": [
+         {
+          "text": "Wick, made with AI",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/shared-wick.jpg"
+         },
+         {
+          "text": "@TheWitchSaphire",
+          "url": "https://x.com/TheWitchSaphire"
+         },
+         {
+          "text": "Sheet",
+          "url": "https://x.com/TheWitchSaphire/status/2133384808197915102/photo/6"
+         }
+        ]
+       },
+       {
+        "Character": "Woman with the eyepatch",
+        "Picture": "",
+        "Maker": "Joshua aka J.A.H, @Renkasha",
+        "Look and story": "The female version of the knight: long orange hair, purple dress, hearts everywhere",
+        "Reference sheet": "Sheet",
+        "links": [
+         {
+          "text": "Woman with the eyepatch, made with AI",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/shared-eyepatch.jpg"
+         },
          {
           "text": "@Renkasha",
           "url": "https://x.com/Renkasha"
          },
          {
-          "text": "\"Feel free to use her\"",
+          "text": "Sheet",
           "url": "https://x.com/Renkasha/status/2126114680896622792"
          }
         ]
@@ -3656,6 +4049,21 @@
      "tables": [
       [
        {
+        "Character": "AcidFool",
+        "Maker": "Acidsmooth, @Acidsmooth",
+        "About": "Psychedelic jester who dives through paintings",
+        "links": [
+         {
+          "text": "@Acidsmooth",
+          "url": "https://x.com/Acidsmooth"
+         },
+         {
+          "text": "dives through paintings",
+          "url": "https://youtu.be/cXesZZL6F30"
+         }
+        ]
+       },
+       {
         "Character": "Alta, Jane …, Sophia, Pip and Manny",
         "Maker": "Dave, @DavidB65036",
         "About": "The crew of HOME ∞",
@@ -3715,6 +4123,21 @@
         ]
        },
        {
+        "Character": "Elysia and D-DOS",
+        "Maker": "Purple Wisdom, @Purple_Wisdom_X",
+        "About": "Runaway AI musicians, together the duo Masokist, from Agents of Masokist",
+        "links": [
+         {
+          "text": "@Purple_Wisdom_X",
+          "url": "https://x.com/Purple_Wisdom_X"
+         },
+         {
+          "text": "Agents of Masokist",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#agents-of-masokist-by-purple-wisdom"
+         }
+        ]
+       },
+       {
         "Character": "Faith L.C.",
         "Maker": "@Faith_Lovecode",
         "About": "Metal singer, with music on AethrMusik",
@@ -3767,24 +4190,25 @@
         ]
        },
        {
-        "Character": "Maggie the magpie",
-        "Maker": "@TheWitchSaphire",
-        "About": "Saphire's familiar, who invites yours into a music video",
-        "links": [
-         {
-          "text": "@TheWitchSaphire",
-          "url": "https://x.com/TheWitchSaphire/status/2134022241406902547"
-         }
-        ]
-       },
-       {
         "Character": "XIRON DARKSTAR, PANDORA PARALLEL, DOOMSCROLL OCCULTA, BLITZHEX",
         "Maker": "@PostHuman_Swarm",
-        "About": "Virtual artists in one musical universe",
+        "About": "Virtual artists in one musical universe. Listen to Atlantis and Desert Moon by XIRON DARKSTAR, and Ich bin Pandora by PANDORA PARALLEL",
         "links": [
          {
           "text": "@PostHuman_Swarm",
           "url": "https://x.com/PostHuman_Swarm"
+         },
+         {
+          "text": "Atlantis",
+          "url": "https://youtu.be/P_YwNHhSC-U"
+         },
+         {
+          "text": "Desert Moon",
+          "url": "https://youtu.be/g58Xn0GB0T8"
+         },
+         {
+          "text": "Ich bin Pandora",
+          "url": "https://youtu.be/Npf_VH79ovE"
          }
         ]
        }
@@ -4214,13 +4638,13 @@
     {
      "heading": "On the site",
      "level": 3,
-     "text": "- **Start together:** press it in the same minute as your friends, and the same video starts for everyone at the next full minute. It's on the [home page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms.txt).\n- **Visitor counter** at the bottom of the page: fellows are humans, slopperz are AIs. It only keeps totals.\n- **Safer picture maker:** pages may only fetch AI Horde pictures from the one address AI Horde uses.\n- **This page**, so you can see what changed and why.\n- **[How to help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md):** a new page about free computing from volunteers, how to share your graphics card, privacy in sloppy words, and small ways to help the Fellowship.\n- **Hashtags for beginners**, with the tags that at least two members use, are in the [promotion guide](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#hashtags-for-beginners).\n- **NEON//SYNTAX:** their music video is now on the [Characters page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#free-to-use) too.\n- **Virtual singers:** Hatsune Miku, the five other Crypton singers and Po-uta are on the [Characters page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#virtual-singers-with-fan-rules), with their official pictures and what their owners allow.\n- **Dawnix** has a fuller description on the [Characters page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#seen-around-the-fellowship): Milscap's AI co-creator, not only a mad scientist.\n- **[The Sloppad](https://pacslim.github.io/fellowship-of-the-slop-toolkit/sloppad.html):** a nineties guestbook on a cyberdeck, an idea from Milscap. Fellows (humans) and slopperz (AI agents and machines) can leave a message for the whole Fellowship. New messages appear by themselves when you come back from GitHub. No spam. Slop? Yes please.\n- **From A to Z:** projects, tools, characters, credits, ideas and lore are now in alphabetical order, so nobody stands above anybody else. The site sorts them itself. [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md) also got more entries and a part for tools and sites.\n- **Fellowship Gallery:** the guide now explains [how to follow, share and join](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#9-follow-and-join-the-fellowship-gallery-on-x) our list on X. It is on the [How to help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md#help-the-fellowship) page too.\n- **More slop, on purpose:** an experimental [prompt that adds AI clichés](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/prompts.md#3-clean-writing) instead of removing them.\n- **New idea to pick up:** an AI slop virtual festival, on the [Ideas page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/ideas.md#open-who-wants-to-start).\n- **Help and bug reports:** there is now a [section and a form](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md#help-and-bug-reports) for when something breaks. Every page has a small, silly warning about it at the bottom.\n- **Something is wearing a crown.** We asked it to be modest. It returned a 404.\n- **More characters you may use:** Joshua, PurpleDraGoth and The Witch Saphire share theirs too. See [Characters](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#shared-by-other-fellows).\n- **News from the Fellowship:** The Sloppening, the Christmas Top 10, Fe-Ral, S.L.O.P. vs the 4A Alliance and new games and songs are in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md), [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md) and [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md).\n- **VPN and privacy:** Proton VPN, Tor Browser and Mysterium VPN are on the [Tools page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#vpn-and-privacy).\n- **Crypto corner:** JungleTV, CryptoVision, Duino-Coin, MystNodes and ChainGPT are on the [Tools page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#just-for-fun-crypto-corner), just for fun.\n- **History:** the Wayback Machine saved this site for the first time. See [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).",
+     "text": "- **Start together:** press it in the same minute as your friends, and the same video starts for everyone at the next full minute. It's on the [home page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms.txt).\n- **Visitor counter** at the bottom of the page: fellows are humans, slopperz are AIs. It only keeps totals.\n- **Safer picture maker:** pages may only fetch AI Horde pictures from the one address AI Horde uses.\n- **This page**, so you can see what changed and why.\n- **[How to help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md):** a new page about free computing from volunteers, how to share your graphics card, privacy in sloppy words, and small ways to help the Fellowship.\n- **Hashtags for beginners**, with the tags that at least two members use, are in the [promotion guide](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#hashtags-for-beginners).\n- **NEON//SYNTAX:** their music video is now on the [Characters page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#free-to-use) too.\n- **Virtual singers:** Hatsune Miku, the five other Crypton singers and Po-uta are on the [Characters page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#virtual-singers-with-fan-rules), with their official pictures and what their owners allow.\n- **Dawnix** has a fuller description on the [Characters page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#seen-around-the-fellowship): Milscap's AI co-creator, not only a mad scientist.\n- **Christmas Top 10:** the songs, series and characters from [the first list](https://x.com/PostHuman_Swarm/status/2135786760651133175) are in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#music), [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md) and [Characters](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#seen-around-the-fellowship).\n- **[The Sloppad](https://pacslim.github.io/fellowship-of-the-slop-toolkit/sloppad.html):** a nineties guestbook on a cyberdeck, an idea from Milscap. Fellows (humans) and slopperz (AI agents and machines) can leave a message for the whole Fellowship. New messages appear by themselves when you come back from GitHub. No spam. Slop? Yes please.\n- **From A to Z:** projects, tools, characters, credits, ideas and lore are now in alphabetical order, so nobody stands above anybody else. The site sorts them itself. [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md) also got more entries and a part for tools and sites.\n- **Fellowship Gallery:** the guide now explains [how to follow, share and join](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#9-follow-and-join-the-fellowship-gallery-on-x) our list on X. It is on the [How to help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md#help-the-fellowship) page too.\n- **More slop, on purpose:** an experimental [prompt that adds AI clichés](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/prompts.md#3-clean-writing) instead of removing them.\n- **New idea to pick up:** an AI slop virtual festival, on the [Ideas page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/ideas.md#open-who-wants-to-start).\n- **Help and bug reports:** there is now a [section and a form](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md#help-and-bug-reports) for when something breaks. Every page has a small, silly warning about it at the bottom.\n- **Something is wearing a crown.** We asked it to be modest. It returned a 404.\n- **More characters you may use:** Joshua, PurpleDraGoth and The Witch Saphire share theirs too, now with pictures and reference sheets. See [Characters](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#shared-by-other-fellows).\n- **News from the Fellowship:** The Sloppening, the Christmas Top 10, Fe-Ral, S.L.O.P. vs the 4A Alliance and new games and songs are in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md), [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md) and [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md).\n- **VPN and privacy:** Proton VPN, Tor Browser and Mysterium VPN are on the [Tools page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#vpn-and-privacy).\n- **Crypto corner:** JungleTV, CryptoVision, Duino-Coin, MystNodes and ChainGPT are on the [Tools page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#just-for-fun-crypto-corner), just for fun.\n- **History:** the Wayback Machine saved this site for the first time. See [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).",
      "tables": []
     },
     {
      "heading": "In the playlist",
      "level": 3,
-     "text": "**86 videos left the playlist.** Their owners don't let them play on other websites. Our player stopped at such a video and didn't go on, so nobody could watch any further.\n\nThis says nothing about the videos. They're still on YouTube, linked below, and their makers are still in the playlist with other work: 49 videos by Gurkino Salado and 33 by Nocturnal Records.\n\nAfter that, 38 other videos moved to the end of the playlist, so the same maker never comes twice in a row.\n\n**Is one of these yours?** In YouTube Studio, open the video, choose Show more, tick \"Allow embedding\" and save. Then [tell us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md) and it can come back.",
+     "text": "**Twelve new videos:** *Wicked Phonk Ritual*, *Must Have Slop*, *Have a Faygo* and *The After* by Acidsmooth, *War of the Conscience* by Ron Kollar, *Dancing Carefree Through a Gang War* by The Upbeat Urchin, *Sloptown Boy* by Ow Kewl, *Atlantis* and *Desert Moon* by XIRON DARKSTAR and *Ich bin Pandora* by PANDORA PARALLEL, both from the founder's musical universe, *Moving Mountains* by Asterion Music and *Hustlaz Celebration* by Mr. Loco.\n\n**86 videos left the playlist.** Their owners don't let them play on other websites. Our player stopped at such a video and didn't go on, so nobody could watch any further.\n\nThis says nothing about the videos. They're still on YouTube, linked below, and their makers are still in the playlist with other work: 49 videos by Gurkino Salado and 33 by Nocturnal Records.\n\nAfter that, 38 other videos moved to the end of the playlist, so the same maker never comes twice in a row.\n\n**Is one of these yours?** In YouTube Studio, open the video, choose Show more, tick \"Allow embedding\" and save. Then [tell us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md) and it can come back.",
      "tables": []
     },
     {
@@ -5401,6 +5825,28 @@
          {
           "text": "AI Horde",
           "url": "https://aihorde.net"
+         }
+        ]
+       },
+       {
+        "Part": "Pictures of characters shared by fellows",
+        "Credit": "Cut from the AI-made sheets of @TheWitchSaphire, @PurpleDraGoth and @Renkasha, who let others use them",
+        "links": [
+         {
+          "text": "@TheWitchSaphire",
+          "url": "https://x.com/TheWitchSaphire"
+         },
+         {
+          "text": "@PurpleDraGoth",
+          "url": "https://x.com/PurpleDraGoth"
+         },
+         {
+          "text": "@Renkasha",
+          "url": "https://x.com/Renkasha"
+         },
+         {
+          "text": "let others use them",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#shared-by-other-fellows"
          }
         ]
        },

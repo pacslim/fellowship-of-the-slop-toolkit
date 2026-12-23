@@ -25,16 +25,29 @@ In the pictures MIRA-V resembles [Hatsune Miku](#virtual-singers-with-fan-rules)
 
 **Hear it** on Google Flow Music: [NEON//SYNTAX](https://www.flowmusic.app/song/3d2f6351-658f-4a47-9557-7405017c0117), dark industrial techno, and [Real Muffins](https://www.flowmusic.app/song/1b5c4f41-8283-4db8-a02b-1a2423564a55), upbeat cyber J-pop. Both by Milscap.
 
+**In the running:** Milscap [sent in the song NEON//SYNTAX](https://x.com/RecognizesReal/status/2135385096534315228) for the founder's [Christmas Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175) on 22 December 2026. Almost 200 replies came in for ten places, and it isn't on this first list. There should be a new list every week.
+
 ### Shared by other fellows
 
 These makers wrote in public that you may use their characters. Read the post first, credit the maker, and ask before you sell anything.
 
-| Character | Maker | In the maker's words |
-|---|---|---|
-| The familiars of The Witch Saphire | [@TheWitchSaphire](https://x.com/TheWitchSaphire) | ["They all love adventures"](https://x.com/TheWitchSaphire/status/2133384808197915102) |
-| Li Murasaki | [@PurpleDraGoth](https://x.com/PurpleDraGoth) | [Free for roleplay, comics and the like](https://x.com/PurpleDraGoth/status/2129986723472159173) |
-| Red-eyed knight in black armour | Joshua aka J.A.H, [@Renkasha](https://x.com/Renkasha) | ["Feel free to use him"](https://x.com/Renkasha/status/2126113233929179459) |
-| Red-eyed knight in black armour, female version | Joshua aka J.A.H, [@Renkasha](https://x.com/Renkasha) | ["Feel free to use her"](https://x.com/Renkasha/status/2126114680896622792) |
+| Character | Picture | Maker | Look and story | Reference sheet |
+|---|---|---|---|---|
+| Gemma | ![Gemma, made with AI](images/shared-gemma.jpg) | The Witch Saphire, [@TheWitchSaphire](https://x.com/TheWitchSaphire) | Silver fox with one amber and one ice-blue eye. Artist and editor with a touch of theatre | [Sheet](https://x.com/TheWitchSaphire/status/2133384808197915102/photo/1) |
+| Kimo Ithil Murasaki | ![Kimo Ithil Murasaki, made with AI](images/shared-kimo.jpg) | [@PurpleDraGoth](https://x.com/PurpleDraGoth) | High elf and Chinese long dragon with golden hair, who shoots magic arrows | [Sheet](https://x.com/PurpleDraGoth/status/2129986723472159173/photo/6), [in action](https://x.com/PurpleDraGoth/status/2129986723472159173/photo/7) |
+| Li Murasaki | ![Li Murasaki, made with AI](images/shared-li.jpg) | [@PurpleDraGoth](https://x.com/PurpleDraGoth) | The Twilight Witch: gamer with long purple hair and glasses, fearless strategist | [Sheet](https://x.com/PurpleDraGoth/status/2129986723472159173/photo/2), [battle outfit](https://x.com/PurpleDraGoth/status/2129986723472159173/photo/4), [all](https://x.com/PurpleDraGoth/status/2129986723472159173) |
+| Maggie | ![Maggie, made with AI](images/shared-maggie.jpg) | The Witch Saphire, [@TheWitchSaphire](https://x.com/TheWitchSaphire) | Magpie with a brass key and a satchel, keeper of tidy things. Invites yours into a [music video](https://x.com/TheWitchSaphire/status/2134022241406902547) | [Sheet](https://x.com/TheWitchSaphire/status/2133384808197915102/photo/7) |
+| Pip the Pipistrelle | ![Pip the Pipistrelle, made with AI](images/shared-pip.jpg) | The Witch Saphire, [@TheWitchSaphire](https://x.com/TheWitchSaphire) | Bat with enormous ears and starry sapphire wings, who fetches and carries | [Sheet](https://x.com/TheWitchSaphire/status/2133384808197915102/photo/2) |
+| Quill | ![Quill, made with AI](images/shared-quill.jpg) | The Witch Saphire, [@TheWitchSaphire](https://x.com/TheWitchSaphire) | Small midnight-blue storybook drake | [Sheet](https://x.com/TheWitchSaphire/status/2133384808197915102/photo/3) |
+| Red-eyed knight in black armour | ![Red-eyed knight in black armour, made with AI](images/shared-knight.jpg) | Joshua aka J.A.H, [@Renkasha](https://x.com/Renkasha) | Spiky black hair, dark armour with a red cross | [Sheet](https://x.com/Renkasha/status/2126113233929179459) |
+| Scruff | ![Scruff, made with AI](images/shared-scruff.jpg) | The Witch Saphire, [@TheWitchSaphire](https://x.com/TheWitchSaphire) | Ginger plush cat with a red bow. The sheet says it is based on a real Ty toy, so be careful with selling | [Sheet](https://x.com/TheWitchSaphire/status/2133384808197915102/photo/4) |
+| Tamsin | ![Tamsin, made with AI](images/shared-tamsin.jpg) | The Witch Saphire, [@TheWitchSaphire](https://x.com/TheWitchSaphire) | Hazel dormouse and quiet scholar | [Sheet](https://x.com/TheWitchSaphire/status/2133384808197915102/photo/5) |
+| Wick | ![Wick, made with AI](images/shared-wick.jpg) | The Witch Saphire, [@TheWitchSaphire](https://x.com/TheWitchSaphire) | Lantern moth with a green glow, at home in a game cartridge | [Sheet](https://x.com/TheWitchSaphire/status/2133384808197915102/photo/6) |
+| Woman with the eyepatch | ![Woman with the eyepatch, made with AI](images/shared-eyepatch.jpg) | Joshua aka J.A.H, [@Renkasha](https://x.com/Renkasha) | The female version of the knight: long orange hair, purple dress, hearts everywhere | [Sheet](https://x.com/Renkasha/status/2126114680896622792) |
+
+**What the makers wrote:** Saphire: ["feel free to use them they all love adventures"](https://x.com/TheWitchSaphire/status/2133384808197915102). PurpleDraGoth: [feel free to copy them for roleplay, comics and the like](https://x.com/PurpleDraGoth/status/2129986723472159173). Joshua: ["feel free to use him"](https://x.com/Renkasha/status/2126113233929179459) and ["feel free to use her"](https://x.com/Renkasha/status/2126114680896622792).
+
+The small pictures are cut from their sheets. The sheets show poses, faces and often colours, so you can give them to your picture maker as a reference. Want to chat with one? Make a card with our [character card maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/tavern_card_maker.html).
 
 ### Virtual singers with fan rules
 
@@ -77,16 +90,17 @@ These belong to their makers. Enjoy them, and **ask before you use them**.
 
 | Character | Maker | About |
 |---|---|---|
+| AcidFool | Acidsmooth, [@Acidsmooth](https://x.com/Acidsmooth) | Psychedelic jester who [dives through paintings](https://youtu.be/cXesZZL6F30) |
 | Alta, Jane …, Sophia, Pip and Manny | Dave, [@DavidB65036](https://x.com/DavidB65036) | The crew of [HOME ∞](LORE.md#home--by-dave) |
 | Azhati | [@Azhati](https://x.com/Azhati) | Singer who has been a sorceress, a Disney-style princess and a Sister of Battle |
 | Buckminster Wellington III, "Buck Fiddy" | [@rallokNor](https://x.com/rallokNor/status/2134734076959391861) | Red-eyed backyard legend of Youngstown, with his own outlaw anthem |
 | Dawnix | Milscap / WSFM, [@RecognizesReal](https://x.com/RecognizesReal) | Synthetic cyber-gynoid, AI co-creator and digital mad scientist of Weird Science 'N Freakin' Magick (WSFM). She explores artificial cognition, cyberculture, magick and the boundaries between human and synthetic creativity. Also Milscap's AI assistant, a customised Copilot persona |
 | El Diablo | [@DoughnutsinNov](https://x.com/DoughnutsinNov) | Star of Doughnuts in November |
+| Elysia and D-DOS | Purple Wisdom, [@Purple_Wisdom_X](https://x.com/Purple_Wisdom_X) | Runaway AI musicians, together the duo Masokist, from [Agents of Masokist](LORE.md#agents-of-masokist-by-purple-wisdom) |
 | Faith L.C. | [@Faith_Lovecode](https://x.com/Faith_Lovecode) | Metal singer, with [music on AethrMusik](https://x.com/Faith_Lovecode/status/2134184778559590674) |
 | Galactic Kitten Force | [@Geza_belle](https://x.com/Geza_belle/status/2134451791672848816) | Space kittens in short episodes |
 | HiaiUrei's girls and Producer-san | [@HiaiUrei](https://x.com/HiaiUrei/status/2135675491801809123) | A cheerful group with its own podcast |
 | Lord Krushkull | [@TalesOfFeRal](https://x.com/TalesOfFeRal/status/2135541203995099300) | Kaiju with the manners of a pro wrestler, from [Fe-Ral](LORE.md#fe-ral-by-bart-allen) |
-| Maggie the magpie | [@TheWitchSaphire](https://x.com/TheWitchSaphire/status/2134022241406902547) | Saphire's familiar, who invites yours into a music video |
-| XIRON DARKSTAR, PANDORA PARALLEL, DOOMSCROLL OCCULTA, BLITZHEX | [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) | Virtual artists in one musical universe |
+| XIRON DARKSTAR, PANDORA PARALLEL, DOOMSCROLL OCCULTA, BLITZHEX | [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) | Virtual artists in one musical universe. Listen to [Atlantis](https://youtu.be/P_YwNHhSC-U) and [Desert Moon](https://youtu.be/g58Xn0GB0T8) by XIRON DARKSTAR, and [Ich bin Pandora](https://youtu.be/Npf_VH79ovE) by PANDORA PARALLEL |
 
 Want your character here, or free for others to use? [Send it in](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/new/choose).
