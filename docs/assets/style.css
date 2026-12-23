@@ -169,3 +169,5 @@ ol.top a{font-weight:700;overflow-wrap:anywhere}ol.top small{display:block;font-
 /* the hidden crown in the menu */
 .top nav .ego{opacity:.3;font-size:.8rem;align-self:center;transition:opacity .2s}
 .top nav .ego:hover,.top nav .ego:focus{opacity:1}
+/* the small print under the joke page */
+[data-page=shameless] blockquote{background:none;border:0;padding:0;margin:2.5rem 0 0;font-size:.7rem;line-height:1.4;color:var(--soft)}
