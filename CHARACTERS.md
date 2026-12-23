@@ -17,7 +17,7 @@ Milscap shares the characters of **NEON//SYNTAX** for your games, art, music and
 
 Also in the pack: a [band card](https://github.com/pacslim/neon-syntax/blob/main/cards/neon-syntax.png), a [lorebook](https://github.com/pacslim/neon-syntax/tree/main/lorebook), [character sheets](https://github.com/pacslim/neon-syntax/blob/main/CHARACTERS.md), [the world](https://github.com/pacslim/neon-syntax/blob/main/WORLD.md), [lyrics](https://github.com/pacslim/neon-syntax/blob/main/LYRICS.md), [picture and video prompts](https://github.com/pacslim/neon-syntax/blob/main/PROMPTS.md), a [storyboard](https://github.com/pacslim/neon-syntax/blob/main/STORYBOARD.md) and a [press kit](https://github.com/pacslim/neon-syntax/blob/main/PRESS_KIT.md).
 
-In the pictures MIRA-V resembles Hatsune Miku of Crypton Future Media. [Read this](https://github.com/pacslim/neon-syntax#licence) before you sell anything with her in it.
+In the pictures MIRA-V resembles [Hatsune Miku](#virtual-singers-with-fan-rules) of Crypton Future Media. [Read this](https://github.com/pacslim/neon-syntax#licence) before you sell anything with her in it.
 
 **Watch them:** [Interlinked Codes (Rain in Tokyo)](https://youtu.be/gu8av_XDpy8), their first music video, with MIRA-V, REINA and KAIRO. On [Milscap's YouTube channel](https://www.youtube.com/@pacslim).
 
@@ -36,6 +36,39 @@ These makers wrote in public that you may use their characters. Read the post fi
 | Red-eyed knight in black armour | Joshua aka J.A.H, [@Renkasha](https://x.com/Renkasha) | ["Feel free to use him"](https://x.com/Renkasha/status/2126113233929179459) |
 | Red-eyed knight in black armour, female version | Joshua aka J.A.H, [@Renkasha](https://x.com/Renkasha) | ["Feel free to use her"](https://x.com/Renkasha/status/2126114680896622792) |
 
+### Virtual singers with fan rules
+
+These famous singers belong to companies, not to the Fellowship. Their owners allow **fan art that is free and makes no money**, within their rules.
+
+| Character | Owner | Known for | Credit line |
+|---|---|---|---|
+| **Hatsune Miku** | Crypton Future Media | Long turquoise twin-tails | © Crypton Future Media, Inc. 2007 |
+| **Kagamine Len** | Crypton Future Media | Blond hair in a short ponytail, Rin's counterpart | © Crypton Future Media, Inc. 2007 |
+| **Kagamine Rin** | Crypton Future Media | Short blonde hair with a big white bow | © Crypton Future Media, Inc. 2007 |
+| **KAITO** | Crypton Future Media | Blue hair and a long blue scarf | © Crypton Future Media, Inc. 2006 |
+| **Megurine Luka** | Crypton Future Media | Long pink hair | © Crypton Future Media, Inc. 2009 |
+| **MEIKO** | Crypton Future Media | Short brown hair and a red outfit | © Crypton Future Media, Inc. 2004 |
+| **Po-uta** | Sample Sized, LLC | The voice of Porter Robinson, drawn by Kana, sold by Yamaha | © Sample Sized, LLC |
+
+**The six from Crypton**
+
+- **Yes:** make your own art and share it for free, with credit. Their original pictures are under CC BY-NC 3.0, so link that licence too if you use or change one.
+- **Ask first:** anything that earns money, advertising, or use by a company. Small paid fan work that only covers its costs goes through *piapro link*.
+- **No:** sexual or very violent pictures, hurting somebody or the character's good name, or looking like an official product.
+- **Not included:** their songs, videos and the art of other fans. Ask those makers.
+- Read the [rules in English](https://piapro.net/intl/en_for_creators.html), or the [full guidelines](https://piapro.jp/license/character_guideline) in Japanese.
+
+**Po-uta**
+
+- **Yes:** use the name, the picture and your own versions for free, without making money, with the credit line and "VOCALOID is a registered trademark of Yamaha Corporation".
+- **Ask first:** anything commercial, or use by a company or organisation.
+- **No:** mocking Porter Robinson, or linking Po-uta to tobacco, alcohol, drugs, firearms, feminine hygiene, pornography, politics, social causes or religion.
+- Read the [terms](https://s3.ap-northeast-1.amazonaws.com/download.vocaloid/guideline/Character_Guidelines_Po-uta%28ENG%29v1.pdf) and the [product page](https://www.vocaloid.com/en/products/show/v6vb_po-uta_en).
+
+**And AI art?** The rules above don't mention it, so it is neither named as allowed nor banned. Say that your picture is made with AI. On Crypton's own site piapro, works made mostly with AI [must go in the category "AI生成"](https://ch.piapro.jp/creator/2023/11/fr2311102) (AI-generated).
+
+The **singing voices** are separate software with their own licence. We read these rules on 23 December 2026. They can change, so check them before you publish. This is a summary, not legal advice.
+
 ## Seen around the Fellowship
 
 These belong to their makers. Enjoy them, and **ask before you use them**.
@@ -45,7 +78,7 @@ These belong to their makers. Enjoy them, and **ask before you use them**.
 | Alta, Jane …, Sophia, Pip and Manny | Dave, [@DavidB65036](https://x.com/DavidB65036) | The crew of [HOME ∞](LORE.md#home--by-dave) |
 | Azhati | [@Azhati](https://x.com/Azhati) | Singer who has been a sorceress, a Disney-style princess and a Sister of Battle |
 | Buckminster Wellington III, "Buck Fiddy" | [@rallokNor](https://x.com/rallokNor/status/2134734076959391861) | Red-eyed backyard legend of Youngstown, with his own outlaw anthem |
-| Dawnix | Milscap, [@RecognizesReal](https://x.com/RecognizesReal) | Cyberpunk mad scientist from Weird Science 'N Freakin' Magick |
+| Dawnix | Milscap / WSFM, [@RecognizesReal](https://x.com/RecognizesReal) | Synthetic cyber-gynoid, AI co-creator and digital mad scientist of Weird Science 'N Freakin' Magick (WSFM). She explores artificial cognition, cyberculture, magick and the boundaries between human and synthetic creativity. Also Milscap's AI assistant, a modded Copilot |
 | El Diablo | [@DoughnutsinNov](https://x.com/DoughnutsinNov) | Star of Doughnuts in November |
 | Faith L.C. | [@Faith_Lovecode](https://x.com/Faith_Lovecode) | Metal singer, with [music on AethrMusik](https://x.com/Faith_Lovecode/status/2134184778559590674) |
 | Galactic Kitten Force | [@Geza_belle](https://x.com/Geza_belle/status/2134451791672848816) | Space kittens in short episodes |

@@ -138,6 +138,7 @@ The AI Horde runs on volunteers' computers. **[How it works, and how you can hel
 | [Godot](https://godotengine.org) | Making games | Free, open source |
 | [RisuAI](https://github.com/kwaroran/RisuAI) | Character chats, another way to test your cards | Open source, GPL-3.0 |
 | [SillyTavern](https://github.com/SillyTavern/SillyTavern) | Character chats with your own model | Open source, AGPL-3.0 |
+| [Virtual singers with fan rules](CHARACTERS.md#virtual-singers-with-fan-rules) | Fan art of Hatsune Miku, Kagamine Rin and Len, KAITO, Megurine Luka, MEIKO and Po-uta, with their terms | Free if you make no money with it |
 | [Yarn Spinner for Godot](https://github.com/YarnSpinnerTool/YarnSpinner-Godot) | Branching stories in Godot | Open source, MIT |
 
 ## Where to publish

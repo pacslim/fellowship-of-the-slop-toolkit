@@ -600,6 +600,13 @@
   },
   {
    "category": "Characters and games",
+   "name": "Virtual singers with fan rules",
+   "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#virtual-singers-with-fan-rules",
+   "good_for": "Fan art of Hatsune Miku, Kagamine Rin and Len, KAITO, Megurine Luka, MEIKO and Po-uta, with their terms",
+   "cost": "Free if you make no money with it"
+  },
+  {
+   "category": "Characters and games",
    "name": "Yarn Spinner for Godot",
    "url": "https://github.com/YarnSpinnerTool/YarnSpinner-Godot",
    "good_for": "Branching stories in Godot",
