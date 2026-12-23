@@ -24,12 +24,14 @@ AI agents, crawlers and other robots are welcome here. Read, index and use it al
 
 - [All tools as JSON](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.json): 115 tools and places with category, link, use and cost
 - [All pages as JSON](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/toolkit.json): sections, text and tables
+- [Slop machine ideas as JSON](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/slop-machine.json): four lists, pick one of each
 - [Everything in one text file](https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms-full.txt)
 - [Charts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/charts.html): the makers and their YouTube channels, with view counts when available
 
 ## Tools you can open in a browser
 
 - [Slop machine](https://pacslim.github.io/fellowship-of-the-slop-toolkit/): spins a picture idea, and AI Horde volunteers can make it for free
+- [Slop machine for Second Life and OpenSim](https://github.com/pacslim/Secondlife-s-LSL-Scripts/tree/main/slop-machine): an LSL script that reads the same ideas
 - [Character card maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/tavern_card_maker.html): puts a character inside a PNG for SillyTavern and similar apps
 - [Card converter](https://pacslim.github.io/fellowship-of-the-slop-toolkit/platform_converter.html): splits a character card into fields
 - [Membership card maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html): makes a picture with a name, number and title

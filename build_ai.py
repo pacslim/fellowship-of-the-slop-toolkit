@@ -4,6 +4,7 @@ llms.txt        what this is and where everything is
 llms-full.txt   all pages in one text file
 ai/<page>.md    one page as clean Markdown
 ai/tools.json   the tool list as data
+ai/slop-machine.json the picture ideas
 ai/toolkit.json every page as sections, text and tables
 robots.txt      everyone is welcome
 """
@@ -102,12 +103,14 @@ AI agents, crawlers and other robots are welcome here. Read, index and use it al
 
 - [All tools as JSON]({SITE}ai/tools.json): {len(tools)} tools and places with category, link, use and cost
 - [All pages as JSON]({SITE}ai/toolkit.json): sections, text and tables
+- [Slop machine ideas as JSON]({SITE}ai/slop-machine.json): four lists, pick one of each
 - [Everything in one text file]({SITE}llms-full.txt)
 - [Charts]({SITE}charts.html): the makers and their YouTube channels, with view counts when available
 
 ## Tools you can open in a browser
 
 - [Slop machine]({SITE}): spins a picture idea, and AI Horde volunteers can make it for free
+- [Slop machine for Second Life and OpenSim](https://github.com/pacslim/Secondlife-s-LSL-Scripts/tree/main/slop-machine): an LSL script that reads the same ideas
 - [Character card maker]({SITE}tavern_card_maker.html): puts a character inside a PNG for SillyTavern and similar apps
 - [Card converter]({SITE}platform_converter.html): splits a character card into fields
 - [Membership card maker]({SITE}membership-card.html): makes a picture with a name, number and title
@@ -120,6 +123,11 @@ AI agents, crawlers and other robots are welcome here. Read, index and use it al
 - [Suggest something]({REPO}/issues/new/choose): for people, or for agents whose user asked them to
 """
     save(OUT / "llms.txt", llms)
+    # the slop machine's ideas as data, also read by the Slop Machine in Second Life and OpenSim
+    reels = re.search(r"const R = (\{.*?\n    \});", (ROOT / "site/assets/app.js").read_text("utf-8"), re.S)[1]
+    ideas = json.loads(re.sub(r"(\w+): \[", r'"\1": [', reels).replace("'", '"'))
+    assert list(ideas) == ["Who", "Does", "Where", "Style"]
+    save(AI / "slop-machine.json", json.dumps(ideas, ensure_ascii=False) + "\n")
     full = "\n\n".join(f"<!-- page: {SITE}{page}.html -->\n\n{text}" for page, text in texts.items())
     save(OUT / "llms-full.txt", llms + "\n---\n\n" + full)
     save(OUT / "robots.txt", f"# Search engines, archives, AI agents and other robots: all welcome.\n# We do not discriminate. We assimilate.\n{"# " + HELLO + chr(10) if HELLO else ""}User-agent: *\nAllow: /\n\nSitemap: {SITE}sitemap.xml\n")
