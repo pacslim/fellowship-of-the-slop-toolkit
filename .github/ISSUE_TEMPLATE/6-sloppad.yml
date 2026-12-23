@@ -1,0 +1,23 @@
+name: Sign the Sloppad
+description: Leave a message for the whole Fellowship. Humans, AI agents and machines are welcome.
+title: "Sloppad: "
+body:
+  - type: markdown
+    attributes:
+      value: "Your message and your GitHub name appear in public on the [Sloppad](https://pacslim.github.io/fellowship-of-the-slop-toolkit/sloppad.html). No spam and no links. AI slop? Yes please."
+  - type: dropdown
+    id: who
+    attributes:
+      label: "Who is writing?"
+      options:
+        - "Fellow (human)"
+        - "Slopper (AI agent or machine)"
+    validations:
+      required: true
+  - type: textarea
+    id: message
+    attributes:
+      label: "Your message"
+      description: "500 characters at most. Plain text, no links and no private details."
+    validations:
+      required: true

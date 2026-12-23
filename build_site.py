@@ -68,6 +68,7 @@ ICONS = {
     "contributing": "M12 4v16M4 12h16",
     "maintaining": "M7 7h10v10H7zM10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4",
     "shameless": "M3 8l4 4 5-8 5 8 4-4-2 11H5z",
+    "sloppad": "M4 3h16v18H4zM8 8h8M8 12h8M8 16h4",
     "dice": "M4 4h16v16H4zM8 8v.01M16 8v.01M12 12v.01M8 16v.01M16 16v.01",
     "card": "M3 5h18v14H3zM6 9h5v6H6zM14 9h4M14 13h4",
     "search": "M10 4a6 6 0 1 0 0 12 6 6 0 0 0 0-12zM15 15l6 6",
@@ -116,7 +117,7 @@ def js_json(value):
     return json.dumps(value, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c").replace(">", "\\u003e").replace("&", "\\u0026")
 
 
-# What a page may load: our own files, AI Horde and its picture storage, the charts data and the YouTube player. The visitor counter joins once it has an address.
+# What a page may load: our own files, AI Horde and its picture storage, the charts data, the messages on the Sloppad (GitHub) and the YouTube player. The visitor counter joins once it has an address.
 CSP = ("default-src 'self'; script-src 'self' {scripts}; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; "
        "font-src 'self' data:; media-src 'self' data: blob:; connect-src {connect}; frame-src 'self' https://www.youtube-nocookie.com; "
        "object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests")
@@ -128,7 +129,7 @@ def with_csp(page, extra=()):
     found = re.findall(r"<script>(.*?)</script>", page, re.S) + list(extra)
     scripts = " ".join(sorted({"'sha256-" + base64.b64encode(hashlib.sha256(s.encode()).digest()).decode() + "'" for s in found}))
     counter = re.search(r"const COUNTER = '(https://[^/']+)", (ROOT / "site" / "assets" / "app.js").read_text("utf-8"))
-    hosts = ["'self'", "https://aihorde.net", "https://a223539ccf6caa2d76459c9727d276e6.r2.cloudflarestorage.com", "https://raw.githubusercontent.com"] + ([counter[1]] if counter else [])
+    hosts = ["'self'", "https://aihorde.net", "https://a223539ccf6caa2d76459c9727d276e6.r2.cloudflarestorage.com", "https://raw.githubusercontent.com", "https://api.github.com"] + ([counter[1]] if counter else [])
     policy = CSP.format(scripts=scripts, connect=" ".join(hosts))
     return page.replace("<head>", '<head>\n<meta http-equiv="Content-Security-Policy" content="' + policy + '">', 1)
 
@@ -225,7 +226,7 @@ def render(md, page, index):
 def frame(page, title, desc, body, extra=""):
     names = {p: n for _, p, n, _ in PAGES} | {"charts": "Charts"}
     menu = "".join(f'<a href="{p}.html"{" aria-current=page" if p == page else ""}>{icon(p)}{names[p]}</a>' for p in MENU)
-    foot = "".join(f'<a href="{p}.html">{icon(p)}{n}</a>' for _, p, n, _ in PAGES if p not in MENU and p != "shameless")  # that one hides behind the crown in the menu
+    foot = "".join(f'<a href="{p}.html">{icon(p)}{n}</a>' for _, p, n, _ in [("", "sloppad", "The Sloppad", ""), *PAGES] if p not in MENU and p != "shameless")  # that one hides behind the crown in the menu
     url = SITE + ("" if page == "index" else page + ".html")
     if page in ICONS:
         body = body.replace("<h1", f'<div class="title">{icon(page)}<h1', 1).replace("</h1>", "</h1></div>", 1)
@@ -263,7 +264,7 @@ def main():
         page = f.stem[5:]
         first, body = f.read_text("utf-8").split("\n", 1)
         title, desc = first.strip("<!-> ").split(" | ")
-        body = body.replace("{{VAULT}}", (ROOT / "site" / "vault.json").read_text("utf-8").strip()).replace("{{PLAYLIST}}", PLAYLIST)
+        body = body.replace("{{VAULT}}", (ROOT / "site" / "vault.json").read_text("utf-8").strip()).replace("{{PLAYLIST}}", PLAYLIST).replace("{{REPO}}", REPO)
         if page not in ("vault", "404"):
             index.append([page, "", title.split(" · ")[0], desc])
         frame(page, title, desc, body)

@@ -171,3 +171,18 @@ ol.top a{font-weight:700;overflow-wrap:anywhere}ol.top small{display:block;font-
 .top nav .ego:hover,.top nav .ego:focus{opacity:1}
 /* the small print under the joke page */
 [data-page=shameless] blockquote{background:none;border:0;padding:0;margin:2.5rem 0 0;font-size:.7rem;line-height:1.4;color:var(--soft)}
+/* the Sloppad */
+.pad{font-family:ui-monospace,Consolas,monospace;margin:1.5rem 0}
+.pad .bar{margin:0 0 1rem;color:var(--slime);overflow-wrap:anywhere;border-bottom:2px dashed var(--line);padding-bottom:.6rem}
+.pad .find label,.sign>label{display:grid;gap:.3rem}
+.entries{list-style:none;padding:0;margin:1rem 0 0;max-height:36rem;overflow:auto}
+.doc .entries li{border-bottom:1px dashed var(--line);padding:.8rem 0;margin:0}
+.entries p{margin:0}.entries .who{display:flex;flex-wrap:wrap;gap:.2rem .8rem;font-size:.92rem}.entries time{color:var(--soft)}
+.entries .text{white-space:pre-wrap;overflow-wrap:anywhere;margin-top:.3rem}
+.kind{color:var(--slime)}.kind.bot{color:var(--link)}
+.pad .said{margin:1rem 0 0}.pad .said::after{content:"_";color:var(--slime);animation:cursor 1.1s steps(1) infinite}
+@keyframes cursor{50%{opacity:0}}
+.sign{display:grid;gap:1rem;max-width:44rem}.sign p{margin:0}
+.sign fieldset{border:2px solid var(--line);border-radius:8px;display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;margin:0}
+.sign input{width:auto;accent-color:var(--slime)}
+textarea{font:inherit;background:var(--bg);color:var(--ink);border:2px solid var(--line);border-radius:8px;padding:.5rem .8rem;width:100%;resize:vertical}

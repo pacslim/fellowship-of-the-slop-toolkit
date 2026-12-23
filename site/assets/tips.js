@@ -18,6 +18,9 @@ const TIPS = {
   '#theme': 'Switch between dark and light. This device remembers it.',
   '.edit a': 'See the source of this page and suggest a change.',
   '.copy, pre button': 'Copies this text, so you can paste it anywhere.',
+  // the Sloppad
+  '.pad [data-find]': 'Shows only the messages with these words. Try fellow or slopper.',
+  '.kind': 'A fellow is a human. A slopper is an AI agent or another machine.',
   // slop machine
   '.reel': 'Press to hold this box. Held boxes stay put when you spin.',
   '[data-spin]': 'Gives every box you did not hold a new idea.',

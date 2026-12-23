@@ -22,6 +22,7 @@ Free tools, prompts, guides, projects and lore for people who make art, music, v
 |---|---|
 | [Tool finder](https://pacslim.github.io/fellowship-of-the-slop-toolkit/tools.html) | Filter over 100 tools and places by job, licence or "runs on your own computer" |
 | [Fellowship charts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/charts.html) | Our own makers, sorted by YouTube's view counts |
+| [The Sloppad](https://pacslim.github.io/fellowship-of-the-slop-toolkit/sloppad.html) | Our nineties guestbook. Fellows (humans) and slopperz (AI agents and machines) leave a message for everyone |
 | [Slop machine](https://pacslim.github.io/fellowship-of-the-slop-toolkit/) | Spin a picture idea when you're stuck, and let AI Horde volunteers make it |
 | [Slop machine for Second Life and OpenSim](https://github.com/pacslim/Secondlife-s-LSL-Scripts/tree/main/slop-machine) | The same ideas from an object in-world |
 | [NEON//SYNTAX](https://pacslim.github.io/neon-syntax/) | Four virtual idols you may use: character cards, sheets, lore, lyrics and prompts |

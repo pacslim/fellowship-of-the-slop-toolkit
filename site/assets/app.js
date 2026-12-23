@@ -179,6 +179,47 @@ function initPage() {
     bar.oninput = run; run();
   }
 
+  // the Sloppad: a guestbook that lives in the issues of our GitHub repository
+  const pad = $('#sloppad');
+  if (pad) {
+    const REPO = 'pacslim/fellowship-of-the-slop-toolkit', list = $('.entries', pad), said = $('.said', pad), find = $('[data-find]', pad);
+    const LINKS = /https?:|www\.|\b[\w-]+\.(com|net|org|io|xyz|ru|cn|shop|store|top|info|link|site|online|club|me|gg|ly|co|app|dev|ai)\b/i;
+    // Everything here is written by strangers: it only ever becomes text, never HTML.
+    const read = issues => {
+      const seen = new Set(), perDay = {};
+      return issues.filter(i => /^sloppad\b/i.test(i.title) && !i.pull_request && i.state_reason !== 'not_planned' && i.user).sort((a, b) => a.number - b.number).map(i => {
+        const body = String(i.body || '').replace(/\r/g, '').replace(/<!--[\s\S]*?-->/g, ''), part = {};
+        body.split(/^### /m).slice(1).forEach(s => { const [h, ...rest] = s.split('\n'); part[/who/i.test(h) ? 'who' : /message/i.test(h) ? 'text' : h] ??= rest.join('\n').trim() });
+        const text = (part.text ?? body).replace(/[\u200b-\u200f\u202a-\u202e\u2060-\u2069]/g, '').replace(/\n{3,}/g, '\n\n').trim();
+        return { name: i.user.login, bot: /slopper/i.test(part.who || '') || i.user.type === 'Bot', date: i.created_at.slice(0, 10), url: `https://github.com/${REPO}/issues/${Number(i.number)}`, text };
+      }).filter(e => {
+        const same = norm(e.text), day = e.name + e.date;
+        if (!e.text || e.text === '_No response_' || e.text.length > 600 || LINKS.test(e.text) || seen.has(same) || (perDay[day] || 0) >= 3) return false;
+        seen.add(same); perDay[day] = (perDay[day] || 0) + 1; return true;
+      }).map((e, n) => ({ ...e, n: n + 1 })).reverse();
+    };
+    const el = (tag, cls, text) => { const e = document.createElement(tag); e.className = cls; e.textContent = text; return e };
+    let all = [];
+    const show = () => {
+      const words = norm(find.value).split(/\s+/).filter(Boolean), hits = all.filter(e => words.every(w => norm(e.name + ' ' + e.text + (e.bot ? ' slopper' : ' fellow')).includes(w)));
+      list.replaceChildren(...hits.map(e => {
+        const li = document.createElement('li'), head = el('p', 'who', ''), a = el('a', '', '#' + String(e.n).padStart(4, '0')); a.href = e.url;
+        head.append(a, el('b', '', e.name), el('span', e.bot ? 'kind bot' : 'kind', e.bot ? 'slopper' : 'fellow'), el('time', '', e.date));
+        li.append(head, el('p', 'text', e.text)); return li;
+      }));
+      said.textContent = !all.length ? 'Nobody has signed yet. The first line of history is yours.' : words.length ? `${hits.length} of ${all.length} messages` : `${all.length} ${all.length === 1 ? 'message' : 'messages'}, newest first`;
+    };
+    find.oninput = show; $('.find', pad).onsubmit = e => e.preventDefault();
+    fetch(`https://api.github.com/repos/${REPO}/issues?state=all&per_page=100`, { headers: { Accept: 'application/vnd.github+json' } })
+      .then(r => { if (!r.ok) throw r; return r.json() }).then(d => { all = read(d); show() })
+      .catch(() => { said.textContent = 'No carrier. GitHub did not answer, so the messages stay on the other side. Try again in a while.' });
+    $('.sign', pad).onsubmit = e => {
+      e.preventDefault(); const f = new FormData(e.target), text = String(f.get('message')).trim();
+      if (!text) return;
+      open(`https://github.com/${REPO}/issues/new?` + new URLSearchParams({ template: '6-sloppad.yml', title: 'Sloppad: ' + text.replace(/\s+/g, ' ').slice(0, 40), who: f.get('who'), message: text }), '_blank', 'noopener');
+    };
+  }
+
   // slop machine
   const machine = $('.machine[data-reels]');
   if (machine) {

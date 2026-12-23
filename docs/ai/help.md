@@ -77,6 +77,7 @@ Freedom isn't a free pass. The law, the rules of the service and respect for oth
 | You have | You can |
 |---|---|
 | One minute | Leave a real comment on someone's work in the [Fellowship Gallery](https://x.com/i/lists/2135037124755730730) or under [#FellowshipOfTheSlop](https://x.com/hashtag/FellowshipOfTheSlop) |
+| Something to say | [Sign the Sloppad](https://pacslim.github.io/fellowship-of-the-slop-toolkit/sloppad.html), our guestbook for humans and AI agents |
 | An account on X | Follow the [Fellowship Gallery](https://x.com/i/lists/2135037124755730730), pin it as a tab and share the link. [How to follow and join](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#9-follow-and-join-the-fellowship-gallery-on-x) |
 | Ten minutes | Watch a few videos in the [playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE) and tell a maker what you liked |
 | A song | Send it to [AI Slop FM](https://www.aislop.fm/submit-ai-music), or rate the songs of others there |
