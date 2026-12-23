@@ -103,7 +103,7 @@ Checked 23 December 2026: links tested, and licences of the open-source projects
 | [Google Colab](https://colab.research.google.com) | Running AI notebooks on Google's computers | Free plan |
 | [ArtBot for Stable Diffusion](https://artbot.site) | Another image page for the AI Horde | Free |
 
-The AI Horde runs on volunteers' computers. Send one job at a time, don't flood it, and never share your API key in public.
+The AI Horde runs on volunteers' computers. **[How it works, and how you can help](VOLUNTEER.md)**. Send one job at a time, don't flood it, and never share your API key in public.
 
 ## Writing, research and agents
 
@@ -172,6 +172,16 @@ Some places don't want AI work. Bandcamp has been [reported to ban AI music](htt
 |---|---|---|
 | [OpenDyslexic](https://opendyslexic.org) | A typeface that some people with dyslexia find easier to read | Free |
 
+## VPN and privacy
+
+A VPN hides your internet address from the sites you visit, and your traffic from the network you're on. The VPN company takes that place, so pick one you trust.
+
+| Tool | Good for | Cost |
+|---|---|---|
+| [Proton VPN](https://protonvpn.com/free-vpn) | Everyday use, without ads | Free plan |
+| [Tor Browser](https://www.torproject.org/download/) | Private browsing through volunteers' computers. Slower | Free, open source |
+| [Mysterium VPN](https://www.mysteriumvpn.com) | A VPN that runs through people's home connections in over 100 countries | Paid, 30 days money back |
+
 ## Just for fun: crypto corner
 
 Optional hobby projects, not ways to make money. We aren't affiliated with them and get nothing if you visit. Coins can lose all their value. Never share your wallet's seed phrase or private key.
@@ -181,6 +191,7 @@ Optional hobby projects, not ways to make money. We aren't affiliated with them 
 | [JungleTV](https://jungletv.live) | Watching the same YouTube queue in sync with others, run by the Banano community. [Code](https://github.com/tnyim/jungletv) | Free to watch. Adding a video costs Banano |
 | [CryptoVision](https://cryptovision.live) | The same idea, with Nano | Free to watch. Adding a video costs Nano |
 | [Duino-Coin](https://duinocoin.com) | A hobby coin you can mine with an Arduino or another small board. [Code](https://github.com/duino-coin/duino-coin). Only use devices that are yours: mining uses power | Free, open source, MIT |
+| [MystNodes](https://www.mystnodes.com) | Sharing your spare internet connection with the Mysterium network, the one behind Mysterium VPN, for small rewards. [Code](https://github.com/mysteriumnetwork/node). **Read this first:** strangers go online through your address, and what they do can look like it was you. Check your internet provider's rules, and only use a connection that's yours | Free, open source, GPL-3.0 |
 | [ChainGPT NFT Generator](https://nft.chaingpt.org) | Making AI pictures and turning them into NFTs. [ChainGPT](https://www.chaingpt.org) also has a crypto chatbot and a smart contract checker. [Code](https://github.com/ChainGPT-org). | Free plan for pictures. Publishing an NFT can cost network fees |
 
 ## Our own free tools

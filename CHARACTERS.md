@@ -33,6 +33,8 @@ These belong to their makers. Enjoy them, and **ask before you use them**.
 | Maggie the magpie | [@TheWitchSaphire](https://x.com/TheWitchSaphire/status/2134022241406902547) | Saphire's familiar, who invites yours into a music video |
 | Buckminster Wellington III, "Buck Fiddy" | [@rallokNor](https://x.com/rallokNor/status/2134734076959391861) | Red-eyed backyard legend of Youngstown, with his own outlaw anthem |
 | Azhati | [@Azhati](https://x.com/Azhati) | Singer who has been a sorceress, a Disney-style princess and a Sister of Battle |
+| Lord Krushkull | [@TalesOfFeRal](https://x.com/TalesOfFeRal/status/2135541203995099300) | Kaiju with the manners of a pro wrestler, from [Fe-Ral](LORE.md#fe-ral-by-bart-allen) |
+| HiaiUrei's girls and Producer-san | [@HiaiUrei](https://x.com/HiaiUrei/status/2135675491801809123) | A cheerful group with its own podcast |
 | Galactic Kitten Force | [@Geza_belle](https://x.com/Geza_belle/status/2134451791672848816) | Space kittens in short episodes |
 
 Want your character here, or free for others to use? [Send it in](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/new/choose).

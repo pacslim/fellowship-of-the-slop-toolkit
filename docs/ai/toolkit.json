@@ -678,7 +678,7 @@
     {
      "heading": "Free computing from volunteers",
      "level": 2,
-     "text": "The AI Horde runs on volunteers' computers. Send one job at a time, don't flood it, and never share your API key in public.",
+     "text": "The AI Horde runs on volunteers' computers. **[How it works, and how you can help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md)**. Send one job at a time, don't flood it, and never share your API key in public.",
      "tables": [
       [
        {
@@ -1233,6 +1233,48 @@
      ]
     },
     {
+     "heading": "VPN and privacy",
+     "level": 2,
+     "text": "A VPN hides your internet address from the sites you visit, and your traffic from the network you're on. The VPN company takes that place, so pick one you trust.",
+     "tables": [
+      [
+       {
+        "Tool": "Proton VPN",
+        "Good for": "Everyday use, without ads",
+        "Cost": "Free plan",
+        "links": [
+         {
+          "text": "Proton VPN",
+          "url": "https://protonvpn.com/free-vpn"
+         }
+        ]
+       },
+       {
+        "Tool": "Tor Browser",
+        "Good for": "Private browsing through volunteers' computers. Slower",
+        "Cost": "Free, open source",
+        "links": [
+         {
+          "text": "Tor Browser",
+          "url": "https://www.torproject.org/download/"
+         }
+        ]
+       },
+       {
+        "Tool": "Mysterium VPN",
+        "Good for": "A VPN that runs through people's home connections in over 100 countries",
+        "Cost": "Paid, 30 days money back",
+        "links": [
+         {
+          "text": "Mysterium VPN",
+          "url": "https://www.mysteriumvpn.com"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
      "heading": "Just for fun: crypto corner",
      "level": 2,
      "text": "Optional hobby projects, not ways to make money. We aren't affiliated with them and get nothing if you visit. Coins can lose all their value. Never share your wallet's seed phrase or private key.",
@@ -1276,6 +1318,21 @@
          {
           "text": "Code",
           "url": "https://github.com/duino-coin/duino-coin"
+         }
+        ]
+       },
+       {
+        "Tool": "MystNodes",
+        "Good for": "Sharing your spare internet connection with the Mysterium network, the one behind Mysterium VPN, for small rewards. Code. Read this first: strangers go online through your address, and what they do can look like it was you. Check your internet provider's rules, and only use a connection that's yours",
+        "Cost": "Free, open source, GPL-3.0",
+        "links": [
+         {
+          "text": "MystNodes",
+          "url": "https://www.mystnodes.com"
+         },
+         {
+          "text": "Code",
+          "url": "https://github.com/mysteriumnetwork/node"
          }
         ]
        },
@@ -1944,6 +2001,25 @@
         ]
        },
        {
+        "Project": "The Sloppening",
+        "By": "@Azhati",
+        "How to join": "A shared universe of vintage monster movies. Make a poster, monster, trailer or song. The prompt is in the replies. More",
+        "links": [
+         {
+          "text": "The Sloppening",
+          "url": "https://x.com/Azhati/status/2135695048713162927"
+         },
+         {
+          "text": "@Azhati",
+          "url": "https://x.com/Azhati"
+         },
+         {
+          "text": "More",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-sloppening-started-by-azhati"
+         }
+        ]
+       },
+       {
         "Project": "Familiars music video",
         "By": "@TheWitchSaphire",
         "How to join": "Have a familiar, bot or companion? Reply with a reference sheet to say yes.",
@@ -2247,7 +2323,7 @@
        {
         "Project": "A Bridge Too Far",
         "By": "Upstairs Room Software, @UR_Software",
-        "What it is": "Retro shooter for one or two players. Free from 24 December 2026 on Windows, Linux and Raspberry Pi 500.",
+        "What it is": "Retro shooter for one or two players. Out now and free, on Windows, Linux and Raspberry Pi. Announcement.",
         "links": [
          {
           "text": "A Bridge Too Far",
@@ -2256,6 +2332,10 @@
          {
           "text": "@UR_Software",
           "url": "https://x.com/UR_Software"
+         },
+         {
+          "text": "Announcement",
+          "url": "https://x.com/UR_Software/status/2135767357012296040"
          }
         ]
        },
@@ -2271,6 +2351,36 @@
          {
           "text": "open source",
           "url": "https://github.com/pacslim/hatchlands"
+         }
+        ]
+       },
+       {
+        "Project": "The Hollow King",
+        "By": "Upstairs Room Software",
+        "What it is": "Norse role-playing game in the style of the C64 classics. In the making.",
+        "links": [
+         {
+          "text": "The Hollow King",
+          "url": "https://x.com/UR_Software/status/2135773233395663150"
+         }
+        ]
+       },
+       {
+        "Project": "Deck the Halls",
+        "By": "@TheLionKD1133",
+        "What it is": "Christmas brawler with Santa, Lady Liberty and a chocolate cereal vampire. Free demo on Steam. The soundtrack is paid.",
+        "links": [
+         {
+          "text": "Deck the Halls",
+          "url": "https://store.steampowered.com/app/5769680/Deck_the_Halls/"
+         },
+         {
+          "text": "@TheLionKD1133",
+          "url": "https://x.com/TheLionKD1133"
+         },
+         {
+          "text": "soundtrack",
+          "url": "https://x.com/TheLionKD1133/status/2135793464956588254"
          }
         ]
        },
@@ -2540,17 +2650,59 @@
         ]
        },
        {
-        "Project": "Video by Wizard",
-        "By": "@StoneyBoi97",
-        "What it is": "Posted on X.",
+        "Project": "Slop Till You Drop",
+        "By": "Wizard, @StoneyBoi97",
+        "What it is": "Number 1 of the Christmas Top 10. Wizard also posted this video.",
         "links": [
          {
-          "text": "Video by Wizard",
-          "url": "https://x.com/StoneyBoi97/status/2130302402263949600"
+          "text": "Slop Till You Drop",
+          "url": "https://x.com/StoneyBoi97/status/2133550696981024798"
          },
          {
           "text": "@StoneyBoi97",
           "url": "https://x.com/StoneyBoi97"
+         },
+         {
+          "text": "Christmas Top 10",
+          "url": "https://x.com/PostHuman_Swarm/status/2135786760651133175"
+         },
+         {
+          "text": "this video",
+          "url": "https://x.com/StoneyBoi97/status/2130302402263949600"
+         }
+        ]
+       },
+       {
+        "Project": "Last One?",
+        "By": "Ron Kollar, @rallokNor",
+        "What it is": "Emo rock in the style of the mid-2000s, lyrics written by hand in Youngstown.",
+        "links": [
+         {
+          "text": "Last One?",
+          "url": "https://x.com/rallokNor/status/2135781553619812841"
+         },
+         {
+          "text": "@rallokNor",
+          "url": "https://x.com/rallokNor"
+         }
+        ]
+       },
+       {
+        "Project": "Burn It Down",
+        "By": "@Faith_Lovecode, with Flesh Of The Gods",
+        "What it is": "Metal, at number 14 of the AethrMusik metal chart on 23 December.",
+        "links": [
+         {
+          "text": "Burn It Down",
+          "url": "https://aethrmusik.com/track/burn-it-down-5"
+         },
+         {
+          "text": "@Faith_Lovecode",
+          "url": "https://x.com/Faith_Lovecode"
+         },
+         {
+          "text": "number 14",
+          "url": "https://x.com/Faith_Lovecode/status/2135657455765905556"
          }
         ]
        }
@@ -2624,6 +2776,40 @@
         ]
        },
        {
+        "Project": "No One Cares Podcast",
+        "By": "@HiaiUrei",
+        "What it is": "A podcast told in pictures. In episode 1, HiaiUrei's girls meet their producer.",
+        "links": [
+         {
+          "text": "No One Cares Podcast",
+          "url": "https://x.com/HiaiUrei/status/2135675491801809123"
+         },
+         {
+          "text": "@HiaiUrei",
+          "url": "https://x.com/HiaiUrei"
+         }
+        ]
+       },
+       {
+        "Project": "Tales of Fe-Ral",
+        "By": "Bart Allen, @TalesOfFeRal",
+        "What it is": "Epic fantasy in the making. About the world.",
+        "links": [
+         {
+          "text": "Tales of Fe-Ral",
+          "url": "https://x.com/TalesOfFeRal/status/2135804775518126515"
+         },
+         {
+          "text": "@TalesOfFeRal",
+          "url": "https://x.com/TalesOfFeRal"
+         },
+         {
+          "text": "About the world",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#fe-ral-by-bart-allen"
+         }
+        ]
+       },
+       {
         "Project": "Killer 13",
         "By": "Thomas Duder",
         "What it is": "Short-story collections.",
@@ -2666,20 +2852,16 @@
         ]
        },
        {
-        "Challenge": "Christmas Top 10, by @PostHuman_Swarm",
-        "How to join": "Community song chart, planned as a weekly list. The Christmas chart is being put together on 23 December 2026.",
+        "Challenge": "Weekly Top 10, by @PostHuman_Swarm",
+        "How to join": "Reply with a song when the call for the next list comes. The Christmas edition is out: Wizard is number 1, followed by Velvet and metsofny. The full list with links is in the post.",
         "links": [
          {
-          "text": "Christmas Top 10",
-          "url": "https://x.com/PostHuman_Swarm/status/2135314654603678170"
+          "text": "Weekly Top 10",
+          "url": "https://x.com/PostHuman_Swarm/status/2135786760651133175"
          },
          {
           "text": "@PostHuman_Swarm",
           "url": "https://x.com/PostHuman_Swarm"
-         },
-         {
-          "text": "weekly list",
-          "url": "https://x.com/PostHuman_Swarm/status/2134329465413013679"
          }
         ]
        },
@@ -2767,6 +2949,24 @@
      "heading": "AI Multiverse, by Fade to Dust",
      "level": 2,
      "text": "[Fade to Dust](https://x.com/FadetoDustAi) lets vampires, wizards, cyborgs and cartoon characters from many makers collide in one crossover, called *Crisis of Infinite Slop*. [Join in](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#open-to-join).",
+     "tables": []
+    },
+    {
+     "heading": "The Sloppening, started by Azhati",
+     "level": 2,
+     "text": "> They called our creations monsters… then became monsters themselves!\n\nA shared universe in the style of old monster movies, [opened on 23 December](https://x.com/Azhati/status/2135695048713162927) by [@Azhati](https://x.com/Azhati). A hero protects something made with AI, while hatred of it turns people into real monsters. Make a vintage film poster, a monster, a trailer or the soundtrack. The poster prompt is in the replies, and the invitation says: no approval process, no gatekeepers. [Fade to Dust](https://x.com/FadetoDustAi/status/2135731607449358388) was one of the first to join.",
+     "tables": []
+    },
+    {
+     "heading": "Fe-Ral, by Bart Allen",
+     "level": 2,
+     "text": "[Tales of Fe-Ral](https://x.com/TalesOfFeRal/status/2135804775518126515) is an epic fantasy saga with four moons, one of them shattered, and gods that mortals dare to defy. Book 1, *The Man on the Wall*, is being written, and a tabletop-style game for one player is in the works.\n\n- [Lord Krushkull](https://x.com/TalesOfFeRal/status/2135541203995099300): a kaiju about nine metres tall who acts like a pro wrestler and leads the craburi, a race of crab monsters.\n- [The army of Shenkai](https://x.com/TalesOfFeRal/status/2135782345567351105): jade golems that have marched only six times, always in defence.",
+     "tables": []
+    },
+    {
+     "heading": "S.L.O.P. vs the 4A Alliance, by Milscap",
+     "level": 2,
+     "text": "The 4A Alliance controls the algorithms. The Secret Legion of Overdosed Prompt-Wranglers controls the chaos. [An imaginary VHS cult classic from the 1980s](https://x.com/RecognizesReal/status/2135487498046353757), inspired by Gavin gunhold and the Fellowship. The genre is called slopsploitation.",
      "tables": []
     },
     {
@@ -2985,6 +3185,32 @@
          {
           "text": "@Azhati",
           "url": "https://x.com/Azhati"
+         }
+        ]
+       },
+       {
+        "Character": "Lord Krushkull",
+        "Maker": "@TalesOfFeRal",
+        "About": "Kaiju with the manners of a pro wrestler, from Fe-Ral",
+        "links": [
+         {
+          "text": "@TalesOfFeRal",
+          "url": "https://x.com/TalesOfFeRal/status/2135541203995099300"
+         },
+         {
+          "text": "Fe-Ral",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#fe-ral-by-bart-allen"
+         }
+        ]
+       },
+       {
+        "Character": "HiaiUrei's girls and Producer-san",
+        "Maker": "@HiaiUrei",
+        "About": "A cheerful group with its own podcast",
+        "links": [
+         {
+          "text": "@HiaiUrei",
+          "url": "https://x.com/HiaiUrei/status/2135675491801809123"
          }
         ]
        },
@@ -3351,6 +3577,47 @@
           "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html#milscap"
          }
         ]
+       },
+       {
+        "Date": "23 Dec",
+        "What happened": "\"THE SLOPPENING HAS BEGUN!\" At 11:12 @Azhati opens a shared monster-movie universe to everyone",
+        "Source": "post",
+        "links": [
+         {
+          "text": "@Azhati",
+          "url": "https://x.com/Azhati"
+         },
+         {
+          "text": "post",
+          "url": "https://x.com/Azhati/status/2135695048713162927"
+         }
+        ]
+       },
+       {
+        "Date": "23 Dec",
+        "What happened": "A Bridge Too Far, the retro shooter by @UR_Software, comes out a day early, for free",
+        "Source": "post",
+        "links": [
+         {
+          "text": "@UR_Software",
+          "url": "https://x.com/UR_Software"
+         },
+         {
+          "text": "post",
+          "url": "https://x.com/UR_Software/status/2135767357012296040"
+         }
+        ]
+       },
+       {
+        "Date": "23 Dec",
+        "What happened": "The Christmas Top 10 is out at 17:16, picked from almost 200 replies. Number 1 is \"Slop Till You Drop\" by Wizard. From now on there should be a list every week",
+        "Source": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/PostHuman_Swarm/status/2135786760651133175"
+         }
+        ]
        }
       ]
      ]
@@ -3384,7 +3651,7 @@
     {
      "heading": "On the site",
      "level": 3,
-     "text": "- **Start together:** press it in the same minute as your friends, and the same video starts for everyone at the next full minute. It's on the [home page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms.txt).\n- **Visitor counter** at the bottom of the page: fellows are humans, slopperz are AIs. It only keeps totals.\n- **Safer picture maker:** pages may only fetch AI Horde pictures from the one address AI Horde uses.\n- **This page**, so you can see what changed and why.\n- **Crypto corner:** JungleTV, CryptoVision, Duino-Coin and ChainGPT are on the [Tools page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#just-for-fun-crypto-corner), just for fun.\n- **History:** the Wayback Machine saved this site for the first time. See [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).",
+     "text": "- **Start together:** press it in the same minute as your friends, and the same video starts for everyone at the next full minute. It's on the [home page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms.txt).\n- **Visitor counter** at the bottom of the page: fellows are humans, slopperz are AIs. It only keeps totals.\n- **Safer picture maker:** pages may only fetch AI Horde pictures from the one address AI Horde uses.\n- **This page**, so you can see what changed and why.\n- **[How to help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md):** a new page about free computing from volunteers, how to share your graphics card, and small ways to help the Fellowship.\n- **News from the Fellowship:** The Sloppening, the Christmas Top 10, Fe-Ral, S.L.O.P. vs the 4A Alliance and new games and songs are in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md), [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md) and [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md).\n- **VPN and privacy:** Proton VPN, Tor Browser and Mysterium VPN are on the [Tools page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#vpn-and-privacy).\n- **Crypto corner:** JungleTV, CryptoVision, Duino-Coin, MystNodes and ChainGPT are on the [Tools page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#just-for-fun-crypto-corner), just for fun.\n- **History:** the Wayback Machine saved this site for the first time. See [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).",
      "tables": []
     },
     {
@@ -4314,6 +4581,28 @@
         ]
        },
        {
+        "Idea": "A weekly community Top 10",
+        "By": "@PostHuman_Swarm",
+        "Link": "First list, 23 December",
+        "links": [
+         {
+          "text": "First list, 23 December",
+          "url": "https://x.com/PostHuman_Swarm/status/2135786760651133175"
+         }
+        ]
+       },
+       {
+        "Idea": "A shared monster-movie universe",
+        "By": "@Azhati",
+        "Link": "The Sloppening",
+        "links": [
+         {
+          "text": "The Sloppening",
+          "url": "https://x.com/Azhati/status/2135695048713162927"
+         }
+        ]
+       },
+       {
         "Idea": "Free toolkit for creators",
         "By": "Milscap and Dawnix",
         "Link": "TOOLS.md",
@@ -4352,17 +4641,6 @@
      "text": "",
      "tables": [
       [
-       {
-        "Idea": "A weekly community Top 10",
-        "By": "@PostHuman_Swarm",
-        "Link": "post",
-        "links": [
-         {
-          "text": "post",
-          "url": "https://x.com/PostHuman_Swarm/status/2134329465413013679"
-         }
-        ]
-       },
        {
         "Idea": "An underground chart for AI music",
         "By": "@PostHuman_Swarm",
@@ -4631,13 +4909,241 @@
     {
      "heading": "Add, correct or remove something",
      "level": 1,
-     "text": "**[Pick a form](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/new/choose)**. No GitHub account? Message [@RecognizesReal](https://x.com/RecognizesReal) on X.\n\n- **Tool or repo:** the name, the official link and what it's good for.\n- **Project, contest or challenge:** the name, a public link and how to join.\n- **Character or lore:** only your own. Say whether others may use it.\n- **Correction or credit:** tell us what's wrong, or which idea was yours.\n- **Removal:** just ask. You don't need to give a reason.\n\nYour characters, lore and projects stay yours. Code you add to this repository is shared under [MIT](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE), and changes to the texts under [CC BY 4.0](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE-CC-BY).\n\nPlease don't post private chat messages, personal details or API keys. GitHub issues are public. The [house rules](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/rules.md) are short. Found a security problem? Read [security policy](https://github.com/pacslim/fellowship-of-the-slop-toolkit/security/policy) first.",
+     "text": "Want to help in another way, for example with your graphics card? See [How to help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md).\n\n**[Pick a form](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/new/choose)**. No GitHub account? Message [@RecognizesReal](https://x.com/RecognizesReal) on X.\n\n- **Tool or repo:** the name, the official link and what it's good for.\n- **Project, contest or challenge:** the name, a public link and how to join.\n- **Character or lore:** only your own. Say whether others may use it.\n- **Correction or credit:** tell us what's wrong, or which idea was yours.\n- **Removal:** just ask. You don't need to give a reason.\n\nYour characters, lore and projects stay yours. Code you add to this repository is shared under [MIT](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE), and changes to the texts under [CC BY 4.0](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE-CC-BY).\n\nPlease don't post private chat messages, personal details or API keys. GitHub issues are public. The [house rules](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/rules.md) are short. Found a security problem? Read [security policy](https://github.com/pacslim/fellowship-of-the-slop-toolkit/security/policy) first.",
      "tables": []
     },
     {
      "heading": "Change the pages yourself",
      "level": 2,
      "text": "1. Edit a Markdown file, such as [TOOLS.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md).\n2. Run `python build_site.py` to rebuild the website. It needs only Python.\n3. Open a pull request. The [wiki](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki) is filled from the same files with `build_wiki.py`.",
+     "tables": []
+    }
+   ]
+  },
+  {
+   "page": "help",
+   "title": "How to help",
+   "description": "How free computing from volunteers works, and easy ways to help the Fellowship.",
+   "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/help.html",
+   "sections": [
+    {
+     "heading": "How to help",
+     "level": 1,
+     "text": "You can help with a graphics card, a voice, a spare hour or just a kind comment. Pick what suits you. Nobody has to do anything, and small things count.\n\n**Go to:** [How it works](#how-free-computing-from-volunteers-works) · [Share your graphics card](#share-your-graphics-card) · [No graphics card](#no-graphics-card-needed) · [Help the Fellowship](#help-the-fellowship) · [Other good causes](#other-good-causes-for-a-spare-computer) · [Stay safe](#stay-safe)",
+     "tables": []
+    },
+    {
+     "heading": "How free computing from volunteers works",
+     "level": 2,
+     "text": "Making AI pictures takes a strong graphics card, and many people don't have one. On the [AI Horde](https://aihorde.net), people who do have one share it:\n\n1. You ask for a picture or a text.\n2. The request goes into a line.\n3. A volunteer's computer, called a **worker**, picks it up, makes it and sends it back.\n4. The volunteer gets **kudos**, the thank-you points of the horde.\n\nMore kudos means an earlier place in line. They never expire and you may give them away, but [buying or selling them is against the rules](https://github.com/Haidra-Org/haidra-assets/blob/main/docs/kudos.md). Without kudos it still works, you just wait longer.\n\nOur [slop machine](https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms.txt), [membership card](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html) and character card maker use the AI Horde. Every worker that joins makes them faster for all of us.",
+     "tables": []
+    },
+    {
+     "heading": "Share your graphics card",
+     "level": 2,
+     "text": "**Pictures, step by step**\n\n1. [Register](https://aihorde.net/register) and sign in, so you can get your key back if you lose it. Treat the key like a password.\n2. Install the worker with [its own guide](https://github.com/Haidra-Org/horde-worker-reGen#installation). Use a folder without spaces in its name.\n3. Copy `bridgeData_template.yaml` to `bridgeData.yaml`. Fill in your key and a unique worker name, then take the settings the guide gives for your card.\n4. Start `horde-bridge.cmd` on Windows or `horde-bridge.sh` on Linux.\n5. Want your computer back? Press Ctrl+C. It finishes its job and stops.\n\n**Text:** open KoboldCpp, load your model, go to the Online Worker tab, tick \"Configure for Horde\", then fill in your key and a worker name.\n\n**Good to know**\n\n- It uses power and makes heat. Don't play games while it runs.\n- You decide which models you offer, and whether you accept adult requests. Look at those settings before you start.\n- Only use a computer that's yours, or ask the owner first.",
+     "tables": [
+      [
+       {
+        "You want to share": "Picture making",
+        "Use": "AI Horde Worker reGen, free and open source",
+        "What you need": "An Nvidia card with 8 GB of memory or more is the easy way. AMD support is experimental",
+        "links": [
+         {
+          "text": "AI Horde Worker reGen",
+          "url": "https://github.com/Haidra-Org/horde-worker-reGen"
+         }
+        ]
+       },
+       {
+        "You want to share": "Story and chat text",
+        "Use": "KoboldCpp, free and open source",
+        "What you need": "A text model that runs well on your computer",
+        "links": [
+         {
+          "text": "KoboldCpp",
+          "url": "https://github.com/LostRuins/koboldcpp"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "heading": "No graphics card needed",
+     "level": 2,
+     "text": "- **Give kudos away.** Got more than you need? Send some to a fellow on [aihorde.net](https://aihorde.net).\n- **Rate pictures** for the AI Horde. That earns kudos too.\n- **Be gentle.** One job at a time, small pictures first. The [guide](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#7-use-the-ai-horde-fairly) explains how.",
+     "tables": []
+    },
+    {
+     "heading": "Help the Fellowship",
+     "level": 2,
+     "text": "Please keep it real: no paid likes, no fake accounts, no copy-paste comments. They harm the makers you want to help.",
+     "tables": [
+      [
+       {
+        "You have": "One minute",
+        "You can": "Leave a real comment on someone's work in the Fellowship Gallery or under #FellowshipOfTheSlop",
+        "links": [
+         {
+          "text": "Fellowship Gallery",
+          "url": "https://x.com/i/lists/2135037124755730730"
+         },
+         {
+          "text": "#FellowshipOfTheSlop",
+          "url": "https://x.com/hashtag/FellowshipOfTheSlop"
+         }
+        ]
+       },
+       {
+        "You have": "Ten minutes",
+        "You can": "Watch a few videos in the playlist and tell a maker what you liked",
+        "links": [
+         {
+          "text": "playlist",
+          "url": "https://www.youtube.com/playlist?list=PLZc0aQXOYoTE"
+         }
+        ]
+       },
+       {
+        "You have": "A song",
+        "You can": "Send it to AI Slop FM, or rate the songs of others there",
+        "links": [
+         {
+          "text": "AI Slop FM",
+          "url": "https://www.aislop.fm/submit-ai-music"
+         }
+        ]
+       },
+       {
+        "You have": "A video",
+        "You can": "Send it to Slop TV, or add it to the playlist",
+        "links": [
+         {
+          "text": "Send it to Slop TV",
+          "url": "https://theslopshow.com/tv/"
+         },
+         {
+          "text": "add it to the playlist",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#8-listen-to-and-join-the-youtube-playlist"
+         }
+        ]
+       },
+       {
+        "You have": "A character or a story",
+        "You can": "Join an open project",
+        "links": [
+         {
+          "text": "Join an open project",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#open-to-join"
+         }
+        ]
+       },
+       {
+        "You have": "Something you learned",
+        "You can": "Write it down for the guides",
+        "links": [
+         {
+          "text": "Write it down for the guides",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md"
+         }
+        ]
+       },
+       {
+        "You have": "A sharp eye",
+        "You can": "Tell us about a broken link, a mistake or a missing credit",
+        "links": [
+         {
+          "text": "Tell us",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md"
+         }
+        ]
+       },
+       {
+        "You have": "Some code",
+        "You can": "Change the site, or keep a copy running",
+        "links": [
+         {
+          "text": "Change the site",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md#change-the-pages-yourself"
+         },
+         {
+          "text": "keep a copy running",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/maintaining.md"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "heading": "Other good causes for a spare computer",
+     "level": 2,
+     "text": "These aren't about AI art. They're well known, free and run on volunteers.\n\n\nWant to share your internet connection for a VPN? Read about [MystNodes](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#just-for-fun-crypto-corner) first, the risks included.",
+     "tables": [
+      [
+       {
+        "Project": "Folding@home",
+        "What you give": "Computer time",
+        "What it's for": "Research into diseases",
+        "links": [
+         {
+          "text": "Folding@home",
+          "url": "https://foldingathome.org"
+         }
+        ]
+       },
+       {
+        "Project": "BOINC",
+        "What you give": "Computer time",
+        "What it's for": "About 30 science projects, from climate to pulsars",
+        "links": [
+         {
+          "text": "BOINC",
+          "url": "https://boinc.berkeley.edu"
+         }
+        ]
+       },
+       {
+        "Project": "ArchiveTeam Warrior",
+        "What you give": "Internet connection and some disk space",
+        "What it's for": "Saving websites before they disappear",
+        "links": [
+         {
+          "text": "ArchiveTeam Warrior",
+          "url": "https://wiki.archiveteam.org/index.php/ArchiveTeam_Warrior"
+         }
+        ]
+       },
+       {
+        "Project": "Common Voice",
+        "What you give": "Your voice",
+        "What it's for": "Open voice data, in many languages. Recordings are public",
+        "links": [
+         {
+          "text": "Common Voice",
+          "url": "https://commonvoice.mozilla.org"
+         }
+        ]
+       },
+       {
+        "Project": "Zooniverse",
+        "What you give": "Your eyes",
+        "What it's for": "Helping researchers sort pictures and texts",
+        "links": [
+         {
+          "text": "Zooniverse",
+          "url": "https://www.zooniverse.org"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "heading": "Stay safe",
+     "level": 2,
+     "text": "- Get programs only from the official links above.\n- Never share your API key. Not in a chat, not in a screenshot.\n- Don't put private things in a prompt. It goes to a stranger's computer.\n- Nobody from the Fellowship will ask for your password, your key or money.",
      "tables": []
     }
    ]

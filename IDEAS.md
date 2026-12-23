@@ -7,6 +7,8 @@ Things we'd like to see for AI creators. Pick one up, improve it, or [add your o
 |---|---|---|
 | One feed with only AI makers | Milscap | [Fellowship Gallery](https://x.com/i/lists/2135037124755730730) |
 | Open video playlist for AI artists | Milscap | [YouTube playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE) |
+| A weekly community Top 10 | @PostHuman_Swarm | [First list, 23 December](https://x.com/PostHuman_Swarm/status/2135786760651133175) |
+| A shared monster-movie universe | @Azhati | [The Sloppening](https://x.com/Azhati/status/2135695048713162927) |
 | Free toolkit for creators | Milscap and Dawnix | [TOOLS.md](TOOLS.md) |
 
 ## Planned
@@ -18,7 +20,6 @@ Things we'd like to see for AI creators. Pick one up, improve it, or [add your o
 ## Shared in public by others
 | Idea | By | Link |
 |---|---|---|
-| A weekly community Top 10 | @PostHuman_Swarm | [post](https://x.com/PostHuman_Swarm/status/2134329465413013679) |
 | An underground chart for AI music | @PostHuman_Swarm | [post](https://x.com/PostHuman_Swarm/status/2129726453830869481) |
 | Characters that visit each other's worlds and keep their own story, and 60 more ideas | Dave, @DavidB65036 | [Quest Board](https://x.com/DavidB65036/status/2132992230315155477) |
 | A MySpace-style site where creators design their own page | Pixie, @pixieofficially | [Slopcore Academy](https://x.com/SlopcoreAcademy) |

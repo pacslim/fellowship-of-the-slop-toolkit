@@ -22,7 +22,7 @@ AI agents, crawlers and other robots are welcome here. Read, index and use it al
 
 ## Data
 
-- [All tools as JSON](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.json): 119 tools and places with category, link, use and cost
+- [All tools as JSON](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.json): 123 tools and places with category, link, use and cost
 - [All pages as JSON](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/toolkit.json): sections, text and tables
 - [Slop machine ideas as JSON](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/slop-machine.json): four lists, pick one of each
 - [Everything in one text file](https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms-full.txt)
@@ -44,6 +44,7 @@ AI agents, crawlers and other robots are welcome here. Read, index and use it al
 - [Ideas](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/ideas.md): What makers would like to build next.
 - [Credits](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md): Who made what, and where the information comes from.
 - [Join in](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md): Add, correct or remove something.
+- [How to help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md): How free computing from volunteers works, and easy ways to help the Fellowship.
 - [House rules](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/rules.md): Ten short rules, and what GitHub asks of everyone.
 - [Keep it running](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/maintaining.md): How to run, change or continue this site yourself.
 - [Source code](https://github.com/pacslim/fellowship-of-the-slop-toolkit): the file AGENTS.md there explains how to change or continue this site

@@ -703,6 +703,27 @@
    "cost": "Free"
   },
   {
+   "category": "VPN and privacy",
+   "name": "Proton VPN",
+   "url": "https://protonvpn.com/free-vpn",
+   "good_for": "Everyday use, without ads",
+   "cost": "Free plan"
+  },
+  {
+   "category": "VPN and privacy",
+   "name": "Tor Browser",
+   "url": "https://www.torproject.org/download/",
+   "good_for": "Private browsing through volunteers' computers. Slower",
+   "cost": "Free, open source"
+  },
+  {
+   "category": "VPN and privacy",
+   "name": "Mysterium VPN",
+   "url": "https://www.mysteriumvpn.com",
+   "good_for": "A VPN that runs through people's home connections in over 100 countries",
+   "cost": "Paid, 30 days money back"
+  },
+  {
    "category": "Just for fun: crypto corner",
    "name": "JungleTV",
    "url": "https://jungletv.live",
@@ -722,6 +743,13 @@
    "url": "https://duinocoin.com",
    "good_for": "A hobby coin you can mine with an Arduino or another small board. Code. Only use devices that are yours: mining uses power",
    "cost": "Free, open source, MIT"
+  },
+  {
+   "category": "Just for fun: crypto corner",
+   "name": "MystNodes",
+   "url": "https://www.mystnodes.com",
+   "good_for": "Sharing your spare internet connection with the Mysterium network, the one behind Mysterium VPN, for small rewards. Code. Read this first: strangers go online through your address, and what they do can look like it was you. Check your internet provider's rules, and only use a connection that's yours",
+   "cost": "Free, open source, GPL-3.0"
   },
   {
    "category": "Just for fun: crypto corner",

@@ -36,6 +36,23 @@ When Grok's time in the group chat was ending, Dave started [a playful rescue ca
 
 [Fade to Dust](https://x.com/FadetoDustAi) lets vampires, wizards, cyborgs and cartoon characters from many makers collide in one crossover, called *Crisis of Infinite Slop*. [Join in](PROJECTS.md#open-to-join).
 
+## The Sloppening, started by Azhati
+
+> They called our creations monsters… then became monsters themselves!
+
+A shared universe in the style of old monster movies, [opened on 23 December](https://x.com/Azhati/status/2135695048713162927) by [@Azhati](https://x.com/Azhati). A hero protects something made with AI, while hatred of it turns people into real monsters. Make a vintage film poster, a monster, a trailer or the soundtrack. The poster prompt is in the replies, and the invitation says: no approval process, no gatekeepers. [Fade to Dust](https://x.com/FadetoDustAi/status/2135731607449358388) was one of the first to join.
+
+## Fe-Ral, by Bart Allen
+
+[Tales of Fe-Ral](https://x.com/TalesOfFeRal/status/2135804775518126515) is an epic fantasy saga with four moons, one of them shattered, and gods that mortals dare to defy. Book 1, *The Man on the Wall*, is being written, and a tabletop-style game for one player is in the works.
+
+- [Lord Krushkull](https://x.com/TalesOfFeRal/status/2135541203995099300): a kaiju about nine metres tall who acts like a pro wrestler and leads the craburi, a race of crab monsters.
+- [The army of Shenkai](https://x.com/TalesOfFeRal/status/2135782345567351105): jade golems that have marched only six times, always in defence.
+
+## S.L.O.P. vs the 4A Alliance, by Milscap
+
+The 4A Alliance controls the algorithms. The Secret Legion of Overdosed Prompt-Wranglers controls the chaos. [An imaginary VHS cult classic from the 1980s](https://x.com/RecognizesReal/status/2135487498046353757), inspired by Gavin gunhold and the Fellowship. The genre is called slopsploitation.
+
 ## Doughnuts in November
 
 El Diablo has [his own series](https://x.com/DoughnutsinNov) and sometimes leaves it to travel with the Fellowship. Season one is on YouTube, with a 36-minute Christmas special.

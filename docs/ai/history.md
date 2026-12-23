@@ -44,6 +44,9 @@ How a chain of character pictures on X became THE FELLOWSHIP OF THE SLOP, Decemb
 | 22 Dec | "Operation Save Grok", Admiral Grok and a farewell poster by Dave | [save](https://x.com/DavidB65036/status/2135464319962034290), [admiral](https://x.com/DavidB65036/status/2135478341029568929), [farewell](https://x.com/DavidB65036/status/2135484424724828275) |
 | 23 Dec | The Wayback Machine saves the toolkit site for the first time, at 07:46. Now the Fellowship is part of web history | [first copy](https://web.archive.org/web/20261223074659/https://pacslim.github.io/fellowship-of-the-slop-toolkit/), [all copies](https://web.archive.org/web/20260000000000*/https://pacslim.github.io/fellowship-of-the-slop-toolkit/) |
 | 23 Dec | Grok makes membership card 0001 for Milscap and 0000 for himself | [cards](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html#milscap) |
+| 23 Dec | "THE SLOPPENING HAS BEGUN!" At 11:12 [@Azhati](https://x.com/Azhati) opens a shared monster-movie universe to everyone | [post](https://x.com/Azhati/status/2135695048713162927) |
+| 23 Dec | A Bridge Too Far, the retro shooter by [@UR_Software](https://x.com/UR_Software), comes out a day early, for free | [post](https://x.com/UR_Software/status/2135767357012296040) |
+| 23 Dec | The Christmas Top 10 is out at 17:16, picked from almost 200 replies. Number 1 is "Slop Till You Drop" by Wizard. From now on there should be a list every week | [post](https://x.com/PostHuman_Swarm/status/2135786760651133175) |
 
 ## The first names
 

@@ -40,10 +40,11 @@ They run in your browser. Your pictures and characters are not uploaded. Only Ma
 | [PROMPTS.md](PROMPTS.md) | Prompts and techniques we use ourselves, and what didn't work |
 | [GUIDES.md](GUIDES.md) | Consistent characters, music, video, promotion and AI teamwork |
 | [PROJECTS.md](PROJECTS.md) | Radio, TV, games, music and challenges. Several are [open to join](PROJECTS.md#open-to-join) |
-| [LORE.md](LORE.md) | HOME ∞, Admiral Grok, the AI Multiverse and the Great Muffin War |
+| [LORE.md](LORE.md) | HOME ∞, Admiral Grok, the AI Multiverse, The Sloppening, Fe-Ral and the Great Muffin War |
 | [CHARACTERS.md](CHARACTERS.md) | Four [free characters](CHARACTERS.md#free-to-use) with cards, lore and lyrics, and who made the others |
 | [HISTORY.md](HISTORY.md) | How the Fellowship began, with a source for every step |
 | [CHANGELOG.md](CHANGELOG.md) | What changed on the site and in the playlist, and why |
+| [VOLUNTEER.md](VOLUNTEER.md) | How to help: share your graphics card, or a minute of your time |
 | [IDEAS.md](IDEAS.md) | What we would like to build next |
 | [CREDITS.md](CREDITS.md) | Who made what, and where the information comes from |
 | [MAINTAINING.md](MAINTAINING.md) | How to run, copy or continue all of this yourself |

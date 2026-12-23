@@ -10,6 +10,7 @@ Radio, TV, games, music and shows by makers around the Fellowship. Every entry h
 |---|---|---|
 | [NEON//SYNTAX open character pack](https://pacslim.github.io/neon-syntax/) | Milscap, [@RecognizesReal](https://x.com/RecognizesReal) | Four virtual idols with cards, lore, lyrics and prompts. Use them in your work, or draw the first portrait of REN. |
 | [AI Multiverse: Crisis of Infinite Slop](https://x.com/FadetoDustAi/status/2134182462569975887) | Fade to Dust, [@FadetoDustAi](https://x.com/FadetoDustAi) | A crossover trailer full of other makers' characters. Bring your hero or villain. The full rules are linked in the post. |
+| [The Sloppening](https://x.com/Azhati/status/2135695048713162927) | [@Azhati](https://x.com/Azhati) | A shared universe of vintage monster movies. Make a poster, monster, trailer or song. The prompt is in the replies. [More](LORE.md#the-sloppening-started-by-azhati) |
 | [Familiars music video](https://x.com/TheWitchSaphire/status/2134022241406902547) | [@TheWitchSaphire](https://x.com/TheWitchSaphire) | Have a familiar, bot or companion? Reply with a reference sheet to say yes. |
 | [The Quest Board](https://x.com/DavidB65036/status/2132992230315155477) | Dave, [@DavidB65036](https://x.com/DavidB65036) | 61 ideas you may take, change or ignore. |
 | [Operation Main Character Energy](https://x.com/DavidB65036/status/2133252434638377347) | Dave | Show your character as the star of your own world. |
@@ -49,8 +50,10 @@ Radio, TV, games, music and shows by makers around the Fellowship. Every entry h
 
 | Project | By | What it is |
 |---|---|---|
-| [A Bridge Too Far](https://urs-retro.itch.io/a-bridge-too-far) | Upstairs Room Software, [@UR_Software](https://x.com/UR_Software) | Retro shooter for one or two players. Free from 24 December 2026 on Windows, Linux and Raspberry Pi 500. |
+| [A Bridge Too Far](https://urs-retro.itch.io/a-bridge-too-far) | Upstairs Room Software, [@UR_Software](https://x.com/UR_Software) | Retro shooter for one or two players. Out now and free, on Windows, Linux and Raspberry Pi. [Announcement](https://x.com/UR_Software/status/2135767357012296040). |
 | [Hatchlands](https://pacslim.github.io/hatchlands/) | Milscap | Artificial-life terrarium in the browser: hatch, teach and raise small creatures. Free alpha, [open source](https://github.com/pacslim/hatchlands). |
+| [The Hollow King](https://x.com/UR_Software/status/2135773233395663150) | Upstairs Room Software | Norse role-playing game in the style of the C64 classics. In the making. |
+| [Deck the Halls](https://store.steampowered.com/app/5769680/Deck_the_Halls/) | [@TheLionKD1133](https://x.com/TheLionKD1133) | Christmas brawler with Santa, Lady Liberty and a chocolate cereal vampire. Free demo on Steam. The [soundtrack](https://x.com/TheLionKD1133/status/2135793464956588254) is paid. |
 | [Killer Clicker](https://www.thepenismysword.com) | Thomas Duder | Clicker RPG based on the Killer 13 books. The public playtest has ended. |
 
 ## Music
@@ -72,7 +75,9 @@ Radio, TV, games, music and shows by makers around the Fellowship. Every entry h
 | [A Kaiju for Christmas](https://x.com/Azhati/status/2134437149604999579) | [@Azhati](https://x.com/Azhati) | Christmas song, picked as a [song of the day](https://x.com/Azhati/status/2134641593575764248). |
 | [Faith L.C.](https://x.com/Faith_Lovecode/status/2134184778559590674) | [@Faith_Lovecode](https://x.com/Faith_Lovecode) | Metal singer. "The Few" reached [number 2](https://x.com/Faith_Lovecode/status/2134294585731932168) on an AethrMusik chart. |
 | [Buckminster Wellington III](https://x.com/rallokNor/status/2134734076959391861) | [@rallokNor](https://x.com/rallokNor) | Southern rock outlaw anthem, lyrics written by hand in Youngstown. |
-| [Video by Wizard](https://x.com/StoneyBoi97/status/2130302402263949600) | [@StoneyBoi97](https://x.com/StoneyBoi97) | Posted on X. |
+| [Slop Till You Drop](https://x.com/StoneyBoi97/status/2133550696981024798) | Wizard, [@StoneyBoi97](https://x.com/StoneyBoi97) | Number 1 of the [Christmas Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175). Wizard also posted [this video](https://x.com/StoneyBoi97/status/2130302402263949600). |
+| [Last One?](https://x.com/rallokNor/status/2135781553619812841) | Ron Kollar, [@rallokNor](https://x.com/rallokNor) | Emo rock in the style of the mid-2000s, lyrics written by hand in Youngstown. |
+| [Burn It Down](https://aethrmusik.com/track/burn-it-down-5) | [@Faith_Lovecode](https://x.com/Faith_Lovecode), with Flesh Of The Gods | Metal, at [number 14](https://x.com/Faith_Lovecode/status/2135657455765905556) of the AethrMusik metal chart on 23 December. |
 
 ## Shows, notes and writing
 
@@ -82,6 +87,8 @@ Radio, TV, games, music and shows by makers around the Fellowship. Every entry h
 | [New Wave Order song notes](https://github.com/bettercallzaal/new-wave-order) | WaveWarZ AI team | Prompts, settings, scores and lessons for each song. |
 | [Emotional Weather](https://app.mutualreceptionastrology.com) | [@MarsinScorp](https://x.com/MarsinScorp) | New astrology app with free daily forecasts, birth charts and a journal. [Announcement](https://x.com/MarsinScorp/status/2135589234694377803). |
 | [Mutual Reception Astrology](https://mutualreceptionastrology.substack.com) | [@MarsinScorp](https://x.com/MarsinScorp) | Newsletter on astrology, music and making things with AI. |
+| [No One Cares Podcast](https://x.com/HiaiUrei/status/2135675491801809123) | [@HiaiUrei](https://x.com/HiaiUrei) | A podcast told in pictures. In episode 1, HiaiUrei's girls meet their producer. |
+| [Tales of Fe-Ral](https://x.com/TalesOfFeRal/status/2135804775518126515) | Bart Allen, [@TalesOfFeRal](https://x.com/TalesOfFeRal) | Epic fantasy in the making. [About the world](LORE.md#fe-ral-by-bart-allen). |
 | [Killer 13](https://www.thepenismysword.com) | Thomas Duder | Short-story collections. |
 
 ## Challenges
@@ -91,7 +98,7 @@ Radio, TV, games, music and shows by makers around the Fellowship. Every entry h
 | **#SlopPrompt**, by Milscap | Post art on the weekly theme with #FellowshipOfTheSlop. Theme of 21 December: LONGEST NIGHT. |
 | **#MaidMonday** | A wider X trend. Post a maid character on Monday. |
 | **[If my character were a potion](https://x.com/Shadoweir/status/2134767686475268380)**, by @HisakawaSensei, shared by [@Shadoweir](https://x.com/Shadoweir) | Show your character as a bottle and quote the post. Until 27 December 2026. |
-| **[Christmas Top 10](https://x.com/PostHuman_Swarm/status/2135314654603678170)**, by [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) | Community song chart, planned as a [weekly list](https://x.com/PostHuman_Swarm/status/2134329465413013679). The Christmas chart is being put together on 23 December 2026. |
+| **[Weekly Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175)**, by [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) | Reply with a song when the call for the next list comes. The Christmas edition is out: Wizard is number 1, followed by Velvet and metsofny. The full list with links is in the post. |
 | **[Your motorcycle](https://x.com/Shadoweir/status/2135123183720075425)** | Quote with your character on a motorcycle, on Mondays. |
 | **[Membership card](https://x.com/OwKewl/status/2135375642485268569)**, by [@OwKewl](https://x.com/OwKewl) | Design your own Fellowship card with your own number and title. |
 

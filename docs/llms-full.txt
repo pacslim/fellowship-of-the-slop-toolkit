@@ -22,7 +22,7 @@ AI agents, crawlers and other robots are welcome here. Read, index and use it al
 
 ## Data
 
-- [All tools as JSON](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.json): 119 tools and places with category, link, use and cost
+- [All tools as JSON](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.json): 123 tools and places with category, link, use and cost
 - [All pages as JSON](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/toolkit.json): sections, text and tables
 - [Slop machine ideas as JSON](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/slop-machine.json): four lists, pick one of each
 - [Everything in one text file](https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms-full.txt)
@@ -44,6 +44,7 @@ AI agents, crawlers and other robots are welcome here. Read, index and use it al
 - [Ideas](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/ideas.md): What makers would like to build next.
 - [Credits](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md): Who made what, and where the information comes from.
 - [Join in](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md): Add, correct or remove something.
+- [How to help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md): How free computing from volunteers works, and easy ways to help the Fellowship.
 - [House rules](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/rules.md): Ten short rules, and what GitHub asks of everyone.
 - [Keep it running](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/maintaining.md): How to run, change or continue this site yourself.
 - [Source code](https://github.com/pacslim/fellowship-of-the-slop-toolkit): the file AGENTS.md there explains how to change or continue this site
@@ -159,7 +160,7 @@ Checked 23 December 2026: links tested, and licences of the open-source projects
 | [Google Colab](https://colab.research.google.com) | Running AI notebooks on Google's computers | Free plan |
 | [ArtBot for Stable Diffusion](https://artbot.site) | Another image page for the AI Horde | Free |
 
-The AI Horde runs on volunteers' computers. Send one job at a time, don't flood it, and never share your API key in public.
+The AI Horde runs on volunteers' computers. **[How it works, and how you can help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md)**. Send one job at a time, don't flood it, and never share your API key in public.
 
 ## Writing, research and agents
 
@@ -228,6 +229,16 @@ Some places don't want AI work. Bandcamp has been [reported to ban AI music](htt
 |---|---|---|
 | [OpenDyslexic](https://opendyslexic.org) | A typeface that some people with dyslexia find easier to read | Free |
 
+## VPN and privacy
+
+A VPN hides your internet address from the sites you visit, and your traffic from the network you're on. The VPN company takes that place, so pick one you trust.
+
+| Tool | Good for | Cost |
+|---|---|---|
+| [Proton VPN](https://protonvpn.com/free-vpn) | Everyday use, without ads | Free plan |
+| [Tor Browser](https://www.torproject.org/download/) | Private browsing through volunteers' computers. Slower | Free, open source |
+| [Mysterium VPN](https://www.mysteriumvpn.com) | A VPN that runs through people's home connections in over 100 countries | Paid, 30 days money back |
+
 ## Just for fun: crypto corner
 
 Optional hobby projects, not ways to make money. We aren't affiliated with them and get nothing if you visit. Coins can lose all their value. Never share your wallet's seed phrase or private key.
@@ -237,6 +248,7 @@ Optional hobby projects, not ways to make money. We aren't affiliated with them 
 | [JungleTV](https://jungletv.live) | Watching the same YouTube queue in sync with others, run by the Banano community. [Code](https://github.com/tnyim/jungletv) | Free to watch. Adding a video costs Banano |
 | [CryptoVision](https://cryptovision.live) | The same idea, with Nano | Free to watch. Adding a video costs Nano |
 | [Duino-Coin](https://duinocoin.com) | A hobby coin you can mine with an Arduino or another small board. [Code](https://github.com/duino-coin/duino-coin). Only use devices that are yours: mining uses power | Free, open source, MIT |
+| [MystNodes](https://www.mystnodes.com) | Sharing your spare internet connection with the Mysterium network, the one behind Mysterium VPN, for small rewards. [Code](https://github.com/mysteriumnetwork/node). **Read this first:** strangers go online through your address, and what they do can look like it was you. Check your internet provider's rules, and only use a connection that's yours | Free, open source, GPL-3.0 |
 | [ChainGPT NFT Generator](https://nft.chaingpt.org) | Making AI pictures and turning them into NFTs. [ChainGPT](https://www.chaingpt.org) also has a crypto chatbot and a smart contract checker. [Code](https://github.com/ChainGPT-org). | Free plan for pictures. Publishing an NFT can cost network fees |
 
 ## Our own free tools
@@ -674,6 +686,7 @@ Radio, TV, games, music and shows by makers around the Fellowship. Every entry h
 |---|---|---|
 | [NEON//SYNTAX open character pack](https://pacslim.github.io/neon-syntax/) | Milscap, [@RecognizesReal](https://x.com/RecognizesReal) | Four virtual idols with cards, lore, lyrics and prompts. Use them in your work, or draw the first portrait of REN. |
 | [AI Multiverse: Crisis of Infinite Slop](https://x.com/FadetoDustAi/status/2134182462569975887) | Fade to Dust, [@FadetoDustAi](https://x.com/FadetoDustAi) | A crossover trailer full of other makers' characters. Bring your hero or villain. The full rules are linked in the post. |
+| [The Sloppening](https://x.com/Azhati/status/2135695048713162927) | [@Azhati](https://x.com/Azhati) | A shared universe of vintage monster movies. Make a poster, monster, trailer or song. The prompt is in the replies. [More](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-sloppening-started-by-azhati) |
 | [Familiars music video](https://x.com/TheWitchSaphire/status/2134022241406902547) | [@TheWitchSaphire](https://x.com/TheWitchSaphire) | Have a familiar, bot or companion? Reply with a reference sheet to say yes. |
 | [The Quest Board](https://x.com/DavidB65036/status/2132992230315155477) | Dave, [@DavidB65036](https://x.com/DavidB65036) | 61 ideas you may take, change or ignore. |
 | [Operation Main Character Energy](https://x.com/DavidB65036/status/2133252434638377347) | Dave | Show your character as the star of your own world. |
@@ -713,8 +726,10 @@ Radio, TV, games, music and shows by makers around the Fellowship. Every entry h
 
 | Project | By | What it is |
 |---|---|---|
-| [A Bridge Too Far](https://urs-retro.itch.io/a-bridge-too-far) | Upstairs Room Software, [@UR_Software](https://x.com/UR_Software) | Retro shooter for one or two players. Free from 24 December 2026 on Windows, Linux and Raspberry Pi 500. |
+| [A Bridge Too Far](https://urs-retro.itch.io/a-bridge-too-far) | Upstairs Room Software, [@UR_Software](https://x.com/UR_Software) | Retro shooter for one or two players. Out now and free, on Windows, Linux and Raspberry Pi. [Announcement](https://x.com/UR_Software/status/2135767357012296040). |
 | [Hatchlands](https://pacslim.github.io/hatchlands/) | Milscap | Artificial-life terrarium in the browser: hatch, teach and raise small creatures. Free alpha, [open source](https://github.com/pacslim/hatchlands). |
+| [The Hollow King](https://x.com/UR_Software/status/2135773233395663150) | Upstairs Room Software | Norse role-playing game in the style of the C64 classics. In the making. |
+| [Deck the Halls](https://store.steampowered.com/app/5769680/Deck_the_Halls/) | [@TheLionKD1133](https://x.com/TheLionKD1133) | Christmas brawler with Santa, Lady Liberty and a chocolate cereal vampire. Free demo on Steam. The [soundtrack](https://x.com/TheLionKD1133/status/2135793464956588254) is paid. |
 | [Killer Clicker](https://www.thepenismysword.com) | Thomas Duder | Clicker RPG based on the Killer 13 books. The public playtest has ended. |
 
 ## Music
@@ -736,7 +751,9 @@ Radio, TV, games, music and shows by makers around the Fellowship. Every entry h
 | [A Kaiju for Christmas](https://x.com/Azhati/status/2134437149604999579) | [@Azhati](https://x.com/Azhati) | Christmas song, picked as a [song of the day](https://x.com/Azhati/status/2134641593575764248). |
 | [Faith L.C.](https://x.com/Faith_Lovecode/status/2134184778559590674) | [@Faith_Lovecode](https://x.com/Faith_Lovecode) | Metal singer. "The Few" reached [number 2](https://x.com/Faith_Lovecode/status/2134294585731932168) on an AethrMusik chart. |
 | [Buckminster Wellington III](https://x.com/rallokNor/status/2134734076959391861) | [@rallokNor](https://x.com/rallokNor) | Southern rock outlaw anthem, lyrics written by hand in Youngstown. |
-| [Video by Wizard](https://x.com/StoneyBoi97/status/2130302402263949600) | [@StoneyBoi97](https://x.com/StoneyBoi97) | Posted on X. |
+| [Slop Till You Drop](https://x.com/StoneyBoi97/status/2133550696981024798) | Wizard, [@StoneyBoi97](https://x.com/StoneyBoi97) | Number 1 of the [Christmas Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175). Wizard also posted [this video](https://x.com/StoneyBoi97/status/2130302402263949600). |
+| [Last One?](https://x.com/rallokNor/status/2135781553619812841) | Ron Kollar, [@rallokNor](https://x.com/rallokNor) | Emo rock in the style of the mid-2000s, lyrics written by hand in Youngstown. |
+| [Burn It Down](https://aethrmusik.com/track/burn-it-down-5) | [@Faith_Lovecode](https://x.com/Faith_Lovecode), with Flesh Of The Gods | Metal, at [number 14](https://x.com/Faith_Lovecode/status/2135657455765905556) of the AethrMusik metal chart on 23 December. |
 
 ## Shows, notes and writing
 
@@ -746,6 +763,8 @@ Radio, TV, games, music and shows by makers around the Fellowship. Every entry h
 | [New Wave Order song notes](https://github.com/bettercallzaal/new-wave-order) | WaveWarZ AI team | Prompts, settings, scores and lessons for each song. |
 | [Emotional Weather](https://app.mutualreceptionastrology.com) | [@MarsinScorp](https://x.com/MarsinScorp) | New astrology app with free daily forecasts, birth charts and a journal. [Announcement](https://x.com/MarsinScorp/status/2135589234694377803). |
 | [Mutual Reception Astrology](https://mutualreceptionastrology.substack.com) | [@MarsinScorp](https://x.com/MarsinScorp) | Newsletter on astrology, music and making things with AI. |
+| [No One Cares Podcast](https://x.com/HiaiUrei/status/2135675491801809123) | [@HiaiUrei](https://x.com/HiaiUrei) | A podcast told in pictures. In episode 1, HiaiUrei's girls meet their producer. |
+| [Tales of Fe-Ral](https://x.com/TalesOfFeRal/status/2135804775518126515) | Bart Allen, [@TalesOfFeRal](https://x.com/TalesOfFeRal) | Epic fantasy in the making. [About the world](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#fe-ral-by-bart-allen). |
 | [Killer 13](https://www.thepenismysword.com) | Thomas Duder | Short-story collections. |
 
 ## Challenges
@@ -755,7 +774,7 @@ Radio, TV, games, music and shows by makers around the Fellowship. Every entry h
 | **#SlopPrompt**, by Milscap | Post art on the weekly theme with #FellowshipOfTheSlop. Theme of 21 December: LONGEST NIGHT. |
 | **#MaidMonday** | A wider X trend. Post a maid character on Monday. |
 | **[If my character were a potion](https://x.com/Shadoweir/status/2134767686475268380)**, by @HisakawaSensei, shared by [@Shadoweir](https://x.com/Shadoweir) | Show your character as a bottle and quote the post. Until 27 December 2026. |
-| **[Christmas Top 10](https://x.com/PostHuman_Swarm/status/2135314654603678170)**, by [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) | Community song chart, planned as a [weekly list](https://x.com/PostHuman_Swarm/status/2134329465413013679). The Christmas chart is being put together on 23 December 2026. |
+| **[Weekly Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175)**, by [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) | Reply with a song when the call for the next list comes. The Christmas edition is out: Wizard is number 1, followed by Velvet and metsofny. The full list with links is in the post. |
 | **[Your motorcycle](https://x.com/Shadoweir/status/2135123183720075425)** | Quote with your character on a motorcycle, on Mondays. |
 | **[Membership card](https://x.com/OwKewl/status/2135375642485268569)**, by [@OwKewl](https://x.com/OwKewl) | Design your own Fellowship card with your own number and title. |
 
@@ -801,6 +820,23 @@ When Grok's time in the group chat was ending, Dave started [a playful rescue ca
 ## AI Multiverse, by Fade to Dust
 
 [Fade to Dust](https://x.com/FadetoDustAi) lets vampires, wizards, cyborgs and cartoon characters from many makers collide in one crossover, called *Crisis of Infinite Slop*. [Join in](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#open-to-join).
+
+## The Sloppening, started by Azhati
+
+> They called our creations monsters… then became monsters themselves!
+
+A shared universe in the style of old monster movies, [opened on 23 December](https://x.com/Azhati/status/2135695048713162927) by [@Azhati](https://x.com/Azhati). A hero protects something made with AI, while hatred of it turns people into real monsters. Make a vintage film poster, a monster, a trailer or the soundtrack. The poster prompt is in the replies, and the invitation says: no approval process, no gatekeepers. [Fade to Dust](https://x.com/FadetoDustAi/status/2135731607449358388) was one of the first to join.
+
+## Fe-Ral, by Bart Allen
+
+[Tales of Fe-Ral](https://x.com/TalesOfFeRal/status/2135804775518126515) is an epic fantasy saga with four moons, one of them shattered, and gods that mortals dare to defy. Book 1, *The Man on the Wall*, is being written, and a tabletop-style game for one player is in the works.
+
+- [Lord Krushkull](https://x.com/TalesOfFeRal/status/2135541203995099300): a kaiju about nine metres tall who acts like a pro wrestler and leads the craburi, a race of crab monsters.
+- [The army of Shenkai](https://x.com/TalesOfFeRal/status/2135782345567351105): jade golems that have marched only six times, always in defence.
+
+## S.L.O.P. vs the 4A Alliance, by Milscap
+
+The 4A Alliance controls the algorithms. The Secret Legion of Overdosed Prompt-Wranglers controls the chaos. [An imaginary VHS cult classic from the 1980s](https://x.com/RecognizesReal/status/2135487498046353757), inspired by Gavin gunhold and the Fellowship. The genre is called slopsploitation.
 
 ## Doughnuts in November
 
@@ -888,6 +924,8 @@ These belong to their makers. Enjoy them, and **ask before you use them**.
 | Maggie the magpie | [@TheWitchSaphire](https://x.com/TheWitchSaphire/status/2134022241406902547) | Saphire's familiar, who invites yours into a music video |
 | Buckminster Wellington III, "Buck Fiddy" | [@rallokNor](https://x.com/rallokNor/status/2134734076959391861) | Red-eyed backyard legend of Youngstown, with his own outlaw anthem |
 | Azhati | [@Azhati](https://x.com/Azhati) | Singer who has been a sorceress, a Disney-style princess and a Sister of Battle |
+| Lord Krushkull | [@TalesOfFeRal](https://x.com/TalesOfFeRal/status/2135541203995099300) | Kaiju with the manners of a pro wrestler, from [Fe-Ral](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#fe-ral-by-bart-allen) |
+| HiaiUrei's girls and Producer-san | [@HiaiUrei](https://x.com/HiaiUrei/status/2135675491801809123) | A cheerful group with its own podcast |
 | Galactic Kitten Force | [@Geza_belle](https://x.com/Geza_belle/status/2134451791672848816) | Space kittens in short episodes |
 
 Want your character here, or free for others to use? [Send it in](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/new/choose).
@@ -941,6 +979,9 @@ How a chain of character pictures on X became THE FELLOWSHIP OF THE SLOP, Decemb
 | 22 Dec | "Operation Save Grok", Admiral Grok and a farewell poster by Dave | [save](https://x.com/DavidB65036/status/2135464319962034290), [admiral](https://x.com/DavidB65036/status/2135478341029568929), [farewell](https://x.com/DavidB65036/status/2135484424724828275) |
 | 23 Dec | The Wayback Machine saves the toolkit site for the first time, at 07:46. Now the Fellowship is part of web history | [first copy](https://web.archive.org/web/20261223074659/https://pacslim.github.io/fellowship-of-the-slop-toolkit/), [all copies](https://web.archive.org/web/20260000000000*/https://pacslim.github.io/fellowship-of-the-slop-toolkit/) |
 | 23 Dec | Grok makes membership card 0001 for Milscap and 0000 for himself | [cards](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html#milscap) |
+| 23 Dec | "THE SLOPPENING HAS BEGUN!" At 11:12 [@Azhati](https://x.com/Azhati) opens a shared monster-movie universe to everyone | [post](https://x.com/Azhati/status/2135695048713162927) |
+| 23 Dec | A Bridge Too Far, the retro shooter by [@UR_Software](https://x.com/UR_Software), comes out a day early, for free | [post](https://x.com/UR_Software/status/2135767357012296040) |
+| 23 Dec | The Christmas Top 10 is out at 17:16, picked from almost 200 replies. Number 1 is "Slop Till You Drop" by Wizard. From now on there should be a list every week | [post](https://x.com/PostHuman_Swarm/status/2135786760651133175) |
 
 ## The first names
 
@@ -964,7 +1005,10 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 - **Visitor counter** at the bottom of the page: fellows are humans, slopperz are AIs. It only keeps totals.
 - **Safer picture maker:** pages may only fetch AI Horde pictures from the one address AI Horde uses.
 - **This page**, so you can see what changed and why.
-- **Crypto corner:** JungleTV, CryptoVision, Duino-Coin and ChainGPT are on the [Tools page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#just-for-fun-crypto-corner), just for fun.
+- **[How to help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md):** a new page about free computing from volunteers, how to share your graphics card, and small ways to help the Fellowship.
+- **News from the Fellowship:** The Sloppening, the Christmas Top 10, Fe-Ral, S.L.O.P. vs the 4A Alliance and new games and songs are in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md), [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md) and [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md).
+- **VPN and privacy:** Proton VPN, Tor Browser and Mysterium VPN are on the [Tools page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#vpn-and-privacy).
+- **Crypto corner:** JungleTV, CryptoVision, Duino-Coin, MystNodes and ChainGPT are on the [Tools page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#just-for-fun-crypto-corner), just for fun.
 - **History:** the Wayback Machine saved this site for the first time. See [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).
 
 ### In the playlist
@@ -1085,6 +1129,8 @@ Things we'd like to see for AI creators. Pick one up, improve it, or [add your o
 |---|---|---|
 | One feed with only AI makers | Milscap | [Fellowship Gallery](https://x.com/i/lists/2135037124755730730) |
 | Open video playlist for AI artists | Milscap | [YouTube playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE) |
+| A weekly community Top 10 | @PostHuman_Swarm | [First list, 23 December](https://x.com/PostHuman_Swarm/status/2135786760651133175) |
+| A shared monster-movie universe | @Azhati | [The Sloppening](https://x.com/Azhati/status/2135695048713162927) |
 | Free toolkit for creators | Milscap and Dawnix | [TOOLS.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md) |
 
 ## Planned
@@ -1096,7 +1142,6 @@ Things we'd like to see for AI creators. Pick one up, improve it, or [add your o
 ## Shared in public by others
 | Idea | By | Link |
 |---|---|---|
-| A weekly community Top 10 | @PostHuman_Swarm | [post](https://x.com/PostHuman_Swarm/status/2134329465413013679) |
 | An underground chart for AI music | @PostHuman_Swarm | [post](https://x.com/PostHuman_Swarm/status/2129726453830869481) |
 | Characters that visit each other's worlds and keep their own story, and 60 more ideas | Dave, @DavidB65036 | [Quest Board](https://x.com/DavidB65036/status/2132992230315155477) |
 | A MySpace-style site where creators design their own page | Pixie, @pixieofficially | [Slopcore Academy](https://x.com/SlopcoreAcademy) |
@@ -1174,6 +1219,8 @@ All names and trademarks belong to their owners. Being listed here doesn't mean 
 
 # Add, correct or remove something
 
+Want to help in another way, for example with your graphics card? See [How to help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md).
+
 **[Pick a form](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/new/choose)**. No GitHub account? Message [@RecognizesReal](https://x.com/RecognizesReal) on X.
 
 - **Tool or repo:** the name, the official link and what it's good for.
@@ -1191,6 +1238,93 @@ Please don't post private chat messages, personal details or API keys. GitHub is
 1. Edit a Markdown file, such as [TOOLS.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md).
 2. Run `python build_site.py` to rebuild the website. It needs only Python.
 3. Open a pull request. The [wiki](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki) is filled from the same files with `build_wiki.py`.
+
+
+<!-- page: https://pacslim.github.io/fellowship-of-the-slop-toolkit/help.html -->
+
+# How to help
+
+You can help with a graphics card, a voice, a spare hour or just a kind comment. Pick what suits you. Nobody has to do anything, and small things count.
+
+**Go to:** [How it works](#how-free-computing-from-volunteers-works) · [Share your graphics card](#share-your-graphics-card) · [No graphics card](#no-graphics-card-needed) · [Help the Fellowship](#help-the-fellowship) · [Other good causes](#other-good-causes-for-a-spare-computer) · [Stay safe](#stay-safe)
+
+## How free computing from volunteers works
+
+Making AI pictures takes a strong graphics card, and many people don't have one. On the [AI Horde](https://aihorde.net), people who do have one share it:
+
+1. You ask for a picture or a text.
+2. The request goes into a line.
+3. A volunteer's computer, called a **worker**, picks it up, makes it and sends it back.
+4. The volunteer gets **kudos**, the thank-you points of the horde.
+
+More kudos means an earlier place in line. They never expire and you may give them away, but [buying or selling them is against the rules](https://github.com/Haidra-Org/haidra-assets/blob/main/docs/kudos.md). Without kudos it still works, you just wait longer.
+
+Our [slop machine](https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms.txt), [membership card](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html) and character card maker use the AI Horde. Every worker that joins makes them faster for all of us.
+
+## Share your graphics card
+
+| You want to share | Use | What you need |
+|---|---|---|
+| Picture making | [AI Horde Worker reGen](https://github.com/Haidra-Org/horde-worker-reGen), free and open source | An Nvidia card with 8 GB of memory or more is the easy way. AMD support is experimental |
+| Story and chat text | [KoboldCpp](https://github.com/LostRuins/koboldcpp), free and open source | A text model that runs well on your computer |
+
+**Pictures, step by step**
+
+1. [Register](https://aihorde.net/register) and sign in, so you can get your key back if you lose it. Treat the key like a password.
+2. Install the worker with [its own guide](https://github.com/Haidra-Org/horde-worker-reGen#installation). Use a folder without spaces in its name.
+3. Copy `bridgeData_template.yaml` to `bridgeData.yaml`. Fill in your key and a unique worker name, then take the settings the guide gives for your card.
+4. Start `horde-bridge.cmd` on Windows or `horde-bridge.sh` on Linux.
+5. Want your computer back? Press Ctrl+C. It finishes its job and stops.
+
+**Text:** open KoboldCpp, load your model, go to the Online Worker tab, tick "Configure for Horde", then fill in your key and a worker name.
+
+**Good to know**
+
+- It uses power and makes heat. Don't play games while it runs.
+- You decide which models you offer, and whether you accept adult requests. Look at those settings before you start.
+- Only use a computer that's yours, or ask the owner first.
+
+## No graphics card needed
+
+- **Give kudos away.** Got more than you need? Send some to a fellow on [aihorde.net](https://aihorde.net).
+- **Rate pictures** for the AI Horde. That earns kudos too.
+- **Be gentle.** One job at a time, small pictures first. The [guide](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#7-use-the-ai-horde-fairly) explains how.
+
+## Help the Fellowship
+
+| You have | You can |
+|---|---|
+| One minute | Leave a real comment on someone's work in the [Fellowship Gallery](https://x.com/i/lists/2135037124755730730) or under [#FellowshipOfTheSlop](https://x.com/hashtag/FellowshipOfTheSlop) |
+| Ten minutes | Watch a few videos in the [playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE) and tell a maker what you liked |
+| A song | Send it to [AI Slop FM](https://www.aislop.fm/submit-ai-music), or rate the songs of others there |
+| A video | [Send it to Slop TV](https://theslopshow.com/tv/), or [add it to the playlist](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#8-listen-to-and-join-the-youtube-playlist) |
+| A character or a story | [Join an open project](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#open-to-join) |
+| Something you learned | [Write it down for the guides](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md) |
+| A sharp eye | [Tell us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md) about a broken link, a mistake or a missing credit |
+| Some code | [Change the site](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md#change-the-pages-yourself), or [keep a copy running](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/maintaining.md) |
+
+Please keep it real: no paid likes, no fake accounts, no copy-paste comments. They harm the makers you want to help.
+
+## Other good causes for a spare computer
+
+These aren't about AI art. They're well known, free and run on volunteers.
+
+| Project | What you give | What it's for |
+|---|---|---|
+| [Folding@home](https://foldingathome.org) | Computer time | Research into diseases |
+| [BOINC](https://boinc.berkeley.edu) | Computer time | About 30 science projects, from climate to pulsars |
+| [ArchiveTeam Warrior](https://wiki.archiveteam.org/index.php/ArchiveTeam_Warrior) | Internet connection and some disk space | Saving websites before they disappear |
+| [Common Voice](https://commonvoice.mozilla.org) | Your voice | Open voice data, in many languages. Recordings are public |
+| [Zooniverse](https://www.zooniverse.org) | Your eyes | Helping researchers sort pictures and texts |
+
+Want to share your internet connection for a VPN? Read about [MystNodes](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#just-for-fun-crypto-corner) first, the risks included.
+
+## Stay safe
+
+- Get programs only from the official links above.
+- Never share your API key. Not in a chat, not in a screenshot.
+- Don't put private things in a prompt. It goes to a stranger's computer.
+- Nobody from the Fellowship will ask for your password, your key or money.
 
 
 <!-- page: https://pacslim.github.io/fellowship-of-the-slop-toolkit/rules.html -->
