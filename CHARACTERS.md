@@ -19,6 +19,10 @@ Also in the pack: a [band card](https://github.com/pacslim/neon-syntax/blob/main
 
 In the pictures MIRA-V resembles Hatsune Miku of Crypton Future Media. [Read this](https://github.com/pacslim/neon-syntax#licence) before you sell anything with her in it.
 
+**Watch them:** [Interlinked Codes (Rain in Tokyo)](https://youtu.be/gu8av_XDpy8), their first music video, with MIRA-V, REINA and KAIRO. On [Milscap's YouTube channel](https://www.youtube.com/@pacslim).
+
+[![Interlinked Codes (Rain in Tokyo), the NEON//SYNTAX music video](images/neon-syntax-video.jpg)](https://youtu.be/gu8av_XDpy8)
+
 **Hear it** on Google Flow Music: [NEON//SYNTAX](https://www.flowmusic.app/song/3d2f6351-658f-4a47-9557-7405017c0117), dark industrial techno, and [Real Muffins](https://www.flowmusic.app/song/1b5c4f41-8283-4db8-a02b-1a2423564a55), upbeat cyber J-pop. Both by Milscap.
 
 ### Shared by other fellows
