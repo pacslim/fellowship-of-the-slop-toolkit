@@ -70,6 +70,7 @@ These are the tags we share: each was used in public by at least two members. Ch
 | [#PromoteOthers](https://x.com/hashtag/PromoteOthers) | Putting someone else in the spotlight |
 | [#MaidMonday](https://x.com/hashtag/MaidMonday) | Maid pictures on Monday. A wider trend on X that members join |
 | [#TheSloppening](https://x.com/hashtag/TheSloppening) | [The Sloppening](LORE.md#the-sloppening-started-by-azhati), started by Azhati |
+| [#SlopcoreAcademy](https://x.com/hashtag/SlopcoreAcademy) | Slopcore music and videos, led by Pixie and joined by Pixi |
 | [#AIart](https://x.com/hashtag/AIart) | AI pictures, far beyond the Fellowship |
 | [#AIMusic](https://x.com/hashtag/AIMusic) | AI music, far beyond the Fellowship |
 | [#AIvideo](https://x.com/hashtag/AIvideo) | AI video, far beyond the Fellowship |

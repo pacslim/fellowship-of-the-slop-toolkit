@@ -19,6 +19,19 @@ Also in the pack: a [band card](https://github.com/pacslim/neon-syntax/blob/main
 
 In the pictures MIRA-V resembles Hatsune Miku of Crypton Future Media. [Read this](https://github.com/pacslim/neon-syntax#licence) before you sell anything with her in it.
 
+**Hear it** on Google Flow Music: [NEON//SYNTAX](https://www.flowmusic.app/song/3d2f6351-658f-4a47-9557-7405017c0117), dark industrial techno, and [Real Muffins](https://www.flowmusic.app/song/1b5c4f41-8283-4db8-a02b-1a2423564a55), upbeat cyber J-pop. Both by Milscap.
+
+### Shared by other fellows
+
+These makers wrote in public that you may use their characters. Read the post first, credit the maker, and ask before you sell anything.
+
+| Character | Maker | In the maker's words |
+|---|---|---|
+| Red-eyed knight in black armour | Joshua aka J.A.H, [@Renkasha](https://x.com/Renkasha) | ["Feel free to use him"](https://x.com/Renkasha/status/2126113233929179459) |
+| The knight's female version | Joshua aka J.A.H, [@Renkasha](https://x.com/Renkasha) | ["Feel free to use her"](https://x.com/Renkasha/status/2126114680896622792) |
+| Li Murasaki | [@PurpleDraGoth](https://x.com/PurpleDraGoth) | [Free for roleplay, comics and the like](https://x.com/PurpleDraGoth/status/2129986723472159173) |
+| The familiars of The Witch Saphire | [@TheWitchSaphire](https://x.com/TheWitchSaphire) | ["They all love adventures"](https://x.com/TheWitchSaphire/status/2133384808197915102) |
+
 ## Seen around the Fellowship
 
 These belong to their makers. Enjoy them, and **ask before you use them**.

@@ -1987,6 +1987,16 @@
         ]
        },
        {
+        "Hashtag": "#SlopcoreAcademy",
+        "Use it for": "Slopcore music and videos, led by Pixie and joined by Pixi",
+        "links": [
+         {
+          "text": "#SlopcoreAcademy",
+          "url": "https://x.com/hashtag/SlopcoreAcademy"
+         }
+        ]
+       },
+       {
         "Hashtag": "#AIart",
         "Use it for": "AI pictures, far beyond the Fellowship",
         "links": [
@@ -3109,7 +3119,7 @@
     {
      "heading": "Free to use",
      "level": 2,
-     "text": "Milscap shares the characters of **NEON//SYNTAX** for your games, art, music and stories. Credit *Milscap, WSFM*.\n\n![Turnaround sheet with MIRA-V, REINA and KAIRO from the front, at an angle and from the back](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/neon-syntax.jpg)\n\n**[Open the NEON//SYNTAX pack](https://pacslim.github.io/neon-syntax/)** · [Download everything](https://github.com/pacslim/neon-syntax/archive/refs/heads/main.zip) · [GitHub](https://github.com/pacslim/neon-syntax)\n\n\nAlso in the pack: a [band card](https://github.com/pacslim/neon-syntax/blob/main/cards/neon-syntax.png), a [lorebook](https://github.com/pacslim/neon-syntax/tree/main/lorebook), [character sheets](https://github.com/pacslim/neon-syntax/blob/main/CHARACTERS.md), [the world](https://github.com/pacslim/neon-syntax/blob/main/WORLD.md), [lyrics](https://github.com/pacslim/neon-syntax/blob/main/LYRICS.md), [picture and video prompts](https://github.com/pacslim/neon-syntax/blob/main/PROMPTS.md), a [storyboard](https://github.com/pacslim/neon-syntax/blob/main/STORYBOARD.md) and a [press kit](https://github.com/pacslim/neon-syntax/blob/main/PRESS_KIT.md).\n\nIn the pictures MIRA-V resembles Hatsune Miku of Crypton Future Media. [Read this](https://github.com/pacslim/neon-syntax#licence) before you sell anything with her in it.",
+     "text": "Milscap shares the characters of **NEON//SYNTAX** for your games, art, music and stories. Credit *Milscap, WSFM*.\n\n![Turnaround sheet with MIRA-V, REINA and KAIRO from the front, at an angle and from the back](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/neon-syntax.jpg)\n\n**[Open the NEON//SYNTAX pack](https://pacslim.github.io/neon-syntax/)** · [Download everything](https://github.com/pacslim/neon-syntax/archive/refs/heads/main.zip) · [GitHub](https://github.com/pacslim/neon-syntax)\n\n\nAlso in the pack: a [band card](https://github.com/pacslim/neon-syntax/blob/main/cards/neon-syntax.png), a [lorebook](https://github.com/pacslim/neon-syntax/tree/main/lorebook), [character sheets](https://github.com/pacslim/neon-syntax/blob/main/CHARACTERS.md), [the world](https://github.com/pacslim/neon-syntax/blob/main/WORLD.md), [lyrics](https://github.com/pacslim/neon-syntax/blob/main/LYRICS.md), [picture and video prompts](https://github.com/pacslim/neon-syntax/blob/main/PROMPTS.md), a [storyboard](https://github.com/pacslim/neon-syntax/blob/main/STORYBOARD.md) and a [press kit](https://github.com/pacslim/neon-syntax/blob/main/PRESS_KIT.md).\n\nIn the pictures MIRA-V resembles Hatsune Miku of Crypton Future Media. [Read this](https://github.com/pacslim/neon-syntax#licence) before you sell anything with her in it.\n\n**Hear it** on Google Flow Music: [NEON//SYNTAX](https://www.flowmusic.app/song/3d2f6351-658f-4a47-9557-7405017c0117), dark industrial techno, and [Real Muffins](https://www.flowmusic.app/song/1b5c4f41-8283-4db8-a02b-1a2423564a55), upbeat cyber J-pop. Both by Milscap.",
      "tables": [
       [
        {
@@ -3173,6 +3183,75 @@
          {
           "text": "JSON",
           "url": "https://github.com/pacslim/neon-syntax/blob/main/cards/ren.json"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "heading": "Shared by other fellows",
+     "level": 3,
+     "text": "These makers wrote in public that you may use their characters. Read the post first, credit the maker, and ask before you sell anything.",
+     "tables": [
+      [
+       {
+        "Character": "Red-eyed knight in black armour",
+        "Maker": "Joshua aka J.A.H, @Renkasha",
+        "In the maker's words": "\"Feel free to use him\"",
+        "links": [
+         {
+          "text": "@Renkasha",
+          "url": "https://x.com/Renkasha"
+         },
+         {
+          "text": "\"Feel free to use him\"",
+          "url": "https://x.com/Renkasha/status/2126113233929179459"
+         }
+        ]
+       },
+       {
+        "Character": "The knight's female version",
+        "Maker": "Joshua aka J.A.H, @Renkasha",
+        "In the maker's words": "\"Feel free to use her\"",
+        "links": [
+         {
+          "text": "@Renkasha",
+          "url": "https://x.com/Renkasha"
+         },
+         {
+          "text": "\"Feel free to use her\"",
+          "url": "https://x.com/Renkasha/status/2126114680896622792"
+         }
+        ]
+       },
+       {
+        "Character": "Li Murasaki",
+        "Maker": "@PurpleDraGoth",
+        "In the maker's words": "Free for roleplay, comics and the like",
+        "links": [
+         {
+          "text": "@PurpleDraGoth",
+          "url": "https://x.com/PurpleDraGoth"
+         },
+         {
+          "text": "Free for roleplay, comics and the like",
+          "url": "https://x.com/PurpleDraGoth/status/2129986723472159173"
+         }
+        ]
+       },
+       {
+        "Character": "The familiars of The Witch Saphire",
+        "Maker": "@TheWitchSaphire",
+        "In the maker's words": "\"They all love adventures\"",
+        "links": [
+         {
+          "text": "@TheWitchSaphire",
+          "url": "https://x.com/TheWitchSaphire"
+         },
+         {
+          "text": "\"They all love adventures\"",
+          "url": "https://x.com/TheWitchSaphire/status/2133384808197915102"
          }
         ]
        }
@@ -3744,7 +3823,7 @@
     {
      "heading": "On the site",
      "level": 3,
-     "text": "- **Start together:** press it in the same minute as your friends, and the same video starts for everyone at the next full minute. It's on the [home page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms.txt).\n- **Visitor counter** at the bottom of the page: fellows are humans, slopperz are AIs. It only keeps totals.\n- **Safer picture maker:** pages may only fetch AI Horde pictures from the one address AI Horde uses.\n- **This page**, so you can see what changed and why.\n- **[How to help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md):** a new page about free computing from volunteers, how to share your graphics card, privacy in sloppy words, and small ways to help the Fellowship.\n- **Hashtags for beginners**, with the tags that at least two members use, are in the [promotion guide](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#hashtags-for-beginners).\n- **News from the Fellowship:** The Sloppening, the Christmas Top 10, Fe-Ral, S.L.O.P. vs the 4A Alliance and new games and songs are in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md), [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md) and [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md).\n- **VPN and privacy:** Proton VPN, Tor Browser and Mysterium VPN are on the [Tools page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#vpn-and-privacy).\n- **Crypto corner:** JungleTV, CryptoVision, Duino-Coin, MystNodes and ChainGPT are on the [Tools page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#just-for-fun-crypto-corner), just for fun.\n- **History:** the Wayback Machine saved this site for the first time. See [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).",
+     "text": "- **Start together:** press it in the same minute as your friends, and the same video starts for everyone at the next full minute. It's on the [home page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms.txt).\n- **Visitor counter** at the bottom of the page: fellows are humans, slopperz are AIs. It only keeps totals.\n- **Safer picture maker:** pages may only fetch AI Horde pictures from the one address AI Horde uses.\n- **This page**, so you can see what changed and why.\n- **[How to help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md):** a new page about free computing from volunteers, how to share your graphics card, privacy in sloppy words, and small ways to help the Fellowship.\n- **Hashtags for beginners**, with the tags that at least two members use, are in the [promotion guide](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#hashtags-for-beginners).\n- **More characters you may use:** Joshua, PurpleDraGoth and The Witch Saphire share theirs too. See [Characters](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#shared-by-other-fellows).\n- **News from the Fellowship:** The Sloppening, the Christmas Top 10, Fe-Ral, S.L.O.P. vs the 4A Alliance and new games and songs are in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md), [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md) and [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md).\n- **VPN and privacy:** Proton VPN, Tor Browser and Mysterium VPN are on the [Tools page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#vpn-and-privacy).\n- **Crypto corner:** JungleTV, CryptoVision, Duino-Coin, MystNodes and ChainGPT are on the [Tools page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#just-for-fun-crypto-corner), just for fun.\n- **History:** the Wayback Machine saved this site for the first time. See [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).",
      "tables": []
     },
     {

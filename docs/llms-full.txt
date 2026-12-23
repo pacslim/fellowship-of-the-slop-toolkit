@@ -614,6 +614,7 @@ These are the tags we share: each was used in public by at least two members. Ch
 | [#PromoteOthers](https://x.com/hashtag/PromoteOthers) | Putting someone else in the spotlight |
 | [#MaidMonday](https://x.com/hashtag/MaidMonday) | Maid pictures on Monday. A wider trend on X that members join |
 | [#TheSloppening](https://x.com/hashtag/TheSloppening) | [The Sloppening](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-sloppening-started-by-azhati), started by Azhati |
+| [#SlopcoreAcademy](https://x.com/hashtag/SlopcoreAcademy) | Slopcore music and videos, led by Pixie and joined by Pixi |
 | [#AIart](https://x.com/hashtag/AIart) | AI pictures, far beyond the Fellowship |
 | [#AIMusic](https://x.com/hashtag/AIMusic) | AI music, far beyond the Fellowship |
 | [#AIvideo](https://x.com/hashtag/AIvideo) | AI video, far beyond the Fellowship |
@@ -936,6 +937,19 @@ Also in the pack: a [band card](https://github.com/pacslim/neon-syntax/blob/main
 
 In the pictures MIRA-V resembles Hatsune Miku of Crypton Future Media. [Read this](https://github.com/pacslim/neon-syntax#licence) before you sell anything with her in it.
 
+**Hear it** on Google Flow Music: [NEON//SYNTAX](https://www.flowmusic.app/song/3d2f6351-658f-4a47-9557-7405017c0117), dark industrial techno, and [Real Muffins](https://www.flowmusic.app/song/1b5c4f41-8283-4db8-a02b-1a2423564a55), upbeat cyber J-pop. Both by Milscap.
+
+### Shared by other fellows
+
+These makers wrote in public that you may use their characters. Read the post first, credit the maker, and ask before you sell anything.
+
+| Character | Maker | In the maker's words |
+|---|---|---|
+| Red-eyed knight in black armour | Joshua aka J.A.H, [@Renkasha](https://x.com/Renkasha) | ["Feel free to use him"](https://x.com/Renkasha/status/2126113233929179459) |
+| The knight's female version | Joshua aka J.A.H, [@Renkasha](https://x.com/Renkasha) | ["Feel free to use her"](https://x.com/Renkasha/status/2126114680896622792) |
+| Li Murasaki | [@PurpleDraGoth](https://x.com/PurpleDraGoth) | [Free for roleplay, comics and the like](https://x.com/PurpleDraGoth/status/2129986723472159173) |
+| The familiars of The Witch Saphire | [@TheWitchSaphire](https://x.com/TheWitchSaphire) | ["They all love adventures"](https://x.com/TheWitchSaphire/status/2133384808197915102) |
+
 ## Seen around the Fellowship
 
 These belong to their makers. Enjoy them, and **ask before you use them**.
@@ -1033,6 +1047,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 - **This page**, so you can see what changed and why.
 - **[How to help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md):** a new page about free computing from volunteers, how to share your graphics card, privacy in sloppy words, and small ways to help the Fellowship.
 - **Hashtags for beginners**, with the tags that at least two members use, are in the [promotion guide](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#hashtags-for-beginners).
+- **More characters you may use:** Joshua, PurpleDraGoth and The Witch Saphire share theirs too. See [Characters](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#shared-by-other-fellows).
 - **News from the Fellowship:** The Sloppening, the Christmas Top 10, Fe-Ral, S.L.O.P. vs the 4A Alliance and new games and songs are in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md), [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md) and [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md).
 - **VPN and privacy:** Proton VPN, Tor Browser and Mysterium VPN are on the [Tools page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#vpn-and-privacy).
 - **Crypto corner:** JungleTV, CryptoVision, Duino-Coin, MystNodes and ChainGPT are on the [Tools page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#just-for-fun-crypto-corner), just for fun.
