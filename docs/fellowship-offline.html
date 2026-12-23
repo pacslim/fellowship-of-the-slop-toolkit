@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-+fvOCZDujc9R2YKIerNLYk5YBIXiRX9gGAeuRe4UuUM=' 'sha256-5LMNlnM2zPul4DZDy/rEUIFC+C3DVTdY+QmUVRRYl1I=' 'sha256-97W6mYVlCCPxcFeRtCEh3JdpS8n17xrWTAz4hpe0xsk=' 'sha256-K0Wt7QcrMw4hYRnThyOteraOIJ22RFkU7BZa+jdX2+4=' 'sha256-KKFruBdqUvkXzIx1AKQQyrZmOXlpHm7p/y93g9QCWFY=' 'sha256-SBszeEb7ZNykV+gLMt/WBbdHKzdQ+aQyv3DgPgQmpLo=' 'sha256-VC+j0ytH1/YpYvPKOdcXus1wTwG+TrInRbGEPHGyyOc=' 'sha256-YaRlLgrdTw8Z4bxKrPQHwVTmSO8ZivxuNMrBi8PY2GQ=' 'sha256-asIKCgWb2wTPx0XZIMHyTmOxAuCWgRsfKdIR87hACww=' 'sha256-wB1zyiOXl4yrJG4X9/mMfq55F9OU42Wc22COgPjP3tQ='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; media-src 'self' data: blob:; connect-src 'self' https://aihorde.net https://a223539ccf6caa2d76459c9727d276e6.r2.cloudflarestorage.com https://raw.githubusercontent.com https://api.github.com https://slop-counter.pacslim.workers.dev; frame-src 'self' https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-5LMNlnM2zPul4DZDy/rEUIFC+C3DVTdY+QmUVRRYl1I=' 'sha256-97W6mYVlCCPxcFeRtCEh3JdpS8n17xrWTAz4hpe0xsk=' 'sha256-K0Wt7QcrMw4hYRnThyOteraOIJ22RFkU7BZa+jdX2+4=' 'sha256-KKFruBdqUvkXzIx1AKQQyrZmOXlpHm7p/y93g9QCWFY=' 'sha256-SBszeEb7ZNykV+gLMt/WBbdHKzdQ+aQyv3DgPgQmpLo=' 'sha256-VC+j0ytH1/YpYvPKOdcXus1wTwG+TrInRbGEPHGyyOc=' 'sha256-YaRlLgrdTw8Z4bxKrPQHwVTmSO8ZivxuNMrBi8PY2GQ=' 'sha256-asIKCgWb2wTPx0XZIMHyTmOxAuCWgRsfKdIR87hACww=' 'sha256-rL6IvP6cK3R/gx1mSiS1peZ3wvslb5bWl7X3Sv5vMZM=' 'sha256-wB1zyiOXl4yrJG4X9/mMfq55F9OU42Wc22COgPjP3tQ='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; media-src 'self' data: blob:; connect-src 'self' https://aihorde.net https://a223539ccf6caa2d76459c9727d276e6.r2.cloudflarestorage.com https://raw.githubusercontent.com https://api.github.com https://slop-counter.pacslim.workers.dev; frame-src 'self' https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fellowship of the Slop · free toolkit for AI creators</title>
@@ -1991,10 +1991,11 @@ function initPage() {
     };
     find.oninput = show; $('.find', pad).onsubmit = e => e.preventDefault();
     // GitHub answers a visitor 60 times an hour, so read on arrival, on coming back and on request only.
+    // Its list can be a minute old: after signing, look every 10 seconds, 9 times at most.
     let last = 0, waiting = 0;
     const note = $('.signed', pad), load = () => {
       const newest = all[0]?.url; last = Date.now();
-      return fetch(`https://api.github.com/repos/${REPO}/issues?state=all&per_page=100`, { cache: 'no-cache', headers: { Accept: 'application/vnd.github+json' } })
+      return fetch(`https://api.github.com/repos/${REPO}/issues?state=all&per_page=100${waiting ? '&fresh=' + last : ''}`, { cache: 'no-cache', headers: { Accept: 'application/vnd.github+json' } })
         .then(r => { if (!r.ok) throw r; return r.json() }).then(d => {
           all = read(d); show();
           if (waiting && all[0] && all[0].url !== newest) { waiting = 0; note.textContent = `Message #${String(all[0].n).padStart(4, '0')} just came in. It is on the wall above.` }
@@ -2002,7 +2003,11 @@ function initPage() {
     };
     const back = () => {
       if (document.hidden || Date.now() - last < (waiting ? 4000 : 60000)) return;
-      load().then(() => { if (waiting && --waiting) setTimeout(back, 5000) });
+      load().then(() => {
+        if (!waiting) return;
+        note.textContent = --waiting ? 'Pressed Create? Then your message is on its way. GitHub can take a minute.' : 'Nothing new came in. Did you press Create? Then press Refresh in a few minutes.';
+        if (waiting) setTimeout(back, 10000);
+      });
     };
     document.addEventListener('visibilitychange', back); addEventListener('focus', back);
     $('[data-refresh]', pad).onclick = () => { said.textContent = 'Dialling in…'; load() };
@@ -2011,8 +2016,10 @@ function initPage() {
       e.preventDefault(); const f = new FormData(e.target), text = String(f.get('message')).trim();
       if (!text) return;
       if (LINKS.test(text)) { note.textContent = 'That looks like it has a link in it. Links do not show up here, so take it out first.'; return }
-      waiting = 4; note.textContent = 'GitHub is open in another tab. Press Create there, then come back here: your message appears by itself.';
-      open(`https://github.com/${REPO}/issues/new?` + new URLSearchParams({ template: '6-sloppad.yml', title: 'Sloppad: ' + text.replace(/\s+/g, ' ').slice(0, 40), who: f.get('who'), message: text }), '_blank', 'noopener');
+      const url = `https://github.com/${REPO}/issues/new?` + new URLSearchParams({ template: '6-sloppad.yml', title: 'Sloppad: ' + text.replace(/\s+/g, ' ').slice(0, 40), who: f.get('who'), message: text }), a = el('a', '', 'Open GitHub here');
+      a.href = url; a.target = '_blank'; a.rel = 'noopener'; waiting = 9;
+      note.replaceChildren('GitHub opens in another tab. Press Create there, then come back here: your message appears by itself. No new tab? ', a, '.');
+      open(url, '_blank', 'noopener');
     };
   }
 

@@ -34,7 +34,7 @@ This file is public, so it holds only public things. Private plans, keys and cha
 git pull --ff-only
 ```
 
-Edit the Markdown or `site/`, then build and run all checks (Node.js is needed for two of them):
+Edit the Markdown or `site/`, then build and run all checks (Node.js is needed for three of them):
 
 ```
 python tests/run.py
@@ -47,6 +47,7 @@ Continue only after `ALL PASS`. Commit the sources and `docs` together, push, wa
 | `blocked_test.py` | The warning for videos that don't play on other sites |
 | `linkcheck.py` | Links and anchors inside the site |
 | `pad_test.mjs` | The Sloppad shows text only, and hides links and spam |
+| `padwait_test.mjs` | A new message shows up by itself, also when GitHub is a minute late |
 | `samebuild.py` | A second build changes nothing |
 | `sitecount_test.mjs` | The visitor counter counts once per visit |
 | `xss_test.py` | Text in Markdown can't become code on the site |

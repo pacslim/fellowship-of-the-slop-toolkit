@@ -211,10 +211,11 @@ function initPage() {
     };
     find.oninput = show; $('.find', pad).onsubmit = e => e.preventDefault();
     // GitHub answers a visitor 60 times an hour, so read on arrival, on coming back and on request only.
+    // Its list can be a minute old: after signing, look every 10 seconds, 9 times at most.
     let last = 0, waiting = 0;
     const note = $('.signed', pad), load = () => {
       const newest = all[0]?.url; last = Date.now();
-      return fetch(`https://api.github.com/repos/${REPO}/issues?state=all&per_page=100`, { cache: 'no-cache', headers: { Accept: 'application/vnd.github+json' } })
+      return fetch(`https://api.github.com/repos/${REPO}/issues?state=all&per_page=100${waiting ? '&fresh=' + last : ''}`, { cache: 'no-cache', headers: { Accept: 'application/vnd.github+json' } })
         .then(r => { if (!r.ok) throw r; return r.json() }).then(d => {
           all = read(d); show();
           if (waiting && all[0] && all[0].url !== newest) { waiting = 0; note.textContent = `Message #${String(all[0].n).padStart(4, '0')} just came in. It is on the wall above.` }
@@ -222,7 +223,11 @@ function initPage() {
     };
     const back = () => {
       if (document.hidden || Date.now() - last < (waiting ? 4000 : 60000)) return;
-      load().then(() => { if (waiting && --waiting) setTimeout(back, 5000) });
+      load().then(() => {
+        if (!waiting) return;
+        note.textContent = --waiting ? 'Pressed Create? Then your message is on its way. GitHub can take a minute.' : 'Nothing new came in. Did you press Create? Then press Refresh in a few minutes.';
+        if (waiting) setTimeout(back, 10000);
+      });
     };
     document.addEventListener('visibilitychange', back); addEventListener('focus', back);
     $('[data-refresh]', pad).onclick = () => { said.textContent = 'Dialling in…'; load() };
@@ -231,8 +236,10 @@ function initPage() {
       e.preventDefault(); const f = new FormData(e.target), text = String(f.get('message')).trim();
       if (!text) return;
       if (LINKS.test(text)) { note.textContent = 'That looks like it has a link in it. Links do not show up here, so take it out first.'; return }
-      waiting = 4; note.textContent = 'GitHub is open in another tab. Press Create there, then come back here: your message appears by itself.';
-      open(`https://github.com/${REPO}/issues/new?` + new URLSearchParams({ template: '6-sloppad.yml', title: 'Sloppad: ' + text.replace(/\s+/g, ' ').slice(0, 40), who: f.get('who'), message: text }), '_blank', 'noopener');
+      const url = `https://github.com/${REPO}/issues/new?` + new URLSearchParams({ template: '6-sloppad.yml', title: 'Sloppad: ' + text.replace(/\s+/g, ' ').slice(0, 40), who: f.get('who'), message: text }), a = el('a', '', 'Open GitHub here');
+      a.href = url; a.target = '_blank'; a.rel = 'noopener'; waiting = 9;
+      note.replaceChildren('GitHub opens in another tab. Press Create there, then come back here: your message appears by itself. No new tab? ', a, '.');
+      open(url, '_blank', 'noopener');
     };
   }
 
