@@ -1,0 +1,25 @@
+"""Copies the Markdown files into a checkout of the wiki. Run: python build_wiki.py ../wiki"""
+import pathlib, re, sys
+from build_site import PAGES, REPO, SITE
+
+ROOT, OUT = pathlib.Path(__file__).parent, pathlib.Path(sys.argv[1])
+TITLES = {"TOOLS.md": "Tools", "WHICH_TOOL.md": "Which-tool", "PROMPTS.md": "Prompts", "GUIDES.md": "Guides", "PROJECTS.md": "Projects", "LORE.md": "Lore",
+          "CHARACTERS.md": "Characters", "HISTORY.md": "History", "IDEAS.md": "Ideas", "CREDITS.md": "Credits", "CONTRIBUTING.md": "Join-in", "README.md": "Home"}
+
+
+def convert(text):
+    text = re.sub(r"\]\(([A-Z_]+\.md)", lambda m: "](" + REPO + "/wiki/" + TITLES[m[1]], text)
+    text = re.sub(r"\]\(images\)", f"]({REPO}/tree/main/images)", text)
+    return re.sub(r"\]\(images/", "](https://raw.githubusercontent.com/pacslim/fellowship-of-the-slop-toolkit/main/images/", text)
+
+
+def write(name, text):
+    (OUT / f"{name}.md").write_text(text, "utf-8", newline="\n")
+
+
+for md, name in TITLES.items():
+    text = convert((ROOT / md).read_text("utf-8"))
+    write(name, re.sub(r"\A# .*\n+", "", text))
+write("_Sidebar", f"**[Home]({REPO}/wiki)**\n\n" + "\n".join(f"- [{TITLES[md].replace('-', ' ')}]({REPO}/wiki/{TITLES[md]})" for md, *_ in PAGES) + f"\n\n**[Website]({SITE})**\n\n[Submit something]({REPO}/issues/new/choose)\n")
+write("_Footer", f"These pages are made from the files in [the repository]({REPO}). Change something there and the wiki follows.\n")
+print(len(TITLES) + 2, "wiki files")

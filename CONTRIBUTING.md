@@ -14,4 +14,4 @@ Please don't post private chat messages, personal details or API keys. GitHub is
 
 1. Edit a Markdown file, such as [TOOLS.md](TOOLS.md).
 2. Run `python build_site.py` to rebuild the website. It needs only Python.
-3. Open a pull request.
+3. Open a pull request. The [wiki](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki) is filled from the same files with `build_wiki.py`.
