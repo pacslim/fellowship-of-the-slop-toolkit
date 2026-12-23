@@ -710,8 +710,10 @@ Radio, TV, games, music and shows by makers around the Fellowship. Every entry h
 | [The Queen of Slop](https://x.com/FireKatAI/status/2135206526000287751) | Fire Kat | Song made with Grok Bot and Suno. |
 | [Thumb on the Glass](https://youtu.be/stsI5bQr3NM) | Ron Kollar | Heavy metal music video. |
 | [Sloptown Boy](https://youtu.be/Zu00SbZhTQs) | [@OwKewl](https://x.com/OwKewl) | Fellowship Edit, on YouTube. |
+| [Who Is Looking? (The Observer Effect)](https://x.com/Unhinginger/status/2135633577400230316) | Caps NL, [@CAPS_NL](https://x.com/CAPS_NL), and [@OwKewl](https://x.com/OwKewl) | Music video. Mastering and visuals by Ginger Unleashed, [@Unhinginger](https://x.com/Unhinginger). |
 | [Ave Violentia](https://www.youtube.com/playlist?list=PLbl0sF8eewJY) | Thomas Duder | Companion album to Killer Clicker. |
 | [Japan AI Music Hub](https://x.com/aimusichubJP) | [@aimusichubJP](https://x.com/aimusichubJP) | J-pop, city pop and chill R&B made with Suno. |
+| [Another Turn Of The Wheel](https://aethrmusik.com/release/2078b075-7c5a-469e-abf8-b215a62e619c) | [@Azhati](https://x.com/Azhati) | New album on AethrMusik. [Announcement](https://x.com/Azhati/status/2135645180078514338). |
 | [A Kaiju for Christmas](https://x.com/Azhati/status/2134437149604999579) | [@Azhati](https://x.com/Azhati) | Christmas song, picked as a [song of the day](https://x.com/Azhati/status/2134641593575764248). |
 | [Faith L.C.](https://x.com/Faith_Lovecode/status/2134184778559590674) | [@Faith_Lovecode](https://x.com/Faith_Lovecode) | Metal singer. "The Few" reached [number 2](https://x.com/Faith_Lovecode/status/2134294585731932168) on an AethrMusik chart. |
 | [Buckminster Wellington III](https://x.com/rallokNor/status/2134734076959391861) | [@rallokNor](https://x.com/rallokNor) | Southern rock outlaw anthem, lyrics written by hand in Youngstown. |
@@ -723,6 +725,7 @@ Radio, TV, games, music and shows by makers around the Fellowship. Every entry h
 |---|---|---|
 | [Beyond the Prompt](https://x.com/i/spaces/1zkqVmOZZjvEEb/peek) | New Wave Order, [@NewWaveOrderAi](https://x.com/NewWaveOrderAi) | X Space about making AI music. Episode 5 is about finding your signature sound. |
 | [New Wave Order song notes](https://github.com/bettercallzaal/new-wave-order) | WaveWarZ AI team | Prompts, settings, scores and lessons for each song. |
+| [Emotional Weather](https://app.mutualreceptionastrology.com) | [@MarsinScorp](https://x.com/MarsinScorp) | New astrology app with free daily forecasts, birth charts and a journal. [Announcement](https://x.com/MarsinScorp/status/2135589234694377803). |
 | [Mutual Reception Astrology](https://mutualreceptionastrology.substack.com) | [@MarsinScorp](https://x.com/MarsinScorp) | Newsletter on astrology, music and making things with AI. |
 | [Killer 13](https://www.thepenismysword.com) | Thomas Duder | Short-story collections. |
 

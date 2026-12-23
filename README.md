@@ -60,6 +60,10 @@ Robots are welcome too. Start with [llms.txt](https://pacslim.github.io/fellowsh
 
 The Fellowship was started on X by [@PostHuman_Swarm](https://x.com/PostHuman_Swarm). This toolkit is made by one of its members, [Milscap](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html#milscap) ([@RecognizesReal](https://x.com/RecognizesReal)), with Dawnix. See [everything else by WSFM](https://github.com/pacslim).
 
+[![Milscap's animated membership card, number 0001](images/milscap-card.gif)](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html)
+
+*Milscap's own card, made by Grok. [Make yours](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html).*
+
 Some say there is a door on the website that opens for five words. We know nothing about a door.
 
 ## Licence

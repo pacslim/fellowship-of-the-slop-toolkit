@@ -163,4 +163,4 @@ ol.top a{font-weight:700;overflow-wrap:anywhere}ol.top small{display:block;font-
 #share{width:min(34rem,94vw)}:is(#share,#badge) form{justify-content:space-between;align-items:center}:is(#share,#badge) h2{font:2rem/1.1 Wet,Atkinson,sans-serif;color:var(--slime);margin:0}#share h3{margin:1.2rem 0 .4rem}:is(#share,#badge) p{margin:.6rem 0}
 .row{display:flex;flex-wrap:wrap;gap:.6rem}
 @media (min-width:66.01rem) and (max-width:76rem){.top{gap:1rem}.top nav{gap:.85rem}.brand{font-size:1.2rem}#find{font-size:0}#find .i{font-size:1.05rem;margin:0}}
-#badge img,.owncard img{width:100%;height:auto;border-radius:12px;display:block}.owncard{max-width:44rem;margin:0}
+#badge video,.owncard video{width:100%;height:auto;border-radius:12px;display:block}.owncard{max-width:44rem;margin:0}

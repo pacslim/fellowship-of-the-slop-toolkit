@@ -6,6 +6,8 @@ SITE = "https://pacslim.github.io/fellowship-of-the-slop-toolkit/"
 NAME = "fellowship-offline.html"
 b64 = lambda f: base64.b64encode((DOCS / f).read_bytes()).decode()
 text = lambda f: (DOCS / f).read_text("utf-8")
+mime = lambda f: "video/mp4" if f.endswith(".mp4") else "image/gif" if f.endswith(".gif") else "image/jpeg"
+pack = lambda t: re.sub(r'(src|poster)="(images/[^"]+)"', lambda m: f'{m[1]}="data:{mime(m[2])};base64,{b64(m[2])}"', t)
 safe = lambda js: js.replace("</script", "<\\/script")
 
 ROUTER = r"""
@@ -38,7 +40,7 @@ addEventListener('load', () => { if (!location.hash.includes('/')) setTimeout(()
 def main():
     css = re.sub(r"url\(([\w-]+\.woff2)\)", lambda m: f"url(data:font/woff2;base64,{b64('assets/' + m[1])})", text("assets/style.css"))
     css += ".app{border:0;width:100%;height:calc(100vh - 6rem);display:block;background:#fff;border-radius:12px;margin-top:1rem}\n"
-    used, store, apps, frame = {}, [], {}, text("index.html")
+    store, apps, frame = [], {}, text("index.html")
     for f in sorted(DOCS.glob("*.html"), key=lambda f: f.name):
         t = f.read_text("utf-8")
         if f.name == NAME:
@@ -47,7 +49,7 @@ def main():
             apps[f.stem] = t
             continue
         body = re.search(r'<main id="main">\n(.*?)\n</main>', t, re.S)[1].replace(SITE + '"', 'index.html"').replace(SITE + "images/", "images/")
-        body = re.sub(r'src="(images/[^"]+)"', lambda m: used.setdefault(m[1], f'src="data:image/jpeg;base64,{b64(m[1])}"'), body)
+        body = pack(body)
         if f.stem == "index":
             body = re.sub(r'<a href="fellowship-offline\.html" download>.*?</a>\. ', "You are using it now. ", body).replace("Open it in any browser: the", "The")
         store.append(f'<template data-page="{f.stem}" data-title="{re.search(r"<title>(.*?)</title>", t)[1]}">{body}</template>')
@@ -56,11 +58,11 @@ def main():
     out = re.sub(r'<meta (?:property="og:|name="twitter:)[^>]*>\n', "", out)
     out = out.replace('href="assets/icon.svg"', f'href="data:image/svg+xml;base64,{b64("assets/icon.svg")}"')
     out = re.sub(r'<script src="assets/[^>]*></script>\n', "", out)
-    out = re.sub(r'src="(images/[^"]+)"', lambda m: f'src="data:image/jpeg;base64,{b64(m[1])}"', out)
+    out = pack(out)
     data = json.dumps(apps, ensure_ascii=False).replace("<", "\\u003c")
     scripts = "".join(f"<script>{safe(s)}</script>\n" for s in ("window.OFFLINE=true;" + text("assets/search.js"), text("assets/makers.js"), text("assets/app.js") + ROUTER))
     out = out.replace("</head>", f"<style>{css}</style>\n</head>").replace("</body>", "\n".join(store) + f'\n<script type="application/json" id="apps">{data}</script>\n{scripts}</body>')
-    left = set(re.findall(r'(?:src|href)="((?:assets|images)/[^"]+)"', out))
+    left = set(re.findall(r'(?:src|href|poster)="((?:assets|images)/[^"]+)"', out))
     assert not left, f"not packed: {left}"
     (DOCS / NAME).write_text(out, "utf-8", newline="\n")
     print(len(store), "pages and", len(apps), "apps in one file,", round(len(out.encode()) / 1e6, 1), "MB")

@@ -82,11 +82,12 @@ shareBox.onclick = e => {
 };
 
 // Milscap's name opens the membership card. Without this script it's a normal link
-const badge = $('#badge');
+const badge = $('#badge'), calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
+badge.onclose = () => $('video', badge).pause();
 addEventListener('click', e => {
   if (e.target === badge || e.target.closest('#badge a')) badge.close();
   if (e.ctrlKey || e.metaKey || e.shiftKey || !e.target.closest('a[href="membership-card.html#milscap"]')) return;
-  e.preventDefault(); e.stopImmediatePropagation(); badge.showModal();
+  e.preventDefault(); e.stopImmediatePropagation(); badge.showModal(); $('video', badge).play().catch(() => {});
 });
 
 // small helpers and a bit of slime
@@ -101,6 +102,7 @@ console.log('%cStay sloppy.', 'font:700 24px sans-serif;color:#5f9e00', '\nYou r
 
 // everything below runs again for each page in the one-file version
 function initPage() {
+  if (calm) $$('#main video').forEach(v => v.pause());
   $$('.doc pre').forEach(p => {
     const b = document.createElement('button'), text = $('code', p).textContent;
     b.textContent = 'Copy'; b.onclick = () => copy(text, b); p.append(b);
