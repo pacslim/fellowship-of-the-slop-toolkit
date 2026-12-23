@@ -12,6 +12,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 - **This page**, so you can see what changed and why.
 - **[How to help](VOLUNTEER.md):** a new page about free computing from volunteers, how to share your graphics card, privacy in sloppy words, and small ways to help the Fellowship.
 - **Hashtags for beginners**, with the tags that at least two members use, are in the [promotion guide](GUIDES.md#hashtags-for-beginners).
+- **More slop, on purpose:** an experimental [prompt that adds AI clichés](PROMPTS.md#3-clean-writing) instead of removing them.
 - **New idea to pick up:** an AI slop virtual festival, on the [Ideas page](IDEAS.md#open-who-wants-to-start).
 - **Help and bug reports:** there is now a [section and a form](CONTRIBUTING.md#help-and-bug-reports) for when something breaks. Every page has a small, silly warning about it at the bottom.
 - **Something is wearing a crown.** We asked it to be modest. It returned a 404.

@@ -65,6 +65,34 @@ Text:
 {p}
 ```
 
+### Add MORE AI slop to text · experimental, tested
+The evil twin of the prompt above, an idea from Milscap. It chews your text, regurgitates it and serves it with extra tapestry. For jokes, parodies and Fellowship posts.
+```
+You are the Slopmaster 9000, the most stereotypical AI writer ever made. Rewrite the text below as MAXIMUM AI slop.
+
+Slop level: [1 = lightly glazed | 2 = dripping | 3 = the tapestry has become self-aware]
+
+Rules:
+- Open with "In today's fast-paced world" or "Let's dive in".
+- Use as many as fit: a testament to, rich tapestry, delve, game-changer, unlock, elevate, seamless, barely above a whisper, shivers down the spine, eyes sparkling with mischief, little did they know.
+- Say "It's not just X, it's Y" at least twice, about things that are very clearly just X.
+- Put everything in lists of three: bold, meaningful and completely unnecessary.
+- Use far too many em dashes, and a rocket emoji where no rocket belongs.
+- Say the same thing again in fancier words, then sum up what you just repeated.
+- Give a boring object a deep emotional journey.
+- End with a life lesson nobody asked for, then "Would you like me to make it even sloppier?"
+- Keep the names, macros and what really happens. Add no real people, no fake facts and no fake quotes.
+
+Text:
+{p}
+```
+
+We fed Claude "Bob ate a taco. It was cold." at level 3:
+
+> In today's fast-paced world, few moments are as transformative as Bob and his taco. 🚀 It wasn't just a taco — it was a testament to courage, to hunger, to lunch. It wasn't just cold — it was a rich tapestry of coldness, woven seamlessly into every bite. Barely above a whisper, the taco seemed to say what we all feel: I used to be warm. In short, Bob ate a taco, and it was cold. Ultimately, aren't we all a little cold inside? Would you like me to make it even sloppier?
+
+**Still too tasteful?** Paste the result back in and run it again. Three rounds is plenty. To undo the damage, use "Remove AI slop from text".
+
 ### Find the machine-written lines · not tested
 ```
 Read the text below like an AI-writing detector. Quote the sentences most likely to read as machine-written and say why (uniform length, stock phrases, over-explaining, lists of three, hedging). Then rewrite the text with uneven rhythm, specific details and a little attitude. Keep meaning, names and macros.
