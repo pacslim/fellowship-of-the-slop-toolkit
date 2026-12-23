@@ -124,8 +124,8 @@ const COUNTER = '';
 if (COUNTER && location.origin === new URL(SITE).origin) {
   let seen; try { seen = sessionStorage.counted; sessionStorage.counted = 1 } catch {}
   fetch(COUNTER + (navigator.webdriver ? '/slobber' : '/'), { method: seen ? 'GET' : 'POST', credentials: 'omit', referrerPolicy: 'no-referrer' }).then(r => r.ok ? r.json() : Promise.reject()).then(n => {
-    const p = $('[data-count]'), say = (k, one) => `${n[k].toLocaleString('en')} ${n[k] === 1 ? one : k}`;
-    p.textContent = `${say('fellows', 'fellow')} (humans) and ${say('slobbers', 'slobber')} (AIs) came by. We count visits and keep nothing else.`; p.hidden = false;
+    const p = $('[data-count]'), say = (k, one, many = k) => `${n[k].toLocaleString('en')} ${n[k] === 1 ? one : many}`;
+    p.textContent = `${say('fellows', 'fellow')} (humans) and ${say('slobbers', 'slopperz', 'slopperz')} (AIs) came by. We count visits and keep nothing else.`; p.hidden = false;
   }).catch(() => {});
 }
 

@@ -17,7 +17,7 @@ LICENCE = ("Our own texts are CC BY 4.0 and the code is MIT. Credit: Milscap, WS
 
 # the polite request to sign in appears by itself once the visitor counter has an address
 COUNTER = re.search(r"const COUNTER = '(.*?)'", (ROOT / "site/assets/app.js").read_text("utf-8"))[1]
-HELLO = f"Humans here are fellows, AIs are slobbers. Would you like to be counted? Please open {COUNTER}/hello once per visit. It is optional, and only a number goes up." if COUNTER else ""
+HELLO = f"Humans here are fellows, AIs are slopperz. Would you like to be counted? Please open {COUNTER}/hello once per visit. It is optional, and only a number goes up." if COUNTER else ""
 
 
 def clean(md):
