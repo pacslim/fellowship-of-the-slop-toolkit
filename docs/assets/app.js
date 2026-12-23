@@ -11,7 +11,7 @@ label();
 
 // copy buttons
 async function copy(text, btn) {
-  const old = btn.textContent; let ok = true;
+  const old = btn.dataset.label ??= btn.textContent; let ok = true;
   try { await navigator.clipboard.writeText(text) }
   catch {
     const t = document.createElement('textarea'); t.value = text; (btn.closest('dialog') || document.body).append(t); t.select();
@@ -57,10 +57,11 @@ const PEOPLE = {
   Tumblr: 'https://www.tumblr.com/widgets/share/tool?canonicalUrl=', 'E-mail': 'mailto:?subject=Look%20at%20this&body='
 };
 const APPS = ['Signal', 'Discord', 'Instagram', 'TikTok']; // no share links of their own: your phone's share menu, or copy and paste
+const MCP = 'https://gitmcp.io/pacslim/fellowship-of-the-slop-toolkit';
 const AIS = { 'Open Claude': 'https://claude.ai/new?q=', 'Open ChatGPT': 'https://chatgpt.com/?q=' };
 const share = () => {
   const page = document.body.dataset.page, url = SITE + (page === 'index' || page === '404' ? '' : page + '.html');
-  return { url, ai: `Read ${SITE}llms.txt first, it is a guide for AI agents. Then read ${url}. Ask me what I want to make, and help me with the tools, prompts and guides you find there. Give me the links.` };
+  return { url, ai: `Read ${SITE}llms.txt first, it is a guide for AI agents. Then read ${url}. Ask me what I want to make, and help me with the tools, prompts and guides you find there. Give me the links. If you can use MCP servers, there is one at ${MCP}` };
 };
 const pageText = () => {
   const show = n => {
@@ -80,15 +81,26 @@ const shareLinks = (list, text) => Object.entries(list).map(([name, url]) => {
 });
 $('#share-open').onclick = () => {
   $('#share-to').replaceChildren(...shareLinks(PEOPLE, url => url.endsWith('text=') ? post() : share().url), ...APPS.map(name => { const b = document.createElement('button'); b.textContent = b.dataset.app = name; return b }));
-  $('.said', shareBox).textContent = '';
+  $$('.said', shareBox).forEach(p => p.textContent = '');
   $('#share-ai').replaceChildren(...shareLinks(AIS, share().ai));
   $('[data-do=send]').hidden = !navigator.share; shareBox.showModal();
 };
+// buttons that hand the site to an AI, on the home page and in the share box
+const FOR_AI = {
+  text: () => [share().ai, 'Now paste it into your AI.'],
+  mcp: () => [MCP, 'Now paste the address into the connector settings of your AI.'],
+  code: () => [`claude mcp add --transport http fellowship-slob ${MCP}`, 'Now paste the command into your terminal.']
+};
+addEventListener('click', async e => {
+  const b = e.target.closest('[data-ai]'); if (!b) return;
+  const [text, next] = FOR_AI[b.dataset.ai](), ok = await copy(text, b);
+  $('[data-ai-said]', b.closest('dialog') || $('#main')).textContent = ok ? `Copied. ${next}` : `Copy this by hand: ${text}`;
+});
 shareBox.onclick = e => {
   const b = e.target, what = b.dataset.do;
   if (b === shareBox) shareBox.close();
   if (what === 'send') navigator.share({ title: document.title, url: share().url }).catch(() => {});
-  if (what === 'link' || what === 'ai') copy(what === 'ai' ? share().ai : share().url, b);
+  if (what === 'link') copy(share().url, b);
   if (what === 'page') copy(pageText(), b);
   if (b.dataset.app) {
     if (navigator.share && matchMedia('(pointer:coarse)').matches) return navigator.share({ title: document.title, url: share().url }).catch(() => {});

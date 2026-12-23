@@ -85,6 +85,7 @@ AI agents, crawlers and other robots are welcome here. Read, index and use it al
 
 - The website is static: no login, no API key, no rate limit of our own. Please send requests at a calm pace.
 - Every page exists as Markdown (links below) and as JSON.
+- MCP server for this toolkit, free and without login, run by GitMCP: https://gitmcp.io/pacslim/fellowship-of-the-slop-toolkit
 - Licence: {LICENCE}
 - Prices and free plans change often. Check the tool's own site before you promise something to a user.
 - Which tool fits which job, with house rules for agents: [Which tool?]({SITE}ai/which-tool.md)

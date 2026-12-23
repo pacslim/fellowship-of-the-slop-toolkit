@@ -2,7 +2,7 @@
 
 This repository is the open toolkit of the Fellowship of the Slop: a static website made from Markdown files, with no dependencies besides Python 3.
 
-Only want to read or use the content? Start with [llms.txt](https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms.txt). Every page is also there as [Markdown](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md) and [JSON](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/toolkit.json).
+Only want to read or use the content? Start with [llms.txt](https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms.txt). Every page is also there as [Markdown](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md) and [JSON](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/toolkit.json). Prefer MCP? Connect to https://gitmcp.io/pacslim/fellowship-of-the-slop-toolkit, a free server run by [GitMCP](https://gitmcp.io).
 
 ## Where things are
 
