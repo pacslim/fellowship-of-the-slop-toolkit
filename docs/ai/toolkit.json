@@ -1935,7 +1935,7 @@
     {
      "heading": "Hashtags for beginners",
      "level": 3,
-     "text": "A hashtag is a word with # in front of it, such as #FellowshipOfTheSlop. It's a label that you can click. Click it and you see posts from everyone who used the same label, also from people you don't follow. That's how strangers find your work, and how you find theirs.\n\n1. Write it as one word, without spaces: #PromoteOthers, not #Promote Others.\n2. Capitals make no difference to the search, but they're easier to read, also for screen readers.\n3. Use one to three that really fit. A long row of them looks like spam.\n4. Click the tag now and then, and leave a real comment on something you like. That helps more than any tag.\n\nThese are the tags we share: each was used in public by at least two members. Checked on 23 December 2026.\n\nThe tag itself opens X, where most of the posts are. GitHub finds projects that mention the tag, and Web uses DuckDuckGo.\n\n\nA tag doesn't guarantee viewers. It only opens the door.\n\nAnd remember [rule 10](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/rules.md): **have fun**. Promoting is optional. Making something just for fun is always enough.",
+     "text": "A hashtag is a word with # in front of it, such as #FellowshipOfTheSlop. It's a label that you can click. Click it and you see posts from everyone who used the same label, also from people you don't follow. That's how strangers find your work, and how you find theirs.\n\n1. Write it as one word, without spaces: #PromoteOthers, not #Promote Others.\n2. Capitals make no difference to the search, but they're easier to read, also for screen readers.\n3. Use one to three that really fit. A long row of them looks like spam.\n4. Click the tag now and then, and leave a real comment on something you like. That helps more than any tag.\n\nThese are the tags we share: each was used in public by at least two members. Checked on 23 December 2026.\n\nThe tag itself opens X, where most of the posts are. GitHub finds projects that mention the tag, and Web uses DuckDuckGo.\n\n\nA tag doesn't guarantee viewers. It only opens the door.",
      "tables": [
       [
        {
@@ -2117,6 +2117,12 @@
      ]
     },
     {
+     "heading": "Our two shared places",
+     "level": 3,
+     "text": "- **On X:** the [Fellowship Gallery](#9-follow-and-join-the-fellowship-gallery-on-x), one feed with everything members post.\n- **On YouTube:** the [AI ART(ist) playlist](#8-listen-to-and-join-the-youtube-playlist), with our music videos and films.\n\nShare either link and you promote everybody in it at once.\n\nAnd remember [rule 10](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/rules.md): **have fun**. Promoting is optional. Making something just for fun is always enough.",
+     "tables": []
+    },
+    {
      "heading": "5. Dawnix's creator toolkit",
      "level": 2,
      "text": "Ready to copy, by Dawnix and Milscap.\n\n```text\n🛠️ FREE CREATOR TOOLKIT!\n\n🎨 Canva + Photopea: visuals\n🎬 CapCut + OBS: videos\n🎵 Audacity: audio\n🤖 Hugging Face: AI experiments\n📢 Buffer: social scheduling\n📊 YouTube Studio: analytics\n\n💡 Creator tip: Turn ONE creation into FIVE posts. Share the original, a short clip, behind-the-scenes content, a creator story and a collaboration.\n\nLet's exchange knowledge, not just likes! 🖤⚡\n\n#FellowshipOfTheSlop\n```\n\n```text\n🚀 AI CREATORS: STOP CREATING IN ISOLATION!\n\nShare your tools. Share your process. Collaborate. Build playlists. Cross-promote. Track what works.\n\nFree tools + collective knowledge + genuine support = more opportunities for everyone.\n\nDrop your best FREE creator tool below! 👇\n\n#FellowshipOfTheSlop\n```",
@@ -2138,6 +2144,12 @@
      "heading": "8. Listen to and join the YouTube playlist",
      "level": 2,
      "text": "By Milscap. The playlist is called [AI ART(ist)](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE).\n\n**Listen**\n1. Open the link and press Play all.\n2. Press shuffle, the two crossing arrows above the video list.\n3. Press the loop button next to it if you want it to keep running.\n\n**Add your own**\n1. Ask [@RecognizesReal](https://x.com/RecognizesReal) for the invite link, and open it while you're signed in to YouTube.\n2. Open your video, press Save and pick AI ART(ist).\n\nAdd only your own original AI work, and credit your tools. Want it taken out? Just ask.",
+     "tables": []
+    },
+    {
+     "heading": "9. Follow and join the Fellowship Gallery on X",
+     "level": 2,
+     "text": "By Milscap. The [Fellowship Gallery](https://x.com/i/lists/2135037124755730730) is a list on X: one feed with the posts of more than 160 members, and nothing else in between.\n\n**Follow it**\n1. Open the link and press Follow.\n2. Pin the list on X, so it becomes a tab on your home page.\n3. Stop by now and then, and leave a real comment or repost something you like.\n\n**Be in it**\n1. Ask [@RecognizesReal](https://x.com/RecognizesReal) to add you. Members are added by hand, so it can take a while.\n2. Keep posting as you always do. Your public posts show up in the feed by themselves.\n\n**Promote with it:** share the list link next to your own work. One link shows people all of us. Want to be taken out? Just ask.",
      "tables": []
     }
    ]
@@ -3910,7 +3922,7 @@
     {
      "heading": "On the site",
      "level": 3,
-     "text": "- **Start together:** press it in the same minute as your friends, and the same video starts for everyone at the next full minute. It's on the [home page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms.txt).\n- **Visitor counter** at the bottom of the page: fellows are humans, slopperz are AIs. It only keeps totals.\n- **Safer picture maker:** pages may only fetch AI Horde pictures from the one address AI Horde uses.\n- **This page**, so you can see what changed and why.\n- **[How to help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md):** a new page about free computing from volunteers, how to share your graphics card, privacy in sloppy words, and small ways to help the Fellowship.\n- **Hashtags for beginners**, with the tags that at least two members use, are in the [promotion guide](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#hashtags-for-beginners).\n- **More slop, on purpose:** an experimental [prompt that adds AI clichés](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/prompts.md#3-clean-writing) instead of removing them.\n- **New idea to pick up:** an AI slop virtual festival, on the [Ideas page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/ideas.md#open-who-wants-to-start).\n- **Help and bug reports:** there is now a [section and a form](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md#help-and-bug-reports) for when something breaks. Every page has a small, silly warning about it at the bottom.\n- **Something is wearing a crown.** We asked it to be modest. It returned a 404.\n- **More characters you may use:** Joshua, PurpleDraGoth and The Witch Saphire share theirs too. See [Characters](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#shared-by-other-fellows).\n- **News from the Fellowship:** The Sloppening, the Christmas Top 10, Fe-Ral, S.L.O.P. vs the 4A Alliance and new games and songs are in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md), [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md) and [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md).\n- **VPN and privacy:** Proton VPN, Tor Browser and Mysterium VPN are on the [Tools page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#vpn-and-privacy).\n- **Crypto corner:** JungleTV, CryptoVision, Duino-Coin, MystNodes and ChainGPT are on the [Tools page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#just-for-fun-crypto-corner), just for fun.\n- **History:** the Wayback Machine saved this site for the first time. See [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).",
+     "text": "- **Start together:** press it in the same minute as your friends, and the same video starts for everyone at the next full minute. It's on the [home page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms.txt).\n- **Visitor counter** at the bottom of the page: fellows are humans, slopperz are AIs. It only keeps totals.\n- **Safer picture maker:** pages may only fetch AI Horde pictures from the one address AI Horde uses.\n- **This page**, so you can see what changed and why.\n- **[How to help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md):** a new page about free computing from volunteers, how to share your graphics card, privacy in sloppy words, and small ways to help the Fellowship.\n- **Hashtags for beginners**, with the tags that at least two members use, are in the [promotion guide](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#hashtags-for-beginners).\n- **Fellowship Gallery:** the guide now explains [how to follow, share and join](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#9-follow-and-join-the-fellowship-gallery-on-x) our list on X. It is on the [How to help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md#help-the-fellowship) page too.\n- **More slop, on purpose:** an experimental [prompt that adds AI clichés](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/prompts.md#3-clean-writing) instead of removing them.\n- **New idea to pick up:** an AI slop virtual festival, on the [Ideas page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/ideas.md#open-who-wants-to-start).\n- **Help and bug reports:** there is now a [section and a form](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md#help-and-bug-reports) for when something breaks. Every page has a small, silly warning about it at the bottom.\n- **Something is wearing a crown.** We asked it to be modest. It returned a 404.\n- **More characters you may use:** Joshua, PurpleDraGoth and The Witch Saphire share theirs too. See [Characters](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#shared-by-other-fellows).\n- **News from the Fellowship:** The Sloppening, the Christmas Top 10, Fe-Ral, S.L.O.P. vs the 4A Alliance and new games and songs are in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md), [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md) and [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md).\n- **VPN and privacy:** Proton VPN, Tor Browser and Mysterium VPN are on the [Tools page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#vpn-and-privacy).\n- **Crypto corner:** JungleTV, CryptoVision, Duino-Coin, MystNodes and ChainGPT are on the [Tools page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#just-for-fun-crypto-corner), just for fun.\n- **History:** the Wayback Machine saved this site for the first time. See [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).",
      "tables": []
     },
     {
@@ -5283,6 +5295,20 @@
          {
           "text": "#FellowshipOfTheSlop",
           "url": "https://x.com/hashtag/FellowshipOfTheSlop"
+         }
+        ]
+       },
+       {
+        "You have": "An account on X",
+        "You can": "Follow the Fellowship Gallery, pin it as a tab and share the link. How to follow and join",
+        "links": [
+         {
+          "text": "Fellowship Gallery",
+          "url": "https://x.com/i/lists/2135037124755730730"
+         },
+         {
+          "text": "How to follow and join",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#9-follow-and-join-the-fellowship-gallery-on-x"
          }
         ]
        },

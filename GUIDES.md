@@ -79,6 +79,13 @@ The tag itself opens X, where most of the posts are. GitHub finds projects that 
 
 A tag doesn't guarantee viewers. It only opens the door.
 
+### Our two shared places
+
+- **On X:** the [Fellowship Gallery](#9-follow-and-join-the-fellowship-gallery-on-x), one feed with everything members post.
+- **On YouTube:** the [AI ART(ist) playlist](#8-listen-to-and-join-the-youtube-playlist), with our music videos and films.
+
+Share either link and you promote everybody in it at once.
+
 And remember [rule 10](CODE_OF_CONDUCT.md): **have fun**. Promoting is optional. Making something just for fun is always enough.
 
 ## 5. Dawnix's creator toolkit
@@ -155,3 +162,18 @@ By Milscap. The playlist is called [AI ART(ist)](https://www.youtube.com/playlis
 2. Open your video, press Save and pick AI ART(ist).
 
 Add only your own original AI work, and credit your tools. Want it taken out? Just ask.
+
+## 9. Follow and join the Fellowship Gallery on X
+
+By Milscap. The [Fellowship Gallery](https://x.com/i/lists/2135037124755730730) is a list on X: one feed with the posts of more than 160 members, and nothing else in between.
+
+**Follow it**
+1. Open the link and press Follow.
+2. Pin the list on X, so it becomes a tab on your home page.
+3. Stop by now and then, and leave a real comment or repost something you like.
+
+**Be in it**
+1. Ask [@RecognizesReal](https://x.com/RecognizesReal) to add you. Members are added by hand, so it can take a while.
+2. Keep posting as you always do. Your public posts show up in the feed by themselves.
+
+**Promote with it:** share the list link next to your own work. One link shows people all of us. Want to be taken out? Just ask.

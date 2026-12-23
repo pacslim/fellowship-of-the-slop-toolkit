@@ -77,6 +77,7 @@ Freedom isn't a free pass. The law, the rules of the service and respect for oth
 | You have | You can |
 |---|---|
 | One minute | Leave a real comment on someone's work in the [Fellowship Gallery](https://x.com/i/lists/2135037124755730730) or under [#FellowshipOfTheSlop](https://x.com/hashtag/FellowshipOfTheSlop) |
+| An account on X | Follow the [Fellowship Gallery](https://x.com/i/lists/2135037124755730730), pin it as a tab and share the link. [How to follow and join](GUIDES.md#9-follow-and-join-the-fellowship-gallery-on-x) |
 | Ten minutes | Watch a few videos in the [playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE) and tell a maker what you liked |
 | A song | Send it to [AI Slop FM](https://www.aislop.fm/submit-ai-music), or rate the songs of others there |
 | A video | [Send it to Slop TV](https://theslopshow.com/tv/), or [add it to the playlist](GUIDES.md#8-listen-to-and-join-the-youtube-playlist) |

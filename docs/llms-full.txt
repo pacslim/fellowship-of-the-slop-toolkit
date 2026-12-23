@@ -652,6 +652,13 @@ The tag itself opens X, where most of the posts are. GitHub finds projects that 
 
 A tag doesn't guarantee viewers. It only opens the door.
 
+### Our two shared places
+
+- **On X:** the [Fellowship Gallery](#9-follow-and-join-the-fellowship-gallery-on-x), one feed with everything members post.
+- **On YouTube:** the [AI ART(ist) playlist](#8-listen-to-and-join-the-youtube-playlist), with our music videos and films.
+
+Share either link and you promote everybody in it at once.
+
 And remember [rule 10](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/rules.md): **have fun**. Promoting is optional. Making something just for fun is always enough.
 
 ## 5. Dawnix's creator toolkit
@@ -728,6 +735,21 @@ By Milscap. The playlist is called [AI ART(ist)](https://www.youtube.com/playlis
 2. Open your video, press Save and pick AI ART(ist).
 
 Add only your own original AI work, and credit your tools. Want it taken out? Just ask.
+
+## 9. Follow and join the Fellowship Gallery on X
+
+By Milscap. The [Fellowship Gallery](https://x.com/i/lists/2135037124755730730) is a list on X: one feed with the posts of more than 160 members, and nothing else in between.
+
+**Follow it**
+1. Open the link and press Follow.
+2. Pin the list on X, so it becomes a tab on your home page.
+3. Stop by now and then, and leave a real comment or repost something you like.
+
+**Be in it**
+1. Ask [@RecognizesReal](https://x.com/RecognizesReal) to add you. Members are added by hand, so it can take a while.
+2. Keep posting as you always do. Your public posts show up in the feed by themselves.
+
+**Promote with it:** share the list link next to your own work. One link shows people all of us. Want to be taken out? Just ask.
 
 
 <!-- page: https://pacslim.github.io/fellowship-of-the-slop-toolkit/projects.html -->
@@ -1078,6 +1100,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 - **This page**, so you can see what changed and why.
 - **[How to help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md):** a new page about free computing from volunteers, how to share your graphics card, privacy in sloppy words, and small ways to help the Fellowship.
 - **Hashtags for beginners**, with the tags that at least two members use, are in the [promotion guide](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#hashtags-for-beginners).
+- **Fellowship Gallery:** the guide now explains [how to follow, share and join](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#9-follow-and-join-the-fellowship-gallery-on-x) our list on X. It is on the [How to help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md#help-the-fellowship) page too.
 - **More slop, on purpose:** an experimental [prompt that adds AI clichés](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/prompts.md#3-clean-writing) instead of removing them.
 - **New idea to pick up:** an AI slop virtual festival, on the [Ideas page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/ideas.md#open-who-wants-to-start).
 - **Help and bug reports:** there is now a [section and a form](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md#help-and-bug-reports) for when something breaks. Every page has a small, silly warning about it at the bottom.
@@ -1411,6 +1434,7 @@ Freedom isn't a free pass. The law, the rules of the service and respect for oth
 | You have | You can |
 |---|---|
 | One minute | Leave a real comment on someone's work in the [Fellowship Gallery](https://x.com/i/lists/2135037124755730730) or under [#FellowshipOfTheSlop](https://x.com/hashtag/FellowshipOfTheSlop) |
+| An account on X | Follow the [Fellowship Gallery](https://x.com/i/lists/2135037124755730730), pin it as a tab and share the link. [How to follow and join](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#9-follow-and-join-the-fellowship-gallery-on-x) |
 | Ten minutes | Watch a few videos in the [playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE) and tell a maker what you liked |
 | A song | Send it to [AI Slop FM](https://www.aislop.fm/submit-ai-music), or rate the songs of others there |
 | A video | [Send it to Slop TV](https://theslopshow.com/tv/), or [add it to the playlist](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#8-listen-to-and-join-the-youtube-playlist) |
