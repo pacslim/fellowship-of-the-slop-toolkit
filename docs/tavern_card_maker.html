@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-T5S1bEoBBuaXjuzRaZkgpoTmwKIfT3NsAzQnZh94IUg=' 'sha256-VC+j0ytH1/YpYvPKOdcXus1wTwG+TrInRbGEPHGyyOc=' 'sha256-asIKCgWb2wTPx0XZIMHyTmOxAuCWgRsfKdIR87hACww='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; media-src 'self' data: blob:; connect-src 'self' https://aihorde.net https://*.r2.cloudflarestorage.com https://raw.githubusercontent.com; frame-src 'self' https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tavern Card Maker</title>
@@ -82,9 +83,10 @@ details { margin-top:12px; } summary { cursor:pointer; font-weight:600; }
 // Optional: use: blob => ..., width, height
 function pictureMaker(box, { idea, ask, style, use, width = 768, height = 768 }) {
   const API = 'https://aihorde.net/api/v2/generate/', NOBODY = '0000000000', START = 'Make the picture';
+  const esc = s => String(s).replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';');
   const MODELS = ['AlbedoBase XL (SDXL)', 'AlbedoBase XL 3.1', 'Juggernaut XL'];
   box.classList.add('horde');
-  box.innerHTML = `${ask ? `<label>Describe the picture <input type="text" data-ask maxlength="300" autocomplete="off" placeholder="${ask}"></label>` : ''}
+  box.innerHTML = `${ask ? `<label>Describe the picture <input type="text" data-ask maxlength="300" autocomplete="off" placeholder="${esc(ask)}"></label>` : ''}
   <button type="button">${START}</button>
   <p class="said status" role="status"></p>
   <figure hidden></figure>

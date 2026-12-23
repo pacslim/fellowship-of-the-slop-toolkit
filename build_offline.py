@@ -1,5 +1,6 @@
 """Puts the whole website in one file: docs/fellowship-offline.html. Run build_site.py first, then: python build_offline.py"""
 import base64, json, pathlib, re
+from build_site import with_csp
 
 DOCS = pathlib.Path(__file__).parent / "docs"
 SITE = "https://pacslim.github.io/fellowship-of-the-slop-toolkit/"
@@ -8,7 +9,7 @@ b64 = lambda f: base64.b64encode((DOCS / f).read_bytes()).decode()
 text = lambda f: (DOCS / f).read_text("utf-8")
 mime = lambda f: "video/mp4" if f.endswith(".mp4") else "image/gif" if f.endswith(".gif") else "image/jpeg"
 pack = lambda t: re.sub(r'(src|poster)="(images/[^"]+)"', lambda m: f'{m[1]}="data:{mime(m[2])};base64,{b64(m[2])}"', t)
-safe = lambda js: js.replace("</script", "<\\/script")
+safe = lambda js: re.sub(r"</(script)", r"<\\/\1", js, flags=re.I).replace("<!--", "<\\!--")
 
 ROUTER = r"""
 const pages = [...document.querySelectorAll('template[data-page]')].map(t => t.dataset.page), apps = JSON.parse(document.getElementById('apps').textContent);
@@ -64,6 +65,7 @@ def main():
     out = out.replace("</head>", f"<style>{css}</style>\n</head>").replace("</body>", "\n".join(store) + f'\n<script type="application/json" id="apps">{data}</script>\n{scripts}</body>')
     left = set(re.findall(r'(?:src|href|poster)="((?:assets|images)/[^"]+)"', out))
     assert not left, f"not packed: {left}"
+    out = with_csp(out, [s for app in apps.values() for s in re.findall(r"<script>(.*?)</script>", app, re.S)])
     (DOCS / NAME).write_text(out, "utf-8", newline="\n")
     print(len(store), "pages and", len(apps), "apps in one file,", round(len(out.encode()) / 1e6, 1), "MB")
 

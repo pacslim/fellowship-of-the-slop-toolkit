@@ -1,5 +1,5 @@
 """Builds the website in docs/ from the Markdown files. Run: python build_site.py"""
-import html, json, pathlib, re, shutil
+import base64, hashlib, html, json, pathlib, re, shutil
 
 ROOT = pathlib.Path(__file__).parent
 OUT = ROOT / "docs"
@@ -84,6 +84,39 @@ def link(url):
     return REPO + "/tree/main/images" if url == "images" else url
 
 
+def attr(text):
+    """Text for an HTML attribute. The Markdown was escaped once already, so undo that and escape the quotes too."""
+    return html.escape(html.unescape(text))
+
+
+def url_ok(url):
+    """Pictures and links may use web, mail or a plain path. javascript: and data: addresses are refused."""
+    scheme = re.match(r"[a-z][a-z0-9+.-]*(?=:)", re.sub(r"[\x00-\x20]", "", url), re.I)
+    return not scheme or scheme[0].lower() in ("http", "https", "mailto")
+
+
+def js_json(value):
+    """JSON that can sit inside a <script> tag: nothing in it can close the tag early."""
+    return json.dumps(value, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c").replace(">", "\\u003e").replace("&", "\\u0026")
+
+
+# What a page may load: our own files, AI Horde and its picture storage, the charts data and the YouTube player. The visitor counter joins once it has an address.
+CSP = ("default-src 'self'; script-src 'self' {scripts}; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; "
+       "font-src 'self' data:; media-src 'self' data: blob:; connect-src {connect}; frame-src 'self' https://www.youtube-nocookie.com; "
+       "object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests")
+
+
+def with_csp(page, extra=()):
+    """Adds the Content Security Policy. An inline script runs only if its hash is listed, so an injected one cannot."""
+    page = re.sub(r'<meta http-equiv="Content-Security-Policy"[^>]*>\n?', "", page)
+    found = re.findall(r"<script>(.*?)</script>", page, re.S) + list(extra)
+    scripts = " ".join(sorted({"'sha256-" + base64.b64encode(hashlib.sha256(s.encode()).digest()).decode() + "'" for s in found}))
+    counter = re.search(r"const COUNTER = '(https://[^/']+)", (ROOT / "site" / "assets" / "app.js").read_text("utf-8"))
+    hosts = ["'self'", "https://aihorde.net", "https://*.r2.cloudflarestorage.com", "https://raw.githubusercontent.com"] + ([counter[1]] if counter else [])
+    policy = CSP.format(scripts=scripts, connect=" ".join(hosts))
+    return page.replace("<head>", '<head>\n<meta http-equiv="Content-Security-Policy" content="' + policy + '">', 1)
+
+
 def inline(text):
     keep = []
     def stash(s):
@@ -91,9 +124,9 @@ def inline(text):
         return f"\0{len(keep) - 1}\0"
     text = re.sub(r"`([^`]+)`", lambda m: stash(f"<code>{html.escape(m[1])}</code>"), text)
     text = html.escape(text, quote=False)
-    text = re.sub(r"!\[([^\]]*)\]\(([^)]+)\)", lambda m: stash(f'<img src="{m[2]}" alt="{html.escape(m[1])}" loading="lazy">'), text)
-    text = re.sub(r"\[([^\]]+)\]\(([^)]+)\)", lambda m: stash(f'<a href="{html.escape(link(m[2]))}">') + m[1] + "</a>", text)
-    text = re.sub(r"(?<![\"=>])(https?://[^\s<]+)", lambda m: stash(f'<a href="{m[1]}">{m[1]}</a>'), text)
+    text = re.sub(r"!\[([^\]]*)\]\(([^)]+)\)", lambda m: stash(f'<img src="{attr(m[2] if url_ok(m[2]) else "#")}" alt="{attr(m[1])}" loading="lazy">'), text)
+    text = re.sub(r"\[([^\]]+)\]\(([^)]+)\)", lambda m: stash(f'<a href="{attr(link(m[2]) if url_ok(m[2]) else "#")}">') + m[1] + "</a>", text)
+    text = re.sub(r"(?<![\"=>])(https?://[^\s<]+)", lambda m: stash(f'<a href="{attr(m[1])}">{m[1]}</a>'), text)
     text = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", text)
     text = re.sub(r"(?<![\w*])\*([^*]+)\*(?!\w)", r"<em>\1</em>", text)
     while "\0" in text:
@@ -187,13 +220,13 @@ def frame(page, title, desc, body, extra=""):
     about = {"@context": "https://schema.org", "@type": "WebPage", "name": title, "description": desc, "url": url, "inLanguage": "en",
              "isPartOf": {"@type": "WebSite", "name": "Fellowship of the Slop: open toolkit", "url": SITE},
              "publisher": {"@type": "Organization", "name": "Weird Science 'N Freakin' Magick (WSFM)", "url": "https://github.com/pacslim"}}
-    extra += f'<script type="application/ld+json">{json.dumps(about, ensure_ascii=False)}</script>\n'
+    extra += f'<script type="application/ld+json">{js_json(about)}</script>\n'
     if page in NAMES_BY_PAGE:
         extra += f'<link rel="alternate" type="text/markdown" href="{SITE}ai/{page}.md" title="This page as Markdown">\n'
     t = (ROOT / "site" / "frame.html").read_text("utf-8")
     for k, v in dict(TITLE=html.escape(title), DESC=html.escape(desc), URL=url, SITE=SITE, MENU=menu, FOOT=foot, REPO=REPO, PAGE=page, ISEARCH=icon("search"), EXTRA=extra, BODY=body).items():
         t = t.replace("{{" + k + "}}", v)
-    (OUT / f"{page}.html").write_text(t, "utf-8", newline="\n")
+    (OUT / f"{page}.html").write_text(with_csp(t), "utf-8", newline="\n")
 
 
 def main():
@@ -220,11 +253,11 @@ def main():
     for f in sorted((ROOT / "tools").glob("*.html"), key=lambda f: f.name):
         # shared scripts go inside, so every tool stays one file
         page = re.sub(r'<script src="\.\./site/assets/([\w.-]+)"></script>', lambda m: "<script>\n" + (ROOT / "site" / "assets" / m[1]).read_text("utf-8") + "</script>", f.read_text("utf-8"))
-        (OUT / f.name).write_text(page, "utf-8", newline="\n")
+        (OUT / f.name).write_text(with_csp(page), "utf-8", newline="\n")
         index.append([f.stem, "", re.search(r"<title>(.*?)</title>", f.read_text("utf-8"))[1], "Free tool that runs in your browser."])
-    (OUT / "assets" / "search.js").write_text("window.INDEX=" + json.dumps(index, ensure_ascii=False, separators=(",", ":")), "utf-8", newline="\n")
+    (OUT / "assets" / "search.js").write_text("window.INDEX=" + js_json(index), "utf-8", newline="\n")
     makers = json.loads((ROOT / "charts" / "makers.json").read_text("utf-8"))
-    (OUT / "assets" / "makers.js").write_text("window.MAKERS=" + json.dumps(makers, ensure_ascii=False, separators=(",", ":")), "utf-8", newline="\n")
+    (OUT / "assets" / "makers.js").write_text("window.MAKERS=" + js_json(makers), "utf-8", newline="\n")
     (OUT / ".nojekyll").write_text("")
     urls = sorted(p.name for p in OUT.glob("*.html") if p.name not in ("404.html", "vault.html", "fellowship-offline.html"))
     (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<url><loc>{SITE}{'' if u == 'index.html' else u}</loc></url>" for u in urls) + "</urlset>\n", "utf-8", newline="\n")

@@ -5,9 +5,10 @@
 // Optional: use: blob => ..., width, height
 function pictureMaker(box, { idea, ask, style, use, width = 768, height = 768 }) {
   const API = 'https://aihorde.net/api/v2/generate/', NOBODY = '0000000000', START = 'Make the picture';
+  const esc = s => String(s).replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';');
   const MODELS = ['AlbedoBase XL (SDXL)', 'AlbedoBase XL 3.1', 'Juggernaut XL'];
   box.classList.add('horde');
-  box.innerHTML = `${ask ? `<label>Describe the picture <input type="text" data-ask maxlength="300" autocomplete="off" placeholder="${ask}"></label>` : ''}
+  box.innerHTML = `${ask ? `<label>Describe the picture <input type="text" data-ask maxlength="300" autocomplete="off" placeholder="${esc(ask)}"></label>` : ''}
   <button type="button">${START}</button>
   <p class="said status" role="status"></p>
   <figure hidden></figure>

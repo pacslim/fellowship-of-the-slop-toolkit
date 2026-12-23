@@ -10,7 +10,7 @@
 
 Your characters, lore and projects stay yours. Code you add to this repository is shared under [MIT](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE), and changes to the texts under [CC BY 4.0](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE-CC-BY).
 
-Please don't post private chat messages, personal details or API keys. GitHub issues are public. The [house rules](CODE_OF_CONDUCT.md) are short.
+Please don't post private chat messages, personal details or API keys. GitHub issues are public. The [house rules](CODE_OF_CONDUCT.md) are short. Found a security problem? Read [security policy](https://github.com/pacslim/fellowship-of-the-slop-toolkit/security/policy) first.
 
 ## Change the pages yourself
 

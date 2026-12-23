@@ -273,12 +273,15 @@ function initPage() {
     makers();
     fetch('https://raw.githubusercontent.com/pacslim/fellowship-of-the-slop-toolkit/data/charts.json').then(r => r.ok ? r.json() : Promise.reject()).then(show)
       .catch(() => say.textContent = navigator.onLine ? 'There are no view counts at the moment. The makers and their channels are below.' : 'You are offline. The numbers appear when you have internet.');
-    $('[data-play]', charts).onclick = () => {
-      if (location.protocol === 'file:') return window.open('https://www.youtube.com/playlist?list=PLZc0aQXOYoTE');
-      const f = document.createElement('iframe'); f.title = 'Playlist AI ART(ist) on YouTube'; f.allow = 'encrypted-media; fullscreen; picture-in-picture'; f.referrerPolicy = 'strict-origin-when-cross-origin';
-      f.src = 'https://www.youtube-nocookie.com/embed/videoseries?list=PLZc0aQXOYoTE'; $('.player', charts).replaceChildren(f);
-    };
   }
+
+  // the playlist player: nothing connects to YouTube until a visitor presses its button
+  const LIST = 'PLZc0aQXOYoTE';
+  $$('[data-play]').forEach(b => b.onclick = () => {
+    if (location.protocol === 'file:') return window.open('https://www.youtube.com/playlist?list=' + LIST, '_blank', 'noopener');
+    const f = document.createElement('iframe'); f.title = 'Playlist AI ART(ist) on YouTube'; f.allow = 'encrypted-media; fullscreen; picture-in-picture'; f.referrerPolicy = 'strict-origin-when-cross-origin';
+    f.src = 'https://www.youtube-nocookie.com/embed/videoseries?list=' + LIST; b.closest('.player').replaceChildren(f);
+  });
 
   // the lost page and the vault
   const pip = $('.pip'); let pokes = 0;
