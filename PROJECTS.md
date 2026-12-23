@@ -48,6 +48,7 @@ Radio, TV, games, music and shows by makers around the Fellowship. Every entry h
 | Project | By | What it is |
 |---|---|---|
 | [A Bridge Too Far](https://urs-retro.itch.io/a-bridge-too-far) | Upstairs Room Software, [@UR_Software](https://x.com/UR_Software) | Retro shooter for one or two players. Free from 24 December 2026 on Windows, Linux and Raspberry Pi 500. |
+| [Hatchlands](https://pacslim.github.io/hatchlands/) | Milscap | Artificial-life terrarium in the browser: hatch, teach and raise small creatures. Free alpha, [open source](https://github.com/pacslim/hatchlands). |
 | [Killer Clicker](https://www.thepenismysword.com) | Thomas Duder | Clicker RPG based on the Killer 13 books. The public playtest has ended. |
 
 ## Music

@@ -172,6 +172,18 @@ Some places don't want AI work. Bandcamp has been [reported to ban AI music](htt
 |---|---|---|
 | [OpenDyslexic](https://opendyslexic.org) | A typeface that some people with dyslexia find easier to read | Free |
 
+## Our own free tools
+
+Made by Milscap (WSFM). They run in your browser or on your own computer.
+
+| Tool | Good for | Cost |
+|---|---|---|
+| [Hatchlands](https://pacslim.github.io/hatchlands/) | A small artificial-life game: hatch, teach and raise creatures. [Code](https://github.com/pacslim/hatchlands) | Free, open source, LGPL-2.1 |
+| [WSFM Magick Lab](https://pacslim.github.io/wsfm-magick-lab/) | Thirteen apps for divination, correspondences, light and sound. [Code](https://github.com/pacslim/wsfm-magick-lab) | Free |
+| [Character Card Tools](https://pacslim.github.io/character-card-tools/) | Making, checking and converting character cards. [Code](https://github.com/pacslim/character-card-tools) | Free |
+| [Still to Loop](https://github.com/pacslim/still-to-loop) | Turning a still picture into a looping animation | Free |
+| [Second Life and OpenSim scripts](https://github.com/pacslim/Secondlife-s-LSL-Scripts) | Characters who chat in your own OpenSim world | Free |
+
 ## Bonus: repos for characters and prompts
 
 Found while building our own characters. Thank you to the makers.
