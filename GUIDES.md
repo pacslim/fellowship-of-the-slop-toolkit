@@ -61,12 +61,18 @@ A hashtag is a word with # in front of it, such as #FellowshipOfTheSlop. It's a 
 3. Use one to three that really fit. A long row of them looks like spam.
 4. Click the tag now and then, and leave a real comment on something you like. That helps more than any tag.
 
+These are the tags we share: each was used in public by at least two members. Checked on 23 December 2026.
+
 | Hashtag | Use it for |
 |---|---|
 | [#FellowshipOfTheSlop](https://x.com/hashtag/FellowshipOfTheSlop) | Anything you make or share with the Fellowship |
-| #FOTS | The short version. Short tags can mean other things too, so add the long one |
+| [#TheFellowshipOfTheSlop](https://x.com/hashtag/TheFellowshipOfTheSlop) | The same, with "The". The one above is used far more |
 | [#PromoteOthers](https://x.com/hashtag/PromoteOthers) | Putting someone else in the spotlight |
-| #SlopPrompt | Art for our [weekly theme](PROJECTS.md#challenges) |
+| [#MaidMonday](https://x.com/hashtag/MaidMonday) | Maid pictures on Monday. A wider trend on X that members join |
+| [#TheSloppening](https://x.com/hashtag/TheSloppening) | [The Sloppening](LORE.md#the-sloppening-started-by-azhati), started by Azhati |
+| [#AIart](https://x.com/hashtag/AIart) | AI pictures, far beyond the Fellowship |
+| [#AIMusic](https://x.com/hashtag/AIMusic) | AI music, far beyond the Fellowship |
+| [#AIvideo](https://x.com/hashtag/AIvideo) | AI video, far beyond the Fellowship |
 
 A tag doesn't guarantee viewers. It only opens the door.
 
