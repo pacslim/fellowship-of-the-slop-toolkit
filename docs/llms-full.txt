@@ -868,6 +868,10 @@ Want your character here, or free for others to use? [Send it in](https://github
 
 How a chain of character pictures on X became THE FELLOWSHIP OF THE SLOP, December 2026. Every line links to a public post. Times are UTC. What happened inside the private group chat is not here, except for Milscap's own part.
 
+![The first Fellowship crew: a horned punk, Groklet, a witch with a saxophone, an armed pony, an armoured penguin and more, under a violet lightning sky](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/fellowship-launch.jpg)
+
+*The crew in the [launch post of 18 December](https://x.com/PostHuman_Swarm/status/2133993868911595798). Shared by [@PostHuman_Swarm](https://x.com/PostHuman_Swarm). Each character belongs to its maker.*
+
 ## Before the Fellowship
 
 | Date | What happened | Source |
@@ -882,7 +886,7 @@ How a chain of character pictures on X became THE FELLOWSHIP OF THE SLOP, Decemb
 |---|---|---|
 | Day | "Digital Coven" by Pandora Parallel inspires the question whether there should be a group chat | [post](https://x.com/PostHuman_Swarm/status/2132646251602522532) |
 | Day | A list of ten AI music discoveries | [post](https://x.com/PostHuman_Swarm/status/2132882809681256619) |
-| 20:51 | "GET IN LOSER": the first picture of the chain | [post](https://x.com/PostHuman_Swarm/status/2132941689887273454) |
+| 20:51 | "GET IN LOSER": the first picture of the chain, made by [@rinalin48650156](https://x.com/rinalin48650156) | [post](https://x.com/PostHuman_Swarm/status/2132941689887273454) |
 | 21:06 | "Add your character" and keep the chain going. Maker after maker adds one | [post](https://x.com/PostHuman_Swarm/status/2132945523648647459) |
 | 22:43 | "AND SO THE FELLOWSHIP OF THE SLOP WAS BORN" | [post](https://x.com/PostHuman_Swarm/status/2132969876943785988) |
 
@@ -971,7 +975,7 @@ These are general suggestions. Ideas that members shared only in private aren't 
 | HOME ∞, the Quest Board and Operation Save Grok | Dave, [@DavidB65036](https://x.com/DavidB65036), writing with ChatGPT |
 | MIRA-V, REINA, KAIRO, REN and the world of [NEON//SYNTAX](https://github.com/pacslim/neon-syntax) | Milscap, for others to use under CC BY 4.0 |
 | The Great Muffin War, as told here | Milscap and Dawnix |
-| Pictures in [images](https://github.com/pacslim/fellowship-of-the-slop-toolkit/tree/main/images) | Made by Grok. Muffin patch and Rule 10 at Milscap's request, Admiral Grok at Dave's request and posted by Dave. The NEON//SYNTAX sheet, the Fellowship Gallery banner and the playlist cover are Milscap's, made with AI. The grungy strips above the pages were made by WSFM on [AI Horde](https://aihorde.net), with computers lent by volunteers |
+| Pictures in [images](https://github.com/pacslim/fellowship-of-the-slop-toolkit/tree/main/images) | Made by Grok. Muffin patch and Rule 10 at Milscap's request, Admiral Grok at Dave's request and posted by Dave. The crew on the History page comes from the [launch post](https://x.com/PostHuman_Swarm/status/2133993868911595798) by @PostHuman_Swarm, and its characters belong to their makers. The NEON//SYNTAX sheet, the Fellowship Gallery banner and the playlist cover are Milscap's, made with AI. The grungy strips above the pages were made by WSFM on [AI Horde](https://aihorde.net), with computers lent by volunteers |
 | [PROMPTS.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/prompts.md) | Milscap and Dawnix, edited by Claude. Token saving builds on [Caveman](https://github.com/JuliusBrussee/caveman) by Julius Brussee. Story phases from Gwen Hayes, *Romancing the Beat* |
 | [HISTORY.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md), [LORE.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md), [CHARACTERS.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md) | Compiled by Claude for Milscap from the public posts linked there |
 | Projects | Their makers, named in [PROJECTS.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md) |

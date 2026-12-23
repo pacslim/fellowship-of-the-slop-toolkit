@@ -2866,7 +2866,7 @@
     {
      "heading": "History of the Fellowship",
      "level": 1,
-     "text": "How a chain of character pictures on X became THE FELLOWSHIP OF THE SLOP, December 2026. Every line links to a public post. Times are UTC. What happened inside the private group chat is not here, except for Milscap's own part.",
+     "text": "How a chain of character pictures on X became THE FELLOWSHIP OF THE SLOP, December 2026. Every line links to a public post. Times are UTC. What happened inside the private group chat is not here, except for Milscap's own part.\n\n![The first Fellowship crew: a horned punk, Groklet, a witch with a saxophone, an armed pony, an armoured penguin and more, under a violet lightning sky](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/fellowship-launch.jpg)\n\n*The crew in the [launch post of 18 December](https://x.com/PostHuman_Swarm/status/2133993868911595798). Shared by [@PostHuman_Swarm](https://x.com/PostHuman_Swarm). Each character belongs to its maker.*",
      "tables": []
     },
     {
@@ -2953,9 +2953,13 @@
        },
        {
         "Time": "20:51",
-        "What happened": "\"GET IN LOSER\": the first picture of the chain",
+        "What happened": "\"GET IN LOSER\": the first picture of the chain, made by @rinalin48650156",
         "Source": "post",
         "links": [
+         {
+          "text": "@rinalin48650156",
+          "url": "https://x.com/rinalin48650156"
+         },
          {
           "text": "post",
           "url": "https://x.com/PostHuman_Swarm/status/2132941689887273454"
@@ -3450,11 +3454,15 @@
        },
        {
         "Part": "Pictures in images",
-        "Credit": "Made by Grok. Muffin patch and Rule 10 at Milscap's request, Admiral Grok at Dave's request and posted by Dave. The NEON//SYNTAX sheet, the Fellowship Gallery banner and the playlist cover are Milscap's, made with AI. The grungy strips above the pages were made by WSFM on AI Horde, with computers lent by volunteers",
+        "Credit": "Made by Grok. Muffin patch and Rule 10 at Milscap's request, Admiral Grok at Dave's request and posted by Dave. The crew on the History page comes from the launch post by @PostHuman_Swarm, and its characters belong to their makers. The NEON//SYNTAX sheet, the Fellowship Gallery banner and the playlist cover are Milscap's, made with AI. The grungy strips above the pages were made by WSFM on AI Horde, with computers lent by volunteers",
         "links": [
          {
           "text": "images",
           "url": "https://github.com/pacslim/fellowship-of-the-slop-toolkit/tree/main/images"
+         },
+         {
+          "text": "launch post",
+          "url": "https://x.com/PostHuman_Swarm/status/2133993868911595798"
          },
          {
           "text": "AI Horde",

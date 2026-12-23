@@ -2,6 +2,10 @@
 
 How a chain of character pictures on X became THE FELLOWSHIP OF THE SLOP, December 2026. Every line links to a public post. Times are UTC. What happened inside the private group chat is not here, except for Milscap's own part.
 
+![The first Fellowship crew: a horned punk, Groklet, a witch with a saxophone, an armed pony, an armoured penguin and more, under a violet lightning sky](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/fellowship-launch.jpg)
+
+*The crew in the [launch post of 18 December](https://x.com/PostHuman_Swarm/status/2133993868911595798). Shared by [@PostHuman_Swarm](https://x.com/PostHuman_Swarm). Each character belongs to its maker.*
+
 ## Before the Fellowship
 
 | Date | What happened | Source |
@@ -16,7 +20,7 @@ How a chain of character pictures on X became THE FELLOWSHIP OF THE SLOP, Decemb
 |---|---|---|
 | Day | "Digital Coven" by Pandora Parallel inspires the question whether there should be a group chat | [post](https://x.com/PostHuman_Swarm/status/2132646251602522532) |
 | Day | A list of ten AI music discoveries | [post](https://x.com/PostHuman_Swarm/status/2132882809681256619) |
-| 20:51 | "GET IN LOSER": the first picture of the chain | [post](https://x.com/PostHuman_Swarm/status/2132941689887273454) |
+| 20:51 | "GET IN LOSER": the first picture of the chain, made by [@rinalin48650156](https://x.com/rinalin48650156) | [post](https://x.com/PostHuman_Swarm/status/2132941689887273454) |
 | 21:06 | "Add your character" and keep the chain going. Maker after maker adds one | [post](https://x.com/PostHuman_Swarm/status/2132945523648647459) |
 | 22:43 | "AND SO THE FELLOWSHIP OF THE SLOP WAS BORN" | [post](https://x.com/PostHuman_Swarm/status/2132969876943785988) |
 

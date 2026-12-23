@@ -146,7 +146,7 @@ ol.top a{font-weight:700;overflow-wrap:anywhere}ol.top small{display:block;font-
 .title{display:flex;align-items:center;gap:.9rem;margin:2.5rem 0 1rem}
 .title h1{margin:0}
 .title>.i{width:clamp(2rem,5vw,3.1rem);height:clamp(2rem,5vw,3.1rem);color:var(--slime);margin:0;stroke-width:1.6}
-.doc>.deck{position:relative;max-width:none;margin:2rem 0 0;border-radius:12px;overflow:hidden}
+.doc>.deck,.wide>.deck{position:relative;max-width:none;margin:2rem 0 0;border-radius:12px;overflow:hidden}
 .deck img{width:100%;aspect-ratio:8/3;object-fit:cover}
 .deck.tall img{aspect-ratio:2/1}
 .deck::after,.machine pre::after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(#0000 0 3px,#0002 3px 4px)}
@@ -159,3 +159,4 @@ ol.top a{font-weight:700;overflow-wrap:anywhere}ol.top small{display:block;font-
 @media (min-width:86rem){.top nav .i{display:inline-block;margin-right:.35em}}
 @media (max-width:64rem){.top nav .i{display:inline-block;color:var(--slime)}}
 @media print{.deck,.top,footer,.filter,pre button,.edit{display:none}}
+.doc img[src$="fellowship-launch.jpg"]{max-height:85vh;width:auto}

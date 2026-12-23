@@ -30,6 +30,14 @@ DECKS = {
     "guides": ("deck-guides.jpg", "A pile of cassettes, floppy drives, blank manuals and an old green computer next to a coffee mug"),
     "lore": ("deck-lore.jpg", "A junkyard at night where a penguin stands on a glowing green television"),
     "projects": ("deck-projects.jpg", "A green robot fox with goggles tinkering at a cluttered workbench"),
+    "prompts": ("deck-prompts.jpg", "An old computer with one bright green blinking cursor, a worn keyboard and a paper cup"),
+    "which-tool": ("deck-which-tool.jpg", "A wall of switches and sockets with a glowing green cable looking for the right plug"),
+    "characters": ("deck-characters.jpg", "Small robots and creatures side by side on a worn leather couch"),
+    "history": ("deck-history.jpg", "An old film projector throwing green light over piles of photo albums, watched by a small green creature"),
+    "ideas": ("deck-ideas.jpg", "A glowing light bulb in a glass jar on a messy electronics workbench"),
+    "credits": ("deck-credits.jpg", "An alley wall full of framed portraits of small smiling creatures, with candles and roses"),
+    "contributing": ("deck-contributing.jpg", "A friendly green slime creature waving from a bright open door in a dark alley"),
+    "maintaining": ("deck-maintaining.jpg", "A small rusty repair robot standing inside an open machine"),
 }
 # simple line icons, drawn for this site
 ICONS = {

@@ -17,7 +17,7 @@
 | HOME ∞, the Quest Board and Operation Save Grok | Dave, [@DavidB65036](https://x.com/DavidB65036), writing with ChatGPT |
 | MIRA-V, REINA, KAIRO, REN and the world of [NEON//SYNTAX](https://github.com/pacslim/neon-syntax) | Milscap, for others to use under CC BY 4.0 |
 | The Great Muffin War, as told here | Milscap and Dawnix |
-| Pictures in [images](images) | Made by Grok. Muffin patch and Rule 10 at Milscap's request, Admiral Grok at Dave's request and posted by Dave. The NEON//SYNTAX sheet, the Fellowship Gallery banner and the playlist cover are Milscap's, made with AI. The grungy strips above the pages were made by WSFM on [AI Horde](https://aihorde.net), with computers lent by volunteers |
+| Pictures in [images](images) | Made by Grok. Muffin patch and Rule 10 at Milscap's request, Admiral Grok at Dave's request and posted by Dave. The crew on the History page comes from the [launch post](https://x.com/PostHuman_Swarm/status/2133993868911595798) by @PostHuman_Swarm, and its characters belong to their makers. The NEON//SYNTAX sheet, the Fellowship Gallery banner and the playlist cover are Milscap's, made with AI. The grungy strips above the pages were made by WSFM on [AI Horde](https://aihorde.net), with computers lent by volunteers |
 | [PROMPTS.md](PROMPTS.md) | Milscap and Dawnix, edited by Claude. Token saving builds on [Caveman](https://github.com/JuliusBrussee/caveman) by Julius Brussee. Story phases from Gwen Hayes, *Romancing the Beat* |
 | [HISTORY.md](HISTORY.md), [LORE.md](LORE.md), [CHARACTERS.md](CHARACTERS.md) | Compiled by Claude for Milscap from the public posts linked there |
 | Projects | Their makers, named in [PROJECTS.md](PROJECTS.md) |
