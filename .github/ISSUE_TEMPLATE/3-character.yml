@@ -1,0 +1,16 @@
+name: Add your character or lore
+description: Only for characters and stories you made yourself.
+title: "Character: "
+labels: [character]
+body:
+  - {type: input, id: name, attributes: {label: Name of the character or story}, validations: {required: true}}
+  - {type: input, id: maker, attributes: {label: Your name or handle}, validations: {required: true}}
+  - {type: textarea, id: about, attributes: {label: Tell us about it, description: "Look, personality, world. Drag a picture in here if you like."}, validations: {required: true}}
+  - {type: dropdown, id: use, attributes: {label: May others use it?, options: ["No, just show it", "Yes, with credit", "Ask me first"]}, validations: {required: true}}
+  - {type: input, id: link, attributes: {label: Public link, placeholder: "https://"}}
+  - type: checkboxes
+    id: own
+    attributes:
+      label: Check
+      options:
+        - {label: I made this and I want it to be public., required: true}

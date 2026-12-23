@@ -1,0 +1,10 @@
+name: Add a tool or repo
+description: A free or open tool that others should know.
+title: "Tool: "
+labels: [tool]
+body:
+  - {type: input, id: name, attributes: {label: Name}, validations: {required: true}}
+  - {type: input, id: link, attributes: {label: Official link, placeholder: "https://"}, validations: {required: true}}
+  - {type: input, id: use, attributes: {label: What is it good for?}, validations: {required: true}}
+  - {type: dropdown, id: cost, attributes: {label: Cost, options: [Open source, Free, Free plan with limits, Paid, Not sure]}, validations: {required: true}}
+  - {type: textarea, id: note, attributes: {label: Anything to watch out for?}}

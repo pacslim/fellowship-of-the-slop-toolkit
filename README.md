@@ -1,25 +1,35 @@
+[![A neon bakery where Dawnix, a man with a muffin blaster, a duck in a lab coat and Santa fight the Great Muffin War](images/muffin-patch.jpg)](https://pacslim.github.io/fellowship-of-the-slop-toolkit/)
+
 # Fellowship of the Slop: open toolkit
 
-Free tools, guides and projects for people who make art, music, video and games with AI.
+Free tools, prompts, guides, projects and lore for people who make art, music, video and games with AI.
 
-> Three sleeps until Christmas, and one feed full of weird, wonderful AI art to get you there.
->
-> The Fellowship Gallery has only ai makers in one list. Follow it and say hi to someone new tonight.
->
-> https://x.com/i/lists/2135037124755730730
->
-> #FellowshipOfTheSlop #AIart #AIArtCommunity
->
-> *Milscap ([@RecognizesReal](https://x.com/RecognizesReal)), December 2026*
+**[Open the website](https://pacslim.github.io/fellowship-of-the-slop-toolkit/)** · [Submit something](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/new/choose) · [Wiki](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki) · [Fellowship Gallery on X](https://x.com/i/lists/2135037124755730730)
 
-## What's inside
+## Try it now
+
+| | |
+|---|---|
+| [Tool finder](https://pacslim.github.io/fellowship-of-the-slop-toolkit/tools.html) | Filter over 100 tools and places by job, licence or "runs on your own computer" |
+| [Slop machine](https://pacslim.github.io/fellowship-of-the-slop-toolkit/) | Spin a picture idea when you're stuck |
+| [Membership card maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html) | Your own number, title and picture. After an idea by [@OwKewl](https://x.com/OwKewl/status/2135375642485268569) |
+| [Character card maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/tavern_card_maker.html) | Puts a character inside a picture for SillyTavern and similar apps |
+| [Card converter](https://pacslim.github.io/fellowship-of-the-slop-toolkit/platform_converter.html) | Splits a card into fields, ready to paste |
+
+They run in your browser. Your pictures and characters are not uploaded.
+
+## Read
 
 | File | What you get |
 |---|---|
-| [TOOLS.md](TOOLS.md) | Free and open tools, with official links and licence warnings |
+| [TOOLS.md](TOOLS.md) | Free and open tools, with official links and licence warnings. In the spotlight: [Caveman](TOOLS.md#in-the-spotlight-caveman) |
 | [WHICH_TOOL.md](WHICH_TOOL.md) | Which tool to pick for which job, for people and AI agents |
+| [PROMPTS.md](PROMPTS.md) | Prompts and techniques we use ourselves, and what didn't work |
 | [GUIDES.md](GUIDES.md) | Consistent characters, music, video, promotion and AI teamwork |
-| [PROJECTS.md](PROJECTS.md) | Radio, TV, playlists, games and shows by makers around the Fellowship |
+| [PROJECTS.md](PROJECTS.md) | Radio, TV, games, music and challenges. Several are [open to join](PROJECTS.md#open-to-join) |
+| [LORE.md](LORE.md) | HOME ∞, Admiral Grok, the AI Multiverse and the Great Muffin War |
+| [CHARACTERS.md](CHARACTERS.md) | MIRA-V, REINA and KAIRO are [free to use](CHARACTERS.md#free-to-use) |
+| [HISTORY.md](HISTORY.md) | How the Fellowship began, with a source for every step |
 | [IDEAS.md](IDEAS.md) | What we would like to build next |
 | [CREDITS.md](CREDITS.md) | Who made what, and where the information comes from |
 
@@ -31,8 +41,10 @@ Free tools, guides and projects for people who make art, music, video and games 
 4. Visit [Milscap's YouTube channel](https://www.youtube.com/@pacslim) for AI music videos and original characters.
 5. Leave a real comment for someone you don't know yet.
 
+The Fellowship was started on X by [@PostHuman_Swarm](https://x.com/PostHuman_Swarm). This toolkit is made by one of its members, Milscap ([@RecognizesReal](https://x.com/RecognizesReal)), with Dawnix.
+
 ## Privacy
 
-This repository contains only public information and Milscap's own material. Messages from the private group chat are not in it. To add, correct or remove something about you, [read how](CONTRIBUTING.md).
+This repository contains only public information and Milscap's own material. Messages by other members of the private group chat are not in it. To add, correct or remove something about you, [read how](CONTRIBUTING.md).
 
 *Real recognizes real.*

@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tavern Card Maker</title>
+<style>
+:root { --bg:#f6f4f1; --panel:#ffffff; --ink:#1d1b19; --muted:#6b645d; --line:#e2ddd6; --accent:#8a3b5c; --accent-ink:#fff; --ok:#2f7a4a; --warn:#a4561b; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg:#151316; --panel:#1f1c21; --ink:#ece8ef; --muted:#a49fa8; --line:#332f37; --accent:#d67fa3; --accent-ink:#1a1016; --ok:#6fcf93; --warn:#f0a868; } }
+:root[data-theme="dark"] { --bg:#151316; --panel:#1f1c21; --ink:#ece8ef; --muted:#a49fa8; --line:#332f37; --accent:#d67fa3; --accent-ink:#1a1016; --ok:#6fcf93; --warn:#f0a868; }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font:15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+header { padding:20px 16px 8px; max-width:1100px; margin:auto; }
+h1 { margin:0 0 4px; font-size:22px; }
+header p { margin:0; color:var(--muted); }
+main { max-width:1100px; margin:auto; padding:12px 16px 40px; display:grid; grid-template-columns: 300px 1fr; gap:16px; }
+@media (max-width: 800px) { main { grid-template-columns: 1fr; } }
+.panel { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:14px; }
+label { display:block; font-weight:600; font-size:13px; margin:12px 0 4px; }
+label small { font-weight:400; color:var(--muted); }
+input[type=text], textarea { width:100%; padding:8px 10px; border:1px solid var(--line); border-radius:8px; background:transparent; color:var(--ink); font:inherit; }
+textarea { min-height:90px; resize:vertical; }
+textarea.big { min-height:220px; }
+.preview { width:100%; aspect-ratio: 2/3; border:1px dashed var(--line); border-radius:10px; display:grid; place-items:center; overflow:hidden; background:var(--bg); color:var(--muted); text-align:center; }
+.preview img { width:100%; height:100%; object-fit:cover; }
+button, .filebtn { display:inline-block; padding:9px 14px; border-radius:8px; border:1px solid var(--line); background:var(--panel); color:var(--ink); font:inherit; font-weight:600; cursor:pointer; margin:8px 6px 0 0; }
+button.primary { background:var(--accent); color:var(--accent-ink); border-color:var(--accent); }
+.filebtn input { display:none; }
+.row { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+@media (max-width: 560px) { .row { grid-template-columns:1fr; } }
+.status { margin-top:10px; font-size:13px; white-space:pre-wrap; }
+.status.ok { color:var(--ok); } .status.warn { color:var(--warn); }
+.count { float:right; font-weight:400; color:var(--muted); font-size:12px; }
+details { margin-top:12px; } summary { cursor:pointer; font-weight:600; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Tavern Card Maker</h1>
+  <p>Puts a character inside a picture (V2 card) for SillyTavern, Ginger, Chub, RisuAI and similar. Everything runs in your browser; nothing is uploaded. <a href="index.html" style="color:var(--accent)">Back to the toolkit</a></p>
+</header>
+<main>
+  <section class="panel">
+    <div class="preview" id="preview">Pick an image<br><small>png, jpg, webp</small></div>
+    <label class="filebtn">Choose image<input type="file" id="img" accept="image/*"></label>
+    <label class="filebtn">Open existing card<input type="file" id="loadcard" accept="image/png,application/json"></label>
+    <label class="filebtn">Add lorebook (JSON)<input type="file" id="lore" accept="application/json"></label>
+    <div class="status" id="lorestatus"></div>
+    <label>Max image size <small>(longest side, px)</small></label>
+    <input type="text" id="maxside" value="1024">
+    <button class="primary" id="make">Download card PNG</button>
+    <button id="makejson">Download JSON</button>
+    <div class="status" id="status"></div>
+  </section>
+  <section class="panel">
+    <div class="row">
+      <div><label>Name</label><input type="text" id="name"></div>
+      <div><label>Creator</label><input type="text" id="creator" placeholder="Your name"></div>
+    </div>
+    <label>Title / tagline <small>(stored in creator notes)</small><span class="count" id="c_title"></span></label><input type="text" id="title">
+    <label>Description / personality <span class="count" id="c_desc"></span></label><textarea class="big" id="desc"></textarea>
+    <label>Scenario <span class="count" id="c_scen"></span></label><textarea id="scen"></textarea>
+    <label>First message (greeting) <span class="count" id="c_greet"></span></label><textarea class="big" id="greet"></textarea>
+    <label>Example dialogue <small>(blocks start with &lt;START&gt;)</small></label><textarea id="ex"></textarea>
+    <label>Creator notes</label><textarea id="notes"></textarea>
+    <label>Tags <small>(comma separated)</small></label><input type="text" id="tags">
+    <details><summary>Extras</summary>
+      <label>Alternate greetings <small>(separate with a line containing only ---)</small></label><textarea id="alts"></textarea>
+      <label>System prompt</label><textarea id="sys"></textarea>
+      <label>Post-history instructions</label><textarea id="phi"></textarea>
+      <label>Version</label><input type="text" id="ver" value="1.0">
+    </details>
+  </section>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+let imgBitmap = null, loreBook = null, loadedExtensions = {};
+const counts = [['title','c_title'],['desc','c_desc'],['scen','c_scen'],['greet','c_greet']];
+counts.forEach(([f,c]) => { const u=()=>$(c).textContent=$(f).value.length+' chars'; $(f).addEventListener('input',u); u(); });
+
+// CRC32
+const CRC = (() => { const t = new Uint32Array(256); for (let n=0;n<256;n++){ let c=n; for(let k=0;k<8;k++) c = (c&1) ? 0xEDB88320 ^ (c>>>1) : c>>>1; t[n]=c>>>0; } return b => { let c=0xFFFFFFFF; for (const x of b) c = t[(c^x)&0xFF] ^ (c>>>8); return (c^0xFFFFFFFF)>>>0; }; })();
+const utf8b64 = s => { const b = new TextEncoder().encode(s); let bin=''; for (let i=0;i<b.length;i+=0x8000) bin += String.fromCharCode(...b.subarray(i,i+0x8000)); return btoa(bin); };
+const b64utf8 = s => new TextDecoder().decode(Uint8Array.from(atob(s), ch => ch.charCodeAt(0)));
+
+function textChunk(key, json) {
+  const payload = new TextEncoder().encode(key + '\0' + utf8b64(json));
+  const out = new Uint8Array(12 + payload.length); const dv = new DataView(out.buffer);
+  dv.setUint32(0, payload.length); out.set(new TextEncoder().encode('tEXt'), 4); out.set(payload, 8);
+  dv.setUint32(8 + payload.length, CRC(out.subarray(4, 8 + payload.length)));
+  return out;
+}
+function readChunks(buf) {
+  const b = new Uint8Array(buf), dv = new DataView(buf); const res = {}; let p = 8;
+  while (p < b.length) { const len = dv.getUint32(p); const type = String.fromCharCode(...b.subarray(p+4,p+8));
+    if (type === 'tEXt') { const body = b.subarray(p+8, p+8+len); const z = body.indexOf(0); res[new TextDecoder().decode(body.subarray(0,z))] = new TextDecoder().decode(body.subarray(z+1)); }
+    p += 12 + len; if (type === 'IEND') break; }
+  return res;
+}
+function stripText(buf) { // remove old chara/ccv3 chunks so we can re-embed
+  const b = new Uint8Array(buf), dv = new DataView(buf); const parts = [b.subarray(0,8)]; let p = 8;
+  while (p < b.length) { const len = dv.getUint32(p); const type = String.fromCharCode(...b.subarray(p+4,p+8)); const chunk = b.subarray(p, p+12+len);
+    let keep = true; if (type === 'tEXt') { const body = b.subarray(p+8,p+8+len); const key = new TextDecoder().decode(body.subarray(0, body.indexOf(0))); if (key==='chara'||key==='ccv3') keep=false; }
+    if (keep) parts.push(chunk); p += 12 + len; if (type==='IEND') break; }
+  return parts;
+}
+
+function stLoreToBook(j, name) {
+  if (j.entries && Array.isArray(j.entries) && j.entries[0] && 'keys' in j.entries[0]) return j; // already a character_book
+  const src = j.entries ? Object.values(j.entries) : [];
+  return { name: name || j.name || 'Lorebook', description: j.description || '', scan_depth: 4, token_budget: 1024, recursive_scanning: false, extensions: {},
+    entries: src.map((e,i) => ({ keys: e.key || e.keys || [], secondary_keys: e.keysecondary || e.secondary_keys || [], content: e.content || '', enabled: !e.disable,
+      insertion_order: e.order ?? 100, case_sensitive: false, name: e.comment || '', priority: 10, id: i, comment: e.comment || '',
+      selective: !!e.selective, constant: !!e.constant, position: 'before_char', extensions: {} })) };
+}
+
+function buildData() {
+  const alts = $('alts').value.split(/\n---\n/).map(s=>s.trim()).filter(Boolean);
+  let ex = $('ex').value.trim(); if (ex && !ex.startsWith('<START>')) ex = '<START>\n' + ex;
+  const title = $('title').value.trim();
+  const data = { name: $('name').value.trim(), description: $('desc').value, personality: '', scenario: $('scen').value, first_mes: $('greet').value, mes_example: ex,
+    creator_notes: (title ? title + '\n\n' : '') + $('notes').value, system_prompt: $('sys').value, post_history_instructions: $('phi').value,
+    alternate_greetings: alts, tags: $('tags').value.split(',').map(s=>s.trim()).filter(Boolean), creator: $('creator').value.trim(), character_version: $('ver').value.trim() || '1.0',
+    extensions: Object.assign({}, loadedExtensions, { title }) };
+  if (loreBook) data.character_book = loreBook;
+  return data;
+}
+function status(msg, cls) { $('status').textContent = msg; $('status').className = 'status ' + (cls||''); }
+function download(blob, name) { const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name; a.click(); setTimeout(()=>URL.revokeObjectURL(a.href), 5000); }
+const safe = s => (s || 'card').replace(/[^\w\- ()]+/g,'').trim().replace(/\s+/g,'_');
+
+$('img').addEventListener('change', async e => { const f = e.target.files[0]; if (!f) return;
+  imgBitmap = await createImageBitmap(f); $('preview').innerHTML = ''; const im = new Image(); im.src = URL.createObjectURL(f); $('preview').appendChild(im);
+  status(`Image: ${imgBitmap.width}×${imgBitmap.height}`, 'ok'); });
+
+$('lore').addEventListener('change', async e => { const f = e.target.files[0]; if (!f) return;
+  try { const j = JSON.parse(await f.text()); loreBook = stLoreToBook(j, f.name.replace(/\.json$/i,'')); $('lorestatus').textContent = `Lorebook "${loreBook.name}": ${loreBook.entries.length} entries`; $('lorestatus').className='status ok'; }
+  catch (err) { $('lorestatus').textContent = 'Not a valid lorebook JSON: ' + err.message; $('lorestatus').className='status warn'; } });
+
+$('loadcard').addEventListener('change', async e => { const f = e.target.files[0]; if (!f) return;
+  try {
+    let card;
+    if (f.type === 'image/png' || /\.png$/i.test(f.name)) { const buf = await f.arrayBuffer(); const t = readChunks(buf);
+      const raw = t.ccv3 || t.chara; if (!raw) throw new Error('no card data in this PNG'); card = JSON.parse(b64utf8(raw));
+      imgBitmap = await createImageBitmap(new Blob([buf], {type:'image/png'})); $('preview').innerHTML=''; const im=new Image(); im.src=URL.createObjectURL(f); $('preview').appendChild(im); }
+    else card = JSON.parse(await f.text());
+    const d = card.data || card;
+    $('name').value = d.name || ''; $('desc').value = d.description || d.personality || ''; $('scen').value = d.scenario || ''; $('greet').value = d.first_mes || '';
+    $('ex').value = d.mes_example || ''; $('notes').value = d.creator_notes || ''; $('tags').value = (d.tags||[]).join(', '); $('creator').value = d.creator || $('creator').value;
+    $('alts').value = (d.alternate_greetings||[]).join('\n---\n'); $('sys').value = d.system_prompt || ''; $('phi').value = d.post_history_instructions || ''; $('ver').value = d.character_version || '1.0';
+    $('title').value = (d.extensions && d.extensions.title) || ''; loadedExtensions = d.extensions || {};
+    if ($('title').value && $('notes').value.startsWith($('title').value)) $('notes').value = $('notes').value.slice($('title').value.length).replace(/^\s+/, '');
+    if (d.character_book) { loreBook = d.character_book; $('lorestatus').textContent = `Lorebook "${loreBook.name||''}": ${(loreBook.entries||[]).length} entries`; $('lorestatus').className='status ok'; }
+    counts.forEach(([f2,c]) => $(c).textContent = $(f2).value.length + ' chars');
+    status(`Loaded ${card.spec || 'card'} "${d.name}"`, 'ok');
+  } catch (err) { status('Could not read card: ' + err.message, 'warn'); } });
+
+$('make').addEventListener('click', async () => {
+  const data = buildData(); if (!data.name) return status('Give the character a name first.', 'warn'); if (!imgBitmap) return status('Choose an image first.', 'warn');
+  const max = parseInt($('maxside').value) || 1024; const s = Math.min(1, max / Math.max(imgBitmap.width, imgBitmap.height));
+  const cv = document.createElement('canvas'); cv.width = Math.round(imgBitmap.width*s); cv.height = Math.round(imgBitmap.height*s); cv.getContext('2d').drawImage(imgBitmap, 0, 0, cv.width, cv.height);
+  const png = await (await new Promise(r => cv.toBlob(r, 'image/png'))).arrayBuffer();
+  const parts = stripText(png); const iend = parts.pop();
+  const v2 = { spec: 'chara_card_v2', spec_version: '2.0', data };
+  parts.push(textChunk('chara', JSON.stringify(v2)), iend); // V2 only: most compatible (SillyTavern, Ginger and other importers)
+  const blob = new Blob(parts, { type: 'image/png' }); download(blob, safe(data.name) + '.png');
+  // self-check
+  const back = readChunks(await blob.arrayBuffer()); const ok = back.chara && JSON.parse(b64utf8(back.chara)).data.name === data.name;
+  status(ok ? `Saved ${safe(data.name)}.png (${Math.round(blob.size/1024)} KB, ${cv.width}×${cv.height}${loreBook ? ', lorebook '+loreBook.entries.length+' entries' : ''}). Card data verified.` : 'Saved, but the self-check failed.', ok ? 'ok' : 'warn');
+});
+$('makejson').addEventListener('click', () => { const data = buildData(); if (!data.name) return status('Give the character a name first.', 'warn');
+  download(new Blob([JSON.stringify({ spec:'chara_card_v2', spec_version:'2.0', data }, null, 2)], {type:'application/json'}), safe(data.name) + '.json'); status('JSON saved.', 'ok'); });
+</script>
+</body>
+</html>

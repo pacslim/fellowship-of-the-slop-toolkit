@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITLE}}</title>
+<meta name="description" content="{{DESC}}">
+<link rel="canonical" href="{{URL}}">
+<meta property="og:title" content="{{TITLE}}">
+<meta property="og:description" content="{{DESC}}">
+<meta property="og:url" content="{{URL}}">
+<meta property="og:type" content="website">
+<meta property="og:image" content="{{SITE}}images/muffin-patch.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/atkinson-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+<script>try{const t=localStorage.theme;if(t)document.documentElement.dataset.theme=t}catch{}</script>
+</head>
+<body data-page="{{PAGE}}">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="index.html">Fellowship <span>of the</span> Slop</a>
+  <button class="burger" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav id="menu">{{MENU}}</nav>
+  <div class="acts"><button id="find" title="Search (press /)">Search</button><button id="theme">Light</button></div>
+</header>
+<main id="main">
+{{BODY}}
+</main>
+<footer>
+  <p>Free tools, guides and stories, by and for people who make things with AI.</p>
+  <nav>{{FOOT}}<a href="{{REPO}}">GitHub</a><a href="https://x.com/i/lists/2135037124755730730">Fellowship Gallery on X</a></nav>
+  <p class="small">Started by Milscap and Dawnix (WSFM). Names and characters belong to their makers. This site sets no cookies and has no trackers.</p>
+</footer>
+<dialog id="search" aria-label="Search">
+  <form method="dialog"><input type="search" id="q" placeholder="Search tools, prompts, guides and lore" autocomplete="off" aria-label="Search"><button>Close</button></form>
+  <ol id="hits"></ol>
+</dialog>
+<script src="assets/search.js" defer></script>
+<script src="assets/app.js" defer></script>
+</body>
+</html>

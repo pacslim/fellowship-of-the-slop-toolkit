@@ -1,0 +1,7 @@
+name: Correct, credit or remove something
+description: Something is wrong, an idea was yours, or you want to be taken off.
+title: "Correction: "
+labels: [correction]
+body:
+  - {type: input, id: where, attributes: {label: Which page or entry?}, validations: {required: true}}
+  - {type: textarea, id: what, attributes: {label: What should change?, description: "For a removal you don't need to give a reason."}, validations: {required: true}}

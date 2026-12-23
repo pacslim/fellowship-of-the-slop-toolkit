@@ -1,0 +1,209 @@
+# Prompts and techniques
+
+What Milscap and Dawnix (WSFM) use themselves. Copy, change and share them. Replace everything between `[ ]`; `{p}` is your own description.
+
+**Used** means we made finished work with it. **Tested** means we tried it and wrote down the result. **Not tested** means it is a plan or comes from someone else's instructions.
+
+## 1. Characters
+
+### Character concept · used
+```
+Research-first unique adult character. Trope=[fake fiancé | bodyguard | ghost]. Age 21-29, clearly adult. Job + relationship + problem. Unique name, a surname that hooks, one place or object that belongs to them. A flaw with a cost. A distinct voice. Clear consent. Only use facts from this card as memory. No clichés, no em dashes, no borrowed characters.
+```
+
+### Character bible · used
+```
+NAME / AGE / ROLE in the world:
+LOOK (3 visual anchors for art):
+WANT (outer goal):
+NEED (inner truth):
+WOUND (past hurt):
+LIE they believe because of it:
+TELL (one habit that shows feelings):
+LINE THEY WON'T CROSS:
+VOICE (3 sample lines):
+ARC (how they change):
+```
+
+### Character card for people and for the AI · used
+```
+Part 1, for people: name, title (Name | dilemma), greeting with a scene, a hook and a choice, example dialogue after <START>.
+Part 2, for the AI, short key=value lines: age, job, look, pet, likes+, dislikes-, never!, consent, memory.
+Use {{char}} and {{user}} everywhere except in the name field. Lorebook keywords have 3 or more letters.
+```
+
+### Voice · not tested
+```
+Adult [age, gender], [warm | steady | grounded] voice, clear diction, short sample, not an imitation of a real person.
+```
+
+## 2. Story
+
+### Twelve beats for an interactive story · not tested
+Based on the four phases in Gwen Hayes' *Romancing the Beat*.
+
+| Phase | Beats |
+|---|---|
+| Setup | 1. Ordinary world and what is missing · 2. The meeting, with friction · 3. A reason they must stay together |
+| Falling | 4. A small kindness · 5. A shared secret · 6. Almost, then an interruption |
+| Retreating | 7. The old fear bites · 8. A threat from outside · 9. The dark moment |
+| Fighting for it | 10. Admitting fault, then proving it · 11. A free choice · 12. A hopeful ending |
+
+```
+Track the current beat in a hidden note. Move one beat every 4 to 8 replies. Never skip to beat 12. Never decide what {{user}} feels or does.
+```
+
+## 3. Clean writing
+
+### Remove AI slop from text · used
+```
+Remove AI clichés from the text below. Replace phrases such as: shivers down her spine, a mix of X and Y, barely above a whisper, a testament to, tapestry, unspoken promise, eyes sparkling with mischief, sending waves of, can't help but, little did they know, palpable tension. Use concrete detail that fits this character. Keep meaning, names, macros and formatting. Output the cleaned text, then "Removed:" with the clichés you replaced.
+
+Text:
+{p}
+```
+
+### Find the machine-written lines · not tested
+```
+Read the text below like an AI-writing detector. Quote the sentences most likely to read as machine-written and say why (uniform length, stock phrases, over-explaining, lists of three, hedging). Then rewrite the text with uneven rhythm, specific details and a little attitude. Keep meaning, names and macros.
+
+Text:
+{p}
+```
+
+### Clearer and tighter · not tested
+```
+Rewrite the text below: clearer, tighter, more engaging. Cut filler and repetition, prefer strong verbs, vary sentence length. Keep every fact, name, macro and the author's voice. Add no new plot. Output only the improved text.
+
+Text:
+{p}
+```
+
+### Three test readers · not tested
+```
+Three readers react to the title, greeting or description below: (1) someone scrolling past, (2) a fan of this genre, (3) a picky critic who hates clichés. For each: first impression in one sentence, would they click (1-10), would they stay (1-10), and one concrete improvement. End with "Best fix:" and the single change that helps most.
+
+Text:
+{p}
+```
+
+## 4. Images
+
+Works with [AI Horde](https://aihorde.net) and most other image models. The part after `###` is the negative prompt: what you don't want to see.
+
+### Avatar · used
+```
+Adult [age] [gender], clear expressive face, [hair, eyes, skin], [modest outfit], [place or object], cinematic, high quality, readable as a small thumbnail, face fully in view, no text, no logo ### childlike, blurry face, extra fingers, deformed hands, text, logo
+```
+
+### Full-body character sheet · used
+```
+masterpiece, best quality, {p}, adult, full body character, complete figure visible from head to toe, natural standing pose, balanced anatomy, expressive face, clear clothing and accessory design, strong readable silhouette, clean precise line art, controlled cel shading, soft painterly lighting, modern anime JRPG character concept art, coherent colour palette, uncluttered background ### cropped, cut off feet, cut off head, close-up, photorealistic, 3d, childlike, text, watermark, logo, lowres, blurry, extra fingers, bad hands, extra limbs
+```
+
+### Living Neon · not tested
+```
+masterpiece, best quality, {p}, adult, cyberpunk neon portrait, strong magenta and cyan rim light, dark background, glowing eyes, hair strands drifting, light trails, motion blur streaks, holographic glitch accents, high contrast, clean anime cel shading ### childlike, nude, text, watermark, lowres, blurry face, extra fingers, bad hands
+```
+
+### Storybook · used
+```
+masterpiece, best quality, storybook illustration, light novel cover art, {p}, adult, soft watercolor wash, delicate ink lineart, warm palette, cozy atmosphere, detailed ### childlike, chibi, photorealistic, 3d, text, watermark, lowres, blurry, extra fingers, bad hands
+```
+
+### 90s CD-ROM grunge · used
+```
+{p}, mid-1990s CD-ROM game box art, digitised photograph pushed into painted caricature, exaggerated facial features, wide-angle fisheye close-up, acid-bright neon colours, dirty deep shadows, harsh contrast, airbrushed 90s advertising illustration, grainy compressed full-motion-video texture, limited palette, grunge zine attitude ### clean, smooth, modern, 3d render, anime, minimalist, pastel, soft lighting, lowres, extra fingers, watermark, text, logo
+```
+
+### Cartoon meets real life · not tested
+```
+{p}, live-action and animation hybrid film still, 1990s 35mm film grain, adult person in a real set, sharing the frame with a hand-drawn original cartoon character with bold ink outlines, flat bright colours and rubber-hose proportions, the cartoon casts real shadows and touches the real person, warm tungsten light, playful comedy ### celebrity, famous cartoon character, studio logo, brand, text, watermark, 3d render, anime, childlike, extra fingers, distorted face
+```
+
+### Object for a book or song cover · not tested
+```
+masterpiece, best quality, no humans, still life, {p}, single symbolic object centered, strong silhouette, dramatic soft lighting, rich color, shallow depth of field, clean composition ### people, face, hands, animal, text, letters, watermark, logo, lowres, blurry, clutter
+```
+
+### Tips
+- **Face first.** Shrink the picture to thumbnail size. If the face or object no longer reads, make a new one.
+- **One object per character:** a pink cup, a ledger, a set of keys. People remember it.
+- **Change one thing at a time:** outfit, style or expression, never all three.
+- **Make four, keep one.** Save the seed, prompt, model and settings with the result.
+- **Six expressions** make a full sheet: neutral, smile, sad, angry, surprised, tender.
+
+## 5. From still to loop
+
+### Living picture · used
+```
+Camera still, motion only in the masked areas, 24 fps, smooth loop. Crossfade fire, rain, smoke and water. Play flicker and sway back and forth. Never reverse rain.
+```
+
+- **Move two or three things at most,** such as fire, steam and rain behind the window. More motion means more errors.
+- **Loop water, fire and smoke with a crossfade.** They look wrong in reverse. Flicker, sway and blinking can go back and forth.
+- **Keep it calm.** No fast flashing: it can trigger seizures. Offer a still version too.
+- **Stay at 24 frames per second** from start to finish, for 3 to 8 seconds.
+
+### Longer video from short clips · used
+Use the last frame of one clip as the first frame of the next:
+
+```
+ffmpeg -sseof -0.05 -i clip1.mp4 -frames:v 1 last1.png
+```
+
+Join the clips with `ffmpeg -f concat`. Use the same size and frame rate for all of them, and check every join for a jump.
+
+### What didn't work for us · tested
+- **Changing a whole face with image-to-image at 0.4 strength:** it became a different person. Keep it at 0.25 or lower, and mask only the eyes or hair.
+- **The free LivePortrait page without signing in:** the upload worked, the animation gave an error. Running [LivePortrait](https://github.com/KlingAIResearch/LivePortrait) on Google Colab did work.
+- **Strong LivePortrait movement:** a calm portrait became comical. Small movements plus light effects looked better.
+
+## 6. Music
+
+### Tell a story with an album
+From Dawnix and Milscap.
+
+1. **Make it a journey.** Give each song a job: departure, discovery, transformation, reflection, return.
+2. **Write down your sound.** Fixed instruments, mood, texture and motifs, so every song belongs together.
+3. **Let symbols grow.** A road, a star or a horizon can mean something new each time it returns.
+4. **Bring back a melody, but change it.** Same phrase in the last song, different tempo, harmony or instrument.
+5. **Give your AI several roles:** composer, producer, story editor and critical listener.
+6. **You decide when it's finished.** AI can make alternatives forever.
+
+```
+Act as [composer | producer | story editor | critical listener] for my album [title and theme]. My sound: [instruments, mood, texture]. Here is the track list with one line each: [list]. Name the weakest transition, one motif worth repeating, and one song that adds nothing new. Ask me before you change the story.
+```
+
+### Same song, different version
+[@PostHuman_Swarm explains](https://x.com/PostHuman_Swarm/status/2128614332141285654) a Suno trick for songs where nothing may change. Not tested by us.
+
+## 7. Save tokens
+
+Our mix of [Caveman](https://github.com/JuliusBrussee/caveman) by Julius Brussee and four older ideas:
+
+1. **Caveman:** answer first, no ceremony, keep every fact.
+2. **Zipf's law:** use common words. Rare words are often cut into several tokens.
+3. **Ogden's Basic English:** 850 simple words are enough for most instructions.
+4. **Skimmable layout:** the key word comes first on the line, three to seven items per list.
+5. **`key=value` lines** between AIs, for notes and handovers.
+6. **Report only what changed.**
+
+Don't use this for characters, dialogue or safety warnings.
+
+```
+Answer first, then the reason, then the next step. No greeting, no recap. Short common words. One idea per sentence. Keep every number, name, path and error exactly. Never drop "not", "never", "no" or "only". Use normal full sentences for warnings and for anything that can't be undone.
+```
+
+## 8. Work with AI agents
+
+- **Keep one version back.** Let the agent save the old version before it changes anything.
+- **Ask for proof.** "Say what you tested and what you couldn't check."
+- **One job at a time** for free community services, with a pause in between.
+- **Give the agent the rules once,** in a file it reads every time.
+
+```
+Before you change a file, save the current version. Test the result and look at it before you show me. Tell me plainly what you could not verify. Ask only when the choice is really mine.
+```
+
+More about working with AI teams is in [GUIDES.md](GUIDES.md).

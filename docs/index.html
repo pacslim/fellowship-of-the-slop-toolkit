@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fellowship of the Slop · free toolkit for AI creators</title>
+<meta name="description" content="Free tools, prompts, guides, projects and lore for people who make art, music, video and games with AI.">
+<link rel="canonical" href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/">
+<meta property="og:title" content="Fellowship of the Slop · free toolkit for AI creators">
+<meta property="og:description" content="Free tools, prompts, guides, projects and lore for people who make art, music, video and games with AI.">
+<meta property="og:url" content="https://pacslim.github.io/fellowship-of-the-slop-toolkit/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/muffin-patch.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/atkinson-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+<script>try{const t=localStorage.theme;if(t)document.documentElement.dataset.theme=t}catch{}</script>
+</head>
+<body data-page="index">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="index.html">Fellowship <span>of the</span> Slop</a>
+  <button class="burger" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav id="menu"><a href="tools.html">Tools</a><a href="prompts.html">Prompts</a><a href="guides.html">Guides</a><a href="projects.html">Projects</a><a href="lore.html">Lore</a><a href="characters.html">Characters</a><a href="history.html">History</a></nav>
+  <div class="acts"><button id="find" title="Search (press /)">Search</button><button id="theme">Light</button></div>
+</header>
+<main id="main">
+<section class="hero">
+  <div>
+    <h1>Free tools for weird, wonderful AI art</h1>
+    <p>Everything the makers around the Fellowship of the Slop share in public: tools, prompts, guides, projects and a lot of lore.</p>
+    <div class="go"><a class="btn main-btn" href="tools.html">Browse the tools</a><button data-search>Search everything</button></div>
+  </div>
+  <figure><img src="images/muffin-patch.jpg" width="1248" height="832" alt="A neon bakery: Dawnix laughs, a man fires muffins from a toy blaster, a duck in a lab coat panics and Santa joins in"><figcaption>From the <a href="lore.html#the-great-muffin-war-by-milscap-and-dawnix">Great Muffin War</a>. Made by Grok for Milscap.</figcaption></figure>
+</section>
+<section class="wide machine" data-reels>
+  <h2>Stuck? Spin the slop machine</h2>
+  <p>Get a picture idea in one click. Press a box to hold it, then spin the rest.</p>
+  <div class="reels"></div>
+  <pre><code></code></pre>
+  <div class="go"><button class="main-btn" data-spin>Spin</button><button data-copy>Copy the prompt</button></div>
+</section>
+<section class="wide">
+  <h2>Try something</h2>
+  <ul class="ways three">
+    <li><a href="membership-card.html">Make your membership card</a><p>Pick a number and a title, add a picture, download it. After an idea by @OwKewl.</p></li>
+    <li><a href="tavern_card_maker.html">Make a character card</a><p>Puts your character inside a picture that SillyTavern and other apps can read.</p></li>
+    <li><a href="platform_converter.html">Convert a character card</a><p>Splits a card into fields, ready to paste.</p></li>
+    <li><a href="characters.html#free-to-use">Borrow a character</a><p>MIRA-V, REINA and KAIRO are free to use in your own work.</p></li>
+    <li><a href="projects.html#open-to-join">Join a project</a><p>Crossovers, music videos and challenges that are open now.</p></li>
+    <li><a href="which-tool.html">Pick a tool for the job</a><p>One table: what you want to make, where to start.</p></li>
+  </ul>
+  <h2>Read</h2>
+  <ul class="ways">
+    <li><a href="prompts.html">Prompts and techniques</a><p>What we use ourselves, and what did not work.</p></li>
+    <li><a href="guides.html">Guides</a><p>Consistent characters, songs, clips, free promotion and AI teamwork.</p></li>
+    <li><a href="lore.html">Lore</a><p>HOME ∞, Admiral Grok, the AI Multiverse and Rule 10.</p></li>
+    <li><a href="history.html">History</a><p>From one picture on X to a community, with sources.</p></li>
+  </ul>
+  <h2>Meet the makers</h2>
+  <p>Follow the <a href="https://x.com/i/lists/2135037124755730730">Fellowship Gallery on X</a>, a feed with only AI makers. Play the <a href="https://www.youtube.com/playlist?list=PLZc0aQXOYoTE">YouTube playlist</a> with more than 1,300 videos. Post your own work with <strong>#FellowshipOfTheSlop</strong>.</p>
+</section>
+
+</main>
+<footer>
+  <p>Free tools, guides and stories, by and for people who make things with AI.</p>
+  <nav><a href="which-tool.html">Which tool?</a><a href="ideas.html">Ideas</a><a href="credits.html">Credits</a><a href="contributing.html">Join in</a><a href="https://github.com/pacslim/fellowship-of-the-slop-toolkit">GitHub</a><a href="https://x.com/i/lists/2135037124755730730">Fellowship Gallery on X</a></nav>
+  <p class="small">Started by Milscap and Dawnix (WSFM). Names and characters belong to their makers. This site sets no cookies and has no trackers.</p>
+</footer>
+<dialog id="search" aria-label="Search">
+  <form method="dialog"><input type="search" id="q" placeholder="Search tools, prompts, guides and lore" autocomplete="off" aria-label="Search"><button>Close</button></form>
+  <ol id="hits"></ol>
+</dialog>
+<script src="assets/search.js" defer></script>
+<script src="assets/app.js" defer></script>
+</body>
+</html>

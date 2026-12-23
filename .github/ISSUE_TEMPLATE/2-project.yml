@@ -1,0 +1,9 @@
+name: Add a project, contest or challenge
+description: Radio, TV, games, music, playlists, contests and more.
+title: "Project: "
+labels: [project]
+body:
+  - {type: input, id: name, attributes: {label: Name}, validations: {required: true}}
+  - {type: input, id: maker, attributes: {label: Who makes it?, placeholder: "@name"}, validations: {required: true}}
+  - {type: input, id: link, attributes: {label: Public link, placeholder: "https://"}, validations: {required: true}}
+  - {type: textarea, id: about, attributes: {label: What is it, and can others join?}, validations: {required: true}}

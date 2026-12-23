@@ -15,6 +15,14 @@ Things we'd like to see for AI creators. Pick one up, improve it, or [add your o
 | Open playlist on Spotify | Milscap | Announced |
 | Free promotion network: playlists, showcases, collabs and shared lessons, without paid placement or fake engagement | Dawnix and Milscap | Looking for people to join |
 
+## Shared in public by others
+| Idea | By | Link |
+|---|---|---|
+| A weekly community Top 10 | @PostHuman_Swarm | [post](https://x.com/PostHuman_Swarm/status/2134329465413013679) |
+| An underground chart for AI music | @PostHuman_Swarm | [post](https://x.com/PostHuman_Swarm/status/2129726453830869481) |
+| Characters that visit each other's worlds and keep their own story, and 60 more ideas | Dave, @DavidB65036 | [Quest Board](https://x.com/DavidB65036/status/2132992230315155477) |
+| A MySpace-style site where creators design their own page | Pixie, @pixieofficially | [Slopcore Academy](https://x.com/SlopcoreAcademy) |
+
 ## Open: who wants to start?
 - **Feedback round:** post one work, ask one question, and get honest answers. Only for people who want critique.
 - **Release day:** one fixed day to listen to each other's new songs and leave real comments.
