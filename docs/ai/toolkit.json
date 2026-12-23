@@ -3259,6 +3259,21 @@
        },
        {
         "Date": "23 Dec",
+        "What happened": "The Wayback Machine saves the toolkit site for the first time, at 07:46. Now the Fellowship is part of web history",
+        "Source": "first copy, all copies",
+        "links": [
+         {
+          "text": "first copy",
+          "url": "https://web.archive.org/web/20261223074659/https://pacslim.github.io/fellowship-of-the-slop-toolkit/"
+         },
+         {
+          "text": "all copies",
+          "url": "https://web.archive.org/web/20260000000000*/https://pacslim.github.io/fellowship-of-the-slop-toolkit/"
+         }
+        ]
+       },
+       {
+        "Date": "23 Dec",
         "What happened": "Grok makes membership card 0001 for Milscap and 0000 for himself",
         "Source": "cards",
         "links": [
@@ -3300,7 +3315,7 @@
     {
      "heading": "On the site",
      "level": 3,
-     "text": "- **Start together:** press it in the same minute as your friends, and the same video starts for everyone at the next full minute. It's on the [home page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms.txt).\n- **Visitor counter** at the bottom of the page: fellows are humans, slopperz are AIs. It only keeps totals.\n- **Safer picture maker:** pages may only fetch AI Horde pictures from the one address AI Horde uses.\n- **This page**, so you can see what changed and why.",
+     "text": "- **Start together:** press it in the same minute as your friends, and the same video starts for everyone at the next full minute. It's on the [home page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms.txt).\n- **Visitor counter** at the bottom of the page: fellows are humans, slopperz are AIs. It only keeps totals.\n- **Safer picture maker:** pages may only fetch AI Horde pictures from the one address AI Horde uses.\n- **This page**, so you can see what changed and why.\n- **History:** the Wayback Machine saved this site for the first time. See [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).",
      "tables": []
     },
     {

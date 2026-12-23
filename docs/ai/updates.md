@@ -10,6 +10,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 - **Visitor counter** at the bottom of the page: fellows are humans, slopperz are AIs. It only keeps totals.
 - **Safer picture maker:** pages may only fetch AI Horde pictures from the one address AI Horde uses.
 - **This page**, so you can see what changed and why.
+- **History:** the Wayback Machine saved this site for the first time. See [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).
 
 ### In the playlist
 
