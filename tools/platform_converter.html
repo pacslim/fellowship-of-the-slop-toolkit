@@ -5,14 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Card Platform Converter</title>
 <style>
-:root { --bg:#f6f4f1; --panel:#fff; --ink:#1d1b19; --muted:#6b645d; --line:#e2ddd6; --accent:#8a3b5c; --accent-ink:#fff; --ok:#2f7a4a; --warn:#b2401f; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg:#151316; --panel:#1f1c21; --ink:#ece8ef; --muted:#a49fa8; --line:#332f37; --accent:#d67fa3; --accent-ink:#1a1016; --ok:#6fcf93; --warn:#ff8a65; } }
-:root[data-theme="dark"] { --bg:#151316; --panel:#1f1c21; --ink:#ece8ef; --muted:#a49fa8; --line:#332f37; --accent:#d67fa3; --accent-ink:#1a1016; --ok:#6fcf93; --warn:#ff8a65; }
+@font-face { font-family:Wet; src:url(assets/wetpaint.woff2) format("woff2"); font-display:swap; }
+@font-face { font-family:Atkinson; src:url(assets/atkinson-400.woff2) format("woff2"); font-display:swap; }
+@font-face { font-family:Atkinson; src:url(assets/atkinson-700.woff2) format("woff2"); font-weight:700; font-display:swap; }
+/* the colours of the website, see site/assets/style.css */
+:root { color-scheme:dark; --bg:#17101f; --panel:#221730; --ink:#f4eefb; --muted:#c3b4d3; --line:#443055; --accent:#b8f53d; --accent-ink:#17101f; --ok:#6fcf93; --warn:#ff8a65; }
+:root[data-theme="light"] { color-scheme:light; --bg:#f8f4fc; --panel:#fff; --ink:#1d1328; --muted:#5b4c6b; --line:#d9cce6; --accent:#4a7300; --accent-ink:#fff; --ok:#2f7a4a; --warn:#b2401f; }
 * { box-sizing:border-box; }
-body { margin:0; background:var(--bg); color:var(--ink); font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif; }
+body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.55 Atkinson,system-ui,sans-serif; }
 .wrap { max-width:1100px; margin:auto; padding:20px 16px 40px; }
-h1 { margin:0 0 4px; font-size:22px; } .sub { color:var(--muted); margin:0 0 14px; }
-.drop { border:2px dashed var(--line); border-radius:12px; padding:22px; text-align:center; background:var(--panel); cursor:pointer; }
+h1 { margin:0 0 8px; font:400 clamp(1.8rem,6vw,2.6rem)/1.1 Wet,Atkinson,sans-serif; color:var(--accent); } .sub { color:var(--muted); margin:0 0 14px; }
+.drop { display:block; border:2px dashed var(--line); border-radius:12px; padding:22px; text-align:center; background:var(--panel); cursor:pointer; }
 .drop.hover { border-color:var(--accent); }
 .drop input { display:none; }
 .info { margin:10px 0; font-size:14px; color:var(--muted); }
@@ -28,7 +31,11 @@ textarea { width:100%; min-height:70px; padding:8px 10px; border:1px solid var(-
 button.copy, button.dl { padding:5px 10px; border-radius:6px; border:1px solid var(--line); background:var(--panel); color:var(--ink); font:inherit; font-size:12px; font-weight:600; cursor:pointer; }
 button.dl { background:var(--accent); color:var(--accent-ink); border-color:var(--accent); margin:0 8px 8px 0; padding:8px 12px; font-size:14px; }
 .note { font-size:13px; color:var(--muted); margin:0 0 12px; }
+summary { padding:6px 0; }
+@media (pointer:coarse) { input, textarea, select, button { font-size:16px !important; } }
 </style>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<script>try{const t=localStorage.theme;if(t)document.documentElement.dataset.theme=t}catch{}</script>
 </head>
 <body>
 <div class="wrap">

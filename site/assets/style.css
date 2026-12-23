@@ -186,3 +186,5 @@ ol.top a{font-weight:700;overflow-wrap:anywhere}ol.top small{display:block;font-
 .sign fieldset{border:2px solid var(--line);border-radius:8px;display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;margin:0}
 .sign input{width:auto;accent-color:var(--slime)}
 textarea{font:inherit;background:var(--bg);color:var(--ink);border:2px solid var(--line);border-radius:8px;padding:.5rem .8rem;width:100%;resize:vertical}
+.sharing{max-width:44rem;margin-top:1rem}.sharing p{display:flex;flex-wrap:wrap;gap:.6rem;margin:.6rem 0}.sharing :is(button,.btn){margin:0!important}
+@media (pointer:coarse){summary{padding:.5rem 0}}

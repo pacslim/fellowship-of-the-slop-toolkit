@@ -64,6 +64,10 @@ The daily run also warns about playlist videos that may not play on other sites.
 
 ## The picture maker
 
+Added or changed a big picture? Run `python make_web_images.py` (it needs `pip install pillow`). It makes light WebP copies, so phones load less. Without them the site simply shows the JPG.
+
+`site/assets/share.js` holds the ready texts for sharing. To add one, add a line to `LINES`. The tests check that every text fits on X.
+
 `site/assets/horde.js` makes pictures with [AI Horde](https://aihorde.net) for the slop machine, the membership card and the character card maker. No picture for days? Look at the [list of models](https://aihorde.net/api/v2/status/models?type=image) and put a few with several workers in `MODELS`. Never put a key in the code: visitors use their own, or none. Keep it slow, small and one at a time, because volunteers do the work.
 
 ## Hover tips

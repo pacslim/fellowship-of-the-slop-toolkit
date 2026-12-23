@@ -31,7 +31,7 @@
 </header>
 <main id="main">
 <div class="wide">
-  <p class="deck"><img src="images/deck-card.jpg" width="1216" height="456" alt="A blank club card with green slime over one corner, between coins, a spray can and a cassette"></p>
+  <p class="deck"><img src="images/deck-card.jpg" width="1216" height="456" alt="A blank club card with green slime over one corner, between coins, a spray can and a cassette" srcset="images/web/deck-card-f5300279-800.webp 800w, images/web/deck-card-f5300279-1216.webp 1216w" sizes="(max-width: 48rem) 60vw, 64rem" fetchpriority="high"></p>
   <h1>Make your membership card</h1>
   <p>Pick your own number, invent your own title. The idea comes from <a href="https://x.com/OwKewl/status/2135375642485268569">@OwKewl</a>. A picture you pick yourself stays on your own device.</p>
   <div class="cardmaker">
@@ -42,9 +42,11 @@
       <label>Motto<select name="motto" id="motto"><option>Slop till you drop</option><option>Rule 10: have fun</option><option>Stay sloppy</option><option>Real recognizes real</option><option>Everyone is Player One</option></select></label>
       <label>Picture<input type="file" id="photo" accept="image/*"></label>
       <button class="main-btn">Download the card</button>
+      <button type="button" data-share-card>Share the card</button>
     </form>
     <canvas id="card" width="1200" height="750" role="img" aria-label="Preview of your membership card"></canvas>
   </div>
+  <div data-share-place></div>
   <h2>No picture? Let the volunteers make one</h2>
   <div data-horde></div>
   <h2 id="milscap">Milscap's own card</h2>
@@ -67,9 +69,7 @@
 <dialog id="share" aria-labelledby="share-title">
   <form method="dialog"><h2 id="share-title">Pass the slop</h2><button>Close</button></form>
   <h3>To people</h3>
-  <p class="row"><button class="main-btn" data-do="send">Send to someone</button><button data-do="link">Copy link</button></p>
-  <p class="row" id="share-to"></p>
-  <p class="said" role="status"></p>
+  <div id="share-people"></div>
   <h3>Let your AI download our Slob</h3>
   <p>Copy this and paste it into any chatbot that can open links. It then knows where everything is.</p>
   <p class="row"><button class="main-btn" data-ai="text">Feed my AI</button><button data-ai="mcp">Copy the connector</button><button data-do="page">Copy this page as text</button></p>
@@ -82,8 +82,8 @@
   <p>My unofficial official membership card. Grok made it in the group chat and said it may be shown here.</p>
   <p class="row"><a class="btn main-btn" href="https://x.com/RecognizesReal">Milscap on X</a><a class="btn" href="membership-card.html">Make your own card</a></p>
 </dialog>
-<script src="assets/search.js" defer></script>
 <script src="assets/makers.js" defer></script>
+<script src="assets/share.js" defer></script>
 <script src="assets/horde.js" defer></script>
 <script src="assets/app.js" defer></script>
 <script src="assets/tips.js" defer></script>

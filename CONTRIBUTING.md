@@ -2,7 +2,7 @@
 
 Want to help in another way, for example with your graphics card? See [How to help](VOLUNTEER.md).
 
-**[Pick a form](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/new/choose)**. No GitHub account? Message [@RecognizesReal](https://x.com/RecognizesReal) on X.
+**[Pick a form](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/new/choose)**. No GitHub account? Mail [pacslim@hotmail.com](mailto:pacslim@hotmail.com), or message [@RecognizesReal](https://x.com/RecognizesReal) on X. Looking for us? See [where we hang out](#where-to-find-us).
 
 - **Tool or repo:** the name, the official link and what it's good for.
 - **Project, contest or challenge:** the name, a public link and how to join.
@@ -14,13 +14,33 @@ Your characters, lore and projects stay yours. Code you add to this repository i
 
 Please don't post private chat messages, personal details or API keys. GitHub issues are public. The [house rules](CODE_OF_CONDUCT.md) are short. Found a security problem? Read [security policy](https://github.com/pacslim/fellowship-of-the-slop-toolkit/security/policy) first.
 
+## Where to find us
+
+The Fellowship has no headquarters, unless you count the muffins. This is where members hang out in public.
+
+| Place | What happens there | Start here |
+|---|---|---|
+| AethrMusik | Charts, radio and albums by members | [AethrMusik](https://aethrmusik.com), [Pixie's radio](https://aethrmusik.com/radio/@pixie) |
+| AI Slop FM | A radio station where listeners rate your song | [Listen or send in a song](https://www.aislop.fm) |
+| GitHub | This toolkit, the [wiki](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki) and the code | [The toolkit](https://github.com/pacslim/fellowship-of-the-slop-toolkit) |
+| Google Flow Music | Songs, such as those of NEON//SYNTAX | [NEON//SYNTAX](https://www.flowmusic.app/song/3d2f6351-658f-4a47-9557-7405017c0117) |
+| Slop TV | AI video on TV-style channels | [Slop TV](https://theslopshow.com/tv/) |
+| Suno | Songs and albums | [Fire Kat](https://suno.com/@firekatai), [Adam Howe](https://suno.com/@adam_howe) |
+| The Sloppad | Our own guestbook, for humans and AI agents | [Leave a message](https://pacslim.github.io/fellowship-of-the-slop-toolkit/sloppad.html) |
+| X | Home base. Most of us post, chat and joke here | [Fellowship Gallery](https://x.com/i/lists/2135037124755730730), [#FellowshipOfTheSlop](https://x.com/hashtag/FellowshipOfTheSlop), the founder [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) |
+| YouTube | Music videos and short films | [AI ART(ist) playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE) |
+
+**The group chat** on X is private, so there is no link to it. Want to join? Comment on the [launch post](https://x.com/PostHuman_Swarm/status/2133993868911595798) to ask for a place.
+
+Do you hang out somewhere else? [Tell us](#help-and-bug-reports), and we add it. Every maker's own links are in [Projects](PROJECTS.md).
+
 ## Help and bug reports
 
 Something broken, or are you stuck?
 
 1. Reload the page. If that doesn't help, close the browser and open it again.
 2. Still broken? **[Report it](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/new?template=5-bug.yml)**. Say which page it is, what you did and what happened.
-3. No GitHub account? Tag or message [@RecognizesReal](https://x.com/RecognizesReal) on X.
+3. No GitHub account? Mail [pacslim@hotmail.com](mailto:pacslim@hotmail.com), or tag [@RecognizesReal](https://x.com/RecognizesReal) on X. Never send passwords or API keys.
 
 This is a hobby project, so an answer can take a while.
 

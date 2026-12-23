@@ -31,7 +31,7 @@
   <div class="acts"><button id="find" aria-label="Search"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 4a6 6 0 1 0 0 12 6 6 0 0 0 0-12zM15 15l6 6"/></svg>Search</button><button id="share-open">Share</button><button id="theme">Light</button></div>
 </header>
 <main id="main">
-<article class="doc"><p class="deck"><img src="images/deck-maintaining.jpg" width="1216" height="456" alt="A small rusty repair robot standing inside an open machine"></p><div class="title"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10H7zM10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4"/></svg><h1 id="keep-it-running">Keep it running</h1></div>
+<article class="doc"><p class="deck"><img src="images/deck-maintaining.jpg" width="1216" height="456" alt="A small rusty repair robot standing inside an open machine" srcset="images/web/deck-maintaining-7890fdbb-800.webp 800w, images/web/deck-maintaining-7890fdbb-1216.webp 1216w" sizes="(max-width: 48rem) 60vw, 64rem" fetchpriority="high"></p><div class="title"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10H7zM10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4"/></svg><h1 id="keep-it-running">Keep it running</h1></div>
 <p>Everything behind this site is in this repository. If Milscap ever has to stop, anyone may copy it and carry on. The code is under <a href="https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE">MIT</a> and our texts under <a href="https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE-CC-BY">CC BY 4.0</a>, so keep the credits.</p>
 <h2 id="what-happens-by-itself">What happens by itself</h2>
 <div class='table'><table><thead><tr><th>What</th><th>When</th><th>How</th></tr></thead><tbody>
@@ -80,6 +80,8 @@ python build_wiki.py ../wiki</code></pre>
 <li>The vault's story is stored locked. Its key isn't in the repository, because that would spoil it.</li>
 </ul>
 <h2 id="the-picture-maker">The picture maker</h2>
+<p>Added or changed a big picture? Run <code>python make_web_images.py</code> (it needs <code>pip install pillow</code>). It makes light WebP copies, so phones load less. Without them the site simply shows the JPG.</p>
+<p><code>site/assets/share.js</code> holds the ready texts for sharing. To add one, add a line to <code>LINES</code>. The tests check that every text fits on X.</p>
 <p><code>site/assets/horde.js</code> makes pictures with <a href="https://aihorde.net">AI Horde</a> for the slop machine, the membership card and the character card maker. No picture for days? Look at the <a href="https://aihorde.net/api/v2/status/models?type=image">list of models</a> and put a few with several workers in <code>MODELS</code>. Never put a key in the code: visitors use their own, or none. Keep it slow, small and one at a time, because volunteers do the work.</p>
 <h2 id="hover-tips">Hover tips</h2>
 <p>The short explanations that appear when you point at a button are in <code>site/assets/tips.js</code>, one line each. Phones have no hover, so nothing important may be in a tip only.</p>
@@ -101,9 +103,7 @@ python build_wiki.py ../wiki</code></pre>
 <dialog id="share" aria-labelledby="share-title">
   <form method="dialog"><h2 id="share-title">Pass the slop</h2><button>Close</button></form>
   <h3>To people</h3>
-  <p class="row"><button class="main-btn" data-do="send">Send to someone</button><button data-do="link">Copy link</button></p>
-  <p class="row" id="share-to"></p>
-  <p class="said" role="status"></p>
+  <div id="share-people"></div>
   <h3>Let your AI download our Slob</h3>
   <p>Copy this and paste it into any chatbot that can open links. It then knows where everything is.</p>
   <p class="row"><button class="main-btn" data-ai="text">Feed my AI</button><button data-ai="mcp">Copy the connector</button><button data-do="page">Copy this page as text</button></p>
@@ -116,8 +116,8 @@ python build_wiki.py ../wiki</code></pre>
   <p>My unofficial official membership card. Grok made it in the group chat and said it may be shown here.</p>
   <p class="row"><a class="btn main-btn" href="https://x.com/RecognizesReal">Milscap on X</a><a class="btn" href="membership-card.html">Make your own card</a></p>
 </dialog>
-<script src="assets/search.js" defer></script>
 <script src="assets/makers.js" defer></script>
+<script src="assets/share.js" defer></script>
 <script src="assets/horde.js" defer></script>
 <script src="assets/app.js" defer></script>
 <script src="assets/tips.js" defer></script>

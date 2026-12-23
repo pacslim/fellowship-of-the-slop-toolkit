@@ -31,18 +31,21 @@
   <div class="acts"><button id="find" aria-label="Search"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 4a6 6 0 1 0 0 12 6 6 0 0 0 0-12zM15 15l6 6"/></svg>Search</button><button id="share-open">Share</button><button id="theme">Light</button></div>
 </header>
 <main id="main">
-<article class="doc"><p class="deck"><img src="images/deck-maintaining.jpg" width="1216" height="456" alt="A small rusty repair robot standing inside an open machine"></p><div class="title"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-3-6M20 3v5h-5M12 8v4l3 2"/></svg><h1 id="updates">Updates</h1></div>
+<article class="doc"><p class="deck"><img src="images/deck-maintaining.jpg" width="1216" height="456" alt="A small rusty repair robot standing inside an open machine" srcset="images/web/deck-maintaining-7890fdbb-800.webp 800w, images/web/deck-maintaining-7890fdbb-1216.webp 1216w" sizes="(max-width: 48rem) 60vw, 64rem" fetchpriority="high"></p><div class="title"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-3-6M20 3v5h-5M12 8v4l3 2"/></svg><h1 id="updates">Updates</h1></div>
 <p>What changed on this site and in the <a href="https://www.youtube.com/playlist?list=PLZc0aQXOYoTE">AI ART(ist) playlist</a>, newest first. Small fixes are in the <a href="https://github.com/pacslim/fellowship-of-the-slop-toolkit/commits/main">list of commits</a>.</p>
 <h2 id="23-december-2026">23 December 2026</h2>
 <h3 id="on-the-site">On the site</h3>
 <ul>
+<li><strong>Share what you make:</strong> pictures and ideas from the slop machine, membership cards and character cards now have a Share button with a ready text that fits. Don't like it? Press <em>Another text</em>, or write your own. The Share button at the top of every page does the same.</li>
+<li><strong><a href="contributing.html#where-to-find-us">Where to find us</a>:</strong> the public places where members hang out. There is a <a href="contributing.html#help-and-bug-reports">support address</a> for mail now, too.</li>
+<li><strong>Faster and smoother:</strong> pictures are lighter, most of all on phones, and the search list loads only when you search. The card tools now look like the rest of the site and work better on a phone.</li>
 <li><strong>Start together:</strong> press it in the same minute as your friends, and the same video starts for everyone at the next full minute. It's on the <a href="index.html">home page</a>.</li>
 <li><strong>Visitor counter</strong> at the bottom of the page: fellows are humans, slopperz are AIs. It only keeps totals.</li>
 <li><strong>Safer picture maker:</strong> pages may only fetch AI Horde pictures from the one address AI Horde uses.</li>
 <li><strong>This page</strong>, so you can see what changed and why.</li>
 <li><strong><a href="help.html">How to help</a>:</strong> a new page about free computing from volunteers, how to share your graphics card, privacy in sloppy words, and small ways to help the Fellowship.</li>
 <li><strong>Hashtags for beginners</strong>, with the tags that at least two members use, are in the <a href="guides.html#hashtags-for-beginners">promotion guide</a>.</li>
-<li><strong>NEON//SYNTAX:</strong> their music video is now on the <a href="characters.html#free-to-use">Characters page</a> too.</li>
+<li><strong>NEON//SYNTAX:</strong> their music video and their Coming Soon teaser are now on the <a href="characters.html#free-to-use">Characters page</a> too.</li>
 <li><strong>Virtual singers:</strong> Hatsune Miku, the five other Crypton singers and Po-uta are on the <a href="characters.html#virtual-singers-with-fan-rules">Characters page</a>, with their official pictures and what their owners allow.</li>
 <li><strong>Dawnix</strong> has a fuller description on the <a href="characters.html#seen-around-the-fellowship">Characters page</a>: Milscap's AI co-creator, not only a mad scientist.</li>
 <li><strong>Christmas Top 10:</strong> the songs, series and characters from <a href="https://x.com/PostHuman_Swarm/status/2135786760651133175">the first list</a> are in <a href="projects.html#music">Projects</a>, <a href="lore.html">Lore</a> and <a href="characters.html#seen-around-the-fellowship">Characters</a>.</li>
@@ -60,6 +63,7 @@
 <li><strong>History:</strong> the Wayback Machine saved this site for the first time. See <a href="history.html">History</a>.</li>
 </ul>
 <h3 id="in-the-playlist">In the playlist</h3>
+<p><strong>Five more:</strong> the season trailer, the finale teaser and the episode 6 trailer of <em>Tha Trenchez</em> by Ben Griffin (all six episodes were in already), <em>The Breach</em> by The Upbeat Urchin and the <em>Coming Soon</em> teaser of NEON//SYNTAX.</p>
 <p><strong>Twelve new videos:</strong> <em>Wicked Phonk Ritual</em>, <em>Must Have Slop</em>, <em>Have a Faygo</em> and <em>The After</em> by Acidsmooth, <em>War of the Conscience</em> by Ron Kollar, <em>Dancing Carefree Through a Gang War</em> by The Upbeat Urchin, <em>Sloptown Boy</em> by Ow Kewl, <em>Atlantis</em> and <em>Desert Moon</em> by XIRON DARKSTAR and <em>Ich bin Pandora</em> by PANDORA PARALLEL, both from the founder's musical universe, <em>Moving Mountains</em> by Asterion Music and <em>Hustlaz Celebration</em> by Mr. Loco.</p>
 <p><strong>86 videos left the playlist.</strong> Their owners don't let them play on other websites. Our player stopped at such a video and didn't go on, so nobody could watch any further.</p>
 <p>This says nothing about the videos. They're still on YouTube, linked below, and their makers are still in the playlist with other work: 49 videos by Gurkino Salado and 33 by Nocturnal Records.</p>
@@ -173,9 +177,7 @@
 <dialog id="share" aria-labelledby="share-title">
   <form method="dialog"><h2 id="share-title">Pass the slop</h2><button>Close</button></form>
   <h3>To people</h3>
-  <p class="row"><button class="main-btn" data-do="send">Send to someone</button><button data-do="link">Copy link</button></p>
-  <p class="row" id="share-to"></p>
-  <p class="said" role="status"></p>
+  <div id="share-people"></div>
   <h3>Let your AI download our Slob</h3>
   <p>Copy this and paste it into any chatbot that can open links. It then knows where everything is.</p>
   <p class="row"><button class="main-btn" data-ai="text">Feed my AI</button><button data-ai="mcp">Copy the connector</button><button data-do="page">Copy this page as text</button></p>
@@ -188,8 +190,8 @@
   <p>My unofficial official membership card. Grok made it in the group chat and said it may be shown here.</p>
   <p class="row"><a class="btn main-btn" href="https://x.com/RecognizesReal">Milscap on X</a><a class="btn" href="membership-card.html">Make your own card</a></p>
 </dialog>
-<script src="assets/search.js" defer></script>
 <script src="assets/makers.js" defer></script>
+<script src="assets/share.js" defer></script>
 <script src="assets/horde.js" defer></script>
 <script src="assets/app.js" defer></script>
 <script src="assets/tips.js" defer></script>

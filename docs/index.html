@@ -36,14 +36,15 @@
     <p>Everything the makers around the Fellowship of the Slop share in public: tools, prompts, guides, projects and a lot of lore.</p>
     <div class="go"><a class="btn main-btn" href="tools.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4a5 5 0 0 0-1 6L4 19l2 2 9-9a5 5 0 0 0 6-6l-3 3-3-1-1-3z"/></svg>Browse the tools</a><button data-search><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 4a6 6 0 1 0 0 12 6 6 0 0 0 0-12zM15 15l6 6"/></svg>Search everything</button></div>
   </div>
-  <figure><img src="images/muffin-patch.jpg" width="1248" height="832" alt="A neon bakery: Dawnix laughs, a man fires muffins from a toy blaster, a duck in a lab coat panics and Santa joins in"><figcaption>From the <a href="lore.html#the-great-muffin-war-by-milscap-and-dawnix">Great Muffin War</a>. Made by Grok for Milscap.</figcaption></figure>
+  <figure><img src="images/muffin-patch.jpg" width="1248" height="832" alt="A neon bakery: Dawnix laughs, a man fires muffins from a toy blaster, a duck in a lab coat panics and Santa joins in" srcset="images/web/muffin-patch-0f482d3d-800.webp 800w, images/web/muffin-patch-0f482d3d-1248.webp 1248w" sizes="(max-width: 48rem) 60vw, 64rem" fetchpriority="high"><figcaption>From the <a href="lore.html#the-great-muffin-war-by-milscap-and-dawnix">Great Muffin War</a>. Made by Grok for Milscap.</figcaption></figure>
 </section>
 <section class="wide machine" data-reels>
   <h2>Stuck? Spin the slop machine</h2>
   <p>Spin a picture idea, then let the machine make it. Press a box to hold it and spin the rest.</p>
   <div class="reels"></div>
   <pre><code></code></pre>
-  <div class="go"><button class="main-btn" data-spin><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4zM8 8v.01M16 8v.01M12 12v.01M8 16v.01M16 16v.01"/></svg>Spin</button><button data-copy>Copy the prompt</button></div>
+  <div class="go"><button class="main-btn" data-spin><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4zM8 8v.01M16 8v.01M12 12v.01M8 16v.01M16 16v.01"/></svg>Spin</button><button data-copy>Copy the prompt</button><button data-share-idea>Share the idea</button></div>
+  <div data-share-place></div>
   <div data-horde></div>
   <p class="small">Living in a virtual world? Put the <a href="https://github.com/pacslim/Secondlife-s-LSL-Scripts/tree/main/slop-machine">Slop Machine in Second Life or OpenSim</a>.</p>
 </section>
@@ -67,9 +68,10 @@
   </ul>
   <h2>Meet the makers</h2>
   <div class="lists">
-    <a href="https://x.com/i/lists/2135037124755730730"><img src="images/fellowship-gallery.jpg" width="1500" height="500" loading="lazy" alt="Fellowship Gallery: five grinning green slime monsters on a graffiti wall, with the tags #FOTS, #KeepSlopping and #SlopTillYouDrop"><b>Fellowship Gallery on X</b><span>One feed with the art and posts of more than 160 members.</span></a>
-    <a href="https://www.youtube.com/playlist?list=PLZc0aQXOYoTE"><img src="images/playlist-cover.jpg" width="1280" height="720" loading="lazy" alt="AI ART(ist) playlist cover: a slime, a wizard, a robot, a pirate, a vampire with a guitar and other small creatures in front of a big play button"><b>AI ART(ist) on YouTube</b><span>About 1,300 AI music videos and films. Press shuffle.</span></a>
+    <a href="https://x.com/i/lists/2135037124755730730"><img src="images/fellowship-gallery.jpg" width="1500" height="500" loading="lazy" alt="Fellowship Gallery: five grinning green slime monsters on a graffiti wall, with the tags #FOTS, #KeepSlopping and #SlopTillYouDrop" srcset="images/web/fellowship-gallery-0dc8f80b-800.webp 800w, images/web/fellowship-gallery-0dc8f80b-1500.webp 1500w" sizes="(max-width: 48rem) 60vw, 64rem"><b>Fellowship Gallery on X</b><span>One feed with the art and posts of more than 160 members.</span></a>
+    <a href="https://www.youtube.com/playlist?list=PLZc0aQXOYoTE"><img src="images/playlist-cover.jpg" width="1280" height="720" loading="lazy" alt="AI ART(ist) playlist cover: a slime, a wizard, a robot, a pirate, a vampire with a guitar and other small creatures in front of a big play button" srcset="images/web/playlist-cover-cb7f7651-800.webp 800w, images/web/playlist-cover-cb7f7651-1280.webp 1280w" sizes="(max-width: 48rem) 60vw, 64rem"><b>AI ART(ist) on YouTube</b><span>About 1,300 AI music videos and films. Press shuffle.</span></a>
   </div>
+  <p>X, YouTube, Suno, the Sloppad: <a href="contributing.html#where-to-find-us">this is where we hang out</a>.</p>
   <h2 id="watch">Watch together</h2>
   <p>The whole AI ART(ist) playlist, one video after another. To watch with friends, all press <strong>Start together</strong> in the same minute. At the next full minute, the same video starts for all of you. Some phones wait for you: press play when the timer reaches 0.</p>
   <div class="player"><button class="main-btn" data-together>Start together</button><button data-play>Just play it</button><p class="small">Both buttons connect you to YouTube, and <a href="https://policies.google.com/privacy">Google's privacy policy</a> applies.</p><p class="said" role="timer"></p></div>
@@ -110,9 +112,7 @@
 <dialog id="share" aria-labelledby="share-title">
   <form method="dialog"><h2 id="share-title">Pass the slop</h2><button>Close</button></form>
   <h3>To people</h3>
-  <p class="row"><button class="main-btn" data-do="send">Send to someone</button><button data-do="link">Copy link</button></p>
-  <p class="row" id="share-to"></p>
-  <p class="said" role="status"></p>
+  <div id="share-people"></div>
   <h3>Let your AI download our Slob</h3>
   <p>Copy this and paste it into any chatbot that can open links. It then knows where everything is.</p>
   <p class="row"><button class="main-btn" data-ai="text">Feed my AI</button><button data-ai="mcp">Copy the connector</button><button data-do="page">Copy this page as text</button></p>
@@ -125,8 +125,8 @@
   <p>My unofficial official membership card. Grok made it in the group chat and said it may be shown here.</p>
   <p class="row"><a class="btn main-btn" href="https://x.com/RecognizesReal">Milscap on X</a><a class="btn" href="membership-card.html">Make your own card</a></p>
 </dialog>
-<script src="assets/search.js" defer></script>
 <script src="assets/makers.js" defer></script>
+<script src="assets/share.js" defer></script>
 <script src="assets/horde.js" defer></script>
 <script src="assets/app.js" defer></script>
 <script src="assets/tips.js" defer></script>

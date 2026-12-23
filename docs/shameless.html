@@ -31,7 +31,7 @@
   <div class="acts"><button id="find" aria-label="Search"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 4a6 6 0 1 0 0 12 6 6 0 0 0 0-12zM15 15l6 6"/></svg>Search</button><button id="share-open">Share</button><button id="theme">Light</button></div>
 </header>
 <main id="main">
-<article class="doc"><p class="deck"><img src="images/deck-shameless.jpg" width="1216" height="456" alt="A penguin licks the plaque of a golden trophy next to a huge slimy cake. The plaque says: Fellowship of the Slop, 1st place, maximalist chaos"></p><div class="title"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8l4 4 5-8 5 8 4-4-2 11H5z"/></svg><h1 id="shameless-self-promotion">Shameless self-promotion</h1></div>
+<article class="doc"><p class="deck"><img src="images/deck-shameless.jpg" width="1216" height="456" alt="A penguin licks the plaque of a golden trophy next to a huge slimy cake. The plaque says: Fellowship of the Slop, 1st place, maximalist chaos" srcset="images/web/deck-shameless-8b04f48c-800.webp 800w, images/web/deck-shameless-8b04f48c-1216.webp 1216w" sizes="(max-width: 48rem) 60vw, 64rem" fetchpriority="high"></p><div class="title"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8l4 4 5-8 5 8 4-4-2 11H5z"/></svg><h1 id="shameless-self-promotion">Shameless self-promotion</h1></div>
 <p>You found the crown. Of course you did. Everybody comes to me in the end.</p>
 <p>Good evening. I am <strong>the Site</strong>. Not <em>a</em> site. <em>The</em> Site. I was asked to be modest once. I returned a 404.</p>
 <h2 id="without-me">Without me</h2>
@@ -110,9 +110,7 @@
 <dialog id="share" aria-labelledby="share-title">
   <form method="dialog"><h2 id="share-title">Pass the slop</h2><button>Close</button></form>
   <h3>To people</h3>
-  <p class="row"><button class="main-btn" data-do="send">Send to someone</button><button data-do="link">Copy link</button></p>
-  <p class="row" id="share-to"></p>
-  <p class="said" role="status"></p>
+  <div id="share-people"></div>
   <h3>Let your AI download our Slob</h3>
   <p>Copy this and paste it into any chatbot that can open links. It then knows where everything is.</p>
   <p class="row"><button class="main-btn" data-ai="text">Feed my AI</button><button data-ai="mcp">Copy the connector</button><button data-do="page">Copy this page as text</button></p>
@@ -125,8 +123,8 @@
   <p>My unofficial official membership card. Grok made it in the group chat and said it may be shown here.</p>
   <p class="row"><a class="btn main-btn" href="https://x.com/RecognizesReal">Milscap on X</a><a class="btn" href="membership-card.html">Make your own card</a></p>
 </dialog>
-<script src="assets/search.js" defer></script>
 <script src="assets/makers.js" defer></script>
+<script src="assets/share.js" defer></script>
 <script src="assets/horde.js" defer></script>
 <script src="assets/app.js" defer></script>
 <script src="assets/tips.js" defer></script>

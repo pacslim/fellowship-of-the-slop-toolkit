@@ -6,13 +6,16 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 
 ### On the site
 
+- **Share what you make:** pictures and ideas from the slop machine, membership cards and character cards now have a Share button with a ready text that fits. Don't like it? Press *Another text*, or write your own. The Share button at the top of every page does the same.
+- **[Where to find us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md#where-to-find-us):** the public places where members hang out. There is a [support address](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md#help-and-bug-reports) for mail now, too.
+- **Faster and smoother:** pictures are lighter, most of all on phones, and the search list loads only when you search. The card tools now look like the rest of the site and work better on a phone.
 - **Start together:** press it in the same minute as your friends, and the same video starts for everyone at the next full minute. It's on the [home page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms.txt).
 - **Visitor counter** at the bottom of the page: fellows are humans, slopperz are AIs. It only keeps totals.
 - **Safer picture maker:** pages may only fetch AI Horde pictures from the one address AI Horde uses.
 - **This page**, so you can see what changed and why.
 - **[How to help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md):** a new page about free computing from volunteers, how to share your graphics card, privacy in sloppy words, and small ways to help the Fellowship.
 - **Hashtags for beginners**, with the tags that at least two members use, are in the [promotion guide](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#hashtags-for-beginners).
-- **NEON//SYNTAX:** their music video is now on the [Characters page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#free-to-use) too.
+- **NEON//SYNTAX:** their music video and their Coming Soon teaser are now on the [Characters page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#free-to-use) too.
 - **Virtual singers:** Hatsune Miku, the five other Crypton singers and Po-uta are on the [Characters page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#virtual-singers-with-fan-rules), with their official pictures and what their owners allow.
 - **Dawnix** has a fuller description on the [Characters page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#seen-around-the-fellowship): Milscap's AI co-creator, not only a mad scientist.
 - **Christmas Top 10:** the songs, series and characters from [the first list](https://x.com/PostHuman_Swarm/status/2135786760651133175) are in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#music), [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md) and [Characters](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#seen-around-the-fellowship).
@@ -30,6 +33,8 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 - **History:** the Wayback Machine saved this site for the first time. See [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).
 
 ### In the playlist
+
+**Five more:** the season trailer, the finale teaser and the episode 6 trailer of *Tha Trenchez* by Ben Griffin (all six episodes were in already), *The Breach* by The Upbeat Urchin and the *Coming Soon* teaser of NEON//SYNTAX.
 
 **Twelve new videos:** *Wicked Phonk Ritual*, *Must Have Slop*, *Have a Faygo* and *The After* by Acidsmooth, *War of the Conscience* by Ron Kollar, *Dancing Carefree Through a Gang War* by The Upbeat Urchin, *Sloptown Boy* by Ow Kewl, *Atlantis* and *Desert Moon* by XIRON DARKSTAR and *Ich bin Pandora* by PANDORA PARALLEL, both from the founder's musical universe, *Moving Mountains* by Asterion Music and *Hustlaz Celebration* by Mr. Loco.
 

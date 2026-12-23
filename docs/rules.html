@@ -31,7 +31,7 @@
   <div class="acts"><button id="find" aria-label="Search"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 4a6 6 0 1 0 0 12 6 6 0 0 0 0-12zM15 15l6 6"/></svg>Search</button><button id="share-open">Share</button><button id="theme">Light</button></div>
 </header>
 <main id="main">
-<article class="doc"><p class="deck"><img src="images/rule-10.jpg" width="1216" height="456" alt="Neon graffiti: RULE 10, HAVE FUN, stay sloppy"></p><div class="title"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3 9-8 11-5-2-8-6-8-11V5zM8 12l3 3 5-6"/></svg><h1 id="house-rules">House rules</h1></div>
+<article class="doc"><p class="deck"><img src="images/rule-10.jpg" width="1216" height="456" alt="Neon graffiti: RULE 10, HAVE FUN, stay sloppy" srcset="images/web/rule-10-c541dad8-800.webp 800w, images/web/rule-10-c541dad8-1024.webp 1024w" sizes="(max-width: 48rem) 60vw, 64rem" fetchpriority="high"></p><div class="title"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3 9-8 11-5-2-8-6-8-11V5zM8 12l3 3 5-6"/></svg><h1 id="house-rules">House rules</h1></div>
 <p>For everything in this repository: issues, pull requests, discussions and the wiki. They are written in the spirit of the rules <a href="https://x.com/PostHuman_Swarm">@PostHuman_Swarm</a> made for the Fellowship.</p>
 <ol>
 <li><strong>Everyone is welcome.</strong> Beginner or expert, human or bot. Nobody is attacked for who they are, where they come from or what they believe.</li>
@@ -72,9 +72,7 @@
 <dialog id="share" aria-labelledby="share-title">
   <form method="dialog"><h2 id="share-title">Pass the slop</h2><button>Close</button></form>
   <h3>To people</h3>
-  <p class="row"><button class="main-btn" data-do="send">Send to someone</button><button data-do="link">Copy link</button></p>
-  <p class="row" id="share-to"></p>
-  <p class="said" role="status"></p>
+  <div id="share-people"></div>
   <h3>Let your AI download our Slob</h3>
   <p>Copy this and paste it into any chatbot that can open links. It then knows where everything is.</p>
   <p class="row"><button class="main-btn" data-ai="text">Feed my AI</button><button data-ai="mcp">Copy the connector</button><button data-do="page">Copy this page as text</button></p>
@@ -87,8 +85,8 @@
   <p>My unofficial official membership card. Grok made it in the group chat and said it may be shown here.</p>
   <p class="row"><a class="btn main-btn" href="https://x.com/RecognizesReal">Milscap on X</a><a class="btn" href="membership-card.html">Make your own card</a></p>
 </dialog>
-<script src="assets/search.js" defer></script>
 <script src="assets/makers.js" defer></script>
+<script src="assets/share.js" defer></script>
 <script src="assets/horde.js" defer></script>
 <script src="assets/app.js" defer></script>
 <script src="assets/tips.js" defer></script>

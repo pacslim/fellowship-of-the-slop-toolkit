@@ -57,6 +57,7 @@ Continue only after `ALL PASS`. Commit the sources and `docs` together, push, wa
 | Part | Where | Good to know |
 |---|---|---|
 | Charts | `update_charts.py`, `charts/makers.json` | Numbers live on the `data` branch, which always has one commit |
+| Sharing | `site/assets/share.js` | Ready texts and the share panel. Add a text or a platform to the lists at the top |
 | Picture maker | `site/assets/horde.js` | Uses AI Horde volunteers. No key in the code |
 | Sloppad | `site/page-sloppad.html`, `const pad` in `app.js`, issue form 6 | Messages are GitHub issues. Close one as "not planned" to hide it, after the owner agrees |
 | Sorting A to Z | `sort_lists.py` | Runs at the start of the build and edits the Markdown files |

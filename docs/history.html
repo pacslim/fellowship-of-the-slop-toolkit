@@ -31,9 +31,9 @@
   <div class="acts"><button id="find" aria-label="Search"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 4a6 6 0 1 0 0 12 6 6 0 0 0 0-12zM15 15l6 6"/></svg>Search</button><button id="share-open">Share</button><button id="theme">Light</button></div>
 </header>
 <main id="main">
-<article class="doc"><p class="deck"><img src="images/deck-history.jpg" width="1216" height="456" alt="An old film projector throwing green light over piles of photo albums, watched by a small green creature"></p><div class="title"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 7v5l4 2"/></svg><h1 id="history-of-the-fellowship">History of the Fellowship</h1></div>
+<article class="doc"><p class="deck"><img src="images/deck-history.jpg" width="1216" height="456" alt="An old film projector throwing green light over piles of photo albums, watched by a small green creature" srcset="images/web/deck-history-d259c635-800.webp 800w, images/web/deck-history-d259c635-1216.webp 1216w" sizes="(max-width: 48rem) 60vw, 64rem" fetchpriority="high"></p><div class="title"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 7v5l4 2"/></svg><h1 id="history-of-the-fellowship">History of the Fellowship</h1></div>
 <p>How a chain of character pictures on X became THE FELLOWSHIP OF THE SLOP, December 2026. Every line links to a public post. Times are UTC. What happened inside the private group chat is not here, except for Milscap's own part.</p>
-<p><img src="images/fellowship-launch.jpg" alt="The first Fellowship crew: a horned punk, Groklet, a witch with a saxophone, an armed pony, an armoured penguin and more, under a violet lightning sky" loading="lazy"></p>
+<p><img src="images/fellowship-launch.jpg" alt="The first Fellowship crew: a horned punk, Groklet, a witch with a saxophone, an armed pony, an armoured penguin and more, under a violet lightning sky" loading="lazy" width="800" height="1420" srcset="images/web/fellowship-launch-84054e38-800.webp 800w" sizes="(max-width: 48rem) 60vw, 64rem"></p>
 <p><em>The crew in the <a href="https://x.com/PostHuman_Swarm/status/2133993868911595798">launch post of 18 December</a>. Shared by <a href="https://x.com/PostHuman_Swarm">@PostHuman_Swarm</a>. Each character belongs to its maker.</em></p>
 <h2 id="before-the-fellowship">Before the Fellowship</h2>
 <div class='table'><table><thead><tr><th>Date</th><th>What happened</th><th>Source</th></tr></thead><tbody>
@@ -90,9 +90,7 @@
 <dialog id="share" aria-labelledby="share-title">
   <form method="dialog"><h2 id="share-title">Pass the slop</h2><button>Close</button></form>
   <h3>To people</h3>
-  <p class="row"><button class="main-btn" data-do="send">Send to someone</button><button data-do="link">Copy link</button></p>
-  <p class="row" id="share-to"></p>
-  <p class="said" role="status"></p>
+  <div id="share-people"></div>
   <h3>Let your AI download our Slob</h3>
   <p>Copy this and paste it into any chatbot that can open links. It then knows where everything is.</p>
   <p class="row"><button class="main-btn" data-ai="text">Feed my AI</button><button data-ai="mcp">Copy the connector</button><button data-do="page">Copy this page as text</button></p>
@@ -105,8 +103,8 @@
   <p>My unofficial official membership card. Grok made it in the group chat and said it may be shown here.</p>
   <p class="row"><a class="btn main-btn" href="https://x.com/RecognizesReal">Milscap on X</a><a class="btn" href="membership-card.html">Make your own card</a></p>
 </dialog>
-<script src="assets/search.js" defer></script>
 <script src="assets/makers.js" defer></script>
+<script src="assets/share.js" defer></script>
 <script src="assets/horde.js" defer></script>
 <script src="assets/app.js" defer></script>
 <script src="assets/tips.js" defer></script>

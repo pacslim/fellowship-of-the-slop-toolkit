@@ -9,23 +9,12 @@ const label = () => theme.textContent = isLight() ? 'Dark' : 'Light';
 theme.onclick = () => { root.dataset.theme = isLight() ? 'dark' : 'light'; try { localStorage.theme = root.dataset.theme } catch {} label() };
 label();
 
-// copy buttons
-async function copy(text, btn) {
-  const old = btn.dataset.label ??= btn.textContent; let ok = true;
-  try { await navigator.clipboard.writeText(text) }
-  catch {
-    const t = document.createElement('textarea'); t.value = text; (btn.closest('dialog') || document.body).append(t); t.select();
-    ok = document.execCommand('copy'); t.remove();
-  }
-  btn.textContent = ok ? 'Copied' : 'Select and copy by hand';
-  setTimeout(() => btn.textContent = old, 1500);
-  return ok;
-}
 // search
 const box = $('#search'), q = $('#q'), hits = $('#hits');
 const norm = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 const names = { index: 'Home', 'which-tool': 'Which tool?', contributing: 'Join in' };
 function search() {
+  if (!window.INDEX) return; // the list loads when the search opens
   const words = norm(q.value).split(/\s+/).filter(Boolean); hits.replaceChildren();
   if (!words.length) return;
   const seen = new Set(), found = window.INDEX.map(([page, a, title, text]) => {
@@ -43,20 +32,19 @@ function search() {
   if (teapot) { const p = document.createElement('p'); p.textContent = "☕ Error 418. The second word is what Dawnix turned into that day. The lore knows."; hits.prepend(p) }
   if (!found.length && !teapot) { const p = document.createElement('p'); p.textContent = 'Nothing found. Try one shorter word.'; hits.append(p) }
 }
-const openSearch = () => { box.showModal(); q.select() };
+const openSearch = () => {
+  box.showModal(); q.select();
+  if (window.INDEX || $('#index')) return;
+  const s = document.createElement('script'); s.id = 'index'; s.src = 'assets/search.js'; s.onload = search;
+  s.onerror = () => { s.remove(); hits.textContent = 'The search list did not load. Close this and try again.' };
+  document.head.append(s);
+};
 $('#find').onclick = openSearch; q.oninput = search;
 q.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); $('#hits a')?.click() } };
 addEventListener('keydown', e => { if (e.key === '/' && !box.open && !/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) { e.preventDefault(); openSearch() } });
 
-// share this page with people or with an AI. To add a platform, add it to one of these lists
-const SITE = 'https://pacslim.github.io/fellowship-of-the-slop-toolkit/', shareBox = $('#share');
-const PEOPLE = {
-  WhatsApp: 'https://wa.me/?text=', Telegram: 'https://t.me/share/url?url=', Facebook: 'https://www.facebook.com/sharer/sharer.php?u=', LinkedIn: 'https://www.linkedin.com/sharing/share-offsite/?url=',
-  X: 'https://x.com/intent/post?text=', Threads: 'https://www.threads.com/intent/post?text=', Bluesky: 'https://bsky.app/intent/compose?text=', Mastodon: 'https://share.joinmastodon.org/#text=',
-  Reddit: 'https://www.reddit.com/submit?url=', Pinterest: `https://www.pinterest.com/pin/create/button/?media=${encodeURIComponent(SITE + 'images/muffin-patch.jpg')}&url=`,
-  Tumblr: 'https://www.tumblr.com/widgets/share/tool?canonicalUrl=', 'E-mail': 'mailto:?subject=Look%20at%20this&body='
-};
-const APPS = ['Signal', 'Discord', 'Instagram', 'TikTok']; // no share links of their own: your phone's share menu, or copy and paste
+// share this page with people (share.js) or with an AI
+const shareBox = $('#share');
 const MCP = 'https://gitmcp.io/pacslim/fellowship-of-the-slop-toolkit';
 const AIS = { 'Open Claude': 'https://claude.ai/new?q=', 'Open ChatGPT': 'https://chatgpt.com/?q=' };
 const share = () => {
@@ -75,15 +63,11 @@ const pageText = () => {
   };
   return show($('#main')).replace(/ *\n */g, '\n').replace(/\n{3,}/g, '\n\n').trim() + `\n\nSource: ${share().url}`;
 };
-const post = () => `${document.title} ${share().url} #FellowshipOfTheSlop`;
-const shareLinks = (list, text) => Object.entries(list).map(([name, url]) => {
-  const a = document.createElement('a'); a.className = 'btn'; a.textContent = name; a.href = url + encodeURIComponent(typeof text === 'function' ? text(url) : text); a.target = '_blank'; a.rel = 'noopener'; return a;
-});
 $('#share-open').onclick = () => {
-  $('#share-to').replaceChildren(...shareLinks(PEOPLE, url => url.endsWith('text=') ? post() : share().url), ...APPS.map(name => { const b = document.createElement('button'); b.textContent = b.dataset.app = name; return b }));
+  $('#share-people').replaceChildren(sharePanel({ kind: document.body.dataset.page, it: document.title.split(' · ')[0], url: share().url }));
   $$('.said', shareBox).forEach(p => p.textContent = '');
-  $('#share-ai').replaceChildren(...shareLinks(AIS, share().ai));
-  $('[data-do=send]').hidden = !navigator.share; shareBox.showModal();
+  $('#share-ai').replaceChildren(...Object.entries(AIS).map(([name, url]) => { const a = document.createElement('a'); a.className = 'btn'; a.textContent = name; a.href = url + encodeURIComponent(share().ai); a.target = '_blank'; a.rel = 'noopener'; return a }));
+  shareBox.showModal();
 };
 // buttons that hand the site to an AI, on the home page and in the share box
 const FOR_AI = {
@@ -97,15 +81,8 @@ addEventListener('click', async e => {
   $('[data-ai-said]', b.closest('dialog') || $('#main')).textContent = ok ? `Copied. ${next}` : `Copy this by hand: ${text}`;
 });
 shareBox.onclick = e => {
-  const b = e.target, what = b.dataset.do;
-  if (b === shareBox) shareBox.close();
-  if (what === 'send') navigator.share({ title: document.title, url: share().url }).catch(() => {});
-  if (what === 'link') copy(share().url, b);
-  if (what === 'page') copy(pageText(), b);
-  if (b.dataset.app) {
-    if (navigator.share && matchMedia('(pointer:coarse)').matches) return navigator.share({ title: document.title, url: share().url }).catch(() => {});
-    copy(share().url, b).then(ok => $('.said', shareBox).textContent = ok ? `Link copied. Now paste it in ${b.dataset.app}.` : `Copy this link by hand: ${share().url}`);
-  }
+  if (e.target === shareBox) shareBox.close();
+  if (e.target.dataset.do === 'page') copy(pageText(), e.target);
 };
 
 // Milscap's name opens the membership card. Without this script it's a normal link
@@ -266,9 +243,10 @@ function initPage() {
     const check = () => { if (perfect()) { text.textContent += '\n\n🦆 Quack. You found the perfect picture. Third word: the first thing the duck does.' } };
     show();
     $('[data-spin]', machine).onclick = () => {
-      $$('.reel', machine).forEach(b => { if (b.getAttribute('aria-pressed') !== 'true') $('span', b).textContent = now[b.dataset.k] = pick(R[b.dataset.k], now[b.dataset.k]) }); show(); check();
+      $$('.reel', machine).forEach(b => { if (b.getAttribute('aria-pressed') !== 'true') $('span', b).textContent = now[b.dataset.k] = pick(R[b.dataset.k], now[b.dataset.k]) }); show(); check(); $('[data-share-place]', machine).replaceChildren();
     };
     $('[data-copy]', machine).onclick = e => copy(text.textContent, e.target);
+    shareButton($('[data-share-idea]', machine), $('[data-share-place]', machine), () => ({ kind: 'idea', it: `${idea()}, ${now.Style}`, url: SITE }));
 
     // horde.js makes the picture
     pictureMaker($('[data-horde]', machine), { idea: () => ({ title: `${idea()}, ${now.Style}`, prompt: `${now.Style}. ${idea()}. One clear subject, strong lighting` }) });
@@ -301,11 +279,17 @@ function initPage() {
       if (keeper) { g.save(); g.translate(1085, 640); g.fillStyle = '#ffcf40'; g.beginPath(); for (let i = 0; i < 48; i++) { const r = i % 2 ? 62 : 74, t = i * Math.PI / 24; g.lineTo(Math.cos(t) * r, Math.sin(t) * r) } g.fill(); g.fillStyle = '#17101f'; g.textAlign = 'center'; g.font = '700 22px Atkinson'; g.fillText('KEEPER', 0, -2); g.font = '18px Atkinson'; g.fillText('of the 13th', 0, 22); g.restore() }
       hint.textContent = +v.number === 10 && v.motto.endsWith('Player One') ? '🎮 The card winks at you. Fourth word: everyone is Player … what?' : '';
     };
-    $('#motto').onchange = draw; form.oninput = draw;
+    const cardPlace = $('[data-share-place]');
+    $('#motto').onchange = draw; form.oninput = () => { draw(); cardPlace.replaceChildren() };
+    shareButton($('[data-share-card]'), cardPlace, async () => {
+      const v = Object.fromEntries(new FormData(form));
+      return { kind: 'member', it: `${v.title.trim() || 'Official unofficial member'}, no. ${v.number.trim() || '000'}`, url: SITE + 'membership-card.html', file: await asPng(await new Promise(r => cv.toBlob(r)), 'fellowship-card') };
+    });
     $('#photo').onchange = async e => { const f = e.target.files[0]; pic = f ? await createImageBitmap(f).catch(() => null) : null; draw() };
     pictureMaker($('[data-horde]'), {
+      url: SITE + 'membership-card.html',
       ask: 'A purple raccoon in a neon hoodie', style: 'Character portrait, face and shoulders, one subject, bold colours, neon light',
-      use: async b => { pic = await createImageBitmap(b); draw() }
+      use: async b => { pic = await createImageBitmap(b); draw(); cardPlace.replaceChildren() }
     });
     form.onsubmit = e => { e.preventDefault(); cv.toBlob(b => { const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = 'fellowship-card.png'; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000) }) };
     form.elements.number.value = String(Math.floor(Math.random() * 9999)).padStart(4, '0');

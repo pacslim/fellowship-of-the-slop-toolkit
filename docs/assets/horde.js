@@ -2,8 +2,8 @@
 // One small picture at a time, asked for slowly. Terms: https://aihorde.net/terms
 // pictureMaker(box, { idea: () => ({ title, prompt }) })          uses your prompt, or
 // pictureMaker(box, { ask: 'Example', style: 'Portrait' })        shows a field to describe the picture
-// Optional: use: blob => ..., width, height
-function pictureMaker(box, { idea, ask, style, use, width = 768, height = 768 }) {
+// Optional: use: blob => ..., width, height, url: the page to link to when the picture is shared. Needs share.js
+function pictureMaker(box, { idea, ask, style, use, url = SITE, width = 768, height = 768 }) {
   const API = 'https://aihorde.net/api/v2/generate/', NOBODY = '0000000000', START = 'Make the picture';
   const esc = s => String(s).replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';');
   const MODELS = ['AlbedoBase XL (SDXL)', 'AlbedoBase XL 3.1', 'Juggernaut XL'];
@@ -67,12 +67,15 @@ function pictureMaker(box, { idea, ask, style, use, width = 768, height = 768 })
     if (g.censored) throw Error('a safety filter hid this one');
     // keep our own copy, because AI Horde's link stops working after a while
     const file = await fetch(g.img); if (!file.ok) throw Error('the picture could not be loaded');
-    const blob = await file.blob(), img = new Image(width, height), cap = document.createElement('figcaption'), save = document.createElement('a');
+    const blob = await file.blob(), img = new Image(width, height), cap = document.createElement('figcaption'), save = document.createElement('a'), share = document.createElement('button'), place = document.createElement('div');
     img.src = save.href = URL.createObjectURL(blob); img.alt = title;
     save.className = 'btn'; save.textContent = 'Save the picture';
     save.download = (title.toLowerCase().replace(/[^a-z0-9]+/g, '-').slice(0, 80) || 'picture') + '.' + (blob.type.split('/')[1] || 'webp');
     cap.textContent = `${title}. Made by AI Horde volunteer ${g.worker_name} with ${g.model}.`;
-    out.replaceChildren(img, cap, save); out.hidden = false;
+    share.type = 'button'; share.className = 'main-btn primary'; share.textContent = 'Share the picture';
+    const png = await asPng(blob, title);
+    shareButton(share, place, () => ({ kind: 'picture', it: title, url, file: png }));
+    out.replaceChildren(img, cap, share, ' ', save, place); out.hidden = false;
     await use?.(blob);
     said.textContent = use ? 'Your picture is ready, and it is on your card.' : 'Your picture is ready.';
   };

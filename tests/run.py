@@ -7,7 +7,7 @@ PY, APP = sys.executable, "docs/assets/app.js"
 STEPS = [[PY, "build_site.py"], [PY, "build_ai.py"], [PY, "build_offline.py"], [PY, "tests/samebuild.py"],
          [PY, "tests/linkcheck.py"], [PY, "tests/xss_test.py"], [PY, "tests/blocked_test.py"],
          ["node", "tests/sitecount_test.mjs", APP], ["node", "tests/pad_test.mjs", APP],
-         ["node", "tests/padwait_test.mjs", APP]]
+         ["node", "tests/padwait_test.mjs", APP], ["node", "tests/share_test.mjs", "docs/assets/share.js"]]
 
 
 def run(step):

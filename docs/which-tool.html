@@ -31,7 +31,7 @@
   <div class="acts"><button id="find" aria-label="Search"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 4a6 6 0 1 0 0 12 6 6 0 0 0 0-12zM15 15l6 6"/></svg>Search</button><button id="share-open">Share</button><button id="theme">Light</button></div>
 </header>
 <main id="main">
-<article class="doc"><p class="deck"><img src="images/deck-which-tool.jpg" width="1216" height="456" alt="A wall of switches and sockets with a glowing green cable looking for the right plug"></p><div class="title"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M5 5h12l3 2.5-3 2.5H5zM19 12H8l-3 2.5L8 17h11z"/></svg><h1 id="which-tool-for-which-job">Which tool for which job</h1></div>
+<article class="doc"><p class="deck"><img src="images/deck-which-tool.jpg" width="1216" height="456" alt="A wall of switches and sockets with a glowing green cable looking for the right plug" srcset="images/web/deck-which-tool-deee9776-800.webp 800w, images/web/deck-which-tool-deee9776-1216.webp 1216w" sizes="(max-width: 48rem) 60vw, 64rem" fetchpriority="high"></p><div class="title"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M5 5h12l3 2.5-3 2.5H5zM19 12H8l-3 2.5L8 17h11z"/></svg><h1 id="which-tool-for-which-job">Which tool for which job</h1></div>
 <p>A quick guide for people and for AI agents. Links and licence warnings are in <a href="tools.html">TOOLS.md</a>.</p>
 <div class='table'><table><thead><tr><th>Job</th><th>Start with</th><th>If that's not enough</th></tr></thead><tbody>
 <tr><td data-label="Job">Song from your own lyrics</td><td data-label="Start with">Suno</td><td data-label="If that&#x27;s not enough">Udio, or ACE-Step on your own computer</td></tr>
@@ -75,9 +75,7 @@
 <dialog id="share" aria-labelledby="share-title">
   <form method="dialog"><h2 id="share-title">Pass the slop</h2><button>Close</button></form>
   <h3>To people</h3>
-  <p class="row"><button class="main-btn" data-do="send">Send to someone</button><button data-do="link">Copy link</button></p>
-  <p class="row" id="share-to"></p>
-  <p class="said" role="status"></p>
+  <div id="share-people"></div>
   <h3>Let your AI download our Slob</h3>
   <p>Copy this and paste it into any chatbot that can open links. It then knows where everything is.</p>
   <p class="row"><button class="main-btn" data-ai="text">Feed my AI</button><button data-ai="mcp">Copy the connector</button><button data-do="page">Copy this page as text</button></p>
@@ -90,8 +88,8 @@
   <p>My unofficial official membership card. Grok made it in the group chat and said it may be shown here.</p>
   <p class="row"><a class="btn main-btn" href="https://x.com/RecognizesReal">Milscap on X</a><a class="btn" href="membership-card.html">Make your own card</a></p>
 </dialog>
-<script src="assets/search.js" defer></script>
 <script src="assets/makers.js" defer></script>
+<script src="assets/share.js" defer></script>
 <script src="assets/horde.js" defer></script>
 <script src="assets/app.js" defer></script>
 <script src="assets/tips.js" defer></script>

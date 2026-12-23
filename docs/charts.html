@@ -31,7 +31,7 @@
 </header>
 <main id="main">
 <div class="doc" id="charts">
-  <p class="deck"><img src="images/deck-charts.jpg" width="1216" height="456" alt="A neon garage full of green loudspeakers, mixing desks and cables"></p>
+  <p class="deck"><img src="images/deck-charts.jpg" width="1216" height="456" alt="A neon garage full of green loudspeakers, mixing desks and cables" srcset="images/web/deck-charts-3a23e170-800.webp 800w, images/web/deck-charts-3a23e170-1216.webp 1216w" sizes="(max-width: 48rem) 60vw, 64rem" fetchpriority="high"></p>
   <div class="title"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20v-9M12 20V4M19 20v-6M2 20h20"/></svg><h1>Fellowship charts</h1></div>
   <p>Our own stars, from the collab playlist <a href="https://www.youtube.com/playlist?list=PLZc0aQXOYoTE">AI ART(ist)</a>. The order follows YouTube's own numbers. Nobody is paid and nobody votes.</p>
   <p role="status" class="said">Looking for today's numbers…</p>
@@ -66,9 +66,7 @@
 <dialog id="share" aria-labelledby="share-title">
   <form method="dialog"><h2 id="share-title">Pass the slop</h2><button>Close</button></form>
   <h3>To people</h3>
-  <p class="row"><button class="main-btn" data-do="send">Send to someone</button><button data-do="link">Copy link</button></p>
-  <p class="row" id="share-to"></p>
-  <p class="said" role="status"></p>
+  <div id="share-people"></div>
   <h3>Let your AI download our Slob</h3>
   <p>Copy this and paste it into any chatbot that can open links. It then knows where everything is.</p>
   <p class="row"><button class="main-btn" data-ai="text">Feed my AI</button><button data-ai="mcp">Copy the connector</button><button data-do="page">Copy this page as text</button></p>
@@ -81,8 +79,8 @@
   <p>My unofficial official membership card. Grok made it in the group chat and said it may be shown here.</p>
   <p class="row"><a class="btn main-btn" href="https://x.com/RecognizesReal">Milscap on X</a><a class="btn" href="membership-card.html">Make your own card</a></p>
 </dialog>
-<script src="assets/search.js" defer></script>
 <script src="assets/makers.js" defer></script>
+<script src="assets/share.js" defer></script>
 <script src="assets/horde.js" defer></script>
 <script src="assets/app.js" defer></script>
 <script src="assets/tips.js" defer></script>

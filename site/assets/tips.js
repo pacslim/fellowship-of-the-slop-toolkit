@@ -82,7 +82,7 @@ const TIPS = {
   document.body.append(tip);
   const hide = () => {
     clearTimeout(timer); if (!on) return;
-    on.removeAttribute('aria-describedby'); on = null; tip.hidden = true; if (tip.matches(':popover-open')) tip.hidePopover();
+    on.removeAttribute('aria-describedby'); on = null; tip.hidden = true; if (tip.hidePopover && tip.matches(':popover-open')) tip.hidePopover();
   };
   const show = el => {
     hide(); if (!el.isConnected || el.hasAttribute('aria-describedby')) return;

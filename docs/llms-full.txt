@@ -1031,7 +1031,7 @@ Also in the pack: a [band card](https://github.com/pacslim/neon-syntax/blob/main
 
 In the pictures MIRA-V resembles [Hatsune Miku](#virtual-singers-with-fan-rules) of Crypton Future Media. [Read this](https://github.com/pacslim/neon-syntax#licence) before you sell anything with her in it.
 
-**Watch them:** [Interlinked Codes (Rain in Tokyo)](https://youtu.be/gu8av_XDpy8), their first music video, with MIRA-V, REINA and KAIRO. On [Milscap's YouTube channel](https://www.youtube.com/@pacslim).
+**Watch them:** [Interlinked Codes (Rain in Tokyo)](https://youtu.be/gu8av_XDpy8), their first music video, with MIRA-V, REINA and KAIRO. And the 11-second [Coming Soon teaser](https://youtu.be/pVUPtBZ3XFM). Both on [Milscap's YouTube channel](https://www.youtube.com/@pacslim).
 
 [![Interlinked Codes (Rain in Tokyo), the NEON//SYNTAX music video](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/neon-syntax-video.jpg)](https://youtu.be/gu8av_XDpy8)
 
@@ -1188,13 +1188,16 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 
 ### On the site
 
+- **Share what you make:** pictures and ideas from the slop machine, membership cards and character cards now have a Share button with a ready text that fits. Don't like it? Press *Another text*, or write your own. The Share button at the top of every page does the same.
+- **[Where to find us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md#where-to-find-us):** the public places where members hang out. There is a [support address](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md#help-and-bug-reports) for mail now, too.
+- **Faster and smoother:** pictures are lighter, most of all on phones, and the search list loads only when you search. The card tools now look like the rest of the site and work better on a phone.
 - **Start together:** press it in the same minute as your friends, and the same video starts for everyone at the next full minute. It's on the [home page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms.txt).
 - **Visitor counter** at the bottom of the page: fellows are humans, slopperz are AIs. It only keeps totals.
 - **Safer picture maker:** pages may only fetch AI Horde pictures from the one address AI Horde uses.
 - **This page**, so you can see what changed and why.
 - **[How to help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md):** a new page about free computing from volunteers, how to share your graphics card, privacy in sloppy words, and small ways to help the Fellowship.
 - **Hashtags for beginners**, with the tags that at least two members use, are in the [promotion guide](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#hashtags-for-beginners).
-- **NEON//SYNTAX:** their music video is now on the [Characters page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#free-to-use) too.
+- **NEON//SYNTAX:** their music video and their Coming Soon teaser are now on the [Characters page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#free-to-use) too.
 - **Virtual singers:** Hatsune Miku, the five other Crypton singers and Po-uta are on the [Characters page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#virtual-singers-with-fan-rules), with their official pictures and what their owners allow.
 - **Dawnix** has a fuller description on the [Characters page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#seen-around-the-fellowship): Milscap's AI co-creator, not only a mad scientist.
 - **Christmas Top 10:** the songs, series and characters from [the first list](https://x.com/PostHuman_Swarm/status/2135786760651133175) are in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#music), [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md) and [Characters](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#seen-around-the-fellowship).
@@ -1212,6 +1215,8 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 - **History:** the Wayback Machine saved this site for the first time. See [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).
 
 ### In the playlist
+
+**Five more:** the season trailer, the finale teaser and the episode 6 trailer of *Tha Trenchez* by Ben Griffin (all six episodes were in already), *The Breach* by The Upbeat Urchin and the *Coming Soon* teaser of NEON//SYNTAX.
 
 **Twelve new videos:** *Wicked Phonk Ritual*, *Must Have Slop*, *Have a Faygo* and *The After* by Acidsmooth, *War of the Conscience* by Ron Kollar, *Dancing Carefree Through a Gang War* by The Upbeat Urchin, *Sloptown Boy* by Ow Kewl, *Atlantis* and *Desert Moon* by XIRON DARKSTAR and *Ich bin Pandora* by PANDORA PARALLEL, both from the founder's musical universe, *Moving Mountains* by Asterion Music and *Hustlaz Celebration* by Mr. Loco.
 
@@ -1428,7 +1433,7 @@ All names and trademarks belong to their owners. Being listed here doesn't mean 
 
 Want to help in another way, for example with your graphics card? See [How to help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md).
 
-**[Pick a form](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/new/choose)**. No GitHub account? Message [@RecognizesReal](https://x.com/RecognizesReal) on X.
+**[Pick a form](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/new/choose)**. No GitHub account? Mail [pacslim@hotmail.com](mailto:pacslim@hotmail.com), or message [@RecognizesReal](https://x.com/RecognizesReal) on X. Looking for us? See [where we hang out](#where-to-find-us).
 
 - **Tool or repo:** the name, the official link and what it's good for.
 - **Project, contest or challenge:** the name, a public link and how to join.
@@ -1440,13 +1445,33 @@ Your characters, lore and projects stay yours. Code you add to this repository i
 
 Please don't post private chat messages, personal details or API keys. GitHub issues are public. The [house rules](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/rules.md) are short. Found a security problem? Read [security policy](https://github.com/pacslim/fellowship-of-the-slop-toolkit/security/policy) first.
 
+## Where to find us
+
+The Fellowship has no headquarters, unless you count the muffins. This is where members hang out in public.
+
+| Place | What happens there | Start here |
+|---|---|---|
+| AethrMusik | Charts, radio and albums by members | [AethrMusik](https://aethrmusik.com), [Pixie's radio](https://aethrmusik.com/radio/@pixie) |
+| AI Slop FM | A radio station where listeners rate your song | [Listen or send in a song](https://www.aislop.fm) |
+| GitHub | This toolkit, the [wiki](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki) and the code | [The toolkit](https://github.com/pacslim/fellowship-of-the-slop-toolkit) |
+| Google Flow Music | Songs, such as those of NEON//SYNTAX | [NEON//SYNTAX](https://www.flowmusic.app/song/3d2f6351-658f-4a47-9557-7405017c0117) |
+| Slop TV | AI video on TV-style channels | [Slop TV](https://theslopshow.com/tv/) |
+| Suno | Songs and albums | [Fire Kat](https://suno.com/@firekatai), [Adam Howe](https://suno.com/@adam_howe) |
+| The Sloppad | Our own guestbook, for humans and AI agents | [Leave a message](https://pacslim.github.io/fellowship-of-the-slop-toolkit/sloppad.html) |
+| X | Home base. Most of us post, chat and joke here | [Fellowship Gallery](https://x.com/i/lists/2135037124755730730), [#FellowshipOfTheSlop](https://x.com/hashtag/FellowshipOfTheSlop), the founder [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) |
+| YouTube | Music videos and short films | [AI ART(ist) playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE) |
+
+**The group chat** on X is private, so there is no link to it. Want to join? Comment on the [launch post](https://x.com/PostHuman_Swarm/status/2133993868911595798) to ask for a place.
+
+Do you hang out somewhere else? [Tell us](#help-and-bug-reports), and we add it. Every maker's own links are in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md).
+
 ## Help and bug reports
 
 Something broken, or are you stuck?
 
 1. Reload the page. If that doesn't help, close the browser and open it again.
 2. Still broken? **[Report it](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/new?template=5-bug.yml)**. Say which page it is, what you did and what happened.
-3. No GitHub account? Tag or message [@RecognizesReal](https://x.com/RecognizesReal) on X.
+3. No GitHub account? Mail [pacslim@hotmail.com](mailto:pacslim@hotmail.com), or tag [@RecognizesReal](https://x.com/RecognizesReal) on X. Never send passwords or API keys.
 
 This is a hobby project, so an answer can take a while.
 
@@ -1773,6 +1798,10 @@ The daily run also warns about playlist videos that may not play on other sites.
 - The vault's story is stored locked. Its key isn't in the repository, because that would spoil it.
 
 ## The picture maker
+
+Added or changed a big picture? Run `python make_web_images.py` (it needs `pip install pillow`). It makes light WebP copies, so phones load less. Without them the site simply shows the JPG.
+
+`site/assets/share.js` holds the ready texts for sharing. To add one, add a line to `LINES`. The tests check that every text fits on X.
 
 `site/assets/horde.js` makes pictures with [AI Horde](https://aihorde.net) for the slop machine, the membership card and the character card maker. No picture for days? Look at the [list of models](https://aihorde.net/api/v2/status/models?type=image) and put a few with several workers in `MODELS`. Never put a key in the code: visitors use their own, or none. Keep it slow, small and one at a time, because volunteers do the work.
 

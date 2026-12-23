@@ -223,6 +223,34 @@ def render(md, page, index):
     return "\n".join(out)
 
 
+def jpg_size(data):
+    """Width and height from the start of a JPG, so the page keeps the space free while the picture loads."""
+    i = 2
+    while i < len(data) - 9:
+        kind, length = data[i + 1], int.from_bytes(data[i + 2:i + 4], "big")
+        if 0xC0 <= kind <= 0xCF and kind not in (0xC4, 0xC8, 0xCC):
+            return int.from_bytes(data[i + 7:i + 9], "big"), int.from_bytes(data[i + 5:i + 7], "big")
+        i += 2 + length
+
+
+def light(tag):
+    """Gives a picture its size and its light copies from make_web_images.py. Phones pick the small one."""
+    m = re.search(r' src="images/([\w-]+)\.jpg"', tag)
+    f = ROOT / "images" / f"{m[1]}.jpg" if m else None
+    if not f or not f.exists():
+        return tag
+    data, extra = f.read_bytes(), ""
+    if " width=" not in tag and (size := jpg_size(data)):
+        extra += f' width="{size[0]}" height="{size[1]}"'
+    code = hashlib.sha256(data).hexdigest()[:8]
+    copies = sorted((int(c.stem.rsplit("-", 1)[1]), c.name) for c in (ROOT / "images" / "web").glob(f"{m[1]}-{code}-*.webp"))
+    if copies:
+        extra += ' srcset="' + ", ".join(f"images/web/{n} {w}w" for w, n in copies) + '" sizes="(max-width: 48rem) 60vw, 64rem"'
+    if "loading=" not in tag:
+        extra += ' fetchpriority="high"'
+    return tag[:-1] + extra + ">"
+
+
 def frame(page, title, desc, body, extra=""):
     names = {p: n for _, p, n, _ in PAGES} | {"charts": "Charts"}
     menu = "".join(f'<a href="{p}.html"{" aria-current=page" if p == page else ""}>{icon(p)}{names[p]}</a>' for p in MENU)
@@ -234,6 +262,7 @@ def frame(page, title, desc, body, extra=""):
         pic, alt = DECKS[page]
         body = body.replace('<div class="title">', f'<p class="deck"><img src="images/{pic}" width="1216" height="456" alt="{alt}"></p><div class="title">', 1)
     body = re.sub(r"\{\{i:([\w-]+)\}\}", lambda m: icon(m[1]), body)
+    body = re.sub(r"<img [^>]*>", lambda m: light(m[0]), body)
     about = {"@context": "https://schema.org", "@type": "WebPage", "name": title, "description": desc, "url": url, "inLanguage": "en",
              "isPartOf": {"@type": "WebSite", "name": "Fellowship of the Slop: open toolkit", "url": SITE},
              "publisher": {"@type": "Organization", "name": "Weird Science 'N Freakin' Magick (WSFM)", "url": "https://github.com/pacslim"}}
@@ -254,8 +283,7 @@ def main():
         (OUT / d).mkdir(exist_ok=True)
     for f in (ROOT / "site" / "assets").iterdir():
         shutil.copy2(f, OUT / "assets" / f.name)
-    for f in (ROOT / "images").iterdir():
-        shutil.copy2(f, OUT / "images" / f.name)
+    shutil.copytree(ROOT / "images", OUT / "images", dirs_exist_ok=True)
     for md, page, name, desc in PAGES:
         body = render((ROOT / md).read_text("utf-8"), page, index)
         edit = f'<p class="edit"><a href="{REPO}/blob/main/{md}">See this page on GitHub</a></p>'

@@ -31,7 +31,7 @@
   <div class="acts"><button id="find" aria-label="Search"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 4a6 6 0 1 0 0 12 6 6 0 0 0 0-12zM15 15l6 6"/></svg>Search</button><button id="share-open">Share</button><button id="theme">Light</button></div>
 </header>
 <main id="main">
-<article class="doc"><p class="deck"><img src="images/deck-prompts.jpg" width="1216" height="456" alt="An old computer with one bright green blinking cursor, a worn keyboard and a paper cup"></p><div class="title"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v16H3zM7 9l3 3-3 3M13 15h4"/></svg><h1 id="prompts-and-techniques">Prompts and techniques</h1></div>
+<article class="doc"><p class="deck"><img src="images/deck-prompts.jpg" width="1216" height="456" alt="An old computer with one bright green blinking cursor, a worn keyboard and a paper cup" srcset="images/web/deck-prompts-f916e39a-800.webp 800w, images/web/deck-prompts-f916e39a-1216.webp 1216w" sizes="(max-width: 48rem) 60vw, 64rem" fetchpriority="high"></p><div class="title"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v16H3zM7 9l3 3-3 3M13 15h4"/></svg><h1 id="prompts-and-techniques">Prompts and techniques</h1></div>
 <p>What Milscap and Dawnix (WSFM) use themselves. Copy, change and share them. Replace everything between <code>[ ]</code>; <code>{p}</code> is your own description.</p>
 <p><strong>Used</strong> means we made finished work with it. <strong>Tested</strong> means we tried it and wrote down the result. <strong>Not tested</strong> means it is a plan or comes from someone else's instructions.</p>
 <h2 id="1-characters">1. Characters</h2>
@@ -207,9 +207,7 @@ Text:
 <dialog id="share" aria-labelledby="share-title">
   <form method="dialog"><h2 id="share-title">Pass the slop</h2><button>Close</button></form>
   <h3>To people</h3>
-  <p class="row"><button class="main-btn" data-do="send">Send to someone</button><button data-do="link">Copy link</button></p>
-  <p class="row" id="share-to"></p>
-  <p class="said" role="status"></p>
+  <div id="share-people"></div>
   <h3>Let your AI download our Slob</h3>
   <p>Copy this and paste it into any chatbot that can open links. It then knows where everything is.</p>
   <p class="row"><button class="main-btn" data-ai="text">Feed my AI</button><button data-ai="mcp">Copy the connector</button><button data-do="page">Copy this page as text</button></p>
@@ -222,8 +220,8 @@ Text:
   <p>My unofficial official membership card. Grok made it in the group chat and said it may be shown here.</p>
   <p class="row"><a class="btn main-btn" href="https://x.com/RecognizesReal">Milscap on X</a><a class="btn" href="membership-card.html">Make your own card</a></p>
 </dialog>
-<script src="assets/search.js" defer></script>
 <script src="assets/makers.js" defer></script>
+<script src="assets/share.js" defer></script>
 <script src="assets/horde.js" defer></script>
 <script src="assets/app.js" defer></script>
 <script src="assets/tips.js" defer></script>

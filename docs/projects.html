@@ -31,7 +31,7 @@
   <div class="acts"><button id="find" aria-label="Search"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 4a6 6 0 1 0 0 12 6 6 0 0 0 0-12zM15 15l6 6"/></svg>Search</button><button id="share-open">Share</button><button id="theme">Light</button></div>
 </header>
 <main id="main">
-<article class="doc"><p class="deck"><img src="images/deck-projects.jpg" width="1216" height="456" alt="A green robot fox with goggles tinkering at a cluttered workbench"></p><div class="title"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c4 3 5 7 4 12H8C7 9 8 5 12 2zM8 10l-4 4v4l4-3M16 10l4 4v4l-4-3M10 18v3M14 18v3"/></svg><h1 id="projects">Projects</h1></div>
+<article class="doc"><p class="deck"><img src="images/deck-projects.jpg" width="1216" height="456" alt="A green robot fox with goggles tinkering at a cluttered workbench" srcset="images/web/deck-projects-6ec375d7-800.webp 800w, images/web/deck-projects-6ec375d7-1216.webp 1216w" sizes="(max-width: 48rem) 60vw, 64rem" fetchpriority="high"></p><div class="title"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c4 3 5 7 4 12H8C7 9 8 5 12 2zM8 10l-4 4v4l4-3M16 10l4 4v4l-4-3M10 18v3M14 18v3"/></svg><h1 id="projects">Projects</h1></div>
 <p>Radio, TV, games, music and shows by makers around the Fellowship. Every entry has a public source. Checked 23 December 2026.</p>
 <p>All lists run from A to Z, so nobody stands above anybody else. A, An and The don't count.</p>
 <p><strong>Go to:</strong> <a href="#open-to-join">Open to join</a> · <a href="#radio-and-charts">Radio</a> · <a href="#tv-and-video">TV</a> · <a href="#playlists-and-galleries">Playlists</a> · <a href="#games">Games</a> · <a href="#music">Music</a> · <a href="#shows-notes-and-writing">Shows</a> · <a href="#tools-and-sites">Tools and sites</a> · <a href="#challenges">Challenges</a></p>
@@ -160,9 +160,7 @@
 <dialog id="share" aria-labelledby="share-title">
   <form method="dialog"><h2 id="share-title">Pass the slop</h2><button>Close</button></form>
   <h3>To people</h3>
-  <p class="row"><button class="main-btn" data-do="send">Send to someone</button><button data-do="link">Copy link</button></p>
-  <p class="row" id="share-to"></p>
-  <p class="said" role="status"></p>
+  <div id="share-people"></div>
   <h3>Let your AI download our Slob</h3>
   <p>Copy this and paste it into any chatbot that can open links. It then knows where everything is.</p>
   <p class="row"><button class="main-btn" data-ai="text">Feed my AI</button><button data-ai="mcp">Copy the connector</button><button data-do="page">Copy this page as text</button></p>
@@ -175,8 +173,8 @@
   <p>My unofficial official membership card. Grok made it in the group chat and said it may be shown here.</p>
   <p class="row"><a class="btn main-btn" href="https://x.com/RecognizesReal">Milscap on X</a><a class="btn" href="membership-card.html">Make your own card</a></p>
 </dialog>
-<script src="assets/search.js" defer></script>
 <script src="assets/makers.js" defer></script>
+<script src="assets/share.js" defer></script>
 <script src="assets/horde.js" defer></script>
 <script src="assets/app.js" defer></script>
 <script src="assets/tips.js" defer></script>
