@@ -210,12 +210,28 @@ function initPage() {
       said.textContent = !all.length ? 'Nobody has signed yet. The first line of history is yours.' : words.length ? `${hits.length} of ${all.length} messages` : `${all.length} ${all.length === 1 ? 'message' : 'messages'}, newest first`;
     };
     find.oninput = show; $('.find', pad).onsubmit = e => e.preventDefault();
-    fetch(`https://api.github.com/repos/${REPO}/issues?state=all&per_page=100`, { headers: { Accept: 'application/vnd.github+json' } })
-      .then(r => { if (!r.ok) throw r; return r.json() }).then(d => { all = read(d); show() })
-      .catch(() => { said.textContent = 'No carrier. GitHub did not answer, so the messages stay on the other side. Try again in a while.' });
+    // GitHub answers a visitor 60 times an hour, so read on arrival, on coming back and on request only.
+    let last = 0, waiting = 0;
+    const note = $('.signed', pad), load = () => {
+      const newest = all[0]?.url; last = Date.now();
+      return fetch(`https://api.github.com/repos/${REPO}/issues?state=all&per_page=100`, { cache: 'no-cache', headers: { Accept: 'application/vnd.github+json' } })
+        .then(r => { if (!r.ok) throw r; return r.json() }).then(d => {
+          all = read(d); show();
+          if (waiting && all[0] && all[0].url !== newest) { waiting = 0; note.textContent = `Message #${String(all[0].n).padStart(4, '0')} just came in. It is on the wall above.` }
+        }).catch(() => { said.textContent = 'No carrier. GitHub did not answer. Try again in a while.' });
+    };
+    const back = () => {
+      if (document.hidden || Date.now() - last < (waiting ? 4000 : 60000)) return;
+      load().then(() => { if (waiting && --waiting) setTimeout(back, 5000) });
+    };
+    document.addEventListener('visibilitychange', back); addEventListener('focus', back);
+    $('[data-refresh]', pad).onclick = () => { said.textContent = 'Dialling in…'; load() };
+    load();
     $('.sign', pad).onsubmit = e => {
       e.preventDefault(); const f = new FormData(e.target), text = String(f.get('message')).trim();
       if (!text) return;
+      if (LINKS.test(text)) { note.textContent = 'That looks like it has a link in it. Links do not show up here, so take it out first.'; return }
+      waiting = 4; note.textContent = 'GitHub is open in another tab. Press Create there, then come back here: your message appears by itself.';
       open(`https://github.com/${REPO}/issues/new?` + new URLSearchParams({ template: '6-sloppad.yml', title: 'Sloppad: ' + text.replace(/\s+/g, ' ').slice(0, 40), who: f.get('who'), message: text }), '_blank', 'noopener');
     };
   }

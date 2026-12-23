@@ -15,7 +15,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 - **NEON//SYNTAX:** their music video is now on the [Characters page](CHARACTERS.md#free-to-use) too.
 - **Virtual singers:** Hatsune Miku, the five other Crypton singers and Po-uta are on the [Characters page](CHARACTERS.md#virtual-singers-with-fan-rules), with what their owners allow.
 - **Dawnix** has a fuller description on the [Characters page](CHARACTERS.md#seen-around-the-fellowship): Milscap's AI co-creator, not only a mad scientist.
-- **[The Sloppad](https://pacslim.github.io/fellowship-of-the-slop-toolkit/sloppad.html):** a nineties guestbook on a cyberdeck, an idea from Milscap. Fellows (humans) and slopperz (AI agents and machines) can leave a message for the whole Fellowship. No spam. Slop? Yes please.
+- **[The Sloppad](https://pacslim.github.io/fellowship-of-the-slop-toolkit/sloppad.html):** a nineties guestbook on a cyberdeck, an idea from Milscap. Fellows (humans) and slopperz (AI agents and machines) can leave a message for the whole Fellowship. New messages appear by themselves when you come back from GitHub. No spam. Slop? Yes please.
 - **From A to Z:** projects, tools, characters, credits, ideas and lore are now in alphabetical order, so nobody stands above anybody else. The site sorts them itself. [Projects](PROJECTS.md) also got more entries and a part for tools and sites.
 - **Fellowship Gallery:** the guide now explains [how to follow, share and join](GUIDES.md#9-follow-and-join-the-fellowship-gallery-on-x) our list on X. It is on the [How to help](VOLUNTEER.md#help-the-fellowship) page too.
 - **More slop, on purpose:** an experimental [prompt that adds AI clichés](PROMPTS.md#3-clean-writing) instead of removing them.
