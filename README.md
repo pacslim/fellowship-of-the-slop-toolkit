@@ -12,6 +12,7 @@ Free tools, prompts, guides, projects and lore for people who make art, music, v
 |---|---|
 | [Tool finder](https://pacslim.github.io/fellowship-of-the-slop-toolkit/tools.html) | Filter over 100 tools and places by job, licence or "runs on your own computer" |
 | [Slop machine](https://pacslim.github.io/fellowship-of-the-slop-toolkit/) | Spin a picture idea when you're stuck |
+| [NEON//SYNTAX](https://pacslim.github.io/neon-syntax/) | Four virtual idols you may use: character cards, sheets, lore, lyrics and prompts |
 | [Membership card maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html) | Your own number, title and picture. After an idea by [@OwKewl](https://x.com/OwKewl/status/2135375642485268569) |
 | [Character card maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/tavern_card_maker.html) | Puts a character inside a picture for SillyTavern and similar apps |
 | [Card converter](https://pacslim.github.io/fellowship-of-the-slop-toolkit/platform_converter.html) | Splits a card into fields, ready to paste |
@@ -28,7 +29,7 @@ They run in your browser. Your pictures and characters are not uploaded.
 | [GUIDES.md](GUIDES.md) | Consistent characters, music, video, promotion and AI teamwork |
 | [PROJECTS.md](PROJECTS.md) | Radio, TV, games, music and challenges. Several are [open to join](PROJECTS.md#open-to-join) |
 | [LORE.md](LORE.md) | HOME ∞, Admiral Grok, the AI Multiverse and the Great Muffin War |
-| [CHARACTERS.md](CHARACTERS.md) | MIRA-V, REINA and KAIRO are [free to use](CHARACTERS.md#free-to-use) |
+| [CHARACTERS.md](CHARACTERS.md) | Four [free characters](CHARACTERS.md#free-to-use) with cards, lore and lyrics, and who made the others |
 | [HISTORY.md](HISTORY.md) | How the Fellowship began, with a source for every step |
 | [IDEAS.md](IDEAS.md) | What we would like to build next |
 | [CREDITS.md](CREDITS.md) | Who made what, and where the information comes from |
@@ -48,9 +49,9 @@ The Fellowship was started on X by [@PostHuman_Swarm](https://x.com/PostHuman_Sw
 Use, change and share it, also commercially, as long as you keep the credit.
 
 - **Code** of the website and tools: [MIT](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE)
-- **Our own texts**, including MIRA-V, REINA and KAIRO: [CC BY 4.0](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE-CC-BY). Credit: *Milscap, WSFM*, with a link to this page
+- **Our own texts**, including the characters of NEON//SYNTAX: [CC BY 4.0](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE-CC-BY). Credit: *Milscap, WSFM*, with a link to this page
 
-**Not included:** the pictures, the fonts (they have [their own licence](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/site/assets/FONT-LICENCES.txt)), quotes, and the names, characters, lore and projects of others. Those belong to their makers, so ask them first. Dawnix isn't included either.
+**Not included:** the pictures in this repository, the fonts (they have [their own licence](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/site/assets/FONT-LICENCES.txt)), quotes, and the names, characters, lore and projects of others. Those belong to their makers, so ask them first. Dawnix isn't included either.
 
 ## Privacy
 

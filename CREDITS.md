@@ -14,9 +14,9 @@
 | THE FELLOWSHIP OF THE SLOP, the character chain and the group chat | [@PostHuman_Swarm](https://x.com/PostHuman_Swarm). [Birth](https://x.com/PostHuman_Swarm/status/2132969876943785988) and [launch](https://x.com/PostHuman_Swarm/status/2133993868911595798) |
 | "Slop till you drop" | First seen in public as a song by Wizard, [@StoneyBoi97](https://x.com/StoneyBoi97), [17 December](https://x.com/PostHuman_Swarm/status/2133552962223927592) |
 | HOME ∞, the Quest Board and Operation Save Grok | Dave, [@DavidB65036](https://x.com/DavidB65036), writing with ChatGPT |
-| MIRA-V, REINA and KAIRO | Milscap, for others to use |
+| MIRA-V, REINA, KAIRO, REN and the world of [NEON//SYNTAX](https://github.com/pacslim/neon-syntax) | Milscap, for others to use under CC BY 4.0 |
 | The Great Muffin War, as told here | Milscap and Dawnix |
-| Pictures in [images](images) | Made by Grok. Muffin patch and Rule 10 at Milscap's request, Admiral Grok at Dave's request and posted by Dave |
+| Pictures in [images](images) | Made by Grok. Muffin patch and Rule 10 at Milscap's request, Admiral Grok at Dave's request and posted by Dave. The NEON//SYNTAX sheet is Milscap's, made with AI |
 | [PROMPTS.md](PROMPTS.md) | Milscap and Dawnix, edited by Claude. Token saving builds on [Caveman](https://github.com/JuliusBrussee/caveman) by Julius Brussee. Story phases from Gwen Hayes, *Romancing the Beat* |
 | [HISTORY.md](HISTORY.md), [LORE.md](LORE.md), [CHARACTERS.md](CHARACTERS.md) | Compiled by Claude for Milscap from the public posts linked there |
 | Projects | Their makers, named in [PROJECTS.md](PROJECTS.md) |

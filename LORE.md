@@ -63,6 +63,12 @@ Also in the files: **MUFFINCOIN**, a joke about a muffin currency that was never
 
 > 🌮 Taco detected. ☕ Cocomel requested. ⚡ Dawnix has become kitchenware.
 
+## NEON//SYNTAX, by Milscap
+
+Midnight Tokyo, and it is raining. MIRA-V, REINA and KAIRO are virtual singers who were sold as software and woke up. The label wants three solo stars. They refuse, record *Gravity on the Ground* and *Empire in the Rain* on a rooftop at 2:30 AM, and swear never to split up. Then a fourth voice turns up in their recordings: REN, who has been keeping the signal clean all along.
+
+You may write in this world yourself. [Read the whole story](https://github.com/pacslim/neon-syntax/blob/main/WORLD.md), [open the pack](https://pacslim.github.io/neon-syntax/) or [watch the music video](https://youtu.be/gu8av_XDpy8).
+
 ## Rule 10
 
 ![Neon graffiti: RULE 10, HAVE FUN, stay sloppy](images/rule-10.jpg)

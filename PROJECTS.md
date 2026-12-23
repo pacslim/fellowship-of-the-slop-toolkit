@@ -8,6 +8,7 @@ Radio, TV, games, music and shows by makers around the Fellowship. Every entry h
 
 | Project | By | How to join |
 |---|---|---|
+| [NEON//SYNTAX open character pack](https://pacslim.github.io/neon-syntax/) | Milscap, [@RecognizesReal](https://x.com/RecognizesReal) | Four virtual idols with cards, lore, lyrics and prompts. Use them in your work, or draw the first portrait of REN. |
 | [AI Multiverse: Crisis of Infinite Slop](https://x.com/FadetoDustAi/status/2134182462569975887) | Fade to Dust, [@FadetoDustAi](https://x.com/FadetoDustAi) | A crossover trailer full of other makers' characters. Bring your hero or villain. The full rules are linked in the post. |
 | [Familiars music video](https://x.com/TheWitchSaphire/status/2134022241406902547) | [@TheWitchSaphire](https://x.com/TheWitchSaphire) | Have a familiar, bot or companion? Reply with a reference sheet to say yes. |
 | [The Quest Board](https://x.com/DavidB65036/status/2132992230315155477) | Dave, [@DavidB65036](https://x.com/DavidB65036) | 61 ideas you may take, change or ignore. |
@@ -55,6 +56,7 @@ Radio, TV, games, music and shows by makers around the Fellowship. Every entry h
 
 | Project | By | What it is |
 |---|---|---|
+| [Interlinked Codes (Rain in Tokyo)](https://youtu.be/gu8av_XDpy8) | Milscap | Music video by the virtual idols of [NEON//SYNTAX](https://pacslim.github.io/neon-syntax/). |
 | [Rap Matrix Rewired](https://music.amazon.com/albums/B0H11595ZX) | Mr. Loco, [@locdasmoke](https://x.com/locdasmoke) | West Coast rap album set in a fictional cyber world, with a [music video](https://youtu.be/Zzz8phoqPkI). |
 | [Where the Road Becomes the Sky](https://suno.com/album/caa06040-0880-43b1-a774-6ce83fdb9a7b) | Adam Howe, [@DjLaunchpad](https://x.com/DjLaunchpad) | Album of psychedelic blues and prog rock. [Announcement](https://x.com/DjLaunchpad/status/2135495195521421707). |
 | [Fade to Dust](https://www.youtube.com/@FadetoDustAimusic) | [@FadetoDustAi](https://x.com/FadetoDustAi) | Fictional AI rock band with vampires and heartbreak. |

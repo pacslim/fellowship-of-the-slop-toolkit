@@ -2,31 +2,22 @@
 
 ## Free to use
 
-Milscap shares these three members of **NEON//SYNTAX** for your games, art and music. Keep the fixed details so they stay recognisable, and credit *Milscap, WSFM*.
+Milscap shares the characters of **NEON//SYNTAX** for your games, art, music and stories. Credit *Milscap, WSFM*.
 
-### MIRA-V: lead synth and vocals
-- **Vibe:** expressive, bright cyber-idol energy
-- **Hair:** long translucent cyan-and-teal twin-tails, glowing 16-bit equalizer clips, sleek headphones
-- **Outfit:** white-and-teal cyber-idol vest with holographic sleeves, dark pleated mini-skirt, thigh-high cyber boots
-- **Gear:** keytar or synth station
+![Turnaround sheet with MIRA-V, REINA and KAIRO from the front, at an angle and from the back](images/neon-syntax.jpg)
 
-### REINA: lead guitar and husky vocals
-- **Vibe:** gritty, grounded rocker
-- **Hair:** long crimson-and-burgundy high ponytail with layered bangs, dark choker
-- **Outfit:** dark charcoal and crimson cyber-rock jacket with subtle shoulder armour, fingerless gloves, distressed dark cargo or rock pants
-- **Gear:** crimson electric guitar and amp
+**[Open the NEON//SYNTAX pack](https://pacslim.github.io/neon-syntax/)** · [Download everything](https://github.com/pacslim/neon-syntax/archive/refs/heads/main.zip) · [GitHub](https://github.com/pacslim/neon-syntax)
 
-### KAIRO: drum pads and bilingual J-rap
-- **Vibe:** cool, rhythmic, streetwise
-- **Hair:** sleek violet-and-indigo high braids or ponytail with subtle neon accents
-- **Outfit:** cropped violet and charcoal streetwear jacket, dark utility cargo pants with straps, fingerless gloves
-- **Gear:** drum pad controller
+| Character | Who | Look | Card |
+|---|---|---|---|
+| **MIRA-V** | 22, synth and vocals. Radiant, earnest, easily flustered | Long translucent cyan-and-teal twin-tails, equalizer hair clips, white-and-teal vest with holographic sleeves | [PNG](https://github.com/pacslim/neon-syntax/blob/main/cards/mira-v.png) · [JSON](https://github.com/pacslim/neon-syntax/blob/main/cards/mira-v.json) |
+| **REINA** | 25, guitar and vocals. Sharp, dry, protective | Long crimson high ponytail, charcoal and crimson rock jacket with shoulder armour, crimson guitar | [PNG](https://github.com/pacslim/neon-syntax/blob/main/cards/reina.png) · [JSON](https://github.com/pacslim/neon-syntax/blob/main/cards/reina.json) |
+| **KAIRO** | 23, drum pads and rap. Cool, rhythmic, streetwise | Violet-and-indigo high braids, cropped violet jacket, cargo pants with straps, drum pads | [PNG](https://github.com/pacslim/neon-syntax/blob/main/cards/kairo.png) · [JSON](https://github.com/pacslim/neon-syntax/blob/main/cards/kairo.json) |
+| **REN** | 24, the phantom fourth voice. Calm, observant, loyal | Black hair with electric-blue highlights, obsidian and cobalt jacket with glowing seams | [PNG](https://github.com/pacslim/neon-syntax/blob/main/cards/ren.png) · [JSON](https://github.com/pacslim/neon-syntax/blob/main/cards/ren.json) |
 
-**Prompt to start with**
+Also in the pack: a [band card](https://github.com/pacslim/neon-syntax/blob/main/cards/neon-syntax.png), a [lorebook](https://github.com/pacslim/neon-syntax/tree/main/lorebook), [character sheets](https://github.com/pacslim/neon-syntax/blob/main/CHARACTERS.md), [the world](https://github.com/pacslim/neon-syntax/blob/main/WORLD.md), [lyrics](https://github.com/pacslim/neon-syntax/blob/main/LYRICS.md), [picture and video prompts](https://github.com/pacslim/neon-syntax/blob/main/PROMPTS.md), a [storyboard](https://github.com/pacslim/neon-syntax/blob/main/STORYBOARD.md) and a [press kit](https://github.com/pacslim/neon-syntax/blob/main/PRESS_KIT.md).
 
-```
-[MIRA-V | REINA | KAIRO], adult, [paste the hair, outfit and gear lines above], [pose or action], [place], neon cyberpunk concert lighting, clean anime line art, full body, no text, no logo
-```
+In the pictures MIRA-V resembles Hatsune Miku of Crypton Future Media. [Read this](https://github.com/pacslim/neon-syntax#licence) before you sell anything with her in it.
 
 ## Seen around the Fellowship
 

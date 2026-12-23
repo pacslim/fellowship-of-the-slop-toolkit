@@ -25,6 +25,8 @@ VOICE (3 sample lines):
 ARC (how they change):
 ```
 
+A finished example with sheets, cards and prompts: [NEON//SYNTAX](https://github.com/pacslim/neon-syntax).
+
 ### Character card for people and for the AI · used
 ```
 Part 1, for people: name, title (Name | dilemma), greeting with a scene, a hook and a choice, example dialogue after <START>.
