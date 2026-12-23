@@ -980,12 +980,16 @@
        },
        {
         "Tool": "Ginger",
-        "Good for": "Making character cards on Windows",
-        "Cost": "Open source, MIT",
+        "Good for": "Making and editing character cards on Windows, offline. Has over 150 ready building blocks, lorebooks and a converter. Download",
+        "Cost": "Free, open source, MIT",
         "links": [
          {
           "text": "Ginger",
           "url": "https://github.com/DominaeDev/ginger"
+         },
+         {
+          "text": "Download",
+          "url": "https://github.com/DominaeDev/ginger/releases"
          }
         ]
        },
@@ -1428,6 +1432,17 @@
         ]
        },
        {
+        "Tool": "Tavern Card Maker",
+        "Good for": "Putting a character inside a picture for SillyTavern, Ginger, Chub and RisuAI. Nothing to install",
+        "Cost": "Free",
+        "links": [
+         {
+          "text": "Tavern Card Maker",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/tavern_card_maker.html"
+         }
+        ]
+       },
+       {
         "Tool": "WSFM Magick Lab",
         "Good for": "Thirteen apps for divination, correspondences, light and sound. Code",
         "Cost": "Free",
@@ -1709,7 +1724,7 @@
     {
      "heading": "Character card for people and for the AI · used",
      "level": 3,
-     "text": "```\nPart 1, for people: name, title (Name | dilemma), greeting with a scene, a hook and a choice, example dialogue after <START>.\nPart 2, for the AI, short key=value lines: age, job, look, pet, likes+, dislikes-, never!, consent, memory.\nUse {{char}} and {{user}} everywhere except in the name field. Lorebook keywords have 3 or more letters.\n```",
+     "text": "```\nPart 1, for people: name, title (Name | dilemma), greeting with a scene, a hook and a choice, example dialogue after <START>.\nPart 2, for the AI, short key=value lines: age, job, look, pet, likes+, dislikes-, never!, consent, memory.\nUse {{char}} and {{user}} everywhere except in the name field. Lorebook keywords have 3 or more letters.\n```\n\n**Turn it into a card:** use our [Tavern Card Maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/tavern_card_maker.html) in your browser, or [Ginger](https://github.com/DominaeDev/ginger), a free, open source card editor for Windows that works offline.",
      "tables": []
     },
     {
@@ -3708,7 +3723,7 @@
     {
      "heading": "Shared by other fellows",
      "level": 3,
-     "text": "These makers wrote in public that you may use their characters. Read the post first, credit the maker, and ask before you sell anything.\n\n\n**What the makers wrote:** Saphire: [\"feel free to use them they all love adventures\"](https://x.com/TheWitchSaphire/status/2133384808197915102). PurpleDraGoth: [feel free to copy them for roleplay, comics and the like](https://x.com/PurpleDraGoth/status/2129986723472159173). Joshua: [\"feel free to use him\"](https://x.com/Renkasha/status/2126113233929179459) and [\"feel free to use her\"](https://x.com/Renkasha/status/2126114680896622792).\n\nThe small pictures are cut from their sheets. The sheets show poses, faces and often colours, so you can give them to your picture maker as a reference. Want to chat with one? Make a card with our [character card maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/tavern_card_maker.html).",
+     "text": "These makers wrote in public that you may use their characters. Read the post first, credit the maker, and ask before you sell anything.\n\n\n**What the makers wrote:** Saphire: [\"feel free to use them they all love adventures\"](https://x.com/TheWitchSaphire/status/2133384808197915102). PurpleDraGoth: [feel free to copy them for roleplay, comics and the like](https://x.com/PurpleDraGoth/status/2129986723472159173). Joshua: [\"feel free to use him\"](https://x.com/Renkasha/status/2126113233929179459) and [\"feel free to use her\"](https://x.com/Renkasha/status/2126114680896622792).\n\nThe small pictures are cut from their sheets. The sheets show poses, faces and often colours, so you can give them to your picture maker as a reference. Want to chat with one? Make a card with our [Tavern Card Maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/tavern_card_maker.html), or offline on Windows with the open source [Ginger](https://github.com/DominaeDev/ginger).",
      "tables": [
       [
        {
@@ -4657,7 +4672,7 @@
     {
      "heading": "On the site",
      "level": 3,
-     "text": "- **More places to find us:** Instagram, Spotify and TikTok are now in [Where to find us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md#where-to-find-us), with a thread where creators share their links.\n- **Christmas Top 10:** \"Influencers and Slaves\" by iNSo, number 6, is now in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#music), so the whole list is there.\n- **Prompts fill themselves in:** type your text in the box above a prompt, and *Copy* puts it in the right place. Before, Grok got an empty `{p}` and wrote a love story about it.",
+     "text": "- **More places to find us:** Instagram, Spotify and TikTok are now in [Where to find us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md#where-to-find-us), with a thread where creators share their links.\n- **Christmas Top 10:** \"Influencers and Slaves\" by iNSo, number 6, is now in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#music), so the whole list is there.\n- **Prompts fill themselves in:** type your text in the box above a prompt, and *Copy* puts it in the right place. Before, Grok got an empty `{p}` and wrote a love story about it.\n- **For card makers:** our [Tavern Card Maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/tavern_card_maker.html) and [Ginger](https://github.com/DominaeDev/ginger), an open source editor that works offline, are now easier to find in [Tools](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#characters-and-games), [Prompts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/prompts.md) and [Characters](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md).",
      "tables": []
     },
     {

@@ -47,7 +47,7 @@ These makers wrote in public that you may use their characters. Read the post fi
 
 **What the makers wrote:** Saphire: ["feel free to use them they all love adventures"](https://x.com/TheWitchSaphire/status/2133384808197915102). PurpleDraGoth: [feel free to copy them for roleplay, comics and the like](https://x.com/PurpleDraGoth/status/2129986723472159173). Joshua: ["feel free to use him"](https://x.com/Renkasha/status/2126113233929179459) and ["feel free to use her"](https://x.com/Renkasha/status/2126114680896622792).
 
-The small pictures are cut from their sheets. The sheets show poses, faces and often colours, so you can give them to your picture maker as a reference. Want to chat with one? Make a card with our [character card maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/tavern_card_maker.html).
+The small pictures are cut from their sheets. The sheets show poses, faces and often colours, so you can give them to your picture maker as a reference. Want to chat with one? Make a card with our [Tavern Card Maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/tavern_card_maker.html), or offline on Windows with the open source [Ginger](https://github.com/DominaeDev/ginger).
 
 ### Virtual singers with fan rules
 

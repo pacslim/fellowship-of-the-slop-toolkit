@@ -34,6 +34,8 @@ Part 2, for the AI, short key=value lines: age, job, look, pet, likes+, dislikes
 Use {{char}} and {{user}} everywhere except in the name field. Lorebook keywords have 3 or more letters.
 ```
 
+**Turn it into a card:** use our [Tavern Card Maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/tavern_card_maker.html) in your browser, or [Ginger](https://github.com/DominaeDev/ginger), a free, open source card editor for Windows that works offline.
+
 ### Voice · not tested
 ```
 Adult [age, gender], [warm | steady | grounded] voice, clear diction, short sample, not an imitation of a real person.

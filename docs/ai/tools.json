@@ -574,8 +574,8 @@
    "category": "Characters and games",
    "name": "Ginger",
    "url": "https://github.com/DominaeDev/ginger",
-   "good_for": "Making character cards on Windows",
-   "cost": "Open source, MIT"
+   "good_for": "Making and editing character cards on Windows, offline. Has over 150 ready building blocks, lorebooks and a converter. Download",
+   "cost": "Free, open source, MIT"
   },
   {
    "category": "Characters and games",
@@ -791,6 +791,13 @@
    "name": "Still to Loop",
    "url": "https://github.com/pacslim/still-to-loop",
    "good_for": "Turning a still picture into a looping animation",
+   "cost": "Free"
+  },
+  {
+   "category": "Our own free tools",
+   "name": "Tavern Card Maker",
+   "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/tavern_card_maker.html",
+   "good_for": "Putting a character inside a picture for SillyTavern, Ginger, Chub and RisuAI. Nothing to install",
    "cost": "Free"
   },
   {

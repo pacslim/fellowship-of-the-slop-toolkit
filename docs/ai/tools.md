@@ -134,7 +134,7 @@ The AI Horde runs on volunteers' computers. **[How it works, and how you can hel
 | [Chub](https://chub.ai) | Finding and sharing character cards. Has adult content | Free plan |
 | [Dialogic](https://github.com/dialogic-godot/dialogic) | Conversations and visual novels in Godot | Open source, MIT |
 | [Dialogue Manager](https://github.com/nathanhoad/godot_dialogue_manager) | Conversations in Godot games | Open source, MIT |
-| [Ginger](https://github.com/DominaeDev/ginger) | Making character cards on Windows | Open source, MIT |
+| [Ginger](https://github.com/DominaeDev/ginger) | Making and editing character cards on Windows, offline. Has over 150 ready building blocks, lorebooks and a converter. [Download](https://github.com/DominaeDev/ginger/releases) | Free, open source, MIT |
 | [Godot](https://godotengine.org) | Making games | Free, open source |
 | [RisuAI](https://github.com/kwaroran/RisuAI) | Character chats, another way to test your cards | Open source, GPL-3.0 |
 | [SillyTavern](https://github.com/SillyTavern/SillyTavern) | Character chats with your own model | Open source, AGPL-3.0 |
@@ -205,6 +205,7 @@ Made by Milscap (WSFM). They run in your browser or on your own computer.
 | [Hatchlands](https://pacslim.github.io/hatchlands/) | A small artificial-life game: hatch, teach and raise creatures. [Code](https://github.com/pacslim/hatchlands) | Free, open source, LGPL-2.1 |
 | [Second Life and OpenSim scripts](https://github.com/pacslim/Secondlife-s-LSL-Scripts) | Characters who chat in your own OpenSim world | Free |
 | [Still to Loop](https://github.com/pacslim/still-to-loop) | Turning a still picture into a looping animation | Free |
+| [Tavern Card Maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/tavern_card_maker.html) | Putting a character inside a picture for SillyTavern, Ginger, Chub and RisuAI. Nothing to install | Free |
 | [WSFM Magick Lab](https://pacslim.github.io/wsfm-magick-lab/) | Thirteen apps for divination, correspondences, light and sound. [Code](https://github.com/pacslim/wsfm-magick-lab) | Free |
 
 ## Bonus: repos for characters and prompts
