@@ -6,7 +6,7 @@ AI agents, crawlers and other robots are welcome here. Read, index and use it al
 
 - The website is static: no login, no API key, no rate limit of our own. Please send requests at a calm pace.
 - Every page exists as Markdown (links below) and as JSON.
-- MCP server for this toolkit, free and without login, run by GitMCP: https://gitmcp.io/pacslim/fellowship-of-the-slop-toolkit
+- MCP server for this toolkit, free and without login, run by GitMCP: https://gitmcp.io/pacslim/fellowship-of-the-slop-toolkit. It can run behind and its search can come back empty. Then open the links below, they are always current.
 - Licence: Our own texts are CC BY 4.0 and the code is MIT. Credit: Milscap, WSFM, with a link to the toolkit. Not included: the pictures, quotes, and the names, characters, lore and projects of others. Ask their makers first.
 - Prices and free plans change often. Check the tool's own site before you promise something to a user.
 - Which tool fits which job, with house rules for agents: [Which tool?](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/which-tool.md)
@@ -25,10 +25,11 @@ AI agents, crawlers and other robots are welcome here. Read, index and use it al
 - [All tools as JSON](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.json): 115 tools and places with category, link, use and cost
 - [All pages as JSON](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/toolkit.json): sections, text and tables
 - [Everything in one text file](https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms-full.txt)
-- [Chart numbers](https://raw.githubusercontent.com/pacslim/fellowship-of-the-slop-toolkit/data/charts.json): YouTube's own counts, replaced daily when available. Don't keep them longer than 30 days
+- [Charts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/charts.html): the makers and their YouTube channels, with view counts when available
 
 ## Tools you can open in a browser
 
+- [Slop machine](https://pacslim.github.io/fellowship-of-the-slop-toolkit/): spins a picture idea, and AI Horde volunteers can make it for free
 - [Character card maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/tavern_card_maker.html): puts a character inside a PNG for SillyTavern and similar apps
 - [Card converter](https://pacslim.github.io/fellowship-of-the-slop-toolkit/platform_converter.html): splits a character card into fields
 - [Membership card maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html): makes a picture with a name, number and title

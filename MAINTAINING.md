@@ -66,3 +66,7 @@ The daily run uses about 35 of the 10,000 free units. The makers are listed in `
 ## Hover tips
 
 The short explanations that appear when you point at a button are in `site/assets/tips.js`, one line each. Phones have no hover, so nothing important may be in a tip only.
+
+## The visitor counter
+
+`counter/` holds a small Cloudflare Worker that keeps two numbers: fellows (humans) and slobbers (AIs that say who they are). It stores nothing about visitors. To start it, run `npx wrangler deploy` in that folder and put the address it gives you in `COUNTER` in `site/assets/app.js`. While `COUNTER` is empty, the counter is off. Once it has an address, `llms.txt` and `robots.txt` also ask AIs politely to sign in as a slobber. Crawlers read the `robots.txt` in the repository `pacslim.github.io`, so copy the line there too.

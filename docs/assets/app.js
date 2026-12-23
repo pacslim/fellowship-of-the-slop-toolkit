@@ -117,6 +117,18 @@ addEventListener('click', e => {
   e.preventDefault(); e.stopImmediatePropagation(); badge.showModal(); $('video', badge).play().catch(() => {});
 });
 
+// footer: the year keeps itself up to date
+const year = new Date().getFullYear(); if (year > 2026) $('[data-years]').textContent = '2026–' + year;
+// visitor counter (folder counter): the address of our own counter, empty means off. One count per visit, nothing else
+const COUNTER = '';
+if (COUNTER && location.origin === new URL(SITE).origin) {
+  let seen; try { seen = sessionStorage.counted; sessionStorage.counted = 1 } catch {}
+  fetch(COUNTER + (navigator.webdriver ? '/slobber' : '/'), { method: seen ? 'GET' : 'POST', credentials: 'omit', referrerPolicy: 'no-referrer' }).then(r => r.ok ? r.json() : Promise.reject()).then(n => {
+    const p = $('[data-count]'), say = (k, one) => `${n[k].toLocaleString('en')} ${n[k] === 1 ? one : k}`;
+    p.textContent = `${say('fellows', 'fellow')} (humans) and ${say('slobbers', 'slobber')} (AIs) came by. We count visits and keep nothing else.`; p.hidden = false;
+  }).catch(() => {});
+}
+
 // small helpers and a bit of slime
 const stored = k => { try { return localStorage[k] } catch {} }, store = (k, v) => { try { localStorage[k] = v } catch {} };
 function drip() {
