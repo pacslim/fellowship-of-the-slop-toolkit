@@ -218,7 +218,9 @@ def main():
             index.append([page, "", title.split(" · ")[0], desc])
         frame(page, title, desc, body)
     for f in sorted((ROOT / "tools").glob("*.html"), key=lambda f: f.name):
-        shutil.copy2(f, OUT / f.name)
+        # shared scripts go inside, so every tool stays one file
+        page = re.sub(r'<script src="\.\./site/assets/([\w.-]+)"></script>', lambda m: "<script>\n" + (ROOT / "site" / "assets" / m[1]).read_text("utf-8") + "</script>", f.read_text("utf-8"))
+        (OUT / f.name).write_text(page, "utf-8", newline="\n")
         index.append([f.stem, "", re.search(r"<title>(.*?)</title>", f.read_text("utf-8"))[1], "Free tool that runs in your browser."])
     (OUT / "assets" / "search.js").write_text("window.INDEX=" + json.dumps(index, ensure_ascii=False, separators=(",", ":")), "utf-8", newline="\n")
     makers = json.loads((ROOT / "charts" / "makers.json").read_text("utf-8"))

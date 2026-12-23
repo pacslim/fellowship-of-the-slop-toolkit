@@ -109,6 +109,8 @@ Put them in one shared folder and give them simple rules.
 3. Points, called kudos, give you priority. You earn them by helping, for example by sharing your graphics card.
 4. Check the licence of the model you picked.
 5. Never publish your API key.
+6. Pictures made without an account are shared, with their prompt, with [LAION](https://laion.ai/about/), a non-profit that makes open datasets for AI research.
+7. Short on kudos? PM pacslim ([Milscap on X](https://x.com/RecognizesReal)) for a chance to get some. Send your AI Horde username, never your key.
 
 ## 8. Listen to and join the YouTube playlist
 

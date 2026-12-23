@@ -18,7 +18,7 @@ main { max-width:1100px; margin:auto; padding:12px 16px 40px; display:grid; grid
 .panel { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:14px; }
 label { display:block; font-weight:600; font-size:13px; margin:12px 0 4px; }
 label small { font-weight:400; color:var(--muted); }
-input[type=text], textarea { width:100%; padding:8px 10px; border:1px solid var(--line); border-radius:8px; background:transparent; color:var(--ink); font:inherit; }
+input[type=text], input[type=password], textarea { width:100%; padding:8px 10px; border:1px solid var(--line); border-radius:8px; background:transparent; color:var(--ink); font:inherit; }
 textarea { min-height:90px; resize:vertical; }
 textarea.big { min-height:220px; }
 .preview { width:100%; aspect-ratio: 2/3; border:1px dashed var(--line); border-radius:10px; display:grid; place-items:center; overflow:hidden; background:var(--bg); color:var(--muted); text-align:center; }
@@ -31,18 +31,20 @@ button.primary { background:var(--accent); color:var(--accent-ink); border-color
 .status { margin-top:10px; font-size:13px; white-space:pre-wrap; }
 .status.ok { color:var(--ok); } .status.warn { color:var(--warn); }
 .count { float:right; font-weight:400; color:var(--muted); font-size:12px; }
+.horde figure { margin:12px 0; } .horde img { width:100%; height:auto; border-radius:10px; display:block; } .horde .btn { color:var(--accent); } .horde a { color:var(--accent); } .horde .small { font-size:13px; color:var(--muted); }
 details { margin-top:12px; } summary { cursor:pointer; font-weight:600; }
 </style>
 </head>
 <body>
 <header>
   <h1>Tavern Card Maker</h1>
-  <p>Puts a character inside a picture (V2 card) for SillyTavern, Ginger, Chub, RisuAI and similar. Everything runs in your browser; nothing is uploaded. <a href="index.html" style="color:var(--accent)">Back to the toolkit</a></p>
+  <p>Puts a character inside a picture (V2 card) for SillyTavern, Ginger, Chub, RisuAI and similar. Your card stays in your browser. Only Make the picture sends something: the description you type there. <a href="index.html" style="color:var(--accent)">Back to the toolkit</a></p>
 </header>
 <main>
   <section class="panel">
     <div class="preview" id="preview">Pick an image<br><small>png, jpg, webp</small></div>
     <label class="filebtn">Choose image<input type="file" id="img" accept="image/*"></label>
+    <details><summary>No image? Make one for free</summary><div id="horde"></div></details>
     <label class="filebtn">Open existing card<input type="file" id="loadcard" accept="image/png,application/json"></label>
     <label class="filebtn">Add lorebook (JSON)<input type="file" id="lore" accept="application/json"></label>
     <div class="status" id="lorestatus"></div>
@@ -72,6 +74,101 @@ details { margin-top:12px; } summary { cursor:pointer; font-weight:600; }
     </details>
   </section>
 </main>
+<script>
+// Makes a picture with AI Horde: volunteers lend out their graphics cards. Used by the slop machine and the card makers.
+// One small picture at a time, asked for slowly. Terms: https://aihorde.net/terms
+// pictureMaker(box, { idea: () => ({ title, prompt }) })          uses your prompt, or
+// pictureMaker(box, { ask: 'Example', style: 'Portrait' })        shows a field to describe the picture
+// Optional: use: blob => ..., width, height
+function pictureMaker(box, { idea, ask, style, use, width = 768, height = 768 }) {
+  const API = 'https://aihorde.net/api/v2/generate/', NOBODY = '0000000000', START = 'Make the picture';
+  const MODELS = ['AlbedoBase XL (SDXL)', 'AlbedoBase XL 3.1', 'Juggernaut XL'];
+  box.classList.add('horde');
+  box.innerHTML = `${ask ? `<label>Describe the picture <input type="text" data-ask maxlength="300" autocomplete="off" placeholder="${ask}"></label>` : ''}
+  <button type="button">${START}</button>
+  <p class="said status" role="status"></p>
+  <figure hidden></figure>
+  <p class="small">Free, and made by volunteers of the <a href="https://aihorde.net">AI Horde</a>, who lend out their graphics cards. You need to be 13 or older, and the pictures are not for NFTs.${ask ? ' Keep it friendly, and leave out real people and private details.' : ''} Without your own key, your prompt and picture are also shared with LAION.</p>
+  <details>
+    <summary>What is LAION, and how do I wait less?</summary>
+    <p><strong><a href="https://laion.ai/about/">LAION</a></strong> is a non-profit that makes open datasets for AI research: big collections of pictures with descriptions, which AI models learn from. AI Horde shares every picture made without an account with them, together with its prompt.</p>
+    <p><strong>Wait less:</strong> <a href="https://aihorde.net/register">get a free AI Horde key</a> and paste it here. With your own key we ask AI Horde not to share your picture with LAION.</p>
+    <label>Your AI Horde key <input type="password" data-key autocomplete="off" spellcheck="false" placeholder="Empty is fine, you just wait longer"></label>
+    <p>The key goes only to AI Horde. This page does not save it, so you paste it again next time.</p>
+    <p><strong>Need kudos?</strong> Those are the points that move you up the queue. PM pacslim (<a href="https://x.com/RecognizesReal">Milscap on X</a>), who might share some. Send your AI Horde username with its number, like Name#1234, and never your key.</p>
+  </details>`;
+  const at = s => box.querySelector(s), button = at('button'), said = at('.said'), out = at('figure');
+  let job = null;
+
+  const horde = async (path, key, method = 'GET', body) => {
+    const r = await fetch(API + path, { method, body: body && JSON.stringify(body), headers: { apikey: key, 'Content-Type': 'application/json', 'Client-Agent': 'fellowship-of-the-slop-toolkit:1:https://github.com/pacslim/fellowship-of-the-slop-toolkit' } });
+    const d = await r.json().catch(() => ({}));
+    if (!r.ok) throw Object.assign(Error(d.message || 'error ' + r.status), { status: r.status });
+    return d;
+  };
+  const drop = j => { horde('status/' + j.id, j.key, 'DELETE').catch(() => {}) };
+  const minutes = s => s < 90 ? 'about a minute' : `about ${Math.round(s / 60)} minutes`;
+
+  const wait = async j => {
+    for (let pause = 5, misses = 0; ;) {
+      if (!j.stop) await new Promise(r => { j.wake = r; setTimeout(r, pause * 1000) });
+      if (j.stop || !box.isConnected) { j.stop = true; return drop(j) }
+      let c;
+      try { c = await horde('check/' + j.id, j.key); misses = 0 }
+      catch (e) {
+        if (e.status === 404) throw Error('the request expired before a volunteer was free');
+        if (++misses > 4) throw e;
+        pause = 20; continue;
+      }
+      if (j.stop) return drop(j);
+      if (c.faulted) throw Error('a volunteer computer gave up');
+      if (c.is_possible === false) { drop(j); throw Error('no volunteer has the right model running now') }
+      if (c.done) return true;
+      said.textContent = c.processing ? 'A volunteer is making your picture now.' : `In the queue at place ${c.queue_position}, ${minutes(c.wait_time)} to go. Keep this page open.`;
+      pause = Math.min(20, Math.max(6, c.wait_time / 5));
+    }
+  };
+
+  const make = async (j, { title, prompt }) => {
+    said.textContent = 'Asking the volunteers.';
+    const own = j.key !== NOBODY;
+    j.id = (await horde('async', j.key, 'POST', {
+      prompt: prompt + ' ### text, watermark, logo, blurry',
+      params: { width, height, steps: 20, n: 1, cfg_scale: 7, sampler_name: 'k_euler_a', karras: true },
+      nsfw: false, censor_nsfw: true, r2: true, shared: !own, models: MODELS
+    })).id;
+    if (!await wait(j)) return;
+    const g = (await horde('status/' + j.id, j.key)).generations?.[0];
+    if (!g) throw Error('no picture came back');
+    if (g.censored) throw Error('a safety filter hid this one');
+    // keep our own copy, because AI Horde's link stops working after a while
+    const file = await fetch(g.img); if (!file.ok) throw Error('the picture could not be loaded');
+    const blob = await file.blob(), img = new Image(width, height), cap = document.createElement('figcaption'), save = document.createElement('a');
+    img.src = save.href = URL.createObjectURL(blob); img.alt = title;
+    save.className = 'btn'; save.textContent = 'Save the picture';
+    save.download = (title.toLowerCase().replace(/[^a-z0-9]+/g, '-').slice(0, 80) || 'picture') + '.' + (blob.type.split('/')[1] || 'webp');
+    cap.textContent = `${title}. Made by AI Horde volunteer ${g.worker_name} with ${g.model}.`;
+    out.replaceChildren(img, cap, save); out.hidden = false;
+    await use?.(blob);
+    said.textContent = use ? 'Your picture is ready, and it is on your card.' : 'Your picture is ready.';
+  };
+
+  button.onclick = async () => {
+    if (job) { job.stop = true; job.wake?.(); said.textContent = 'Stopping.'; return }
+    const words = ask && at('[data-ask]').value.trim();
+    if (ask && !words) { said.textContent = 'Describe the picture first.'; return at('[data-ask]').focus() }
+    const j = job = { key: at('[data-key]').value.trim() || NOBODY };
+    button.textContent = 'Stop';
+    try {
+      await make(j, ask ? { title: words, prompt: `${style}. ${words.replaceAll('###', '')}` } : idea());
+      if (j.stop) said.textContent = 'Stopped.';
+    } catch (e) {
+      said.textContent = e.name === 'TypeError' ? 'AI Horde cannot be reached. Check your connection and try again.' : `That did not work: ${e.message.replace(/\.$/, '')}. Try again later.`;
+    }
+    job = null; button.textContent = START;
+  };
+}
+</script>
 <script>
 const $ = id => document.getElementById(id);
 let imgBitmap = null, loreBook = null, loadedExtensions = {};
@@ -129,9 +226,11 @@ function status(msg, cls) { $('status').textContent = msg; $('status').className
 function download(blob, name) { const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name; a.click(); setTimeout(()=>URL.revokeObjectURL(a.href), 5000); }
 const safe = s => (s || 'card').replace(/[^\w\- ()]+/g,'').trim().replace(/\s+/g,'_');
 
-$('img').addEventListener('change', async e => { const f = e.target.files[0]; if (!f) return;
+const setImage = async f => {
   imgBitmap = await createImageBitmap(f); $('preview').innerHTML = ''; const im = new Image(); im.src = URL.createObjectURL(f); $('preview').appendChild(im);
-  status(`Image: ${imgBitmap.width}×${imgBitmap.height}`, 'ok'); });
+  status(`Image: ${imgBitmap.width}×${imgBitmap.height}`, 'ok'); };
+$('img').addEventListener('change', e => e.target.files[0] && setImage(e.target.files[0]));
+pictureMaker($('horde'), { width: 640, height: 960, ask: 'A red-haired space pilot in a worn leather jacket', style: 'Character portrait, one subject, detailed, strong lighting', use: setImage });
 
 $('lore').addEventListener('change', async e => { const f = e.target.files[0]; if (!f) return;
   try { const j = JSON.parse(await f.text()); loreBook = stLoreToBook(j, f.name.replace(/\.json$/i,'')); $('lorestatus').textContent = `Lorebook "${loreBook.name}": ${loreBook.entries.length} entries`; $('lorestatus').className='status ok'; }

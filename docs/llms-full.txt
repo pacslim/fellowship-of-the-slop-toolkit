@@ -624,6 +624,8 @@ Put them in one shared folder and give them simple rules.
 3. Points, called kudos, give you priority. You earn them by helping, for example by sharing your graphics card.
 4. Check the licence of the model you picked.
 5. Never publish your API key.
+6. Pictures made without an account are shared, with their prompt, with [LAION](https://laion.ai/about/), a non-profit that makes open datasets for AI research.
+7. Short on kudos? PM pacslim ([Milscap on X](https://x.com/RecognizesReal)) for a chance to get some. Send your AI Horde username, never your key.
 
 ## 8. Listen to and join the YouTube playlist
 
@@ -991,6 +993,7 @@ These are general suggestions. Ideas that members shared only in private aren't 
 | Pictures in [images](https://github.com/pacslim/fellowship-of-the-slop-toolkit/tree/main/images) | Made by Grok. Muffin patch and Rule 10 at Milscap's request, Admiral Grok at Dave's request and posted by Dave. Membership cards 0001 and 0000 were made at Milscap's request. Dawnix on card 0001 is Milscap's. The crew on the History page comes from the [launch post](https://x.com/PostHuman_Swarm/status/2133993868911595798) by @PostHuman_Swarm, and its characters belong to their makers. The NEON//SYNTAX sheet, the Fellowship Gallery banner and the playlist cover are Milscap's, made with AI. The grungy strips above the pages were made by WSFM on [AI Horde](https://aihorde.net), with computers lent by volunteers |
 | [PROMPTS.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/prompts.md) | Milscap and Dawnix, edited by Claude. Token saving builds on [Caveman](https://github.com/JuliusBrussee/caveman) by Julius Brussee. Story phases from Gwen Hayes, *Romancing the Beat* |
 | [HISTORY.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md), [LORE.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md), [CHARACTERS.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md) | Compiled by Claude for Milscap from the public posts linked there |
+| Pictures from the slop machine | Volunteers of the [AI Horde](https://aihorde.net), named under each picture |
 | Projects | Their makers, named in [PROJECTS.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md) |
 
 Several tips came from members in private conversation. They are not named here. If one is yours and you want credit, [let us know](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md).
@@ -1142,3 +1145,7 @@ The daily run uses about 35 of the 10,000 free units. The makers are listed in `
 - Remove somebody's part when they ask.
 - The pictures, and the names, characters and lore of others, belong to their makers. Ask before you use them somewhere else.
 - The vault's story is stored locked. Its key isn't in the repository, because that would spoil it.
+
+## The picture maker
+
+`site/assets/horde.js` makes pictures with [AI Horde](https://aihorde.net) for the slop machine, the membership card and the character card maker. No picture for days? Look at the [list of models](https://aihorde.net/api/v2/status/models?type=image) and put a few with several workers in `MODELS`. Never put a key in the code: visitors use their own, or none. Keep it slow, small and one at a time, because volunteers do the work.

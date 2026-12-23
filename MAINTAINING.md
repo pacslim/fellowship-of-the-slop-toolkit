@@ -58,3 +58,7 @@ The daily run uses about 35 of the 10,000 free units. The makers are listed in `
 - Remove somebody's part when they ask.
 - The pictures, and the names, characters and lore of others, belong to their makers. Ask before you use them somewhere else.
 - The vault's story is stored locked. Its key isn't in the repository, because that would spoil it.
+
+## The picture maker
+
+`site/assets/horde.js` makes pictures with [AI Horde](https://aihorde.net) for the slop machine, the membership card and the character card maker. No picture for days? Look at the [list of models](https://aihorde.net/api/v2/status/models?type=image) and put a few with several workers in `MODELS`. Never put a key in the code: visitors use their own, or none. Keep it slow, small and one at a time, because volunteers do the work.

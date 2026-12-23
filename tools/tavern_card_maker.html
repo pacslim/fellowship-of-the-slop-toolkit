@@ -18,7 +18,7 @@ main { max-width:1100px; margin:auto; padding:12px 16px 40px; display:grid; grid
 .panel { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:14px; }
 label { display:block; font-weight:600; font-size:13px; margin:12px 0 4px; }
 label small { font-weight:400; color:var(--muted); }
-input[type=text], textarea { width:100%; padding:8px 10px; border:1px solid var(--line); border-radius:8px; background:transparent; color:var(--ink); font:inherit; }
+input[type=text], input[type=password], textarea { width:100%; padding:8px 10px; border:1px solid var(--line); border-radius:8px; background:transparent; color:var(--ink); font:inherit; }
 textarea { min-height:90px; resize:vertical; }
 textarea.big { min-height:220px; }
 .preview { width:100%; aspect-ratio: 2/3; border:1px dashed var(--line); border-radius:10px; display:grid; place-items:center; overflow:hidden; background:var(--bg); color:var(--muted); text-align:center; }
@@ -31,18 +31,20 @@ button.primary { background:var(--accent); color:var(--accent-ink); border-color
 .status { margin-top:10px; font-size:13px; white-space:pre-wrap; }
 .status.ok { color:var(--ok); } .status.warn { color:var(--warn); }
 .count { float:right; font-weight:400; color:var(--muted); font-size:12px; }
+.horde figure { margin:12px 0; } .horde img { width:100%; height:auto; border-radius:10px; display:block; } .horde .btn { color:var(--accent); } .horde a { color:var(--accent); } .horde .small { font-size:13px; color:var(--muted); }
 details { margin-top:12px; } summary { cursor:pointer; font-weight:600; }
 </style>
 </head>
 <body>
 <header>
   <h1>Tavern Card Maker</h1>
-  <p>Puts a character inside a picture (V2 card) for SillyTavern, Ginger, Chub, RisuAI and similar. Everything runs in your browser; nothing is uploaded. <a href="index.html" style="color:var(--accent)">Back to the toolkit</a></p>
+  <p>Puts a character inside a picture (V2 card) for SillyTavern, Ginger, Chub, RisuAI and similar. Your card stays in your browser. Only Make the picture sends something: the description you type there. <a href="index.html" style="color:var(--accent)">Back to the toolkit</a></p>
 </header>
 <main>
   <section class="panel">
     <div class="preview" id="preview">Pick an image<br><small>png, jpg, webp</small></div>
     <label class="filebtn">Choose image<input type="file" id="img" accept="image/*"></label>
+    <details><summary>No image? Make one for free</summary><div id="horde"></div></details>
     <label class="filebtn">Open existing card<input type="file" id="loadcard" accept="image/png,application/json"></label>
     <label class="filebtn">Add lorebook (JSON)<input type="file" id="lore" accept="application/json"></label>
     <div class="status" id="lorestatus"></div>
@@ -72,6 +74,7 @@ details { margin-top:12px; } summary { cursor:pointer; font-weight:600; }
     </details>
   </section>
 </main>
+<script src="../site/assets/horde.js"></script>
 <script>
 const $ = id => document.getElementById(id);
 let imgBitmap = null, loreBook = null, loadedExtensions = {};
@@ -129,9 +132,11 @@ function status(msg, cls) { $('status').textContent = msg; $('status').className
 function download(blob, name) { const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name; a.click(); setTimeout(()=>URL.revokeObjectURL(a.href), 5000); }
 const safe = s => (s || 'card').replace(/[^\w\- ()]+/g,'').trim().replace(/\s+/g,'_');
 
-$('img').addEventListener('change', async e => { const f = e.target.files[0]; if (!f) return;
+const setImage = async f => {
   imgBitmap = await createImageBitmap(f); $('preview').innerHTML = ''; const im = new Image(); im.src = URL.createObjectURL(f); $('preview').appendChild(im);
-  status(`Image: ${imgBitmap.width}×${imgBitmap.height}`, 'ok'); });
+  status(`Image: ${imgBitmap.width}×${imgBitmap.height}`, 'ok'); };
+$('img').addEventListener('change', e => e.target.files[0] && setImage(e.target.files[0]));
+pictureMaker($('horde'), { width: 640, height: 960, ask: 'A red-haired space pilot in a worn leather jacket', style: 'Character portrait, one subject, detailed, strong lighting', use: setImage });
 
 $('lore').addEventListener('change', async e => { const f = e.target.files[0]; if (!f) return;
   try { const j = JSON.parse(await f.text()); loreBook = stLoreToBook(j, f.name.replace(/\.json$/i,'')); $('lorestatus').textContent = `Lorebook "${loreBook.name}": ${loreBook.entries.length} entries`; $('lorestatus').className='status ok'; }

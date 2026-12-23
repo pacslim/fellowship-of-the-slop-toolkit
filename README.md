@@ -22,13 +22,13 @@ Free tools, prompts, guides, projects and lore for people who make art, music, v
 |---|---|
 | [Tool finder](https://pacslim.github.io/fellowship-of-the-slop-toolkit/tools.html) | Filter over 100 tools and places by job, licence or "runs on your own computer" |
 | [Fellowship charts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/charts.html) | Our own makers, sorted by YouTube's view counts |
-| [Slop machine](https://pacslim.github.io/fellowship-of-the-slop-toolkit/) | Spin a picture idea when you're stuck |
+| [Slop machine](https://pacslim.github.io/fellowship-of-the-slop-toolkit/) | Spin a picture idea when you're stuck, and let AI Horde volunteers make it |
 | [NEON//SYNTAX](https://pacslim.github.io/neon-syntax/) | Four virtual idols you may use: character cards, sheets, lore, lyrics and prompts |
 | [Membership card maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html) | Your own number, title and picture. After an idea by [@OwKewl](https://x.com/OwKewl/status/2135375642485268569) |
 | [Character card maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/tavern_card_maker.html) | Puts a character inside a picture for SillyTavern and similar apps |
 | [Card converter](https://pacslim.github.io/fellowship-of-the-slop-toolkit/platform_converter.html) | Splits a card into fields, ready to paste |
 
-They run in your browser. Your pictures and characters are not uploaded. The whole site also fits in [one file](https://github.com/pacslim/fellowship-of-the-slop-toolkit/raw/main/docs/fellowship-offline.html) that works without internet: press the download button on that page and open the file in your browser.
+They run in your browser. Your pictures and characters are not uploaded. Only Make the picture sends your prompt, to the volunteers of [AI Horde](https://aihorde.net). The whole site also fits in [one file](https://github.com/pacslim/fellowship-of-the-slop-toolkit/raw/main/docs/fellowship-offline.html) that works without internet: press the download button on that page and open the file in your browser.
 
 ## Read
 

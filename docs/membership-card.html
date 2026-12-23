@@ -32,7 +32,7 @@
 <div class="wide">
   <p class="deck"><img src="images/deck-card.jpg" width="1216" height="456" alt="A blank club card with green slime over one corner, between coins, a spray can and a cassette"></p>
   <h1>Make your membership card</h1>
-  <p>Pick your own number, invent your own title. The idea comes from <a href="https://x.com/OwKewl/status/2135375642485268569">@OwKewl</a>. Your picture stays on your own device.</p>
+  <p>Pick your own number, invent your own title. The idea comes from <a href="https://x.com/OwKewl/status/2135375642485268569">@OwKewl</a>. A picture you pick yourself stays on your own device.</p>
   <div class="cardmaker">
     <form id="member">
       <label>Name<input name="name" maxlength="28" placeholder="Your name" autocomplete="off"></label>
@@ -44,6 +44,8 @@
     </form>
     <canvas id="card" width="1200" height="750" role="img" aria-label="Preview of your membership card"></canvas>
   </div>
+  <h2>No picture? Let the volunteers make one</h2>
+  <div data-horde></div>
   <h2 id="milscap">Milscap's own card</h2>
   <figure class="owncard"><video src="images/milscap-card.mp4" poster="images/milscap-card.jpg" width="854" height="480" muted loop playsinline controls autoplay aria-label="Membership card 0001 of the Fellowship of the Slop: Milscap / Pacslim, WSFM Imago, Dawnix Lab. Slime drips over the card, a taco pulses and Dawnix makes a peace sign"></video><figcaption>The unofficial official version, made by Grok in the group chat and shown with permission. Grok gave himself <a href="lore.html#grok-member-0000">number 0000</a>. Find <a href="https://x.com/RecognizesReal">Milscap on X</a>.</figcaption></figure>
 </div>
@@ -52,7 +54,7 @@
 <footer>
   <p>Free tools, guides and stories, by and for people who make things with AI.</p>
   <nav><a href="which-tool.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M5 5h12l3 2.5-3 2.5H5zM19 12H8l-3 2.5L8 17h11z"/></svg>Which tool?</a><a href="ideas.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M8 15c-2-2-3-3-3-6a7 7 0 0 1 14 0c0 3-1 4-3 6z"/></svg>Ideas</a><a href="credits.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20L4 12a5 5 0 0 1 8-6 5 5 0 0 1 8 6z"/></svg>Credits</a><a href="contributing.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M4 12h16"/></svg>Join in</a><a href="rules.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3 9-8 11-5-2-8-6-8-11V5zM8 12l3 3 5-6"/></svg>House rules</a><a href="maintaining.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10H7zM10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4"/></svg>Keep it running</a><a href="https://github.com/pacslim/fellowship-of-the-slop-toolkit">Code on GitHub</a><a href="https://x.com/i/lists/2135037124755730730">Fellowship Gallery on X</a><a href="https://github.com/pacslim">More by WSFM</a><a href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms.txt">For AI agents</a><a class="taco" href="vault.html" aria-label="A suspicious taco" title="Just a taco">🌮</a></nav>
-  <p class="small">Started by <a href="membership-card.html#milscap">Milscap</a> (<a href="https://x.com/RecognizesReal">on X</a>) and Dawnix (<a href="https://github.com/pacslim">WSFM</a>). Code: <a href="https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE">MIT</a>. Our own texts: <a href="https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE-CC-BY">CC BY 4.0</a>. Names and characters belong to their makers. This site sets no cookies and has no trackers. The YouTube player on the charts page only loads when you press it.</p>
+  <p class="small">Started by <a href="membership-card.html#milscap">Milscap</a> (<a href="https://x.com/RecognizesReal">on X</a>) and Dawnix (<a href="https://github.com/pacslim">WSFM</a>). Code: <a href="https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE">MIT</a>. Our own texts: <a href="https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE-CC-BY">CC BY 4.0</a>. Names and characters belong to their makers. This site sets no cookies and has no trackers. The YouTube player on the charts page only loads when you press it. We only contact <a href="https://aihorde.net/privacy">AI Horde</a> when you press Make the picture.</p>
 </footer>
 <dialog id="search" aria-label="Search">
   <form method="dialog"><input type="search" id="q" placeholder="Search tools, prompts, guides and lore" autocomplete="off" aria-label="Search"><button>Close</button></form>
@@ -76,6 +78,7 @@
 </dialog>
 <script src="assets/search.js" defer></script>
 <script src="assets/makers.js" defer></script>
+<script src="assets/horde.js" defer></script>
 <script src="assets/app.js" defer></script>
 </body>
 </html>

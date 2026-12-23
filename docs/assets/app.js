@@ -151,7 +151,8 @@ function initPage() {
     };
     const pick = (a, not) => { let v; do v = a[Math.floor(Math.random() * a.length)]; while (v === not); return v };
     const reels = $('.reels', machine), text = $('code', machine), now = {};
-    const show = () => text.textContent = `${now.Who[0].toUpperCase() + now.Who.slice(1)} ${now.Does} ${now.Where}. Style: ${now.Style}. One clear subject, strong lighting, readable as a small picture, no text, no logo.`;
+    const idea = () => `${now.Who[0].toUpperCase() + now.Who.slice(1)} ${now.Does} ${now.Where}`;
+    const show = () => text.textContent = `${idea()}. Style: ${now.Style}. One clear subject, strong lighting, readable as a small picture, no text, no logo.`;
     for (const k in R) {
       now[k] = pick(R[k]); const b = document.createElement('button'); b.className = 'reel'; b.setAttribute('aria-pressed', false);
       b.innerHTML = `<b>${k}<i></i></b><span></span>`; $('span', b).textContent = now[k]; b.dataset.k = k;
@@ -165,6 +166,9 @@ function initPage() {
       $$('.reel', machine).forEach(b => { if (b.getAttribute('aria-pressed') !== 'true') $('span', b).textContent = now[b.dataset.k] = pick(R[b.dataset.k], now[b.dataset.k]) }); show(); check();
     };
     $('[data-copy]', machine).onclick = e => copy(text.textContent, e.target);
+
+    // horde.js makes the picture
+    pictureMaker($('[data-horde]', machine), { idea: () => ({ title: `${idea()}, ${now.Style}`, prompt: `${now.Style}. ${idea()}. One clear subject, strong lighting` }) });
   }
 
   // membership card
@@ -196,6 +200,10 @@ function initPage() {
     };
     $('#motto').onchange = draw; form.oninput = draw;
     $('#photo').onchange = async e => { const f = e.target.files[0]; pic = f ? await createImageBitmap(f).catch(() => null) : null; draw() };
+    pictureMaker($('[data-horde]'), {
+      ask: 'A purple raccoon in a neon hoodie', style: 'Character portrait, face and shoulders, one subject, bold colours, neon light',
+      use: async b => { pic = await createImageBitmap(b); draw() }
+    });
     form.onsubmit = e => { e.preventDefault(); cv.toBlob(b => { const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = 'fellowship-card.png'; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000) }) };
     form.elements.number.value = String(Math.floor(Math.random() * 9999)).padStart(4, '0');
     draw(); Promise.all([document.fonts.load('60px Wet'), document.fonts.load('30px Atkinson')]).then(draw);
