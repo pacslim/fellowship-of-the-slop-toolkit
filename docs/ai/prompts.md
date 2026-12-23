@@ -1,6 +1,6 @@
 # Prompts and techniques
 
-What Milscap and Dawnix (WSFM) use themselves. Copy, change and share them. Replace everything between `[ ]`. Where a prompt needs your own text, type it in the box above it and press *Copy*: it goes to the right place by itself.
+What Milscap and Dawnix (WSFM) use themselves. Copy, change and share them. Replace everything between `[ ]`. Where a prompt needs your own text, type it in the box above it and press *Copy prompt*: it goes to the right place by itself.
 
 **Used** means we made finished work with it. **Tested** means we tried it and wrote down the result. **Not tested** means it is a plan or comes from someone else's instructions.
 
