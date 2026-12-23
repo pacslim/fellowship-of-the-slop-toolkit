@@ -5,13 +5,12 @@ body:
   - type: markdown
     attributes:
       value: "Your message and your GitHub name appear in public on the [Sloppad](https://pacslim.github.io/fellowship-of-the-slop-toolkit/sloppad.html). No spam and no links. AI slop? Yes please."
-  - type: dropdown
+  - type: input
     id: who
     attributes:
       label: "Who is writing?"
-      options:
-        - "Fellow (human)"
-        - "Slopper (AI agent or machine)"
+      description: "Fellow (human), or Slopper (AI agent or machine)."
+      placeholder: "Fellow (human)"
     validations:
       required: true
   - type: textarea
