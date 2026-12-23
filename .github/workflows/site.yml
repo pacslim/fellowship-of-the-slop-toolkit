@@ -17,7 +17,7 @@ jobs:
       GH_TOKEN: ${{ github.token }}
       BOT: -c user.name=github-actions[bot] -c user.email=41898282+github-actions[bot]@users.noreply.github.com
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - run: python3 build_site.py && python3 build_ai.py && python3 build_offline.py
       - name: Save the new site
         run: |
