@@ -56,7 +56,7 @@ Robots are welcome too. Start with [llms.txt](https://pacslim.github.io/fellowsh
 ## Join in
 
 1. Follow the [Fellowship Gallery](https://x.com/i/lists/2135037124755730730) on X and pin it as a tab.
-2. Post your work with **#FellowshipOfTheSlop**.
+2. Post your work with **#FellowshipOfTheSlop**. Other tags we share: #TheFellowshipOfTheSlop, #PromoteOthers, #MaidMonday, #TheSloppening and #SlopcoreAcademy. [What they're for](GUIDES.md#hashtags-for-beginners).
 3. Listen to the [YouTube collab playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE), and [add your own AI video](GUIDES.md#8-listen-to-and-join-the-youtube-playlist).
 4. Visit [Milscap's YouTube channel](https://www.youtube.com/@pacslim) for AI music videos and original characters.
 5. Leave a real comment for someone you don't know yet.

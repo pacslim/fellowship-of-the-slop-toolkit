@@ -1929,52 +1929,89 @@
     {
      "heading": "Hashtags for beginners",
      "level": 3,
-     "text": "A hashtag is a word with # in front of it, such as #FellowshipOfTheSlop. It's a label that you can click. Click it and you see posts from everyone who used the same label, also from people you don't follow. That's how strangers find your work, and how you find theirs.\n\n1. Write it as one word, without spaces: #PromoteOthers, not #Promote Others.\n2. Capitals make no difference to the search, but they're easier to read, also for screen readers.\n3. Use one to three that really fit. A long row of them looks like spam.\n4. Click the tag now and then, and leave a real comment on something you like. That helps more than any tag.\n\nThese are the tags we share: each was used in public by at least two members. Checked on 23 December 2026.\n\n\nA tag doesn't guarantee viewers. It only opens the door.\n\nAnd remember [rule 10](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/rules.md): **have fun**. Promoting is optional. Making something just for fun is always enough.",
+     "text": "A hashtag is a word with # in front of it, such as #FellowshipOfTheSlop. It's a label that you can click. Click it and you see posts from everyone who used the same label, also from people you don't follow. That's how strangers find your work, and how you find theirs.\n\n1. Write it as one word, without spaces: #PromoteOthers, not #Promote Others.\n2. Capitals make no difference to the search, but they're easier to read, also for screen readers.\n3. Use one to three that really fit. A long row of them looks like spam.\n4. Click the tag now and then, and leave a real comment on something you like. That helps more than any tag.\n\nThese are the tags we share: each was used in public by at least two members. Checked on 23 December 2026.\n\nThe tag itself opens X, where most of the posts are. GitHub finds projects that mention the tag, and Web uses DuckDuckGo.\n\n\nA tag doesn't guarantee viewers. It only opens the door.\n\nAnd remember [rule 10](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/rules.md): **have fun**. Promoting is optional. Making something just for fun is always enough.",
      "tables": [
       [
        {
         "Hashtag": "#FellowshipOfTheSlop",
         "Use it for": "Anything you make or share with the Fellowship",
+        "Search elsewhere": "GitHub · Web",
         "links": [
          {
           "text": "#FellowshipOfTheSlop",
           "url": "https://x.com/hashtag/FellowshipOfTheSlop"
+         },
+         {
+          "text": "GitHub",
+          "url": "https://github.com/search?q=FellowshipOfTheSlop+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories"
+         },
+         {
+          "text": "Web",
+          "url": "https://duckduckgo.com/?q=%22FellowshipOfTheSlop%22"
          }
         ]
        },
        {
         "Hashtag": "#TheFellowshipOfTheSlop",
         "Use it for": "The same, with \"The\". The one above is used far more",
+        "Search elsewhere": "GitHub · Web",
         "links": [
          {
           "text": "#TheFellowshipOfTheSlop",
           "url": "https://x.com/hashtag/TheFellowshipOfTheSlop"
+         },
+         {
+          "text": "GitHub",
+          "url": "https://github.com/search?q=TheFellowshipOfTheSlop+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories"
+         },
+         {
+          "text": "Web",
+          "url": "https://duckduckgo.com/?q=%22TheFellowshipOfTheSlop%22"
          }
         ]
        },
        {
         "Hashtag": "#PromoteOthers",
         "Use it for": "Putting someone else in the spotlight",
+        "Search elsewhere": "GitHub · Web",
         "links": [
          {
           "text": "#PromoteOthers",
           "url": "https://x.com/hashtag/PromoteOthers"
+         },
+         {
+          "text": "GitHub",
+          "url": "https://github.com/search?q=PromoteOthers+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories"
+         },
+         {
+          "text": "Web",
+          "url": "https://duckduckgo.com/?q=%22PromoteOthers%22"
          }
         ]
        },
        {
         "Hashtag": "#MaidMonday",
         "Use it for": "Maid pictures on Monday. A wider trend on X that members join",
+        "Search elsewhere": "GitHub · Web",
         "links": [
          {
           "text": "#MaidMonday",
           "url": "https://x.com/hashtag/MaidMonday"
+         },
+         {
+          "text": "GitHub",
+          "url": "https://github.com/search?q=MaidMonday+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories"
+         },
+         {
+          "text": "Web",
+          "url": "https://duckduckgo.com/?q=%22MaidMonday%22"
          }
         ]
        },
        {
         "Hashtag": "#TheSloppening",
         "Use it for": "The Sloppening, started by Azhati",
+        "Search elsewhere": "GitHub · Web",
         "links": [
          {
           "text": "#TheSloppening",
@@ -1983,46 +2020,90 @@
          {
           "text": "The Sloppening",
           "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-sloppening-started-by-azhati"
+         },
+         {
+          "text": "GitHub",
+          "url": "https://github.com/search?q=TheSloppening+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories"
+         },
+         {
+          "text": "Web",
+          "url": "https://duckduckgo.com/?q=%22TheSloppening%22"
          }
         ]
        },
        {
         "Hashtag": "#SlopcoreAcademy",
         "Use it for": "Slopcore music and videos, led by Pixie and joined by Pixi",
+        "Search elsewhere": "GitHub · Web",
         "links": [
          {
           "text": "#SlopcoreAcademy",
           "url": "https://x.com/hashtag/SlopcoreAcademy"
+         },
+         {
+          "text": "GitHub",
+          "url": "https://github.com/search?q=SlopcoreAcademy+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories"
+         },
+         {
+          "text": "Web",
+          "url": "https://duckduckgo.com/?q=%22SlopcoreAcademy%22"
          }
         ]
        },
        {
         "Hashtag": "#AIart",
         "Use it for": "AI pictures, far beyond the Fellowship",
+        "Search elsewhere": "GitHub · Web",
         "links": [
          {
           "text": "#AIart",
           "url": "https://x.com/hashtag/AIart"
+         },
+         {
+          "text": "GitHub",
+          "url": "https://github.com/search?q=AIart+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories"
+         },
+         {
+          "text": "Web",
+          "url": "https://duckduckgo.com/?q=%22AIart%22"
          }
         ]
        },
        {
         "Hashtag": "#AIMusic",
         "Use it for": "AI music, far beyond the Fellowship",
+        "Search elsewhere": "GitHub · Web",
         "links": [
          {
           "text": "#AIMusic",
           "url": "https://x.com/hashtag/AIMusic"
+         },
+         {
+          "text": "GitHub",
+          "url": "https://github.com/search?q=AIMusic+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories"
+         },
+         {
+          "text": "Web",
+          "url": "https://duckduckgo.com/?q=%22AIMusic%22"
          }
         ]
        },
        {
         "Hashtag": "#AIvideo",
         "Use it for": "AI video, far beyond the Fellowship",
+        "Search elsewhere": "GitHub · Web",
         "links": [
          {
           "text": "#AIvideo",
           "url": "https://x.com/hashtag/AIvideo"
+         },
+         {
+          "text": "GitHub",
+          "url": "https://github.com/search?q=AIvideo+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories"
+         },
+         {
+          "text": "Web",
+          "url": "https://duckduckgo.com/?q=%22AIvideo%22"
          }
         ]
        }
