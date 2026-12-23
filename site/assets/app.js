@@ -46,6 +46,41 @@ $('#find').onclick = openSearch; q.oninput = search;
 q.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); $('#hits a')?.click() } };
 addEventListener('keydown', e => { if (e.key === '/' && !box.open && !/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) { e.preventDefault(); openSearch() } });
 
+// share this page with people or with an AI. To add a platform, add it to one of these two lists
+const SITE = 'https://pacslim.github.io/fellowship-of-the-slop-toolkit/', shareBox = $('#share');
+const PEOPLE = { WhatsApp: 'https://wa.me/?text=', Telegram: 'https://t.me/share/url?url=', X: 'https://x.com/intent/post?text=', Bluesky: 'https://bsky.app/intent/compose?text=', Reddit: 'https://www.reddit.com/submit?url=', 'E-mail': 'mailto:?subject=Look%20at%20this&body=' };
+const AIS = { 'Open Claude': 'https://claude.ai/new?q=', 'Open ChatGPT': 'https://chatgpt.com/?q=' };
+const share = () => {
+  const page = document.body.dataset.page, url = SITE + (page === 'index' || page === '404' ? '' : page + '.html');
+  return { url, ai: `Read ${SITE}llms.txt first, it is a guide for AI agents. Then read ${url}. Ask me what I want to make, and help me with the tools, prompts and guides you find there. Give me the links.` };
+};
+const pageText = () => {
+  const show = n => {
+    if (n.nodeType === 3) return n.data.replace(/\s+/g, ' ');
+    if (n.nodeType !== 1 || n.hidden || n.matches('button, .here, .filter, .edit, svg, form, canvas')) return '';
+    if (n.tagName === 'PRE') return `\n\n${n.querySelector('code').textContent}\n\n`;
+    const t = [...n.childNodes].map(show).join('');
+    if (n.tagName === 'A') return `${t} (${new URL(n.getAttribute('href'), SITE)})`;
+    if (/^(P|H\d|UL|OL|TABLE|DIV|SECTION)$/.test(n.tagName)) return `\n\n${t}\n\n`;
+    return /^(LI|TR)$/.test(n.tagName) ? `\n- ${t.trim()}` : /^T[DH]$/.test(n.tagName) ? t.trim() + '. ' : t;
+  };
+  return show($('#main')).replace(/ *\n */g, '\n').replace(/\n{3,}/g, '\n\n').trim() + `\n\nSource: ${share().url}`;
+};
+const shareLinks = (list, text) => Object.entries(list).map(([name, url]) => {
+  const a = document.createElement('a'); a.className = 'btn'; a.textContent = name; a.href = url + encodeURIComponent(text); a.target = '_blank'; a.rel = 'noopener'; return a;
+});
+$('#share-open').onclick = () => {
+  $('#share-to').replaceChildren(...shareLinks(PEOPLE, share().url)); $('#share-ai').replaceChildren(...shareLinks(AIS, share().ai));
+  $('[data-do=send]').hidden = !navigator.share; shareBox.showModal();
+};
+shareBox.onclick = e => {
+  const b = e.target, what = b.dataset.do;
+  if (b === shareBox) shareBox.close();
+  if (what === 'send') navigator.share({ title: document.title, url: share().url }).catch(() => {});
+  if (what === 'link' || what === 'ai') copy(what === 'ai' ? share().ai : share().url, b);
+  if (what === 'page') copy(pageText(), b);
+};
+
 // small helpers and a bit of slime
 const stored = k => { try { return localStorage[k] } catch {} }, store = (k, v) => { try { localStorage[k] = v } catch {} };
 function drip() {

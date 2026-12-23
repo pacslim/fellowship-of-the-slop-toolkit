@@ -99,7 +99,7 @@ dialog form{display:flex;gap:.6rem}
 #hits small{color:var(--soft);display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 #hits p{color:var(--soft);padding:0 .6rem}
 
-@media (max-width:64rem){
+@media (max-width:66rem){
   .burger{display:block}
   html{scroll-padding-top:1rem}
   .top{position:static;flex-wrap:wrap;gap:.6rem}
@@ -157,6 +157,9 @@ ol.top a{font-weight:700;overflow-wrap:anywhere}ol.top small{display:block;font-
 .door input{font-family:ui-monospace,Consolas,monospace;letter-spacing:.04em}
 .top nav a{white-space:nowrap}
 @media (min-width:86rem){.top nav .i{display:inline-block;margin-right:.35em}}
-@media (max-width:64rem){.top nav .i{display:inline-block;color:var(--slime)}}
+@media (max-width:66rem){.top nav .i{display:inline-block;color:var(--slime)}}
 @media print{.deck,.top,footer,.filter,pre button,.edit{display:none}}
 .doc img[src$="fellowship-launch.jpg"]{max-height:85vh;width:auto}
+#share{width:min(34rem,94vw)}#share form{justify-content:space-between;align-items:center}#share h2{font:2rem/1.1 Wet,Atkinson,sans-serif;color:var(--slime);margin:0}#share h3{margin:1.2rem 0 .4rem}#share p{margin:.6rem 0}
+.row{display:flex;flex-wrap:wrap;gap:.6rem}
+@media (min-width:66.01rem) and (max-width:76rem){.top{gap:1rem}.top nav{gap:.85rem}.brand{font-size:1.2rem}#find{font-size:0}#find .i{font-size:1.05rem;margin:0}}

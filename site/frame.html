@@ -25,7 +25,7 @@
   <a class="brand" href="index.html">Fellowship <span>of the</span> Slop</a>
   <button class="burger" aria-expanded="false" aria-controls="menu">Menu</button>
   <nav id="menu">{{MENU}}</nav>
-  <div class="acts"><button id="find" title="Search (press /)">{{ISEARCH}}Search</button><button id="theme">Light</button></div>
+  <div class="acts"><button id="find" title="Search (press /)" aria-label="Search">{{ISEARCH}}Search</button><button id="share-open">Share</button><button id="theme">Light</button></div>
 </header>
 <main id="main">
 {{BODY}}
@@ -38,6 +38,16 @@
 <dialog id="search" aria-label="Search">
   <form method="dialog"><input type="search" id="q" placeholder="Search tools, prompts, guides and lore" autocomplete="off" aria-label="Search"><button>Close</button></form>
   <ol id="hits"></ol>
+</dialog>
+<dialog id="share" aria-labelledby="share-title">
+  <form method="dialog"><h2 id="share-title">Pass the slop</h2><button>Close</button></form>
+  <h3>To people</h3>
+  <p class="row"><button class="main-btn" data-do="send">Send to someone</button><button data-do="link">Copy link</button></p>
+  <p class="row" id="share-to"></p>
+  <h3>To your AI</h3>
+  <p>Copy this and paste it into any chatbot that can open links. It then knows where everything is.</p>
+  <p class="row"><button class="main-btn" data-do="ai">Copy for my AI</button><button data-do="page">Copy this page as text</button></p>
+  <p class="row" id="share-ai"></p>
 </dialog>
 <script src="assets/search.js" defer></script>
 <script src="assets/makers.js" defer></script>
