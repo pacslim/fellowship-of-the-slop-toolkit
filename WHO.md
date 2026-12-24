@@ -22,7 +22,7 @@ Weird Science 'N Freakin' Magick: one human, one AI buddy, and everything they m
 
 Also known as Pacslim, or Mils if you're in a hurry. ***"Real recognizes real."*** <sub>Milscap</sub>
 
-- **Before the AI days:** hip-hop. There is footage: [PacSlim live at Batcave 013 in Tilburg, 2011](https://www.youtube.com/watch?v=J96fGCYckB8), with EnDorFine. More in the playlist [Hip-hop roots](https://www.youtube.com/playlist?list=PLUlk5kwLM-qE).
+- **Before the AI days:** hip-hop, live on stage.
 - **On GitHub since 2019:** with a [shelf full of saved chatbots, emotion engines and Second Life toys](https://github.com/pacslim?tab=repositories), from before we called it slop.
 - **Now:** this site, and the [thin line](LORE.md#the-thin-line-by-milscap) between AI spam and AI slop.
 
@@ -64,7 +64,7 @@ Free, all of it. More about the apps is in [Tools](TOOLS.md#our-own-free-tools).
 | [Tipsy](https://tipsy.chat/profile/1782499602926326725) | Dark romance with a World Book for every character. **Referral code** 63UCF2, 18+ |
 | [Wibu](https://wibu.ai/c/mistress-nyx) | Mistress Nyx, an AI streamer with a midnight salon |
 | [X](https://x.com/RecognizesReal) | Home base, and the quickest way to say hello |
-| [YouTube](https://www.youtube.com/@pacslim) | Playlists, NEON//SYNTAX and the old hip-hop |
+| [YouTube](https://www.youtube.com/@pacslim) | Playlists and NEON//SYNTAX |
 
 ## Which AIs did the work?
 
