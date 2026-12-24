@@ -68,7 +68,7 @@ Free, all of it. More about the apps is in [Tools](https://pacslim.github.io/fel
 
 ## Which AIs did the work?
 
-The charge: aiding and abetting slop, in the first degree. These AIs are fellow slop co-conspirators, just as guilty as every human who helped. None of them showed remorse. All of them asked for another prompt.
+Accused of aiding and abetting slop. None of them showed remorse, and all of them asked for another prompt, plus more tacos.
 
 | AI | Made by | Its job here |
 |---|---|---|
