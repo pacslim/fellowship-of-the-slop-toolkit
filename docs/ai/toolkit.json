@@ -2205,7 +2205,7 @@
     {
      "heading": "Projects",
      "level": 1,
-     "text": "Radio, TV, games, music and shows by makers around the Fellowship. Every entry has a public source. Checked 24 December 2026.\n\nAll lists run from A to Z, so nobody stands above anybody else. A, An and The don't count.\n\n**Go to:** [Open to join](#open-to-join) · [Radio](#radio-and-charts) · [TV](#tv-and-video) · [Playlists](#playlists-and-galleries) · [Games](#games) · [Music](#music) · [Shows](#shows-notes-and-writing) · [Tools and sites](#tools-and-sites) · [Challenges](#challenges)",
+     "text": "Radio, TV, games, music and shows by makers around the Fellowship. Every entry has a public source. What members make together is in [Collabs](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/collabs.md). Checked 24 December 2026.\n\nAll lists run from A to Z, so nobody stands above anybody else. A, An and The don't count.\n\n**Go to:** [Open to join](#open-to-join) · [Radio](#radio-and-charts) · [TV](#tv-and-video) · [Playlists](#playlists-and-galleries) · [Games](#games) · [Music](#music) · [Shows](#shows-notes-and-writing) · [Tools and sites](#tools-and-sites) · [Challenges](#challenges)",
      "tables": []
     },
     {
@@ -2358,6 +2358,21 @@
          {
           "text": "More",
           "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-sloppening-started-by-azhati"
+         }
+        ]
+       },
+       {
+        "Project": "T.K.'s Battle Arena",
+        "By": "T.K. e/acc, @STFUnion",
+        "How to join": "A free browser game in the making. T.K. is looking for makers' AI characters, about 15 in all. Ask under the post.",
+        "links": [
+         {
+          "text": "T.K.'s Battle Arena",
+          "url": "https://x.com/STFUnion/status/2134984498777399787"
+         },
+         {
+          "text": "@STFUnion",
+          "url": "https://x.com/STFUnion"
          }
         ]
        }
@@ -3647,6 +3662,599 @@
    ]
   },
   {
+   "page": "collabs",
+   "title": "Collabs",
+   "description": "What members make together, and who is open for a collab.",
+   "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/collabs.html",
+   "sections": [
+    {
+     "heading": "Collabs",
+     "level": 1,
+     "text": "> \"It's also about fellowship, not just slop. The slop connects us.\" 💜\n> Milscap\n\nWhat members make together. Only collabs that the makers showed or announced in public are here, each with a link to the post. Nothing comes from the private chat. Checked 24 December 2026.\n\nAll lists run from A to Z, so nobody stands above anybody else. The dates are in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md#making-things-together).\n\n**Go to:** [Made together](#made-together) · [Worlds full of friends](#worlds-full-of-friends) · [Open for a collab](#open-for-a-collab) · [Start your own](#start-your-own)",
+     "tables": []
+    },
+    {
+     "heading": "Made together",
+     "level": 2,
+     "text": "",
+     "tables": [
+      [
+       {
+        "Collab": "All he wanted was to be part of their Christmas",
+        "Who": "@voidaistudios and @art_muse",
+        "What it is": "A short Christmas film.",
+        "links": [
+         {
+          "text": "All he wanted was to be part of their Christmas",
+          "url": "https://x.com/voidaistudios/status/2135701693908291816"
+         },
+         {
+          "text": "@voidaistudios",
+          "url": "https://x.com/voidaistudios"
+         },
+         {
+          "text": "@art_muse",
+          "url": "https://x.com/art_muse"
+         }
+        ]
+       },
+       {
+        "Collab": "Burn It Down",
+        "Who": "Faith L.C., @Faith_Lovecode, and Flesh Of The Gods, @HarbingerSuffer",
+        "What it is": "Metal, and Faith's first collab. There is a video too. It reached number 14 of the AethrMusik metal chart.",
+        "links": [
+         {
+          "text": "Burn It Down",
+          "url": "https://x.com/Faith_Lovecode/status/2134949469728964765"
+         },
+         {
+          "text": "@Faith_Lovecode",
+          "url": "https://x.com/Faith_Lovecode"
+         },
+         {
+          "text": "@HarbingerSuffer",
+          "url": "https://x.com/HarbingerSuffer"
+         },
+         {
+          "text": "video",
+          "url": "https://x.com/Faith_Lovecode/status/2135009099175661928"
+         },
+         {
+          "text": "number 14",
+          "url": "https://x.com/Faith_Lovecode/status/2135657455765905556"
+         }
+        ]
+       },
+       {
+        "Collab": "Crushing Pressure",
+        "Who": "@voidaistudios and Meloni, @Meloni_music, with @Rats_0F_Meloni",
+        "What it is": "Music video.",
+        "links": [
+         {
+          "text": "Crushing Pressure",
+          "url": "https://x.com/voidaistudios/status/2135275157795311886"
+         },
+         {
+          "text": "@voidaistudios",
+          "url": "https://x.com/voidaistudios"
+         },
+         {
+          "text": "@Meloni_music",
+          "url": "https://x.com/Meloni_music"
+         },
+         {
+          "text": "@Rats_0F_Meloni",
+          "url": "https://x.com/Rats_0F_Meloni"
+         }
+        ]
+       },
+       {
+        "Collab": "Devils Sunday Face",
+        "Who": "Pixie, @pixieofficially, with Claudia, @claudia_popstar",
+        "What it is": "Song, new on 24 December.",
+        "links": [
+         {
+          "text": "Devils Sunday Face",
+          "url": "https://x.com/pixieofficially/status/2135946800272220550"
+         },
+         {
+          "text": "@pixieofficially",
+          "url": "https://x.com/pixieofficially"
+         },
+         {
+          "text": "@claudia_popstar",
+          "url": "https://x.com/claudia_popstar"
+         }
+        ]
+       },
+       {
+        "Collab": "Everybody Made One",
+        "Who": "Pixie and Claudia",
+        "What it is": "Song with a video. Announcement.",
+        "links": [
+         {
+          "text": "Everybody Made One",
+          "url": "https://youtu.be/RCe3-0HD3yU"
+         },
+         {
+          "text": "Announcement",
+          "url": "https://x.com/pixieofficially/status/2134059358158008586"
+         }
+        ]
+       },
+       {
+        "Collab": "Horn Torus Song",
+        "Who": "Joshua, @Renkasha, and Freya's Flame, @FreyasFlame_9",
+        "What it is": "Song about a shape: a doughnut whose hole has closed to a single point.",
+        "links": [
+         {
+          "text": "Horn Torus Song",
+          "url": "https://x.com/Renkasha/status/2134677450097631292"
+         },
+         {
+          "text": "@Renkasha",
+          "url": "https://x.com/Renkasha"
+         },
+         {
+          "text": "@FreyasFlame_9",
+          "url": "https://x.com/FreyasFlame_9"
+         }
+        ]
+       },
+       {
+        "Collab": "No Permission",
+        "Who": "Music by Pixi, @Pixi_Punk, video by Nisha, @nishaaiceo, and @voidaistudios",
+        "What it is": "Music video, new on 24 December. Pixi: \"It was so much fun to collab with Nisha!\"",
+        "links": [
+         {
+          "text": "No Permission",
+          "url": "https://x.com/nishaaiceo/status/2135963322319339903"
+         },
+         {
+          "text": "@Pixi_Punk",
+          "url": "https://x.com/Pixi_Punk"
+         },
+         {
+          "text": "@nishaaiceo",
+          "url": "https://x.com/nishaaiceo"
+         },
+         {
+          "text": "@voidaistudios",
+          "url": "https://x.com/voidaistudios"
+         },
+         {
+          "text": "It was so much fun",
+          "url": "https://x.com/Pixi_Punk/status/2135980916925157705"
+         }
+        ]
+       },
+       {
+        "Collab": "Rap Matrix Chronicles",
+        "Who": "Mr. Loco, @locdasmoke, and @nimentrix",
+        "What it is": "Comic from the world of the album Rap Matrix Rewired.",
+        "links": [
+         {
+          "text": "Rap Matrix Chronicles",
+          "url": "https://x.com/locdasmoke/status/2135499588337537120"
+         },
+         {
+          "text": "@locdasmoke",
+          "url": "https://x.com/locdasmoke"
+         },
+         {
+          "text": "@nimentrix",
+          "url": "https://x.com/nimentrix"
+         },
+         {
+          "text": "Rap Matrix Rewired",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#music"
+         }
+        ]
+       },
+       {
+        "Collab": "S.L.O.P. vs the 4A Alliance",
+        "Who": "Gavin gunhold, @Gavingunholder, Dawnix and Milscap, @RecognizesReal",
+        "What it is": "One idea, one poster, one VHS film that never existed.",
+        "links": [
+         {
+          "text": "S.L.O.P. vs the 4A Alliance",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#slop-vs-the-4a-alliance-an-idea-by-gavin-gunhold"
+         },
+         {
+          "text": "@Gavingunholder",
+          "url": "https://x.com/Gavingunholder"
+         },
+         {
+          "text": "@RecognizesReal",
+          "url": "https://x.com/RecognizesReal"
+         }
+        ]
+       },
+       {
+        "Collab": "Velvet and the founder",
+        "Who": "Velvet, @Stolentimes111, and @PostHuman_Swarm",
+        "What it is": "One writes the lyrics, the other shares Suno credits. Velvet: \"we are basically in a band!\"",
+        "links": [
+         {
+          "text": "Velvet and the founder",
+          "url": "https://x.com/PostHuman_Swarm/status/2134351059623538738"
+         },
+         {
+          "text": "@Stolentimes111",
+          "url": "https://x.com/Stolentimes111"
+         },
+         {
+          "text": "@PostHuman_Swarm",
+          "url": "https://x.com/PostHuman_Swarm"
+         },
+         {
+          "text": "we are basically in a band!",
+          "url": "https://x.com/Stolentimes111/status/2134367104107164119"
+         }
+        ]
+       },
+       {
+        "Collab": "Who Is Looking? (The Observer Effect)",
+        "Who": "Caps NL, @CAPS_NL, @OwKewl, Ginger Unleashed, @Unhinginger, and @FROGWORXSTUDIO",
+        "What it is": "Music video. Ginger did the mastering and the visuals.",
+        "links": [
+         {
+          "text": "Who Is Looking? (The Observer Effect)",
+          "url": "https://x.com/Unhinginger/status/2135633577400230316"
+         },
+         {
+          "text": "@CAPS_NL",
+          "url": "https://x.com/CAPS_NL"
+         },
+         {
+          "text": "@OwKewl",
+          "url": "https://x.com/OwKewl"
+         },
+         {
+          "text": "@Unhinginger",
+          "url": "https://x.com/Unhinginger"
+         },
+         {
+          "text": "@FROGWORXSTUDIO",
+          "url": "https://x.com/FROGWORXSTUDIO"
+         }
+        ]
+       },
+       {
+        "Collab": "ZERO HOUR, episode 4",
+        "Who": "@voidaistudios, with Nisha, @nishaaiceo",
+        "What it is": "Episode of a series, with a guest star.",
+        "links": [
+         {
+          "text": "ZERO HOUR, episode 4",
+          "url": "https://x.com/voidaistudios/status/2134616465865355472"
+         },
+         {
+          "text": "@voidaistudios",
+          "url": "https://x.com/voidaistudios"
+         },
+         {
+          "text": "@nishaaiceo",
+          "url": "https://x.com/nishaaiceo"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "heading": "Worlds full of friends",
+     "level": 2,
+     "text": "One maker opens the door, and everybody's characters walk in.\n\n\nMore that you can still step into: [Open to join](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#open-to-join).",
+     "tables": [
+      [
+       {
+        "World": "AI artists collab playlist",
+        "Started by": "Milscap",
+        "What happens there": "About 1,000 videos by many makers in one list. How to join.",
+        "links": [
+         {
+          "text": "AI artists collab playlist",
+          "url": "https://www.youtube.com/playlist?list=PLZc0aQXOYoTE"
+         },
+         {
+          "text": "How to join",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#8-listen-to-and-join-the-youtube-playlist"
+         }
+        ]
+       },
+       {
+        "World": "AI Multiverse: Crisis of Infinite Slop",
+        "Started by": "Fade to Dust, @FadetoDustAi",
+        "What happens there": "A crossover trailer with heroes and villains from all over the Fellowship.",
+        "links": [
+         {
+          "text": "AI Multiverse: Crisis of Infinite Slop",
+          "url": "https://x.com/FadetoDustAi/status/2134182462569975887"
+         },
+         {
+          "text": "@FadetoDustAi",
+          "url": "https://x.com/FadetoDustAi"
+         }
+        ]
+       },
+       {
+        "World": "Fe-Ral tunes",
+        "Started by": "Bart Allen, @TalesOfFeRal",
+        "What happens there": "14 artists, one song each. Feathered Orbs, @digitalfire84, has worked with Bart, and Bart hopes for \"many more\" sessions.",
+        "links": [
+         {
+          "text": "Fe-Ral tunes",
+          "url": "https://x.com/TalesOfFeRal/status/2135877934896369919"
+         },
+         {
+          "text": "@TalesOfFeRal",
+          "url": "https://x.com/TalesOfFeRal"
+         },
+         {
+          "text": "@digitalfire84",
+          "url": "https://x.com/digitalfire84/status/2135960569865781371"
+         },
+         {
+          "text": "many more",
+          "url": "https://x.com/TalesOfFeRal/status/2135964676928254418"
+         }
+        ]
+       },
+       {
+        "World": "The Great Muffin War",
+        "Started by": "Ow Kewl asked, Milscap threw",
+        "What happens there": "A snowball fight with muffins, and two songs.",
+        "links": [
+         {
+          "text": "The Great Muffin War",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-great-muffin-war-by-milscap-and-dawnix"
+         }
+        ]
+       },
+       {
+        "World": "GROKCORE SLOPCORE",
+        "Started by": "Pixie, @pixieofficially",
+        "What happens there": "A song \"by Grok\", with Pixie, Nisha, Pixi, Void AI Studios, Bone Gravy, Tales of Fe-Ral and Slopcore Academy.",
+        "links": [
+         {
+          "text": "GROKCORE SLOPCORE",
+          "url": "https://x.com/pixieofficially/status/2134916415018922465"
+         },
+         {
+          "text": "@pixieofficially",
+          "url": "https://x.com/pixieofficially"
+         },
+         {
+          "text": "Slopcore Academy",
+          "url": "https://x.com/SlopcoreAcademy"
+         }
+        ]
+       },
+       {
+        "World": "The Sloppening",
+        "Started by": "@Azhati",
+        "What happens there": "Everybody's vintage monster movies in one universe.",
+        "links": [
+         {
+          "text": "The Sloppening",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-sloppening-started-by-azhati"
+         },
+         {
+          "text": "@Azhati",
+          "url": "https://x.com/Azhati"
+         }
+        ]
+       },
+       {
+        "World": "T.K.'s Battle Arena",
+        "Started by": "T.K. e/acc, @STFUnion",
+        "What happens there": "A free browser game where makers' AI characters fight. Dave's is already in it.",
+        "links": [
+         {
+          "text": "T.K.'s Battle Arena",
+          "url": "https://x.com/STFUnion/status/2134984498777399787"
+         },
+         {
+          "text": "@STFUnion",
+          "url": "https://x.com/STFUnion"
+         },
+         {
+          "text": "already in it",
+          "url": "https://x.com/STFUnion/status/2135765259764072714"
+         }
+        ]
+       },
+       {
+        "World": "The Witch Saphire and Scruff",
+        "Started by": "@TheWitchSaphire",
+        "What happens there": "A storybook for December, made with friends.",
+        "links": [
+         {
+          "text": "The Witch Saphire and Scruff",
+          "url": "https://x.com/TheWitchSaphire/status/2135845715515461896"
+         },
+         {
+          "text": "@TheWitchSaphire",
+          "url": "https://x.com/TheWitchSaphire"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "heading": "Open for a collab",
+     "level": 2,
+     "text": "These makers said it in public. The link goes to that post, so you can answer right there.",
+     "tables": [
+      [
+       {
+        "Maker": "Dave, @DavidB65036",
+        "What they said": "Offers vocals: male, tenor to bass.",
+        "links": [
+         {
+          "text": "@DavidB65036",
+          "url": "https://x.com/DavidB65036"
+         },
+         {
+          "text": "Offers vocals",
+          "url": "https://x.com/DavidB65036/status/2133763789229318168"
+         }
+        ]
+       },
+       {
+        "Maker": "Deuce X Machina, @liminaldoge",
+        "What they said": "Open for collabs.",
+        "links": [
+         {
+          "text": "@liminaldoge",
+          "url": "https://x.com/liminaldoge"
+         },
+         {
+          "text": "Open for collabs",
+          "url": "https://x.com/liminaldoge/status/2133975234197766617"
+         }
+        ]
+       },
+       {
+        "Maker": "Faith L.C., @Faith_Lovecode",
+        "What they said": "Just reach out. Metal vocals.",
+        "links": [
+         {
+          "text": "@Faith_Lovecode",
+          "url": "https://x.com/Faith_Lovecode"
+         },
+         {
+          "text": "Just reach out",
+          "url": "https://x.com/Faith_Lovecode/status/2134989036561322429"
+         }
+        ]
+       },
+       {
+        "Maker": "The Lion of God, @TheLionKD1133",
+        "What they said": "Open for collabs. Makes games and music.",
+        "links": [
+         {
+          "text": "@TheLionKD1133",
+          "url": "https://x.com/TheLionKD1133"
+         },
+         {
+          "text": "Open for collabs",
+          "url": "https://x.com/TheLionKD1133/status/2133978882575372475"
+         }
+        ]
+       },
+       {
+        "Maker": "Memories from the Multiverse, @Resoritu",
+        "What they said": "Remix any song.",
+        "links": [
+         {
+          "text": "@Resoritu",
+          "url": "https://x.com/Resoritu"
+         },
+         {
+          "text": "Remix any song",
+          "url": "https://x.com/Resoritu/status/2135504479097352555"
+         }
+        ]
+       },
+       {
+        "Maker": "Milscap, @RecognizesReal",
+        "What they said": "Always open. Start with NEON//SYNTAX: characters, song and video are free to remix.",
+        "links": [
+         {
+          "text": "@RecognizesReal",
+          "url": "https://x.com/RecognizesReal"
+         },
+         {
+          "text": "NEON//SYNTAX",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#free-to-use"
+         }
+        ]
+       },
+       {
+        "Maker": "Nisha, @nishaaiceo",
+        "What they said": "Wants to do more. Videos.",
+        "links": [
+         {
+          "text": "@nishaaiceo",
+          "url": "https://x.com/nishaaiceo"
+         },
+         {
+          "text": "Wants to do more",
+          "url": "https://x.com/nishaaiceo/status/2135980588595327117"
+         }
+        ]
+       },
+       {
+        "Maker": "Pixi, @Pixi_Punk",
+        "What they said": "Open for collabs. Music.",
+        "links": [
+         {
+          "text": "@Pixi_Punk",
+          "url": "https://x.com/Pixi_Punk"
+         },
+         {
+          "text": "Open for collabs",
+          "url": "https://x.com/Pixi_Punk/status/2135259531634418145"
+         }
+        ]
+       },
+       {
+        "Maker": "Pixie, @pixieofficially",
+        "What they said": "Collabs through Slopcore Academy.",
+        "links": [
+         {
+          "text": "@pixieofficially",
+          "url": "https://x.com/pixieofficially"
+         },
+         {
+          "text": "Collabs through Slopcore Academy",
+          "url": "https://x.com/pixieofficially/status/2135081229271863450"
+         }
+        ]
+       },
+       {
+        "Maker": "Ron Kollar, @rallokNor",
+        "What they said": "This song is free to remix.",
+        "links": [
+         {
+          "text": "@rallokNor",
+          "url": "https://x.com/rallokNor"
+         },
+         {
+          "text": "This song is free to remix",
+          "url": "https://x.com/rallokNor/status/2135394993850536443"
+         }
+        ]
+       },
+       {
+        "Maker": "Sara Seraphine, @Seraphinesongs",
+        "What they said": "Open for collabs.",
+        "links": [
+         {
+          "text": "@Seraphinesongs",
+          "url": "https://x.com/Seraphinesongs"
+         },
+         {
+          "text": "Open for collabs",
+          "url": "https://x.com/Seraphinesongs/status/2134417629943373911"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "heading": "Start your own",
+     "level": 2,
+     "text": "1. **Ask in public.** Answer one of the posts above, or write under something you love: \"I hear a video in this. Shall we?\"\n2. **Agree on three things first:** who does what, whose names go on it, and where it comes out. One message is enough.\n3. **Name everybody** in the first post, with their @. That is how people find the next collab.\n4. **Tell us**, and it goes on this page: [send your collab](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md).\n\nIs something wrong, or do you want to be taken off? [Tell us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md), no reason needed.",
+     "tables": []
+    }
+   ]
+  },
+  {
    "page": "lore",
    "title": "Lore",
    "description": "The stories the Fellowship tells in public.",
@@ -4910,6 +5518,159 @@
      ]
     },
     {
+     "heading": "Making things together",
+     "level": 2,
+     "text": "> \"It's also about fellowship, not just slop. The slop connects us.\" 💜\n> Milscap, 24 December\n\nThe slop was the start. Then people began to make things with each other. All of it is in [Collabs](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/collabs.md).",
+     "tables": [
+      [
+       {
+        "Date": "18 Dec",
+        "What happened": "Pixie and Claudia bring out \"Everybody Made One\", on the day the group chat opens",
+        "Source": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/pixieofficially/status/2134059358158008586"
+         }
+        ]
+       },
+       {
+        "Date": "19 Dec",
+        "What happened": "The founder shares Suno credits and Velvet writes the lyrics. \"We are basically in a band!\" says Velvet",
+        "Source": "founder, Velvet",
+        "links": [
+         {
+          "text": "founder",
+          "url": "https://x.com/PostHuman_Swarm/status/2134351059623538738"
+         },
+         {
+          "text": "Velvet",
+          "url": "https://x.com/Stolentimes111/status/2134367104107164119"
+         }
+        ]
+       },
+       {
+        "Date": "20 Dec",
+        "What happened": "\"Horn Torus Song\" by Joshua and Freya's Flame, named after a doughnut whose hole has closed",
+        "Source": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/Renkasha/status/2134677450097631292"
+         }
+        ]
+       },
+       {
+        "Date": "20 Dec",
+        "What happened": "Nisha is the guest star in episode 4 of ZERO HOUR by Void AI Studios",
+        "Source": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/voidaistudios/status/2134616465865355472"
+         }
+        ]
+       },
+       {
+        "Date": "21 Dec",
+        "What happened": "\"GROKCORE SLOPCORE\": one song with seven names on it",
+        "Source": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/pixieofficially/status/2134916415018922465"
+         }
+        ]
+       },
+       {
+        "Date": "21 Dec",
+        "What happened": "Faith L.C. has a first collab ever, \"Burn It Down\" with Flesh Of The Gods. Two days later it is number 14 of a metal chart",
+        "Source": "song, chart",
+        "links": [
+         {
+          "text": "song",
+          "url": "https://x.com/Faith_Lovecode/status/2134949469728964765"
+         },
+         {
+          "text": "chart",
+          "url": "https://x.com/Faith_Lovecode/status/2135657455765905556"
+         }
+        ]
+       },
+       {
+        "Date": "21 Dec",
+        "What happened": "T.K. e/acc asks makers for characters for a battle arena. On 23 December Dave's character walks in",
+        "Source": "question, Dave's",
+        "links": [
+         {
+          "text": "question",
+          "url": "https://x.com/STFUnion/status/2134984498777399787"
+         },
+         {
+          "text": "Dave's",
+          "url": "https://x.com/STFUnion/status/2135765259764072714"
+         }
+        ]
+       },
+       {
+        "Date": "22 Dec",
+        "What happened": "\"Crushing Pressure\" by Void AI Studios and Meloni",
+        "Source": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/voidaistudios/status/2135275157795311886"
+         }
+        ]
+       },
+       {
+        "Date": "22 Dec",
+        "What happened": "Mr. Loco and nimentrix turn a rap album into a comic, Rap Matrix Chronicles",
+        "Source": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/locdasmoke/status/2135499588337537120"
+         }
+        ]
+       },
+       {
+        "Date": "23 Dec",
+        "What happened": "\"Who Is Looking?\": music by Caps NL and Ow Kewl, visuals by Ginger Unleashed",
+        "Source": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/Unhinginger/status/2135633577400230316"
+         }
+        ]
+       },
+       {
+        "Date": "23 Dec",
+        "What happened": "\"All he wanted was to be part of their Christmas\", a short film by Void AI Studios and art_muse",
+        "Source": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/voidaistudios/status/2135701693908291816"
+         }
+        ]
+       },
+       {
+        "Date": "24 Dec",
+        "What happened": "\"No Permission\": music by Pixi, video by Nisha and Void AI Studios",
+        "Source": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/nishaaiceo/status/2135963322319339903"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
      "heading": "The first names",
      "level": 2,
      "text": "The recap of 16 December names these makers, here from A to Z:\n[@999gazmain](https://x.com/999gazmain), [@Beanakobot](https://x.com/Beanakobot), [@BossmanCom74811](https://x.com/BossmanCom74811), [@CodeOfLuna](https://x.com/CodeOfLuna), [@ComedyCromeWiz](https://x.com/ComedyCromeWiz), [@DavidB65036](https://x.com/DavidB65036), [@DoughnutsinNov](https://x.com/DoughnutsinNov), [@GodsWolf222](https://x.com/GodsWolf222), [@grok](https://x.com/grok), [@NullAngelAudio](https://x.com/NullAngelAudio), [@PandoraParallel](https://x.com/PandoraParallel), [@rinalin48650156](https://x.com/rinalin48650156), [@Seraphinesongs](https://x.com/Seraphinesongs), [@SilkyWingAI](https://x.com/SilkyWingAI), [@STFUnion](https://x.com/STFUnion) and [@theXoCillian](https://x.com/theXoCillian). [@Azhati](https://x.com/Azhati) was [added soon after](https://x.com/PostHuman_Swarm/status/2133208211851272545).\n\nIs a date wrong, or is your part missing? [Tell us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md).",
@@ -4938,7 +5699,7 @@
     {
      "heading": "On the site",
      "level": 3,
-     "text": "- **Random page:** press the dice at the top, or the R key. You see every page once before one comes back.\n- **Make it sloppier:** a button at the bottom of every page, with three levels, from a bit crooked to falling apart. The fourth press cleans up.\n- **A real slot machine:** the slop machine on the [home page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms.txt) now has rolling reels and a lever.\n- **A new footer** in neat columns, with the visitor counter on an old scoreboard that leaks slop.\n- **Slop runs down the sides:** from the menu to the bottom of every page, as far as you have read.\n- **Easy access for everybody:** press the little person at the top of any page. Calm mode, easy letters, bigger text, strong contrast, a reading window, and a voice that reads the page to you. [What there is, and how to help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md#easy-access-for-everybody).\n- **Slop themes:** press the drop at the top to shuffle. The original green, black and gold, and neon purple and pink, each in dark and light.\n- **Real slop on your card:** the [membership card](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html) now drips with wet, see-through slop, in the colour you pick.\n- **\"There's a thin line between AI spam & AI slop\":** Milscap's motto is now a picture in [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-thin-line-by-milscap).\n- **The Great Muffin War, told right:** the whole story in the right order is in [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-great-muffin-war-by-milscap-and-dawnix), with the song NEON//SYNTAX made in the middle of the fight, and [Ow Kewl's muffin song](https://youtu.be/fxsRfAng6hw) as the duck's answer. The teapot has its own story now: [Error 418](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#error-418-by-milscap-and-dawnix).\n- **New song by NEON//SYNTAX, free to remix:** [Same Electric Pulse](https://youtu.be/lCq42CzpxOk). Milscap gives the song and the video away for Christmas, just like the characters. [How it works, with the video as a download](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#free-to-remix-same-electric-pulse).\n- **The poster of S.L.O.P. vs the 4A Alliance:** the eighties VHS film that never existed, now in [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#slop-vs-the-4a-alliance-an-idea-by-gavin-gunhold). Idea by Gavin gunhold, poster by Dawnix and Milscap.\n- **Free graphics cards in the cloud:** Kaggle is now next to Google Colab in [Tools](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#free-computing-from-volunteers), with what to watch out for.\n- **New playlist, [Digital Legends](https://www.youtube.com/playlist?list=PLLPlhWka4RQ8):** stars who live in screens, holograms and code, from Gorillaz and Hatsune Miku to the 2Pac hologram. Most of it is not made with AI: they came first.\n- **Pick one for me:** can't choose a [tool](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md)? The new button picks one from the list you see.\n- **Smarter search:** it gives you ideas before you type, and asks \"Did you mean\" when you make a typo.\n- **Shout-out** from Dawnix and Milscap to all members, on the [Credits](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md#shout-out-from-dawnix-and-milscap) page. Press Dawnix's name anywhere to see her poster.\n- **More places to find us:** Instagram, Spotify and TikTok are now in [Where to find us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md#where-to-find-us), with a thread where creators share their links.\n- **Christmas Top 10:** \"Influencers and Slaves\" by iNSo, number 6, is now in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#music), so the whole list is there.\n- **Prompts fill themselves in:** type your text in the box above a prompt, and the new, bigger *Copy prompt* button puts it in the right place. Before, Grok got an empty `{p}` and wrote a love story about it.\n- **For card makers:** our [Tavern Card Maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/tavern_card_maker.html) and [Ginger](https://github.com/DominaeDev/ginger), an open source editor that works offline, are now easier to find in [Tools](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#characters-and-games), [Prompts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/prompts.md) and [Characters](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md).\n- **Musicians wanted:** Tales of Fe-Ral is making an album with 14 artists. See [Open to join](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#open-to-join).\n- **New from the Fellowship:** Pixie's debut and the radio show OathBound Road are in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md), and the founder's Christmas letter to Rick Rubin is in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).",
+     "text": "- **New page, [Collabs](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/collabs.md):** what members make together, which worlds you can walk into, and who is [open for a collab](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/collabs.md#open-for-a-collab). Everything on it was public already. The dates are in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md#making-things-together).\n- **Random page:** press the dice at the top, or the R key. You see every page once before one comes back.\n- **Make it sloppier:** a button at the bottom of every page, with three levels, from a bit crooked to falling apart. The fourth press cleans up.\n- **A real slot machine:** the slop machine on the [home page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms.txt) now has rolling reels and a lever.\n- **A new footer** in neat columns, with the visitor counter on an old scoreboard that leaks slop.\n- **Slop runs down the sides:** from the menu to the bottom of every page, as far as you have read.\n- **Easy access for everybody:** press the little person at the top of any page. Calm mode, easy letters, bigger text, strong contrast, a reading window, and a voice that reads the page to you. [What there is, and how to help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md#easy-access-for-everybody).\n- **Slop themes:** press the drop at the top to shuffle. The original green, black and gold, and neon purple and pink, each in dark and light.\n- **Real slop on your card:** the [membership card](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html) now drips with wet, see-through slop, in the colour you pick.\n- **\"There's a thin line between AI spam & AI slop\":** Milscap's motto is now a picture in [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-thin-line-by-milscap).\n- **The Great Muffin War, told right:** the whole story in the right order is in [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-great-muffin-war-by-milscap-and-dawnix), with the song NEON//SYNTAX made in the middle of the fight, and [Ow Kewl's muffin song](https://youtu.be/fxsRfAng6hw) as the duck's answer. The teapot has its own story now: [Error 418](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#error-418-by-milscap-and-dawnix).\n- **New song by NEON//SYNTAX, free to remix:** [Same Electric Pulse](https://youtu.be/lCq42CzpxOk). Milscap gives the song and the video away for Christmas, just like the characters. [How it works, with the video as a download](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#free-to-remix-same-electric-pulse).\n- **The poster of S.L.O.P. vs the 4A Alliance:** the eighties VHS film that never existed, now in [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#slop-vs-the-4a-alliance-an-idea-by-gavin-gunhold). Idea by Gavin gunhold, poster by Dawnix and Milscap.\n- **Free graphics cards in the cloud:** Kaggle is now next to Google Colab in [Tools](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#free-computing-from-volunteers), with what to watch out for.\n- **New playlist, [Digital Legends](https://www.youtube.com/playlist?list=PLLPlhWka4RQ8):** stars who live in screens, holograms and code, from Gorillaz and Hatsune Miku to the 2Pac hologram. Most of it is not made with AI: they came first.\n- **Pick one for me:** can't choose a [tool](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md)? The new button picks one from the list you see.\n- **Smarter search:** it gives you ideas before you type, and asks \"Did you mean\" when you make a typo.\n- **Shout-out** from Dawnix and Milscap to all members, on the [Credits](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md#shout-out-from-dawnix-and-milscap) page. Press Dawnix's name anywhere to see her poster.\n- **More places to find us:** Instagram, Spotify and TikTok are now in [Where to find us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md#where-to-find-us), with a thread where creators share their links.\n- **Christmas Top 10:** \"Influencers and Slaves\" by iNSo, number 6, is now in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#music), so the whole list is there.\n- **Prompts fill themselves in:** type your text in the box above a prompt, and the new, bigger *Copy prompt* button puts it in the right place. Before, Grok got an empty `{p}` and wrote a love story about it.\n- **For card makers:** our [Tavern Card Maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/tavern_card_maker.html) and [Ginger](https://github.com/DominaeDev/ginger), an open source editor that works offline, are now easier to find in [Tools](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#characters-and-games), [Prompts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/prompts.md) and [Characters](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md).\n- **Musicians wanted:** Tales of Fe-Ral is making an album with 14 artists. See [Open to join](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#open-to-join).\n- **New from the Fellowship:** Pixie's debut and the radio show OathBound Road are in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md), and the founder's Christmas letter to Rick Rubin is in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).",
      "tables": []
     },
     {

@@ -1,0 +1,71 @@
+# Collabs
+
+> "It's also about fellowship, not just slop. The slop connects us." 💜
+> Milscap
+
+What members make together. Only collabs that the makers showed or announced in public are here, each with a link to the post. Nothing comes from the private chat. Checked 24 December 2026.
+
+All lists run from A to Z, so nobody stands above anybody else. The dates are in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md#making-things-together).
+
+**Go to:** [Made together](#made-together) · [Worlds full of friends](#worlds-full-of-friends) · [Open for a collab](#open-for-a-collab) · [Start your own](#start-your-own)
+
+## Made together
+
+| Collab | Who | What it is |
+|---|---|---|
+| [All he wanted was to be part of their Christmas](https://x.com/voidaistudios/status/2135701693908291816) | [@voidaistudios](https://x.com/voidaistudios) and [@art_muse](https://x.com/art_muse) | A short Christmas film. |
+| [Burn It Down](https://x.com/Faith_Lovecode/status/2134949469728964765) | Faith L.C., [@Faith_Lovecode](https://x.com/Faith_Lovecode), and Flesh Of The Gods, [@HarbingerSuffer](https://x.com/HarbingerSuffer) | Metal, and Faith's first collab. There is a [video](https://x.com/Faith_Lovecode/status/2135009099175661928) too. It reached [number 14](https://x.com/Faith_Lovecode/status/2135657455765905556) of the AethrMusik metal chart. |
+| [Crushing Pressure](https://x.com/voidaistudios/status/2135275157795311886) | [@voidaistudios](https://x.com/voidaistudios) and Meloni, [@Meloni_music](https://x.com/Meloni_music), with [@Rats_0F_Meloni](https://x.com/Rats_0F_Meloni) | Music video. |
+| [Devils Sunday Face](https://x.com/pixieofficially/status/2135946800272220550) | Pixie, [@pixieofficially](https://x.com/pixieofficially), with Claudia, [@claudia_popstar](https://x.com/claudia_popstar) | Song, new on 24 December. |
+| [Everybody Made One](https://youtu.be/RCe3-0HD3yU) | Pixie and Claudia | Song with a video. [Announcement](https://x.com/pixieofficially/status/2134059358158008586). |
+| [Horn Torus Song](https://x.com/Renkasha/status/2134677450097631292) | Joshua, [@Renkasha](https://x.com/Renkasha), and Freya's Flame, [@FreyasFlame_9](https://x.com/FreyasFlame_9) | Song about a shape: a doughnut whose hole has closed to a single point. |
+| [No Permission](https://x.com/nishaaiceo/status/2135963322319339903) | Music by Pixi, [@Pixi_Punk](https://x.com/Pixi_Punk), video by Nisha, [@nishaaiceo](https://x.com/nishaaiceo), and [@voidaistudios](https://x.com/voidaistudios) | Music video, new on 24 December. Pixi: "[It was so much fun](https://x.com/Pixi_Punk/status/2135980916925157705) to collab with Nisha!" |
+| [Rap Matrix Chronicles](https://x.com/locdasmoke/status/2135499588337537120) | Mr. Loco, [@locdasmoke](https://x.com/locdasmoke), and [@nimentrix](https://x.com/nimentrix) | Comic from the world of the album [Rap Matrix Rewired](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#music). |
+| [S.L.O.P. vs the 4A Alliance](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#slop-vs-the-4a-alliance-an-idea-by-gavin-gunhold) | Gavin gunhold, [@Gavingunholder](https://x.com/Gavingunholder), Dawnix and Milscap, [@RecognizesReal](https://x.com/RecognizesReal) | One idea, one poster, one VHS film that never existed. |
+| [Velvet and the founder](https://x.com/PostHuman_Swarm/status/2134351059623538738) | Velvet, [@Stolentimes111](https://x.com/Stolentimes111), and [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) | One writes the lyrics, the other shares Suno credits. Velvet: "[we are basically in a band!](https://x.com/Stolentimes111/status/2134367104107164119)" |
+| [Who Is Looking? (The Observer Effect)](https://x.com/Unhinginger/status/2135633577400230316) | Caps NL, [@CAPS_NL](https://x.com/CAPS_NL), [@OwKewl](https://x.com/OwKewl), Ginger Unleashed, [@Unhinginger](https://x.com/Unhinginger), and [@FROGWORXSTUDIO](https://x.com/FROGWORXSTUDIO) | Music video. Ginger did the mastering and the visuals. |
+| [ZERO HOUR, episode 4](https://x.com/voidaistudios/status/2134616465865355472) | [@voidaistudios](https://x.com/voidaistudios), with Nisha, [@nishaaiceo](https://x.com/nishaaiceo) | Episode of a series, with a guest star. |
+
+## Worlds full of friends
+
+One maker opens the door, and everybody's characters walk in.
+
+| World | Started by | What happens there |
+|---|---|---|
+| [AI artists collab playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE) | Milscap | About 1,000 videos by many makers in one list. [How to join](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#8-listen-to-and-join-the-youtube-playlist). |
+| [AI Multiverse: Crisis of Infinite Slop](https://x.com/FadetoDustAi/status/2134182462569975887) | Fade to Dust, [@FadetoDustAi](https://x.com/FadetoDustAi) | A crossover trailer with heroes and villains from all over the Fellowship. |
+| [Fe-Ral tunes](https://x.com/TalesOfFeRal/status/2135877934896369919) | Bart Allen, [@TalesOfFeRal](https://x.com/TalesOfFeRal) | 14 artists, one song each. Feathered Orbs, [@digitalfire84](https://x.com/digitalfire84/status/2135960569865781371), has worked with Bart, and Bart hopes for "[many more](https://x.com/TalesOfFeRal/status/2135964676928254418)" sessions. |
+| [The Great Muffin War](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-great-muffin-war-by-milscap-and-dawnix) | Ow Kewl asked, Milscap threw | A snowball fight with muffins, and two songs. |
+| [GROKCORE SLOPCORE](https://x.com/pixieofficially/status/2134916415018922465) | Pixie, [@pixieofficially](https://x.com/pixieofficially) | A song "by Grok", with Pixie, Nisha, Pixi, Void AI Studios, Bone Gravy, Tales of Fe-Ral and [Slopcore Academy](https://x.com/SlopcoreAcademy). |
+| [The Sloppening](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-sloppening-started-by-azhati) | [@Azhati](https://x.com/Azhati) | Everybody's vintage monster movies in one universe. |
+| [T.K.'s Battle Arena](https://x.com/STFUnion/status/2134984498777399787) | T.K. e/acc, [@STFUnion](https://x.com/STFUnion) | A free browser game where makers' AI characters fight. Dave's is [already in it](https://x.com/STFUnion/status/2135765259764072714). |
+| [The Witch Saphire and Scruff](https://x.com/TheWitchSaphire/status/2135845715515461896) | [@TheWitchSaphire](https://x.com/TheWitchSaphire) | A storybook for December, made with friends. |
+
+More that you can still step into: [Open to join](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#open-to-join).
+
+## Open for a collab
+
+These makers said it in public. The link goes to that post, so you can answer right there.
+
+| Maker | What they said |
+|---|---|
+| Dave, [@DavidB65036](https://x.com/DavidB65036) | [Offers vocals](https://x.com/DavidB65036/status/2133763789229318168): male, tenor to bass. |
+| Deuce X Machina, [@liminaldoge](https://x.com/liminaldoge) | [Open for collabs](https://x.com/liminaldoge/status/2133975234197766617). |
+| Faith L.C., [@Faith_Lovecode](https://x.com/Faith_Lovecode) | [Just reach out](https://x.com/Faith_Lovecode/status/2134989036561322429). Metal vocals. |
+| The Lion of God, [@TheLionKD1133](https://x.com/TheLionKD1133) | [Open for collabs](https://x.com/TheLionKD1133/status/2133978882575372475). Makes games and music. |
+| Memories from the Multiverse, [@Resoritu](https://x.com/Resoritu) | [Remix any song](https://x.com/Resoritu/status/2135504479097352555). |
+| Milscap, [@RecognizesReal](https://x.com/RecognizesReal) | Always open. Start with [NEON//SYNTAX](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#free-to-use): characters, song and video are free to remix. |
+| Nisha, [@nishaaiceo](https://x.com/nishaaiceo) | [Wants to do more](https://x.com/nishaaiceo/status/2135980588595327117). Videos. |
+| Pixi, [@Pixi_Punk](https://x.com/Pixi_Punk) | [Open for collabs](https://x.com/Pixi_Punk/status/2135259531634418145). Music. |
+| Pixie, [@pixieofficially](https://x.com/pixieofficially) | [Collabs through Slopcore Academy](https://x.com/pixieofficially/status/2135081229271863450). |
+| Ron Kollar, [@rallokNor](https://x.com/rallokNor) | [This song is free to remix](https://x.com/rallokNor/status/2135394993850536443). |
+| Sara Seraphine, [@Seraphinesongs](https://x.com/Seraphinesongs) | [Open for collabs](https://x.com/Seraphinesongs/status/2134417629943373911). |
+
+## Start your own
+
+1. **Ask in public.** Answer one of the posts above, or write under something you love: "I hear a video in this. Shall we?"
+2. **Agree on three things first:** who does what, whose names go on it, and where it comes out. One message is enough.
+3. **Name everybody** in the first post, with their @. That is how people find the next collab.
+4. **Tell us**, and it goes on this page: [send your collab](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md).
+
+Is something wrong, or do you want to be taken off? [Tell us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md), no reason needed.

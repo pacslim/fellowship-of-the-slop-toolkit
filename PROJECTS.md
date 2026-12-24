@@ -1,6 +1,6 @@
 # Projects
 
-Radio, TV, games, music and shows by makers around the Fellowship. Every entry has a public source. Checked 24 December 2026.
+Radio, TV, games, music and shows by makers around the Fellowship. Every entry has a public source. What members make together is in [Collabs](COLLABS.md). Checked 24 December 2026.
 
 All lists run from A to Z, so nobody stands above anybody else. A, An and The don't count.
 
@@ -19,6 +19,7 @@ All lists run from A to Z, so nobody stands above anybody else. A, An and The do
 | [The Quest Board](https://x.com/DavidB65036/status/2132992230315155477) | Dave, [@DavidB65036](https://x.com/DavidB65036) | 61 ideas you may take, change or ignore. |
 | [Slopcore Academy](https://x.com/SlopcoreAcademy) | Pixie, [@pixieofficially](https://x.com/pixieofficially) | Skills, collabs and tools for creators. A MySpace-style site is being built. |
 | [The Sloppening](https://x.com/Azhati/status/2135695048713162927) | [@Azhati](https://x.com/Azhati) | A shared universe of vintage monster movies. Make a poster, monster, trailer or song. The prompt is in the replies. [More](LORE.md#the-sloppening-started-by-azhati) |
+| [T.K.'s Battle Arena](https://x.com/STFUnion/status/2134984498777399787) | T.K. e/acc, [@STFUnion](https://x.com/STFUnion) | A free browser game in the making. T.K. is looking for makers' AI characters, about 15 in all. Ask under the post. |
 
 ## Radio and charts
 

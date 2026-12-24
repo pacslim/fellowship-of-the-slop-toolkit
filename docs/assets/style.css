@@ -144,7 +144,7 @@ dialog form{display:flex;gap:.6rem}
 #hits small{color:var(--soft);display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 #hits p{color:var(--soft);padding:0 .6rem}
 
-@media (max-width:74rem){
+@media (max-width:78rem){
   .burger{display:block}
   html{scroll-padding-top:1rem}
   .top{position:relative;flex-wrap:wrap;gap:.6rem}.acts{flex-wrap:wrap}
@@ -205,12 +205,12 @@ ol.top a{font-weight:700;overflow-wrap:anywhere}ol.top small{display:block;font-
 .door input{font-family:ui-monospace,Consolas,monospace;letter-spacing:.04em}
 .top nav a{white-space:nowrap}
 @media (min-width:100rem){.top nav .i{display:inline-block;margin-right:.35em}}
-@media (max-width:74rem){.top nav .i{display:inline-block;color:var(--slime)}}
+@media (max-width:78rem){.top nav .i{display:inline-block;color:var(--slime)}}
 @media print{.deck,.top,footer,.filter,pre button,.edit{display:none}}
 .doc img[src$="fellowship-launch.jpg"]{width:calc(85vh*.563)}.doc img[src$="slop-vs-4a-alliance.jpg"]{width:calc(85vh*.667)}
 :is(#share,#easy){width:min(34rem,94vw)}:is(#share,#badge,#dawnix,#easy) form{justify-content:space-between;align-items:center}:is(#share,#badge,#dawnix,#easy) h2{font:2rem/1.1 var(--head);color:var(--slime);margin:0}#share h3{margin:1.2rem 0 .4rem}:is(#share,#badge,#dawnix,#easy) p{margin:.6rem 0}
 .row{display:flex;flex-wrap:wrap;gap:.6rem}
-@media (min-width:74.01rem) and (max-width:80rem){.top nav{column-gap:.75rem}.brand{font-size:1.15rem}}
+@media (min-width:78.01rem) and (max-width:80rem){.top nav{column-gap:.75rem}.brand{font-size:1.15rem}}
 #badge video,.owncard video{width:100%;height:auto;border-radius:12px;display:block}.owncard{max-width:44rem;margin:0}
 .horde{max-width:44rem}.horde figure{margin:1rem 0;max-width:34rem}.horde img{width:100%;height:auto;border-radius:12px;display:block}.horde figure .btn{margin-top:.7rem}.horde summary{cursor:pointer;padding:.4rem 0}.horde button{margin-top:.7rem}
 /* the hidden crown in the menu */
@@ -285,7 +285,7 @@ footer{padding-bottom:0}footer::after{content:"";display:block;height:40px;clip-
 /* the buttons at the top: words when there is room, else only the icon. The names are in aria-label and tips.js */
 .acts .i{margin:0;font-size:1.15em}.acts span{margin-left:.4em}
 @media (max-width:112rem){.acts span{display:none}.acts{gap:.35rem}.acts button{padding:.3rem .55rem}}
-@media (min-width:74.01rem) and (max-width:94rem){.top{gap:1rem}}
+@media (min-width:78.01rem) and (max-width:94rem){.top{gap:1rem}}
 /* bigger letters need more room: the menu gets its own row and no longer stays on top */
 :is([data-size],[data-letters],[data-space]) .top{position:relative;flex-wrap:wrap}:is([data-size],[data-letters],[data-space]) .top nav{order:9;flex:1 0 100%}:is([data-size],[data-letters],[data-space]) .acts{margin-left:auto;flex-wrap:wrap}:is([data-size],[data-letters],[data-space]) .brand{white-space:normal}:is([data-size],[data-letters],[data-space]) h1{overflow-wrap:anywhere;font-size:clamp(1.8rem,5vw,3.2rem)}:is([data-size],[data-letters],[data-space]) :is(.filter,pre button){top:.4rem}
 /* easy access: what the visitor picks in the box. easy.js sets the attributes */

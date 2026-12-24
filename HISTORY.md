@@ -56,6 +56,28 @@ How a chain of character pictures on X became THE FELLOWSHIP OF THE SLOP, Decemb
 | 24 Dec | The day opens at 00:02 with Pixie, who announces a music video for "Exhale" | [post](https://x.com/pixieofficially/status/2135888933280182693) |
 | 24 Dec | A Christmas present from Milscap: NEON//SYNTAX bring out "Same Electric Pulse", and everyone may remix the song and the video | [video](https://youtu.be/lCq42CzpxOk), [how](CHARACTERS.md#free-to-remix-same-electric-pulse) |
 
+## Making things together
+
+> "It's also about fellowship, not just slop. The slop connects us." 💜
+> Milscap, 24 December
+
+The slop was the start. Then people began to make things with each other. All of it is in [Collabs](COLLABS.md).
+
+| Date | What happened | Source |
+|---|---|---|
+| 18 Dec | Pixie and Claudia bring out "Everybody Made One", on the day the group chat opens | [post](https://x.com/pixieofficially/status/2134059358158008586) |
+| 19 Dec | The founder shares Suno credits and Velvet writes the lyrics. "We are basically in a band!" says Velvet | [founder](https://x.com/PostHuman_Swarm/status/2134351059623538738), [Velvet](https://x.com/Stolentimes111/status/2134367104107164119) |
+| 20 Dec | "Horn Torus Song" by Joshua and Freya's Flame, named after a doughnut whose hole has closed | [post](https://x.com/Renkasha/status/2134677450097631292) |
+| 20 Dec | Nisha is the guest star in episode 4 of ZERO HOUR by Void AI Studios | [post](https://x.com/voidaistudios/status/2134616465865355472) |
+| 21 Dec | "GROKCORE SLOPCORE": one song with seven names on it | [post](https://x.com/pixieofficially/status/2134916415018922465) |
+| 21 Dec | Faith L.C. has a first collab ever, "Burn It Down" with Flesh Of The Gods. Two days later it is number 14 of a metal chart | [song](https://x.com/Faith_Lovecode/status/2134949469728964765), [chart](https://x.com/Faith_Lovecode/status/2135657455765905556) |
+| 21 Dec | T.K. e/acc asks makers for characters for a battle arena. On 23 December Dave's character walks in | [question](https://x.com/STFUnion/status/2134984498777399787), [Dave's](https://x.com/STFUnion/status/2135765259764072714) |
+| 22 Dec | "Crushing Pressure" by Void AI Studios and Meloni | [post](https://x.com/voidaistudios/status/2135275157795311886) |
+| 22 Dec | Mr. Loco and nimentrix turn a rap album into a comic, Rap Matrix Chronicles | [post](https://x.com/locdasmoke/status/2135499588337537120) |
+| 23 Dec | "Who Is Looking?": music by Caps NL and Ow Kewl, visuals by Ginger Unleashed | [post](https://x.com/Unhinginger/status/2135633577400230316) |
+| 23 Dec | "All he wanted was to be part of their Christmas", a short film by Void AI Studios and art_muse | [post](https://x.com/voidaistudios/status/2135701693908291816) |
+| 24 Dec | "No Permission": music by Pixi, video by Nisha and Void AI Studios | [post](https://x.com/nishaaiceo/status/2135963322319339903) |
+
 ## The first names
 
 The recap of 16 December names these makers, here from A to Z:

@@ -15,6 +15,7 @@ PAGES = [
     ("PROMPTS.md", "prompts", "Prompts", "Prompts and techniques you can copy, with notes on what was tested."),
     ("GUIDES.md", "guides", "Guides", "Short guides on characters, music, video, promotion and AI teamwork."),
     ("PROJECTS.md", "projects", "Projects", "Radio, TV, games, music and challenges by makers around the Fellowship."),
+    ("COLLABS.md", "collabs", "Collabs", "What members make together, and who is open for a collab."),
     ("LORE.md", "lore", "Lore", "The stories the Fellowship tells in public."),
     ("CHARACTERS.md", "characters", "Characters", "Characters you may use, and who made the others."),
     ("HISTORY.md", "history", "History", "How the Fellowship of the Slop began, with a source for every step."),
@@ -29,7 +30,7 @@ PAGES = [
 ]
 NAMES = {md: page + ".html" for md, page, *_ in PAGES} | {"README.md": "index.html"}
 NAMES_BY_PAGE = {page: md for md, page, *_ in PAGES}
-MENU = ["tools", "prompts", "guides", "projects", "charts", "lore", "characters", "history"]
+MENU = ["tools", "prompts", "guides", "projects", "collabs", "charts", "lore", "characters", "history"]
 # page: picture in site/../images, what it shows
 DECKS = {
     "tools": ("deck-tools.jpg", "A cluttered workbench with a green suitcase computer covered in slop, a grinning slop face on one screen and loose circuit boards"),
@@ -64,6 +65,7 @@ ICONS = {
     "history": "M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 7v5l4 2",
     "updates": "M20 12a8 8 0 1 1-3-6M20 3v5h-5M12 8v4l3 2",
     "ideas": "M9 18h6M10 21h4M8 15c-2-2-3-3-3-6a7 7 0 0 1 14 0c0 3-1 4-3 6z",
+    "collabs": "M9 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zM15 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10z",
     "credits": "M12 20L4 12a5 5 0 0 1 8-6 5 5 0 0 1 8 6z",
     "contributing": "M12 4v16M4 12h16",
     "maintaining": "M7 7h10v10H7zM10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4",

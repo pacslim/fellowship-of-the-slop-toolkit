@@ -8,6 +8,7 @@ const TIPS = {
   '#menu a[href="prompts.html"]': 'Prompts we use ourselves, ready to copy.',
   '#menu a[href="guides.html"]': 'Short how-tos for pictures, songs, clips and AI teamwork.',
   '#menu a[href="projects.html"]': 'What members are making, and what you can join.',
+  '#menu a[href="collabs.html"]': 'What members make together, and who is open for a collab.',
   '#menu a[href="charts.html"]': 'The makers and their music videos on YouTube.',
   '#menu a[href="lore.html"]': 'The stories behind the slop.',
   '#menu a[href="characters.html"]': 'Who is who, and which characters you may borrow.',
