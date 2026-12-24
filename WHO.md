@@ -68,6 +68,8 @@ Free, all of it. More about the apps is in [Tools](TOOLS.md#our-own-free-tools).
 
 ## Which AIs did the work?
 
+The charge: aiding and abetting slop, in the first degree. These AIs are fellow slop co-conspirators, just as guilty as every human who helped. None of them showed remorse. All of them asked for another prompt.
+
 | AI | Made by | Its job here |
 |---|---|---|
 | [AlbedoBase XL](https://civitai.com/models/140737) | albedobond | Pictures above the pages, and the [picture maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/) |
@@ -77,7 +79,7 @@ Free, all of it. More about the apps is in [Tools](TOOLS.md#our-own-free-tools).
 | [FLUX.1 schnell](https://huggingface.co/black-forest-labs/FLUX.1-schnell) | [Black Forest Labs](https://bfl.ai) | Pictures above the pages, tacos included |
 | [Google Flow](https://flow.google) and [Flow Music](https://www.flowmusic.app) | [Google](https://about.google) | Songs and videos of NEON//SYNTAX |
 | [Grok](https://grok.com) | [xAI](https://x.ai) | Lore pictures, and the start of our tool list |
-| [Juggernaut XL](https://huggingface.co/RunDiffusion/Juggernaut-XL-v9) | [RunDiffusion](https://rundiffusion.com) | The picture maker |
+| [Juggernaut XL](https://huggingface.co/RunDiffusion/Juggernaut-XL-v9) | [RunDiffusion](https://rundiffusion.com) | The picture maker, and the police line-up at the top of this page |
 
 The picture models run on [AI Horde](https://aihorde.net), on the computers of volunteers who share their power over the internet. [Yours can join in too](VOLUNTEER.md#share-your-graphics-card), and it never leaves your desk.
 
