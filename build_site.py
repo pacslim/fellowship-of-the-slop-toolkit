@@ -1,5 +1,5 @@
 """Builds the website in docs/ from the Markdown files. Run: python build_site.py"""
-import base64, hashlib, html, json, pathlib, re, shutil
+import base64, hashlib, html, json, pathlib, re, shutil, time
 
 import sort_lists
 
@@ -87,6 +87,20 @@ PLAYLIST = "https://www.youtube.com/playlist?list=PLZc0aQXOYoTE"
 SLOP = ("This page is experimental. We are not responsible for runaway muffins, sudden taco cravings, slop in your keyboard, penguins licking your trophies, "
         "or saying \"just one more picture\" at 3 a.m. We don't guarantee results, or that everything works. "
         'Lucky for you, there is a <a href="{}contributing.html#help-and-bug-reports">support and bug report section</a> ;-)')
+
+
+def save(path, data):
+    """Writes a file only when it changed. Windows can lock a file for a moment, then this waits and tries again."""
+    data = data.encode("utf-8") if isinstance(data, str) else data
+    for wait in (.3, 1, 3, 6, 0):
+        try:
+            if not path.exists() or path.read_bytes() != data:
+                path.write_bytes(data)
+            return
+        except OSError:
+            if not wait:
+                raise
+            time.sleep(wait)
 
 
 def icon(name):
@@ -278,7 +292,7 @@ def frame(page, title, desc, body, extra=""):
     t = (ROOT / "site" / "frame.html").read_text("utf-8")
     for k, v in dict(TITLE=html.escape(title), DESC=html.escape(desc), URL=url, SITE=SITE, MENU=menu, FOOT=foot, REPO=REPO, PAGE=page, SLOP=SLOP.format(""), ISEARCH=icon("search"), IDICE=icon("dice"), IDROP=icon("drop"), IEASY=icon("easy"), ISHARE=icon("share"), ISUN=icon("sun"), EXTRA=extra, BODY=body).items():
         t = t.replace("{{" + k + "}}", v)
-    (OUT / f"{page}.html").write_text(with_csp(t), "utf-8", newline="\n")
+    save(OUT / f"{page}.html", with_csp(t))
 
 
 def main():
@@ -288,12 +302,12 @@ def main():
     for d in ("assets", "images"):
         (OUT / d).mkdir(exist_ok=True)
     for f in (ROOT / "site" / "assets").iterdir():
-        shutil.copy2(f, OUT / "assets" / f.name)
-    looks = (OUT / "assets" / "looks.css").read_text("utf-8")
-    (OUT / "assets" / "looks.css").unlink()
-    (OUT / "assets" / "style.css").write_text(looks + (ROOT / "site" / "assets" / "style.css").read_text("utf-8"), "utf-8", newline="\n")
+        if f.suffix != ".css":
+            save(OUT / "assets" / f.name, f.read_bytes())
+    looks, style = ((ROOT / "site" / "assets" / f).read_text("utf-8") for f in ("looks.css", "style.css"))
+    save(OUT / "assets" / "style.css", looks + style)
     picked = re.search(r"<script>for.*?</script>", (ROOT / "site" / "frame.html").read_text("utf-8"))[0]
-    shutil.copytree(ROOT / "images", OUT / "images", dirs_exist_ok=True)
+    shutil.copytree(ROOT / "images", OUT / "images", dirs_exist_ok=True, copy_function=lambda a, b: save(pathlib.Path(b), pathlib.Path(a).read_bytes()))
     for md, page, name, desc in PAGES:
         body = render((ROOT / md).read_text("utf-8"), page, index)
         edit = f'<p class="edit"><a href="{REPO}/blob/main/{md}">See this page on GitHub</a></p>'
@@ -311,14 +325,14 @@ def main():
         page = re.sub(r'<script src="\.\./site/assets/([\w.-]+)"></script>', lambda m: "<script>\n" + (ROOT / "site" / "assets" / m[1]).read_text("utf-8") + "</script>", f.read_text("utf-8"))
         page = page.replace('<link rel="stylesheet" href="../site/assets/looks.css">', "<style>\n" + re.sub(r"url\((?=[\w-]+\.woff2)", "url(assets/", looks) + "</style>\n" + picked)
         page = page.replace("</body>", f'<footer style="max-width:60rem;margin:2rem auto;padding:0 1rem;font-size:.9rem;color:var(--soft)">{SLOP.format(SITE).replace("<a ", '<a style="color:inherit" ')}</footer>\n</body>')
-        (OUT / f.name).write_text(with_csp(page), "utf-8", newline="\n")
+        save(OUT / f.name, with_csp(page))
         index.append([f.stem, "", re.search(r"<title>(.*?)</title>", f.read_text("utf-8"))[1], "Free tool that runs in your browser."])
-    (OUT / "assets" / "search.js").write_text("window.INDEX=" + js_json(index), "utf-8", newline="\n")
+    save(OUT / "assets" / "search.js", "window.INDEX=" + js_json(index))
     makers = json.loads((ROOT / "charts" / "makers.json").read_text("utf-8"))
-    (OUT / "assets" / "makers.js").write_text("window.MAKERS=" + js_json(makers), "utf-8", newline="\n")
-    (OUT / ".nojekyll").write_text("")
+    save(OUT / "assets" / "makers.js", "window.MAKERS=" + js_json(makers))
+    save(OUT / ".nojekyll", "")
     urls = sorted(p.name for p in OUT.glob("*.html") if p.name not in ("404.html", "vault.html", "fellowship-offline.html"))
-    (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<url><loc>{SITE}{'' if u == 'index.html' else u}</loc></url>" for u in urls) + "</urlset>\n", "utf-8", newline="\n")
+    save(OUT / "sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<url><loc>{SITE}{'' if u == 'index.html' else u}</loc></url>" for u in urls) + "</urlset>\n")
     print(len(urls), "pages,", len(index), "search entries")
 
 

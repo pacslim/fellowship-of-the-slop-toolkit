@@ -124,6 +124,7 @@ button:disabled{opacity:.6;cursor:default}
 .cardmaker{display:grid;grid-template-columns:minmax(0,20rem) minmax(0,1fr);gap:2rem;align-items:start}
 .cardmaker form{display:grid;gap:.9rem}
 .cardmaker form>div{display:grid;grid-template-columns:1fr 1fr;gap:.9rem}
+.tick{display:flex;align-items:center;gap:.5rem}.tick input{width:1.3rem;height:1.3rem;margin:0}.tick img{width:auto;height:2.6rem;margin-left:auto}
 .cardmaker canvas{width:100%;height:auto;border-radius:20px;display:block}
 
 footer{border-top:1px solid var(--line);background:var(--panel);padding:2.5rem clamp(1rem,4vw,3rem)}

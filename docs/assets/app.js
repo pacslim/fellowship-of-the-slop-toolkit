@@ -98,7 +98,7 @@ addEventListener('click', e => {
   for (const d of [badge, dawnix]) if (e.target === d || e.target.closest(`#${d.id} a`)) d.close();
   if (e.ctrlKey || e.metaKey || e.shiftKey) return;
   const card = e.target.closest('a[href="membership-card.html#milscap"]') ? badge : e.target.closest('a[href$="#shout-out-from-dawnix-and-milscap"]:not(.here)') && dawnix; if (!card) return;
-  e.preventDefault(); e.stopImmediatePropagation(); card.showModal(); if (card === badge) $('video', badge).play().catch(() => {});
+  e.preventDefault(); e.stopImmediatePropagation(); card.showModal(); if (card === badge) { const v = $('video', badge); v.poster = v.dataset.poster; v.play().catch(() => {}) }
 });
 
 // the visitor counter as an old scoreboard: a new number slides into its black tile. Later pages only move what changed
@@ -335,7 +335,7 @@ function initPage() {
   // membership card
   const form = $('#member');
   if (form) {
-    const cv = $('#card'), g = cv.getContext('2d'), keeper = stored('keeper'); let pic = null, pour;
+    const cv = $('#card'), g = cv.getContext('2d'), keeper = stored('keeper'), medal = $('#medal'); let pic = null, pour;
     const hint = document.createElement('p'); hint.className = 'said'; hint.setAttribute('role', 'status'); form.append(hint);
     const fit = (t, x, y, max, size, font, on = g) => { const g = on; do g.font = `${size}px ${font}`; while (g.measureText(t).width > max && --size > 14); g.fillText(t, x, y) };
     const draw = () => {
@@ -355,6 +355,7 @@ function initPage() {
       g.fillStyle = '#f4eefb'; fit(v.number || '000', x, 575, max, 50, 'Atkinson');
       g.fillStyle = '#c3b4d3'; fit(v.motto, 70, H - 45, W - 140, 30, 'Atkinson');
       if (keeper) { g.save(); g.translate(1085, 640); g.fillStyle = '#ffcf40'; g.beginPath(); for (let i = 0; i < 48; i++) { const r = i % 2 ? 62 : 74, t = i * Math.PI / 24; g.lineTo(Math.cos(t) * r, Math.sin(t) * r) } g.fill(); g.fillStyle = '#17101f'; g.textAlign = 'center'; g.font = '700 22px Atkinson'; g.fillText('KEEPER', 0, -2); g.font = '18px Atkinson'; g.fillText('of the 13th', 0, 22); g.restore() }
+      if (v.medal && medal.naturalWidth && !medal.src.startsWith('file:')) g.drawImage(medal, keeper ? 846 : 950, 478, 152, 180);
       pour ||= makeSlop(W, H, g => {
         // a thin edge along the top, a few drops (place, length, half the neck, size), and a bit on the picture
         g.beginPath(); g.moveTo(0, 0); for (let x = 0; x <= W; x += 20) g.lineTo(x, 13 + Math.sin(x / 37) * 4 + Math.sin(x / 83) * 5); g.lineTo(W, 0); g.fill();
@@ -382,7 +383,7 @@ function initPage() {
     form.onsubmit = e => { e.preventDefault(); cv.toBlob(b => { const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = 'fellowship-card.png'; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000) }) };
     form.elements.color.value = getComputedStyle(root).getPropertyValue('--goo').trim() || '#b8f53d';
     form.elements.number.value = String(Math.floor(Math.random() * 9999)).padStart(4, '0');
-    draw(); Promise.all([document.fonts.load('60px Wet'), document.fonts.load('30px Atkinson')]).then(() => { pour = null; draw() });
+    draw(); Promise.all([document.fonts.load('60px Wet'), document.fonts.load('30px Atkinson'), medal.decode().catch(() => {})]).then(() => { pour = null; draw() });
   }
 
   // charts

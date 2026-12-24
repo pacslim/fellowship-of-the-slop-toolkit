@@ -55,6 +55,7 @@ How a chain of character pictures on X became THE FELLOWSHIP OF THE SLOP, Decemb
 | 23 Dec | The founder's Christmas wish, at 23:55: that producer Rick Rubin listens to the music of this community. In the letter: "the internet is our underground" | [post](https://x.com/PostHuman_Swarm/status/2135886924275691675) |
 | 24 Dec | The day opens at 00:02 with Pixie, who announces a music video for "Exhale" | [post](https://x.com/pixieofficially/status/2135888933280182693) |
 | 24 Dec | A Christmas present from Milscap: NEON//SYNTAX bring out "Same Electric Pulse", and everyone may remix the song and the video | [video](https://youtu.be/lCq42CzpxOk), [how](CHARACTERS.md#free-to-remix-same-electric-pulse) |
+| 24 Dec | Milscap, Grok and Ow Kewl have a rap battle. Nobody loses, so there are [slop medals](LORE.md#the-slop-medal-by-milscap-grok-and-ow-kewl) for the whole Fellowship | [post](https://x.com/OwKewl/status/2135984990999720394) |
 
 ## Making things together
 

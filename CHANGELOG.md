@@ -7,6 +7,9 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 ### On the site
 
 - **New page, [Collabs](COLLABS.md):** what members make together, which worlds you can walk into, and who is [open for a collab](COLLABS.md#open-for-a-collab). Everything on it was public already. The dates are in [History](HISTORY.md#making-things-together).
+- **Slop medals for everyone:** the story is in [Lore](LORE.md#the-slop-medal-by-milscap-grok-and-ow-kewl), and you can wear the medal on your [membership card](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html).
+- **The Golden Nuclear Taco:** the grand prize, seen on the [security cameras](LORE.md#the-golden-nuclear-taco-by-milscap-and-grok). Do you trust that duck?
+- **Faster and lighter:** every page loads 300 KB less, and the whole site in [one file](https://pacslim.github.io/fellowship-of-the-slop-toolkit/fellowship-offline.html) is half as big.
 - **Random page:** press the dice at the top, or the R key. You see every page once before one comes back.
 - **Make it sloppier:** a button at the bottom of every page, with three levels, from a bit crooked to falling apart. The fourth press cleans up.
 - **A real slot machine:** the slop machine on the [home page](README.md) now has rolling reels and a lever.

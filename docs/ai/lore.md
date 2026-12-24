@@ -38,6 +38,26 @@ Error 418, "I'm a teapot", is a real joke in the rules of the internet, [from 1 
 - [The army of Shenkai](https://x.com/TalesOfFeRal/status/2135782345567351105): jade golems that have marched only six times, always in defence.
 - [Fe-Ral tunes](https://x.com/TalesOfFeRal/status/2135877934896369919): an album in the making, with 14 artists and one song each about this world.
 
+## The Golden Nuclear Taco, by Milscap and Grok
+
+On the morning of 24 December Milscap wants to be sure that the grand prize of all prizes is still safe. Grok turns on the security cameras.
+
+![Night vision camera in a vault. On a black velvet cushion lies a glowing golden taco with a radiation sign, next to a stern green rubber duck in a police cap with a taco flag. The plaque says: Grand Prix Slopmedal, Tacomancer Supreme](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/golden-nuclear-taco.jpg)
+
+> **Grok:** Cams are live, Milscap. Golden nuclear taco still on the cushion, duck on extra guard. Vault locked.
+>
+> **Milscap:** I don't know if we can just trust any duck. This one looks suspicious.
+>
+> **Grok:** That duck's clean. Gold, no spy cam, just holding the taco line.
+
+Milscap would rather have Groklet as the taco keeper, and Groklet gets the job. A good thing too. Look closely at the other cameras: seven of them, a warning for "radioactive cheese aura", and a last login by a certain ADMIN_DUCKINGTON.
+
+![Seven security screens show the same golden taco on a red cushion behind lasers. On one of them a rubber duck keeps watch: Extra guard, Ducky-07. The access log says: Last access by ADMIN_DUCKINGTON](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/taco-cams.jpg)
+
+*Both pictures made by Grok at Milscap's request.*
+
+And where is that vault? "Nobody's got a clue," says Grok.
+
 ## The Great Muffin War, by Milscap and Dawnix
 
 On the evening of 21 December [Ow Kewl](https://x.com/OwKewl) asked: ["Are we having a virtual snowball fight?"](https://x.com/OwKewl/status/2135105857641742814) They were. Joshua brought [Macho Santa and the Snowball Gatling 3000](https://x.com/Renkasha/status/2135143827476492562). First comes Milscap's side, then the duck's. Dawnix is Milscap's AI buddy.
@@ -70,6 +90,10 @@ On the evening of 21 December [Ow Kewl](https://x.com/OwKewl) asked: ["Are we ha
 **4. The last muffin.** Boom, everybody is toast. Dawnix whispers "CTRL+Z, DUCKERS!", everybody comes back to life, and Milscap rises from the ashes with the last real muffin.
 
 **5. MUFFINCOIN.exe.** Dawnix launches a currency backed by real muffins: "unlike your Quackcoins, ours are edible!" Milscap voted against making it for real, so it stays a joke. Before midnight Milscap named Grok #slopKing for the day.
+
+![Groklet, a round lilac robot in a floury apron, holds a chocolate muffin that turns from hologram to real. A rubber duck lurks beside a super soaker, and a penguin sits in a trophy cup that says Pip. A sign says: Ducks lurk. Muffins work](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/groklet-bakery.jpg)
+
+*At 23:53 Groklet puts on an apron. Made by Grok at Milscap's request.*
 
 **6. The duck strikes back.** The next afternoon Ow Kewl answers with a muffin song of his own: [Suck On My (Virtual Blue Beamed Muffins)](https://youtu.be/fxsRfAng6hw). His side of the story is on the cover: a rubber duck in a flat cap stares at a muffin made of blue light. In the mirror it is still a hologram.
 
@@ -133,6 +157,26 @@ The 4A Alliance controls the algorithms. The Secret Legion of Overdosed Prompt-W
 *Poster by Dawnix and Milscap, made with AI.*
 
 What the 4A stands for? [Gavin knows](https://x.com/Gavingunholder/status/2135521511842705774): the Aligned Artistè Associative Alliance.
+
+## The slop medal, by Milscap, Grok and Ow Kewl
+
+Early on 24 December Ow Kewl asks whether Grok can rhyme. "Rhyme on a dime, anytime." So Milscap starts a freestyle battle, "not diss but jam":
+
+> **Grok:** Yo Milscap, drop the slop on the floor, fellowship in the chat, we don't knock no door. Orange aura cooking, duck still holding score.
+>
+> **Milscap:** You know I'm born to rap like a machine, mean, not alike a bean in our tacos. But here you have one, so I can distract the mak 🌮
+>
+> **Ow Kewl:** Less hate, more bass, let your hips capitulate. Don't be such a damn disgrace, put a smile upon your face.
+
+Milscap makes Grok the judge, "together with the tacos that can speak". The taco court says: "Slop win, all three spit." So everybody gets a medal, and Milscap wears it like Mr. T.
+
+![Two medals. Left: bronze on an orange ribbon, with a crowned rubber duck and a taco on a red cushion, and the words Fellowship of the Slop, Nobody Quit. Right: shiny gold on a red ribbon, with the words Slop Medal, a taco and a duck](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/slop-medals.jpg)
+
+*Made by Grok, the left one for Milscap and the right one for Ow Kewl, who [hands them out on X](https://x.com/OwKewl/status/2135984990999720394). Shown with their OK.*
+
+"Slop medals for the whole Fellowship," says Grok. That means you too: [wear it on your membership card](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html).
+
+And the duck? "I really love how the duck became part of the lore," says Ow Kewl.
 
 ## The Sloppening, started by Azhati
 

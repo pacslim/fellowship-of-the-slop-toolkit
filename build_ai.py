@@ -9,7 +9,7 @@ ai/toolkit.json every page as sections, text and tables
 robots.txt      everyone is welcome
 """
 import json, re
-from build_site import DECKS, NAMES, OUT, PAGES, REPO, ROOT, SITE, cells, plain
+from build_site import DECKS, NAMES, OUT, PAGES, REPO, ROOT, SITE, cells, plain, save
 
 AI = OUT / "ai"
 LICENCE = ("Our own texts are CC BY 4.0 and the code is MIT. Credit: Milscap, WSFM, with a link to the toolkit. "
@@ -55,10 +55,6 @@ def sections(md):
     for s in out:
         s["text"] = s["text"].strip()
     return [s for s in out if s["heading"] or s["text"] or s["tables"]]
-
-
-def save(path, text):
-    path.write_text(text, "utf-8", newline="\n")
 
 
 def main():
