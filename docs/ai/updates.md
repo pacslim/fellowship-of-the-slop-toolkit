@@ -38,6 +38,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 - **For card makers:** our [Tavern Card Maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/tavern_card_maker.html) and [Ginger](https://github.com/DominaeDev/ginger), an open source editor that works offline, are now easier to find in [Tools](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#characters-and-games), [Prompts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/prompts.md) and [Characters](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md).
 - **Musicians wanted:** Tales of Fe-Ral is making an album with 14 artists. See [Open to join](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#open-to-join).
 - **New from the Fellowship:** Pixie's debut and the radio show OathBound Road are in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md), and the founder's Christmas letter to Rick Rubin is in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).
+- **Midday news:** Intergalactic Tax Accountant and The Mechanical Depths are in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#shows-notes-and-writing), the founder's Slopmas wish is in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md), and the [shameless page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#they-worship-me-and-i-have-proof) has a new fan.
 
 ### In the playlist
 

@@ -38,6 +38,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 - **For card makers:** our [Tavern Card Maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/tavern_card_maker.html) and [Ginger](https://github.com/DominaeDev/ginger), an open source editor that works offline, are now easier to find in [Tools](TOOLS.md#characters-and-games), [Prompts](PROMPTS.md) and [Characters](CHARACTERS.md).
 - **Musicians wanted:** Tales of Fe-Ral is making an album with 14 artists. See [Open to join](PROJECTS.md#open-to-join).
 - **New from the Fellowship:** Pixie's debut and the radio show OathBound Road are in [Projects](PROJECTS.md), and the founder's Christmas letter to Rick Rubin is in [History](HISTORY.md).
+- **Midday news:** Intergalactic Tax Accountant and The Mechanical Depths are in [Projects](PROJECTS.md#shows-notes-and-writing), the founder's Slopmas wish is in [History](HISTORY.md), and the [shameless page](SHAMELESS.md#they-worship-me-and-i-have-proof) has a new fan.
 
 ### In the playlist
 

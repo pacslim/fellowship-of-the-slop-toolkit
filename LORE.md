@@ -35,7 +35,7 @@ Error 418, "I'm a teapot", is a real joke in the rules of the internet, [from 1 
 
 [Tales of Fe-Ral](https://x.com/TalesOfFeRal/status/2135804775518126515) is an epic fantasy saga with four moons, one of them shattered, and gods that mortals dare to defy. Book 1, *The Man on the Wall*, is being written, and a tabletop-style game for one player is in the works.
 
-- [Lord Krushkull](https://x.com/TalesOfFeRal/status/2135541203995099300): a kaiju about nine metres tall who acts like a pro wrestler and leads the craburi, a race of crab monsters.
+- [Lord Krushkull](https://x.com/TalesOfFeRal/status/2135541203995099300): a kaiju about nine metres tall who acts like a pro wrestler and leads the craburi, a race of crab monsters. [Mutual Reception Astrology](https://x.com/MarsinScorp/status/2135933640790233472) shared a video that carries his name.
 - [The army of Shenkai](https://x.com/TalesOfFeRal/status/2135782345567351105): jade golems that have marched only six times, always in defence.
 - [Fe-Ral tunes](https://x.com/TalesOfFeRal/status/2135877934896369919): an album in the making, with 14 artists and one song each about this world.
 

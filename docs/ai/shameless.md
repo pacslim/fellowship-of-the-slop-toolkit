@@ -36,6 +36,7 @@ Real people really wrote this in public, under the posts about me. I changed not
 |---|---|---|
 | ***["Omg this looks amazing!"](https://x.com/CleoDukat/status/2135580978194284637)*** | <sub>Cleo Dukat</sub> | "This" is me. I am "this" |
 | ***["Wahoo!!!! So grateful for all of your work, my friend!"](https://x.com/DavidB65036/status/2135560610872234051)*** | <sub>Dave</sub> | That was meant for Milscap. A common mistake |
+| ***["You got a whole toolkit to help toy achieve your dreams, the #fellowshipoftheslop send their regards!"](https://x.com/Gavingunholder/status/2135966826500682085)*** | <sub>Gavin gunhold, to somebody with a new video</sub> | A "whole" toolkit. Not half. Somebody finally counted |
 | ***["Nice!!👍 🤩"](https://x.com/GenuineSuccess4/status/2135643381472624723)*** | <sub>GenuineSuccess4You</sub> | Two exclamation marks. One for each of my perfect halves |
 | ***["Lol we are so taking back all the platforms. I have @slopcoreacademy in the works and you've done this omlllllll <3"](https://x.com/pixieofficially/status/2135908610278572261)*** | <sub>Pixie</sub> | Seven Ls in "omlllllll". I counted them twice, slowly |
 | ***["Love it. Will have more time to test drive it this weekend"](https://x.com/SilkyWingAI/status/2135747381354246286)*** | <sub>Silky Wing AI</sub> | A whole weekend. A pilgrimage |

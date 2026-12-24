@@ -112,7 +112,9 @@ All lists run from A to Z, so nobody stands above anybody else. A, An and The do
 | [Beyond the Prompt](https://x.com/i/spaces/1zkqVmOZZjvEEb/peek) | New Wave Order, [@NewWaveOrderAi](https://x.com/NewWaveOrderAi) | X Space about making AI music. Episode 5 is about finding your signature sound. |
 | [Emotional Weather](https://app.mutualreceptionastrology.com) | [@MarsinScorp](https://x.com/MarsinScorp) | New astrology app with free daily forecasts, birth charts and a journal. [Announcement](https://x.com/MarsinScorp/status/2135589234694377803). |
 | [HOME ∞](LORE.md#home--by-dave) | Dave, [@DavidB65036](https://x.com/DavidB65036) | Shared universe written with ChatGPT, with penguins, dragons and a very large hat. |
+| [Intergalactic Tax Accountant](https://intergalactictaxaccountant.com) | Christine Castro, [@Geza_belle](https://x.com/Geza_belle) | A funny science fiction story in four books. Book one is out (paid). The site is free: a first chapter, comics, quizzes and a little shooter game. [Announcement](https://x.com/Geza_belle/status/2135893011661996521). |
 | [Killer 13](https://www.thepenismysword.com) | Thomas Duder | Short-story collections. |
+| [The Mechanical Depths](https://x.com/_Eight8Eight/status/2135964849167536610) | [@_Eight8Eight](https://x.com/_Eight8Eight) | A story that opens with chapter 1, at The Nautilus Sanctum. You are invited as Honored Explorer. |
 | [Mutual Reception Astrology](https://mutualreceptionastrology.substack.com) | [@MarsinScorp](https://x.com/MarsinScorp) | Newsletter on astrology, music and making things with AI. |
 | [New Wave Order song notes](https://github.com/bettercallzaal/new-wave-order) | WaveWarZ AI team | Prompts, settings, scores and lessons for each song. |
 | [No One Cares Podcast](https://x.com/HiaiUrei/status/2135675491801809123) | [@HiaiUrei](https://x.com/HiaiUrei) | A podcast told in pictures. In episode 1, HiaiUrei's girls meet their producer. |

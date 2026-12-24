@@ -56,6 +56,7 @@ How a chain of character pictures on X became THE FELLOWSHIP OF THE SLOP, Decemb
 | 24 Dec | The day opens at 00:02 with Pixie, who announces a music video for "Exhale" | [post](https://x.com/pixieofficially/status/2135888933280182693) |
 | 24 Dec | A Christmas present from Milscap: NEON//SYNTAX bring out "Same Electric Pulse", and everyone may remix the song and the video | [video](https://youtu.be/lCq42CzpxOk), [how](CHARACTERS.md#free-to-remix-same-electric-pulse) |
 | 24 Dec | Milscap, Grok and Ow Kewl have a rap battle. Nobody loses, so there are [slop medals](LORE.md#the-slop-medal-by-milscap-grok-and-ow-kewl) for the whole Fellowship | [post](https://x.com/OwKewl/status/2135984990999720394) |
+| 24 Dec | The founder wishes everyone a merry Slopmas at 11:02, and looks ahead: ***"IN 2027, WE'RE GOING ALL IN."*** <sub>The founder</sub> | [post](https://x.com/PostHuman_Swarm/status/2136054781651112363) |
 
 ## Making things together
 
