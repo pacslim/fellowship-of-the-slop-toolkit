@@ -44,7 +44,7 @@ DECKS = {
     "characters": ("deck-characters.jpg", "Small robots and creatures side by side on a worn leather couch"),
     "history": ("deck-history.jpg", "An old film projector throwing green light over piles of photo albums, watched by a small green creature"),
     "who": ("deck-who.jpg", "Police line-up: seven slimy duck-like suspects in a row against a tiled wall, all with sunglasses, most with a police cap. One is orange, one is purple, nobody saw anything"),
-    "updates": ("deck-maintaining.jpg", "A small rusty repair robot standing inside an open machine"),
+    "updates": ("deck-updates.jpg", "A yellow rubber duck in a paint bucket, next to a purple ladder. Fresh green and pink paint runs down the walls"),
     "ideas": ("deck-ideas.jpg", "A glowing light bulb in a glass jar on a messy electronics workbench"),
     "credits": ("deck-credits.jpg", "An alley wall full of framed portraits of small smiling creatures, with candles and roses"),
     "contributing": ("deck-contributing.jpg", "A friendly green slop creature waving from a bright open door in a dark alley"),
