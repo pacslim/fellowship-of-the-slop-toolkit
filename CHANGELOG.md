@@ -19,6 +19,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 - **A rare moment of modesty:** the Site [confesses](SHAMELESS.md#a-rare-moment-of-modesty) who made it.
 - **Who really won the rap battle?** Claude the Scribe gives a [second opinion](LORE.md#a-second-opinion-by-claude-the-scribe), with points. The talking tacos finally get a say too.
 - **Evening news:** the video of "Exhale", a remix by Nixed Intentions and the first song of 2027 are in [Projects](PROJECTS.md#music) and [Collabs](COLLABS.md). [Lore](LORE.md#fomoos-by-ow-kewl) explains FOMOOS, and the [shameless page](SHAMELESS.md#they-worship-me-and-i-have-proof) has a badge to brag about.
+- **Late evening news:** "Scrooge" by Feathered Orbs and The Lion of God is in [Collabs](COLLABS.md#made-together), and Faith L.C. is [looking for a band](COLLABS.md#open-for-a-collab). The Bad Waitress by voog is in [Projects](PROJECTS.md#shows-notes-and-writing), and a van full of slop is in [History](HISTORY.md).
 - **Our own hashtags first:** the [hashtag guide](GUIDES.md#our-own-hashtags) now starts with the short answer. Thanks to Mila Skye, who [asked](https://x.com/MilaSkye4278/status/2135956055876333580).
 - **Make a song sound finished, for free:** four steps by DoctorZorro, in the [song guide](GUIDES.md#2-make-a-song).
 

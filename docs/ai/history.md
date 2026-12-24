@@ -84,6 +84,7 @@ Press a line to open those days.
 | 24 Dec | Dave hands out a Christmas side quest at 16:50, Friend of my friend: ***"Collect friendships, not followers."*** <sub>Alta and Dave</sub> | [post](https://x.com/DavidB65036/status/2136142592744296812), [how to play](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md#help-the-fellowship) |
 | 24 Dec | Milscap gives the Site a voice in the evening. Its first words: ***"Your majesty? It's 2026, we're all equal now. But fine, bring a taco, you can kiss the crown."*** <sub>The Site</sub> Two questions later: ***"Muffins are just sad tacos that forgot their dreams."*** <sub>The Site</sub> | [the story](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-night-the-site-got-a-voice-by-milscap), [speak to it](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#speak-to-me) |
 | 24 Dec | The first Fellowship of the Slop Originals are on YouTube, by Milscap and Claude the Scribe: the talking tacos judge the rap battle, the Site gets a commercial, and a duck reports from the vault | [tacos](https://youtube.com/shorts/33o_D4ft-oc), [commercial](https://youtube.com/shorts/m4RnbEE4_EQ), [breaking news](https://youtube.com/shorts/gNMHUsIlxd0), [playlist](https://www.youtube.com/playlist?list=PLMB0vH-w61LQ) |
+| 24 Dec | ***"ALL I WANT FOR CHRISTMAS IS SLOP"*** <sub>The founder</sub>, at 20:22. Faith L.C. delivers at 21:08: ***"I brought an entire van full of it!"*** <sub>Faith L.C.</sub> | [wish](https://x.com/PostHuman_Swarm/status/2136195938632802477), [delivery](https://x.com/Faith_Lovecode/status/2136207402785484819) |
 
 ## Making things together
 
@@ -107,6 +108,7 @@ The slop was the start. Then people began to make things with each other. All of
 | 23 Dec | iNSo breaks into Ow Kewl's [Duck Lab](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-duck-lab-by-ow-kewl) and comes out with "Quack Attack" | [post](https://x.com/OwKewl/status/2135748544162144517) |
 | 23 Dec | "All he wanted was to be part of their Christmas", a short film by Void AI Studios and art_muse | [post](https://x.com/voidaistudios/status/2135701693908291816) |
 | 24 Dec | "No Permission": music by Pixi, video by Nisha and Void AI Studios | [post](https://x.com/nishaaiceo/status/2135963322319339903) |
+| 24 Dec | The Lion of God makes the artwork of "Scrooge" move, an album by Feathered Orbs. ***"We're better together!"*** <sub>Feathered Orbs</sub> | [post](https://x.com/digitalfire84/status/2136079356883820944), [answer](https://x.com/digitalfire84/status/2136188614870491570) |
 | 24 Dec | Nixed Intentions remixes a song by Pixie. ***"I love working with you."*** <sub>Nixed Intentions</sub> | [post](https://x.com/pixieofficially/status/2136134392947089907) |
 | 24 Dec | Dave writes T.K. a plan for a bigger arena, "Everyone Is Player One" | [post](https://x.com/DavidB65036/status/2136149859728331113) |
 

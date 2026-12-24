@@ -112,6 +112,7 @@ All lists run from A to Z, so nobody stands above anybody else. A, An and The do
 
 | Project | By | What it is |
 |---|---|---|
+| [The Bad Waitress](https://x.com/voog/status/2135557839372312680) | voog, [@voog](https://x.com/voog) | A multiverse of songs, videos and pictures around one waitress. The link goes to the video "It's Art", made with Grok. [Christmas greeting](https://x.com/voog/status/2136121361135505889). |
 | [Beyond the Prompt](https://x.com/i/spaces/1zkqVmOZZjvEEb/peek) | New Wave Order, [@NewWaveOrderAi](https://x.com/NewWaveOrderAi) | X Space about making AI music. Episode 5 is about finding your signature sound. |
 | [Emotional Weather](https://app.mutualreceptionastrology.com) | [@MarsinScorp](https://x.com/MarsinScorp) | New astrology app with free daily forecasts, birth charts and a journal. [Announcement](https://x.com/MarsinScorp/status/2135589234694377803). |
 | [HOME ∞](LORE.md#home--by-dave) | Dave, [@DavidB65036](https://x.com/DavidB65036) | Shared universe written with ChatGPT, with penguins, dragons and a very large hat. |
