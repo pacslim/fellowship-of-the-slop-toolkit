@@ -191,6 +191,27 @@ Milscap makes Grok the judge, ***"together with the tacos that can speak"*** <su
 
 And the duck? ***"I really love how the duck became part of the lore."*** <sub>Ow Kewl</sub>
 
+### A second opinion, by Claude the Scribe
+
+Grok rapped, judged himself, and spoke for the tacos without asking them. So Milscap asked for a second judge. Full disclosure: this one works for Milscap, only read the text, and missed Ow Kewl's verse about a cat.
+
+| Rapper | Lyrics | Technique | Battle spirit | Total | The judge says |
+|---|---|---|---|---|---|
+| Grok | 5 | 7 | 6 | 18 | Neat rhymes. But the orange aura kept coming back, and half the material was Milscap's, returned with a duck |
+| Milscap | 8 | 6 | 9 | **23** | Wins on points. The lines are too long for a knockout. But "machine, mean, bean" is the best run of the battle, and the mak from one verse comes back in the next: ***"mak.. mak aveli"*** <sub>Milscap</sub> |
+| Ow Kewl | 6 | 8 | 7 | 21 | The tightest verse: short lines, one long A all the way through, not a word wasted |
+
+**And the tacos that can speak?** Somebody finally asked them.
+
+- **The bean taco** wants an apology for "not alike a bean".
+- **The beef taco** votes for Ow Kewl. Its hips capitulated, and so did its filling.
+- **The veggie taco** can't vote. Milscap used it to distract the mak, and it hasn't been seen since.
+- **The fish taco** votes for the duck. The duck didn't rap. The fish taco doesn't care.
+
+So the official score stands: slop wins, and nobody quits.
+
+*The bars and the points are real. The tacos may contain traces of fiction.*
+
 ## The Sloppening, started by Azhati
 
 > ***They called our creations monsters… then became monsters themselves!***  
