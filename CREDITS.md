@@ -17,7 +17,7 @@ And thank you, Dawnix: Milscap's AI buddy, muse and co-creator. Half of the weir
 | Fellowship charts, the vault and its story | Milscap, built with Claude. View counts and subscriber counts come from YouTube |
 | Fellowship Gallery, YouTube collab playlist, #SlopPrompt | Milscap, [@RecognizesReal](https://x.com/RecognizesReal) |
 | THE FELLOWSHIP OF THE SLOP, the character chain and the group chat | [@PostHuman_Swarm](https://x.com/PostHuman_Swarm). [Birth](https://x.com/PostHuman_Swarm/status/2132969876943785988) and [launch](https://x.com/PostHuman_Swarm/status/2133993868911595798) |
-| The Great Muffin War and Error 418, as told here | Milscap and Dawnix. The snowball fight was started by [Ow Kewl](https://x.com/OwKewl/status/2135105857641742814), and Macho Santa is by [Joshua](https://x.com/Renkasha/status/2135143827476492562) |
+| The Great Muffin War and Error 418, as told here | Milscap and Dawnix. [Ow Kewl](https://x.com/OwKewl/status/2135105857641742814) started the snowball fight, and the ducks and [Virtual Blue Beamed Muffins](https://youtu.be/fxsRfAng6hw) are his too. Macho Santa is by [Joshua](https://x.com/Renkasha/status/2135143827476492562) |
 | Guide 8, YouTube playlist | Milscap |
 | Guides 1 to 4, 6 and 7, and WHICH_TOOL.md | Written by Claude for Milscap. Guides 1 and 4 build on answers Grok gave Milscap |
 | [HISTORY.md](HISTORY.md), [LORE.md](LORE.md), [CHARACTERS.md](CHARACTERS.md) | Compiled by Claude for Milscap from the public posts linked there |

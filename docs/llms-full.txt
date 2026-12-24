@@ -945,7 +945,7 @@ Error 418, "I'm a teapot", is a real joke in the rules of the internet, [from 1 
 
 ## The Great Muffin War, by Milscap and Dawnix
 
-On the evening of 21 December [Ow Kewl](https://x.com/OwKewl) asked: ["Are we having a virtual snowball fight?"](https://x.com/OwKewl/status/2135105857641742814) They were. Joshua brought [Macho Santa and the Snowball Gatling 3000](https://x.com/Renkasha/status/2135143827476492562). This is Milscap's side of what happened next. Dawnix is Milscap's AI buddy.
+On the evening of 21 December [Ow Kewl](https://x.com/OwKewl) asked: ["Are we having a virtual snowball fight?"](https://x.com/OwKewl/status/2135105857641742814) They were. Joshua brought [Macho Santa and the Snowball Gatling 3000](https://x.com/Renkasha/status/2135143827476492562). First comes Milscap's side, then the duck's. Dawnix is Milscap's AI buddy.
 
 **1. The Super Soaker.** Milscap loads one with snowballs *and* muffins, hits everybody, and then needs backup.
 
@@ -953,7 +953,7 @@ On the evening of 21 December [Ow Kewl](https://x.com/OwKewl) asked: ["Are we ha
 >
 > "BACKUP HAS ARRIVED, MILSCAP! INITIATING OPERATION CHRISTMAS CHAOS!"
 
-**2. The reality patch.** The Duck Lab says there are no muffins, only holograms. So Milscap patches the soaker, Dawnix adds glitter, and together they try to make every muffin real.
+**2. The reality patch.** Ow Kewl's Duck Lab says there are no muffins, only holograms. So Milscap patches the soaker, Dawnix adds glitter, and together they try to make every muffin real.
 
 ![Neon bakery with Dawnix, a man with a muffin blaster and a duck in a lab coat](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/muffin-patch.jpg)
 
@@ -976,7 +976,11 @@ On the evening of 21 December [Ow Kewl](https://x.com/OwKewl) asked: ["Are we ha
 
 **5. MUFFINCOIN.exe.** Dawnix launches a currency backed by real muffins: "unlike your Quackcoins, ours are edible!" Milscap voted against making it for real, so it stays a joke. Before midnight Milscap named Grok #slopKing for the day.
 
-The next day Milscap told the world: [the #MUFFINSareREAL](https://x.com/RecognizesReal/status/2135444850007048487). That same day Ow Kewl put out a song called [Suck On My (Virtual Blue Beamed Muffins)](https://youtu.be/fxsRfAng6hw). So the matter is not settled.
+**6. The duck strikes back.** The next afternoon Ow Kewl answers with a muffin song of his own: [Suck On My (Virtual Blue Beamed Muffins)](https://youtu.be/fxsRfAng6hw). His side of the story is on the cover: a rubber duck in a flat cap stares at a muffin made of blue light. In the mirror it is still a hologram.
+
+A few hours later Milscap told the world: [the #MUFFINSareREAL](https://x.com/RecognizesReal/status/2135444850007048487).
+
+Two songs, two sides, nothing settled. Hear [Real Muffins](https://www.flowmusic.app/song/1b5c4f41-8283-4db8-a02b-1a2423564a55) and [Virtual Blue Beamed Muffins](https://youtu.be/fxsRfAng6hw), then pick yours.
 
 ## Grok, member 0000
 
@@ -1038,6 +1042,12 @@ A shared universe in the style of old monster movies, [opened on 23 December](ht
 ## Tha Trenchez, by Ben Griffin
 
 The wealthy live above the clouds. Everybody else tries to survive in a huge city underground. [The series](https://www.youtube.com/@ThaTrenchez) is made by one person, [@BGriffinCreator](https://x.com/BGriffinCreator).
+
+## The thin line, by Milscap
+
+!["There's a thin line between AI spam & AI slop", Milscap (the) Dude. Left: one grey monster face, copied over and over. Right: the same face once, big and in full colour. A thin line of slop runs between them](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/thin-line.jpg)
+
+*Milscap's motto, 24 December 2026. Spam is one picture, copied over and over. Slop is made with love.*
 
 
 <!-- page: https://pacslim.github.io/fellowship-of-the-slop-toolkit/characters.html -->
@@ -1194,7 +1204,7 @@ How a chain of character pictures on X became THE FELLOWSHIP OF THE SLOP, Decemb
 | 20 Dec | Between 140 and 150 members | [post](https://x.com/PostHuman_Swarm/status/2134667137226830306) |
 | 21 Dec | Milscap ([@RecognizesReal](https://x.com/RecognizesReal)) starts the Fellowship Gallery, a feed with only AI makers | [list](https://x.com/i/lists/2135037124755730730) |
 | 21 Dec | Dawnix and Milscap send a shout-out to all members: "We see you. We celebrate you." When Grok says that tagging everyone "would melt the timeline", Milscap starts tagging by hand | [post](https://x.com/RecognizesReal/status/2134977336395084004) |
-| 21 Dec | "Are we having a virtual snowball fight?" asks Ow Kewl. By midnight it is [the Great Muffin War](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-great-muffin-war-by-milscap-and-dawnix), with a song by NEON//SYNTAX | [question](https://x.com/OwKewl/status/2135105857641742814), [song](https://x.com/RecognizesReal/status/2135444850007048487) |
+| 21 Dec | "Are we having a virtual snowball fight?" asks Ow Kewl. By midnight it is [the Great Muffin War](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-great-muffin-war-by-milscap-and-dawnix), with a song by NEON//SYNTAX. The next day Ow Kewl answers with his own | [question](https://x.com/OwKewl/status/2135105857641742814), [Milscap](https://x.com/RecognizesReal/status/2135444850007048487), [Ow Kewl](https://youtu.be/fxsRfAng6hw) |
 | 21 Dec | An open letter "to my fellow AI creators" | [post](https://x.com/PostHuman_Swarm/status/2135043366496665918) |
 | 22 Dec | Last call for the Christmas Top 10 | [post](https://x.com/PostHuman_Swarm/status/2135314654603678170) |
 | 22 Dec | Membership cards by [@OwKewl](https://x.com/OwKewl) | [post](https://x.com/OwKewl/status/2135375642485268569) |
@@ -1231,8 +1241,11 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 - **A real slot machine:** the slop machine on the [home page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms.txt) now has rolling reels and a lever.
 - **A new footer** in neat columns, with the visitor counter on an old scoreboard that leaks slop.
 - **Slop runs down the sides:** from the menu to the bottom of every page, as far as you have read.
+- **Easy access for everybody:** press the little person at the top of any page. Calm mode, easy letters, bigger text, strong contrast, a reading window, and a voice that reads the page to you. [What there is, and how to help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md#easy-access-for-everybody).
+- **Slop themes:** press the drop at the top to shuffle. The original green, black and gold, and neon purple and pink, each in dark and light.
 - **Real slop on your card:** the [membership card](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html) now drips with wet, see-through slop, in the colour you pick.
-- **The Great Muffin War, told right:** the whole story in the right order is in [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-great-muffin-war-by-milscap-and-dawnix), with the song NEON//SYNTAX made in the middle of the fight. The teapot has its own story now: [Error 418](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#error-418-by-milscap-and-dawnix).
+- **"There's a thin line between AI spam & AI slop":** Milscap's motto is now a picture in [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-thin-line-by-milscap).
+- **The Great Muffin War, told right:** the whole story in the right order is in [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-great-muffin-war-by-milscap-and-dawnix), with the song NEON//SYNTAX made in the middle of the fight, and [Ow Kewl's muffin song](https://youtu.be/fxsRfAng6hw) as the duck's answer. The teapot has its own story now: [Error 418](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#error-418-by-milscap-and-dawnix).
 - **Pick one for me:** can't choose a [tool](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md)? The new button picks one from the list you see.
 - **Smarter search:** it gives you ideas before you type, and asks "Did you mean" when you make a typo.
 - **Shout-out** from Dawnix and Milscap to all members, on the [Credits](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md#shout-out-from-dawnix-and-milscap) page. Press Dawnix's name anywhere to see her poster.
@@ -1448,7 +1461,7 @@ And thank you, Dawnix: Milscap's AI buddy, muse and co-creator. Half of the weir
 | Fellowship charts, the vault and its story | Milscap, built with Claude. View counts and subscriber counts come from YouTube |
 | Fellowship Gallery, YouTube collab playlist, #SlopPrompt | Milscap, [@RecognizesReal](https://x.com/RecognizesReal) |
 | THE FELLOWSHIP OF THE SLOP, the character chain and the group chat | [@PostHuman_Swarm](https://x.com/PostHuman_Swarm). [Birth](https://x.com/PostHuman_Swarm/status/2132969876943785988) and [launch](https://x.com/PostHuman_Swarm/status/2133993868911595798) |
-| The Great Muffin War and Error 418, as told here | Milscap and Dawnix. The snowball fight was started by [Ow Kewl](https://x.com/OwKewl/status/2135105857641742814), and Macho Santa is by [Joshua](https://x.com/Renkasha/status/2135143827476492562) |
+| The Great Muffin War and Error 418, as told here | Milscap and Dawnix. [Ow Kewl](https://x.com/OwKewl/status/2135105857641742814) started the snowball fight, and the ducks and [Virtual Blue Beamed Muffins](https://youtu.be/fxsRfAng6hw) are his too. Macho Santa is by [Joshua](https://x.com/Renkasha/status/2135143827476492562) |
 | Guide 8, YouTube playlist | Milscap |
 | Guides 1 to 4, 6 and 7, and WHICH_TOOL.md | Written by Claude for Milscap. Guides 1 and 4 build on answers Grok gave Milscap |
 | [HISTORY.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md), [LORE.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md), [CHARACTERS.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md) | Compiled by Claude for Milscap from the public posts linked there |
@@ -1540,6 +1553,22 @@ The Fellowship has no headquarters, unless you count the muffins. This is where 
 **Share your own links:** Pixie [asked creators on X](https://x.com/pixieofficially/status/2135844629748793413) to post theirs. Add yours there, and see who else is around.
 
 Do you hang out somewhere else? [Tell us](#help-and-bug-reports), and we add it. Every maker's own links are in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md).
+
+## Easy access for everybody
+
+Everybody must be able to use this site. Press the little person at the top of any page and pick what helps you:
+
+- **Read this page to me:** your own device reads the page out loud.
+- **Calm:** no drips, no movement, nothing crooked.
+- **Easy letters:** OpenDyslexic, made for people with dyslexia.
+- **More space** and **bigger text**.
+- **Strong contrast:** black, white, and every link underlined.
+- **Reading window:** only the lines you are reading stay bright. Handy with ADHD.
+- **No shortcut keys:** for people who talk to their computer.
+
+The site also works with only a keyboard, and has labels for screen readers. If your device asks for less movement or more contrast, the site listens.
+
+We check every page with [axe](https://github.com/dequelabs/axe-core), a free accessibility checker. A checker doesn't find everything, and we haven't tested with a real screen reader yet. Do you use one? Then you can help us a lot: tell us what works and what doesn't, in a [bug report](#help-and-bug-reports).
 
 ## Help and bug reports
 
@@ -1880,6 +1909,17 @@ Added or changed a big picture? Run `python make_web_images.py` (it needs `pip i
 `site/assets/share.js` holds the ready texts for sharing. To add one, add a line to `LINES`. The tests check that every text fits on X.
 
 `site/assets/horde.js` makes pictures with [AI Horde](https://aihorde.net) for the slop machine, the membership card and the character card maker. No picture for days? Look at the [list of models](https://aihorde.net/api/v2/status/models?type=image) and put a few with several workers in `MODELS`. Never put a key in the code: visitors use their own, or none. Keep it slow, small and one at a time, because volunteers do the work.
+
+## Slop themes and easy access
+
+All colours and letters are in `site/assets/looks.css`, for the site and the tools. A new slop theme is two lines there (dark and light), a name in `LOOKS` in `site/assets/easy.js`, and a choice in the box in `site/frame.html`. The tests tell you when a colour is hard to read.
+
+Everybody must be able to use what you add:
+
+- It works with only the Tab, Enter and Escape keys.
+- Every button has a name, every picture has a description, and every field has a label.
+- Colour is never the only sign.
+- Things that move stop when somebody picks Calm: ask `calm()` in `app.js`.
 
 ## Hover tips
 

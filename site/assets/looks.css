@@ -1,0 +1,22 @@
+/* Colours, letters and easy access, for the site and the tools. build_site.py puts this file in style.css and in every tool */
+@font-face{font-family:Wet;src:url(wetpaint.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Atkinson;src:url(atkinson-400.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Atkinson;src:url(atkinson-700.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:OpenDyslexic;src:url(opendyslexic-400.woff2) format("woff2");font-display:swap}
+@font-face{font-family:OpenDyslexic;src:url(opendyslexic-700.woff2) format("woff2");font-weight:700;font-display:swap}
+/* goo is the colour of the slop, pop the lamps, night and edge the dark machines. They stay the same in light */
+:root{color-scheme:dark;--bg:#17101f;--panel:#221730;--line:#443055;--ink:#f4eefb;--soft:#c3b4d3;--slime:#b8f53d;--on-slime:#17101f;--link:#ff8fdb;--code:#120c19;--goo:#b8f53d;--goo2:#93c926;--pop:#ff8fdb;--pop2:#a0156f;--night:#120c19;--edge:#443055;--chalk:#c3b4d3;--ok:#6fcf93;--warn:#ff8a65;--text:Atkinson,system-ui,sans-serif;--head:Wet,Atkinson,sans-serif}
+:root[data-theme=light]{color-scheme:light;--bg:#f8f4fc;--panel:#fff;--line:#d9cce6;--ink:#1d1328;--soft:#5b4c6b;--slime:#4a7300;--on-slime:#fff;--link:#a0156f;--code:#efe7f6;--ok:#2f7a4a;--warn:#b2401f}
+:root[data-color=gold]{--bg:#0b0a08;--panel:#17140d;--line:#4d3f1e;--ink:#fbf5e6;--soft:#cdbf9c;--slime:#f5c542;--on-slime:#14100a;--link:#ffe3a1;--code:#050403;--goo:#f5c542;--goo2:#c4921a;--pop:#fff3cf;--pop2:#8f6400;--night:#0b0a08;--edge:#5a4a1f;--chalk:#cdbf9c}
+:root[data-color=gold][data-theme=light]{--bg:#fbf7ec;--panel:#fff;--line:#e0d3ae;--ink:#1a1508;--soft:#5c5135;--slime:#755300;--on-slime:#fff;--link:#8a3c00;--code:#f3ead2}
+:root[data-color=neon]{--bg:#12061f;--panel:#1f0d33;--line:#4f2a78;--ink:#fdf0ff;--soft:#cfb6e4;--slime:#ff6fd8;--on-slime:#1c0628;--link:#a9b8ff;--code:#0b0314;--goo:#ff5fd2;--goo2:#cf36a4;--pop:#8fe9ff;--pop2:#2f6fb8;--night:#12061f;--edge:#5a2f86;--chalk:#cfb6e4}
+:root[data-color=neon][data-theme=light]{--bg:#fdf3fc;--panel:#fff;--line:#ecc9e8;--ink:#260d33;--soft:#66456f;--slime:#a3127f;--on-slime:#fff;--link:#5b2bb5;--code:#f8e3f5}
+/* what a visitor picks under Easy access. Rules for one page part are in style.css */
+[data-calm]{--head:var(--text);scroll-behavior:auto}[data-calm] h1{font-weight:700}
+[data-calm] :is(*,::before,::after){transition:none!important;animation:none!important}
+[data-letters]{--text:OpenDyslexic,Atkinson,sans-serif;--head:var(--text)}/* this typeface is very wide, so it gets a bit tighter */[data-letters] body{line-height:1.8}[data-letters] :is(body,h1,h2,h3,.brand){letter-spacing:-.07em;word-spacing:-.3em}
+[data-size="1"]{font-size:118.75%}[data-size="2"]{font-size:143.75%}
+[data-space] body{line-height:2;letter-spacing:.06em;word-spacing:.18em}[data-space][data-letters] :is(body,h1,h2,h3,.brand){letter-spacing:0;word-spacing:-.05em}
+:root[data-strong]{--bg:#000;--panel:#000;--line:#fff;--ink:#fff;--soft:#fff;--link:#ff0;--on-slime:#000;--code:#000;--night:#000;--edge:#fff;--chalk:#fff}
+:root[data-strong][data-theme=light]{--bg:#fff;--panel:#fff;--line:#000;--ink:#000;--soft:#000;--slime:#000;--link:#00c;--on-slime:#fff;--code:#fff}
+[data-strong] a:not(.btn){text-decoration:underline!important}

@@ -18,6 +18,8 @@ const TIPS = {
   '[data-slop-up]': 'Three levels of slop. After that it is clean again.',
   '#share-open': 'Send this page to people, or hand it to your AI.',
   '#theme': 'Switch between dark and light. This device remembers it.',
+  '#shuffle': 'Shuffle the slop: green, black and gold, or neon. Dark and light.',
+  '#easy-open': 'Easy access: calm, bigger letters, strong contrast, reading out loud and more.',
   '.edit a': 'See the source of this page and suggest a change.',
   '.copy, pre button': 'Copies this text, so you can paste it anywhere.',
   // the Sloppad
@@ -82,7 +84,7 @@ const TIPS = {
 (() => {
   const tip = document.createElement('div'), all = Object.keys(TIPS), any = all.join(); let on = null, timer;
   tip.id = 'tip'; tip.setAttribute('role', 'tooltip'); tip.popover = 'manual'; tip.hidden = true;
-  tip.style.cssText = 'position:fixed;inset:auto;margin:0;max-width:min(19rem,92vw);padding:.5rem .75rem;border:2px solid #b8f53d;border-radius:8px;background:#120c19;color:#f4eefb;font-size:.95rem;font-weight:400;line-height:1.4;z-index:99;box-shadow:0 4px 18px #0008';
+  tip.style.cssText = 'position:fixed;inset:auto;margin:0;max-width:min(19rem,92vw);padding:.5rem .75rem;border:2px solid var(--goo,#b8f53d);border-radius:8px;background:var(--night,#120c19);color:#f4eefb;font-size:.95rem;font-weight:400;line-height:1.4;z-index:99;box-shadow:0 4px 18px #0008';
   document.body.append(tip);
   const hide = () => {
     clearTimeout(timer); if (!on) return;

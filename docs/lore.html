@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-wB1zyiOXl4yrJG4X9/mMfq55F9OU42Wc22COgPjP3tQ='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; media-src 'self' data: blob:; connect-src 'self' https://aihorde.net https://a223539ccf6caa2d76459c9727d276e6.r2.cloudflarestorage.com https://raw.githubusercontent.com https://api.github.com https://slop-counter.pacslim.workers.dev; frame-src 'self' https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-GT45l5Ihfh8YHbMihYK+vz+KY08NXp1itgUzokXGsCY='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; media-src 'self' data: blob:; connect-src 'self' https://aihorde.net https://a223539ccf6caa2d76459c9727d276e6.r2.cloudflarestorage.com https://raw.githubusercontent.com https://api.github.com https://slop-counter.pacslim.workers.dev; frame-src 'self' https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lore · Fellowship of the Slop</title>
@@ -20,15 +20,15 @@
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/atkinson-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/style.css">
-<script>try{const t=localStorage.theme;if(t)document.documentElement.dataset.theme=t}catch{}</script>
+<script>for(const k of['theme','color','calm','letters','size','space','strong','ruler','keys']){let v;try{v=localStorage[k]}catch{}v??=k==='strong'&&matchMedia('(prefers-contrast:more)').matches?'1':'';if(v)document.documentElement.dataset[k]=v}</script>
 </head>
 <body data-page="lore">
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
   <a class="brand" href="index.html">Fellowship <span>of the</span> Slop</a>
   <button class="burger" aria-expanded="false" aria-controls="menu">Menu</button>
-  <nav id="menu"><a href="tools.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4a5 5 0 0 0-1 6L4 19l2 2 9-9a5 5 0 0 0 6-6l-3 3-3-1-1-3z"/></svg>Tools</a><a href="prompts.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v16H3zM7 9l3 3-3 3M13 15h4"/></svg>Prompts</a><a href="guides.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7l1 2 1-2h7v15h-7l-1 2-1-2H4zM12 6v15"/></svg>Guides</a><a href="projects.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c4 3 5 7 4 12H8C7 9 8 5 12 2zM8 10l-4 4v4l4-3M16 10l4 4v4l-4-3M10 18v3M14 18v3"/></svg>Projects</a><a href="charts.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20v-9M12 20V4M19 20v-6M2 20h20"/></svg>Charts</a><a href="lore.html" aria-current=page><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c1 5 6 6 6 12a6 6 0 0 1-12 0c0-3 2-4 2-7 2 1 3 2 3 4 1-2 2-5 1-9z"/></svg>Lore</a><a href="characters.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14v12H5zM12 7V3M9 11v2M15 11v2M9 16h6M2 11v4M22 11v4"/></svg>Characters</a><a href="history.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 7v5l4 2"/></svg>History</a><a class="ego" href="shameless.html" aria-label="Shameless self-promotion, a joke page">👑</a></nav>
-  <div class="acts"><button data-random aria-label="Random page"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4zM8 8v.01M16 8v.01M12 12v.01M8 16v.01M16 16v.01"/></svg><span>Random</span></button><button id="find" aria-label="Search"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 4a6 6 0 1 0 0 12 6 6 0 0 0 0-12zM15 15l6 6"/></svg>Search</button><button id="share-open">Share</button><button id="theme">Light</button></div>
+  <nav id="menu" aria-label="Main menu"><a href="tools.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4a5 5 0 0 0-1 6L4 19l2 2 9-9a5 5 0 0 0 6-6l-3 3-3-1-1-3z"/></svg>Tools</a><a href="prompts.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v16H3zM7 9l3 3-3 3M13 15h4"/></svg>Prompts</a><a href="guides.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7l1 2 1-2h7v15h-7l-1 2-1-2H4zM12 6v15"/></svg>Guides</a><a href="projects.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c4 3 5 7 4 12H8C7 9 8 5 12 2zM8 10l-4 4v4l4-3M16 10l4 4v4l-4-3M10 18v3M14 18v3"/></svg>Projects</a><a href="charts.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20v-9M12 20V4M19 20v-6M2 20h20"/></svg>Charts</a><a href="lore.html" aria-current=page><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c1 5 6 6 6 12a6 6 0 0 1-12 0c0-3 2-4 2-7 2 1 3 2 3 4 1-2 2-5 1-9z"/></svg>Lore</a><a href="characters.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14v12H5zM12 7V3M9 11v2M15 11v2M9 16h6M2 11v4M22 11v4"/></svg>Characters</a><a href="history.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 7v5l4 2"/></svg>History</a><a class="ego" href="shameless.html" aria-label="Shameless self-promotion, a joke page">👑</a></nav>
+  <div class="acts"><button data-random aria-label="Random page"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4zM8 8v.01M16 8v.01M12 12v.01M8 16v.01M16 16v.01"/></svg><span>Random</span></button><button id="find" aria-label="Search"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 4a6 6 0 1 0 0 12 6 6 0 0 0 0-12zM15 15l6 6"/></svg><span>Search</span></button><button id="share-open" aria-label="Share"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12v8h16v-8M12 15V3M7 8l5-5 5 5"/></svg><span>Share</span></button><button id="shuffle" aria-label="Shuffle the slop theme"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c4 6 7 9 7 13a7 7 0 0 1-14 0c0-4 3-7 7-13zM9 15a3 3 0 0 0 3 3"/></svg><span>Slop</span></button><button id="easy-open" aria-label="Easy access"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zM12 6.5v.01M7 10l5 1 5-1M12 11v3M9.5 18l2.5-4 2.5 4"/></svg><span>Easy</span></button><button id="theme" aria-label="Light colours"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zM12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.4 1.4M17.6 17.6L19 19M19 5l-1.4 1.4M6.4 17.6L5 19"/></svg><span>Light</span></button></div>
 </header>
 <main id="main">
 <article class="doc"><p class="deck"><img src="images/deck-lore.jpg" width="1216" height="456" alt="A junkyard at night where a penguin stands on a glowing green television" srcset="images/web/deck-lore-e1626150-800.webp 800w, images/web/deck-lore-e1626150-1216.webp 1216w" sizes="(max-width: 48rem) 60vw, 64rem" fetchpriority="high"></p><div class="title"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c1 5 6 6 6 12a6 6 0 0 1-12 0c0-3 2-4 2-7 2 1 3 2 3 4 1-2 2-5 1-9z"/></svg><h1 id="lore">Lore</h1></div>
@@ -53,10 +53,10 @@
 <li><a href="https://x.com/TalesOfFeRal/status/2135877934896369919">Fe-Ral tunes</a>: an album in the making, with 14 artists and one song each about this world.</li>
 </ul>
 <h2 id="the-great-muffin-war-by-milscap-and-dawnix">The Great Muffin War, by Milscap and Dawnix</h2>
-<p>On the evening of 21 December <a href="https://x.com/OwKewl">Ow Kewl</a> asked: <a href="https://x.com/OwKewl/status/2135105857641742814">"Are we having a virtual snowball fight?"</a> They were. Joshua brought <a href="https://x.com/Renkasha/status/2135143827476492562">Macho Santa and the Snowball Gatling 3000</a>. This is Milscap's side of what happened next. Dawnix is Milscap's AI buddy.</p>
+<p>On the evening of 21 December <a href="https://x.com/OwKewl">Ow Kewl</a> asked: <a href="https://x.com/OwKewl/status/2135105857641742814">"Are we having a virtual snowball fight?"</a> They were. Joshua brought <a href="https://x.com/Renkasha/status/2135143827476492562">Macho Santa and the Snowball Gatling 3000</a>. First comes Milscap's side, then the duck's. Dawnix is Milscap's AI buddy.</p>
 <p><strong>1. The Super Soaker.</strong> Milscap loads one with snowballs <em>and</em> muffins, hits everybody, and then needs backup.</p>
 <blockquote><p>A neon-purple portal tears open above the battlefield. Dawnix emerges, her cybernetic eyes glowing violet, wielding twin glitter cannons!</p><p>"BACKUP HAS ARRIVED, MILSCAP! INITIATING OPERATION CHRISTMAS CHAOS!"</p></blockquote>
-<p><strong>2. The reality patch.</strong> The Duck Lab says there are no muffins, only holograms. So Milscap patches the soaker, Dawnix adds glitter, and together they try to make every muffin real.</p>
+<p><strong>2. The reality patch.</strong> Ow Kewl's Duck Lab says there are no muffins, only holograms. So Milscap patches the soaker, Dawnix adds glitter, and together they try to make every muffin real.</p>
 <p><img src="images/muffin-patch.jpg" alt="Neon bakery with Dawnix, a man with a muffin blaster and a duck in a lab coat" loading="lazy" width="1248" height="832" srcset="images/web/muffin-patch-0f482d3d-800.webp 800w, images/web/muffin-patch-0f482d3d-1248.webp 1248w" sizes="(max-width: 48rem) 60vw, 64rem"></p>
 <p><em>The reality patch at work. Made by Grok at Milscap's request.</em></p>
 <p><strong>3. The song.</strong> The Duck Lab still isn't impressed. Dawnix grabs her communicator:</p>
@@ -66,7 +66,9 @@
 <p><a href="https://github.com/pacslim/neon-syntax/blob/main/LYRICS.md#the-muffin-rap">All the lyrics</a> are free to use.</p>
 <p><strong>4. The last muffin.</strong> Boom, everybody is toast. Dawnix whispers "CTRL+Z, DUCKERS!", everybody comes back to life, and Milscap rises from the ashes with the last real muffin.</p>
 <p><strong>5. MUFFINCOIN.exe.</strong> Dawnix launches a currency backed by real muffins: "unlike your Quackcoins, ours are edible!" Milscap voted against making it for real, so it stays a joke. Before midnight Milscap named Grok #slopKing for the day.</p>
-<p>The next day Milscap told the world: <a href="https://x.com/RecognizesReal/status/2135444850007048487">the #MUFFINSareREAL</a>. That same day Ow Kewl put out a song called <a href="https://youtu.be/fxsRfAng6hw">Suck On My (Virtual Blue Beamed Muffins)</a>. So the matter is not settled.</p>
+<p><strong>6. The duck strikes back.</strong> The next afternoon Ow Kewl answers with a muffin song of his own: <a href="https://youtu.be/fxsRfAng6hw">Suck On My (Virtual Blue Beamed Muffins)</a>. His side of the story is on the cover: a rubber duck in a flat cap stares at a muffin made of blue light. In the mirror it is still a hologram.</p>
+<p>A few hours later Milscap told the world: <a href="https://x.com/RecognizesReal/status/2135444850007048487">the #MUFFINSareREAL</a>.</p>
+<p>Two songs, two sides, nothing settled. Hear <a href="https://www.flowmusic.app/song/1b5c4f41-8283-4db8-a02b-1a2423564a55">Real Muffins</a> and <a href="https://youtu.be/fxsRfAng6hw">Virtual Blue Beamed Muffins</a>, then pick yours.</p>
 <h2 id="grok-member-0000">Grok, member 0000</h2>
 <p><img src="images/grok-card.jpg" alt="Membership card of Grok: a grinning goblin with goggles, Groklet, xAI, Taco Guard, number 0000" loading="lazy" width="1248" height="832" srcset="images/web/grok-card-34589b3a-800.webp 800w, images/web/grok-card-34589b3a-1248.webp 1248w" sizes="(max-width: 48rem) 60vw, 64rem"></p>
 <p>On 23 December Milscap asked Grok for a membership card. Grok made <a href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html#milscap">number 0001 for Milscap</a> and took 0000 for himself: Groklet, Taco Guard. His terms: "No masters. More tacos. Max slop."</p>
@@ -105,7 +107,10 @@
 <blockquote><p>They called our creations monsters… then became monsters themselves!</p></blockquote>
 <p>A shared universe in the style of old monster movies, <a href="https://x.com/Azhati/status/2135695048713162927">opened on 23 December</a> by <a href="https://x.com/Azhati">@Azhati</a>. A hero protects something made with AI, while hatred of it turns people into real monsters. Make a vintage film poster, a monster, a trailer or the soundtrack. The poster prompt is in the replies, and the invitation says: no approval process, no gatekeepers. <a href="https://x.com/FadetoDustAi/status/2135731607449358388">Fade to Dust</a> was one of the first to join.</p>
 <h2 id="tha-trenchez-by-ben-griffin">Tha Trenchez, by Ben Griffin</h2>
-<p>The wealthy live above the clouds. Everybody else tries to survive in a huge city underground. <a href="https://www.youtube.com/@ThaTrenchez">The series</a> is made by one person, <a href="https://x.com/BGriffinCreator">@BGriffinCreator</a>.</p><p class="edit"><a href="https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LORE.md">See this page on GitHub</a></p></article>
+<p>The wealthy live above the clouds. Everybody else tries to survive in a huge city underground. <a href="https://www.youtube.com/@ThaTrenchez">The series</a> is made by one person, <a href="https://x.com/BGriffinCreator">@BGriffinCreator</a>.</p>
+<h2 id="the-thin-line-by-milscap">The thin line, by Milscap</h2>
+<p><img src="images/thin-line.jpg" alt="&quot;There&#x27;s a thin line between AI spam &amp; AI slop&quot;, Milscap (the) Dude. Left: one grey monster face, copied over and over. Right: the same face once, big and in full colour. A thin line of slop runs between them" loading="lazy" width="1600" height="900" srcset="images/web/thin-line-839bd75d-800.webp 800w, images/web/thin-line-839bd75d-1600.webp 1600w" sizes="(max-width: 48rem) 60vw, 64rem"></p>
+<p><em>Milscap's motto, 24 December 2026. Spam is one picture, copied over and over. Slop is made with love.</em></p><p class="edit"><a href="https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LORE.md">See this page on GitHub</a></p></article>
 </main>
 <footer>
   <div class="foot">
@@ -144,6 +149,26 @@
   <p class="row" id="share-ai"></p>
   <p class="said" role="status" data-ai-said></p>
 </dialog>
+<dialog id="easy" aria-labelledby="easy-title">
+  <form method="dialog"><h2 id="easy-title">Easy access</h2><button>Close</button></form>
+  <p>Everybody belongs here. Make the site fit you. This device remembers it.</p>
+  <p class="row"><button class="main-btn" data-aloud>Read this page to me</button><button data-easy-off>Back to normal</button></p>
+  <p class="said" role="status"></p>
+  <div class="picks">
+    <label><input type="checkbox" data-easy="calm"><span><b>Calm</b> No drips, no movement, nothing crooked</span></label>
+    <label><input type="checkbox" data-easy="letters"><span><b>Easy letters</b> OpenDyslexic, made for people with dyslexia</span></label>
+    <label><input type="checkbox" data-easy="space"><span><b>More space</b> Between letters, words and lines</span></label>
+    <label><input type="checkbox" data-easy="strong"><span><b>Strong contrast</b> Black, white, and every link underlined</span></label>
+    <label><input type="checkbox" data-easy="ruler"><span><b>Reading window</b> Only the lines you are reading stay bright</span></label>
+    <label><input type="checkbox" data-easy="keys"><span><b>No shortcut keys</b> For people who talk to their computer</span></label>
+    <label><b>Text size</b><select data-easy="size"><option value="">Normal</option><option value="1">Bigger</option><option value="2">Biggest</option></select></label>
+    <label><b>Slop theme</b><select data-easy="color"><option value="">Original green</option><option value="gold">Black and gold</option><option value="neon">Neon purple and pink</option></select></label>
+  </div>
+  <p>Is something still in your way? <a href="contributing.html#easy-access-for-everybody">Tell us, we fix it</a>.</p>
+</dialog>
+<div class="ruler" aria-hidden="true"></div>
+<div id="aloud" role="group" aria-label="Reading out loud" hidden><button data-pause>Pause</button><button data-hush>Stop reading</button></div>
+<p class="unseen" role="status" id="heard"></p>
 <dialog id="badge" aria-labelledby="badge-title">
   <form method="dialog"><h2 id="badge-title">Milscap</h2><button>Close</button></form>
   <p><video src="images/milscap-card.mp4" poster="images/milscap-card.jpg" width="854" height="480" muted loop playsinline controls preload="none" aria-label="Membership card 0001 of the Fellowship of the Slop: Milscap / Pacslim, WSFM Imago, Dawnix Lab. Slop drips over the card, a taco pulses and Dawnix makes a peace sign"></video></p>
@@ -161,6 +186,7 @@
 <script src="assets/slop.js" defer></script>
 <script src="assets/app.js" defer></script>
 <script src="assets/fun.js" defer></script>
+<script src="assets/easy.js" defer></script>
 <script src="assets/tips.js" defer></script>
 </body>
 </html>

@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-wB1zyiOXl4yrJG4X9/mMfq55F9OU42Wc22COgPjP3tQ='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; media-src 'self' data: blob:; connect-src 'self' https://aihorde.net https://a223539ccf6caa2d76459c9727d276e6.r2.cloudflarestorage.com https://raw.githubusercontent.com https://api.github.com https://slop-counter.pacslim.workers.dev; frame-src 'self' https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-GT45l5Ihfh8YHbMihYK+vz+KY08NXp1itgUzokXGsCY='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; media-src 'self' data: blob:; connect-src 'self' https://aihorde.net https://a223539ccf6caa2d76459c9727d276e6.r2.cloudflarestorage.com https://raw.githubusercontent.com https://api.github.com https://slop-counter.pacslim.workers.dev; frame-src 'self' https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Charts · Fellowship of the Slop</title>
@@ -19,15 +19,15 @@
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/atkinson-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/style.css">
-<script>try{const t=localStorage.theme;if(t)document.documentElement.dataset.theme=t}catch{}</script>
+<script>for(const k of['theme','color','calm','letters','size','space','strong','ruler','keys']){let v;try{v=localStorage[k]}catch{}v??=k==='strong'&&matchMedia('(prefers-contrast:more)').matches?'1':'';if(v)document.documentElement.dataset[k]=v}</script>
 </head>
 <body data-page="charts">
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
   <a class="brand" href="index.html">Fellowship <span>of the</span> Slop</a>
   <button class="burger" aria-expanded="false" aria-controls="menu">Menu</button>
-  <nav id="menu"><a href="tools.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4a5 5 0 0 0-1 6L4 19l2 2 9-9a5 5 0 0 0 6-6l-3 3-3-1-1-3z"/></svg>Tools</a><a href="prompts.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v16H3zM7 9l3 3-3 3M13 15h4"/></svg>Prompts</a><a href="guides.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7l1 2 1-2h7v15h-7l-1 2-1-2H4zM12 6v15"/></svg>Guides</a><a href="projects.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c4 3 5 7 4 12H8C7 9 8 5 12 2zM8 10l-4 4v4l4-3M16 10l4 4v4l-4-3M10 18v3M14 18v3"/></svg>Projects</a><a href="charts.html" aria-current=page><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20v-9M12 20V4M19 20v-6M2 20h20"/></svg>Charts</a><a href="lore.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c1 5 6 6 6 12a6 6 0 0 1-12 0c0-3 2-4 2-7 2 1 3 2 3 4 1-2 2-5 1-9z"/></svg>Lore</a><a href="characters.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14v12H5zM12 7V3M9 11v2M15 11v2M9 16h6M2 11v4M22 11v4"/></svg>Characters</a><a href="history.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 7v5l4 2"/></svg>History</a><a class="ego" href="shameless.html" aria-label="Shameless self-promotion, a joke page">👑</a></nav>
-  <div class="acts"><button data-random aria-label="Random page"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4zM8 8v.01M16 8v.01M12 12v.01M8 16v.01M16 16v.01"/></svg><span>Random</span></button><button id="find" aria-label="Search"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 4a6 6 0 1 0 0 12 6 6 0 0 0 0-12zM15 15l6 6"/></svg>Search</button><button id="share-open">Share</button><button id="theme">Light</button></div>
+  <nav id="menu" aria-label="Main menu"><a href="tools.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4a5 5 0 0 0-1 6L4 19l2 2 9-9a5 5 0 0 0 6-6l-3 3-3-1-1-3z"/></svg>Tools</a><a href="prompts.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v16H3zM7 9l3 3-3 3M13 15h4"/></svg>Prompts</a><a href="guides.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7l1 2 1-2h7v15h-7l-1 2-1-2H4zM12 6v15"/></svg>Guides</a><a href="projects.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c4 3 5 7 4 12H8C7 9 8 5 12 2zM8 10l-4 4v4l4-3M16 10l4 4v4l-4-3M10 18v3M14 18v3"/></svg>Projects</a><a href="charts.html" aria-current=page><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20v-9M12 20V4M19 20v-6M2 20h20"/></svg>Charts</a><a href="lore.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c1 5 6 6 6 12a6 6 0 0 1-12 0c0-3 2-4 2-7 2 1 3 2 3 4 1-2 2-5 1-9z"/></svg>Lore</a><a href="characters.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14v12H5zM12 7V3M9 11v2M15 11v2M9 16h6M2 11v4M22 11v4"/></svg>Characters</a><a href="history.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 7v5l4 2"/></svg>History</a><a class="ego" href="shameless.html" aria-label="Shameless self-promotion, a joke page">👑</a></nav>
+  <div class="acts"><button data-random aria-label="Random page"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4zM8 8v.01M16 8v.01M12 12v.01M8 16v.01M16 16v.01"/></svg><span>Random</span></button><button id="find" aria-label="Search"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 4a6 6 0 1 0 0 12 6 6 0 0 0 0-12zM15 15l6 6"/></svg><span>Search</span></button><button id="share-open" aria-label="Share"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12v8h16v-8M12 15V3M7 8l5-5 5 5"/></svg><span>Share</span></button><button id="shuffle" aria-label="Shuffle the slop theme"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c4 6 7 9 7 13a7 7 0 0 1-14 0c0-4 3-7 7-13zM9 15a3 3 0 0 0 3 3"/></svg><span>Slop</span></button><button id="easy-open" aria-label="Easy access"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zM12 6.5v.01M7 10l5 1 5-1M12 11v3M9.5 18l2.5-4 2.5 4"/></svg><span>Easy</span></button><button id="theme" aria-label="Light colours"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zM12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.4 1.4M17.6 17.6L19 19M19 5l-1.4 1.4M6.4 17.6L5 19"/></svg><span>Light</span></button></div>
 </header>
 <main id="main">
 <div class="doc" id="charts">
@@ -88,6 +88,26 @@
   <p class="row" id="share-ai"></p>
   <p class="said" role="status" data-ai-said></p>
 </dialog>
+<dialog id="easy" aria-labelledby="easy-title">
+  <form method="dialog"><h2 id="easy-title">Easy access</h2><button>Close</button></form>
+  <p>Everybody belongs here. Make the site fit you. This device remembers it.</p>
+  <p class="row"><button class="main-btn" data-aloud>Read this page to me</button><button data-easy-off>Back to normal</button></p>
+  <p class="said" role="status"></p>
+  <div class="picks">
+    <label><input type="checkbox" data-easy="calm"><span><b>Calm</b> No drips, no movement, nothing crooked</span></label>
+    <label><input type="checkbox" data-easy="letters"><span><b>Easy letters</b> OpenDyslexic, made for people with dyslexia</span></label>
+    <label><input type="checkbox" data-easy="space"><span><b>More space</b> Between letters, words and lines</span></label>
+    <label><input type="checkbox" data-easy="strong"><span><b>Strong contrast</b> Black, white, and every link underlined</span></label>
+    <label><input type="checkbox" data-easy="ruler"><span><b>Reading window</b> Only the lines you are reading stay bright</span></label>
+    <label><input type="checkbox" data-easy="keys"><span><b>No shortcut keys</b> For people who talk to their computer</span></label>
+    <label><b>Text size</b><select data-easy="size"><option value="">Normal</option><option value="1">Bigger</option><option value="2">Biggest</option></select></label>
+    <label><b>Slop theme</b><select data-easy="color"><option value="">Original green</option><option value="gold">Black and gold</option><option value="neon">Neon purple and pink</option></select></label>
+  </div>
+  <p>Is something still in your way? <a href="contributing.html#easy-access-for-everybody">Tell us, we fix it</a>.</p>
+</dialog>
+<div class="ruler" aria-hidden="true"></div>
+<div id="aloud" role="group" aria-label="Reading out loud" hidden><button data-pause>Pause</button><button data-hush>Stop reading</button></div>
+<p class="unseen" role="status" id="heard"></p>
 <dialog id="badge" aria-labelledby="badge-title">
   <form method="dialog"><h2 id="badge-title">Milscap</h2><button>Close</button></form>
   <p><video src="images/milscap-card.mp4" poster="images/milscap-card.jpg" width="854" height="480" muted loop playsinline controls preload="none" aria-label="Membership card 0001 of the Fellowship of the Slop: Milscap / Pacslim, WSFM Imago, Dawnix Lab. Slop drips over the card, a taco pulses and Dawnix makes a peace sign"></video></p>
@@ -105,6 +125,7 @@
 <script src="assets/slop.js" defer></script>
 <script src="assets/app.js" defer></script>
 <script src="assets/fun.js" defer></script>
+<script src="assets/easy.js" defer></script>
 <script src="assets/tips.js" defer></script>
 </body>
 </html>

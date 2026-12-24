@@ -1,53 +1,72 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-C38rWrsnYppWhSYS0Ihu2s5VcW7vNJCOBDwaXrEcXmg=' 'sha256-K3tuCCtOq0ZpvRsq7PYQfsPNXLi/PemZJlZWBQ5HzTw=' 'sha256-Qhe/qTSnizpcGgoAWaL4BmRubXIVm9u2iuCBPefsnjA=' 'sha256-vT9sKMY/7QRg2iARaSNhTunPPT4T8xC2dA5RVPoyfGY=' 'sha256-wB1zyiOXl4yrJG4X9/mMfq55F9OU42Wc22COgPjP3tQ='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; media-src 'self' data: blob:; connect-src 'self' https://aihorde.net https://a223539ccf6caa2d76459c9727d276e6.r2.cloudflarestorage.com https://raw.githubusercontent.com https://api.github.com https://slop-counter.pacslim.workers.dev; frame-src 'self' https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-C38rWrsnYppWhSYS0Ihu2s5VcW7vNJCOBDwaXrEcXmg=' 'sha256-GT45l5Ihfh8YHbMihYK+vz+KY08NXp1itgUzokXGsCY=' 'sha256-K3tuCCtOq0ZpvRsq7PYQfsPNXLi/PemZJlZWBQ5HzTw=' 'sha256-qZT59x2YrjkvitvWFa2c4DrNPPmUQUGx1QwMN/teidQ=' 'sha256-vT9sKMY/7QRg2iARaSNhTunPPT4T8xC2dA5RVPoyfGY='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; media-src 'self' data: blob:; connect-src 'self' https://aihorde.net https://a223539ccf6caa2d76459c9727d276e6.r2.cloudflarestorage.com https://raw.githubusercontent.com https://api.github.com https://slop-counter.pacslim.workers.dev; frame-src 'self' https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tavern Card Maker</title>
 <style>
-@font-face { font-family:Wet; src:url(assets/wetpaint.woff2) format("woff2"); font-display:swap; }
-@font-face { font-family:Atkinson; src:url(assets/atkinson-400.woff2) format("woff2"); font-display:swap; }
-@font-face { font-family:Atkinson; src:url(assets/atkinson-700.woff2) format("woff2"); font-weight:700; font-display:swap; }
-/* the colours of the website, see site/assets/style.css */
-:root { color-scheme:dark; --bg:#17101f; --panel:#221730; --ink:#f4eefb; --muted:#c3b4d3; --line:#443055; --accent:#b8f53d; --accent-ink:#17101f; --ok:#6fcf93; --warn:#ff8a65; }
-:root[data-theme="light"] { color-scheme:light; --bg:#f8f4fc; --panel:#fff; --ink:#1d1328; --muted:#5b4c6b; --line:#d9cce6; --accent:#4a7300; --accent-ink:#fff; --ok:#2f7a4a; --warn:#b2401f; }
+/* Colours, letters and easy access, for the site and the tools. build_site.py puts this file in style.css and in every tool */
+@font-face{font-family:Wet;src:url(assets/wetpaint.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Atkinson;src:url(assets/atkinson-400.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Atkinson;src:url(assets/atkinson-700.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:OpenDyslexic;src:url(assets/opendyslexic-400.woff2) format("woff2");font-display:swap}
+@font-face{font-family:OpenDyslexic;src:url(assets/opendyslexic-700.woff2) format("woff2");font-weight:700;font-display:swap}
+/* goo is the colour of the slop, pop the lamps, night and edge the dark machines. They stay the same in light */
+:root{color-scheme:dark;--bg:#17101f;--panel:#221730;--line:#443055;--ink:#f4eefb;--soft:#c3b4d3;--slime:#b8f53d;--on-slime:#17101f;--link:#ff8fdb;--code:#120c19;--goo:#b8f53d;--goo2:#93c926;--pop:#ff8fdb;--pop2:#a0156f;--night:#120c19;--edge:#443055;--chalk:#c3b4d3;--ok:#6fcf93;--warn:#ff8a65;--text:Atkinson,system-ui,sans-serif;--head:Wet,Atkinson,sans-serif}
+:root[data-theme=light]{color-scheme:light;--bg:#f8f4fc;--panel:#fff;--line:#d9cce6;--ink:#1d1328;--soft:#5b4c6b;--slime:#4a7300;--on-slime:#fff;--link:#a0156f;--code:#efe7f6;--ok:#2f7a4a;--warn:#b2401f}
+:root[data-color=gold]{--bg:#0b0a08;--panel:#17140d;--line:#4d3f1e;--ink:#fbf5e6;--soft:#cdbf9c;--slime:#f5c542;--on-slime:#14100a;--link:#ffe3a1;--code:#050403;--goo:#f5c542;--goo2:#c4921a;--pop:#fff3cf;--pop2:#8f6400;--night:#0b0a08;--edge:#5a4a1f;--chalk:#cdbf9c}
+:root[data-color=gold][data-theme=light]{--bg:#fbf7ec;--panel:#fff;--line:#e0d3ae;--ink:#1a1508;--soft:#5c5135;--slime:#755300;--on-slime:#fff;--link:#8a3c00;--code:#f3ead2}
+:root[data-color=neon]{--bg:#12061f;--panel:#1f0d33;--line:#4f2a78;--ink:#fdf0ff;--soft:#cfb6e4;--slime:#ff6fd8;--on-slime:#1c0628;--link:#a9b8ff;--code:#0b0314;--goo:#ff5fd2;--goo2:#cf36a4;--pop:#8fe9ff;--pop2:#2f6fb8;--night:#12061f;--edge:#5a2f86;--chalk:#cfb6e4}
+:root[data-color=neon][data-theme=light]{--bg:#fdf3fc;--panel:#fff;--line:#ecc9e8;--ink:#260d33;--soft:#66456f;--slime:#a3127f;--on-slime:#fff;--link:#5b2bb5;--code:#f8e3f5}
+/* what a visitor picks under Easy access. Rules for one page part are in style.css */
+[data-calm]{--head:var(--text);scroll-behavior:auto}[data-calm] h1{font-weight:700}
+[data-calm] :is(*,::before,::after){transition:none!important;animation:none!important}
+[data-letters]{--text:OpenDyslexic,Atkinson,sans-serif;--head:var(--text)}/* this typeface is very wide, so it gets a bit tighter */[data-letters] body{line-height:1.8}[data-letters] :is(body,h1,h2,h3,.brand){letter-spacing:-.07em;word-spacing:-.3em}
+[data-size="1"]{font-size:118.75%}[data-size="2"]{font-size:143.75%}
+[data-space] body{line-height:2;letter-spacing:.06em;word-spacing:.18em}[data-space][data-letters] :is(body,h1,h2,h3,.brand){letter-spacing:0;word-spacing:-.05em}
+:root[data-strong]{--bg:#000;--panel:#000;--line:#fff;--ink:#fff;--soft:#fff;--link:#ff0;--on-slime:#000;--code:#000;--night:#000;--edge:#fff;--chalk:#fff}
+:root[data-strong][data-theme=light]{--bg:#fff;--panel:#fff;--line:#000;--ink:#000;--soft:#000;--slime:#000;--link:#00c;--on-slime:#fff;--code:#fff}
+[data-strong] a:not(.btn){text-decoration:underline!important}
+</style>
+<script>for(const k of['theme','color','calm','letters','size','space','strong','ruler','keys']){let v;try{v=localStorage[k]}catch{}v??=k==='strong'&&matchMedia('(prefers-contrast:more)').matches?'1':'';if(v)document.documentElement.dataset[k]=v}</script>
+<style>
 * { box-sizing: border-box; }
-body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.55 Atkinson,system-ui,sans-serif; }
+body { margin:0; background:var(--bg); color:var(--ink); font:1rem/1.55 var(--text); }
 header { padding:20px 16px 8px; max-width:1100px; margin:auto; }
-h1 { margin:0 0 8px; font:400 clamp(1.8rem,6vw,2.6rem)/1.1 Wet,Atkinson,sans-serif; color:var(--accent); }
-header p { margin:0; color:var(--muted); }
+h1 { margin:0 0 8px; font:400 clamp(1.8rem,6vw,2.6rem)/1.1 var(--head); color:var(--slime); }
+header p { margin:0; color:var(--soft); }
 main { max-width:1100px; margin:auto; padding:12px 16px 40px; display:grid; grid-template-columns: 300px 1fr; gap:16px; }
 @media (max-width: 800px) { main { grid-template-columns: 1fr; } }
 .panel { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:14px; }
-label { display:block; font-weight:600; font-size:13px; margin:12px 0 4px; }
-label small { font-weight:400; color:var(--muted); }
+label { display:block; font-weight:600; font-size:0.875rem; margin:12px 0 4px; }
+label small { font-weight:400; color:var(--soft); }
 input[type=text], input[type=password], textarea { width:100%; padding:8px 10px; border:1px solid var(--line); border-radius:8px; background:transparent; color:var(--ink); font:inherit; }
 textarea { min-height:90px; resize:vertical; }
 textarea.big { min-height:220px; }
-.preview { width:100%; aspect-ratio: 2/3; border:1px dashed var(--line); border-radius:10px; display:grid; place-items:center; overflow:hidden; background:var(--bg); color:var(--muted); text-align:center; }
+.preview { width:100%; aspect-ratio: 2/3; border:1px dashed var(--line); border-radius:10px; display:grid; place-items:center; overflow:hidden; background:var(--bg); color:var(--soft); text-align:center; }
 .preview img { width:100%; height:100%; object-fit:cover; }
 button, .filebtn { display:inline-block; padding:9px 14px; border-radius:8px; border:1px solid var(--line); background:var(--panel); color:var(--ink); font:inherit; font-weight:600; cursor:pointer; margin:8px 6px 0 0; }
-button.primary { background:var(--accent); color:var(--accent-ink); border-color:var(--accent); }
-.filebtn input { display:none; }
+button.primary { background:var(--slime); color:var(--on-slime); border-color:var(--slime); }
+.filebtn { position:relative; } .filebtn input { position:absolute; inset:0; opacity:0; width:100%; cursor:pointer; } .filebtn:focus-within { outline:3px solid var(--slime); outline-offset:3px; }
 .row { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
 @media (max-width: 560px) { .row { grid-template-columns:1fr; } }
-.status { margin-top:10px; font-size:13px; white-space:pre-wrap; }
+.status { margin-top:10px; font-size:0.875rem; white-space:pre-wrap; }
 .status.ok { color:var(--ok); } .status.warn { color:var(--warn); }
-.count { float:right; font-weight:400; color:var(--muted); font-size:12px; }
-.horde figure { margin:12px 0; } .horde img { width:100%; height:auto; border-radius:10px; display:block; } .horde .btn { color:var(--accent); } .horde a { color:var(--accent); } .horde .small { font-size:13px; color:var(--muted); }
-.sharing p { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin:8px 0; } .sharing button { margin:0; } .sharing .btn { padding:9px 14px; border:1px solid var(--line); border-radius:8px; color:var(--ink) !important; text-decoration:none; font-weight:600; } .sharing .said { font-size:13px; color:var(--muted); } [hidden] { display:none !important; }
+.count { float:right; font-weight:400; color:var(--soft); font-size:0.875rem; }
+.horde figure { margin:12px 0; } .horde img { width:100%; height:auto; border-radius:10px; display:block; } .horde .btn { color:var(--slime); } .horde a { color:var(--slime); } .horde .small { font-size:0.875rem; color:var(--soft); }
+.sharing p { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin:8px 0; } .sharing button { margin:0; } .sharing .btn { padding:9px 14px; border:1px solid var(--line); border-radius:8px; color:var(--ink) !important; text-decoration:none; font-weight:600; } .sharing .said { font-size:0.875rem; color:var(--soft); } [hidden] { display:none !important; }
 details { margin-top:12px; } summary { cursor:pointer; font-weight:600; }
 summary { padding:6px 0; }
-@media (pointer:coarse) { input, textarea, select, button { font-size:16px !important; } }
+@media (pointer:coarse) { input, textarea, select, button { font-size:max(1rem,16px) !important; } }
+:focus-visible { outline:3px solid var(--slime); outline-offset:3px; }
 </style>
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
-<script>try{const t=localStorage.theme;if(t)document.documentElement.dataset.theme=t}catch{}</script>
 </head>
 <body>
 <header>
   <h1>Tavern Card Maker</h1>
-  <p>Puts a character inside a picture (V2 card) for SillyTavern, Ginger, Chub, RisuAI and similar. Your card stays in your browser. Only Make the picture sends something: the description you type there. Want a bigger editor that works offline? Try <a href="https://github.com/DominaeDev/ginger" style="color:var(--accent)">Ginger</a>, free and open source for Windows. <a href="index.html" style="color:var(--accent)">Back to the toolkit</a></p>
+  <p>Puts a character inside a picture (V2 card) for SillyTavern, Ginger, Chub, RisuAI and similar. Your card stays in your browser. Only Make the picture sends something: the description you type there. Want a bigger editor that works offline? Try <a href="https://github.com/DominaeDev/ginger" style="color:var(--slime)">Ginger</a>, free and open source for Windows. <a href="index.html" style="color:var(--slime)">Back to the toolkit</a></p>
 </header>
 <main>
   <section class="panel">
@@ -56,32 +75,32 @@ summary { padding:6px 0; }
     <details><summary>No image? Make one for free</summary><div id="horde"></div></details>
     <label class="filebtn">Open existing card<input type="file" id="loadcard" accept="image/png,application/json"></label>
     <label class="filebtn">Add lorebook (JSON)<input type="file" id="lore" accept="application/json"></label>
-    <div class="status" id="lorestatus"></div>
-    <label>Max image size <small>(longest side, px)</small></label>
+    <div class="status" id="lorestatus" role="status"></div>
+    <label for="maxside">Max image size <small>(longest side, px)</small></label>
     <input type="text" id="maxside" value="1024">
     <button class="primary" id="make">Download card PNG</button>
     <button id="makejson">Download JSON</button>
     <button id="sharecard" hidden>Share the card</button>
-    <div class="status" id="status"></div>
+    <div class="status" id="status" role="status"></div>
     <div id="shareplace"></div>
   </section>
   <section class="panel">
     <div class="row">
-      <div><label>Name</label><input type="text" id="name"></div>
-      <div><label>Creator</label><input type="text" id="creator" placeholder="Your name"></div>
+      <div><label for="name">Name</label><input type="text" id="name"></div>
+      <div><label for="creator">Creator</label><input type="text" id="creator" placeholder="Your name"></div>
     </div>
-    <label>Title / tagline <small>(stored in creator notes)</small><span class="count" id="c_title"></span></label><input type="text" id="title">
-    <label>Description / personality <span class="count" id="c_desc"></span></label><textarea class="big" id="desc"></textarea>
-    <label>Scenario <span class="count" id="c_scen"></span></label><textarea id="scen"></textarea>
-    <label>First message (greeting) <span class="count" id="c_greet"></span></label><textarea class="big" id="greet"></textarea>
-    <label>Example dialogue <small>(blocks start with &lt;START&gt;)</small></label><textarea id="ex"></textarea>
-    <label>Creator notes</label><textarea id="notes"></textarea>
-    <label>Tags <small>(comma separated)</small></label><input type="text" id="tags">
+    <label for="title">Title / tagline <small>(stored in creator notes)</small><span class="count" id="c_title"></span></label><input type="text" id="title">
+    <label for="desc">Description / personality <span class="count" id="c_desc"></span></label><textarea class="big" id="desc"></textarea>
+    <label for="scen">Scenario <span class="count" id="c_scen"></span></label><textarea id="scen"></textarea>
+    <label for="greet">First message (greeting) <span class="count" id="c_greet"></span></label><textarea class="big" id="greet"></textarea>
+    <label for="ex">Example dialogue <small>(blocks start with &lt;START&gt;)</small></label><textarea id="ex"></textarea>
+    <label for="notes">Creator notes</label><textarea id="notes"></textarea>
+    <label for="tags">Tags <small>(comma separated)</small></label><input type="text" id="tags">
     <details><summary>Extras</summary>
-      <label>Alternate greetings <small>(separate with a line containing only ---)</small></label><textarea id="alts"></textarea>
-      <label>System prompt</label><textarea id="sys"></textarea>
-      <label>Post-history instructions</label><textarea id="phi"></textarea>
-      <label>Version</label><input type="text" id="ver" value="1.0">
+      <label for="alts">Alternate greetings <small>(separate with a line containing only ---)</small></label><textarea id="alts"></textarea>
+      <label for="sys">System prompt</label><textarea id="sys"></textarea>
+      <label for="phi">Post-history instructions</label><textarea id="phi"></textarea>
+      <label for="ver">Version</label><input type="text" id="ver" value="1.0">
     </details>
   </section>
 </main>
@@ -446,6 +465,8 @@ const TIPS = {
   '[data-slop-up]': 'Three levels of slop. After that it is clean again.',
   '#share-open': 'Send this page to people, or hand it to your AI.',
   '#theme': 'Switch between dark and light. This device remembers it.',
+  '#shuffle': 'Shuffle the slop: green, black and gold, or neon. Dark and light.',
+  '#easy-open': 'Easy access: calm, bigger letters, strong contrast, reading out loud and more.',
   '.edit a': 'See the source of this page and suggest a change.',
   '.copy, pre button': 'Copies this text, so you can paste it anywhere.',
   // the Sloppad
@@ -510,7 +531,7 @@ const TIPS = {
 (() => {
   const tip = document.createElement('div'), all = Object.keys(TIPS), any = all.join(); let on = null, timer;
   tip.id = 'tip'; tip.setAttribute('role', 'tooltip'); tip.popover = 'manual'; tip.hidden = true;
-  tip.style.cssText = 'position:fixed;inset:auto;margin:0;max-width:min(19rem,92vw);padding:.5rem .75rem;border:2px solid #b8f53d;border-radius:8px;background:#120c19;color:#f4eefb;font-size:.95rem;font-weight:400;line-height:1.4;z-index:99;box-shadow:0 4px 18px #0008';
+  tip.style.cssText = 'position:fixed;inset:auto;margin:0;max-width:min(19rem,92vw);padding:.5rem .75rem;border:2px solid var(--goo,#b8f53d);border-radius:8px;background:var(--night,#120c19);color:#f4eefb;font-size:.95rem;font-weight:400;line-height:1.4;z-index:99;box-shadow:0 4px 18px #0008';
   document.body.append(tip);
   const hide = () => {
     clearTimeout(timer); if (!on) return;
@@ -536,6 +557,6 @@ const TIPS = {
   addEventListener('pointerdown', hide); addEventListener('scroll', hide, true);
 })();
 </script>
-<p style="max-width:60rem;margin:2rem auto;padding:0 1rem;font-size:.8rem;opacity:.75">This page is experimental. We are not responsible for runaway muffins, sudden taco cravings, slop in your keyboard, penguins licking your trophies, or saying "just one more picture" at 3 a.m. We don't guarantee results, or that everything works. Lucky for you, there is a <a style="color:inherit" href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/contributing.html#help-and-bug-reports">support and bug report section</a> ;-)</p>
+<footer style="max-width:60rem;margin:2rem auto;padding:0 1rem;font-size:.9rem;color:var(--soft)">This page is experimental. We are not responsible for runaway muffins, sudden taco cravings, slop in your keyboard, penguins licking your trophies, or saying "just one more picture" at 3 a.m. We don't guarantee results, or that everything works. Lucky for you, there is a <a style="color:inherit" href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/contributing.html#help-and-bug-reports">support and bug report section</a> ;-)</footer>
 </body>
 </html>

@@ -33,7 +33,7 @@ if (typeof document !== 'undefined') {
   };
   addEventListener('click', e => { if (e.target.closest('[data-random]')) roll() });
   addEventListener('keydown', e => {
-    if (e.key === 'r' && !e.ctrlKey && !e.metaKey && !e.altKey && !$('dialog[open]') && !/INPUT|TEXTAREA|SELECT|IFRAME/.test(document.activeElement.tagName)) roll();
+    if (e.key === 'r' && !root.dataset.keys && !e.ctrlKey && !e.metaKey && !e.altKey && !$('dialog[open]') && !/INPUT|TEXTAREA|SELECT|IFRAME/.test(document.activeElement.tagName)) roll();
   });
 
   // Slop runs down both sides, from the menu to the bottom: as far as you have read
@@ -49,6 +49,6 @@ if (typeof document !== 'undefined') {
   // Make it sloppier: three levels, then clean again. style.css does the rest
   const SAYS = ['Make it sloppier', 'Sloppier', 'Even sloppier', 'Help, clean it up'], slop = $('[data-slop-up]');
   const level = n => { root.dataset.slop = n; slop.textContent = SAYS[n]; keep('slop', n) };
-  level(+recall('slop') % 4 || 0);
+  level(root.dataset.calm ? 0 : +recall('slop') % 4 || 0); addEventListener('calm', () => level(0));
   slop.onclick = () => { const n = (+root.dataset.slop + 1) % 4; level(n); if (n) drip() };
 }

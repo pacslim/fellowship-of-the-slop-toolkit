@@ -70,6 +70,17 @@ Added or changed a big picture? Run `python make_web_images.py` (it needs `pip i
 
 `site/assets/horde.js` makes pictures with [AI Horde](https://aihorde.net) for the slop machine, the membership card and the character card maker. No picture for days? Look at the [list of models](https://aihorde.net/api/v2/status/models?type=image) and put a few with several workers in `MODELS`. Never put a key in the code: visitors use their own, or none. Keep it slow, small and one at a time, because volunteers do the work.
 
+## Slop themes and easy access
+
+All colours and letters are in `site/assets/looks.css`, for the site and the tools. A new slop theme is two lines there (dark and light), a name in `LOOKS` in `site/assets/easy.js`, and a choice in the box in `site/frame.html`. The tests tell you when a colour is hard to read.
+
+Everybody must be able to use what you add:
+
+- It works with only the Tab, Enter and Escape keys.
+- Every button has a name, every picture has a description, and every field has a label.
+- Colour is never the only sign.
+- Things that move stop when somebody picks Calm: ask `calm()` in `app.js`.
+
 ## Hover tips
 
 The short explanations that appear when you point at a button are in `site/assets/tips.js`, one line each. Phones have no hover, so nothing important may be in a tip only.

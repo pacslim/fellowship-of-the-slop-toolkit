@@ -4,48 +4,43 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Card Platform Converter</title>
+<link rel="stylesheet" href="../site/assets/looks.css">
 <style>
-@font-face { font-family:Wet; src:url(assets/wetpaint.woff2) format("woff2"); font-display:swap; }
-@font-face { font-family:Atkinson; src:url(assets/atkinson-400.woff2) format("woff2"); font-display:swap; }
-@font-face { font-family:Atkinson; src:url(assets/atkinson-700.woff2) format("woff2"); font-weight:700; font-display:swap; }
-/* the colours of the website, see site/assets/style.css */
-:root { color-scheme:dark; --bg:#17101f; --panel:#221730; --ink:#f4eefb; --muted:#c3b4d3; --line:#443055; --accent:#b8f53d; --accent-ink:#17101f; --ok:#6fcf93; --warn:#ff8a65; }
-:root[data-theme="light"] { color-scheme:light; --bg:#f8f4fc; --panel:#fff; --ink:#1d1328; --muted:#5b4c6b; --line:#d9cce6; --accent:#4a7300; --accent-ink:#fff; --ok:#2f7a4a; --warn:#b2401f; }
 * { box-sizing:border-box; }
-body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.55 Atkinson,system-ui,sans-serif; }
+body { margin:0; background:var(--bg); color:var(--ink); font:1rem/1.55 var(--text); }
 .wrap { max-width:1100px; margin:auto; padding:20px 16px 40px; }
-h1 { margin:0 0 8px; font:400 clamp(1.8rem,6vw,2.6rem)/1.1 Wet,Atkinson,sans-serif; color:var(--accent); } .sub { color:var(--muted); margin:0 0 14px; }
+h1 { margin:0 0 8px; font:400 clamp(1.8rem,6vw,2.6rem)/1.1 var(--head); color:var(--slime); } .sub { color:var(--soft); margin:0 0 14px; }
 .drop { display:block; border:2px dashed var(--line); border-radius:12px; padding:22px; text-align:center; background:var(--panel); cursor:pointer; }
-.drop.hover { border-color:var(--accent); }
-.drop input { display:none; }
-.info { margin:10px 0; font-size:14px; color:var(--muted); }
+.drop.hover { border-color:var(--slime); }
+.drop { position:relative; } .drop input { position:absolute; inset:0; opacity:0; width:100%; cursor:pointer; } .drop:focus-within { outline:3px solid var(--slime); outline-offset:3px; }
+.info { margin:10px 0; font-size:0.875rem; color:var(--soft); }
 .tabs { display:flex; flex-wrap:wrap; gap:6px; margin:16px 0 0; }
 .tabs button { padding:8px 14px; border-radius:8px 8px 0 0; border:1px solid var(--line); border-bottom:none; background:var(--bg); color:var(--ink); font:inherit; font-weight:600; cursor:pointer; }
-.tabs button.on { background:var(--panel); color:var(--accent); }
+.tabs button.on { background:var(--panel); color:var(--slime); }
 .panel { background:var(--panel); border:1px solid var(--line); border-radius:0 12px 12px 12px; padding:14px; }
 .field { margin:0 0 14px; }
 .fhead { display:flex; justify-content:space-between; align-items:baseline; gap:8px; flex-wrap:wrap; }
-.fhead b { font-size:13px; } .fhead span { font-size:12px; color:var(--muted); }
+.fhead b { font-size:0.875rem; } .fhead span { font-size:0.875rem; color:var(--soft); }
 .fhead span.over { color:var(--warn); font-weight:700; }
-textarea { width:100%; min-height:70px; padding:8px 10px; border:1px solid var(--line); border-radius:8px; background:transparent; color:var(--ink); font:13px/1.45 ui-monospace,Consolas,monospace; resize:vertical; }
-button.copy, button.dl { padding:5px 10px; border-radius:6px; border:1px solid var(--line); background:var(--panel); color:var(--ink); font:inherit; font-size:12px; font-weight:600; cursor:pointer; }
-button.dl { background:var(--accent); color:var(--accent-ink); border-color:var(--accent); margin:0 8px 8px 0; padding:8px 12px; font-size:14px; }
-.note { font-size:13px; color:var(--muted); margin:0 0 12px; }
+textarea { width:100%; min-height:70px; padding:8px 10px; border:1px solid var(--line); border-radius:8px; background:transparent; color:var(--ink); font:0.875rem/1.45 ui-monospace,Consolas,monospace; resize:vertical; }
+button.copy, button.dl { padding:5px 10px; border-radius:6px; border:1px solid var(--line); background:var(--panel); color:var(--ink); font:inherit; font-size:0.875rem; font-weight:600; cursor:pointer; }
+button.dl { background:var(--slime); color:var(--on-slime); border-color:var(--slime); margin:0 8px 8px 0; padding:8px 12px; font-size:0.875rem; }
+.note { font-size:0.875rem; color:var(--soft); margin:0 0 12px; }
 summary { padding:6px 0; }
-@media (pointer:coarse) { input, textarea, select, button { font-size:16px !important; } }
+@media (pointer:coarse) { input, textarea, select, button { font-size:max(1rem,16px) !important; } }
+:focus-visible { outline:3px solid var(--slime); outline-offset:3px; }
 </style>
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
-<script>try{const t=localStorage.theme;if(t)document.documentElement.dataset.theme=t}catch{}</script>
 </head>
 <body>
-<div class="wrap">
+<main class="wrap">
   <h1>Card Platform Converter</h1>
-  <p class="sub">Drop a character card (Tavern PNG, V2/V3 JSON, or a clone JSON) and get copy-ready fields for each platform. Runs in your browser; nothing is uploaded. <a href="index.html" style="color:var(--accent)">Back to the toolkit</a></p>
+  <p class="sub">Drop a character card (Tavern PNG, V2/V3 JSON, or a clone JSON) and get copy-ready fields for each platform. Runs in your browser; nothing is uploaded. <a href="index.html" style="color:var(--slime)">Back to the toolkit</a></p>
   <label class="drop" id="drop">Drop a card here or click to choose<br><small>.png card · .json (V2/V3 card, clone JSON) · optional lorebook .json as a second file</small><input type="file" id="file" multiple accept=".png,.json,image/png,application/json"></label>
-  <div class="info" id="info">No card loaded.</div>
+  <div class="info" id="info" role="status">No card loaded.</div>
   <div class="tabs" id="tabs"></div>
   <div class="panel" id="out"><p class="note">Load a card to see the fields.</p></div>
-</div>
+</main>
 <script>
 const $ = id => document.getElementById(id);
 let C = null, BOOK = null; // normalized card + character_book
@@ -82,7 +77,7 @@ const P = {
   'SillyTavern / Ginger': { note:'Use the downloads: the V2 card JSON imports into SillyTavern, Ginger, Chub, Agnai and RisuAI. For a PNG with the picture, use the Card Maker page.', fields:[], downloads:true },
 };
 let current = null;
-function tabs(){ $('tabs').innerHTML=''; Object.keys(P).forEach(k=>{ const b=document.createElement('button'); b.textContent=k; b.className=k===current?'on':''; b.onclick=()=>render(k); $('tabs').appendChild(b); }); }
+function tabs(){ $('tabs').innerHTML=''; Object.keys(P).forEach(k=>{ const b=document.createElement('button'); b.textContent=k; b.className=k===current?'on':''; b.setAttribute('aria-pressed', k===current); b.onclick=()=>render(k); $('tabs').appendChild(b); }); }
 function dl(name, obj){ const a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([JSON.stringify(obj,null,2)],{type:'application/json'})); a.download=name; a.click(); }
 const safe = s => (s||'card').replace(/[^\w\- ()]+/g,'').trim().replace(/\s+/g,'_');
 function v2(){ const data={ name:C.name, description:C.personality, personality:'', scenario:C.scenario, first_mes:C.greeting, mes_example:C.example?'<START>\n'+C.example:'', creator_notes:(C.title?C.title+'\n\n':'')+C.notes, system_prompt:'', post_history_instructions:'', alternate_greetings:C.alts, tags:C.tags, creator:C.creator, character_version:C.version||'1.0', extensions:{ title:C.title, tips:C.tips } }; if (BOOK) data.character_book = BOOK; return { spec:'chara_card_v2', spec_version:'2.0', data }; }
@@ -98,8 +93,8 @@ function render(k){
     const val = fn(C) || ''; const f = document.createElement('div'); f.className='field';
     const over = limit && val.length > limit;
     f.innerHTML = `<div class="fhead"><b>${label}</b><span class="${over?'over':''}">${val.length}${limit?' / '+limit:''} chars${over?' (too long)':''}</span></div>`;
-    const ta = document.createElement('textarea'); ta.value = val; ta.rows = Math.min(14, Math.max(2, Math.ceil(val.length/110)));
-    const cp = document.createElement('button'); cp.className='copy'; cp.textContent='Copy'; cp.onclick = async () => { try { await navigator.clipboard.writeText(ta.value); cp.textContent='Copied'; } catch { ta.select(); document.execCommand('copy'); cp.textContent='Copied'; } setTimeout(()=>cp.textContent='Copy',1200); };
+    const ta = document.createElement('textarea'); ta.value = val; ta.setAttribute('aria-label', label); ta.rows = Math.min(14, Math.max(2, Math.ceil(val.length/110)));
+    const cp = document.createElement('button'); cp.className='copy'; cp.textContent='Copy'; cp.setAttribute('aria-describedby', f.firstChild.id = 'f' + out.childElementCount); cp.onclick = async () => { try { await navigator.clipboard.writeText(ta.value); cp.textContent='Copied'; } catch { ta.select(); document.execCommand('copy'); cp.textContent='Copied'; } setTimeout(()=>cp.textContent='Copy',1200); };
     f.querySelector('.fhead').appendChild(cp); f.appendChild(ta); out.appendChild(f);
   });
 }

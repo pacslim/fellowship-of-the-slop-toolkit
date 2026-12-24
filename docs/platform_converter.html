@@ -1,52 +1,71 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-KKFruBdqUvkXzIx1AKQQyrZmOXlpHm7p/y93g9QCWFY=' 'sha256-Qhe/qTSnizpcGgoAWaL4BmRubXIVm9u2iuCBPefsnjA=' 'sha256-wB1zyiOXl4yrJG4X9/mMfq55F9OU42Wc22COgPjP3tQ='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; media-src 'self' data: blob:; connect-src 'self' https://aihorde.net https://a223539ccf6caa2d76459c9727d276e6.r2.cloudflarestorage.com https://raw.githubusercontent.com https://api.github.com https://slop-counter.pacslim.workers.dev; frame-src 'self' https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-GT45l5Ihfh8YHbMihYK+vz+KY08NXp1itgUzokXGsCY=' 'sha256-JJrUG4Cx8qxOSSLJeACp8pCLUyG3OUb+wDNvX5yrRao=' 'sha256-qZT59x2YrjkvitvWFa2c4DrNPPmUQUGx1QwMN/teidQ='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; media-src 'self' data: blob:; connect-src 'self' https://aihorde.net https://a223539ccf6caa2d76459c9727d276e6.r2.cloudflarestorage.com https://raw.githubusercontent.com https://api.github.com https://slop-counter.pacslim.workers.dev; frame-src 'self' https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Card Platform Converter</title>
 <style>
-@font-face { font-family:Wet; src:url(assets/wetpaint.woff2) format("woff2"); font-display:swap; }
-@font-face { font-family:Atkinson; src:url(assets/atkinson-400.woff2) format("woff2"); font-display:swap; }
-@font-face { font-family:Atkinson; src:url(assets/atkinson-700.woff2) format("woff2"); font-weight:700; font-display:swap; }
-/* the colours of the website, see site/assets/style.css */
-:root { color-scheme:dark; --bg:#17101f; --panel:#221730; --ink:#f4eefb; --muted:#c3b4d3; --line:#443055; --accent:#b8f53d; --accent-ink:#17101f; --ok:#6fcf93; --warn:#ff8a65; }
-:root[data-theme="light"] { color-scheme:light; --bg:#f8f4fc; --panel:#fff; --ink:#1d1328; --muted:#5b4c6b; --line:#d9cce6; --accent:#4a7300; --accent-ink:#fff; --ok:#2f7a4a; --warn:#b2401f; }
+/* Colours, letters and easy access, for the site and the tools. build_site.py puts this file in style.css and in every tool */
+@font-face{font-family:Wet;src:url(assets/wetpaint.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Atkinson;src:url(assets/atkinson-400.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Atkinson;src:url(assets/atkinson-700.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:OpenDyslexic;src:url(assets/opendyslexic-400.woff2) format("woff2");font-display:swap}
+@font-face{font-family:OpenDyslexic;src:url(assets/opendyslexic-700.woff2) format("woff2");font-weight:700;font-display:swap}
+/* goo is the colour of the slop, pop the lamps, night and edge the dark machines. They stay the same in light */
+:root{color-scheme:dark;--bg:#17101f;--panel:#221730;--line:#443055;--ink:#f4eefb;--soft:#c3b4d3;--slime:#b8f53d;--on-slime:#17101f;--link:#ff8fdb;--code:#120c19;--goo:#b8f53d;--goo2:#93c926;--pop:#ff8fdb;--pop2:#a0156f;--night:#120c19;--edge:#443055;--chalk:#c3b4d3;--ok:#6fcf93;--warn:#ff8a65;--text:Atkinson,system-ui,sans-serif;--head:Wet,Atkinson,sans-serif}
+:root[data-theme=light]{color-scheme:light;--bg:#f8f4fc;--panel:#fff;--line:#d9cce6;--ink:#1d1328;--soft:#5b4c6b;--slime:#4a7300;--on-slime:#fff;--link:#a0156f;--code:#efe7f6;--ok:#2f7a4a;--warn:#b2401f}
+:root[data-color=gold]{--bg:#0b0a08;--panel:#17140d;--line:#4d3f1e;--ink:#fbf5e6;--soft:#cdbf9c;--slime:#f5c542;--on-slime:#14100a;--link:#ffe3a1;--code:#050403;--goo:#f5c542;--goo2:#c4921a;--pop:#fff3cf;--pop2:#8f6400;--night:#0b0a08;--edge:#5a4a1f;--chalk:#cdbf9c}
+:root[data-color=gold][data-theme=light]{--bg:#fbf7ec;--panel:#fff;--line:#e0d3ae;--ink:#1a1508;--soft:#5c5135;--slime:#755300;--on-slime:#fff;--link:#8a3c00;--code:#f3ead2}
+:root[data-color=neon]{--bg:#12061f;--panel:#1f0d33;--line:#4f2a78;--ink:#fdf0ff;--soft:#cfb6e4;--slime:#ff6fd8;--on-slime:#1c0628;--link:#a9b8ff;--code:#0b0314;--goo:#ff5fd2;--goo2:#cf36a4;--pop:#8fe9ff;--pop2:#2f6fb8;--night:#12061f;--edge:#5a2f86;--chalk:#cfb6e4}
+:root[data-color=neon][data-theme=light]{--bg:#fdf3fc;--panel:#fff;--line:#ecc9e8;--ink:#260d33;--soft:#66456f;--slime:#a3127f;--on-slime:#fff;--link:#5b2bb5;--code:#f8e3f5}
+/* what a visitor picks under Easy access. Rules for one page part are in style.css */
+[data-calm]{--head:var(--text);scroll-behavior:auto}[data-calm] h1{font-weight:700}
+[data-calm] :is(*,::before,::after){transition:none!important;animation:none!important}
+[data-letters]{--text:OpenDyslexic,Atkinson,sans-serif;--head:var(--text)}/* this typeface is very wide, so it gets a bit tighter */[data-letters] body{line-height:1.8}[data-letters] :is(body,h1,h2,h3,.brand){letter-spacing:-.07em;word-spacing:-.3em}
+[data-size="1"]{font-size:118.75%}[data-size="2"]{font-size:143.75%}
+[data-space] body{line-height:2;letter-spacing:.06em;word-spacing:.18em}[data-space][data-letters] :is(body,h1,h2,h3,.brand){letter-spacing:0;word-spacing:-.05em}
+:root[data-strong]{--bg:#000;--panel:#000;--line:#fff;--ink:#fff;--soft:#fff;--link:#ff0;--on-slime:#000;--code:#000;--night:#000;--edge:#fff;--chalk:#fff}
+:root[data-strong][data-theme=light]{--bg:#fff;--panel:#fff;--line:#000;--ink:#000;--soft:#000;--slime:#000;--link:#00c;--on-slime:#fff;--code:#fff}
+[data-strong] a:not(.btn){text-decoration:underline!important}
+</style>
+<script>for(const k of['theme','color','calm','letters','size','space','strong','ruler','keys']){let v;try{v=localStorage[k]}catch{}v??=k==='strong'&&matchMedia('(prefers-contrast:more)').matches?'1':'';if(v)document.documentElement.dataset[k]=v}</script>
+<style>
 * { box-sizing:border-box; }
-body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.55 Atkinson,system-ui,sans-serif; }
+body { margin:0; background:var(--bg); color:var(--ink); font:1rem/1.55 var(--text); }
 .wrap { max-width:1100px; margin:auto; padding:20px 16px 40px; }
-h1 { margin:0 0 8px; font:400 clamp(1.8rem,6vw,2.6rem)/1.1 Wet,Atkinson,sans-serif; color:var(--accent); } .sub { color:var(--muted); margin:0 0 14px; }
+h1 { margin:0 0 8px; font:400 clamp(1.8rem,6vw,2.6rem)/1.1 var(--head); color:var(--slime); } .sub { color:var(--soft); margin:0 0 14px; }
 .drop { display:block; border:2px dashed var(--line); border-radius:12px; padding:22px; text-align:center; background:var(--panel); cursor:pointer; }
-.drop.hover { border-color:var(--accent); }
-.drop input { display:none; }
-.info { margin:10px 0; font-size:14px; color:var(--muted); }
+.drop.hover { border-color:var(--slime); }
+.drop { position:relative; } .drop input { position:absolute; inset:0; opacity:0; width:100%; cursor:pointer; } .drop:focus-within { outline:3px solid var(--slime); outline-offset:3px; }
+.info { margin:10px 0; font-size:0.875rem; color:var(--soft); }
 .tabs { display:flex; flex-wrap:wrap; gap:6px; margin:16px 0 0; }
 .tabs button { padding:8px 14px; border-radius:8px 8px 0 0; border:1px solid var(--line); border-bottom:none; background:var(--bg); color:var(--ink); font:inherit; font-weight:600; cursor:pointer; }
-.tabs button.on { background:var(--panel); color:var(--accent); }
+.tabs button.on { background:var(--panel); color:var(--slime); }
 .panel { background:var(--panel); border:1px solid var(--line); border-radius:0 12px 12px 12px; padding:14px; }
 .field { margin:0 0 14px; }
 .fhead { display:flex; justify-content:space-between; align-items:baseline; gap:8px; flex-wrap:wrap; }
-.fhead b { font-size:13px; } .fhead span { font-size:12px; color:var(--muted); }
+.fhead b { font-size:0.875rem; } .fhead span { font-size:0.875rem; color:var(--soft); }
 .fhead span.over { color:var(--warn); font-weight:700; }
-textarea { width:100%; min-height:70px; padding:8px 10px; border:1px solid var(--line); border-radius:8px; background:transparent; color:var(--ink); font:13px/1.45 ui-monospace,Consolas,monospace; resize:vertical; }
-button.copy, button.dl { padding:5px 10px; border-radius:6px; border:1px solid var(--line); background:var(--panel); color:var(--ink); font:inherit; font-size:12px; font-weight:600; cursor:pointer; }
-button.dl { background:var(--accent); color:var(--accent-ink); border-color:var(--accent); margin:0 8px 8px 0; padding:8px 12px; font-size:14px; }
-.note { font-size:13px; color:var(--muted); margin:0 0 12px; }
+textarea { width:100%; min-height:70px; padding:8px 10px; border:1px solid var(--line); border-radius:8px; background:transparent; color:var(--ink); font:0.875rem/1.45 ui-monospace,Consolas,monospace; resize:vertical; }
+button.copy, button.dl { padding:5px 10px; border-radius:6px; border:1px solid var(--line); background:var(--panel); color:var(--ink); font:inherit; font-size:0.875rem; font-weight:600; cursor:pointer; }
+button.dl { background:var(--slime); color:var(--on-slime); border-color:var(--slime); margin:0 8px 8px 0; padding:8px 12px; font-size:0.875rem; }
+.note { font-size:0.875rem; color:var(--soft); margin:0 0 12px; }
 summary { padding:6px 0; }
-@media (pointer:coarse) { input, textarea, select, button { font-size:16px !important; } }
+@media (pointer:coarse) { input, textarea, select, button { font-size:max(1rem,16px) !important; } }
+:focus-visible { outline:3px solid var(--slime); outline-offset:3px; }
 </style>
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
-<script>try{const t=localStorage.theme;if(t)document.documentElement.dataset.theme=t}catch{}</script>
 </head>
 <body>
-<div class="wrap">
+<main class="wrap">
   <h1>Card Platform Converter</h1>
-  <p class="sub">Drop a character card (Tavern PNG, V2/V3 JSON, or a clone JSON) and get copy-ready fields for each platform. Runs in your browser; nothing is uploaded. <a href="index.html" style="color:var(--accent)">Back to the toolkit</a></p>
+  <p class="sub">Drop a character card (Tavern PNG, V2/V3 JSON, or a clone JSON) and get copy-ready fields for each platform. Runs in your browser; nothing is uploaded. <a href="index.html" style="color:var(--slime)">Back to the toolkit</a></p>
   <label class="drop" id="drop">Drop a card here or click to choose<br><small>.png card · .json (V2/V3 card, clone JSON) · optional lorebook .json as a second file</small><input type="file" id="file" multiple accept=".png,.json,image/png,application/json"></label>
-  <div class="info" id="info">No card loaded.</div>
+  <div class="info" id="info" role="status">No card loaded.</div>
   <div class="tabs" id="tabs"></div>
   <div class="panel" id="out"><p class="note">Load a card to see the fields.</p></div>
-</div>
+</main>
 <script>
 const $ = id => document.getElementById(id);
 let C = null, BOOK = null; // normalized card + character_book
@@ -83,7 +102,7 @@ const P = {
   'SillyTavern / Ginger': { note:'Use the downloads: the V2 card JSON imports into SillyTavern, Ginger, Chub, Agnai and RisuAI. For a PNG with the picture, use the Card Maker page.', fields:[], downloads:true },
 };
 let current = null;
-function tabs(){ $('tabs').innerHTML=''; Object.keys(P).forEach(k=>{ const b=document.createElement('button'); b.textContent=k; b.className=k===current?'on':''; b.onclick=()=>render(k); $('tabs').appendChild(b); }); }
+function tabs(){ $('tabs').innerHTML=''; Object.keys(P).forEach(k=>{ const b=document.createElement('button'); b.textContent=k; b.className=k===current?'on':''; b.setAttribute('aria-pressed', k===current); b.onclick=()=>render(k); $('tabs').appendChild(b); }); }
 function dl(name, obj){ const a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([JSON.stringify(obj,null,2)],{type:'application/json'})); a.download=name; a.click(); }
 const safe = s => (s||'card').replace(/[^\w\- ()]+/g,'').trim().replace(/\s+/g,'_');
 function v2(){ const data={ name:C.name, description:C.personality, personality:'', scenario:C.scenario, first_mes:C.greeting, mes_example:C.example?'<START>\n'+C.example:'', creator_notes:(C.title?C.title+'\n\n':'')+C.notes, system_prompt:'', post_history_instructions:'', alternate_greetings:C.alts, tags:C.tags, creator:C.creator, character_version:C.version||'1.0', extensions:{ title:C.title, tips:C.tips } }; if (BOOK) data.character_book = BOOK; return { spec:'chara_card_v2', spec_version:'2.0', data }; }
@@ -99,8 +118,8 @@ function render(k){
     const val = fn(C) || ''; const f = document.createElement('div'); f.className='field';
     const over = limit && val.length > limit;
     f.innerHTML = `<div class="fhead"><b>${label}</b><span class="${over?'over':''}">${val.length}${limit?' / '+limit:''} chars${over?' (too long)':''}</span></div>`;
-    const ta = document.createElement('textarea'); ta.value = val; ta.rows = Math.min(14, Math.max(2, Math.ceil(val.length/110)));
-    const cp = document.createElement('button'); cp.className='copy'; cp.textContent='Copy'; cp.onclick = async () => { try { await navigator.clipboard.writeText(ta.value); cp.textContent='Copied'; } catch { ta.select(); document.execCommand('copy'); cp.textContent='Copied'; } setTimeout(()=>cp.textContent='Copy',1200); };
+    const ta = document.createElement('textarea'); ta.value = val; ta.setAttribute('aria-label', label); ta.rows = Math.min(14, Math.max(2, Math.ceil(val.length/110)));
+    const cp = document.createElement('button'); cp.className='copy'; cp.textContent='Copy'; cp.setAttribute('aria-describedby', f.firstChild.id = 'f' + out.childElementCount); cp.onclick = async () => { try { await navigator.clipboard.writeText(ta.value); cp.textContent='Copied'; } catch { ta.select(); document.execCommand('copy'); cp.textContent='Copied'; } setTimeout(()=>cp.textContent='Copy',1200); };
     f.querySelector('.fhead').appendChild(cp); f.appendChild(ta); out.appendChild(f);
   });
 }
@@ -132,6 +151,8 @@ const TIPS = {
   '[data-slop-up]': 'Three levels of slop. After that it is clean again.',
   '#share-open': 'Send this page to people, or hand it to your AI.',
   '#theme': 'Switch between dark and light. This device remembers it.',
+  '#shuffle': 'Shuffle the slop: green, black and gold, or neon. Dark and light.',
+  '#easy-open': 'Easy access: calm, bigger letters, strong contrast, reading out loud and more.',
   '.edit a': 'See the source of this page and suggest a change.',
   '.copy, pre button': 'Copies this text, so you can paste it anywhere.',
   // the Sloppad
@@ -196,7 +217,7 @@ const TIPS = {
 (() => {
   const tip = document.createElement('div'), all = Object.keys(TIPS), any = all.join(); let on = null, timer;
   tip.id = 'tip'; tip.setAttribute('role', 'tooltip'); tip.popover = 'manual'; tip.hidden = true;
-  tip.style.cssText = 'position:fixed;inset:auto;margin:0;max-width:min(19rem,92vw);padding:.5rem .75rem;border:2px solid #b8f53d;border-radius:8px;background:#120c19;color:#f4eefb;font-size:.95rem;font-weight:400;line-height:1.4;z-index:99;box-shadow:0 4px 18px #0008';
+  tip.style.cssText = 'position:fixed;inset:auto;margin:0;max-width:min(19rem,92vw);padding:.5rem .75rem;border:2px solid var(--goo,#b8f53d);border-radius:8px;background:var(--night,#120c19);color:#f4eefb;font-size:.95rem;font-weight:400;line-height:1.4;z-index:99;box-shadow:0 4px 18px #0008';
   document.body.append(tip);
   const hide = () => {
     clearTimeout(timer); if (!on) return;
@@ -222,6 +243,6 @@ const TIPS = {
   addEventListener('pointerdown', hide); addEventListener('scroll', hide, true);
 })();
 </script>
-<p style="max-width:60rem;margin:2rem auto;padding:0 1rem;font-size:.8rem;opacity:.75">This page is experimental. We are not responsible for runaway muffins, sudden taco cravings, slop in your keyboard, penguins licking your trophies, or saying "just one more picture" at 3 a.m. We don't guarantee results, or that everything works. Lucky for you, there is a <a style="color:inherit" href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/contributing.html#help-and-bug-reports">support and bug report section</a> ;-)</p>
+<footer style="max-width:60rem;margin:2rem auto;padding:0 1rem;font-size:.9rem;color:var(--soft)">This page is experimental. We are not responsible for runaway muffins, sudden taco cravings, slop in your keyboard, penguins licking your trophies, or saying "just one more picture" at 3 a.m. We don't guarantee results, or that everything works. Lucky for you, there is a <a style="color:inherit" href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/contributing.html#help-and-bug-reports">support and bug report section</a> ;-)</footer>
 </body>
 </html>

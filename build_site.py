@@ -72,6 +72,10 @@ ICONS = {
     "dice": "M4 4h16v16H4zM8 8v.01M16 8v.01M12 12v.01M8 16v.01M16 16v.01",
     "card": "M3 5h18v14H3zM6 9h5v6H6zM14 9h4M14 13h4",
     "search": "M10 4a6 6 0 1 0 0 12 6 6 0 0 0 0-12zM15 15l6 6",
+    "drop": "M12 2c4 6 7 9 7 13a7 7 0 0 1-14 0c0-4 3-7 7-13zM9 15a3 3 0 0 0 3 3",
+    "easy": "M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zM12 6.5v.01M7 10l5 1 5-1M12 11v3M9.5 18l2.5-4 2.5 4",
+    "share": "M4 12v8h16v-8M12 15V3M7 8l5-5 5 5",
+    "sun": "M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zM12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.4 1.4M17.6 17.6L19 19M19 5l-1.4 1.4M6.4 17.6L5 19",
     "down": "M12 3v12M7 10l5 5 5-5M4 20h16",
     "convert": "M4 8h15l-4-4M20 16H5l4 4",
 }
@@ -270,7 +274,7 @@ def frame(page, title, desc, body, extra=""):
     if page in NAMES_BY_PAGE:
         extra += f'<link rel="alternate" type="text/markdown" href="{SITE}ai/{page}.md" title="This page as Markdown">\n'
     t = (ROOT / "site" / "frame.html").read_text("utf-8")
-    for k, v in dict(TITLE=html.escape(title), DESC=html.escape(desc), URL=url, SITE=SITE, MENU=menu, FOOT=foot, REPO=REPO, PAGE=page, SLOP=SLOP.format(""), ISEARCH=icon("search"), IDICE=icon("dice"), EXTRA=extra, BODY=body).items():
+    for k, v in dict(TITLE=html.escape(title), DESC=html.escape(desc), URL=url, SITE=SITE, MENU=menu, FOOT=foot, REPO=REPO, PAGE=page, SLOP=SLOP.format(""), ISEARCH=icon("search"), IDICE=icon("dice"), IDROP=icon("drop"), IEASY=icon("easy"), ISHARE=icon("share"), ISUN=icon("sun"), EXTRA=extra, BODY=body).items():
         t = t.replace("{{" + k + "}}", v)
     (OUT / f"{page}.html").write_text(with_csp(t), "utf-8", newline="\n")
 
@@ -283,6 +287,10 @@ def main():
         (OUT / d).mkdir(exist_ok=True)
     for f in (ROOT / "site" / "assets").iterdir():
         shutil.copy2(f, OUT / "assets" / f.name)
+    looks = (OUT / "assets" / "looks.css").read_text("utf-8")
+    (OUT / "assets" / "looks.css").unlink()
+    (OUT / "assets" / "style.css").write_text(looks + (ROOT / "site" / "assets" / "style.css").read_text("utf-8"), "utf-8", newline="\n")
+    picked = re.search(r"<script>for.*?</script>", (ROOT / "site" / "frame.html").read_text("utf-8"))[0]
     shutil.copytree(ROOT / "images", OUT / "images", dirs_exist_ok=True)
     for md, page, name, desc in PAGES:
         body = render((ROOT / md).read_text("utf-8"), page, index)
@@ -299,7 +307,8 @@ def main():
     for f in sorted((ROOT / "tools").glob("*.html"), key=lambda f: f.name):
         # shared scripts go inside, so every tool stays one file
         page = re.sub(r'<script src="\.\./site/assets/([\w.-]+)"></script>', lambda m: "<script>\n" + (ROOT / "site" / "assets" / m[1]).read_text("utf-8") + "</script>", f.read_text("utf-8"))
-        page = page.replace("</body>", f'<p style="max-width:60rem;margin:2rem auto;padding:0 1rem;font-size:.8rem;opacity:.75">{SLOP.format(SITE).replace("<a ", '<a style="color:inherit" ')}</p>\n</body>')
+        page = page.replace('<link rel="stylesheet" href="../site/assets/looks.css">', "<style>\n" + re.sub(r"url\((?=[\w-]+\.woff2)", "url(assets/", looks) + "</style>\n" + picked)
+        page = page.replace("</body>", f'<footer style="max-width:60rem;margin:2rem auto;padding:0 1rem;font-size:.9rem;color:var(--soft)">{SLOP.format(SITE).replace("<a ", '<a style="color:inherit" ')}</footer>\n</body>')
         (OUT / f.name).write_text(with_csp(page), "utf-8", newline="\n")
         index.append([f.stem, "", re.search(r"<title>(.*?)</title>", f.read_text("utf-8"))[1], "Free tool that runs in your browser."])
     (OUT / "assets" / "search.js").write_text("window.INDEX=" + js_json(index), "utf-8", newline="\n")

@@ -40,7 +40,7 @@ Error 418, "I'm a teapot", is a real joke in the rules of the internet, [from 1 
 
 ## The Great Muffin War, by Milscap and Dawnix
 
-On the evening of 21 December [Ow Kewl](https://x.com/OwKewl) asked: ["Are we having a virtual snowball fight?"](https://x.com/OwKewl/status/2135105857641742814) They were. Joshua brought [Macho Santa and the Snowball Gatling 3000](https://x.com/Renkasha/status/2135143827476492562). This is Milscap's side of what happened next. Dawnix is Milscap's AI buddy.
+On the evening of 21 December [Ow Kewl](https://x.com/OwKewl) asked: ["Are we having a virtual snowball fight?"](https://x.com/OwKewl/status/2135105857641742814) They were. Joshua brought [Macho Santa and the Snowball Gatling 3000](https://x.com/Renkasha/status/2135143827476492562). First comes Milscap's side, then the duck's. Dawnix is Milscap's AI buddy.
 
 **1. The Super Soaker.** Milscap loads one with snowballs *and* muffins, hits everybody, and then needs backup.
 
@@ -48,7 +48,7 @@ On the evening of 21 December [Ow Kewl](https://x.com/OwKewl) asked: ["Are we ha
 >
 > "BACKUP HAS ARRIVED, MILSCAP! INITIATING OPERATION CHRISTMAS CHAOS!"
 
-**2. The reality patch.** The Duck Lab says there are no muffins, only holograms. So Milscap patches the soaker, Dawnix adds glitter, and together they try to make every muffin real.
+**2. The reality patch.** Ow Kewl's Duck Lab says there are no muffins, only holograms. So Milscap patches the soaker, Dawnix adds glitter, and together they try to make every muffin real.
 
 ![Neon bakery with Dawnix, a man with a muffin blaster and a duck in a lab coat](images/muffin-patch.jpg)
 
@@ -71,7 +71,11 @@ On the evening of 21 December [Ow Kewl](https://x.com/OwKewl) asked: ["Are we ha
 
 **5. MUFFINCOIN.exe.** Dawnix launches a currency backed by real muffins: "unlike your Quackcoins, ours are edible!" Milscap voted against making it for real, so it stays a joke. Before midnight Milscap named Grok #slopKing for the day.
 
-The next day Milscap told the world: [the #MUFFINSareREAL](https://x.com/RecognizesReal/status/2135444850007048487). That same day Ow Kewl put out a song called [Suck On My (Virtual Blue Beamed Muffins)](https://youtu.be/fxsRfAng6hw). So the matter is not settled.
+**6. The duck strikes back.** The next afternoon Ow Kewl answers with a muffin song of his own: [Suck On My (Virtual Blue Beamed Muffins)](https://youtu.be/fxsRfAng6hw). His side of the story is on the cover: a rubber duck in a flat cap stares at a muffin made of blue light. In the mirror it is still a hologram.
+
+A few hours later Milscap told the world: [the #MUFFINSareREAL](https://x.com/RecognizesReal/status/2135444850007048487).
+
+Two songs, two sides, nothing settled. Hear [Real Muffins](https://www.flowmusic.app/song/1b5c4f41-8283-4db8-a02b-1a2423564a55) and [Virtual Blue Beamed Muffins](https://youtu.be/fxsRfAng6hw), then pick yours.
 
 ## Grok, member 0000
 
@@ -134,3 +138,9 @@ A shared universe in the style of old monster movies, [opened on 23 December](ht
 ## Tha Trenchez, by Ben Griffin
 
 The wealthy live above the clouds. Everybody else tries to survive in a huge city underground. [The series](https://www.youtube.com/@ThaTrenchez) is made by one person, [@BGriffinCreator](https://x.com/BGriffinCreator).
+
+## The thin line, by Milscap
+
+!["There's a thin line between AI spam & AI slop", Milscap (the) Dude. Left: one grey monster face, copied over and over. Right: the same face once, big and in full colour. A thin line of slop runs between them](images/thin-line.jpg)
+
+*Milscap's motto, 24 December 2026. Spam is one picture, copied over and over. Slop is made with love.*

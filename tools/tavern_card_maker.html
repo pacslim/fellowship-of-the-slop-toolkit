@@ -4,49 +4,44 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tavern Card Maker</title>
+<link rel="stylesheet" href="../site/assets/looks.css">
 <style>
-@font-face { font-family:Wet; src:url(assets/wetpaint.woff2) format("woff2"); font-display:swap; }
-@font-face { font-family:Atkinson; src:url(assets/atkinson-400.woff2) format("woff2"); font-display:swap; }
-@font-face { font-family:Atkinson; src:url(assets/atkinson-700.woff2) format("woff2"); font-weight:700; font-display:swap; }
-/* the colours of the website, see site/assets/style.css */
-:root { color-scheme:dark; --bg:#17101f; --panel:#221730; --ink:#f4eefb; --muted:#c3b4d3; --line:#443055; --accent:#b8f53d; --accent-ink:#17101f; --ok:#6fcf93; --warn:#ff8a65; }
-:root[data-theme="light"] { color-scheme:light; --bg:#f8f4fc; --panel:#fff; --ink:#1d1328; --muted:#5b4c6b; --line:#d9cce6; --accent:#4a7300; --accent-ink:#fff; --ok:#2f7a4a; --warn:#b2401f; }
 * { box-sizing: border-box; }
-body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.55 Atkinson,system-ui,sans-serif; }
+body { margin:0; background:var(--bg); color:var(--ink); font:1rem/1.55 var(--text); }
 header { padding:20px 16px 8px; max-width:1100px; margin:auto; }
-h1 { margin:0 0 8px; font:400 clamp(1.8rem,6vw,2.6rem)/1.1 Wet,Atkinson,sans-serif; color:var(--accent); }
-header p { margin:0; color:var(--muted); }
+h1 { margin:0 0 8px; font:400 clamp(1.8rem,6vw,2.6rem)/1.1 var(--head); color:var(--slime); }
+header p { margin:0; color:var(--soft); }
 main { max-width:1100px; margin:auto; padding:12px 16px 40px; display:grid; grid-template-columns: 300px 1fr; gap:16px; }
 @media (max-width: 800px) { main { grid-template-columns: 1fr; } }
 .panel { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:14px; }
-label { display:block; font-weight:600; font-size:13px; margin:12px 0 4px; }
-label small { font-weight:400; color:var(--muted); }
+label { display:block; font-weight:600; font-size:0.875rem; margin:12px 0 4px; }
+label small { font-weight:400; color:var(--soft); }
 input[type=text], input[type=password], textarea { width:100%; padding:8px 10px; border:1px solid var(--line); border-radius:8px; background:transparent; color:var(--ink); font:inherit; }
 textarea { min-height:90px; resize:vertical; }
 textarea.big { min-height:220px; }
-.preview { width:100%; aspect-ratio: 2/3; border:1px dashed var(--line); border-radius:10px; display:grid; place-items:center; overflow:hidden; background:var(--bg); color:var(--muted); text-align:center; }
+.preview { width:100%; aspect-ratio: 2/3; border:1px dashed var(--line); border-radius:10px; display:grid; place-items:center; overflow:hidden; background:var(--bg); color:var(--soft); text-align:center; }
 .preview img { width:100%; height:100%; object-fit:cover; }
 button, .filebtn { display:inline-block; padding:9px 14px; border-radius:8px; border:1px solid var(--line); background:var(--panel); color:var(--ink); font:inherit; font-weight:600; cursor:pointer; margin:8px 6px 0 0; }
-button.primary { background:var(--accent); color:var(--accent-ink); border-color:var(--accent); }
-.filebtn input { display:none; }
+button.primary { background:var(--slime); color:var(--on-slime); border-color:var(--slime); }
+.filebtn { position:relative; } .filebtn input { position:absolute; inset:0; opacity:0; width:100%; cursor:pointer; } .filebtn:focus-within { outline:3px solid var(--slime); outline-offset:3px; }
 .row { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
 @media (max-width: 560px) { .row { grid-template-columns:1fr; } }
-.status { margin-top:10px; font-size:13px; white-space:pre-wrap; }
+.status { margin-top:10px; font-size:0.875rem; white-space:pre-wrap; }
 .status.ok { color:var(--ok); } .status.warn { color:var(--warn); }
-.count { float:right; font-weight:400; color:var(--muted); font-size:12px; }
-.horde figure { margin:12px 0; } .horde img { width:100%; height:auto; border-radius:10px; display:block; } .horde .btn { color:var(--accent); } .horde a { color:var(--accent); } .horde .small { font-size:13px; color:var(--muted); }
-.sharing p { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin:8px 0; } .sharing button { margin:0; } .sharing .btn { padding:9px 14px; border:1px solid var(--line); border-radius:8px; color:var(--ink) !important; text-decoration:none; font-weight:600; } .sharing .said { font-size:13px; color:var(--muted); } [hidden] { display:none !important; }
+.count { float:right; font-weight:400; color:var(--soft); font-size:0.875rem; }
+.horde figure { margin:12px 0; } .horde img { width:100%; height:auto; border-radius:10px; display:block; } .horde .btn { color:var(--slime); } .horde a { color:var(--slime); } .horde .small { font-size:0.875rem; color:var(--soft); }
+.sharing p { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin:8px 0; } .sharing button { margin:0; } .sharing .btn { padding:9px 14px; border:1px solid var(--line); border-radius:8px; color:var(--ink) !important; text-decoration:none; font-weight:600; } .sharing .said { font-size:0.875rem; color:var(--soft); } [hidden] { display:none !important; }
 details { margin-top:12px; } summary { cursor:pointer; font-weight:600; }
 summary { padding:6px 0; }
-@media (pointer:coarse) { input, textarea, select, button { font-size:16px !important; } }
+@media (pointer:coarse) { input, textarea, select, button { font-size:max(1rem,16px) !important; } }
+:focus-visible { outline:3px solid var(--slime); outline-offset:3px; }
 </style>
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
-<script>try{const t=localStorage.theme;if(t)document.documentElement.dataset.theme=t}catch{}</script>
 </head>
 <body>
 <header>
   <h1>Tavern Card Maker</h1>
-  <p>Puts a character inside a picture (V2 card) for SillyTavern, Ginger, Chub, RisuAI and similar. Your card stays in your browser. Only Make the picture sends something: the description you type there. Want a bigger editor that works offline? Try <a href="https://github.com/DominaeDev/ginger" style="color:var(--accent)">Ginger</a>, free and open source for Windows. <a href="index.html" style="color:var(--accent)">Back to the toolkit</a></p>
+  <p>Puts a character inside a picture (V2 card) for SillyTavern, Ginger, Chub, RisuAI and similar. Your card stays in your browser. Only Make the picture sends something: the description you type there. Want a bigger editor that works offline? Try <a href="https://github.com/DominaeDev/ginger" style="color:var(--slime)">Ginger</a>, free and open source for Windows. <a href="index.html" style="color:var(--slime)">Back to the toolkit</a></p>
 </header>
 <main>
   <section class="panel">
@@ -55,32 +50,32 @@ summary { padding:6px 0; }
     <details><summary>No image? Make one for free</summary><div id="horde"></div></details>
     <label class="filebtn">Open existing card<input type="file" id="loadcard" accept="image/png,application/json"></label>
     <label class="filebtn">Add lorebook (JSON)<input type="file" id="lore" accept="application/json"></label>
-    <div class="status" id="lorestatus"></div>
-    <label>Max image size <small>(longest side, px)</small></label>
+    <div class="status" id="lorestatus" role="status"></div>
+    <label for="maxside">Max image size <small>(longest side, px)</small></label>
     <input type="text" id="maxside" value="1024">
     <button class="primary" id="make">Download card PNG</button>
     <button id="makejson">Download JSON</button>
     <button id="sharecard" hidden>Share the card</button>
-    <div class="status" id="status"></div>
+    <div class="status" id="status" role="status"></div>
     <div id="shareplace"></div>
   </section>
   <section class="panel">
     <div class="row">
-      <div><label>Name</label><input type="text" id="name"></div>
-      <div><label>Creator</label><input type="text" id="creator" placeholder="Your name"></div>
+      <div><label for="name">Name</label><input type="text" id="name"></div>
+      <div><label for="creator">Creator</label><input type="text" id="creator" placeholder="Your name"></div>
     </div>
-    <label>Title / tagline <small>(stored in creator notes)</small><span class="count" id="c_title"></span></label><input type="text" id="title">
-    <label>Description / personality <span class="count" id="c_desc"></span></label><textarea class="big" id="desc"></textarea>
-    <label>Scenario <span class="count" id="c_scen"></span></label><textarea id="scen"></textarea>
-    <label>First message (greeting) <span class="count" id="c_greet"></span></label><textarea class="big" id="greet"></textarea>
-    <label>Example dialogue <small>(blocks start with &lt;START&gt;)</small></label><textarea id="ex"></textarea>
-    <label>Creator notes</label><textarea id="notes"></textarea>
-    <label>Tags <small>(comma separated)</small></label><input type="text" id="tags">
+    <label for="title">Title / tagline <small>(stored in creator notes)</small><span class="count" id="c_title"></span></label><input type="text" id="title">
+    <label for="desc">Description / personality <span class="count" id="c_desc"></span></label><textarea class="big" id="desc"></textarea>
+    <label for="scen">Scenario <span class="count" id="c_scen"></span></label><textarea id="scen"></textarea>
+    <label for="greet">First message (greeting) <span class="count" id="c_greet"></span></label><textarea class="big" id="greet"></textarea>
+    <label for="ex">Example dialogue <small>(blocks start with &lt;START&gt;)</small></label><textarea id="ex"></textarea>
+    <label for="notes">Creator notes</label><textarea id="notes"></textarea>
+    <label for="tags">Tags <small>(comma separated)</small></label><input type="text" id="tags">
     <details><summary>Extras</summary>
-      <label>Alternate greetings <small>(separate with a line containing only ---)</small></label><textarea id="alts"></textarea>
-      <label>System prompt</label><textarea id="sys"></textarea>
-      <label>Post-history instructions</label><textarea id="phi"></textarea>
-      <label>Version</label><input type="text" id="ver" value="1.0">
+      <label for="alts">Alternate greetings <small>(separate with a line containing only ---)</small></label><textarea id="alts"></textarea>
+      <label for="sys">System prompt</label><textarea id="sys"></textarea>
+      <label for="phi">Post-history instructions</label><textarea id="phi"></textarea>
+      <label for="ver">Version</label><input type="text" id="ver" value="1.0">
     </details>
   </section>
 </main>

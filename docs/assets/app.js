@@ -1,13 +1,9 @@
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const root = document.documentElement;
 
-// menu and colours
+// menu
 const menu = $('#menu'), burger = $('.burger');
 burger.onclick = () => burger.setAttribute('aria-expanded', menu.classList.toggle('open'));
-const theme = $('#theme'), isLight = () => root.dataset.theme === 'light';
-const label = () => theme.textContent = isLight() ? 'Dark' : 'Light';
-theme.onclick = () => { root.dataset.theme = isLight() ? 'dark' : 'light'; try { localStorage.theme = root.dataset.theme } catch {} label() };
-label();
 
 // search
 const box = $('#search'), q = $('#q'), hits = $('#hits');
@@ -39,6 +35,7 @@ function search() {
   }
   const egg = atob('NDE4'), teapot = words.join('') === egg;
   if (teapot) { const p = document.createElement('p'); p.textContent = "☕ Error 418. The second word is what Dawnix turned into that day. The lore knows."; hits.prepend(p) }
+  $('#heard').textContent = found.length === 1 ? '1 result' : `${found.length} results`;
   if (!found.length && !teapot) { const p = document.createElement('p'); p.textContent = 'Nothing found. Try one shorter word.'; hits.append(p); ideas(words) }
 }
 const openSearch = () => {
@@ -50,7 +47,7 @@ const openSearch = () => {
 };
 $('#find').onclick = openSearch; q.oninput = search;
 q.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); $('#hits a')?.click() } };
-addEventListener('keydown', e => { if (e.key === '/' && !box.open && !/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) { e.preventDefault(); openSearch() } });
+addEventListener('keydown', e => { if (e.key === '/' && !root.dataset.keys && !$('dialog[open]') && !/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) { e.preventDefault(); openSearch() } });
 
 // share this page with people (share.js) or with an AI
 const shareBox = $('#share');
@@ -95,7 +92,7 @@ shareBox.onclick = e => {
 };
 
 // Milscap's name opens the membership card, Dawnix's name her poster. Without this script they are normal links
-const badge = $('#badge'), dawnix = $('#dawnix'), calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
+const badge = $('#badge'), dawnix = $('#dawnix');
 badge.onclose = () => $('video', badge).pause();
 addEventListener('click', e => {
   for (const d of [badge, dawnix]) if (e.target === d || e.target.closest(`#${d.id} a`)) d.close();
@@ -118,7 +115,7 @@ function scoreboard(n) {
   }));
   at.insertAdjacentHTML('beforeend', '<small>Humans and AIs who came by. We count visits, nothing else.</small><div class="drops"><i></i><i></i><i></i><i></i><i></i></div>');
   at.hidden = false;
-  if (calm && !stored('roll')) return moves.forEach(([old]) => old.remove());
+  if (calm(true)) return moves.forEach(([old]) => old.remove());
   const slide = (e, from, to, delay) => e.animate([{ transform: `translateY(${from}%)` }, { transform: `translateY(${to}%)` }], { duration: 650, delay, easing: 'cubic-bezier(.3,1.5,.6,1)', fill: 'both' });
   moves.forEach(([, now]) => now.style.transform = 'translateY(-100%)');
   new IntersectionObserver((seen, eye) => {
@@ -140,18 +137,24 @@ if (COUNTER && location.origin === new URL(SITE).origin) {
 }
 
 // small helpers and a bit of slop
+// Less movement: the visitor picked Calm, or the device asks for it. calm(true) is for things a visitor can roll anyway
+const calm = roll => !!root.dataset.calm || matchMedia('(prefers-reduced-motion:reduce)').matches && !(roll && stored('roll'));
 const stored = k => { try { return localStorage[k] } catch {} }, store = (k, v) => { try { localStorage[k] = v } catch {} };
 function drip() {
-  if ($('.drip') || matchMedia('(prefers-reduced-motion:reduce)').matches) return;
+  if ($('.drip') || calm()) return;
   document.body.insertAdjacentHTML('beforeend', '<svg class="drip" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H100V50Q97 95 94 55 T86 60 Q82 100 78 58 T68 50 Q64 80 60 52 T50 62 Q46 98 42 56 T32 48 Q28 85 24 54 T12 60 Q8 92 5 50 T0 55Z"/></svg>');
   $('.drip').addEventListener('animationend', e => e.target.remove());
 }
-let typed = ''; addEventListener('keydown', e => { if (e.key.length === 1 && !/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) { typed = (typed + e.key.toLowerCase()).slice(-4); if (typed === 'slop') drip() } });
+let typed = ''; addEventListener('keydown', e => { if (e.key.length === 1 && !root.dataset.keys && !/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) { typed = (typed + e.key.toLowerCase()).slice(-4); if (typed === 'slop') drip() } });
 console.log('%cStay sloppy.', 'font:700 24px sans-serif;color:#5f9e00', '\nYou read the console. You are our kind of person. Five words are hidden around here. Start with the taco.');
+
+// On small screens a table becomes a list of blocks. The roles keep it a table for screen readers
+const tableParts = t => { for (const [tag, role] of [['thead, tbody', 'rowgroup'], ['tr', 'row'], ['th', 'columnheader'], ['td', 'cell']]) $$(tag, t).forEach(e => e.setAttribute('role', role)); t.setAttribute('role', 'table') };
 
 // everything below runs again for each page in the one-file version
 function initPage() {
-  if (calm) $$('#main video').forEach(v => v.pause());
+  if (calm()) $$('#main video').forEach(v => v.pause());
+  $$('#main table').forEach(tableParts);
   $$('.doc pre').forEach(p => {
     const b = document.createElement('button'), text = $('code', p).textContent;
     b.textContent = document.body.dataset.page === 'prompts' ? 'Copy prompt' : 'Copy'; b.className = 'main-btn'; p.prepend(b);
@@ -296,14 +299,15 @@ function initPage() {
     const check = () => { if (perfect()) { text.textContent += '\n\n🦆 Quack. You found the perfect picture. Third word: the first thing the duck does.' } };
     show();
     // a device can ask for less motion. Then the reels stand still, unless this visitor wants them to roll
-    let still = calm && !stored('roll'); slot.classList.toggle('roll', !still);
-    if (still) {
+    let go = false; slot.classList.toggle('roll', !calm(true));
+    if (calm(true)) {
       const p = document.createElement('p'), b = document.createElement('button'); p.className = 'small'; b.type = 'button'; b.textContent = 'Roll anyway';
-      p.append('Your device asks for less movement, so the reels stand still. ', b); slot.after(p);
-      b.onclick = () => { still = false; store('roll', 1); slot.classList.add('roll'); p.remove(); spin() };
+      p.append('Less movement is on, so the reels stand still. ', b); slot.after(p);
+      b.onclick = () => { go = true; store('roll', 1); slot.classList.add('roll'); p.remove(); spin() };
     }
     // the reels stop one by one
     const spin = async () => {
+      const still = calm(true) && !go;
       if (slot.classList.contains('spinning')) return;
       const free = $$('.reel', machine).filter(b => b.getAttribute('aria-pressed') !== 'true'), buttons = $$('[data-spin], [data-copy], [data-share-idea]', machine);
       $('[data-share-place]', machine).replaceChildren(); slot.classList.remove('landed');
@@ -376,6 +380,7 @@ function initPage() {
       use: async b => { pic = await createImageBitmap(b); draw(); cardPlace.replaceChildren() }
     });
     form.onsubmit = e => { e.preventDefault(); cv.toBlob(b => { const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = 'fellowship-card.png'; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000) }) };
+    form.elements.color.value = getComputedStyle(root).getPropertyValue('--goo').trim() || '#b8f53d';
     form.elements.number.value = String(Math.floor(Math.random() * 9999)).padStart(4, '0');
     draw(); Promise.all([document.fonts.load('60px Wet'), document.fonts.load('30px Atkinson')]).then(() => { pour = null; draw() });
   }
@@ -391,7 +396,7 @@ function initPage() {
       const order = stats ? stats.map(c => who[c.id]).filter(Boolean) : [...MAKERS].sort((a, b) => a.name.localeCompare(b.name));
       const th = document.createElement('thead'), tb = document.createElement('tbody'); th.append(row('th', ...head));
       order.forEach(m => tb.append(row('td', link('https://www.youtube.com/channel/' + m.channel, m.name), link('https://x.com/' + m.x, '@' + m.x), ...(stats ? [s[m.channel].subscribers === null ? 'hidden' : num(s[m.channel].subscribers), num(s[m.channel].views)] : []))));
-      t.append(th, tb); $('.makers', charts).replaceChildren(t);
+      t.append(th, tb); tableParts(t); $('.makers', charts).replaceChildren(t);
     };
     const show = d => {
       if (Date.now() - new Date(d.updated) > 30 * 864e5) throw 0;

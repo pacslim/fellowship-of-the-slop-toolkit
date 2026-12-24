@@ -17,15 +17,15 @@
 {{EXTRA}}<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/atkinson-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/style.css">
-<script>try{const t=localStorage.theme;if(t)document.documentElement.dataset.theme=t}catch{}</script>
+<script>for(const k of['theme','color','calm','letters','size','space','strong','ruler','keys']){let v;try{v=localStorage[k]}catch{}v??=k==='strong'&&matchMedia('(prefers-contrast:more)').matches?'1':'';if(v)document.documentElement.dataset[k]=v}</script>
 </head>
 <body data-page="{{PAGE}}">
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
   <a class="brand" href="index.html">Fellowship <span>of the</span> Slop</a>
   <button class="burger" aria-expanded="false" aria-controls="menu">Menu</button>
-  <nav id="menu">{{MENU}}<a class="ego" href="shameless.html" aria-label="Shameless self-promotion, a joke page">👑</a></nav>
-  <div class="acts"><button data-random aria-label="Random page">{{IDICE}}<span>Random</span></button><button id="find" aria-label="Search">{{ISEARCH}}Search</button><button id="share-open">Share</button><button id="theme">Light</button></div>
+  <nav id="menu" aria-label="Main menu">{{MENU}}<a class="ego" href="shameless.html" aria-label="Shameless self-promotion, a joke page">👑</a></nav>
+  <div class="acts"><button data-random aria-label="Random page">{{IDICE}}<span>Random</span></button><button id="find" aria-label="Search">{{ISEARCH}}<span>Search</span></button><button id="share-open" aria-label="Share">{{ISHARE}}<span>Share</span></button><button id="shuffle" aria-label="Shuffle the slop theme">{{IDROP}}<span>Slop</span></button><button id="easy-open" aria-label="Easy access">{{IEASY}}<span>Easy</span></button><button id="theme" aria-label="Light colours">{{ISUN}}<span>Light</span></button></div>
 </header>
 <main id="main">
 {{BODY}}
@@ -67,6 +67,26 @@
   <p class="row" id="share-ai"></p>
   <p class="said" role="status" data-ai-said></p>
 </dialog>
+<dialog id="easy" aria-labelledby="easy-title">
+  <form method="dialog"><h2 id="easy-title">Easy access</h2><button>Close</button></form>
+  <p>Everybody belongs here. Make the site fit you. This device remembers it.</p>
+  <p class="row"><button class="main-btn" data-aloud>Read this page to me</button><button data-easy-off>Back to normal</button></p>
+  <p class="said" role="status"></p>
+  <div class="picks">
+    <label><input type="checkbox" data-easy="calm"><span><b>Calm</b> No drips, no movement, nothing crooked</span></label>
+    <label><input type="checkbox" data-easy="letters"><span><b>Easy letters</b> OpenDyslexic, made for people with dyslexia</span></label>
+    <label><input type="checkbox" data-easy="space"><span><b>More space</b> Between letters, words and lines</span></label>
+    <label><input type="checkbox" data-easy="strong"><span><b>Strong contrast</b> Black, white, and every link underlined</span></label>
+    <label><input type="checkbox" data-easy="ruler"><span><b>Reading window</b> Only the lines you are reading stay bright</span></label>
+    <label><input type="checkbox" data-easy="keys"><span><b>No shortcut keys</b> For people who talk to their computer</span></label>
+    <label><b>Text size</b><select data-easy="size"><option value="">Normal</option><option value="1">Bigger</option><option value="2">Biggest</option></select></label>
+    <label><b>Slop theme</b><select data-easy="color"><option value="">Original green</option><option value="gold">Black and gold</option><option value="neon">Neon purple and pink</option></select></label>
+  </div>
+  <p>Is something still in your way? <a href="contributing.html#easy-access-for-everybody">Tell us, we fix it</a>.</p>
+</dialog>
+<div class="ruler" aria-hidden="true"></div>
+<div id="aloud" role="group" aria-label="Reading out loud" hidden><button data-pause>Pause</button><button data-hush>Stop reading</button></div>
+<p class="unseen" role="status" id="heard"></p>
 <dialog id="badge" aria-labelledby="badge-title">
   <form method="dialog"><h2 id="badge-title">Milscap</h2><button>Close</button></form>
   <p><video src="images/milscap-card.mp4" poster="images/milscap-card.jpg" width="854" height="480" muted loop playsinline controls preload="none" aria-label="Membership card 0001 of the Fellowship of the Slop: Milscap / Pacslim, WSFM Imago, Dawnix Lab. Slop drips over the card, a taco pulses and Dawnix makes a peace sign"></video></p>
@@ -84,6 +104,7 @@
 <script src="assets/slop.js" defer></script>
 <script src="assets/app.js" defer></script>
 <script src="assets/fun.js" defer></script>
+<script src="assets/easy.js" defer></script>
 <script src="assets/tips.js" defer></script>
 </body>
 </html>

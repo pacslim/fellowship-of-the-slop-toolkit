@@ -39,6 +39,22 @@ The Fellowship has no headquarters, unless you count the muffins. This is where 
 
 Do you hang out somewhere else? [Tell us](#help-and-bug-reports), and we add it. Every maker's own links are in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md).
 
+## Easy access for everybody
+
+Everybody must be able to use this site. Press the little person at the top of any page and pick what helps you:
+
+- **Read this page to me:** your own device reads the page out loud.
+- **Calm:** no drips, no movement, nothing crooked.
+- **Easy letters:** OpenDyslexic, made for people with dyslexia.
+- **More space** and **bigger text**.
+- **Strong contrast:** black, white, and every link underlined.
+- **Reading window:** only the lines you are reading stay bright. Handy with ADHD.
+- **No shortcut keys:** for people who talk to their computer.
+
+The site also works with only a keyboard, and has labels for screen readers. If your device asks for less movement or more contrast, the site listens.
+
+We check every page with [axe](https://github.com/dequelabs/axe-core), a free accessibility checker. A checker doesn't find everything, and we haven't tested with a real screen reader yet. Do you use one? Then you can help us a lot: tell us what works and what doesn't, in a [bug report](#help-and-bug-reports).
+
 ## Help and bug reports
 
 Something broken, or are you stuck?
