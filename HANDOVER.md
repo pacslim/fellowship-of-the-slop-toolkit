@@ -1,6 +1,6 @@
 # Handover for AI agents
 
-For the next agent, whichever AI you are, and for people who take over. Last checked: 23 December 2026.
+For the next agent, whichever AI you are, and for people who take over. Last checked: 24 December 2026.
 
 This file is public, so it holds only public things. Private plans, keys and chats are not here: ask the owner.
 
@@ -68,9 +68,10 @@ Continue only after `ALL PASS`. Commit the sources and `docs` together, push, wa
 
 ## Easy to break
 
-- **Locked files on Windows:** stop a local preview server before you build.
+- **Locked files on Windows:** the build only writes files that changed and tries again when one is locked. Still stuck? Stop the local preview server.
 - **Old page after a push:** GitHub and browsers keep pages for about 10 minutes. Add `?n=1` to the address to see the new one.
-- **New page:** add a line to `PAGES`, `DECKS` and `ICONS` in `build_site.py`, and to `TITLES` in `build_wiki.py`.
+- **New page:** add a line to `PAGES`, `DECKS` and `ICONS` in `build_site.py`, to `TITLES` in `build_wiki.py`, and to `TABLES` in `sort_lists.py` if it has lists. A new word in the menu? Check that the menu still fits on one line.
+- **Collabs:** only what the makers showed in public. Name accounts the way the public post does.
 - **New outside address in a script:** the security policy in `build_site.py` must allow it.
 - **Issue forms:** put quotes around text with a comma or colon, or the form opens empty.
 - **Character terms:** the rules for virtual singers were read on 23 December 2026. Read them again before you change that part.
