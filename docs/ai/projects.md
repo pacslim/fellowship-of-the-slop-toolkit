@@ -24,6 +24,7 @@ All lists run from A to Z, so nobody stands above anybody else. A, An and The do
 | Project | By | What it is |
 |---|---|---|
 | [AI Slop FM](https://www.aislop.fm) | Mike Chaffin, [@AIslopfm](https://x.com/AIslopfm) | Internet radio from Wales. Listeners rate songs without knowing whether AI was involved. [Send in a song](https://www.aislop.fm/submit-ai-music) for free. |
+| [OathBound Road](https://aethrmusik.com/radio/@tyrinthestatic) | TyrInTheStatic | A station on AethrMusik with rock, metal, country, disco and dance from the sixties to the nineties. |
 | [Pixie's radio](https://aethrmusik.com/radio/@pixie) | Pixie, [@pixieofficially](https://x.com/pixieofficially) | An artist's own station on AethrMusik. |
 | [Slop 40](https://www.aislop.fm/slop40) | AI Slop FM | Weekly chart based on listener ratings, since 15 November 2026. |
 
@@ -86,6 +87,7 @@ All lists run from A to Z, so nobody stands above anybody else. A, An and The do
 | [Last One?](https://x.com/rallokNor/status/2135781553619812841) | Ron Kollar, [@rallokNor](https://x.com/rallokNor) | Emo rock in the style of the mid-2000s, lyrics written by hand in Youngstown. |
 | [NEON//SYNTAX](https://www.flowmusic.app/song/3d2f6351-658f-4a47-9557-7405017c0117) | Milscap, [@RecognizesReal](https://x.com/RecognizesReal) | Dark industrial techno that opens with "Fellowship of the Slop, rising up". [Sent in](https://x.com/RecognizesReal/status/2135385096534315228) for the Christmas Top 10. |
 | [Old Acquaintance](https://x.com/metsofny/status/2132264303621197993) | [@metsofny](https://x.com/metsofny) | Quirky music with clay and toy-brick characters. Number 3 of the [Christmas Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175). |
+| [PIXIE (Deluxe EP)](https://x.com/pixieofficially/status/2133354197026484365) | Pixie, also known as pixel.exe, [@pixieofficially](https://x.com/pixieofficially) | Debut on [Spotify](https://open.spotify.com/artist/4eXn8BTmpBaTW9c6SSJUSZ), 23 tracks. A [music video for "Exhale"](https://x.com/pixieofficially/status/2135888933280182693) is on its way. |
 | [The Queen of Slop](https://x.com/FireKatAI/status/2135206526000287751) | Fire Kat | Song made with Grok Bot and Suno. |
 | [Rap Matrix Rewired](https://music.amazon.com/albums/B0H11595ZX) | Mr. Loco, [@locdasmoke](https://x.com/locdasmoke) | West Coast rap album set in a fictional cyber world, with a [music video](https://youtu.be/Zzz8phoqPkI). |
 | [Rocket Fuel](https://maitai.rocks/play/rocket-fuel) | Nivok Spilkommen, [@spilkommen](https://x.com/spilkommen) | Four minutes of beach holiday. Number 5 of the [Christmas Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175). |
