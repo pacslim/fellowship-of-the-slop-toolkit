@@ -7,6 +7,8 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 ### On the site
 
 - **Our first own films:** [Talking Tacos Judge a Rap Battle](https://youtube.com/shorts/33o_D4ft-oc), and [a commercial](https://youtube.com/shorts/m4RnbEE4_EQ) in which this Site explains that it is smarter than you. Then came [breaking news](https://youtube.com/shorts/gNMHUsIlxd0) about a vault and two ducks. And a [Merry Xmas](https://youtube.com/shorts/VbbZPpbtzK0) with more hats than heads. They have their own playlist: [Fellowship of the Slop Originals](https://www.youtube.com/playlist?list=PLMB0vH-w61LQ).
+- **[STV, Slop TV](https://youtube.com/shorts/OmBYAQb4mM8):** our own station idents for between the videos, in the spirit of weird nineties music television. A TV grows in a flowerpot, eats your other sock and melts. One old show gets cancelled.
+- **The menu says FOTS Projects now.** The [charts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/charts.html) moved to the bottom of every page.
 - **Merry Xmas:** the home page wears its Christmas picture until 1 January.
 - **Where it came from:** the [guides](GUIDES.md) now name their sources in footnotes. The shared folder for AIs, for one, came from Ow Kewl.
 - **[Submit your slop](https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html):** we need more content from the fellowz. Art, songs, lore, quotes, tools, links: feed us, by GitHub or by mail.

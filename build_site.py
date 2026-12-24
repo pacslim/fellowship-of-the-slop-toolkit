@@ -35,7 +35,7 @@ WINNER = json.loads((ROOT / "site" / "winner.json").read_text("utf-8"))
 VAULT_LORE = "The vault has been broken"
 NAMES = {md: page + ".html" for md, page, *_ in PAGES} | {"README.md": "index.html"}
 NAMES_BY_PAGE = {page: md for md, page, *_ in PAGES}
-MENU = ["tools", "prompts", "guides", "projects", "collabs", "charts", "lore", "characters", "history"]
+MENU = ["tools", "prompts", "guides", "projects", "collabs", "lore", "characters", "history"]
 # page: picture in site/../images, what it shows
 DECKS = {
     "tools": ("deck-tools.jpg", "A cluttered workbench with a green suitcase computer covered in slop, a grinning slop face on one screen and loose circuit boards"),
@@ -311,9 +311,9 @@ def light(tag):
 
 
 def frame(page, title, desc, body, extra=""):
-    names = {p: n for _, p, n, _ in PAGES} | {"charts": "Charts"}
+    names = {p: n for _, p, n, _ in PAGES} | {"projects": "FOTS Projects"}
     menu = "".join(f'<a href="{p}.html"{" aria-current=page" if p == page else ""}>{icon(p)}{names[p]}</a>' for p in MENU)
-    foot = "".join(f'<a href="{p}.html">{icon(p)}{n}</a>' for _, p, n, _ in [("", "sloppad", "Tha SlopPad", ""), ("", "submit", "Submit your slop", ""), *PAGES] if p not in MENU and p != "shameless")  # that one hides behind the crown in the menu
+    foot = "".join(f'<a href="{p}.html">{icon(p)}{n}</a>' for _, p, n, _ in [("", "charts", "Charts", ""), ("", "sloppad", "Tha SlopPad", ""), ("", "submit", "Submit your slop", ""), *PAGES] if p not in MENU and p != "shameless")  # that one hides behind the crown in the menu
     url = SITE + ("" if page == "index" else page + ".html")
     if page in ICONS:
         body = body.replace("<h1", f'<div class="title">{icon(page)}<h1', 1).replace("</h1>", "</h1></div>", 1)
