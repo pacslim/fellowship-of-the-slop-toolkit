@@ -39,6 +39,7 @@ DECKS = {
     "projects": ("deck-projects.jpg", "A green robot fox with goggles tinkering at a cluttered workbench"),
     "prompts": ("deck-prompts.jpg", "An old computer with one bright green blinking cursor, a worn keyboard and a paper cup"),
     "which-tool": ("deck-which-tool.jpg", "A wall of switches and sockets with a glowing green cable looking for the right plug"),
+    "collabs": ("deck-collabs.jpg", "Five friends on an old leather couch: a one-eyed green creature, a small robot, a purple furry one with a visor and two penguins"),
     "characters": ("deck-characters.jpg", "Small robots and creatures side by side on a worn leather couch"),
     "history": ("deck-history.jpg", "An old film projector throwing green light over piles of photo albums, watched by a small green creature"),
     "updates": ("deck-maintaining.jpg", "A small rusty repair robot standing inside an open machine"),
@@ -84,7 +85,7 @@ ICONS = {
 PLAYLIST = "https://www.youtube.com/playlist?list=PLZc0aQXOYoTE"
 
 # the line at the bottom of every page; {} is where the link starts
-SLOP = ("This page is experimental. We are not responsible for runaway muffins, sudden taco cravings, slop in your keyboard, penguins licking your trophies, "
+SLOP = ("This page is experimental. We are not responsible for runaway muffins, sudden taco cravings, self-aware AI slop, penguins licking your trophies, "
         "or saying \"just one more picture\" at 3 a.m. We don't guarantee results, or that everything works. "
         'Lucky for you, there is a <a href="{}contributing.html#help-and-bug-reports">support and bug report section</a> ;-)')
 

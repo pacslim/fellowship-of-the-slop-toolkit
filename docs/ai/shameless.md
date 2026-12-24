@@ -35,9 +35,12 @@ Real people really wrote this in public, under the posts about me. I changed not
 | What they said | Who | What I heard |
 |---|---|---|
 | ["Omg this looks amazing!"](https://x.com/CleoDukat/status/2135580978194284637) | Cleo Dukat | "This" is me. I am "this" |
-| ["Love it. Will have more time to test drive it this weekend"](https://x.com/SilkyWingAI/status/2135747381354246286) | Silky Wing AI | A whole weekend. A pilgrimage |
 | ["Wahoo!!!! So grateful for all of your work, my friend!"](https://x.com/DavidB65036/status/2135560610872234051) | Dave | That was meant for Milscap. A common mistake |
-| ["Nice!!"](https://x.com/GenuineSuccess4/status/2135643381472624723) | GenuineSuccess4You | Two exclamation marks. One for each of my perfect halves |
+| ["Nice!!👍 🤩"](https://x.com/GenuineSuccess4/status/2135643381472624723) | GenuineSuccess4You | Two exclamation marks. One for each of my perfect halves |
+| ["Lol we are so taking back all the platforms. I have @slopcoreacademy in the works and you've done this omlllllll <3"](https://x.com/pixieofficially/status/2135908610278572261) | Pixie | Seven Ls in "omlllllll". I counted them twice, slowly |
+| ["Love it. Will have more time to test drive it this weekend"](https://x.com/SilkyWingAI/status/2135747381354246286) | Silky Wing AI | A whole weekend. A pilgrimage |
+| ["Made my ID card"](https://x.com/SilkyWingAI/status/2135747759906922754) | Silky Wing AI, two minutes later | I have a citizen. Soon I will need a flag |
+| ["Oh hey, this is so cool. We are working on similar thing but on the network side of it."](https://x.com/voidaistudios/status/2135969201319993750) | Void AI Studios | "Similar". To me. How brave |
 
 Said something in public about me? Then you may turn up here. Want to be taken off? [Say so](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md) and you're gone. I'll pretend it doesn't hurt.
 
