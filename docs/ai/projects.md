@@ -92,7 +92,7 @@ All lists run from A to Z, so nobody stands above anybody else. A, An and The do
 | [The Queen of Slop](https://x.com/FireKatAI/status/2135206526000287751) | Fire Kat | Song made with Grok Bot and Suno. |
 | [Rap Matrix Rewired](https://music.amazon.com/albums/B0H11595ZX) | Mr. Loco, [@locdasmoke](https://x.com/locdasmoke) | West Coast rap album set in a fictional cyber world, with a [music video](https://youtu.be/Zzz8phoqPkI). |
 | [Rocket Fuel](https://maitai.rocks/play/rocket-fuel) | Nivok Spilkommen, [@spilkommen](https://x.com/spilkommen) | Four minutes of beach holiday. Number 5 of the [Christmas Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175). |
-| [Same Electric Pulse](https://www.flowmusic.app/video/52a05109-51cc-4679-8399-b1a0049917d3) | Milscap | Music video by [NEON//SYNTAX](https://pacslim.github.io/neon-syntax/), futuristic J-pop rock. "We share the same electric pulse, we all play a role." |
+| [Same Electric Pulse](https://youtu.be/lCq42CzpxOk) | Milscap | Music video by [NEON//SYNTAX](https://pacslim.github.io/neon-syntax/), futuristic J-pop rock. "We share the same electric pulse, we all play a role." |
 | [Slop Till You Drop](https://x.com/StoneyBoi97/status/2133550696981024798) | Wizard, [@StoneyBoi97](https://x.com/StoneyBoi97) | Number 1 of the [Christmas Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175). Wizard also posted [this video](https://x.com/StoneyBoi97/status/2130302402263949600). |
 | [Sloptown Boy](https://youtu.be/Zu00SbZhTQs) | [@OwKewl](https://x.com/OwKewl) | Fellowship Edit, on YouTube. |
 | [Thumb on the Glass](https://youtu.be/stsI5bQr3NM) | Ron Kollar | Heavy metal music video. |

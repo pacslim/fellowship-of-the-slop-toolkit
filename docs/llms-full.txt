@@ -853,7 +853,7 @@ All lists run from A to Z, so nobody stands above anybody else. A, An and The do
 | [The Queen of Slop](https://x.com/FireKatAI/status/2135206526000287751) | Fire Kat | Song made with Grok Bot and Suno. |
 | [Rap Matrix Rewired](https://music.amazon.com/albums/B0H11595ZX) | Mr. Loco, [@locdasmoke](https://x.com/locdasmoke) | West Coast rap album set in a fictional cyber world, with a [music video](https://youtu.be/Zzz8phoqPkI). |
 | [Rocket Fuel](https://maitai.rocks/play/rocket-fuel) | Nivok Spilkommen, [@spilkommen](https://x.com/spilkommen) | Four minutes of beach holiday. Number 5 of the [Christmas Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175). |
-| [Same Electric Pulse](https://www.flowmusic.app/video/52a05109-51cc-4679-8399-b1a0049917d3) | Milscap | Music video by [NEON//SYNTAX](https://pacslim.github.io/neon-syntax/), futuristic J-pop rock. "We share the same electric pulse, we all play a role." |
+| [Same Electric Pulse](https://youtu.be/lCq42CzpxOk) | Milscap | Music video by [NEON//SYNTAX](https://pacslim.github.io/neon-syntax/), futuristic J-pop rock. "We share the same electric pulse, we all play a role." |
 | [Slop Till You Drop](https://x.com/StoneyBoi97/status/2133550696981024798) | Wizard, [@StoneyBoi97](https://x.com/StoneyBoi97) | Number 1 of the [Christmas Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175). Wizard also posted [this video](https://x.com/StoneyBoi97/status/2130302402263949600). |
 | [Sloptown Boy](https://youtu.be/Zu00SbZhTQs) | [@OwKewl](https://x.com/OwKewl) | Fellowship Edit, on YouTube. |
 | [Thumb on the Glass](https://youtu.be/stsI5bQr3NM) | Ron Kollar | Heavy metal music video. |
@@ -1074,9 +1074,11 @@ Also in the pack: a [band card](https://github.com/pacslim/neon-syntax/blob/main
 
 In the pictures MIRA-V resembles [Hatsune Miku](#virtual-singers-with-fan-rules) of Crypton Future Media. [Read this](https://github.com/pacslim/neon-syntax#licence) before you sell anything with her in it.
 
-**New:** [Same Electric Pulse](https://www.flowmusic.app/video/52a05109-51cc-4679-8399-b1a0049917d3), futuristic J-pop rock about an AI and a human who aren't that different. [Listen](https://www.flowmusic.app/song/7cb6c783-dcda-42e5-9b28-1fec3108119e) or [read the lyrics](https://github.com/pacslim/neon-syntax/blob/main/LYRICS.md#same-electric-pulse).
+**New:** [Same Electric Pulse](https://youtu.be/lCq42CzpxOk), futuristic J-pop rock about an AI and a human who aren't that different. Milscap's thought behind it: the neurons of people run on current, and so do neural networks, so we all share the same electric pulse. [Listen](https://www.flowmusic.app/song/7cb6c783-dcda-42e5-9b28-1fec3108119e) or [read the lyrics](https://github.com/pacslim/neon-syntax/blob/main/LYRICS.md#same-electric-pulse).
 
-[![Same Electric Pulse, the newest NEON//SYNTAX music video](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/same-electric-pulse.jpg)](https://www.flowmusic.app/video/52a05109-51cc-4679-8399-b1a0049917d3)
+"Are you a player or are you just here?" they sing. In the Fellowship, Dave has the answer: [Everyone is Player One](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#home--by-dave).
+
+[![Same Electric Pulse, the newest NEON//SYNTAX music video](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/same-electric-pulse.jpg)](https://youtu.be/lCq42CzpxOk)
 
 **Watch them:** [Interlinked Codes (Rain in Tokyo)](https://youtu.be/gu8av_XDpy8), their first music video, with MIRA-V, REINA and KAIRO. And the 11-second [Coming Soon teaser](https://youtu.be/pVUPtBZ3XFM). Both on [Milscap's YouTube channel](https://www.youtube.com/@pacslim).
 
@@ -1251,7 +1253,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 - **Real slop on your card:** the [membership card](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html) now drips with wet, see-through slop, in the colour you pick.
 - **"There's a thin line between AI spam & AI slop":** Milscap's motto is now a picture in [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-thin-line-by-milscap).
 - **The Great Muffin War, told right:** the whole story in the right order is in [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-great-muffin-war-by-milscap-and-dawnix), with the song NEON//SYNTAX made in the middle of the fight, and [Ow Kewl's muffin song](https://youtu.be/fxsRfAng6hw) as the duck's answer. The teapot has its own story now: [Error 418](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#error-418-by-milscap-and-dawnix).
-- **New song by NEON//SYNTAX:** [Same Electric Pulse](https://www.flowmusic.app/video/52a05109-51cc-4679-8399-b1a0049917d3), with video, is on the [Characters page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#free-to-use).
+- **New song by NEON//SYNTAX:** [Same Electric Pulse](https://youtu.be/lCq42CzpxOk), with video, is on the [Characters page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#free-to-use).
 - **Pick one for me:** can't choose a [tool](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md)? The new button picks one from the list you see.
 - **Smarter search:** it gives you ideas before you type, and asks "Did you mean" when you make a typo.
 - **Shout-out** from Dawnix and Milscap to all members, on the [Credits](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md#shout-out-from-dawnix-and-milscap) page. Press Dawnix's name anywhere to see her poster.
