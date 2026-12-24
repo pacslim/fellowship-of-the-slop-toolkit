@@ -17,6 +17,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 - **"There's a thin line between AI spam & AI slop":** Milscap's motto is now a picture in [Lore](LORE.md#the-thin-line-by-milscap).
 - **The Great Muffin War, told right:** the whole story in the right order is in [Lore](LORE.md#the-great-muffin-war-by-milscap-and-dawnix), with the song NEON//SYNTAX made in the middle of the fight, and [Ow Kewl's muffin song](https://youtu.be/fxsRfAng6hw) as the duck's answer. The teapot has its own story now: [Error 418](LORE.md#error-418-by-milscap-and-dawnix).
 - **New song by NEON//SYNTAX:** [Same Electric Pulse](https://youtu.be/lCq42CzpxOk), with video, is on the [Characters page](CHARACTERS.md#free-to-use).
+- **New playlist, [Digital Legends](https://www.youtube.com/playlist?list=PLLPlhWka4RQ8):** stars who live in screens, holograms and code, from Gorillaz and Hatsune Miku to the 2Pac hologram. Most of it is not made with AI: they came first.
 - **Pick one for me:** can't choose a [tool](TOOLS.md)? The new button picks one from the list you see.
 - **Smarter search:** it gives you ideas before you type, and asks "Did you mean" when you make a typo.
 - **Shout-out** from Dawnix and Milscap to all members, on the [Credits](CREDITS.md#shout-out-from-dawnix-and-milscap) page. Press Dawnix's name anywhere to see her poster.
@@ -29,6 +30,11 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 
 ### In the playlist
 
+- **About 1,000 videos now**, 74 hours, by about 50 makers. The smaller makers are easier to find, and nobody comes twice in a row.
+- **302 videos by Anne Bloom are out.** A quarter of the list came from one maker, and we want room for everybody. 43 stay: the 40 with the fewest views, and three she made with others. The rest is on [her channel](https://www.youtube.com/channel/UCe45qUcNhHwGQ5qSV7IX2qw).
+- **In:** ["Same Electric Pulse"](https://youtu.be/lCq42CzpxOk) by NEON//SYNTAX.
+- **Moved:** ["Artificial Angels"](https://youtu.be/tvGnYM14-1A) by Grimes was filmed with a real crew, so it went to the new playlist.
+- **Out for now:** "The Breach" by The Upbeat Urchin is set to private on YouTube. It can come back when it is public again.
 - **Out:** ["How Was I Supposed to Know?"](https://youtu.be/mUQCcfcpTek) by Xania Monet. The song is made with AI, but the video looks filmed with real actors.
 
 ## 23 December 2026

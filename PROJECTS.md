@@ -49,7 +49,8 @@ All lists run from A to Z, so nobody stands above anybody else. A, An and The do
 
 | Project | By | What it is |
 |---|---|---|
-| [AI artists collab playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE) | Milscap | About 1,300 videos: AI music, music videos and short films. [How to join](GUIDES.md#8-listen-to-and-join-the-youtube-playlist). |
+| [AI artists collab playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE) | Milscap | About 1,000 videos: AI music, music videos and short films. [How to join](GUIDES.md#8-listen-to-and-join-the-youtube-playlist). |
+| [Digital Legends](https://www.youtube.com/playlist?list=PLLPlhWka4RQ8) | Milscap | Stars who live in screens, holograms and code: Gorillaz, Hatsune Miku, the 2Pac and Michael Jackson holograms, K/DA, PLAVE and more. Most of it is not made with AI: they came first. |
 | [Fellowship Gallery](https://x.com/i/lists/2135037124755730730) | Milscap, [@RecognizesReal](https://x.com/RecognizesReal) | An X feed with only AI makers. |
 | [Weird Science 'N Freakin' Magick](https://www.youtube.com/@pacslim) | Milscap | YouTube channel with AI music videos, original characters and story worlds, including NEON//SYNTAX. |
 
