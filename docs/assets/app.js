@@ -331,21 +331,19 @@ function initPage() {
   // membership card
   const form = $('#member');
   if (form) {
-    const cv = $('#card'), g = cv.getContext('2d'), keeper = stored('keeper'); let pic = null;
+    const cv = $('#card'), g = cv.getContext('2d'), keeper = stored('keeper'); let pic = null, pour;
     const hint = document.createElement('p'); hint.className = 'said'; hint.setAttribute('role', 'status'); form.append(hint);
-    const fit = (t, x, y, max, size, font) => { do g.font = `${size}px ${font}`; while (g.measureText(t).width > max && --size > 14); g.fillText(t, x, y) };
+    const fit = (t, x, y, max, size, font, on = g) => { const g = on; do g.font = `${size}px ${font}`; while (g.measureText(t).width > max && --size > 14); g.fillText(t, x, y) };
     const draw = () => {
       const v = Object.fromEntries(new FormData(form)), W = cv.width, H = cv.height, c = v.color;
       g.fillStyle = '#17101f'; g.fillRect(0, 0, W, H);
-      g.fillStyle = c; g.beginPath(); g.moveTo(0, 0); g.lineTo(W, 0); g.lineTo(W, 60);
-      for (let i = 12, x = W; i > 0; i--) { const w = W / 12, d = 30 + (i * 53 % 7) * 14; g.lineTo(x, 60); g.bezierCurveTo(x, 60 + d, x - w * .55, 60 + d, x - w * .55, 60); g.quadraticCurveTo(x - w * .78, 40, x - w, 60); x -= w }
-      g.closePath(); g.fill();
+      // a worn card: fine scratches
+      g.strokeStyle = '#ffffff12'; g.beginPath(); for (let i = 1; i < 90; i++) { const a = i * 377 % W, b = i * 211 % H; g.moveTo(a, b); g.lineTo(a + i * 53 % 90 - 45, b + i * 97 % 70 - 35) } g.stroke();
       const px = 70, py = 190, ps = 400; g.save(); g.beginPath(); g.roundRect(px, py, ps, ps, 28); g.clip(); g.fillStyle = '#2c1e3d'; g.fillRect(px, py, ps, ps);
       if (pic) { const s = Math.max(ps / pic.width, ps / pic.height), w = pic.width * s, h = pic.height * s; g.drawImage(pic, px + (ps - w) / 2, py + (ps - h) / 2, w, h) }
       else { g.fillStyle = c; g.textAlign = 'center'; g.font = '240px Wet'; g.fillText((v.name.trim() || '?')[0].toUpperCase(), px + ps / 2, py + 285) }
       g.restore(); g.textAlign = 'left';
       const x = 530, max = W - x - 70;
-      g.fillStyle = c; fit('Fellowship of the Slop', x, 235, max, 62, 'Wet');
       g.fillStyle = '#c3b4d3'; g.font = '28px Atkinson'; g.fillText('Official unofficial member', x, 282);
       g.fillStyle = '#f4eefb'; fit(v.name || 'Your name', x, 385, max, 66, 'Atkinson');
       g.fillStyle = c; fit(v.title || 'Your title', x, 440, max, 38, 'Atkinson');
@@ -353,6 +351,16 @@ function initPage() {
       g.fillStyle = '#f4eefb'; fit(v.number || '000', x, 575, max, 50, 'Atkinson');
       g.fillStyle = '#c3b4d3'; fit(v.motto, 70, H - 45, W - 140, 30, 'Atkinson');
       if (keeper) { g.save(); g.translate(1085, 640); g.fillStyle = '#ffcf40'; g.beginPath(); for (let i = 0; i < 48; i++) { const r = i % 2 ? 62 : 74, t = i * Math.PI / 24; g.lineTo(Math.cos(t) * r, Math.sin(t) * r) } g.fill(); g.fillStyle = '#17101f'; g.textAlign = 'center'; g.font = '700 22px Atkinson'; g.fillText('KEEPER', 0, -2); g.font = '18px Atkinson'; g.fillText('of the 13th', 0, 22); g.restore() }
+      pour ||= makeSlop(W, H, g => {
+        // a thin edge along the top, a few drops (place, length, half the neck, size), and a bit on the picture
+        g.beginPath(); g.moveTo(0, 0); for (let x = 0; x <= W; x += 20) g.lineTo(x, 13 + Math.sin(x / 37) * 4 + Math.sin(x / 83) * 5); g.lineTo(W, 0); g.fill();
+        for (const [x, y, n, r] of [[34, 112, 5, 10], [92, 268, 6, 13], [150, 62, 4, 9], [322, 54, 4, 8], [446, 244, 5, 11], [690, 60, 4, 9], [868, 84, 5, 10], [1030, 48, 4, 8], [1146, 214, 6, 12], [1184, 104, 4, 9]]) {
+          g.beginPath(); g.moveTo(x - n * 4, 0); g.lineTo(x - n * 4, 9); g.quadraticCurveTo(x - n, 16, x - n, 44); g.lineTo(x - n * .7, y - r); g.lineTo(x + n * .7, y - r); g.lineTo(x + n, 44); g.quadraticCurveTo(x + n, 16, x + n * 4, 9); g.lineTo(x + n * 4, 0); g.fill();
+          g.beginPath(); g.ellipse(x, y - r, r, r * 1.35, 0, 0, 7); g.fill();
+        }
+        g.beginPath(); g.roundRect(384, 582, 92, 14, 7); g.fill(); for (const [x, y, r] of [[408, 622, 8], [456, 640, 10]]) { g.fillRect(x - 4, 588, 8, y - 596); g.beginPath(); g.ellipse(x, y - r, r, r * 1.3, 0, 0, 7); g.fill() }
+      }, g => fit('Fellowship of the Slop', x, 235, max, 62, 'Wet', g));
+      pour(g, c);
       hint.textContent = +v.number === 10 && v.motto.endsWith('Player One') ? '🎮 The card winks at you. Fourth word: everyone is Player … what?' : '';
     };
     const cardPlace = $('[data-share-place]');
@@ -369,7 +377,7 @@ function initPage() {
     });
     form.onsubmit = e => { e.preventDefault(); cv.toBlob(b => { const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = 'fellowship-card.png'; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000) }) };
     form.elements.number.value = String(Math.floor(Math.random() * 9999)).padStart(4, '0');
-    draw(); Promise.all([document.fonts.load('60px Wet'), document.fonts.load('30px Atkinson')]).then(draw);
+    draw(); Promise.all([document.fonts.load('60px Wet'), document.fonts.load('30px Atkinson')]).then(() => { pour = null; draw() });
   }
 
   // charts

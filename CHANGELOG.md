@@ -11,6 +11,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 - **A real slot machine:** the slop machine on the [home page](README.md) now has rolling reels and a lever.
 - **A new footer** in neat columns, with the visitor counter on an old scoreboard that leaks slop.
 - **Slop runs down the sides:** from the menu to the bottom of every page, as far as you have read.
+- **Real slop on your card:** the [membership card](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html) now drips with wet, see-through slop, in the colour you pick.
 - **The Great Muffin War, told right:** the whole story in the right order is in [Lore](LORE.md#the-great-muffin-war-by-milscap-and-dawnix), with the song NEON//SYNTAX made in the middle of the fight. The teapot has its own story now: [Error 418](LORE.md#error-418-by-milscap-and-dawnix).
 - **Pick one for me:** can't choose a [tool](TOOLS.md)? The new button picks one from the list you see.
 - **Smarter search:** it gives you ideas before you type, and asks "Did you mean" when you make a typo.
