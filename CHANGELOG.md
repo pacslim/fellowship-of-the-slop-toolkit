@@ -13,7 +13,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 - **New page, [Collabs](COLLABS.md):** what members make together, which worlds you can walk into, and who is [open for a collab](COLLABS.md#open-for-a-collab). Everything on it was public already. The dates are in [History](HISTORY.md#making-things-together).
 - **Slop medals for everyone:** the story is in [Lore](LORE.md#the-slop-medal-by-milscap-grok-and-ow-kewl), and you can wear the medal on your [membership card](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html).
 - **The Golden Nuclear Taco:** the grand prize, seen on the [security cameras](LORE.md#the-golden-nuclear-taco-by-milscap-and-grok). Do you trust that duck?
-- **[Who the F made this?](WHO.md)** The case file: who is behind this site, what else they made, which AIs did the work and who helped.
+- **[Who the F made this?](WHO.md)** The case file: who is behind this site, what else they made, and which AIs are their fellow slop co-conspirators, and thus just as guilty as everyone who helped.
 - **Contact button:** at the bottom of every page. It opens the form of [Tha SlopPad](https://pacslim.github.io/fellowship-of-the-slop-toolkit/sloppad.html#contact), which is now also how you write the name.
 - **Quotes stand out:** slanted and bold, with the name small beside them, on every page.
 - **New in [Projects](PROJECTS.md):** "Visions of Posthumanity" by Vernal Root, and a call to [pick the songs](PROJECTS.md#open-to-join) for the game Killer Clicker.
