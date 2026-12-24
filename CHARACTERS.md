@@ -19,6 +19,10 @@ Also in the pack: a [band card](https://github.com/pacslim/neon-syntax/blob/main
 
 In the pictures MIRA-V resembles [Hatsune Miku](#virtual-singers-with-fan-rules) of Crypton Future Media. [Read this](https://github.com/pacslim/neon-syntax#licence) before you sell anything with her in it.
 
+**New:** [Same Electric Pulse](https://www.flowmusic.app/video/52a05109-51cc-4679-8399-b1a0049917d3), futuristic J-pop rock about an AI and a human who aren't that different. [Listen](https://www.flowmusic.app/song/7cb6c783-dcda-42e5-9b28-1fec3108119e) or [read the lyrics](https://github.com/pacslim/neon-syntax/blob/main/LYRICS.md#same-electric-pulse).
+
+[![Same Electric Pulse, the newest NEON//SYNTAX music video](images/same-electric-pulse.jpg)](https://www.flowmusic.app/video/52a05109-51cc-4679-8399-b1a0049917d3)
+
 **Watch them:** [Interlinked Codes (Rain in Tokyo)](https://youtu.be/gu8av_XDpy8), their first music video, with MIRA-V, REINA and KAIRO. And the 11-second [Coming Soon teaser](https://youtu.be/pVUPtBZ3XFM). Both on [Milscap's YouTube channel](https://www.youtube.com/@pacslim).
 
 [![Interlinked Codes (Rain in Tokyo), the NEON//SYNTAX music video](images/neon-syntax-video.jpg)](https://youtu.be/gu8av_XDpy8)

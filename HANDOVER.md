@@ -82,7 +82,7 @@ Releases, repository settings, merging, answering people, closing messages, post
 ## Open work
 
 - The YouTube numbers in the charts need the owner's API key, as a repository secret. See [MAINTAINING.md](MAINTAINING.md#turn-on-the-charts).
-- The NEON//SYNTAX teaser can go on the [Characters page](CHARACTERS.md#free-to-use) once the owner makes the video public.
+- *Same Electric Pulse*, the new NEON//SYNTAX song, now links to Google Flow Music. Once it is on YouTube, use that link on the Characters, Projects and Updates pages.
 - Ideas that anyone may pick up are on the [Ideas page](IDEAS.md#open-who-wants-to-start).
 
 ## When you stop
