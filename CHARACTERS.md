@@ -23,7 +23,7 @@ In the pictures MIRA-V resembles [Hatsune Miku](#virtual-singers-with-fan-rules)
 
 [![Interlinked Codes (Rain in Tokyo), the NEON//SYNTAX music video](images/neon-syntax-video.jpg)](https://youtu.be/gu8av_XDpy8)
 
-**Hear it** on Google Flow Music: [NEON//SYNTAX](https://www.flowmusic.app/song/3d2f6351-658f-4a47-9557-7405017c0117), dark industrial techno, and [Real Muffins](https://www.flowmusic.app/song/1b5c4f41-8283-4db8-a02b-1a2423564a55), upbeat cyber J-pop. Both by Milscap.
+**Hear it** on Google Flow Music: [NEON//SYNTAX](https://www.flowmusic.app/song/3d2f6351-658f-4a47-9557-7405017c0117), dark industrial techno, and [Real Muffins](https://www.flowmusic.app/song/1b5c4f41-8283-4db8-a02b-1a2423564a55), upbeat cyber J-pop, made in the middle of the [Great Muffin War](LORE.md#the-great-muffin-war-by-milscap-and-dawnix). Both by Milscap.
 
 **In the running:** Milscap [sent in the song NEON//SYNTAX](https://x.com/RecognizesReal/status/2135385096534315228) for the founder's [Christmas Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175) on 22 December 2026. Almost 200 replies came in for ten places, and it isn't on this first list. There should be a new list every week.
 

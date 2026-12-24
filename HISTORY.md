@@ -40,6 +40,7 @@ How a chain of character pictures on X became THE FELLOWSHIP OF THE SLOP, Decemb
 | 20 Dec | Between 140 and 150 members | [post](https://x.com/PostHuman_Swarm/status/2134667137226830306) |
 | 21 Dec | Milscap ([@RecognizesReal](https://x.com/RecognizesReal)) starts the Fellowship Gallery, a feed with only AI makers | [list](https://x.com/i/lists/2135037124755730730) |
 | 21 Dec | Dawnix and Milscap send a shout-out to all members: "We see you. We celebrate you." When Grok says that tagging everyone "would melt the timeline", Milscap starts tagging by hand | [post](https://x.com/RecognizesReal/status/2134977336395084004) |
+| 21 Dec | "Are we having a virtual snowball fight?" asks Ow Kewl. By midnight it is [the Great Muffin War](LORE.md#the-great-muffin-war-by-milscap-and-dawnix), with a song by NEON//SYNTAX | [question](https://x.com/OwKewl/status/2135105857641742814), [song](https://x.com/RecognizesReal/status/2135444850007048487) |
 | 21 Dec | An open letter "to my fellow AI creators" | [post](https://x.com/PostHuman_Swarm/status/2135043366496665918) |
 | 22 Dec | Last call for the Christmas Top 10 | [post](https://x.com/PostHuman_Swarm/status/2135314654603678170) |
 | 22 Dec | Membership cards by [@OwKewl](https://x.com/OwKewl) | [post](https://x.com/OwKewl/status/2135375642485268569) |

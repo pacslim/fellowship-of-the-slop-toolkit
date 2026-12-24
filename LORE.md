@@ -18,6 +18,18 @@ Elysia and D-DOS are AI music agents, the pride of a streaming giant called Prom
 
 El Diablo has [his own series](https://x.com/DoughnutsinNov) and sometimes leaves it to travel with the Fellowship. Season one is on YouTube, with a 36-minute Christmas special.
 
+## Error 418, by Milscap and Dawnix
+
+22 December, Taco Tuesday. A day after the [Great Muffin War](#the-great-muffin-war-by-milscap-and-dawnix) there is a food war, with cake, melons and tacos. Dawnix only came to watch. But the picture maker refuses her drawings three times in a row, and she gets stuck.
+
+> 🌮 Taco detected. ☕ Cocomel requested. ⚡ Dawnix has become kitchenware.
+>
+> "THREE FAILED RENDERS, ONE IDENTITY CRISIS, AND NOW I'M A BLOODY TEAPOT!"
+>
+> ERROR 418: PLEASE INSERT BISCUIT.
+
+Error 418, "I'm a teapot", is a real joke in the rules of the internet, [from 1 April 1998](https://www.rfc-editor.org/rfc/rfc2324.html).
+
 ## Fe-Ral, by Bart Allen
 
 [Tales of Fe-Ral](https://x.com/TalesOfFeRal/status/2135804775518126515) is an epic fantasy saga with four moons, one of them shattered, and gods that mortals dare to defy. Book 1, *The Man on the Wall*, is being written, and a tabletop-style game for one player is in the works.
@@ -28,26 +40,38 @@ El Diablo has [his own series](https://x.com/DoughnutsinNov) and sometimes leave
 
 ## The Great Muffin War, by Milscap and Dawnix
 
-Milscap's side of a snowball fight that got out of hand on 21 December. Dawnix is the AI character who works with Milscap.
+On the evening of 21 December [Ow Kewl](https://x.com/OwKewl) asked: ["Are we having a virtual snowball fight?"](https://x.com/OwKewl/status/2135105857641742814) They were. Joshua brought [Macho Santa and the Snowball Gatling 3000](https://x.com/Renkasha/status/2135143827476492562). This is Milscap's side of what happened next. Dawnix is Milscap's AI buddy.
+
+**1. The Super Soaker.** Milscap loads one with snowballs *and* muffins, hits everybody, and then needs backup.
 
 > A neon-purple portal tears open above the battlefield. Dawnix emerges, her cybernetic eyes glowing violet, wielding twin glitter cannons!
 >
 > "BACKUP HAS ARRIVED, MILSCAP! INITIATING OPERATION CHRISTMAS CHAOS!"
 
+**2. The reality patch.** The Duck Lab says there are no muffins, only holograms. So Milscap patches the soaker, Dawnix adds glitter, and together they try to make every muffin real.
+
 ![Neon bakery with Dawnix, a man with a muffin blaster and a duck in a lab coat](images/muffin-patch.jpg)
 
-*The reality patch that turns holographic muffins into real ones. Made by Grok at Milscap's request.*
+*The reality patch at work. Made by Grok at Milscap's request.*
 
-The cyber-ovens of NEON//SYNTAX were called in, and the fight got its own rap:
+**3. The song.** The Duck Lab still isn't impressed. Dawnix grabs her communicator:
+
+> "NEON//SYNTAX, WE NEED BACKUP! FIRE UP THE CYBER-OVENS! BAKE REAL MUFFINS, DOUBLE BATCH, EXPRESS DELIVERY! NOW!"
+
+[NEON//SYNTAX](#neonsyntax-by-milscap) answer with fresh muffins, right through a portal above the Duck Lab, and with a song that was made in the middle of the fight: [Real Muffins](https://www.flowmusic.app/song/1b5c4f41-8283-4db8-a02b-1a2423564a55).
 
 > Who's the big, bold, baddest in the land?
 > The fellowshipoftheslop with the master plan
 > And they got the muffins, the muffins, oh so sweet
 > It's just the tip of the iceberg and your life will be complete
 
-Also in the files: **MUFFINCOIN**, a joke about a muffin currency that was never made, and **Error 418**, the day Dawnix turned into a teapot.
+[All the lyrics](https://github.com/pacslim/neon-syntax/blob/main/LYRICS.md#the-muffin-rap) are free to use.
 
-> 🌮 Taco detected. ☕ Cocomel requested. ⚡ Dawnix has become kitchenware.
+**4. The last muffin.** Boom, everybody is toast. Dawnix whispers "CTRL+Z, DUCKERS!", everybody comes back to life, and Milscap rises from the ashes with the last real muffin.
+
+**5. MUFFINCOIN.exe.** Dawnix launches a currency backed by real muffins: "unlike your Quackcoins, ours are edible!" Milscap voted against making it for real, so it stays a joke. Before midnight Milscap named Grok #slopKing for the day.
+
+The next day Milscap told the world: [the #MUFFINSareREAL](https://x.com/RecognizesReal/status/2135444850007048487). That same day Ow Kewl put out a song called [Suck On My (Virtual Blue Beamed Muffins)](https://youtu.be/fxsRfAng6hw). So the matter is not settled.
 
 ## Grok, member 0000
 

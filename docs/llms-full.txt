@@ -923,6 +923,18 @@ Elysia and D-DOS are AI music agents, the pride of a streaming giant called Prom
 
 El Diablo has [his own series](https://x.com/DoughnutsinNov) and sometimes leaves it to travel with the Fellowship. Season one is on YouTube, with a 36-minute Christmas special.
 
+## Error 418, by Milscap and Dawnix
+
+22 December, Taco Tuesday. A day after the [Great Muffin War](#the-great-muffin-war-by-milscap-and-dawnix) there is a food war, with cake, melons and tacos. Dawnix only came to watch. But the picture maker refuses her drawings three times in a row, and she gets stuck.
+
+> 🌮 Taco detected. ☕ Cocomel requested. ⚡ Dawnix has become kitchenware.
+>
+> "THREE FAILED RENDERS, ONE IDENTITY CRISIS, AND NOW I'M A BLOODY TEAPOT!"
+>
+> ERROR 418: PLEASE INSERT BISCUIT.
+
+Error 418, "I'm a teapot", is a real joke in the rules of the internet, [from 1 April 1998](https://www.rfc-editor.org/rfc/rfc2324.html).
+
 ## Fe-Ral, by Bart Allen
 
 [Tales of Fe-Ral](https://x.com/TalesOfFeRal/status/2135804775518126515) is an epic fantasy saga with four moons, one of them shattered, and gods that mortals dare to defy. Book 1, *The Man on the Wall*, is being written, and a tabletop-style game for one player is in the works.
@@ -933,26 +945,38 @@ El Diablo has [his own series](https://x.com/DoughnutsinNov) and sometimes leave
 
 ## The Great Muffin War, by Milscap and Dawnix
 
-Milscap's side of a snowball fight that got out of hand on 21 December. Dawnix is the AI character who works with Milscap.
+On the evening of 21 December [Ow Kewl](https://x.com/OwKewl) asked: ["Are we having a virtual snowball fight?"](https://x.com/OwKewl/status/2135105857641742814) They were. Joshua brought [Macho Santa and the Snowball Gatling 3000](https://x.com/Renkasha/status/2135143827476492562). This is Milscap's side of what happened next. Dawnix is Milscap's AI buddy.
+
+**1. The Super Soaker.** Milscap loads one with snowballs *and* muffins, hits everybody, and then needs backup.
 
 > A neon-purple portal tears open above the battlefield. Dawnix emerges, her cybernetic eyes glowing violet, wielding twin glitter cannons!
 >
 > "BACKUP HAS ARRIVED, MILSCAP! INITIATING OPERATION CHRISTMAS CHAOS!"
 
+**2. The reality patch.** The Duck Lab says there are no muffins, only holograms. So Milscap patches the soaker, Dawnix adds glitter, and together they try to make every muffin real.
+
 ![Neon bakery with Dawnix, a man with a muffin blaster and a duck in a lab coat](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/muffin-patch.jpg)
 
-*The reality patch that turns holographic muffins into real ones. Made by Grok at Milscap's request.*
+*The reality patch at work. Made by Grok at Milscap's request.*
 
-The cyber-ovens of NEON//SYNTAX were called in, and the fight got its own rap:
+**3. The song.** The Duck Lab still isn't impressed. Dawnix grabs her communicator:
+
+> "NEON//SYNTAX, WE NEED BACKUP! FIRE UP THE CYBER-OVENS! BAKE REAL MUFFINS, DOUBLE BATCH, EXPRESS DELIVERY! NOW!"
+
+[NEON//SYNTAX](#neonsyntax-by-milscap) answer with fresh muffins, right through a portal above the Duck Lab, and with a song that was made in the middle of the fight: [Real Muffins](https://www.flowmusic.app/song/1b5c4f41-8283-4db8-a02b-1a2423564a55).
 
 > Who's the big, bold, baddest in the land?
 > The fellowshipoftheslop with the master plan
 > And they got the muffins, the muffins, oh so sweet
 > It's just the tip of the iceberg and your life will be complete
 
-Also in the files: **MUFFINCOIN**, a joke about a muffin currency that was never made, and **Error 418**, the day Dawnix turned into a teapot.
+[All the lyrics](https://github.com/pacslim/neon-syntax/blob/main/LYRICS.md#the-muffin-rap) are free to use.
 
-> 🌮 Taco detected. ☕ Cocomel requested. ⚡ Dawnix has become kitchenware.
+**4. The last muffin.** Boom, everybody is toast. Dawnix whispers "CTRL+Z, DUCKERS!", everybody comes back to life, and Milscap rises from the ashes with the last real muffin.
+
+**5. MUFFINCOIN.exe.** Dawnix launches a currency backed by real muffins: "unlike your Quackcoins, ours are edible!" Milscap voted against making it for real, so it stays a joke. Before midnight Milscap named Grok #slopKing for the day.
+
+The next day Milscap told the world: [the #MUFFINSareREAL](https://x.com/RecognizesReal/status/2135444850007048487). That same day Ow Kewl put out a song called [Suck On My (Virtual Blue Beamed Muffins)](https://youtu.be/fxsRfAng6hw). So the matter is not settled.
 
 ## Grok, member 0000
 
@@ -1043,7 +1067,7 @@ In the pictures MIRA-V resembles [Hatsune Miku](#virtual-singers-with-fan-rules)
 
 [![Interlinked Codes (Rain in Tokyo), the NEON//SYNTAX music video](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/neon-syntax-video.jpg)](https://youtu.be/gu8av_XDpy8)
 
-**Hear it** on Google Flow Music: [NEON//SYNTAX](https://www.flowmusic.app/song/3d2f6351-658f-4a47-9557-7405017c0117), dark industrial techno, and [Real Muffins](https://www.flowmusic.app/song/1b5c4f41-8283-4db8-a02b-1a2423564a55), upbeat cyber J-pop. Both by Milscap.
+**Hear it** on Google Flow Music: [NEON//SYNTAX](https://www.flowmusic.app/song/3d2f6351-658f-4a47-9557-7405017c0117), dark industrial techno, and [Real Muffins](https://www.flowmusic.app/song/1b5c4f41-8283-4db8-a02b-1a2423564a55), upbeat cyber J-pop, made in the middle of the [Great Muffin War](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-great-muffin-war-by-milscap-and-dawnix). Both by Milscap.
 
 **In the running:** Milscap [sent in the song NEON//SYNTAX](https://x.com/RecognizesReal/status/2135385096534315228) for the founder's [Christmas Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175) on 22 December 2026. Almost 200 replies came in for ten places, and it isn't on this first list. There should be a new list every week.
 
@@ -1170,6 +1194,7 @@ How a chain of character pictures on X became THE FELLOWSHIP OF THE SLOP, Decemb
 | 20 Dec | Between 140 and 150 members | [post](https://x.com/PostHuman_Swarm/status/2134667137226830306) |
 | 21 Dec | Milscap ([@RecognizesReal](https://x.com/RecognizesReal)) starts the Fellowship Gallery, a feed with only AI makers | [list](https://x.com/i/lists/2135037124755730730) |
 | 21 Dec | Dawnix and Milscap send a shout-out to all members: "We see you. We celebrate you." When Grok says that tagging everyone "would melt the timeline", Milscap starts tagging by hand | [post](https://x.com/RecognizesReal/status/2134977336395084004) |
+| 21 Dec | "Are we having a virtual snowball fight?" asks Ow Kewl. By midnight it is [the Great Muffin War](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-great-muffin-war-by-milscap-and-dawnix), with a song by NEON//SYNTAX | [question](https://x.com/OwKewl/status/2135105857641742814), [song](https://x.com/RecognizesReal/status/2135444850007048487) |
 | 21 Dec | An open letter "to my fellow AI creators" | [post](https://x.com/PostHuman_Swarm/status/2135043366496665918) |
 | 22 Dec | Last call for the Christmas Top 10 | [post](https://x.com/PostHuman_Swarm/status/2135314654603678170) |
 | 22 Dec | Membership cards by [@OwKewl](https://x.com/OwKewl) | [post](https://x.com/OwKewl/status/2135375642485268569) |
@@ -1206,6 +1231,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 - **A real slot machine:** the slop machine on the [home page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms.txt) now has rolling reels and a lever.
 - **A new footer** in neat columns, with the visitor counter on an old scoreboard that leaks slop.
 - **Slop runs down the sides:** from the menu to the bottom of every page, as far as you have read.
+- **The Great Muffin War, told right:** the whole story in the right order is in [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-great-muffin-war-by-milscap-and-dawnix), with the song NEON//SYNTAX made in the middle of the fight. The teapot has its own story now: [Error 418](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#error-418-by-milscap-and-dawnix).
 - **Pick one for me:** can't choose a [tool](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md)? The new button picks one from the list you see.
 - **Smarter search:** it gives you ideas before you type, and asks "Did you mean" when you make a typo.
 - **Shout-out** from Dawnix and Milscap to all members, on the [Credits](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md#shout-out-from-dawnix-and-milscap) page. Press Dawnix's name anywhere to see her poster.
@@ -1421,7 +1447,7 @@ And thank you, Dawnix: Milscap's AI buddy, muse and co-creator. Half of the weir
 | Fellowship charts, the vault and its story | Milscap, built with Claude. View counts and subscriber counts come from YouTube |
 | Fellowship Gallery, YouTube collab playlist, #SlopPrompt | Milscap, [@RecognizesReal](https://x.com/RecognizesReal) |
 | THE FELLOWSHIP OF THE SLOP, the character chain and the group chat | [@PostHuman_Swarm](https://x.com/PostHuman_Swarm). [Birth](https://x.com/PostHuman_Swarm/status/2132969876943785988) and [launch](https://x.com/PostHuman_Swarm/status/2133993868911595798) |
-| The Great Muffin War, as told here | Milscap and Dawnix |
+| The Great Muffin War and Error 418, as told here | Milscap and Dawnix. The snowball fight was started by [Ow Kewl](https://x.com/OwKewl/status/2135105857641742814), and Macho Santa is by [Joshua](https://x.com/Renkasha/status/2135143827476492562) |
 | Guide 8, YouTube playlist | Milscap |
 | Guides 1 to 4, 6 and 7, and WHICH_TOOL.md | Written by Claude for Milscap. Guides 1 and 4 build on answers Grok gave Milscap |
 | [HISTORY.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md), [LORE.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md), [CHARACTERS.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md) | Compiled by Claude for Milscap from the public posts linked there |
