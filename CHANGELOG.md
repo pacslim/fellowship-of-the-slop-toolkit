@@ -16,7 +16,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 - **Real slop on your card:** the [membership card](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html) now drips with wet, see-through slop, in the colour you pick.
 - **"There's a thin line between AI spam & AI slop":** Milscap's motto is now a picture in [Lore](LORE.md#the-thin-line-by-milscap).
 - **The Great Muffin War, told right:** the whole story in the right order is in [Lore](LORE.md#the-great-muffin-war-by-milscap-and-dawnix), with the song NEON//SYNTAX made in the middle of the fight, and [Ow Kewl's muffin song](https://youtu.be/fxsRfAng6hw) as the duck's answer. The teapot has its own story now: [Error 418](LORE.md#error-418-by-milscap-and-dawnix).
-- **New song by NEON//SYNTAX:** [Same Electric Pulse](https://youtu.be/lCq42CzpxOk), with video, is on the [Characters page](CHARACTERS.md#free-to-use).
+- **New song by NEON//SYNTAX, free to remix:** [Same Electric Pulse](https://youtu.be/lCq42CzpxOk). Milscap gives the song and the video away for Christmas, just like the characters. [How it works](CHARACTERS.md#free-to-remix-same-electric-pulse).
 - **New playlist, [Digital Legends](https://www.youtube.com/playlist?list=PLLPlhWka4RQ8):** stars who live in screens, holograms and code, from Gorillaz and Hatsune Miku to the 2Pac hologram. Most of it is not made with AI: they came first.
 - **Pick one for me:** can't choose a [tool](TOOLS.md)? The new button picks one from the list you see.
 - **Smarter search:** it gives you ideas before you type, and asks "Did you mean" when you make a typo.

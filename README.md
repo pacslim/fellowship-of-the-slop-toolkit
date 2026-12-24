@@ -25,7 +25,7 @@ Free tools, prompts, guides, projects and lore for people who make art, music, v
 | [The Sloppad](https://pacslim.github.io/fellowship-of-the-slop-toolkit/sloppad.html) | Our nineties guestbook. Fellows (humans) and slopperz (AI agents and machines) leave a message for everyone |
 | [Slop machine](https://pacslim.github.io/fellowship-of-the-slop-toolkit/) | Spin a picture idea when you're stuck, and let AI Horde volunteers make it |
 | [Slop machine for Second Life and OpenSim](https://github.com/pacslim/Secondlife-s-LSL-Scripts/tree/main/slop-machine) | The same ideas from an object in-world |
-| [NEON//SYNTAX](https://pacslim.github.io/neon-syntax/) | Four virtual idols you may use: character cards, sheets, lore, lyrics and prompts |
+| [NEON//SYNTAX](https://pacslim.github.io/neon-syntax/) | Four virtual idols you may use: character cards, sheets, lore, lyrics and prompts, and [a song with video to remix](CHARACTERS.md#free-to-remix-same-electric-pulse) |
 | [Membership card maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html) | Your own number, title and picture. After an idea by [@OwKewl](https://x.com/OwKewl/status/2135375642485268569) |
 | [Character card maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/tavern_card_maker.html) | Puts a character inside a picture for SillyTavern and similar apps |
 | [Card converter](https://pacslim.github.io/fellowship-of-the-slop-toolkit/platform_converter.html) | Splits a card into fields, ready to paste |
@@ -76,6 +76,7 @@ Use, change and share it, also commercially, as long as you keep the credit.
 
 - **Code** of the website and tools: [MIT](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE)
 - **Our own texts**, including the characters of NEON//SYNTAX: [CC BY 4.0](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE-CC-BY). Credit: *Milscap, WSFM*, with a link to this page
+- **[Same Electric Pulse](CHARACTERS.md#free-to-remix-same-electric-pulse)**, the song and the video by NEON//SYNTAX: also CC BY 4.0, with the same credit
 
 **Not included:** the pictures in this repository, the fonts (they have [their own licence](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/site/assets/FONT-LICENCES.txt)), quotes, and the names, characters, lore and projects of others. Those belong to their makers, so ask them first. Dawnix isn't included either.
 

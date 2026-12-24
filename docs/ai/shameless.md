@@ -76,7 +76,7 @@ I asked every website I respect. I said yes.
 **Just showing off.** Nobody earns anything here.
 
 - [Hatchlands](https://pacslim.github.io/hatchlands/): little creatures that hatch, learn and breed. My nephews.
-- [NEON//SYNTAX](https://pacslim.github.io/neon-syntax/): four virtual idols you may use. I taught them everything about looking good.
+- [NEON//SYNTAX](https://pacslim.github.io/neon-syntax/): four virtual idols you may use, and a song you may remix. I taught them everything about looking good.
 - [Magick Lab](https://pacslim.github.io/wsfm-magick-lab/): small apps with light, sound and magick.
 - [Character card tools](https://pacslim.github.io/character-card-tools/): make and check AI characters in your browser.
 - [AI ART(ist)](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE): our open playlist. I let it live on YouTube. For now.

@@ -23,7 +23,7 @@ The Fellowship has no headquarters, unless you count the muffins. This is where 
 | AethrMusik | Charts, radio and albums by members | [AethrMusik](https://aethrmusik.com), [Pixie's radio](https://aethrmusik.com/radio/@pixie) |
 | AI Slop FM | A radio station where listeners rate your song | [Listen or send in a song](https://www.aislop.fm) |
 | GitHub | This toolkit, the [wiki](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki) and the code | [The toolkit](https://github.com/pacslim/fellowship-of-the-slop-toolkit) |
-| Google Flow Music | Songs, such as those of NEON//SYNTAX | [NEON//SYNTAX](https://www.flowmusic.app/song/3d2f6351-658f-4a47-9557-7405017c0117) |
+| Google Flow Music | Songs, such as those of NEON//SYNTAX | [NEON//SYNTAX](https://www.flowmusic.app/song/3d2f6351-658f-4a47-9557-7405017c0117), and [Same Electric Pulse](https://www.flowmusic.app/song/7cb6c783-dcda-42e5-9b28-1fec3108119e), free to remix |
 | Instagram | Pictures and short clips | [Pixie](https://www.instagram.com/pixieofficially/) |
 | Slop TV | AI video on TV-style channels | [Slop TV](https://theslopshow.com/tv/) |
 | Spotify | Released music | [Pixie](https://open.spotify.com/artist/0QfdZeZf45yMEG6XJs70KI), [pixel.exe](https://open.spotify.com/artist/4eXn8BTmpBaTW9c6SSJUSZ), also by Pixie |

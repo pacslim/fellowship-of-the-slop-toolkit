@@ -2,7 +2,7 @@
 
 ## Free to use
 
-Milscap shares the characters of **NEON//SYNTAX** for your games, art, music and stories. Credit *Milscap, WSFM*.
+Milscap shares the characters of **NEON//SYNTAX** for your games, art, music and stories, and now a [whole song with its video](#free-to-remix-same-electric-pulse) too. Credit *Milscap, WSFM*.
 
 ![Turnaround sheet with MIRA-V, REINA and KAIRO from the front, at an angle and from the back](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/neon-syntax.jpg)
 
@@ -17,13 +17,21 @@ Milscap shares the characters of **NEON//SYNTAX** for your games, art, music and
 
 Also in the pack: a [band card](https://github.com/pacslim/neon-syntax/blob/main/cards/neon-syntax.png), a [lorebook](https://github.com/pacslim/neon-syntax/tree/main/lorebook), [character sheets](https://github.com/pacslim/neon-syntax/blob/main/CHARACTERS.md), [the world](https://github.com/pacslim/neon-syntax/blob/main/WORLD.md), [lyrics](https://github.com/pacslim/neon-syntax/blob/main/LYRICS.md), [picture and video prompts](https://github.com/pacslim/neon-syntax/blob/main/PROMPTS.md), a [storyboard](https://github.com/pacslim/neon-syntax/blob/main/STORYBOARD.md) and a [press kit](https://github.com/pacslim/neon-syntax/blob/main/PRESS_KIT.md).
 
-In the pictures MIRA-V resembles [Hatsune Miku](#virtual-singers-with-fan-rules) of Crypton Future Media. [Read this](https://github.com/pacslim/neon-syntax#licence) before you sell anything with her in it.
+In the pictures and the video MIRA-V resembles [Hatsune Miku](#virtual-singers-with-fan-rules) of Crypton Future Media. [Read this](https://github.com/pacslim/neon-syntax#licence) before you sell anything with her in it.
 
-**New:** [Same Electric Pulse](https://youtu.be/lCq42CzpxOk), futuristic J-pop rock about an AI and a human who aren't that different. Milscap's thought behind it: the neurons of people run on current, and so do neural networks, so we all share the same electric pulse. [Listen](https://www.flowmusic.app/song/7cb6c783-dcda-42e5-9b28-1fec3108119e) or [read the lyrics](https://github.com/pacslim/neon-syntax/blob/main/LYRICS.md#same-electric-pulse).
+### Free to remix: Same Electric Pulse
+
+A Christmas present from Milscap: the newest song and music video by NEON//SYNTAX are free to use, just like the characters. Remix the song, cut up the video, sing it, or put it in your own work. Credit *Milscap, WSFM* ([CC BY 4.0](https://github.com/pacslim/neon-syntax#licence)).
+
+**[Watch it on YouTube](https://youtu.be/lCq42CzpxOk)** · [The video on Google Flow Music](https://www.flowmusic.app/video/52a05109-51cc-4679-8399-b1a0049917d3) · [The song on Google Flow Music](https://www.flowmusic.app/song/7cb6c783-dcda-42e5-9b28-1fec3108119e): sign in and press *Remix* · [Lyrics and style prompt](https://github.com/pacslim/neon-syntax/blob/main/LYRICS.md#same-electric-pulse)
+
+It is futuristic J-pop rock about an AI and a human who aren't that different. Milscap's thought behind it: the neurons of people run on current, and so do neural networks, so we all share the same electric pulse.
 
 "Are you a player or are you just here?" they sing. In the Fellowship, Dave has the answer: [Everyone is Player One](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#home--by-dave).
 
 [![Same Electric Pulse, the newest NEON//SYNTAX music video](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/same-electric-pulse.jpg)](https://youtu.be/lCq42CzpxOk)
+
+### More by the band
 
 **Watch them:** [Interlinked Codes (Rain in Tokyo)](https://youtu.be/gu8av_XDpy8), their first music video, with MIRA-V, REINA and KAIRO. And the 11-second [Coming Soon teaser](https://youtu.be/pVUPtBZ3XFM). Both on [Milscap's YouTube channel](https://www.youtube.com/@pacslim).
 

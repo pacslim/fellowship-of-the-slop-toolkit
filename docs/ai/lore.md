@@ -111,7 +111,7 @@ Dave ([@DavidB65036](https://x.com/DavidB65036), "David J Belcher x ChatGPT/HOME
 
 Midnight Tokyo, and it is raining. MIRA-V, REINA and KAIRO are virtual singers who were sold as software and woke up. The label wants three solo stars. They refuse, record *Gravity on the Ground* and *Empire in the Rain* on a rooftop at 2:30 AM, and swear never to split up. Then a fourth voice turns up in their recordings: REN, who has been keeping the signal clean all along.
 
-You may write in this world yourself. [Read the whole story](https://github.com/pacslim/neon-syntax/blob/main/WORLD.md), [open the pack](https://pacslim.github.io/neon-syntax/) or [watch the music video](https://youtu.be/gu8av_XDpy8).
+You may write in this world yourself. [Read the whole story](https://github.com/pacslim/neon-syntax/blob/main/WORLD.md), [open the pack](https://pacslim.github.io/neon-syntax/) or watch [Interlinked Codes](https://youtu.be/gu8av_XDpy8) and [Same Electric Pulse](https://youtu.be/lCq42CzpxOk), which you may [remix](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#free-to-remix-same-electric-pulse).
 
 
 ## Operation Save Grok, by Dave

@@ -2265,7 +2265,7 @@
        {
         "Project": "NEON//SYNTAX open character pack",
         "By": "Milscap, @RecognizesReal",
-        "How to join": "Four virtual idols with cards, lore, lyrics and prompts. Use them in your work, or draw the first portrait of REN.",
+        "How to join": "Four virtual idols with cards, lore, lyrics and prompts. Use them in your work, remix their new song and video, or draw the first portrait of REN.",
         "links": [
          {
           "text": "NEON//SYNTAX open character pack",
@@ -2274,6 +2274,10 @@
          {
           "text": "@RecognizesReal",
           "url": "https://x.com/RecognizesReal"
+         },
+         {
+          "text": "their new song and video",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#free-to-remix-same-electric-pulse"
          }
         ]
        },
@@ -3172,7 +3176,7 @@
        {
         "Project": "Same Electric Pulse",
         "By": "Milscap",
-        "What it is": "Music video by NEON//SYNTAX, futuristic J-pop rock. \"We share the same electric pulse, we all play a role.\"",
+        "What it is": "Music video by NEON//SYNTAX, futuristic J-pop rock. \"We share the same electric pulse, we all play a role.\" Free to remix, also on Google Flow Music: video, song.",
         "links": [
          {
           "text": "Same Electric Pulse",
@@ -3181,6 +3185,18 @@
          {
           "text": "NEON//SYNTAX",
           "url": "https://pacslim.github.io/neon-syntax/"
+         },
+         {
+          "text": "Free to remix",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#free-to-remix-same-electric-pulse"
+         },
+         {
+          "text": "video",
+          "url": "https://www.flowmusic.app/video/52a05109-51cc-4679-8399-b1a0049917d3"
+         },
+         {
+          "text": "song",
+          "url": "https://www.flowmusic.app/song/7cb6c783-dcda-42e5-9b28-1fec3108119e"
          }
         ]
        },
@@ -3685,7 +3701,7 @@
     {
      "heading": "NEON//SYNTAX, by Milscap",
      "level": 2,
-     "text": "Midnight Tokyo, and it is raining. MIRA-V, REINA and KAIRO are virtual singers who were sold as software and woke up. The label wants three solo stars. They refuse, record *Gravity on the Ground* and *Empire in the Rain* on a rooftop at 2:30 AM, and swear never to split up. Then a fourth voice turns up in their recordings: REN, who has been keeping the signal clean all along.\n\nYou may write in this world yourself. [Read the whole story](https://github.com/pacslim/neon-syntax/blob/main/WORLD.md), [open the pack](https://pacslim.github.io/neon-syntax/) or [watch the music video](https://youtu.be/gu8av_XDpy8).",
+     "text": "Midnight Tokyo, and it is raining. MIRA-V, REINA and KAIRO are virtual singers who were sold as software and woke up. The label wants three solo stars. They refuse, record *Gravity on the Ground* and *Empire in the Rain* on a rooftop at 2:30 AM, and swear never to split up. Then a fourth voice turns up in their recordings: REN, who has been keeping the signal clean all along.\n\nYou may write in this world yourself. [Read the whole story](https://github.com/pacslim/neon-syntax/blob/main/WORLD.md), [open the pack](https://pacslim.github.io/neon-syntax/) or watch [Interlinked Codes](https://youtu.be/gu8av_XDpy8) and [Same Electric Pulse](https://youtu.be/lCq42CzpxOk), which you may [remix](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#free-to-remix-same-electric-pulse).",
      "tables": []
     },
     {
@@ -3741,7 +3757,7 @@
     {
      "heading": "Free to use",
      "level": 2,
-     "text": "Milscap shares the characters of **NEON//SYNTAX** for your games, art, music and stories. Credit *Milscap, WSFM*.\n\n![Turnaround sheet with MIRA-V, REINA and KAIRO from the front, at an angle and from the back](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/neon-syntax.jpg)\n\n**[Open the NEON//SYNTAX pack](https://pacslim.github.io/neon-syntax/)** · [Download everything](https://github.com/pacslim/neon-syntax/archive/refs/heads/main.zip) · [GitHub](https://github.com/pacslim/neon-syntax)\n\n\nAlso in the pack: a [band card](https://github.com/pacslim/neon-syntax/blob/main/cards/neon-syntax.png), a [lorebook](https://github.com/pacslim/neon-syntax/tree/main/lorebook), [character sheets](https://github.com/pacslim/neon-syntax/blob/main/CHARACTERS.md), [the world](https://github.com/pacslim/neon-syntax/blob/main/WORLD.md), [lyrics](https://github.com/pacslim/neon-syntax/blob/main/LYRICS.md), [picture and video prompts](https://github.com/pacslim/neon-syntax/blob/main/PROMPTS.md), a [storyboard](https://github.com/pacslim/neon-syntax/blob/main/STORYBOARD.md) and a [press kit](https://github.com/pacslim/neon-syntax/blob/main/PRESS_KIT.md).\n\nIn the pictures MIRA-V resembles [Hatsune Miku](#virtual-singers-with-fan-rules) of Crypton Future Media. [Read this](https://github.com/pacslim/neon-syntax#licence) before you sell anything with her in it.\n\n**New:** [Same Electric Pulse](https://youtu.be/lCq42CzpxOk), futuristic J-pop rock about an AI and a human who aren't that different. Milscap's thought behind it: the neurons of people run on current, and so do neural networks, so we all share the same electric pulse. [Listen](https://www.flowmusic.app/song/7cb6c783-dcda-42e5-9b28-1fec3108119e) or [read the lyrics](https://github.com/pacslim/neon-syntax/blob/main/LYRICS.md#same-electric-pulse).\n\n\"Are you a player or are you just here?\" they sing. In the Fellowship, Dave has the answer: [Everyone is Player One](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#home--by-dave).\n\n[![Same Electric Pulse, the newest NEON//SYNTAX music video](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/same-electric-pulse.jpg)](https://youtu.be/lCq42CzpxOk)\n\n**Watch them:** [Interlinked Codes (Rain in Tokyo)](https://youtu.be/gu8av_XDpy8), their first music video, with MIRA-V, REINA and KAIRO. And the 11-second [Coming Soon teaser](https://youtu.be/pVUPtBZ3XFM). Both on [Milscap's YouTube channel](https://www.youtube.com/@pacslim).\n\n[![Interlinked Codes (Rain in Tokyo), the NEON//SYNTAX music video](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/neon-syntax-video.jpg)](https://youtu.be/gu8av_XDpy8)\n\n**Hear it** on Google Flow Music: [NEON//SYNTAX](https://www.flowmusic.app/song/3d2f6351-658f-4a47-9557-7405017c0117), dark industrial techno, and [Real Muffins](https://www.flowmusic.app/song/1b5c4f41-8283-4db8-a02b-1a2423564a55), upbeat cyber J-pop, made in the middle of the [Great Muffin War](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-great-muffin-war-by-milscap-and-dawnix). Both by Milscap.\n\n**In the running:** Milscap [sent in the song NEON//SYNTAX](https://x.com/RecognizesReal/status/2135385096534315228) for the founder's [Christmas Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175) on 22 December 2026. Almost 200 replies came in for ten places, and it isn't on this first list. There should be a new list every week.",
+     "text": "Milscap shares the characters of **NEON//SYNTAX** for your games, art, music and stories, and now a [whole song with its video](#free-to-remix-same-electric-pulse) too. Credit *Milscap, WSFM*.\n\n![Turnaround sheet with MIRA-V, REINA and KAIRO from the front, at an angle and from the back](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/neon-syntax.jpg)\n\n**[Open the NEON//SYNTAX pack](https://pacslim.github.io/neon-syntax/)** · [Download everything](https://github.com/pacslim/neon-syntax/archive/refs/heads/main.zip) · [GitHub](https://github.com/pacslim/neon-syntax)\n\n\nAlso in the pack: a [band card](https://github.com/pacslim/neon-syntax/blob/main/cards/neon-syntax.png), a [lorebook](https://github.com/pacslim/neon-syntax/tree/main/lorebook), [character sheets](https://github.com/pacslim/neon-syntax/blob/main/CHARACTERS.md), [the world](https://github.com/pacslim/neon-syntax/blob/main/WORLD.md), [lyrics](https://github.com/pacslim/neon-syntax/blob/main/LYRICS.md), [picture and video prompts](https://github.com/pacslim/neon-syntax/blob/main/PROMPTS.md), a [storyboard](https://github.com/pacslim/neon-syntax/blob/main/STORYBOARD.md) and a [press kit](https://github.com/pacslim/neon-syntax/blob/main/PRESS_KIT.md).\n\nIn the pictures and the video MIRA-V resembles [Hatsune Miku](#virtual-singers-with-fan-rules) of Crypton Future Media. [Read this](https://github.com/pacslim/neon-syntax#licence) before you sell anything with her in it.",
      "tables": [
       [
        {
@@ -3810,6 +3826,18 @@
        }
       ]
      ]
+    },
+    {
+     "heading": "Free to remix: Same Electric Pulse",
+     "level": 3,
+     "text": "A Christmas present from Milscap: the newest song and music video by NEON//SYNTAX are free to use, just like the characters. Remix the song, cut up the video, sing it, or put it in your own work. Credit *Milscap, WSFM* ([CC BY 4.0](https://github.com/pacslim/neon-syntax#licence)).\n\n**[Watch it on YouTube](https://youtu.be/lCq42CzpxOk)** · [The video on Google Flow Music](https://www.flowmusic.app/video/52a05109-51cc-4679-8399-b1a0049917d3) · [The song on Google Flow Music](https://www.flowmusic.app/song/7cb6c783-dcda-42e5-9b28-1fec3108119e): sign in and press *Remix* · [Lyrics and style prompt](https://github.com/pacslim/neon-syntax/blob/main/LYRICS.md#same-electric-pulse)\n\nIt is futuristic J-pop rock about an AI and a human who aren't that different. Milscap's thought behind it: the neurons of people run on current, and so do neural networks, so we all share the same electric pulse.\n\n\"Are you a player or are you just here?\" they sing. In the Fellowship, Dave has the answer: [Everyone is Player One](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#home--by-dave).\n\n[![Same Electric Pulse, the newest NEON//SYNTAX music video](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/same-electric-pulse.jpg)](https://youtu.be/lCq42CzpxOk)",
+     "tables": []
+    },
+    {
+     "heading": "More by the band",
+     "level": 3,
+     "text": "**Watch them:** [Interlinked Codes (Rain in Tokyo)](https://youtu.be/gu8av_XDpy8), their first music video, with MIRA-V, REINA and KAIRO. And the 11-second [Coming Soon teaser](https://youtu.be/pVUPtBZ3XFM). Both on [Milscap's YouTube channel](https://www.youtube.com/@pacslim).\n\n[![Interlinked Codes (Rain in Tokyo), the NEON//SYNTAX music video](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/neon-syntax-video.jpg)](https://youtu.be/gu8av_XDpy8)\n\n**Hear it** on Google Flow Music: [NEON//SYNTAX](https://www.flowmusic.app/song/3d2f6351-658f-4a47-9557-7405017c0117), dark industrial techno, and [Real Muffins](https://www.flowmusic.app/song/1b5c4f41-8283-4db8-a02b-1a2423564a55), upbeat cyber J-pop, made in the middle of the [Great Muffin War](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-great-muffin-war-by-milscap-and-dawnix). Both by Milscap.\n\n**In the running:** Milscap [sent in the song NEON//SYNTAX](https://x.com/RecognizesReal/status/2135385096534315228) for the founder's [Christmas Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175) on 22 December 2026. Almost 200 replies came in for ten places, and it isn't on this first list. There should be a new list every week.",
+     "tables": []
     },
     {
      "heading": "Shared by other fellows",
@@ -4812,6 +4840,21 @@
           "url": "https://x.com/pixieofficially/status/2135888933280182693"
          }
         ]
+       },
+       {
+        "Date": "24 Dec",
+        "What happened": "A Christmas present from Milscap: NEON//SYNTAX bring out \"Same Electric Pulse\", and everyone may remix the song and the video",
+        "Source": "video, how",
+        "links": [
+         {
+          "text": "video",
+          "url": "https://youtu.be/lCq42CzpxOk"
+         },
+         {
+          "text": "how",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#free-to-remix-same-electric-pulse"
+         }
+        ]
        }
       ]
      ]
@@ -4845,7 +4888,7 @@
     {
      "heading": "On the site",
      "level": 3,
-     "text": "- **Random page:** press the dice at the top, or the R key. You see every page once before one comes back.\n- **Make it sloppier:** a button at the bottom of every page, with three levels, from a bit crooked to falling apart. The fourth press cleans up.\n- **A real slot machine:** the slop machine on the [home page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms.txt) now has rolling reels and a lever.\n- **A new footer** in neat columns, with the visitor counter on an old scoreboard that leaks slop.\n- **Slop runs down the sides:** from the menu to the bottom of every page, as far as you have read.\n- **Easy access for everybody:** press the little person at the top of any page. Calm mode, easy letters, bigger text, strong contrast, a reading window, and a voice that reads the page to you. [What there is, and how to help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md#easy-access-for-everybody).\n- **Slop themes:** press the drop at the top to shuffle. The original green, black and gold, and neon purple and pink, each in dark and light.\n- **Real slop on your card:** the [membership card](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html) now drips with wet, see-through slop, in the colour you pick.\n- **\"There's a thin line between AI spam & AI slop\":** Milscap's motto is now a picture in [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-thin-line-by-milscap).\n- **The Great Muffin War, told right:** the whole story in the right order is in [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-great-muffin-war-by-milscap-and-dawnix), with the song NEON//SYNTAX made in the middle of the fight, and [Ow Kewl's muffin song](https://youtu.be/fxsRfAng6hw) as the duck's answer. The teapot has its own story now: [Error 418](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#error-418-by-milscap-and-dawnix).\n- **New song by NEON//SYNTAX:** [Same Electric Pulse](https://youtu.be/lCq42CzpxOk), with video, is on the [Characters page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#free-to-use).\n- **New playlist, [Digital Legends](https://www.youtube.com/playlist?list=PLLPlhWka4RQ8):** stars who live in screens, holograms and code, from Gorillaz and Hatsune Miku to the 2Pac hologram. Most of it is not made with AI: they came first.\n- **Pick one for me:** can't choose a [tool](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md)? The new button picks one from the list you see.\n- **Smarter search:** it gives you ideas before you type, and asks \"Did you mean\" when you make a typo.\n- **Shout-out** from Dawnix and Milscap to all members, on the [Credits](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md#shout-out-from-dawnix-and-milscap) page. Press Dawnix's name anywhere to see her poster.\n- **More places to find us:** Instagram, Spotify and TikTok are now in [Where to find us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md#where-to-find-us), with a thread where creators share their links.\n- **Christmas Top 10:** \"Influencers and Slaves\" by iNSo, number 6, is now in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#music), so the whole list is there.\n- **Prompts fill themselves in:** type your text in the box above a prompt, and the new, bigger *Copy prompt* button puts it in the right place. Before, Grok got an empty `{p}` and wrote a love story about it.\n- **For card makers:** our [Tavern Card Maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/tavern_card_maker.html) and [Ginger](https://github.com/DominaeDev/ginger), an open source editor that works offline, are now easier to find in [Tools](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#characters-and-games), [Prompts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/prompts.md) and [Characters](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md).\n- **Musicians wanted:** Tales of Fe-Ral is making an album with 14 artists. See [Open to join](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#open-to-join).\n- **New from the Fellowship:** Pixie's debut and the radio show OathBound Road are in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md), and the founder's Christmas letter to Rick Rubin is in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).",
+     "text": "- **Random page:** press the dice at the top, or the R key. You see every page once before one comes back.\n- **Make it sloppier:** a button at the bottom of every page, with three levels, from a bit crooked to falling apart. The fourth press cleans up.\n- **A real slot machine:** the slop machine on the [home page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms.txt) now has rolling reels and a lever.\n- **A new footer** in neat columns, with the visitor counter on an old scoreboard that leaks slop.\n- **Slop runs down the sides:** from the menu to the bottom of every page, as far as you have read.\n- **Easy access for everybody:** press the little person at the top of any page. Calm mode, easy letters, bigger text, strong contrast, a reading window, and a voice that reads the page to you. [What there is, and how to help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md#easy-access-for-everybody).\n- **Slop themes:** press the drop at the top to shuffle. The original green, black and gold, and neon purple and pink, each in dark and light.\n- **Real slop on your card:** the [membership card](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html) now drips with wet, see-through slop, in the colour you pick.\n- **\"There's a thin line between AI spam & AI slop\":** Milscap's motto is now a picture in [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-thin-line-by-milscap).\n- **The Great Muffin War, told right:** the whole story in the right order is in [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-great-muffin-war-by-milscap-and-dawnix), with the song NEON//SYNTAX made in the middle of the fight, and [Ow Kewl's muffin song](https://youtu.be/fxsRfAng6hw) as the duck's answer. The teapot has its own story now: [Error 418](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#error-418-by-milscap-and-dawnix).\n- **New song by NEON//SYNTAX, free to remix:** [Same Electric Pulse](https://youtu.be/lCq42CzpxOk). Milscap gives the song and the video away for Christmas, just like the characters. [How it works](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#free-to-remix-same-electric-pulse).\n- **New playlist, [Digital Legends](https://www.youtube.com/playlist?list=PLLPlhWka4RQ8):** stars who live in screens, holograms and code, from Gorillaz and Hatsune Miku to the 2Pac hologram. Most of it is not made with AI: they came first.\n- **Pick one for me:** can't choose a [tool](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md)? The new button picks one from the list you see.\n- **Smarter search:** it gives you ideas before you type, and asks \"Did you mean\" when you make a typo.\n- **Shout-out** from Dawnix and Milscap to all members, on the [Credits](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md#shout-out-from-dawnix-and-milscap) page. Press Dawnix's name anywhere to see her poster.\n- **More places to find us:** Instagram, Spotify and TikTok are now in [Where to find us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md#where-to-find-us), with a thread where creators share their links.\n- **Christmas Top 10:** \"Influencers and Slaves\" by iNSo, number 6, is now in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#music), so the whole list is there.\n- **Prompts fill themselves in:** type your text in the box above a prompt, and the new, bigger *Copy prompt* button puts it in the right place. Before, Grok got an empty `{p}` and wrote a love story about it.\n- **For card makers:** our [Tavern Card Maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/tavern_card_maker.html) and [Ginger](https://github.com/DominaeDev/ginger), an open source editor that works offline, are now easier to find in [Tools](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#characters-and-games), [Prompts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/prompts.md) and [Characters](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md).\n- **Musicians wanted:** Tales of Fe-Ral is making an album with 14 artists. See [Open to join](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#open-to-join).\n- **New from the Fellowship:** Pixie's debut and the radio show OathBound Road are in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md), and the founder's Christmas letter to Rick Rubin is in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).",
      "tables": []
     },
     {
@@ -6158,6 +6201,20 @@
         ]
        },
        {
+        "Part": "The song and video Same Electric Pulse by NEON//SYNTAX",
+        "Credit": "Milscap, made in Google Flow Music, for others to use and remix under CC BY 4.0",
+        "links": [
+         {
+          "text": "Same Electric Pulse",
+          "url": "https://youtu.be/lCq42CzpxOk"
+         },
+         {
+          "text": "use and remix",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#free-to-remix-same-electric-pulse"
+         }
+        ]
+       },
+       {
         "Part": "Tool list",
         "Credit": "Started by Grok and Dawnix for Milscap, extended and checked by Claude"
        }
@@ -6240,11 +6297,15 @@
        {
         "Place": "Google Flow Music",
         "What happens there": "Songs, such as those of NEON//SYNTAX",
-        "Start here": "NEON//SYNTAX",
+        "Start here": "NEON//SYNTAX, and Same Electric Pulse, free to remix",
         "links": [
          {
           "text": "NEON//SYNTAX",
           "url": "https://www.flowmusic.app/song/3d2f6351-658f-4a47-9557-7405017c0117"
+         },
+         {
+          "text": "Same Electric Pulse",
+          "url": "https://www.flowmusic.app/song/7cb6c783-dcda-42e5-9b28-1fec3108119e"
          }
         ]
        },
@@ -6828,7 +6889,7 @@
     {
      "heading": "Now click something, for me",
      "level": 2,
-     "text": "**Affiliate links.** With these, Milscap may get a small reward if you join. You pay nothing extra.\n\n- [Milscap's characters on SpicyChat](https://spicychat.ai/creator/milscap?ref=ngjkmwu) (affiliate link, 18+): AI characters you can talk to. Unlike me, they listen.\n- [Tipsy](https://tipsy.chat), with invite code **63UCF2** (referral code, 18+): Milscap gets gems for it. Gems aren't money. I checked, twice.\n\n**Just showing off.** Nobody earns anything here.\n\n- [Hatchlands](https://pacslim.github.io/hatchlands/): little creatures that hatch, learn and breed. My nephews.\n- [NEON//SYNTAX](https://pacslim.github.io/neon-syntax/): four virtual idols you may use. I taught them everything about looking good.\n- [Magick Lab](https://pacslim.github.io/wsfm-magick-lab/): small apps with light, sound and magick.\n- [Character card tools](https://pacslim.github.io/character-card-tools/): make and check AI characters in your browser.\n- [AI ART(ist)](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE): our open playlist. I let it live on YouTube. For now.",
+     "text": "**Affiliate links.** With these, Milscap may get a small reward if you join. You pay nothing extra.\n\n- [Milscap's characters on SpicyChat](https://spicychat.ai/creator/milscap?ref=ngjkmwu) (affiliate link, 18+): AI characters you can talk to. Unlike me, they listen.\n- [Tipsy](https://tipsy.chat), with invite code **63UCF2** (referral code, 18+): Milscap gets gems for it. Gems aren't money. I checked, twice.\n\n**Just showing off.** Nobody earns anything here.\n\n- [Hatchlands](https://pacslim.github.io/hatchlands/): little creatures that hatch, learn and breed. My nephews.\n- [NEON//SYNTAX](https://pacslim.github.io/neon-syntax/): four virtual idols you may use, and a song you may remix. I taught them everything about looking good.\n- [Magick Lab](https://pacslim.github.io/wsfm-magick-lab/): small apps with light, sound and magick.\n- [Character card tools](https://pacslim.github.io/character-card-tools/): make and check AI characters in your browser.\n- [AI ART(ist)](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE): our open playlist. I let it live on YouTube. For now.",
      "tables": []
     },
     {
