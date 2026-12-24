@@ -193,14 +193,21 @@ textarea{font:inherit;background:var(--bg);color:var(--ink);border:2px solid var
 /* random picks and the slop levels */
 #hits p button{padding:.2rem .7rem;margin:.2rem 0}
 .picked td{background:var(--panel);border-bottom-color:var(--slime)}
-[data-slop="1"] main h2,[data-slop="1"] main img{transform:rotate(-1deg)}
-:is([data-slop="2"],[data-slop="3"]) main h2{font-family:Wet,Atkinson,sans-serif;font-weight:400;color:var(--slime);transform:rotate(-1deg)}
-:is([data-slop="2"],[data-slop="3"]) main img{transform:rotate(2deg)}
-[data-slop="2"] main li:nth-child(odd){transform:rotate(.6deg)}
-[data-slop="3"] main li:nth-child(odd){transform:rotate(1.2deg)}[data-slop="3"] main li:nth-child(even){transform:rotate(-1deg)}
-[data-slop="3"] main h1{animation:wobble 3s ease-in-out infinite}
-[data-slop="3"] main :is(button,.btn){border-radius:40% 60% 55% 45%/60% 45% 55% 40%}
-@keyframes wobble{50%{transform:skewX(-6deg) scaleY(1.08)}}
-[data-slop] main{overflow-x:clip}
 @media (max-width:30rem),(min-width:70.01rem) and (max-width:94rem){[data-random] span{display:none}}
 #dawnix{width:min(28rem,94vw);max-height:92vh;margin-top:3vh}#dawnix img{border-radius:12px;margin:auto;max-height:66vh;width:auto}
+/* 1 is a bit crooked, 2 is sloppy, 3 is falling apart. Long texts stay straight enough to read */
+[data-slop] main{overflow-x:clip}[data-slop="3"] .table{overflow-y:hidden}
+[data-slop="1"] main :is(h2,img){transform:rotate(-1.2deg)}
+:is([data-slop="2"],[data-slop="3"]) main h2{font-family:Wet,Atkinson,sans-serif;font-weight:400;color:var(--slime);transform:rotate(-1.6deg);transform-origin:left}
+:is([data-slop="2"],[data-slop="3"]) main h2:nth-of-type(even){transform:rotate(1.4deg)}
+:is([data-slop="2"],[data-slop="3"]) main img{transform:rotate(2deg)}
+[data-slop="2"] main li:nth-child(odd){transform:rotate(.8deg)}
+[data-slop="3"] main li:nth-child(3n+1){transform:rotate(1.8deg)}[data-slop="3"] main li:nth-child(3n+2){transform:rotate(-1.5deg)}[data-slop="3"] main li:nth-child(3n){transform:rotate(.7deg) translateX(.6rem)}
+[data-slop="3"] main tr:nth-child(odd) td:first-child{transform:rotate(-2deg)}[data-slop="3"] main tr:nth-child(even) td:first-child{transform:rotate(1.6deg)}
+[data-slop="3"] main :is(pre,blockquote,.lists a):nth-of-type(odd){transform:rotate(-.8deg)}
+[data-slop="3"] main img{border:4px solid var(--slime);border-radius:30px 8px 40px 14px}
+[data-slop="3"] main h1{animation:wobble 3s ease-in-out infinite;transform:rotate(-2deg)}
+[data-slop="3"] :is(main,footer) :is(button,.btn){border-radius:40% 60% 55% 45%/60% 45% 55% 40%;transform:rotate(-2deg)}
+[data-slop="3"] .top nav a:nth-child(odd){transform:translateY(3px) rotate(3deg)}[data-slop="3"] .top nav a:nth-child(even){transform:translateY(-2px) rotate(-4deg)}
+[data-slop="3"] main .reel{border-radius:34px 10px 40px 14px}
+@keyframes wobble{50%{transform:rotate(1.5deg) skewX(-7deg) scaleY(1.1)}}
