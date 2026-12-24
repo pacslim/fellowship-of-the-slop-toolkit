@@ -113,6 +113,7 @@ All lists run from A to Z, so nobody stands above anybody else. A, An and The do
 | [Mutual Reception Astrology](https://mutualreceptionastrology.substack.com) | [@MarsinScorp](https://x.com/MarsinScorp) | Newsletter on astrology, music and making things with AI. |
 | [New Wave Order song notes](https://github.com/bettercallzaal/new-wave-order) | WaveWarZ AI team | Prompts, settings, scores and lessons for each song. |
 | [No One Cares Podcast](https://x.com/HiaiUrei/status/2135675491801809123) | [@HiaiUrei](https://x.com/HiaiUrei) | A podcast told in pictures. In episode 1, HiaiUrei's girls meet their producer. |
+| [S.L.O.P. vs the 4A Alliance](LORE.md#slop-vs-the-4a-alliance-an-idea-by-gavin-gunhold) | Idea by Gavin gunhold, [@Gavingunholder](https://x.com/Gavingunholder), with Milscap | An eighties VHS film that never existed, in the genre slopsploitation. [Poster](https://x.com/RecognizesReal/status/2135487498046353757). |
 | [The Stolen Times](https://x.com/Stolentimes111) | Velvet, [@Stolentimes111](https://x.com/Stolentimes111) | Multimedia project made with AI, by an archivist of the unusual. |
 | [Tales of Fe-Ral](https://x.com/TalesOfFeRal/status/2135804775518126515) | Bart Allen, [@TalesOfFeRal](https://x.com/TalesOfFeRal) | Epic fantasy in the making. [About the world](LORE.md#fe-ral-by-bart-allen). |
 

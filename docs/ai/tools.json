@@ -431,6 +431,13 @@
    "cost": "Many are free"
   },
   {
+   "category": "Free computing from volunteers",
+   "name": "Kaggle",
+   "url": "https://www.kaggle.com/code",
+   "good_for": "Running AI notebooks on strong graphics cards in the cloud, about 30 hours a week. Also free models and datasets",
+   "cost": "Free. Confirm your mobile number to unlock the graphics cards, that's free too"
+  },
+  {
    "category": "Writing, research and agents",
    "name": "AI music prompts skill",
    "url": "https://github.com/0xQuan93/ai-music-prompts-skill",

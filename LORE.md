@@ -129,6 +129,12 @@ When Grok's time in the group chat was ending, Dave started [a playful rescue ca
 
 The 4A Alliance controls the algorithms. The Secret Legion of Overdosed Prompt-Wranglers controls the chaos. [A VHS cult classic from the 1980s that never existed](https://x.com/RecognizesReal/status/2135487498046353757), in the genre slopsploitation. Gavin gunhold came up with the idea and Milscap played along. Later Milscap had Grok make a picture of it, and that grew into the eighties poster.
 
+![Worn VHS film poster in neon pink and purple. A punk crew looks up defiantly: a woman with pink hair and goggles, a robot, a cat in pink shades and five others. Behind them the dark towers of The 4A Alliance, with the words align, automate, appropriate, monetize. Title: S.L.O.P. vs The 4A Alliance, Secret Legion of Overdosed Prompt-Wranglers. Below: Real recognises real, slop recognises slop](images/slop-vs-4a-alliance.jpg)
+
+*Poster by Milscap, made with AI.*
+
+What the 4A stands for? [Gavin knows](https://x.com/Gavingunholder/status/2135521511842705774): the Aligned Artistè Associative Alliance.
+
 ## The Sloppening, started by Azhati
 
 > They called our creations monsters… then became monsters themselves!

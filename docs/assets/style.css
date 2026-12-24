@@ -207,7 +207,7 @@ ol.top a{font-weight:700;overflow-wrap:anywhere}ol.top small{display:block;font-
 @media (min-width:100rem){.top nav .i{display:inline-block;margin-right:.35em}}
 @media (max-width:74rem){.top nav .i{display:inline-block;color:var(--slime)}}
 @media print{.deck,.top,footer,.filter,pre button,.edit{display:none}}
-.doc img[src$="fellowship-launch.jpg"]{max-height:85vh;width:auto}
+.doc img:is([src$="fellowship-launch.jpg"],[src$="slop-vs-4a-alliance.jpg"]){max-height:85vh;width:auto}
 :is(#share,#easy){width:min(34rem,94vw)}:is(#share,#badge,#dawnix,#easy) form{justify-content:space-between;align-items:center}:is(#share,#badge,#dawnix,#easy) h2{font:2rem/1.1 var(--head);color:var(--slime);margin:0}#share h3{margin:1.2rem 0 .4rem}:is(#share,#badge,#dawnix,#easy) p{margin:.6rem 0}
 .row{display:flex;flex-wrap:wrap;gap:.6rem}
 @media (min-width:74.01rem) and (max-width:80rem){.top nav{column-gap:.75rem}.brand{font-size:1.15rem}}

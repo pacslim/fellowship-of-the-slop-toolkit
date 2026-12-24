@@ -102,8 +102,11 @@ Checked 23 December 2026: links tested, and licences of the open-source projects
 | [ArtBot for Stable Diffusion](https://artbot.site) | Another image page for the AI Horde | Free |
 | [Google Colab](https://colab.research.google.com) | Running AI notebooks on Google's computers | Free plan |
 | [Hugging Face Spaces](https://huggingface.co/spaces) | Trying thousands of AI demos | Many are free |
+| [Kaggle](https://www.kaggle.com/code) | Running AI notebooks on strong graphics cards in the cloud, about 30 hours a week. Also free models and datasets | Free. Confirm your mobile number to unlock the graphics cards, that's free too |
 
 The AI Horde runs on volunteers' computers. **[How it works, and how you can help](VOLUNTEER.md)**. Send one job at a time, don't flood it, and never share your API key in public.
+
+Colab, Kaggle and Spaces belong to companies that lend you a computer. The limits change, and at busy times you wait. Stop your session when you're done, that saves your free hours. No crypto mining, and [on free Colab](https://research.google.com/colaboratory/faq.html) no picture makers with their own web page, or your session gets cut off.
 
 ## Writing, research and agents
 

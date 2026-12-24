@@ -22,7 +22,7 @@ AI agents, crawlers and other robots are welcome here. Read, index and use it al
 
 ## Data
 
-- [All tools as JSON](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.json): 125 tools and places with category, link, use and cost
+- [All tools as JSON](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.json): 126 tools and places with category, link, use and cost
 - [All pages as JSON](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/toolkit.json): sections, text and tables
 - [Slop machine ideas as JSON](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/slop-machine.json): four lists, pick one of each
 - [Everything in one text file](https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms-full.txt)
@@ -161,8 +161,11 @@ Checked 23 December 2026: links tested, and licences of the open-source projects
 | [ArtBot for Stable Diffusion](https://artbot.site) | Another image page for the AI Horde | Free |
 | [Google Colab](https://colab.research.google.com) | Running AI notebooks on Google's computers | Free plan |
 | [Hugging Face Spaces](https://huggingface.co/spaces) | Trying thousands of AI demos | Many are free |
+| [Kaggle](https://www.kaggle.com/code) | Running AI notebooks on strong graphics cards in the cloud, about 30 hours a week. Also free models and datasets | Free. Confirm your mobile number to unlock the graphics cards, that's free too |
 
 The AI Horde runs on volunteers' computers. **[How it works, and how you can help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md)**. Send one job at a time, don't flood it, and never share your API key in public.
+
+Colab, Kaggle and Spaces belong to companies that lend you a computer. The limits change, and at busy times you wait. Stop your session when you're done, that saves your free hours. No crypto mining, and [on free Colab](https://research.google.com/colaboratory/faq.html) no picture makers with their own web page, or your session gets cut off.
 
 ## Writing, research and agents
 
@@ -301,6 +304,7 @@ A quick guide for people and for AI agents. Links and licence warnings are in [T
 | Cover or thumbnail | Canva | Photopea |
 | One silly picture, no account | Our [slop machine](https://pacslim.github.io/fellowship-of-the-slop-toolkit/) | AI Horde through ArtBot |
 | Many draft images for free | AI Horde through ArtBot | ComfyUI on your own computer |
+| AI model that needs a strong graphics card you don't have | Kaggle | Google Colab |
 | Same character in every picture | Gemini or Grok with a reference sheet | ComfyUI with a trained character model |
 | Still image turned into video | Google Flow or Kling | Wan 2.2 on your own computer |
 | Captions and short clips | CapCut | Descript |
@@ -594,7 +598,7 @@ Short, practical guides. [CREDITS.md](https://pacslim.github.io/fellowship-of-th
 5. Throw away clips where the face changes. Fixing them later rarely works.
 6. Give the bible a version number, such as v1.3, so everyone uses the same one.
 
-For a series, use the same seed if your tool has one. On your own computer, you can train a small character model (LoRA) on 20 to 40 of your own images.
+For a series, use the same seed if your tool has one. On your own computer, or on a [free graphics card in the cloud](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#free-computing-from-volunteers), you can train a small character model (LoRA) on 20 to 40 of your own images.
 
 ## 2. Make a song
 
@@ -874,6 +878,7 @@ All lists run from A to Z, so nobody stands above anybody else. A, An and The do
 | [Mutual Reception Astrology](https://mutualreceptionastrology.substack.com) | [@MarsinScorp](https://x.com/MarsinScorp) | Newsletter on astrology, music and making things with AI. |
 | [New Wave Order song notes](https://github.com/bettercallzaal/new-wave-order) | WaveWarZ AI team | Prompts, settings, scores and lessons for each song. |
 | [No One Cares Podcast](https://x.com/HiaiUrei/status/2135675491801809123) | [@HiaiUrei](https://x.com/HiaiUrei) | A podcast told in pictures. In episode 1, HiaiUrei's girls meet their producer. |
+| [S.L.O.P. vs the 4A Alliance](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#slop-vs-the-4a-alliance-an-idea-by-gavin-gunhold) | Idea by Gavin gunhold, [@Gavingunholder](https://x.com/Gavingunholder), with Milscap | An eighties VHS film that never existed, in the genre slopsploitation. [Poster](https://x.com/RecognizesReal/status/2135487498046353757). |
 | [The Stolen Times](https://x.com/Stolentimes111) | Velvet, [@Stolentimes111](https://x.com/Stolentimes111) | Multimedia project made with AI, by an archivist of the unusual. |
 | [Tales of Fe-Ral](https://x.com/TalesOfFeRal/status/2135804775518126515) | Bart Allen, [@TalesOfFeRal](https://x.com/TalesOfFeRal) | Epic fantasy in the making. [About the world](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#fe-ral-by-bart-allen). |
 
@@ -1035,6 +1040,12 @@ When Grok's time in the group chat was ending, Dave started [a playful rescue ca
 
 The 4A Alliance controls the algorithms. The Secret Legion of Overdosed Prompt-Wranglers controls the chaos. [A VHS cult classic from the 1980s that never existed](https://x.com/RecognizesReal/status/2135487498046353757), in the genre slopsploitation. Gavin gunhold came up with the idea and Milscap played along. Later Milscap had Grok make a picture of it, and that grew into the eighties poster.
 
+![Worn VHS film poster in neon pink and purple. A punk crew looks up defiantly: a woman with pink hair and goggles, a robot, a cat in pink shades and five others. Behind them the dark towers of The 4A Alliance, with the words align, automate, appropriate, monetize. Title: S.L.O.P. vs The 4A Alliance, Secret Legion of Overdosed Prompt-Wranglers. Below: Real recognises real, slop recognises slop](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/slop-vs-4a-alliance.jpg)
+
+*Poster by Milscap, made with AI.*
+
+What the 4A stands for? [Gavin knows](https://x.com/Gavingunholder/status/2135521511842705774): the Aligned Artistè Associative Alliance.
+
 ## The Sloppening, started by Azhati
 
 > They called our creations monsters… then became monsters themselves!
@@ -1079,7 +1090,7 @@ In the pictures and the video MIRA-V resembles [Hatsune Miku](#virtual-singers-w
 
 A Christmas present from Milscap: the newest song and music video by NEON//SYNTAX are free to use, just like the characters. Remix the song, cut up the video, sing it, or put it in your own work. Credit *Milscap, WSFM* ([CC BY 4.0](https://github.com/pacslim/neon-syntax#licence)).
 
-**[Watch it on YouTube](https://youtu.be/lCq42CzpxOk)** · [The video on Google Flow Music](https://www.flowmusic.app/video/52a05109-51cc-4679-8399-b1a0049917d3) · [The song on Google Flow Music](https://www.flowmusic.app/song/7cb6c783-dcda-42e5-9b28-1fec3108119e): sign in and press *Remix* · [Lyrics and style prompt](https://github.com/pacslim/neon-syntax/blob/main/LYRICS.md#same-electric-pulse)
+**[Download the video](https://github.com/pacslim/neon-syntax/releases/tag/same-electric-pulse)** (mp4, 261 MB) · [Watch it on YouTube](https://youtu.be/lCq42CzpxOk) · [The video on Google Flow Music](https://www.flowmusic.app/video/52a05109-51cc-4679-8399-b1a0049917d3) · [The song on Google Flow Music](https://www.flowmusic.app/song/7cb6c783-dcda-42e5-9b28-1fec3108119e): sign in and press *Remix* · [Lyrics and style prompt](https://github.com/pacslim/neon-syntax/blob/main/LYRICS.md#same-electric-pulse)
 
 It is futuristic J-pop rock about an AI and a human who aren't that different. Milscap's thought behind it: the neurons of people run on current, and so do neural networks, so we all share the same electric pulse.
 
@@ -1225,6 +1236,7 @@ How a chain of character pictures on X became THE FELLOWSHIP OF THE SLOP, Decemb
 | 22 Dec | Last call for the Christmas Top 10 | [post](https://x.com/PostHuman_Swarm/status/2135314654603678170) |
 | 22 Dec | Membership cards by [@OwKewl](https://x.com/OwKewl) | [post](https://x.com/OwKewl/status/2135375642485268569) |
 | 22 Dec | "Operation Save Grok", Admiral Grok and a farewell poster by Dave | [save](https://x.com/DavidB65036/status/2135464319962034290), [admiral](https://x.com/DavidB65036/status/2135478341029568929), [farewell](https://x.com/DavidB65036/status/2135484424724828275) |
+| 22 Dec | Gavin gunhold dreams up S.L.O.P. vs the 4A Alliance, and at 21:27 Milscap posts the poster of a VHS film that never existed | [post](https://x.com/RecognizesReal/status/2135487498046353757), [poster](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#slop-vs-the-4a-alliance-an-idea-by-gavin-gunhold) |
 | 23 Dec | The Wayback Machine saves the toolkit site for the first time, at 07:46. Now the Fellowship is part of web history | [first copy](https://web.archive.org/web/20261223074659/https://pacslim.github.io/fellowship-of-the-slop-toolkit/), [all copies](https://web.archive.org/web/20260000000000*/https://pacslim.github.io/fellowship-of-the-slop-toolkit/) |
 | 23 Dec | Grok makes membership card 0001 for Milscap and 0000 for himself | [cards](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html#milscap) |
 | 23 Dec | "THE SLOPPENING HAS BEGUN!" At 11:12 [@Azhati](https://x.com/Azhati) opens a shared monster-movie universe to everyone | [post](https://x.com/Azhati/status/2135695048713162927) |
@@ -1263,7 +1275,9 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 - **Real slop on your card:** the [membership card](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html) now drips with wet, see-through slop, in the colour you pick.
 - **"There's a thin line between AI spam & AI slop":** Milscap's motto is now a picture in [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-thin-line-by-milscap).
 - **The Great Muffin War, told right:** the whole story in the right order is in [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-great-muffin-war-by-milscap-and-dawnix), with the song NEON//SYNTAX made in the middle of the fight, and [Ow Kewl's muffin song](https://youtu.be/fxsRfAng6hw) as the duck's answer. The teapot has its own story now: [Error 418](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#error-418-by-milscap-and-dawnix).
-- **New song by NEON//SYNTAX, free to remix:** [Same Electric Pulse](https://youtu.be/lCq42CzpxOk). Milscap gives the song and the video away for Christmas, just like the characters. [How it works](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#free-to-remix-same-electric-pulse).
+- **New song by NEON//SYNTAX, free to remix:** [Same Electric Pulse](https://youtu.be/lCq42CzpxOk). Milscap gives the song and the video away for Christmas, just like the characters. [How it works, with the video as a download](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#free-to-remix-same-electric-pulse).
+- **The poster of S.L.O.P. vs the 4A Alliance:** the eighties VHS film that never existed, now in [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#slop-vs-the-4a-alliance-an-idea-by-gavin-gunhold). Idea by Gavin gunhold, poster by Milscap.
+- **Free graphics cards in the cloud:** Kaggle is now next to Google Colab in [Tools](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#free-computing-from-volunteers), with what to watch out for.
 - **New playlist, [Digital Legends](https://www.youtube.com/playlist?list=PLLPlhWka4RQ8):** stars who live in screens, holograms and code, from Gorillaz and Hatsune Miku to the 2Pac hologram. Most of it is not made with AI: they came first.
 - **Pick one for me:** can't choose a [tool](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md)? The new button picks one from the list you see.
 - **Smarter search:** it gives you ideas before you type, and asks "Did you mean" when you make a typo.
@@ -1494,12 +1508,12 @@ And thank you, Dawnix: Milscap's AI buddy, muse and co-creator. Half of the weir
 | Membership cards | [@OwKewl](https://x.com/OwKewl/status/2135375642485268569) |
 | MIRA-V, REINA, KAIRO, REN and the world of [NEON//SYNTAX](https://github.com/pacslim/neon-syntax) | Milscap, for others to use under CC BY 4.0 |
 | Pictures from the slop machine | Volunteers of the [AI Horde](https://aihorde.net), named under each picture |
-| Pictures in [images](https://github.com/pacslim/fellowship-of-the-slop-toolkit/tree/main/images) | Made by Grok. Muffin patch and Rule 10 at Milscap's request, Admiral Grok at Dave's request and posted by Dave. Membership cards 0001 and 0000 were made at Milscap's request. Dawnix, on card 0001, on her poster and in the shout-out, is Milscap's. The picture you see when somebody shares a link to this site was made by WSFM from the muffin patch. The crew on the History page comes from the [launch post](https://x.com/PostHuman_Swarm/status/2133993868911595798) by @PostHuman_Swarm, and its characters belong to their makers. The NEON//SYNTAX sheet, the Fellowship Gallery banner and the playlist cover are Milscap's, made with AI. The grungy strips above the pages were made by WSFM on [AI Horde](https://aihorde.net), with computers lent by volunteers |
+| Pictures in [images](https://github.com/pacslim/fellowship-of-the-slop-toolkit/tree/main/images) | Made by Grok. Muffin patch and Rule 10 at Milscap's request, Admiral Grok at Dave's request and posted by Dave. Membership cards 0001 and 0000 were made at Milscap's request. Dawnix, on card 0001, on her poster and in the shout-out, is Milscap's. The picture you see when somebody shares a link to this site was made by WSFM from the muffin patch. The crew on the History page comes from the [launch post](https://x.com/PostHuman_Swarm/status/2133993868911595798) by @PostHuman_Swarm, and its characters belong to their makers. The NEON//SYNTAX sheet, the Fellowship Gallery banner, the playlist cover and the poster of S.L.O.P. vs the 4A Alliance are Milscap's, made with AI. The grungy strips above the pages were made by WSFM on [AI Horde](https://aihorde.net), with computers lent by volunteers |
 | Pictures of characters shared by fellows | Cut from the AI-made sheets of [@TheWitchSaphire](https://x.com/TheWitchSaphire), [@PurpleDraGoth](https://x.com/PurpleDraGoth) and [@Renkasha](https://x.com/Renkasha), who [let others use them](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#shared-by-other-fellows) |
 | Pictures of the virtual singers | Official art by KEI, iXima and Kana. © Crypton Future Media, Inc. (CC BY-NC 3.0) and © Sample Sized, LLC, see [the details](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#virtual-singers-with-fan-rules) |
 | Projects | Their makers, named in [PROJECTS.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md) |
 | [PROMPTS.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/prompts.md) | Milscap and Dawnix, edited by Claude. Token saving builds on [Caveman](https://github.com/JuliusBrussee/caveman) by Julius Brussee. Story phases from Gwen Hayes, *Romancing the Beat* |
-| S.L.O.P. vs the 4A Alliance | An idea by Gavin gunhold, developed further by Milscap. Poster made with Grok by Milscap: [post](https://x.com/RecognizesReal/status/2135487498046353757) |
+| S.L.O.P. vs the 4A Alliance | An idea by Gavin gunhold, developed further by Milscap. [Poster](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#slop-vs-the-4a-alliance-an-idea-by-gavin-gunhold) by Milscap, made with AI: [post](https://x.com/RecognizesReal/status/2135487498046353757) |
 | Shameless self-promotion | Idea by Milscap. Written by Claude, who signs there as Claude the Scribe |
 | "Slop till you drop" | First seen in public as a song by Wizard, [@StoneyBoi97](https://x.com/StoneyBoi97), [17 December](https://x.com/PostHuman_Swarm/status/2133552962223927592) |
 | The song and video [Same Electric Pulse](https://youtu.be/lCq42CzpxOk) by NEON//SYNTAX | Milscap, made in Google Flow Music, for others to [use and remix](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#free-to-remix-same-electric-pulse) under CC BY 4.0 |
@@ -1635,6 +1649,8 @@ Making AI pictures takes a strong graphics card, and many people don't have one.
 More kudos means an earlier place in line. They never expire and you may give them away, but [buying or selling them is against the rules](https://github.com/Haidra-Org/haidra-assets/blob/main/docs/kudos.md). Without kudos it still works, you just wait longer.
 
 Our [slop machine](https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms.txt), [membership card](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html) and character card maker use the AI Horde. Every worker that joins makes them faster for all of us.
+
+**Want to run a whole AI model yourself, without a graphics card?** [Kaggle](https://www.kaggle.com/code) and [Google Colab](https://colab.research.google.com) lend you one in the cloud for free. Those are companies, not volunteers. [More about both](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#free-computing-from-volunteers).
 
 ## Decentralized, in sloppy words
 

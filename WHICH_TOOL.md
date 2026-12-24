@@ -11,6 +11,7 @@ A quick guide for people and for AI agents. Links and licence warnings are in [T
 | Cover or thumbnail | Canva | Photopea |
 | One silly picture, no account | Our [slop machine](https://pacslim.github.io/fellowship-of-the-slop-toolkit/) | AI Horde through ArtBot |
 | Many draft images for free | AI Horde through ArtBot | ComfyUI on your own computer |
+| AI model that needs a strong graphics card you don't have | Kaggle | Google Colab |
 | Same character in every picture | Gemini or Grok with a reference sheet | ComfyUI with a trained character model |
 | Still image turned into video | Google Flow or Kling | Wan 2.2 on your own computer |
 | Captions and short clips | CapCut | Descript |

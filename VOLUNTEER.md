@@ -19,6 +19,8 @@ More kudos means an earlier place in line. They never expire and you may give th
 
 Our [slop machine](README.md), [membership card](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html) and character card maker use the AI Horde. Every worker that joins makes them faster for all of us.
 
+**Want to run a whole AI model yourself, without a graphics card?** [Kaggle](https://www.kaggle.com/code) and [Google Colab](https://colab.research.google.com) lend you one in the cloud for free. Those are companies, not volunteers. [More about both](TOOLS.md#free-computing-from-volunteers).
+
 ## Decentralized, in sloppy words
 
 Picture two ways to get tacos.
