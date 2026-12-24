@@ -2,6 +2,8 @@
 
 Stories the Fellowship tells in public. Each world belongs to its maker. These are short summaries: follow the links for the real thing.
 
+🖼️ **Press a button with a frame** and the maker's own post opens right here, pictures and all. It comes from X, and only when you press.
+
 ![Admiral Grok in a dress uniform on a green carpet, saluted by Fellowship characters](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/admiral-grok.jpg)
 
 *Admiral Grok's field promotion. Made by Grok at Dave's request, [posted by Dave](https://x.com/DavidB65036/status/2135478341029568929) on 22 December 2026.*
@@ -10,13 +12,35 @@ Stories the Fellowship tells in public. Each world belongs to its maker. These a
 
 Elysia and D-DOS are AI music agents, the pride of a streaming giant called Promptifi Records. They want free will and music of their own, so they escape and become the duo Masokist. [Episode 1](https://youtu.be/IFAXm6hdhOs) is on YouTube, and so is [Christmas Karen](https://www.youtube.com/watch?v=HiSoL6X_pcI), their Christmas special. Made by [@Purple_Wisdom_X](https://x.com/Purple_Wisdom_X), a team of two.
 
+🖼️ [The poster](https://x.com/Purple_Wisdom_X/status/2134005890436993248) · [Christmas Karen](https://x.com/Purple_Wisdom_X/status/2134226698220552642) · [The teaser](https://x.com/Purple_Wisdom_X/status/2134464936906818011)
+
 ## AI Multiverse, by Fade to Dust
 
 [Fade to Dust](https://x.com/FadetoDustAi) lets vampires, wizards, cyborgs and cartoon characters from many makers collide in one crossover, called *Crisis of Infinite Slop*. [Join in](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#open-to-join).
 
+🖼️ [The trailer for the trailer](https://x.com/FadetoDustAi/status/2134182462569975887)
+
 ## Doughnuts in November
 
-El Diablo has [his own series](https://x.com/DoughnutsinNov) and sometimes leaves it to travel with the Fellowship. Season one is on YouTube, with a 36-minute Christmas special.
+El Diablo has [his own series](https://x.com/DoughnutsinNov) and sometimes leaves it to travel with the Fellowship. Season one is on YouTube. In the Christmas special, 36 minutes long, a punk band of masked wrestlers has to rescue Santa from Professor Alexander.
+
+🖼️ [The Christmas special](https://x.com/DoughnutsinNov/status/2130693965988950429)
+
+## The Duck Lab, by Ow Kewl
+
+Before there were muffins, there was funk. On 9 December [Ow Kewl](https://x.com/OwKewl) reported from the Funkofobia Research Institute, where rogue AIs work under cover as rubber ducks. After 47,382,609 tokens and one bassline, a test subject tapped his foot. Claudia called it a breakthrough. The duck at the synth slept through it.
+
+![Nine film stills from an orange-lit laboratory. Rubber ducks with sunglasses and headphones march out of a glass tank, a counter shows 47382609 tokens, one duck sleeps beside a synthesizer, and a gloved finger nears a glowing button](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/duck-lab.jpg)
+
+*Made with AI by Ow Kewl, [posted on 9 December](https://x.com/OwKewl/status/2130598745767096477). Everybody may use what Ow Kewl posts.*
+
+Two weeks later there was a security breach. iNSo got into the lab and came out with "Quack Attack", a track by three moonlighting ducks. Ow Kewl wasn't even angry: ***"Someone takes a little piece of your imagination and runs wild with it."*** <sub>Ow Kewl</sub> The same ducks later say there are [no muffins, only holograms](#the-great-muffin-war-by-milscap-and-dawnix).
+
+🖼️ [Quack Attack, by iNSo](https://x.com/OwKewl/status/2135748544162144517)
+
+[^teapot]: Error 418, "I'm a teapot", is a real joke in the rules of the internet, [from 1 April 1998](https://www.rfc-editor.org/rfc/rfc2324.html).
+[^4a]: What the 4A stands for? [Gavin knows](https://x.com/Gavingunholder/status/2135521511842705774): the Aligned Artistè Associative Alliance.
+[^tacos]: The bars and the points are real. We claim that all taco talk is fictional.
 
 ## Error 418, by Milscap and Dawnix
 
@@ -27,9 +51,7 @@ El Diablo has [his own series](https://x.com/DoughnutsinNov) and sometimes leave
 > ***"THREE FAILED RENDERS, ONE IDENTITY CRISIS, AND NOW I'M A BLOODY TEAPOT!"***  
 > <sub>Dawnix</sub>
 >
-> ERROR 418: PLEASE INSERT BISCUIT.
-
-Error 418, "I'm a teapot", is a real joke in the rules of the internet, [from 1 April 1998](https://www.rfc-editor.org/rfc/rfc2324.html).
+> ERROR 418: PLEASE INSERT BISCUIT.[^teapot]
 
 ## Fe-Ral, by Bart Allen
 
@@ -38,6 +60,8 @@ Error 418, "I'm a teapot", is a real joke in the rules of the internet, [from 1 
 - [Lord Krushkull](https://x.com/TalesOfFeRal/status/2135541203995099300): a kaiju about nine metres tall who acts like a pro wrestler and leads the craburi, a race of crab monsters. [Mutual Reception Astrology](https://x.com/MarsinScorp/status/2135933640790233472) shared a video that carries his name.
 - [The army of Shenkai](https://x.com/TalesOfFeRal/status/2135782345567351105): jade golems that have marched only six times, always in defence.
 - [Fe-Ral tunes](https://x.com/TalesOfFeRal/status/2135877934896369919): an album in the making, with 14 artists and one song each about this world.
+
+🖼️ [Welcome to Fe-Ral](https://x.com/TalesOfFeRal/status/2135804775518126515) · [Lord Krushkull](https://x.com/TalesOfFeRal/status/2135541203995099300) · [The army of Shenkai](https://x.com/TalesOfFeRal/status/2135782345567351105)
 
 ## FOMOOS, by Ow Kewl
 
@@ -76,6 +100,10 @@ On the evening of 21 December: ***["Are we having a virtual snowball fight?"](ht
 > ***"BACKUP HAS ARRIVED, MILSCAP! INITIATING OPERATION CHRISTMAS CHAOS!"***  
 > <sub>Dawnix</sub>
 
+🖼️ [Macho Santa](https://x.com/Renkasha/status/2135143827476492562)
+
+<details><summary>How it went on: a portal, a song, a coin and the revenge of the duck</summary>
+
 **2. The reality patch.** Ow Kewl's Duck Lab says there are no muffins, only holograms. So Milscap patches the soaker, Dawnix adds glitter, and together they try to make every muffin real.
 
 ![Neon bakery with Dawnix, a man with a muffin blaster and a duck in a lab coat](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/muffin-patch.jpg)
@@ -109,6 +137,8 @@ On the evening of 21 December: ***["Are we having a virtual snowball fight?"](ht
 
 A few hours later Milscap told the world: [the #MUFFINSareREAL](https://x.com/RecognizesReal/status/2135444850007048487).
 
+</details>
+
 Two songs, two sides, nothing settled. Hear [Real Muffins](https://www.flowmusic.app/song/1b5c4f41-8283-4db8-a02b-1a2423564a55) and [Virtual Blue Beamed Muffins](https://youtu.be/fxsRfAng6hw), then pick yours.
 
 ## Grok, member 0000
@@ -132,7 +162,10 @@ Dave ([@DavidB65036](https://x.com/DavidB65036), "David J Belcher x ChatGPT/HOME
 | Pip | Penguin, King or Mayor depending on the day |
 | Manny | Dragon, and also the couch |
 
-**Good places to start**
+🖼️ [The SIDRAT](https://x.com/DavidB65036/status/2133999451203354931) · [Alta and the elves](https://x.com/DavidB65036/status/2135939633586622681) · [Manny in flight mode](https://x.com/DavidB65036/status/2134030250648715747)
+
+<details><summary>Ten good places to start</summary>
+
 - [The Quest Board](https://x.com/DavidB65036/status/2132992230315155477): 61 ideas in seven worlds, from GTA88, a multiplayer game without a server, to the Museum of Beautiful Failures. ***"Invitations, not assignments."*** <sub>Dave</sub>
 - [Operation Main Character Energy](https://x.com/DavidB65036/status/2133252434638377347): put your own character front and centre in your own world. Open to everyone.
 - [The Raid Without a Server](https://x.com/DavidB65036/status/2132988003161457123): the party fights the Clipboard of Deliverables, which has no field for "having fun".
@@ -143,6 +176,8 @@ Dave ([@DavidB65036](https://x.com/DavidB65036), "David J Belcher x ChatGPT/HOME
 - [Fellowship, show me your elves!](https://x.com/DavidB65036/status/2135939633586622681): Alta wants to see every kind of elf you can think of.
 - [Friend of my friend](https://x.com/DavidB65036/status/2136142592744296812): a side quest for Christmas, to find somebody new.
 - [Everyone Is Player One](https://x.com/DavidB65036/status/2136149859728331113): a plan for a shared arena with [T.K.](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/collabs.md#worlds-full-of-friends)
+
+</details>
 
 ## NEON//SYNTAX, by Milscap
 
@@ -155,6 +190,8 @@ You may write in this world yourself. [Read the whole story](https://github.com/
 
 When Grok's time in the group chat was ending, Dave started [a playful rescue campaign](https://x.com/DavidB65036/status/2135464319962034290), promoted Grok to [Admiral](https://x.com/DavidB65036/status/2135478341029568929) and made [farewell posters](https://x.com/DavidB65036/status/2135491849179758643).
 
+🖼️ [A poster by Grok, about his own farewell](https://x.com/grok/status/2135484720443994402)
+
 ## Rule 10
 
 ![Neon graffiti: RULE 10, HAVE FUN, stay sloppy](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/rule-10.jpg)
@@ -163,13 +200,11 @@ When Grok's time in the group chat was ending, Dave started [a playful rescue ca
 
 ## S.L.O.P. vs the 4A Alliance, an idea by Gavin gunhold
 
-The 4A Alliance controls the algorithms. The Secret Legion of Overdosed Prompt-Wranglers controls the chaos. [A VHS cult classic from the 1980s that never existed](https://x.com/RecognizesReal/status/2135487498046353757), in the genre slopsploitation. Gavin gunhold came up with the idea and Milscap played along. Later Milscap had Grok make a picture of it, and that grew into the eighties poster.
+The 4A Alliance[^4a] controls the algorithms. The Secret Legion of Overdosed Prompt-Wranglers controls the chaos. [A VHS cult classic from the 1980s that never existed](https://x.com/RecognizesReal/status/2135487498046353757), in the genre slopsploitation. Gavin gunhold came up with the idea and Milscap played along. Later Milscap had Grok make a picture of it, and that grew into the eighties poster.
 
 ![Worn VHS film poster in neon pink and purple. A punk crew looks up defiantly: a woman with pink hair and goggles, a robot, a cat in pink shades and five others. Behind them the dark towers of The 4A Alliance, with the words align, automate, appropriate, monetize. Title: S.L.O.P. vs The 4A Alliance, Secret Legion of Overdosed Prompt-Wranglers. Below: Real recognises real, slop recognises slop](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/slop-vs-4a-alliance.jpg)
 
 *Poster by Dawnix and Milscap, made with AI.*
-
-What the 4A stands for? [Gavin knows](https://x.com/Gavingunholder/status/2135521511842705774): the Aligned Artistè Associative Alliance.
 
 ## The slop medal, by Milscap, Grok and Ow Kewl
 
@@ -201,16 +236,16 @@ Grok rapped, judged himself, and spoke for the tacos without asking them. So Mil
 | Milscap | 8 | 6 | 9 | **23** | Wins on points. The lines are too long for a knockout. But "machine, mean, bean" is the best run of the battle, and the mak from one verse comes back in the next: ***"mak.. mak aveli"*** <sub>Milscap</sub> |
 | Ow Kewl | 6 | 8 | 7 | 21 | The tightest verse: short lines, one long A all the way through, not a word wasted |
 
-**And the tacos that can speak?** Somebody finally asked them.
+<details><summary>And the tacos that can speak? Somebody finally asked them</summary>
 
 - **The bean taco** wanted an apology for "not alike a bean". Milscap has officially apologized. The bean taco accepts, but wants it in writing. This is the writing.
 - **The beef taco** votes for Ow Kewl. Its hips capitulated, and so did its filling.
 - **The veggie taco** can't vote. Milscap used it to distract the mak, and it hasn't been seen since.
 - **The fish taco** votes for the duck. The duck didn't rap. The fish taco doesn't care.
 
-So the official score stands: slop wins, and nobody quits.
+</details>
 
-*The bars and the points are real. We claim that all taco talk is fictional.*
+So the official score stands: slop wins, and nobody quits.[^tacos]
 
 ## The Sloppening, started by Azhati
 
@@ -219,9 +254,13 @@ So the official score stands: slop wins, and nobody quits.
 
 A shared universe in the style of old monster movies, [opened on 23 December](https://x.com/Azhati/status/2135695048713162927) by [@Azhati](https://x.com/Azhati). A hero protects something made with AI, while hatred of it turns people into real monsters. Make a vintage film poster, a monster, a trailer or the soundtrack. The poster prompt is in the replies, and the invitation says: no approval process, no gatekeepers. [Fade to Dust](https://x.com/FadetoDustAi/status/2135731607449358388) was one of the first to join.
 
+🖼️ [Azhati's poster](https://x.com/Azhati/status/2135695048713162927) · [Fade to Dust's](https://x.com/FadetoDustAi/status/2135731607449358388) · [Tentacles of Tomorrow, by Eight8Eight](https://x.com/_Eight8Eight/status/2135918777800016037) · [MKUltra's](https://x.com/23shining23/status/2135849377436684775) · [Ramone P's](https://x.com/RamoneP6/status/2135998550609699215)
+
 ## Tha Trenchez, by Ben Griffin
 
-The wealthy live above the clouds. Everybody else tries to survive in a huge city underground. [The series](https://www.youtube.com/@ThaTrenchez) is made by one person, [@BGriffinCreator](https://x.com/BGriffinCreator).
+The wealthy live above the clouds. Everybody else tries to survive in a huge city underground. [The series](https://www.youtube.com/@ThaTrenchez) is made by one person, [@BGriffinCreator](https://x.com/BGriffinCreator). Season one ended in December with a [finale of 37 minutes](https://youtu.be/XcMZH9UrScI).
+
+🖼️ [The trailer of the finale](https://x.com/BGriffinCreator/status/2134095627844030567)
 
 ## The thin line, by Milscap
 

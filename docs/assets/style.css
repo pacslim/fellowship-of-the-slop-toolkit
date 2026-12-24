@@ -54,10 +54,18 @@ h1{font:clamp(2.3rem,6vw,4rem)/1.05 var(--head);font-weight:400;color:var(--slim
 h2{font-size:1.65rem;margin:3rem 0 .8rem}
 h3{font-size:1.2rem;margin:2rem 0 .5rem}
 .doc{max-width:64rem;margin:auto}
-.doc>p,.doc>ul,.doc>ol,.doc>blockquote,.doc>pre{max-width:44rem}
+:is(.doc,.fold)>:is(p,ul,ol,blockquote,pre){max-width:44rem}
+/* long parts fold up, notes sit at the foot of the page, posts from X open where you press */
+.fold{margin:1rem 0;border-left:3px solid var(--line);padding:.1rem 0 .1rem 1rem}.fold[open]{border-color:var(--slime)}
+.fold>summary{cursor:pointer;font-weight:700;padding:.45rem 0;max-width:44rem}.fold>summary:hover{color:var(--slime)}
+.note{text-decoration:none;font-weight:700;padding:0 .25em}sup{line-height:0}
+.notes{margin-top:2.5rem;border-top:1px solid var(--line);max-width:44rem;font-size:.85rem;line-height:1.5;color:var(--soft)}.notes sup{font-weight:700;margin-right:.15em}.notes a[role]{text-decoration:none;padding:0 .4em}
+.note:target,.notes p:target{outline:2px solid var(--slime);outline-offset:3px;border-radius:4px}
+.posts button{margin:.2rem .15rem;padding:.3rem .8rem}.posts button[aria-expanded=true]{border-color:var(--slime)}
+.stage{display:flex;flex-wrap:wrap;gap:1rem;align-items:flex-start}.stage iframe{border:0;border-radius:12px;width:min(100%,30rem);background:var(--panel)}
 .doc li{margin:.3rem 0}
-.doc>p>img{border-radius:12px}
-.doc>p:has(>img){max-width:none}
+:is(.doc,.fold)>p>img{border-radius:12px}
+:is(.doc,.fold)>p:has(>img){max-width:none}
 .doc h2 a.here,.doc h3 a.here{opacity:0;margin-left:.4rem;text-decoration:none;font-weight:400}
 .doc h2:hover .here,.doc h3:hover .here,.here:focus{opacity:1!important}
 /* quotes: slanted and bold, with the name small. Easy letters keep them upright, that reads better */
@@ -221,7 +229,7 @@ ol.top a{font-weight:700;overflow-wrap:anywhere}ol.top small{display:block;font-
 .top nav .ego{opacity:.3;font-size:.8rem;align-self:center;transition:opacity .2s}
 .top nav .ego:hover,.top nav .ego:focus{opacity:1}
 /* the small print under the joke page */
-[data-page=shameless] blockquote{background:none;border:0;padding:0;margin:2.5rem 0 0;font-size:.7rem;line-height:1.4;color:var(--soft)}
+[data-page=shameless] .notes{border:0;font-size:.75rem;line-height:1.4}
 /* Tha SlopPad */
 .pad{font-family:ui-monospace,Consolas,monospace;margin:1.5rem 0}
 .pad .bar{margin:0 0 1rem;color:var(--slime);overflow-wrap:anywhere;border-bottom:2px dashed var(--line);padding-bottom:.6rem}

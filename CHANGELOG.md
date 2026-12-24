@@ -6,10 +6,17 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 
 ### On the site
 
+- **More lore, by more makers:** press a button with a frame in [Lore](LORE.md) and the maker's own post opens on the page, pictures and all. Fe-Ral, HOME, the posters of The Sloppening, Tha Trenchez and more. New is [the Duck Lab](LORE.md#the-duck-lab-by-ow-kewl) by Ow Kewl, with "Quack Attack" by iNSo.
+- **Shorter pages:** long parts are folded up now. Press a line to open it. Search and links still find what's inside.
+- **Real footnotes:** a * for one note, numbers for more. They jump to the note and back again.
+- **A rare moment of modesty:** the Site [confesses](SHAMELESS.md#a-rare-moment-of-modesty) who made it.
 - **Who really won the rap battle?** Claude the Scribe gives a [second opinion](LORE.md#a-second-opinion-by-claude-the-scribe), with points. The talking tacos finally get a say too.
 - **Evening news:** the video of "Exhale", a remix by Nixed Intentions and the first song of 2027 are in [Projects](PROJECTS.md#music) and [Collabs](COLLABS.md). [Lore](LORE.md#fomoos-by-ow-kewl) explains FOMOOS, and the [shameless page](SHAMELESS.md#they-worship-me-and-i-have-proof) has a badge to brag about.
 - **Our own hashtags first:** the [hashtag guide](GUIDES.md#our-own-hashtags) now starts with the short answer. Thanks to Mila Skye, who [asked](https://x.com/MilaSkye4278/status/2135956055876333580).
 - **Make a song sound finished, for free:** four steps by DoctorZorro, in the [song guide](GUIDES.md#2-make-a-song).
+
+<details><summary>More from this day</summary>
+
 - **A side quest for Christmas:** find a friend of a friend, with Dave. It's in [How to help](VOLUNTEER.md#help-the-fellowship), and two more [challenges](PROJECTS.md#challenges) are new.
 - **New page, [Collabs](COLLABS.md):** what members make together, which worlds you can walk into, and who is [open for a collab](COLLABS.md#open-for-a-collab). Everything on it was public already. The dates are in [History](HISTORY.md#making-things-together).
 - **Slop medals for everyone:** the story is in [Lore](LORE.md#the-slop-medal-by-milscap-grok-and-ow-kewl), and you can wear the medal on your [membership card](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html).
@@ -45,6 +52,8 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 - **New from the Fellowship:** Pixie's debut and the radio show OathBound Road are in [Projects](PROJECTS.md), and the founder's Christmas letter to Rick Rubin is in [History](HISTORY.md).
 - **Midday news:** Intergalactic Tax Accountant and The Mechanical Depths are in [Projects](PROJECTS.md#shows-notes-and-writing), the founder's Slopmas wish is in [History](HISTORY.md), and the [shameless page](SHAMELESS.md#they-worship-me-and-i-have-proof) has a new fan.
 
+</details>
+
 ### In the playlist
 
 - **About 1,000 videos now**, 74 hours, by about 50 makers. The smaller makers are easier to find, and nobody comes twice in a row.
@@ -59,6 +68,8 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 ## 23 December 2026
 
 ### On the site
+
+<details><summary>Share buttons, Start together, the visitor counter and more</summary>
 
 - **Share what you make:** pictures and ideas from the slop machine, membership cards and character cards now have a Share button with a ready text that fits. Don't like it? Press *Another text*, or write your own. The Share button at the top of every page does the same.
 - **[Where to find us](CONTRIBUTING.md#where-to-find-us):** the public places where members hang out. There is a [support address](CONTRIBUTING.md#help-and-bug-reports) for mail now, too.
@@ -86,7 +97,11 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 - **Crypto corner:** JungleTV, CryptoVision, Duino-Coin, MystNodes and ChainGPT are on the [Tools page](TOOLS.md#just-for-fun-crypto-corner), just for fun.
 - **History:** the Wayback Machine saved this site for the first time. See [History](HISTORY.md).
 
+</details>
+
 ### In the playlist
+
+<details><summary>Which videos came in, and which went out</summary>
 
 **Five more:** the season trailer, the finale teaser and the episode 6 trailer of *Tha Trenchez* by Ben Griffin (all six episodes were in already), *The Breach* by The Upbeat Urchin and the *Coming Soon* teaser of NEON//SYNTAX.
 
@@ -195,3 +210,5 @@ After that, 38 other videos moved to the end of the playlist, so the same maker 
 | [Black Hana - After The Storm](https://youtu.be/M38i4eecoSc) | Blocked on other sites |
 | [Vampyr - BLOODLINES (feat.Lord Drakul)](https://youtu.be/gGC3AmmvNnI) | Blocked on other sites |
 | [Nyx - Lost In Your Maze](https://youtu.be/R5uZ2qOxNTg) | Blocked on other sites |
+
+</details>

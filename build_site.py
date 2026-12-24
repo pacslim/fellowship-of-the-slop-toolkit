@@ -141,9 +141,9 @@ def js_json(value):
     return json.dumps(value, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c").replace(">", "\\u003e").replace("&", "\\u0026")
 
 
-# What a page may load: our own files, AI Horde and its picture storage, the charts data, the messages on Tha SlopPad (GitHub) and the YouTube player. The visitor counter joins once it has an address.
+# What a page may load: our own files, AI Horde and its picture storage, the charts data, the messages on Tha SlopPad (GitHub), the YouTube player and posts from X. The visitor counter joins once it has an address.
 CSP = ("default-src 'self'; script-src 'self' {scripts}; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; "
-       "font-src 'self' data:; media-src 'self' data: blob:; connect-src {connect}; frame-src 'self' https://www.youtube-nocookie.com; "
+       "font-src 'self' data:; media-src 'self' data: blob:; connect-src {connect}; frame-src 'self' https://www.youtube-nocookie.com https://platform.twitter.com; "
        "object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests")
 
 
@@ -156,6 +156,16 @@ def with_csp(page, extra=()):
     hosts = ["'self'", "https://aihorde.net", "https://a223539ccf6caa2d76459c9727d276e6.r2.cloudflarestorage.com", "https://raw.githubusercontent.com", "https://api.github.com"] + ([counter[1]] if counter else [])
     policy = CSP.format(scripts=scripts, connect=" ".join(hosts))
     return page.replace("<head>", '<head>\n<meta http-equiv="Content-Security-Policy" content="' + policy + '">', 1)
+
+
+def number_notes(md):
+    """Footnotes: [^name] in the text and [^name]: words at the end of the file. One note on a page gets a *, more notes get numbers in reading order."""
+    notes = dict(re.findall(r"^\[\^([\w-]+)\]: (.+)\n?", md, re.M))
+    md = re.sub(r"^\[\^[\w-]+\]: .+\n?", "", md, flags=re.M)
+    order = [name for name in re.findall(r"\[\^([\w-]+)\]", md) if name in notes]
+    assert sorted(order) == sorted(notes), f"every footnote needs exactly one place in the text: {order} and {list(notes)}"
+    marks = {name: "*" if len(order) == 1 else str(n) for n, name in enumerate(order, 1)}
+    return re.sub(r"\[\^([\w-]+)\]", lambda m: f"[^{marks[m[1]]}]" if m[1] in marks else m[0], md), [(marks[name], notes[name]) for name in order]
 
 
 def inline(text):
@@ -173,6 +183,7 @@ def inline(text):
     text = re.sub(r"&lt;sub&gt;(.+?)&lt;/sub&gt;", r"<cite>\1</cite>", text)
     text = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", text)
     text = re.sub(r"(?<![\w*])\*([^*]+)\*(?!\w)", r"<em>\1</em>", text)
+    text = re.sub(r"\[\^(\*|\d+)\]", lambda m: f'<sup><a class="note" id="ref-{m[1].replace("*", "1")}" href="#note-{m[1].replace("*", "1")}" role="doc-noteref" aria-label="Note {m[1].replace("*", "1")}">{m[1]}</a></sup>', text)
     while "\0" in text:
         text = re.sub(r"\0(\d+)\0", lambda m: keep[int(m[1])], text)
     # Milscap's name opens the membership card, the X link stays beside it
@@ -180,7 +191,7 @@ def inline(text):
 
 
 def plain(text):
-    return html.unescape(re.sub(r"<[^>]+>", "", inline(text)))
+    return html.unescape(re.sub(r"<[^>]+>", "", inline(re.sub(r"\[\^(\*|\d+)\]", "", text))))
 
 
 def cells(line):
@@ -188,7 +199,7 @@ def cells(line):
 
 
 def render(md, page, index):
-    md = re.sub(r"<!--.*?-->\n?", "", md, flags=re.S)
+    md, notes = number_notes(re.sub(r"<!--.*?-->\n?", "", md, flags=re.S))
     lines, out, i, used, here = md.split("\n"), [], 0, {}, ("", "")
     while i < len(lines):
         s = lines[i]
@@ -207,6 +218,12 @@ def render(md, page, index):
             out.append(f'<h{n} id="{a}">{inline(m[2])}</h{n}>')
             here = (plain(m[2]), a)
             index.append([page, a, here[0], ""])
+            i += 1
+        elif m := re.fullmatch(r"<details><summary>(.+)</summary>", s.strip()):  # long texts fold up: the same words work on GitHub and in the wiki
+            out.append(f'<details class="fold"><summary>{inline(m[1])}</summary>')
+            i += 1
+        elif s.strip() == "</details>":
+            out.append("</details>")
             i += 1
         elif s.startswith("|"):
             j = i
@@ -241,12 +258,20 @@ def render(md, page, index):
             while j < len(lines) and lines[j].strip() and (j == i or not re.match(r"(#|\||>|```|- |\d+\. )", lines[j])):
                 j += 1
             para = " ".join(lines[i:j])
-            out.append(f"<p>{inline(para)}</p>")
+            # a line that starts with this frame holds links to posts on X: app.js turns them into buttons that open the post on the page
+            out.append(f'<p class="posts">{inline(para)}</p>' if para.startswith("\U0001f5bc") else f"<p>{inline(para)}</p>")
             if not para.startswith("!"):
                 index.append([page, here[1], here[0], plain(para)])
             i = j
         else:
             i += 1
+    if notes:
+        out.append('<section class="notes" role="doc-endnotes" aria-label="Notes">')
+        for mark, words in notes:
+            n = mark.replace("*", "1")
+            out.append(f'<p id="note-{n}"><sup>{mark}</sup>{inline(words)} <a href="#ref-{n}" role="doc-backlink" aria-label="Back to the text">\u21a9\ufe0e</a></p>')
+            index.append([page, f"note-{n}", "Note", plain(words)])
+        out.append("</section>")
     return "\n".join(out)
 
 

@@ -32,7 +32,7 @@ function go() {
     $$('#menu a').forEach(a => a.getAttribute('href') === page + '.html' ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
     menu.classList.remove('open'); burger.setAttribute('aria-expanded', false);
   }
-  const to = spot && document.getElementById(spot); to ? to.scrollIntoView() : scrollTo(0, 0);
+  const to = spot && document.getElementById(spot); to?.closest('details')?.setAttribute('open', ''); to ? to.scrollIntoView() : scrollTo(0, 0);
 }
 addEventListener('click', e => {
   const a = e.target.closest('a[href]'); if (!a) return;

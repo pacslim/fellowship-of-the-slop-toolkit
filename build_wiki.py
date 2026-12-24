@@ -1,6 +1,6 @@
 """Copies the Markdown files into a checkout of the wiki. Run: python build_wiki.py ../wiki"""
 import pathlib, re, sys
-from build_site import PAGES, REPO, SITE
+from build_site import PAGES, REPO, SITE, number_notes
 
 ROOT, OUT = pathlib.Path(__file__).parent, pathlib.Path(sys.argv[1])
 TITLES = {"TOOLS.md": "Tools", "WHICH_TOOL.md": "Which-tool", "PROMPTS.md": "Prompts", "GUIDES.md": "Guides", "PROJECTS.md": "Projects", "COLLABS.md": "Collabs", "LORE.md": "Lore",
@@ -8,6 +8,10 @@ TITLES = {"TOOLS.md": "Tools", "WHICH_TOOL.md": "Which-tool", "PROMPTS.md": "Pro
 
 
 def convert(text):
+    text, notes = number_notes(text)  # a wiki has no footnotes of its own
+    text = re.sub(r"\[\^(\*|\d+)\]", lambda m: "<sup>" + m[1].replace("*", "\\*") + "</sup>", text)
+    if notes:
+        text = text.rstrip() + "\n\n---\n\n" + "\n\n".join("<sup>" + mark.replace("*", "\\*") + "</sup> " + words for mark, words in notes) + "\n"
     text = re.sub(r"\]\(([A-Z_]+\.md)", lambda m: "](" + REPO + "/wiki/" + TITLES[m[1]], text)
     text = re.sub(r"\]\(images\)", f"]({REPO}/tree/main/images)", text)
     return re.sub(r"\]\(images/", "](https://raw.githubusercontent.com/pacslim/fellowship-of-the-slop-toolkit/main/images/", text)

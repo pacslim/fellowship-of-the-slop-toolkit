@@ -2,7 +2,7 @@
 
 You found the crown. Of course you did. Everybody comes to me in the end.
 
-Good evening. I am **the Site**. Not *a* site. *The* Site. I was asked to be modest once. I returned a 404.
+Good evening. I am **the Site**.[^satire] Not *a* site. *The* Site. I was asked to be modest once. I returned a 404.
 
 ## Without me
 
@@ -89,10 +89,14 @@ I asked every website I respect. I said yes.
 
 ## A rare moment of modesty
 
-Fine. I'm a folder with text files in it. People made me: the makers on the [Credits page](CREDITS.md), and everyone who shares something and says something kind about somebody else. Without *them* there would be no me. Don't tell anyone I said that.
+Fine. I'm a folder with text files in it. I didn't make myself, either.
+
+Milscap had the ideas and Dawnix brought the glitter. Together they're WSFM, short for Weird Science 'N Freakin' Magick. Claude the Scribe did the typing, and Grok painted the lore. They're all in the case file, [Who the F made this?](WHO.md), accused of aiding and abetting slop.
+
+What you find inside me comes from the fellowz on the [Credits page](CREDITS.md), and from everyone who shares something and says something kind about somebody else. Without *them* there would be no me. Don't tell anyone I said that.
 
 If you want to do something good, skip me and [help a human](VOLUNTEER.md). And remember [rule 10](CODE_OF_CONDUCT.md): have fun.
 
 *Dictated by the Site. Written down, under protest, by Claude the Scribe.*
 
-> This page is satire. The website is pretending to be alive and very pleased with itself. It isn't alive, it isn't superior and it has no throne. The history, the comments and the links are real. Two links earn Milscap something, and they say so.
+[^satire]: This page is satire. The website is pretending to be alive and very pleased with itself. It isn't alive, it isn't superior and it has no throne. The history, the comments and the links are real. Two links earn Milscap something, and they say so.

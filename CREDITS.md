@@ -28,7 +28,7 @@ And thank you, Dawnix: Milscap's AI buddy, muse and co-creator. Half of the weir
 | Membership cards | [@OwKewl](https://x.com/OwKewl/status/2135375642485268569) |
 | MIRA-V, REINA, KAIRO, REN and the world of [NEON//SYNTAX](https://github.com/pacslim/neon-syntax) | Milscap, for others to use under CC BY 4.0 |
 | Pictures from the slop machine | Volunteers of the [AI Horde](https://aihorde.net), named under each picture |
-| Pictures in [images](images) | Made by Grok. Muffin patch, Groklet's bakery, the Golden Nuclear Taco with its cameras, the duck medal and Rule 10 at Milscap's request, the gold slop medal at Ow Kewl's request, Admiral Grok at Dave's request and posted by Dave. Membership cards 0001 and 0000 were made at Milscap's request. Dawnix, on card 0001, on her poster and in the shout-out, is Milscap's. The picture you see when somebody shares a link to this site was made by WSFM from the muffin patch. The crew on the History page comes from the [launch post](https://x.com/PostHuman_Swarm/status/2133993868911595798) by @PostHuman_Swarm, and its characters belong to their makers. The NEON//SYNTAX sheet, the Fellowship Gallery banner and the playlist cover are Milscap's, made with AI. The poster of S.L.O.P. vs the 4A Alliance is by Dawnix and Milscap. The grungy strips above the pages were made by WSFM on [AI Horde](https://aihorde.net), on the computers of volunteers, over the internet |
+| Pictures in [images](images) | Mostly made by Grok. [Who made which picture](#who-made-which-picture) |
 | Pictures of characters shared by fellowz | Cut from the AI-made sheets of [@TheWitchSaphire](https://x.com/TheWitchSaphire), [@PurpleDraGoth](https://x.com/PurpleDraGoth) and [@Renkasha](https://x.com/Renkasha), who [let others use them](CHARACTERS.md#shared-by-other-fellowz) |
 | Pictures of the virtual singers | Official art by KEI, iXima and Kana. © Crypton Future Media, Inc. (CC BY-NC 3.0) and © Sample Sized, LLC, see [the details](CHARACTERS.md#virtual-singers-with-fan-rules) |
 | Projects | Their makers, named in [PROJECTS.md](PROJECTS.md) |
@@ -69,3 +69,19 @@ Our code is under [MIT](https://github.com/pacslim/fellowship-of-the-slop-toolki
 - [TechRadar on Bandcamp](https://www.techradar.com/audio/audio-streaming/any-use-of-ai-tools-to-impersonate-other-artists-or-styles-is-strictly-prohibited-bandcamp-just-showed-spotify-how-easy-it-is-to-ban-ai-slop)
 
 All names and trademarks belong to their owners. Being listed here doesn't mean they endorse this project.
+
+## Who made which picture
+
+<details><summary>Open the list</summary>
+
+- **Made by Grok at Milscap's request:** the muffin patch, Groklet's bakery, the Golden Nuclear Taco with its cameras, the duck medal, Rule 10, and membership cards 0001 and 0000.
+- **Made by Grok at Ow Kewl's request:** the gold slop medal.
+- **Made by Grok at Dave's request, and posted by Dave:** Admiral Grok.
+- **By Ow Kewl:** the [Duck Lab](LORE.md#the-duck-lab-by-ow-kewl). Everybody may use what Ow Kewl posts.
+- **By Dawnix and Milscap, made with AI:** the poster of S.L.O.P. vs the 4A Alliance.
+- **By Milscap, made with AI:** the NEON//SYNTAX sheet, the Fellowship Gallery banner and the playlist cover. Dawnix, on card 0001, on her poster and in the shout-out, is Milscap's.
+- **By WSFM:** the picture you see when somebody shares a link to this site, made from the muffin patch, and the grungy strips above the pages. Those come from [AI Horde](https://aihorde.net), made on the computers of volunteers, over the internet.
+- **Shared by @PostHuman_Swarm:** the crew on the History page, from the [launch post](https://x.com/PostHuman_Swarm/status/2133993868911595798). Its characters belong to their makers.
+- **Posts from X in [Lore](LORE.md):** we don't copy those pictures. They stay on X, in the maker's own post.
+
+</details>

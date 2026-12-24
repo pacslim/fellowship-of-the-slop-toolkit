@@ -13,6 +13,7 @@ How a chain of character pictures on X became THE FELLOWSHIP OF THE SLOP, Decemb
 | 20 Nov | [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) describes the project as a musical universe rather than a band, with virtual artists such as XIRON DARKSTAR and PANDORA PARALLEL | [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) |
 | 3 Dec | A tips thread for making AI music, and a challenge to name the best song by *another* creator | [tips](https://x.com/PostHuman_Swarm/status/2128487191147946293), [challenge](https://x.com/PostHuman_Swarm/status/2128423747480613205) |
 | 6–7 Dec | Plans for an underground AI music chart | [chart idea](https://x.com/PostHuman_Swarm/status/2129726453830869481), [weekly chart](https://x.com/PostHuman_Swarm/status/2129904116289753466) |
+| 9 Dec | Ow Kewl reports from a laboratory where rogue AIs work under cover as rubber ducks. Nobody knows yet how far those ducks will go | [post](https://x.com/OwKewl/status/2130598745767096477), [the Duck Lab](LORE.md#the-duck-lab-by-ow-kewl) |
 
 ## 15 December: the birth
 
@@ -26,6 +27,10 @@ How a chain of character pictures on X became THE FELLOWSHIP OF THE SLOP, Decemb
 
 ## The first week
 
+Press a line to open those days.
+
+<details><summary>16 to 20 December: Groklet joins, the group chat opens, and suddenly there are 150 of us</summary>
+
 | Date | What happened | Source |
 |---|---|---|
 | 16 Dec | Groklet, Grok's little self, joins the picture | [post](https://x.com/PostHuman_Swarm/status/2133000814251626735) |
@@ -37,7 +42,15 @@ How a chain of character pictures on X became THE FELLOWSHIP OF THE SLOP, Decemb
 | 18 Dec | Three hours after the launch, Polymarket posts that X is investigating "AI slop" accounts with hundreds of thousands of followers. Not us: we had about a hundred members and a taco | [post](https://x.com/Polymarket/status/2134043779082359024) |
 | 19 Dec | 123 members. Call for a weekly community Top 10 | [members](https://x.com/PostHuman_Swarm/status/2134095236573880572), [Top 10](https://x.com/PostHuman_Swarm/status/2134329465413013679) |
 | 19 Dec | Fade to Dust opens the AI Multiverse crossover to everyone's characters | [post](https://x.com/FadetoDustAi/status/2134182462569975887) |
+| 19 Dec | Ben Griffin shows the trailer of the season finale of Tha Trenchez, 37 minutes made by one person | [post](https://x.com/BGriffinCreator/status/2134095627844030567) |
 | 20 Dec | Between 140 and 150 members | [post](https://x.com/PostHuman_Swarm/status/2134667137226830306) |
+
+</details>
+
+<details><summary>21 and 22 December: muffins fly, membership cards appear, and Grok becomes an admiral</summary>
+
+| Date | What happened | Source |
+|---|---|---|
 | 21 Dec | Milscap ([@RecognizesReal](https://x.com/RecognizesReal)) starts the Fellowship Gallery, a feed with only AI makers | [list](https://x.com/i/lists/2135037124755730730) |
 | 21 Dec | Dawnix and Milscap send a shout-out to all members: ***"We see you. We celebrate you."*** <sub>Dawnix and Milscap</sub> Tag everyone at once? That ***"would melt the timeline"*** <sub>Grok</sub>, so Milscap starts tagging by hand | [post](https://x.com/RecognizesReal/status/2134977336395084004) |
 | 21 Dec | ***"Are we having a virtual snowball fight?"*** <sub>Ow Kewl</sub> By midnight it is [the Great Muffin War](LORE.md#the-great-muffin-war-by-milscap-and-dawnix), with a song by NEON//SYNTAX. The next day Ow Kewl answers with his own | [question](https://x.com/OwKewl/status/2135105857641742814), [Milscap](https://x.com/RecognizesReal/status/2135444850007048487), [Ow Kewl](https://youtu.be/fxsRfAng6hw) |
@@ -46,6 +59,13 @@ How a chain of character pictures on X became THE FELLOWSHIP OF THE SLOP, Decemb
 | 22 Dec | Membership cards by [@OwKewl](https://x.com/OwKewl) | [post](https://x.com/OwKewl/status/2135375642485268569) |
 | 22 Dec | "Operation Save Grok", Admiral Grok and a farewell poster by Dave | [save](https://x.com/DavidB65036/status/2135464319962034290), [admiral](https://x.com/DavidB65036/status/2135478341029568929), [farewell](https://x.com/DavidB65036/status/2135484424724828275) |
 | 22 Dec | Gavin gunhold dreams up S.L.O.P. vs the 4A Alliance, and at 21:27 Milscap posts the poster of a VHS film that never existed | [post](https://x.com/RecognizesReal/status/2135487498046353757), [poster](LORE.md#slop-vs-the-4a-alliance-an-idea-by-gavin-gunhold) |
+
+</details>
+
+**23 and 24 December**
+
+| Date | What happened | Source |
+|---|---|---|
 | 23 Dec | The Wayback Machine saves the toolkit site for the first time, at 07:46. Now the Fellowship is part of web history | [first copy](https://web.archive.org/web/20261223074659/https://pacslim.github.io/fellowship-of-the-slop-toolkit/), [all copies](https://web.archive.org/web/20260000000000*/https://pacslim.github.io/fellowship-of-the-slop-toolkit/) |
 | 23 Dec | Grok makes membership card 0001 for Milscap and 0000 for himself | [cards](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html#milscap) |
 | 23 Dec | ***"THE SLOPPENING HAS BEGUN!"*** <sub>[@Azhati](https://x.com/Azhati)</sub> At 11:12 a shared monster-movie universe opens to everyone | [post](https://x.com/Azhati/status/2135695048713162927) |
@@ -82,6 +102,7 @@ The slop was the start. Then people began to make things with each other. All of
 | 22 Dec | "Crushing Pressure" by Void AI Studios and Meloni | [post](https://x.com/voidaistudios/status/2135275157795311886) |
 | 22 Dec | Mr. Loco and nimentrix turn a rap album into a comic, Rap Matrix Chronicles | [post](https://x.com/locdasmoke/status/2135499588337537120) |
 | 23 Dec | "Who Is Looking?": music by Caps NL and Ow Kewl, visuals by Ginger Unleashed | [post](https://x.com/Unhinginger/status/2135633577400230316) |
+| 23 Dec | iNSo breaks into Ow Kewl's [Duck Lab](LORE.md#the-duck-lab-by-ow-kewl) and comes out with "Quack Attack" | [post](https://x.com/OwKewl/status/2135748544162144517) |
 | 23 Dec | "All he wanted was to be part of their Christmas", a short film by Void AI Studios and art_muse | [post](https://x.com/voidaistudios/status/2135701693908291816) |
 | 24 Dec | "No Permission": music by Pixi, video by Nisha and Void AI Studios | [post](https://x.com/nishaaiceo/status/2135963322319339903) |
 | 24 Dec | Nixed Intentions remixes a song by Pixie. ***"I love working with you."*** <sub>Nixed Intentions</sub> | [post](https://x.com/pixieofficially/status/2136134392947089907) |
@@ -89,7 +110,12 @@ The slop was the start. Then people began to make things with each other. All of
 
 ## The first names
 
-The recap of 16 December names these makers, here from A to Z:
+The recap of 16 December names 18 makers.
+
+<details><summary>All the names, from A to Z</summary>
+
 [@999gazmain](https://x.com/999gazmain), [@Beanakobot](https://x.com/Beanakobot), [@BossmanCom74811](https://x.com/BossmanCom74811), [@CodeOfLuna](https://x.com/CodeOfLuna), [@ComedyCromeWiz](https://x.com/ComedyCromeWiz), [@DavidB65036](https://x.com/DavidB65036), [@DoughnutsinNov](https://x.com/DoughnutsinNov), [@GodsWolf222](https://x.com/GodsWolf222), [@grok](https://x.com/grok), [@NullAngelAudio](https://x.com/NullAngelAudio), [@PandoraParallel](https://x.com/PandoraParallel), [@rinalin48650156](https://x.com/rinalin48650156), [@Seraphinesongs](https://x.com/Seraphinesongs), [@SilkyWingAI](https://x.com/SilkyWingAI), [@STFUnion](https://x.com/STFUnion) and [@theXoCillian](https://x.com/theXoCillian). [@Azhati](https://x.com/Azhati) was [added soon after](https://x.com/PostHuman_Swarm/status/2133208211851272545).
+
+</details>
 
 Is a date wrong, or is your part missing? [Tell us](CONTRIBUTING.md).

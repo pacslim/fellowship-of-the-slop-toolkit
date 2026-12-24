@@ -79,6 +79,8 @@ These famous singers belong to companies, not to the Fellowship. Their owners al
 
 **About these pictures:** they are the official art, cropped by us. Hatsune Miku, Kagamine Rin, Kagamine Len and Megurine Luka are drawn by KEI, KAITO and MEIKO by iXima. Those six come from [piapro.net](https://piapro.net/intl/en_character.html), © Crypton Future Media, Inc., licensed under [CC BY-NC 3.0](https://creativecommons.org/licenses/by-nc/3.0/). Po-uta is drawn by Kana, © Sample Sized, LLC, from [vocaloid.com](https://www.vocaloid.com/en/products/show/v6vb_po-uta_en). VOCALOID is a registered trademark of Yamaha Corporation. These companies have nothing to do with this site.
 
+<details><summary>What you may and may not do with them, per company</summary>
+
 **The six from Crypton**
 
 - **Yes:** make your own art and share it for free, with credit. Their original pictures are under CC BY-NC 3.0, so link that licence too if you use or change one.
@@ -93,6 +95,8 @@ These famous singers belong to companies, not to the Fellowship. Their owners al
 - **Ask first:** anything commercial, or use by a company or organisation.
 - **No:** mocking Porter Robinson, or linking Po-uta to tobacco, alcohol, drugs, firearms, feminine hygiene, pornography, politics, social causes or religion.
 - Read the [terms](https://s3.ap-northeast-1.amazonaws.com/download.vocaloid/guideline/Character_Guidelines_Po-uta%28ENG%29v1.pdf) and the [product page](https://www.vocaloid.com/en/products/show/v6vb_po-uta_en).
+
+</details>
 
 **And AI art?** The rules above don't mention it, so it is neither named as allowed nor banned. Say that your picture is made with AI. On Crypton's own site piapro, works made mostly with AI [must go in the category "AI生成"](https://ch.piapro.jp/creator/2023/11/fr2311102) (AI-generated).
 

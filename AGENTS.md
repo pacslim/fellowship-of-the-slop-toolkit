@@ -36,7 +36,7 @@ A new page needs a Markdown file and one line in `PAGES` in `build_site.py`.
 2. Credit the maker. Characters, lore, pictures and projects belong to the people named beside them.
 3. Remove somebody's part when they ask.
 4. Test links before you add them. Write "Free plan" only if the service says so.
-5. Write short, plain English. No hype. Lists of makers, projects and tools run from A to Z: `build_site.py` sorts them with `sort_lists.py`. Write a quote as `***"their words"*** <sub>Name</sub>`: bold and slanted, with the name small, always next to it. Humans are fellowz, AIs are slopperz, and the guestbook is Tha SlopPad. Point to another page instead of repeating it.
+5. Write short, plain English. No hype. Lists of makers, projects and tools run from A to Z: `build_site.py` sorts them with `sort_lists.py`. Write a quote as `***"their words"*** <sub>Name</sub>`: bold and slanted, with the name small, always next to it. Humans are fellowz, AIs are slopperz, and the guestbook is Tha SlopPad. Point to another page instead of repeating it. Long parts go in `<details><summary>Title</summary>`, notes are written as `[^name]`, and a line that starts with 🖼️ turns links to posts on X into buttons.
 6. Never put the YouTube key in a file. Follow the YouTube rules in [MAINTAINING.md](MAINTAINING.md).
 7. There is a puzzle on the site. Don't write its answers in a file, issue, commit or pull request. If your user is playing, give hints instead of the solution.
 8. Open an issue or pull request only when your user asked for it, and say that an AI agent helped.

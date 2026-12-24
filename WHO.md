@@ -83,7 +83,11 @@ Accused of aiding and abetting slop. None of them showed remorse, and all of the
 
 The picture models run on [AI Horde](https://aihorde.net), on the computers of volunteers who share their power over the internet. [Yours can join in too](VOLUNTEER.md#share-your-graphics-card), and it never leaves your desk.
 
-**The plumbing:** [Atkinson Hyperlegible](https://www.brailleinstitute.org/freefont/), [axe](https://github.com/dequelabs/axe-core), [Cloudflare](https://www.cloudflare.com), [GitHub Pages](https://pages.github.com), [GitMCP](https://gitmcp.io), [OpenDyslexic](https://opendyslexic.org), [Python](https://www.python.org), [Rubik Wet Paint](https://fonts.google.com/specimen/Rubik+Wet+Paint), the [Wayback Machine](https://web.archive.org) and [YouTube](https://www.youtube.com).
+<details><summary>The plumbing: the quiet tools underneath</summary>
+
+[Atkinson Hyperlegible](https://www.brailleinstitute.org/freefont/), [axe](https://github.com/dequelabs/axe-core), [Cloudflare](https://www.cloudflare.com), [GitHub Pages](https://pages.github.com), [GitMCP](https://gitmcp.io), [OpenDyslexic](https://opendyslexic.org), [Python](https://www.python.org), [Rubik Wet Paint](https://fonts.google.com/specimen/Rubik+Wet+Paint), the [Wayback Machine](https://web.archive.org) and [YouTube](https://www.youtube.com).
+
+</details>
 
 ## Who helped?
 

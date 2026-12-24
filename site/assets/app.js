@@ -162,6 +162,20 @@ function initPage() {
     if (own) { box.className = 'own'; box.placeholder = box.ariaLabel = own[1] === 'text' ? 'Paste your text here, then press Copy prompt' : 'Describe your picture here, then press Copy prompt'; p.before(box); box.oninput = () => $('code', p).textContent = box.value.trim() ? fillIn(text, box.value) : text }
     b.onclick = () => copy(own ? fillIn(text, box.value) : text, b);
   });
+  // a line that starts with a frame holds links to posts on X. A press opens the post right here, X hears nothing before that. In the offline file they stay links
+  if (!window.OFFLINE && location.protocol !== 'file:') $$('.posts').forEach(p => {
+    const links = $$('a', p), stage = document.createElement('div'); stage.className = 'stage'; p.after(stage);
+    links.forEach(a => {
+      const b = document.createElement('button'), id = a.href.match(/status\/(\d+)/)[1]; b.type = 'button'; b.textContent = a.textContent; b.setAttribute('aria-expanded', false); a.replaceWith(b);
+      b.onclick = () => {
+        const open = $(`[data-post="${id}"]`, stage); b.setAttribute('aria-expanded', !open); if (open) return stage.replaceChildren(...[...stage.children].filter(f => f !== open));
+        const f = document.createElement('iframe'); f.dataset.post = id; f.title = b.textContent + ', a post on X'; f.loading = 'lazy'; f.height = 480; f.scrolling = 'no'; f.allow = 'fullscreen';
+        f.src = `https://platform.twitter.com/embed/Tweet.html?id=${id}&dnt=true&theme=${getComputedStyle(root).colorScheme}`; stage.append(f);
+      };
+    });
+    [...p.childNodes].forEach(n => { if (links.length && n.nodeType === 3) n.textContent = n.textContent.replace(' · ', ' ') });
+    if (!links.length) { const b = document.createElement('button'); b.type = 'button'; b.textContent = 'Open them all'; p.append(' ', b); b.onclick = () => { $$('.fold:has(.posts)').forEach(d => d.open = true); $$('.posts [aria-expanded=false]').forEach(x => x.click()); b.hidden = true } }
+  });
   $$('.doc h2[id], .doc h3[id]').forEach(h => {
     const a = document.createElement('a'); a.href = '#' + h.id; a.className = 'here'; a.textContent = '#';
     a.setAttribute('aria-label', 'Link to ' + h.textContent); h.append(a);
@@ -470,3 +484,13 @@ function initPage() {
   }
 }
 if (!window.OFFLINE) initPage();
+
+// a link to something inside a fold-out opens it first
+const unfold = () => { const to = location.hash[1] && document.getElementById(decodeURI(location.hash.slice(1))), d = to && to.closest('details'); if (d && !d.open) { d.open = true; to.scrollIntoView() } };
+if (!window.OFFLINE) { unfold(); addEventListener('hashchange', unfold) }
+// posts from X tell how tall they are
+addEventListener('message', e => {
+  if (e.origin !== 'https://platform.twitter.com') return;
+  const m = e.data && e.data['twttr.embed'], h = m && m.method === 'twttr.private.resize' && Number(m.params?.[0]?.height);
+  if (h > 0 && h < 5000) $$('.stage iframe').forEach(f => { if (f.contentWindow === e.source) f.height = Math.ceil(h) });
+});
