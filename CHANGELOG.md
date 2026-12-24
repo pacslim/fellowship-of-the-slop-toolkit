@@ -66,7 +66,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 - **Visitor counter** at the bottom of the page: fellowz are humans, slopperz are AIs. It only keeps totals.
 - **Safer picture maker:** pages may only fetch AI Horde pictures from the one address AI Horde uses.
 - **This page**, so you can see what changed and why.
-- **[How to help](VOLUNTEER.md):** a new page about free computing from volunteers, how to share your graphics card, privacy in sloppy words, and small ways to help the Fellowship.
+- **[How to help](VOLUNTEER.md):** a new page about free computing from volunteers, how to share the power of your graphics card online, privacy in sloppy words, and small ways to help the Fellowship.
 - **Hashtags for beginners**, with the tags that at least two members use, are in the [promotion guide](GUIDES.md#hashtags-for-beginners).
 - **NEON//SYNTAX:** their music video and their Coming Soon teaser are now on the [Characters page](CHARACTERS.md#free-to-use) too.
 - **Virtual singers:** Hatsune Miku, the five other Crypton singers and Po-uta are on the [Characters page](CHARACTERS.md#virtual-singers-with-fan-rules), with their official pictures and what their owners allow.

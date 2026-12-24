@@ -159,7 +159,7 @@ Put them in one shared folder and give them simple rules.
 
 1. Register for free at [aihorde.net](https://aihorde.net). Without an account you wait longest.
 2. Send one job at a time.
-3. Points, called kudos, give you priority. You earn them by helping, for example by sharing your graphics card.
+3. Points, called kudos, give you priority. You earn them by helping, for example by letting your computer make pictures for others.
 4. Check the licence of the model you picked.
 5. Never publish your API key.
 6. Pictures made without an account are shared, with their prompt, with [LAION](https://laion.ai/about/), a non-profit that makes open datasets for AI research.

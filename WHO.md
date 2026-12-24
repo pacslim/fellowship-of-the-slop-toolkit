@@ -32,7 +32,7 @@ People who make things with AI and are kind about it. [@PostHuman_Swarm](https:/
 
 ## Who the F pays for this?
 
-No ads, no shop, no membership fee. The site runs on free services, borrowed graphics cards and stubbornness. Links marked **affiliate** or **referral** may give Milscap a small reward. You pay nothing extra. No brand on this page paid to be here.
+No ads, no shop, no membership fee. The site runs on free services, the computers of kind strangers on the internet, and stubbornness. Links marked **affiliate** or **referral** may give Milscap a small reward. You pay nothing extra. No brand on this page paid to be here.
 
 ## What else did they make?
 
@@ -79,7 +79,7 @@ Free, all of it. More about the apps is in [Tools](TOOLS.md#our-own-free-tools).
 | [Grok](https://grok.com) | [xAI](https://x.ai) | Lore pictures, and the start of our tool list |
 | [Juggernaut XL](https://huggingface.co/RunDiffusion/Juggernaut-XL-v9) | [RunDiffusion](https://rundiffusion.com) | The picture maker |
 
-The picture models run on [AI Horde](https://aihorde.net), on graphics cards lent by volunteers. You can [lend yours too](VOLUNTEER.md).
+The picture models run on [AI Horde](https://aihorde.net), on the computers of volunteers who share their power over the internet. [Yours can join in too](VOLUNTEER.md#share-your-graphics-card), and it never leaves your desk.
 
 **The plumbing:** [Atkinson Hyperlegible](https://www.brailleinstitute.org/freefont/), [axe](https://github.com/dequelabs/axe-core), [Cloudflare](https://www.cloudflare.com), [GitHub Pages](https://pages.github.com), [GitMCP](https://gitmcp.io), [OpenDyslexic](https://opendyslexic.org), [Python](https://www.python.org), [Rubik Wet Paint](https://fonts.google.com/specimen/Rubik+Wet+Paint), the [Wayback Machine](https://web.archive.org) and [YouTube](https://www.youtube.com).
 

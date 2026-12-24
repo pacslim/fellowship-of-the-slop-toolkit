@@ -1,4 +1,4 @@
-// Makes a picture with AI Horde: volunteers lend out their graphics cards. Used by the slop machine and the card makers.
+// Makes a picture with AI Horde: volunteers let their computers draw for others, over the internet. Used by the slop machine and the card makers.
 // One small picture at a time, asked for slowly. Terms: https://aihorde.net/terms
 // pictureMaker(box, { idea: () => ({ title, prompt }) })          uses your prompt, or
 // pictureMaker(box, { ask: 'Example', style: 'Portrait' })        shows a field to describe the picture
@@ -12,7 +12,7 @@ function pictureMaker(box, { idea, ask, style, use, url = SITE, width = 768, hei
   <button type="button">${START}</button>
   <p class="said status" role="status"></p>
   <figure hidden></figure>
-  <p class="small">Free, and made by volunteers of the <a href="https://aihorde.net">AI Horde</a>, who lend out their graphics cards. You need to be 13 or older, and the pictures are not for NFTs.${ask ? ' Keep it friendly, and leave out real people and private details.' : ''} Without your own key, your prompt and picture are also shared with LAION.</p>
+  <p class="small">Free, and made by volunteers of the <a href="https://aihorde.net">AI Horde</a>, who let their computers draw for you over the internet. You need to be 13 or older, and the pictures are not for NFTs.${ask ? ' Keep it friendly, and leave out real people and private details.' : ''} Without your own key, your prompt and picture are also shared with LAION.</p>
   <details>
     <summary>What is LAION, and how do I wait less?</summary>
     <p><strong><a href="https://laion.ai/about/">LAION</a></strong> is a non-profit that makes open datasets for AI research: big collections of pictures with descriptions, which AI models learn from. AI Horde shares every picture made without an account with them, together with its prompt.</p>

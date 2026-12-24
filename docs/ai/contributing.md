@@ -1,6 +1,6 @@
 # Add, correct or remove something
 
-Want to help in another way, for example with your graphics card? See [How to help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md).
+Want to help in another way, for example by letting your computer make pictures for others? See [How to help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md).
 
 **[Pick a form](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/new/choose)**. No GitHub account? Mail [pacslim@hotmail.com](mailto:pacslim@hotmail.com), or message [@RecognizesReal](https://x.com/RecognizesReal) on X. Looking for us? See [where we hang out](#where-to-find-us).
 

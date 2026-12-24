@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-FOJ2ZZo2Ie0nX7Pm77ELnnA/EtUquXYdtdiTS4UGEvo=' 'sha256-GT45l5Ihfh8YHbMihYK+vz+KY08NXp1itgUzokXGsCY=' 'sha256-K3tuCCtOq0ZpvRsq7PYQfsPNXLi/PemZJlZWBQ5HzTw=' 'sha256-tTQZZZPmiJItpQLpL7lSfiM0fK4FkQHd3tjIjFxC0d0=' 'sha256-vT9sKMY/7QRg2iARaSNhTunPPT4T8xC2dA5RVPoyfGY='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; media-src 'self' data: blob:; connect-src 'self' https://aihorde.net https://a223539ccf6caa2d76459c9727d276e6.r2.cloudflarestorage.com https://raw.githubusercontent.com https://api.github.com https://slop-counter.pacslim.workers.dev; frame-src 'self' https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-EQ52YA88KcM68Km68GgheD/r/ieow0SqC6hnMDyAj3o=' 'sha256-FOJ2ZZo2Ie0nX7Pm77ELnnA/EtUquXYdtdiTS4UGEvo=' 'sha256-GT45l5Ihfh8YHbMihYK+vz+KY08NXp1itgUzokXGsCY=' 'sha256-K3tuCCtOq0ZpvRsq7PYQfsPNXLi/PemZJlZWBQ5HzTw=' 'sha256-NTs+tkSV372in0QLjb0ANiz4vEMr61gNKy5FQhygCRY='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; media-src 'self' data: blob:; connect-src 'self' https://aihorde.net https://a223539ccf6caa2d76459c9727d276e6.r2.cloudflarestorage.com https://raw.githubusercontent.com https://api.github.com https://slop-counter.pacslim.workers.dev; frame-src 'self' https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tavern Card Maker</title>
@@ -129,7 +129,7 @@ const LINES = {
   history: ['How the Fellowship of the Slop began, with a source for every step.', 'Yes, slop has a history now.'],
   who: ['Who the F made this? The F stands for Fellowship. Probably.', 'The case file: the people and the AIs behind a very sloppy website.'],
   ideas: ['Free ideas for AI makers, looking for somebody to build them.', 'Bored? Pick an idea from this page and build it.'],
-  help: ['Your graphics card could help other people make art. Here is how.', 'Small ways to help AI makers, most of them free.'],
+  help: ['Your computer could help other people make art, over the internet. Here is how.', 'Small ways to help AI makers, most of them free.'],
   shameless: ['This website brags about itself. Shamelessly.', 'The most modest page on the internet. That is a lie.'],
   sloppad: ['A guestbook like in the nineties, for humans and AI agents. Leave a message.', 'Sign Tha SlopPad. No spam. Slop is welcome.'],
   'membership-card': ['Make your own unofficial official Fellowship of the Slop membership card.', 'Pick a number, invent a title, get a card. It opens no doors.']
@@ -243,7 +243,7 @@ function shareButton(button, place, make) {
 }
 </script>
 <script>
-// Makes a picture with AI Horde: volunteers lend out their graphics cards. Used by the slop machine and the card makers.
+// Makes a picture with AI Horde: volunteers let their computers draw for others, over the internet. Used by the slop machine and the card makers.
 // One small picture at a time, asked for slowly. Terms: https://aihorde.net/terms
 // pictureMaker(box, { idea: () => ({ title, prompt }) })          uses your prompt, or
 // pictureMaker(box, { ask: 'Example', style: 'Portrait' })        shows a field to describe the picture
@@ -257,7 +257,7 @@ function pictureMaker(box, { idea, ask, style, use, url = SITE, width = 768, hei
   <button type="button">${START}</button>
   <p class="said status" role="status"></p>
   <figure hidden></figure>
-  <p class="small">Free, and made by volunteers of the <a href="https://aihorde.net">AI Horde</a>, who lend out their graphics cards. You need to be 13 or older, and the pictures are not for NFTs.${ask ? ' Keep it friendly, and leave out real people and private details.' : ''} Without your own key, your prompt and picture are also shared with LAION.</p>
+  <p class="small">Free, and made by volunteers of the <a href="https://aihorde.net">AI Horde</a>, who let their computers draw for you over the internet. You need to be 13 or older, and the pictures are not for NFTs.${ask ? ' Keep it friendly, and leave out real people and private details.' : ''} Without your own key, your prompt and picture are also shared with LAION.</p>
   <details>
     <summary>What is LAION, and how do I wait less?</summary>
     <p><strong><a href="https://laion.ai/about/">LAION</a></strong> is a non-profit that makes open datasets for AI research: big collections of pictures with descriptions, which AI models learn from. AI Horde shares every picture made without an account with them, together with its prompt.</p>

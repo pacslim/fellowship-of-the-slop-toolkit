@@ -107,7 +107,7 @@ Checked 23 December 2026: links tested, and licences of the open-source projects
 
 The AI Horde runs on volunteers' computers. **[How it works, and how you can help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md)**. Send one job at a time, don't flood it, and never share your API key in public.
 
-Colab, Kaggle and Spaces belong to companies that lend you a computer. The limits change, and at busy times you wait. Stop your session when you're done, that saves your free hours. No crypto mining, and [on free Colab](https://research.google.com/colaboratory/faq.html) no picture makers with their own web page, or your session gets cut off.
+Colab, Kaggle and Spaces belong to companies that let you use their computers over the internet. The limits change, and at busy times you wait. Stop your session when you're done, that saves your free hours. No crypto mining, and [on free Colab](https://research.google.com/colaboratory/faq.html) no picture makers with their own web page, or your session gets cut off.
 
 ## Writing, research and agents
 

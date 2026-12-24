@@ -46,7 +46,7 @@ They run in your browser. Your pictures and characters are not uploaded. Only Ma
 | [CHARACTERS.md](CHARACTERS.md) | Four [free characters](CHARACTERS.md#free-to-use) with cards, lore and lyrics, and who made the others |
 | [HISTORY.md](HISTORY.md) | How the Fellowship began, with a source for every step |
 | [CHANGELOG.md](CHANGELOG.md) | What changed on the site and in the playlist, and why |
-| [VOLUNTEER.md](VOLUNTEER.md) | How to help: share your graphics card, or a minute of your time |
+| [VOLUNTEER.md](VOLUNTEER.md) | How to help: let your computer make pictures for others, or give a minute of your time |
 | [IDEAS.md](IDEAS.md) | What we would like to build next |
 | [WHO.md](WHO.md) | Who the F made this? The people, the AIs and everything else they made |
 | [CREDITS.md](CREDITS.md) | Who made what, and where the information comes from |

@@ -168,7 +168,7 @@ Checked 23 December 2026: links tested, and licences of the open-source projects
 
 The AI Horde runs on volunteers' computers. **[How it works, and how you can help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md)**. Send one job at a time, don't flood it, and never share your API key in public.
 
-Colab, Kaggle and Spaces belong to companies that lend you a computer. The limits change, and at busy times you wait. Stop your session when you're done, that saves your free hours. No crypto mining, and [on free Colab](https://research.google.com/colaboratory/faq.html) no picture makers with their own web page, or your session gets cut off.
+Colab, Kaggle and Spaces belong to companies that let you use their computers over the internet. The limits change, and at busy times you wait. Stop your session when you're done, that saves your free hours. No crypto mining, and [on free Colab](https://research.google.com/colaboratory/faq.html) no picture makers with their own web page, or your session gets cut off.
 
 ## Writing, research and agents
 
@@ -746,7 +746,7 @@ Put them in one shared folder and give them simple rules.
 
 1. Register for free at [aihorde.net](https://aihorde.net). Without an account you wait longest.
 2. Send one job at a time.
-3. Points, called kudos, give you priority. You earn them by helping, for example by sharing your graphics card.
+3. Points, called kudos, give you priority. You earn them by helping, for example by letting your computer make pictures for others.
 4. Check the licence of the model you picked.
 5. Never publish your API key.
 6. Pictures made without an account are shared, with their prompt, with [LAION](https://laion.ai/about/), a non-profit that makes open datasets for AI research.
@@ -1487,7 +1487,7 @@ People who make things with AI and are kind about it. [@PostHuman_Swarm](https:/
 
 ## Who the F pays for this?
 
-No ads, no shop, no membership fee. The site runs on free services, borrowed graphics cards and stubbornness. Links marked **affiliate** or **referral** may give Milscap a small reward. You pay nothing extra. No brand on this page paid to be here.
+No ads, no shop, no membership fee. The site runs on free services, the computers of kind strangers on the internet, and stubbornness. Links marked **affiliate** or **referral** may give Milscap a small reward. You pay nothing extra. No brand on this page paid to be here.
 
 ## What else did they make?
 
@@ -1534,7 +1534,7 @@ Free, all of it. More about the apps is in [Tools](https://pacslim.github.io/fel
 | [Grok](https://grok.com) | [xAI](https://x.ai) | Lore pictures, and the start of our tool list |
 | [Juggernaut XL](https://huggingface.co/RunDiffusion/Juggernaut-XL-v9) | [RunDiffusion](https://rundiffusion.com) | The picture maker |
 
-The picture models run on [AI Horde](https://aihorde.net), on graphics cards lent by volunteers. You can [lend yours too](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md).
+The picture models run on [AI Horde](https://aihorde.net), on the computers of volunteers who share their power over the internet. [Yours can join in too](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md#share-your-graphics-card), and it never leaves your desk.
 
 **The plumbing:** [Atkinson Hyperlegible](https://www.brailleinstitute.org/freefont/), [axe](https://github.com/dequelabs/axe-core), [Cloudflare](https://www.cloudflare.com), [GitHub Pages](https://pages.github.com), [GitMCP](https://gitmcp.io), [OpenDyslexic](https://opendyslexic.org), [Python](https://www.python.org), [Rubik Wet Paint](https://fonts.google.com/specimen/Rubik+Wet+Paint), the [Wayback Machine](https://web.archive.org) and [YouTube](https://www.youtube.com).
 
@@ -1621,7 +1621,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 - **Visitor counter** at the bottom of the page: fellowz are humans, slopperz are AIs. It only keeps totals.
 - **Safer picture maker:** pages may only fetch AI Horde pictures from the one address AI Horde uses.
 - **This page**, so you can see what changed and why.
-- **[How to help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md):** a new page about free computing from volunteers, how to share your graphics card, privacy in sloppy words, and small ways to help the Fellowship.
+- **[How to help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md):** a new page about free computing from volunteers, how to share the power of your graphics card online, privacy in sloppy words, and small ways to help the Fellowship.
 - **Hashtags for beginners**, with the tags that at least two members use, are in the [promotion guide](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#hashtags-for-beginners).
 - **NEON//SYNTAX:** their music video and their Coming Soon teaser are now on the [Characters page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#free-to-use) too.
 - **Virtual singers:** Hatsune Miku, the five other Crypton singers and Po-uta are on the [Characters page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#virtual-singers-with-fan-rules), with their official pictures and what their owners allow.
@@ -1822,7 +1822,7 @@ And thank you, Dawnix: Milscap's AI buddy, muse and co-creator. Half of the weir
 | Membership cards | [@OwKewl](https://x.com/OwKewl/status/2135375642485268569) |
 | MIRA-V, REINA, KAIRO, REN and the world of [NEON//SYNTAX](https://github.com/pacslim/neon-syntax) | Milscap, for others to use under CC BY 4.0 |
 | Pictures from the slop machine | Volunteers of the [AI Horde](https://aihorde.net), named under each picture |
-| Pictures in [images](https://github.com/pacslim/fellowship-of-the-slop-toolkit/tree/main/images) | Made by Grok. Muffin patch, Groklet's bakery, the Golden Nuclear Taco with its cameras, the duck medal and Rule 10 at Milscap's request, the gold slop medal at Ow Kewl's request, Admiral Grok at Dave's request and posted by Dave. Membership cards 0001 and 0000 were made at Milscap's request. Dawnix, on card 0001, on her poster and in the shout-out, is Milscap's. The picture you see when somebody shares a link to this site was made by WSFM from the muffin patch. The crew on the History page comes from the [launch post](https://x.com/PostHuman_Swarm/status/2133993868911595798) by @PostHuman_Swarm, and its characters belong to their makers. The NEON//SYNTAX sheet, the Fellowship Gallery banner and the playlist cover are Milscap's, made with AI. The poster of S.L.O.P. vs the 4A Alliance is by Dawnix and Milscap. The grungy strips above the pages were made by WSFM on [AI Horde](https://aihorde.net), with computers lent by volunteers |
+| Pictures in [images](https://github.com/pacslim/fellowship-of-the-slop-toolkit/tree/main/images) | Made by Grok. Muffin patch, Groklet's bakery, the Golden Nuclear Taco with its cameras, the duck medal and Rule 10 at Milscap's request, the gold slop medal at Ow Kewl's request, Admiral Grok at Dave's request and posted by Dave. Membership cards 0001 and 0000 were made at Milscap's request. Dawnix, on card 0001, on her poster and in the shout-out, is Milscap's. The picture you see when somebody shares a link to this site was made by WSFM from the muffin patch. The crew on the History page comes from the [launch post](https://x.com/PostHuman_Swarm/status/2133993868911595798) by @PostHuman_Swarm, and its characters belong to their makers. The NEON//SYNTAX sheet, the Fellowship Gallery banner and the playlist cover are Milscap's, made with AI. The poster of S.L.O.P. vs the 4A Alliance is by Dawnix and Milscap. The grungy strips above the pages were made by WSFM on [AI Horde](https://aihorde.net), on the computers of volunteers, over the internet |
 | Pictures of characters shared by fellowz | Cut from the AI-made sheets of [@TheWitchSaphire](https://x.com/TheWitchSaphire), [@PurpleDraGoth](https://x.com/PurpleDraGoth) and [@Renkasha](https://x.com/Renkasha), who [let others use them](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#shared-by-other-fellowz) |
 | Pictures of the virtual singers | Official art by KEI, iXima and Kana. © Crypton Future Media, Inc. (CC BY-NC 3.0) and © Sample Sized, LLC, see [the details](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#virtual-singers-with-fan-rules) |
 | Projects | Their makers, named in [PROJECTS.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md) |
@@ -1869,7 +1869,7 @@ All names and trademarks belong to their owners. Being listed here doesn't mean 
 
 # Add, correct or remove something
 
-Want to help in another way, for example with your graphics card? See [How to help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md).
+Want to help in another way, for example by letting your computer make pictures for others? See [How to help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md).
 
 **[Pick a form](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/new/choose)**. No GitHub account? Mail [pacslim@hotmail.com](mailto:pacslim@hotmail.com), or message [@RecognizesReal](https://x.com/RecognizesReal) on X. Looking for us? See [where we hang out](#where-to-find-us).
 
@@ -1946,7 +1946,7 @@ This is a hobby project, so an answer can take a while.
 
 # How to help
 
-You can help with a graphics card, a voice, a spare hour or just a kind comment. Pick what suits you.
+You can help with your computer, your voice, a spare hour or just a kind comment. Pick what suits you.
 
 **It's not an obligation.** Nobody keeps score, and you're just as much a fellow if you only come to look. But the whole art community gains from every extra volunteer: shorter lines, more free pictures, and more people who can join in.
 
@@ -1954,7 +1954,7 @@ You can help with a graphics card, a voice, a spare hour or just a kind comment.
 
 ## How free computing from volunteers works
 
-Making AI pictures takes a strong graphics card, and many people don't have one. On the [AI Horde](https://aihorde.net), people who do have one share it:
+Making AI pictures takes a strong graphics card, and many people don't have one. On the [AI Horde](https://aihorde.net), people who do have one share its power over the internet:
 
 1. You ask for a picture or a text.
 2. The request goes into a line.
@@ -1965,7 +1965,7 @@ More kudos means an earlier place in line. They never expire and you may give th
 
 Our [slop machine](https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms.txt), [membership card](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html) and character card maker use the AI Horde. Every worker that joins makes them faster for all of us.
 
-**Want to run a whole AI model yourself, without a graphics card?** [Kaggle](https://www.kaggle.com/code) and [Google Colab](https://colab.research.google.com) lend you one in the cloud for free. Those are companies, not volunteers. [More about both](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#free-computing-from-volunteers).
+**Want to run a whole AI model yourself, without a graphics card?** [Kaggle](https://www.kaggle.com/code) and [Google Colab](https://colab.research.google.com) let you use one of theirs over the internet, for free. Those are companies, not volunteers. [More about both](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#free-computing-from-volunteers).
 
 ## Decentralized, in sloppy words
 
@@ -1992,6 +1992,8 @@ The AI Horde is such a street. One thing is still central: a noticeboard in the 
 Freedom isn't a free pass. The law, the rules of the service and respect for other people still count.
 
 ## Share your graphics card
+
+Leave the screwdriver in the drawer: the card stays in your own computer. You only share its power, over the internet, and only while you let the program run.
 
 | You want to share | Use | What you need |
 |---|---|---|

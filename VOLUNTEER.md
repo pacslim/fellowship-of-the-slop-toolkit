@@ -1,6 +1,6 @@
 # How to help
 
-You can help with a graphics card, a voice, a spare hour or just a kind comment. Pick what suits you.
+You can help with your computer, your voice, a spare hour or just a kind comment. Pick what suits you.
 
 **It's not an obligation.** Nobody keeps score, and you're just as much a fellow if you only come to look. But the whole art community gains from every extra volunteer: shorter lines, more free pictures, and more people who can join in.
 
@@ -8,7 +8,7 @@ You can help with a graphics card, a voice, a spare hour or just a kind comment.
 
 ## How free computing from volunteers works
 
-Making AI pictures takes a strong graphics card, and many people don't have one. On the [AI Horde](https://aihorde.net), people who do have one share it:
+Making AI pictures takes a strong graphics card, and many people don't have one. On the [AI Horde](https://aihorde.net), people who do have one share its power over the internet:
 
 1. You ask for a picture or a text.
 2. The request goes into a line.
@@ -19,7 +19,7 @@ More kudos means an earlier place in line. They never expire and you may give th
 
 Our [slop machine](README.md), [membership card](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html) and character card maker use the AI Horde. Every worker that joins makes them faster for all of us.
 
-**Want to run a whole AI model yourself, without a graphics card?** [Kaggle](https://www.kaggle.com/code) and [Google Colab](https://colab.research.google.com) lend you one in the cloud for free. Those are companies, not volunteers. [More about both](TOOLS.md#free-computing-from-volunteers).
+**Want to run a whole AI model yourself, without a graphics card?** [Kaggle](https://www.kaggle.com/code) and [Google Colab](https://colab.research.google.com) let you use one of theirs over the internet, for free. Those are companies, not volunteers. [More about both](TOOLS.md#free-computing-from-volunteers).
 
 ## Decentralized, in sloppy words
 
@@ -46,6 +46,8 @@ The AI Horde is such a street. One thing is still central: a noticeboard in the 
 Freedom isn't a free pass. The law, the rules of the service and respect for other people still count.
 
 ## Share your graphics card
+
+Leave the screwdriver in the drawer: the card stays in your own computer. You only share its power, over the internet, and only while you let the program run.
 
 | You want to share | Use | What you need |
 |---|---|---|
