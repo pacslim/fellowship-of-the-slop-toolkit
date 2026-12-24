@@ -8,9 +8,9 @@ a:hover{text-decoration-thickness:2px}
 :focus-visible{outline:3px solid var(--slime);outline-offset:3px;border-radius:4px}
 img{max-width:100%;height:auto;display:block}
 .skip{position:absolute;left:-99rem}.skip:focus{left:1rem;top:1rem;z-index:9;background:var(--slime);color:var(--on-slime);padding:.6rem 1rem}
-button,.btn{font:inherit;font-weight:700;border:2px solid var(--line);background:var(--panel);color:var(--ink);border-radius:8px;padding:.45rem .9rem;cursor:pointer;text-decoration:none;display:inline-block}
-button:hover,.btn:hover{border-color:var(--slime)}
-.main-btn{background:var(--slime);border-color:var(--slime);color:var(--on-slime)}
+button,.btn,main strong>a[href$="#contact"]{font:inherit;font-weight:700;border:2px solid var(--line);background:var(--panel);color:var(--ink);border-radius:8px;padding:.45rem .9rem;cursor:pointer;text-decoration:none;display:inline-block}
+button:hover,.btn:hover,main strong>a[href$="#contact"]:hover{border-color:var(--slime)}
+.main-btn,main strong>a[href$="#contact"]{background:var(--slime);border-color:var(--slime);color:var(--on-slime)}
 .main-btn:hover{filter:brightness(1.1)}
 input,select{font:inherit;background:var(--bg);color:var(--ink);border:2px solid var(--line);border-radius:8px;padding:.5rem .8rem;width:100%}
 input[type=checkbox]{width:1.15rem;height:1.15rem;accent-color:var(--slime);margin:0}
@@ -38,6 +38,9 @@ h3{font-size:1.2rem;margin:2rem 0 .5rem}
 .doc>p:has(>img){max-width:none}
 .doc h2 a.here,.doc h3 a.here{opacity:0;margin-left:.4rem;text-decoration:none;font-weight:400}
 .doc h2:hover .here,.doc h3:hover .here,.here:focus{opacity:1!important}
+/* quotes: slanted and bold, with the name small. Easy letters keep them upright, that reads better */
+q{quotes:none;font-style:italic;font-weight:700}[data-letters] q{font-style:normal}
+cite{font-style:normal;font-weight:400;font-size:.8em;color:var(--soft)}
 blockquote{margin:1.2rem 0;padding:.2rem 1.2rem;background:var(--panel);border-radius:12px}
 code{background:var(--code);border-radius:5px;padding:.1em .35em;font:.9em/1.5 ui-monospace,Consolas,monospace}
 pre{position:relative;background:var(--code);border:1px solid var(--line);border-radius:12px;padding:.8rem 1rem 1rem;margin:.8rem 0}
@@ -197,7 +200,7 @@ ol.top a{font-weight:700;overflow-wrap:anywhere}ol.top small{display:block;font-
 .top nav .ego:hover,.top nav .ego:focus{opacity:1}
 /* the small print under the joke page */
 [data-page=shameless] blockquote{background:none;border:0;padding:0;margin:2.5rem 0 0;font-size:.7rem;line-height:1.4;color:var(--soft)}
-/* the Sloppad */
+/* Tha SlopPad */
 .pad{font-family:ui-monospace,Consolas,monospace;margin:1.5rem 0}
 .pad .bar{margin:0 0 1rem;color:var(--slime);overflow-wrap:anywhere;border-bottom:2px dashed var(--line);padding-bottom:.6rem}
 .pad .find label,.sign>label{display:grid;gap:.3rem}

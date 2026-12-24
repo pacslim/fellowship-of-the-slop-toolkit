@@ -19,6 +19,7 @@ PAGES = [
     ("LORE.md", "lore", "Lore", "The stories the Fellowship tells in public."),
     ("CHARACTERS.md", "characters", "Characters", "Characters you may use, and who made the others."),
     ("HISTORY.md", "history", "History", "How the Fellowship of the Slop began, with a source for every step."),
+    ("WHO.md", "who", "Who the F made this?", "The people and the AIs behind this site, what else they made, and how to reach them."),
     ("CHANGELOG.md", "updates", "Updates", "What changed on the site and in the playlist, and why."),
     ("IDEAS.md", "ideas", "Ideas", "What makers would like to build next."),
     ("CREDITS.md", "credits", "Credits", "Who made what, and where the information comes from."),
@@ -42,6 +43,7 @@ DECKS = {
     "collabs": ("deck-collabs.jpg", "Five friends on an old leather couch: a one-eyed green creature, a small robot, a purple furry one with a visor and two penguins"),
     "characters": ("deck-characters.jpg", "Small robots and creatures side by side on a worn leather couch"),
     "history": ("deck-history.jpg", "An old film projector throwing green light over piles of photo albums, watched by a small green creature"),
+    "who": ("deck-who.jpg", "The usual suspects in a row on a worn leather couch: an orange robot, a small robot, a purple furry one, a penguin with sunglasses, a green creature with a party hat, a blue unicorn cat and a cat in a space suit"),
     "updates": ("deck-maintaining.jpg", "A small rusty repair robot standing inside an open machine"),
     "ideas": ("deck-ideas.jpg", "A glowing light bulb in a glass jar on a messy electronics workbench"),
     "credits": ("deck-credits.jpg", "An alley wall full of framed portraits of small smiling creatures, with candles and roses"),
@@ -66,6 +68,7 @@ ICONS = {
     "history": "M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 7v5l4 2",
     "updates": "M20 12a8 8 0 1 1-3-6M20 3v5h-5M12 8v4l3 2",
     "ideas": "M9 18h6M10 21h4M8 15c-2-2-3-3-3-6a7 7 0 0 1 14 0c0 3-1 4-3 6z",
+    "who": "M10 3a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM15 15l6 6M8 8.5a2 2 0 1 1 2 2.500M10 13.500v.01",
     "collabs": "M9 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zM15 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10z",
     "credits": "M12 20L4 12a5 5 0 0 1 8-6 5 5 0 0 1 8 6z",
     "contributing": "M12 4v16M4 12h16",
@@ -138,7 +141,7 @@ def js_json(value):
     return json.dumps(value, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c").replace(">", "\\u003e").replace("&", "\\u0026")
 
 
-# What a page may load: our own files, AI Horde and its picture storage, the charts data, the messages on the Sloppad (GitHub) and the YouTube player. The visitor counter joins once it has an address.
+# What a page may load: our own files, AI Horde and its picture storage, the charts data, the messages on Tha SlopPad (GitHub) and the YouTube player. The visitor counter joins once it has an address.
 CSP = ("default-src 'self'; script-src 'self' {scripts}; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; "
        "font-src 'self' data:; media-src 'self' data: blob:; connect-src {connect}; frame-src 'self' https://www.youtube-nocookie.com; "
        "object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests")
@@ -165,6 +168,9 @@ def inline(text):
     text = re.sub(r"!\[([^\]]*)\]\(([^)]+)\)", lambda m: stash(f'<img src="{attr(m[2] if url_ok(m[2]) else "#")}" alt="{attr(m[1])}" loading="lazy">'), text)
     text = re.sub(r"\[([^\]]+)\]\(([^)]+)\)", lambda m: stash(f'<a href="{attr(link(m[2]) if url_ok(m[2]) else "#")}">') + m[1] + "</a>", text)
     text = re.sub(r"(?<![\"=>])(https?://[^\s<]+)", lambda m: stash(f'<a href="{attr(m[1])}">{m[1]}</a>'), text)
+    # a quote is ***"their words"*** <sub>Name</sub>, so it looks right on GitHub and in the wiki too
+    text = re.sub(r"\*\*\*(.+?)\*\*\*", r"<q>\1</q>", text)
+    text = re.sub(r"&lt;sub&gt;(.+?)&lt;/sub&gt;", r"<cite>\1</cite>", text)
     text = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", text)
     text = re.sub(r"(?<![\w*])\*([^*]+)\*(?!\w)", r"<em>\1</em>", text)
     while "\0" in text:
@@ -275,7 +281,7 @@ def light(tag):
 def frame(page, title, desc, body, extra=""):
     names = {p: n for _, p, n, _ in PAGES} | {"charts": "Charts"}
     menu = "".join(f'<a href="{p}.html"{" aria-current=page" if p == page else ""}>{icon(p)}{names[p]}</a>' for p in MENU)
-    foot = "".join(f'<a href="{p}.html">{icon(p)}{n}</a>' for _, p, n, _ in [("", "sloppad", "The Sloppad", ""), *PAGES] if p not in MENU and p != "shameless")  # that one hides behind the crown in the menu
+    foot = "".join(f'<a href="{p}.html">{icon(p)}{n}</a>' for _, p, n, _ in [("", "sloppad", "Tha SlopPad", ""), *PAGES] if p not in MENU and p != "shameless")  # that one hides behind the crown in the menu
     url = SITE + ("" if page == "index" else page + ".html")
     if page in ICONS:
         body = body.replace("<h1", f'<div class="title">{icon(page)}<h1', 1).replace("</h1>", "</h1></div>", 1)

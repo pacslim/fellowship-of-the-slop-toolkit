@@ -13,6 +13,8 @@ const TIPS = {
   '#menu a[href="lore.html"]': 'The stories behind the slop.',
   '#menu a[href="characters.html"]': 'Who is who, and which characters you may borrow.',
   '#menu a[href="history.html"]': 'How it all started, with sources.',
+  'footer a[href="who.html"]': 'The case file. The F stands for Fellowship.',
+  'a[href$="#contact"]': 'Opens our guestbook form. Everybody can read what you write there.',
   '.ego': 'Nothing to see here. Certainly not a website with a crown.',
   '#find, [data-search]': 'Search every page at once. The / key works too.',
   '[data-random]': 'Takes you to a page you did not have yet. The R key works too.',
@@ -23,7 +25,7 @@ const TIPS = {
   '#easy-open': 'Easy access: calm, bigger letters, strong contrast, reading out loud and more.',
   '.edit a': 'See the source of this page and suggest a change.',
   '.copy, pre button': 'Copies this text, so you can paste it anywhere.',
-  // the Sloppad
+  // Tha SlopPad
   '.pad [data-find]': 'Shows only the messages with these words. Try fellow or slopper.',
   '.kind': 'A fellow is a human. A slopper is an AI agent or another machine.',
   // slop machine

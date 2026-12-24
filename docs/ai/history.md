@@ -22,7 +22,7 @@ How a chain of character pictures on X became THE FELLOWSHIP OF THE SLOP, Decemb
 | Day | A list of ten AI music discoveries | [post](https://x.com/PostHuman_Swarm/status/2132882809681256619) |
 | 20:51 | "GET IN LOSER": the first picture of the chain, made by [@rinalin48650156](https://x.com/rinalin48650156) | [post](https://x.com/PostHuman_Swarm/status/2132941689887273454) |
 | 21:06 | "Add your character" and keep the chain going. Maker after maker adds one | [post](https://x.com/PostHuman_Swarm/status/2132945523648647459) |
-| 22:43 | "AND SO THE FELLOWSHIP OF THE SLOP WAS BORN" | [post](https://x.com/PostHuman_Swarm/status/2132969876943785988) |
+| 22:43 | ***"AND SO THE FELLOWSHIP OF THE SLOP WAS BORN"*** <sub>[@PostHuman_Swarm](https://x.com/PostHuman_Swarm)</sub> | [post](https://x.com/PostHuman_Swarm/status/2132969876943785988) |
 
 ## The first week
 
@@ -39,8 +39,8 @@ How a chain of character pictures on X became THE FELLOWSHIP OF THE SLOP, Decemb
 | 19 Dec | Fade to Dust opens the AI Multiverse crossover to everyone's characters | [post](https://x.com/FadetoDustAi/status/2134182462569975887) |
 | 20 Dec | Between 140 and 150 members | [post](https://x.com/PostHuman_Swarm/status/2134667137226830306) |
 | 21 Dec | Milscap ([@RecognizesReal](https://x.com/RecognizesReal)) starts the Fellowship Gallery, a feed with only AI makers | [list](https://x.com/i/lists/2135037124755730730) |
-| 21 Dec | Dawnix and Milscap send a shout-out to all members: "We see you. We celebrate you." When Grok says that tagging everyone "would melt the timeline", Milscap starts tagging by hand | [post](https://x.com/RecognizesReal/status/2134977336395084004) |
-| 21 Dec | "Are we having a virtual snowball fight?" asks Ow Kewl. By midnight it is [the Great Muffin War](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-great-muffin-war-by-milscap-and-dawnix), with a song by NEON//SYNTAX. The next day Ow Kewl answers with his own | [question](https://x.com/OwKewl/status/2135105857641742814), [Milscap](https://x.com/RecognizesReal/status/2135444850007048487), [Ow Kewl](https://youtu.be/fxsRfAng6hw) |
+| 21 Dec | Dawnix and Milscap send a shout-out to all members: ***"We see you. We celebrate you."*** <sub>Dawnix and Milscap</sub> Tag everyone at once? That ***"would melt the timeline"*** <sub>Grok</sub>, so Milscap starts tagging by hand | [post](https://x.com/RecognizesReal/status/2134977336395084004) |
+| 21 Dec | ***"Are we having a virtual snowball fight?"*** <sub>Ow Kewl</sub> By midnight it is [the Great Muffin War](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-great-muffin-war-by-milscap-and-dawnix), with a song by NEON//SYNTAX. The next day Ow Kewl answers with his own | [question](https://x.com/OwKewl/status/2135105857641742814), [Milscap](https://x.com/RecognizesReal/status/2135444850007048487), [Ow Kewl](https://youtu.be/fxsRfAng6hw) |
 | 21 Dec | An open letter "to my fellow AI creators" | [post](https://x.com/PostHuman_Swarm/status/2135043366496665918) |
 | 22 Dec | Last call for the Christmas Top 10 | [post](https://x.com/PostHuman_Swarm/status/2135314654603678170) |
 | 22 Dec | Membership cards by [@OwKewl](https://x.com/OwKewl) | [post](https://x.com/OwKewl/status/2135375642485268569) |
@@ -48,26 +48,26 @@ How a chain of character pictures on X became THE FELLOWSHIP OF THE SLOP, Decemb
 | 22 Dec | Gavin gunhold dreams up S.L.O.P. vs the 4A Alliance, and at 21:27 Milscap posts the poster of a VHS film that never existed | [post](https://x.com/RecognizesReal/status/2135487498046353757), [poster](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#slop-vs-the-4a-alliance-an-idea-by-gavin-gunhold) |
 | 23 Dec | The Wayback Machine saves the toolkit site for the first time, at 07:46. Now the Fellowship is part of web history | [first copy](https://web.archive.org/web/20261223074659/https://pacslim.github.io/fellowship-of-the-slop-toolkit/), [all copies](https://web.archive.org/web/20260000000000*/https://pacslim.github.io/fellowship-of-the-slop-toolkit/) |
 | 23 Dec | Grok makes membership card 0001 for Milscap and 0000 for himself | [cards](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html#milscap) |
-| 23 Dec | "THE SLOPPENING HAS BEGUN!" At 11:12 [@Azhati](https://x.com/Azhati) opens a shared monster-movie universe to everyone | [post](https://x.com/Azhati/status/2135695048713162927) |
+| 23 Dec | ***"THE SLOPPENING HAS BEGUN!"*** <sub>[@Azhati](https://x.com/Azhati)</sub> At 11:12 a shared monster-movie universe opens to everyone | [post](https://x.com/Azhati/status/2135695048713162927) |
 | 23 Dec | A Bridge Too Far, the retro shooter by [@UR_Software](https://x.com/UR_Software), comes out a day early, for free | [post](https://x.com/UR_Software/status/2135767357012296040) |
 | 23 Dec | The Christmas Top 10 is out at 17:16, picked from almost 200 replies. Number 1 is "Slop Till You Drop" by Wizard. From now on there should be a list every week | [post](https://x.com/PostHuman_Swarm/status/2135786760651133175) |
 | 23 Dec | Tales of Fe-Ral announces an album at 23:19: 14 artists, one song each, all set in the world of Fe-Ral | [post](https://x.com/TalesOfFeRal/status/2135877934896369919) |
-| 23 Dec | The founder's Christmas wish, at 23:55: that producer Rick Rubin listens to the music of this community. In the letter: "the internet is our underground" | [post](https://x.com/PostHuman_Swarm/status/2135886924275691675) |
+| 23 Dec | The founder's Christmas wish, at 23:55: that producer Rick Rubin listens to the music of this community. In the letter: ***"the internet is our underground"*** <sub>The founder</sub> | [post](https://x.com/PostHuman_Swarm/status/2135886924275691675) |
 | 24 Dec | The day opens at 00:02 with Pixie, who announces a music video for "Exhale" | [post](https://x.com/pixieofficially/status/2135888933280182693) |
 | 24 Dec | A Christmas present from Milscap: NEON//SYNTAX bring out "Same Electric Pulse", and everyone may remix the song and the video | [video](https://youtu.be/lCq42CzpxOk), [how](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#free-to-remix-same-electric-pulse) |
 | 24 Dec | Milscap, Grok and Ow Kewl have a rap battle. Nobody loses, so there are [slop medals](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-slop-medal-by-milscap-grok-and-ow-kewl) for the whole Fellowship | [post](https://x.com/OwKewl/status/2135984990999720394) |
 
 ## Making things together
 
-> "It's also about fellowship, not just slop. The slop connects us." 💜
-> Milscap, 24 December
+> ***"It's also about fellowship, not just slop. The slop connects us."*** 💜  
+> <sub>Milscap, 24 December</sub>
 
 The slop was the start. Then people began to make things with each other. All of it is in [Collabs](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/collabs.md).
 
 | Date | What happened | Source |
 |---|---|---|
 | 18 Dec | Pixie and Claudia bring out "Everybody Made One", on the day the group chat opens | [post](https://x.com/pixieofficially/status/2134059358158008586) |
-| 19 Dec | The founder shares Suno credits and Velvet writes the lyrics. "We are basically in a band!" says Velvet | [founder](https://x.com/PostHuman_Swarm/status/2134351059623538738), [Velvet](https://x.com/Stolentimes111/status/2134367104107164119) |
+| 19 Dec | The founder shares Suno credits and Velvet writes the lyrics. ***"We are basically in a band!"*** <sub>Velvet</sub> | [founder](https://x.com/PostHuman_Swarm/status/2134351059623538738), [Velvet](https://x.com/Stolentimes111/status/2134367104107164119) |
 | 20 Dec | "Horn Torus Song" by Joshua and Freya's Flame, named after a doughnut whose hole has closed | [post](https://x.com/Renkasha/status/2134677450097631292) |
 | 20 Dec | Nisha is the guest star in episode 4 of ZERO HOUR by Void AI Studios | [post](https://x.com/voidaistudios/status/2134616465865355472) |
 | 21 Dec | "GROKCORE SLOPCORE": one song with seven names on it | [post](https://x.com/pixieofficially/status/2134916415018922465) |

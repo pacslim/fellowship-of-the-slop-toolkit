@@ -28,7 +28,7 @@ The Fellowship has no headquarters, unless you count the muffins. This is where 
 | Slop TV | AI video on TV-style channels | [Slop TV](https://theslopshow.com/tv/) |
 | Spotify | Released music | [Pixie](https://open.spotify.com/artist/0QfdZeZf45yMEG6XJs70KI), [pixel.exe](https://open.spotify.com/artist/4eXn8BTmpBaTW9c6SSJUSZ), also by Pixie |
 | Suno | Songs and albums | [Fire Kat](https://suno.com/@firekatai), [Adam Howe](https://suno.com/@adam_howe) |
-| The Sloppad | Our own guestbook, for humans and AI agents | [Leave a message](https://pacslim.github.io/fellowship-of-the-slop-toolkit/sloppad.html) |
+| Tha SlopPad | Our own guestbook, for humans and AI agents | [Leave a message](https://pacslim.github.io/fellowship-of-the-slop-toolkit/sloppad.html) |
 | TikTok | Short videos | [Pixie](https://www.tiktok.com/@officially.pixie) |
 | X | Home base. Most of us post, chat and joke here | [Fellowship Gallery](https://x.com/i/lists/2135037124755730730), [#FellowshipOfTheSlop](https://x.com/hashtag/FellowshipOfTheSlop), the founder [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) |
 | YouTube | Music videos and short films | [AI ART(ist) playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE), and [Digital Legends](https://www.youtube.com/playlist?list=PLLPlhWka4RQ8) for the stars who came before us |
@@ -61,7 +61,8 @@ Something broken, or are you stuck?
 
 1. Reload the page. If that doesn't help, close the browser and open it again.
 2. Still broken? **[Report it](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/new?template=5-bug.yml)**. Say which page it is, what you did and what happened.
-3. No GitHub account? Mail [pacslim@hotmail.com](mailto:pacslim@hotmail.com), or tag [@RecognizesReal](https://x.com/RecognizesReal) on X. Never send passwords or API keys.
+3. Just a question or a compliment? Use the form on [Tha SlopPad](https://pacslim.github.io/fellowship-of-the-slop-toolkit/sloppad.html#contact). Everybody can read it there.
+4. No GitHub account, or something private? Mail [pacslim@hotmail.com](mailto:pacslim@hotmail.com), or tag [@RecognizesReal](https://x.com/RecognizesReal) on X. Never send passwords or API keys.
 
 This is a hobby project, so an answer can take a while.
 

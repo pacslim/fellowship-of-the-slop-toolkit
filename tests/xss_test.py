@@ -37,6 +37,10 @@ found = tags(bs.inline('![x](a" onerror="location=\'//evil.test\')'))
 img = [attrs for t, attrs in found if t == "img"]
 check("picture: no onerror attribute", len(img) == 1 and set(img[0]) <= {"src", "alt", "loading"}, str(found))
 
+# A quote gets its own look, and nothing else inside it becomes code.
+found = bs.inline('***"a <b>c</b>"*** <sub>Ann <img src=x></sub>')
+check("quote: slanted words, small name, no code", [t for t, _ in tags(found)] == ["q", "cite"], found)
+
 # 2. A link with javascript: is replaced by #.
 found = tags(bs.inline("[click](javascript:alert(1))"))
 check("javascript link becomes #", any(t == "a" and a.get("href") == "#" for t, a in found), str(found))

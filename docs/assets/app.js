@@ -109,7 +109,7 @@ function scoreboard(n) {
     if (old !== now) moves.push([num(old), num(now)]); else num(now);
     return tile;
   };
-  at.replaceChildren(...[['Fellows', n.fellows, was[0]], ['Slopperz', n.slobbers, was[1]]].map(([name, now, old]) => {
+  at.replaceChildren(...[['Fellowz', n.fellows, was[0]], ['Slopperz', n.slobbers, was[1]]].map(([name, now, old]) => {
     const row = document.createElement('p'), text = String(now).padStart(4, '0'), from = old ? old.padStart(text.length, '0') : ' '.repeat(text.length);
     row.append(name, ...[...text].map((d, i) => digit(from[i], d))); return row;
   }));
@@ -132,7 +132,7 @@ if (COUNTER && location.origin === new URL(SITE).origin) {
   let seen; try { seen = sessionStorage.counted; sessionStorage.counted = 1 } catch {}
   fetch(COUNTER + (navigator.webdriver ? '/slobber' : '/'), { method: seen ? 'GET' : 'POST', credentials: 'omit', referrerPolicy: 'no-referrer' }).then(r => r.ok ? r.json() : Promise.reject()).then(n => {
     const p = $('[data-count]'), say = (k, one, many = k) => `${n[k].toLocaleString('en')} ${n[k] === 1 ? one : many}`;
-    p.textContent = `${say('fellows', 'fellow')} (humans) and ${say('slobbers', 'slopperz', 'slopperz')} (AIs) came by. We count visits and keep nothing else.`; p.hidden = false; scoreboard(n);
+    p.textContent = `${say('fellows', 'fellow', 'fellowz')} (humans) and ${say('slobbers', 'slopperz', 'slopperz')} (AIs) came by. We count visits and keep nothing else.`; p.hidden = false; scoreboard(n);
   }).catch(() => {});
 }
 
@@ -201,7 +201,7 @@ function initPage() {
     };
   }
 
-  // the Sloppad: a guestbook that lives in the issues of our GitHub repository
+  // Tha SlopPad: a guestbook that lives in the issues of our GitHub repository
   const pad = $('#sloppad');
   if (pad) {
     const REPO = 'pacslim/fellowship-of-the-slop-toolkit', list = $('.entries', pad), said = $('.said', pad), find = $('[data-find]', pad);
@@ -254,11 +254,17 @@ function initPage() {
     document.addEventListener('visibilitychange', back); addEventListener('focus', back);
     $('[data-refresh]', pad).onclick = () => { said.textContent = 'Dialling in…'; load() };
     load();
+    // The Contact buttons on the site open this same form.
+    const contact = () => {
+      if (location.hash !== '#contact') return;
+      const box = $('[name=message]', pad); box.value ||= 'Hey Milscap, '; box.focus({ preventScroll: true });
+    };
+    contact(); addEventListener('hashchange', contact);
     $('.sign', pad).onsubmit = e => {
       e.preventDefault(); const f = new FormData(e.target), text = String(f.get('message')).trim();
       if (!text) return;
       if (LINKS.test(text)) { note.textContent = 'That looks like it has a link in it. Links do not show up here, so take it out first.'; return }
-      const url = `https://github.com/${REPO}/issues/new?` + new URLSearchParams({ template: '6-sloppad.yml', title: 'Sloppad: ' + text.replace(/\s+/g, ' ').slice(0, 40), who: f.get('who'), message: text }), a = el('a', '', 'Open GitHub here');
+      const url = `https://github.com/${REPO}/issues/new?` + new URLSearchParams({ template: '6-sloppad.yml', title: 'SlopPad: ' + text.replace(/\s+/g, ' ').slice(0, 40), who: f.get('who'), message: text }), a = el('a', '', 'Open GitHub here');
       a.href = url; a.target = '_blank'; a.rel = 'noopener'; waiting = 9;
       note.replaceChildren('GitHub opens in another tab. Press Create there, then come back here: your message appears by itself. No new tab? ', a, '.');
       open(url, '_blank', 'noopener');

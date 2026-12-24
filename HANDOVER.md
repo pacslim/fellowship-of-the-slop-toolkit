@@ -47,7 +47,7 @@ Continue only after `ALL PASS`. Commit the sources and `docs` together, push, wa
 | `blocked_test.py` | The warning for videos that don't play on other sites |
 | `contrast_test.py` | Every slop theme stays readable, and every easy access option is remembered |
 | `linkcheck.py` | Links and anchors inside the site |
-| `pad_test.mjs` | The Sloppad shows text only, and hides links and spam |
+| `pad_test.mjs` | Tha SlopPad shows text only, and hides links and spam |
 | `padwait_test.mjs` | A new message shows up by itself, also when GitHub is a minute late |
 | `samebuild.py` | A second build changes nothing |
 | `sitecount_test.mjs` | The visitor counter counts once per visit |
@@ -61,7 +61,7 @@ Continue only after `ALL PASS`. Commit the sources and `docs` together, push, wa
 | Sharing | `site/assets/share.js` | Ready texts and the share panel. Add a text or a platform to the lists at the top |
 | Slop themes and easy access | `site/assets/looks.css`, `site/assets/easy.js`, the box in `site/frame.html` | One place for all colours and letters, also for the tools |
 | Picture maker | `site/assets/horde.js` | Uses AI Horde volunteers. No key in the code |
-| Sloppad | `site/page-sloppad.html`, `const pad` in `app.js`, issue form 6 | Messages are GitHub issues. Close one as "not planned" to hide it, after the owner agrees |
+| Tha SlopPad and the contact form | `site/page-sloppad.html`, `const pad` in `app.js`, issue form 6 | Messages are GitHub issues. `#contact` opens the same form. Close one as "not planned" to hide it, after the owner agrees |
 | Sorting A to Z | `sort_lists.py` | Runs at the start of the build and edits the Markdown files |
 | Vault | `site/page-vault.html`, `site/vault.json` | A puzzle. Never write its answers anywhere |
 | Visitor counter | `counter/`, `COUNTER` in `app.js` | Only the owner can deploy it on Cloudflare |

@@ -1,10 +1,10 @@
-// runs the Sloppad's own read() on friendly and nasty messages
+// runs Tha SlopPad's own read() on friendly and nasty messages
 import fs from 'fs';
 const src = fs.readFileSync(process.argv[2], 'utf8');
 const norm = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 const REPO = 'a/b', LINKS = eval(src.match(/const LINKS = (\/.*\/i);/)[1]);
 const read = eval('(' + src.match(/const read = ([\s\S]*?\n    \});?\n    const el/)[1].replace(/;$/, '') + ')'.replace(/^/, ''));
-let id = 0; const mk = (text, o = {}) => ({ number: ++id, title: 'Sloppad: x', body: `### Who is writing?\r\n\r\n${o.who || 'Fellow (human)'}\r\n\r\n### Your message\r\n\r\n${text}`, user: { login: o.by || 'u' + id, type: o.type || 'User' }, created_at: '2026-12-23T10:00:00Z', state_reason: o.sr || null, ...(o.extra || {}) });
+let id = 0; const mk = (text, o = {}) => ({ number: ++id, title: id % 2 ? 'SlopPad: x' : 'Sloppad: x', body: `### Who is writing?\r\n\r\n${o.who || 'Fellow (human)'}\r\n\r\n### Your message\r\n\r\n${text}`, user: { login: o.by || 'u' + id, type: o.type || 'User' }, created_at: '2026-12-23T10:00:00Z', state_reason: o.sr || null, ...(o.extra || {}) });
 const t = (name, ok) => { console.log(ok ? 'PASS' : 'FAIL', name); if (!ok) process.exitCode = 1 };
 const one = (x, o) => read([mk(x, o)]);
 t('fellow shows', one('Hello slop').length === 1 && !one('Hello')[0].bot);

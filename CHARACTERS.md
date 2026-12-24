@@ -27,7 +27,7 @@ A Christmas present from Milscap: the newest song and music video by NEON//SYNTA
 
 It is futuristic J-pop rock about an AI and a human who aren't that different. Milscap's thought behind it: the neurons of people run on current, and so do neural networks, so we all share the same electric pulse.
 
-"Are you a player or are you just here?" they sing. In the Fellowship, Dave has the answer: [Everyone is Player One](LORE.md#home--by-dave).
+***"Are you a player or are you just here?"*** <sub>NEON//SYNTAX</sub> In the Fellowship, Dave has the answer: [Everyone is Player One](LORE.md#home--by-dave).
 
 [![Same Electric Pulse, the newest NEON//SYNTAX music video](images/same-electric-pulse.jpg)](https://youtu.be/lCq42CzpxOk)
 
@@ -41,7 +41,7 @@ It is futuristic J-pop rock about an AI and a human who aren't that different. M
 
 **In the running:** Milscap [sent in the song NEON//SYNTAX](https://x.com/RecognizesReal/status/2135385096534315228) for the founder's [Christmas Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175) on 22 December 2026. Almost 200 replies came in for ten places, and it isn't on this first list. There should be a new list every week.
 
-### Shared by other fellows
+### Shared by other fellowz
 
 These makers wrote in public that you may use their characters. Read the post first, credit the maker, and ask before you sell anything.
 
@@ -59,7 +59,7 @@ These makers wrote in public that you may use their characters. Read the post fi
 | Wick | ![Wick, made with AI](images/shared-wick.jpg) | The Witch Saphire, [@TheWitchSaphire](https://x.com/TheWitchSaphire) | Lantern moth with a green glow, at home in a game cartridge | [Sheet](https://x.com/TheWitchSaphire/status/2133384808197915102/photo/6) |
 | Woman with the eyepatch | ![Woman with the eyepatch, made with AI](images/shared-eyepatch.jpg) | Joshua aka J.A.H, [@Renkasha](https://x.com/Renkasha) | The female version of the knight: long orange hair, purple dress, hearts everywhere | [Sheet](https://x.com/Renkasha/status/2126114680896622792) |
 
-**What the makers wrote:** Saphire: ["feel free to use them they all love adventures"](https://x.com/TheWitchSaphire/status/2133384808197915102). PurpleDraGoth: [feel free to copy them for roleplay, comics and the like](https://x.com/PurpleDraGoth/status/2129986723472159173). Joshua: ["feel free to use him"](https://x.com/Renkasha/status/2126113233929179459) and ["feel free to use her"](https://x.com/Renkasha/status/2126114680896622792).
+**What the makers wrote:** ***["feel free to use them they all love adventures"](https://x.com/TheWitchSaphire/status/2133384808197915102)*** <sub>Saphire</sub> PurpleDraGoth says you may [copy them for roleplay, comics and the like](https://x.com/PurpleDraGoth/status/2129986723472159173). ***["feel free to use him"](https://x.com/Renkasha/status/2126113233929179459)*** and ***["feel free to use her"](https://x.com/Renkasha/status/2126114680896622792)*** <sub>Joshua</sub>
 
 The small pictures are cut from their sheets. The sheets show poses, faces and often colours, so you can give them to your picture maker as a reference. Want to chat with one? Make a card with our [Tavern Card Maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/tavern_card_maker.html), or offline on Windows with the open source [Ginger](https://github.com/DominaeDev/ginger).
 

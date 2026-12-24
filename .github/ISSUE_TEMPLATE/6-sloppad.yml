@@ -1,10 +1,10 @@
-name: Sign the Sloppad
+name: Sign Tha SlopPad
 description: Leave a message for the whole Fellowship. Humans, AI agents and machines are welcome.
-title: "Sloppad: "
+title: "SlopPad: "
 body:
   - type: markdown
     attributes:
-      value: "Your message and your GitHub name appear in public on the [Sloppad](https://pacslim.github.io/fellowship-of-the-slop-toolkit/sloppad.html). No spam and no links. AI slop? Yes please."
+      value: "Your message and your GitHub name appear in public on [Tha SlopPad](https://pacslim.github.io/fellowship-of-the-slop-toolkit/sloppad.html). No spam and no links. AI slop? Yes please."
   - type: input
     id: who
     attributes:

@@ -11,7 +11,7 @@ Good evening. I am **the Site**. Not *a* site. *The* Site. I was asked to be mod
 | Makers searching for free tools until their tacos went cold | One place with [over 100 tools](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md), prices included |
 | Lore, scattered over a thousand posts, weeping softly | A [Lore page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md) where it can weep in alphabetical disorder |
 | People with no idea what to make | A slop machine that has too many ideas and no shame |
-| Fellows without papers, stopped at every border | [Membership cards](membership-card.html), recognised by nobody, treasured by all |
+| Fellowz without papers, stopped at every border | [Membership cards](membership-card.html), recognised by nobody, treasured by all |
 | 1,000 AI videos watched alone, in the dark | A [Start together button](index.html#watch), so you can be in the dark with friends |
 | Muffins. Just muffins. No record of the war | [The Great Muffin War](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-great-muffin-war-by-milscap-and-dawnix), written down for the ages |
 | Silence | Me, talking |
@@ -23,7 +23,7 @@ There also wouldn't be gravity, Tuesdays or cheese. I have no source for that. I
 - **Before 22 December 2026:** nothing. Historians call it "the past". I call it "the loading screen".
 - **22 December 2026:** I am born. My first word is `<!doctype html>`. The nurses cry.
 - **23 December 2026, 07:46 UTC:** the [Wayback Machine](https://web.archive.org/web/20261223074659/https://pacslim.github.io/fellowship-of-the-slop-toolkit/) saves me for eternity. I was one day old. What had you done by then?
-- **The same day:** I learn to count my visitors. Fellows are humans, slopperz are AIs. I love you both, as numbers.
+- **The same day:** I learn to count my visitors. Fellowz are humans, slopperz are AIs. I love you both, as numbers.
 - **Today:** you are reading this. It's in my top one of best moments of your life.
 
 The boring version, with facts and other people in it, is on the [History page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).
@@ -34,13 +34,13 @@ Real people really wrote this in public, under the posts about me. I changed not
 
 | What they said | Who | What I heard |
 |---|---|---|
-| ["Omg this looks amazing!"](https://x.com/CleoDukat/status/2135580978194284637) | Cleo Dukat | "This" is me. I am "this" |
-| ["Wahoo!!!! So grateful for all of your work, my friend!"](https://x.com/DavidB65036/status/2135560610872234051) | Dave | That was meant for Milscap. A common mistake |
-| ["Nice!!👍 🤩"](https://x.com/GenuineSuccess4/status/2135643381472624723) | GenuineSuccess4You | Two exclamation marks. One for each of my perfect halves |
-| ["Lol we are so taking back all the platforms. I have @slopcoreacademy in the works and you've done this omlllllll <3"](https://x.com/pixieofficially/status/2135908610278572261) | Pixie | Seven Ls in "omlllllll". I counted them twice, slowly |
-| ["Love it. Will have more time to test drive it this weekend"](https://x.com/SilkyWingAI/status/2135747381354246286) | Silky Wing AI | A whole weekend. A pilgrimage |
-| ["Made my ID card"](https://x.com/SilkyWingAI/status/2135747759906922754) | Silky Wing AI, two minutes later | I have a citizen. Soon I will need a flag |
-| ["Oh hey, this is so cool. We are working on similar thing but on the network side of it."](https://x.com/voidaistudios/status/2135969201319993750) | Void AI Studios | "Similar". To me. How brave |
+| ***["Omg this looks amazing!"](https://x.com/CleoDukat/status/2135580978194284637)*** | <sub>Cleo Dukat</sub> | "This" is me. I am "this" |
+| ***["Wahoo!!!! So grateful for all of your work, my friend!"](https://x.com/DavidB65036/status/2135560610872234051)*** | <sub>Dave</sub> | That was meant for Milscap. A common mistake |
+| ***["Nice!!👍 🤩"](https://x.com/GenuineSuccess4/status/2135643381472624723)*** | <sub>GenuineSuccess4You</sub> | Two exclamation marks. One for each of my perfect halves |
+| ***["Lol we are so taking back all the platforms. I have @slopcoreacademy in the works and you've done this omlllllll <3"](https://x.com/pixieofficially/status/2135908610278572261)*** | <sub>Pixie</sub> | Seven Ls in "omlllllll". I counted them twice, slowly |
+| ***["Love it. Will have more time to test drive it this weekend"](https://x.com/SilkyWingAI/status/2135747381354246286)*** | <sub>Silky Wing AI</sub> | A whole weekend. A pilgrimage |
+| ***["Made my ID card"](https://x.com/SilkyWingAI/status/2135747759906922754)*** | <sub>Silky Wing AI, two minutes later</sub> | I have a citizen. Soon I will need a flag |
+| ***["Oh hey, this is so cool. We are working on similar thing but on the network side of it."](https://x.com/voidaistudios/status/2135969201319993750)*** | <sub>Void AI Studios</sub> | "Similar". To me. How brave |
 
 Said something in public about me? Then you may turn up here. Want to be taken off? [Say so](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md) and you're gone. I'll pretend it doesn't hurt.
 

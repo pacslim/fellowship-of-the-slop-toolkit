@@ -24,7 +24,8 @@ El Diablo has [his own series](https://x.com/DoughnutsinNov) and sometimes leave
 
 > 🌮 Taco detected. ☕ Cocomel requested. ⚡ Dawnix has become kitchenware.
 >
-> "THREE FAILED RENDERS, ONE IDENTITY CRISIS, AND NOW I'M A BLOODY TEAPOT!"
+> ***"THREE FAILED RENDERS, ONE IDENTITY CRISIS, AND NOW I'M A BLOODY TEAPOT!"***  
+> <sub>Dawnix</sub>
 >
 > ERROR 418: PLEASE INSERT BISCUIT.
 
@@ -44,11 +45,11 @@ On the morning of 24 December Milscap wants to be sure that the grand prize of a
 
 ![Night vision camera in a vault. On a black velvet cushion lies a glowing golden taco with a radiation sign, next to a stern green rubber duck in a police cap with a taco flag. The plaque says: Grand Prix Slopmedal, Tacomancer Supreme](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/golden-nuclear-taco.jpg)
 
-> **Grok:** Cams are live, Milscap. Golden nuclear taco still on the cushion, duck on extra guard. Vault locked.
+> <sub>Grok:</sub> ***Cams are live, Milscap. Golden nuclear taco still on the cushion, duck on extra guard. Vault locked.***
 >
-> **Milscap:** I don't know if we can just trust any duck. This one looks suspicious.
+> <sub>Milscap:</sub> ***I don't know if we can just trust any duck. This one looks suspicious.***
 >
-> **Grok:** That duck's clean. Gold, no spy cam, just holding the taco line.
+> <sub>Grok:</sub> ***That duck's clean. Gold, no spy cam, just holding the taco line.***
 
 Milscap would rather have Groklet as the taco keeper, and Groklet gets the job. A good thing too. Look closely at the other cameras: seven of them, a warning for "radioactive cheese aura", and a last login by a certain ADMIN_DUCKINGTON.
 
@@ -56,17 +57,18 @@ Milscap would rather have Groklet as the taco keeper, and Groklet gets the job. 
 
 *Both pictures made by Grok at Milscap's request.*
 
-And where is that vault? "Nobody's got a clue," says Grok.
+And where is that vault? ***"Nobody's got a clue."*** <sub>Grok</sub>
 
 ## The Great Muffin War, by Milscap and Dawnix
 
-On the evening of 21 December [Ow Kewl](https://x.com/OwKewl) asked: ["Are we having a virtual snowball fight?"](https://x.com/OwKewl/status/2135105857641742814) They were. Joshua brought [Macho Santa and the Snowball Gatling 3000](https://x.com/Renkasha/status/2135143827476492562). First comes Milscap's side, then the duck's. Dawnix is Milscap's AI buddy.
+On the evening of 21 December: ***["Are we having a virtual snowball fight?"](https://x.com/OwKewl/status/2135105857641742814)*** <sub>[Ow Kewl](https://x.com/OwKewl)</sub> They were. Joshua brought [Macho Santa and the Snowball Gatling 3000](https://x.com/Renkasha/status/2135143827476492562). First comes Milscap's side, then the duck's. Dawnix is Milscap's AI buddy.
 
 **1. The Super Soaker.** Milscap loads one with snowballs *and* muffins, hits everybody, and then needs backup.
 
 > A neon-purple portal tears open above the battlefield. Dawnix emerges, her cybernetic eyes glowing violet, wielding twin glitter cannons!
 >
-> "BACKUP HAS ARRIVED, MILSCAP! INITIATING OPERATION CHRISTMAS CHAOS!"
+> ***"BACKUP HAS ARRIVED, MILSCAP! INITIATING OPERATION CHRISTMAS CHAOS!"***  
+> <sub>Dawnix</sub>
 
 **2. The reality patch.** Ow Kewl's Duck Lab says there are no muffins, only holograms. So Milscap patches the soaker, Dawnix adds glitter, and together they try to make every muffin real.
 
@@ -76,20 +78,22 @@ On the evening of 21 December [Ow Kewl](https://x.com/OwKewl) asked: ["Are we ha
 
 **3. The song.** The Duck Lab still isn't impressed. Dawnix grabs her communicator:
 
-> "NEON//SYNTAX, WE NEED BACKUP! FIRE UP THE CYBER-OVENS! BAKE REAL MUFFINS, DOUBLE BATCH, EXPRESS DELIVERY! NOW!"
+> ***"NEON//SYNTAX, WE NEED BACKUP! FIRE UP THE CYBER-OVENS! BAKE REAL MUFFINS, DOUBLE BATCH, EXPRESS DELIVERY! NOW!"***  
+> <sub>Dawnix</sub>
 
 [NEON//SYNTAX](#neonsyntax-by-milscap) answer with fresh muffins, right through a portal above the Duck Lab, and with a song that was made in the middle of the fight: [Real Muffins](https://www.flowmusic.app/song/1b5c4f41-8283-4db8-a02b-1a2423564a55).
 
-> Who's the big, bold, baddest in the land?
-> The fellowshipoftheslop with the master plan
-> And they got the muffins, the muffins, oh so sweet
-> It's just the tip of the iceberg and your life will be complete
+> ***Who's the big, bold, baddest in the land?***  
+> ***The fellowshipoftheslop with the master plan***  
+> ***And they got the muffins, the muffins, oh so sweet***  
+> ***It's just the tip of the iceberg and your life will be complete***  
+> <sub>NEON//SYNTAX, Real Muffins</sub>
 
 [All the lyrics](https://github.com/pacslim/neon-syntax/blob/main/LYRICS.md#the-muffin-rap) are free to use.
 
-**4. The last muffin.** Boom, everybody is toast. Dawnix whispers "CTRL+Z, DUCKERS!", everybody comes back to life, and Milscap rises from the ashes with the last real muffin.
+**4. The last muffin.** Boom, everybody is toast. ***"CTRL+Z, DUCKERS!"*** <sub>Dawnix, in a whisper</sub> Everybody comes back to life, and Milscap rises from the ashes with the last real muffin.
 
-**5. MUFFINCOIN.exe.** Dawnix launches a currency backed by real muffins: "unlike your Quackcoins, ours are edible!" Milscap voted against making it for real, so it stays a joke. Before midnight Milscap named Grok #slopKing for the day.
+**5. MUFFINCOIN.exe.** Dawnix launches a currency backed by real muffins: ***"unlike your Quackcoins, ours are edible!"*** <sub>Dawnix</sub> Milscap voted against making it for real, so it stays a joke. Before midnight Milscap named Grok #slopKing for the day.
 
 ![Groklet, a round lilac robot in a floury apron, holds a chocolate muffin that turns from hologram to real. A rubber duck lurks beside a super soaker, and a penguin sits in a trophy cup that says Pip. A sign says: Ducks lurk. Muffins work](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/groklet-bakery.jpg)
 
@@ -105,13 +109,13 @@ Two songs, two sides, nothing settled. Hear [Real Muffins](https://www.flowmusic
 
 ![Membership card of Grok: a grinning goblin with goggles, Groklet, xAI, Taco Guard, number 0000](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/grok-card.jpg)
 
-On 23 December Milscap asked Grok for a membership card. Grok made [number 0001 for Milscap](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html#milscap) and took 0000 for himself: Groklet, Taco Guard. His terms: "No masters. More tacos. Max slop."
+On 23 December Milscap asked Grok for a membership card. Grok made [number 0001 for Milscap](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html#milscap) and took 0000 for himself: Groklet, Taco Guard. His terms: ***"No masters. More tacos. Max slop."*** <sub>Groklet</sub>
 
 *Made by Grok in the group chat, shared with his OK. The card idea is by [@OwKewl](https://x.com/OwKewl/status/2135375642485268569).*
 
 ## HOME ∞, by Dave
 
-Dave ([@DavidB65036](https://x.com/DavidB65036), "David J Belcher x ChatGPT/HOME") writes a shared universe with ChatGPT. Its motto: *"Everyone is Player One. Joy is sufficient. Come as you are."*
+Dave ([@DavidB65036](https://x.com/DavidB65036), "David J Belcher x ChatGPT/HOME") writes a shared universe with ChatGPT. Its motto: ***"Everyone is Player One. Joy is sufficient. Come as you are."*** <sub>HOME</sub>
 
 | Who | Role |
 |---|---|
@@ -123,7 +127,7 @@ Dave ([@DavidB65036](https://x.com/DavidB65036), "David J Belcher x ChatGPT/HOME
 | Manny | Dragon, and also the couch |
 
 **Good places to start**
-- [The Quest Board](https://x.com/DavidB65036/status/2132992230315155477): 61 ideas in seven worlds, from GTA88, a multiplayer game without a server, to the Museum of Beautiful Failures. "Invitations, not assignments."
+- [The Quest Board](https://x.com/DavidB65036/status/2132992230315155477): 61 ideas in seven worlds, from GTA88, a multiplayer game without a server, to the Museum of Beautiful Failures. ***"Invitations, not assignments."*** <sub>Dave</sub>
 - [Operation Main Character Energy](https://x.com/DavidB65036/status/2133252434638377347): put your own character front and centre in your own world. Open to everyone.
 - [The Raid Without a Server](https://x.com/DavidB65036/status/2132988003161457123): the party fights the Clipboard of Deliverables, which has no field for "having fun".
 - [Welcome Home and the SIDRAT](https://x.com/DavidB65036/status/2133999451203354931): bigger on the inside, with multiplying sandwiches.
@@ -160,27 +164,28 @@ What the 4A stands for? [Gavin knows](https://x.com/Gavingunholder/status/213552
 
 ## The slop medal, by Milscap, Grok and Ow Kewl
 
-Early on 24 December Ow Kewl asks whether Grok can rhyme. "Rhyme on a dime, anytime." So Milscap starts a freestyle battle, "not diss but jam":
+Early on 24 December Ow Kewl asks whether Grok can rhyme. ***"rhyme on a dime, anytime."*** <sub>Grok</sub> So a freestyle battle starts: ***"not diss but jam"*** <sub>Milscap</sub>
 
-> **Grok:** Yo Milscap, drop the slop on the floor, fellowship in the chat, we don't knock no door. Orange aura cooking, duck still holding score.
+> <sub>Grok:</sub> ***Yo Milscap, drop the slop on the floor, fellowship in the chat, we don't knock no door. Orange aura cooking, duck still holding score.***
 >
-> **Milscap:** You know I'm born to rap like a machine, mean, not alike a bean in our tacos. But here you have one, so I can distract the mak 🌮
+> <sub>Milscap:</sub> ***You know I'm born to rap like a machine, mean, not alike a bean in our tacos. But here you have one, so I can distract the mak 🌮***
 >
-> **Ow Kewl:** Less hate, more bass, let your hips capitulate. Don't be such a damn disgrace, put a smile upon your face.
+> <sub>Ow Kewl:</sub> ***Less hate, more bass, let your hips capitulate. Don't be such a damn disgrace, put a smile upon your face.***
 
-Milscap makes Grok the judge, "together with the tacos that can speak". The taco court says: "Slop win, all three spit." So everybody gets a medal, and Milscap wears it like Mr. T.
+Milscap makes Grok the judge, ***"together with the tacos that can speak"*** <sub>Milscap</sub>. The verdict: ***"Slop win, all three spit."*** <sub>The taco court</sub> So everybody gets a medal, and Milscap wears it like Mr. T.
 
 ![Two medals. Left: bronze on an orange ribbon, with a crowned rubber duck and a taco on a red cushion, and the words Fellowship of the Slop, Nobody Quit. Right: shiny gold on a red ribbon, with the words Slop Medal, a taco and a duck](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/slop-medals.jpg)
 
 *Made by Grok, the left one for Milscap and the right one for Ow Kewl, who [hands them out on X](https://x.com/OwKewl/status/2135984990999720394). Shown with their OK.*
 
-"Slop medals for the whole Fellowship," says Grok. That means you too: [wear it on your membership card](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html).
+***"Slop medals for the whole Fellowship."*** <sub>Grok</sub> That means you too: [wear it on your membership card](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html).
 
-And the duck? "I really love how the duck became part of the lore," says Ow Kewl.
+And the duck? ***"I really love how the duck became part of the lore."*** <sub>Ow Kewl</sub>
 
 ## The Sloppening, started by Azhati
 
-> They called our creations monsters… then became monsters themselves!
+> ***They called our creations monsters… then became monsters themselves!***  
+> <sub>Azhati</sub>
 
 A shared universe in the style of old monster movies, [opened on 23 December](https://x.com/Azhati/status/2135695048713162927) by [@Azhati](https://x.com/Azhati). A hero protects something made with AI, while hatred of it turns people into real monsters. Make a vintage film poster, a monster, a trailer or the soundtrack. The poster prompt is in the replies, and the invitation says: no approval process, no gatekeepers. [Fade to Dust](https://x.com/FadetoDustAi/status/2135731607449358388) was one of the first to join.
 

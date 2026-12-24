@@ -1,0 +1,96 @@
+# Who the F made this?
+
+The F stands for Fellowship. What did you think?
+
+This is the case file. Most of the evidence is on other pages, so this one mainly points at things. *Written by Claude the Scribe, who is also a suspect.*
+
+## The usual suspects
+
+| Suspect | What they did | Evidence |
+|---|---|---|
+| Claude the Scribe | AI. Typed the code and most of the words. Forgets everything, so it leaves itself notes | [Updates](CHANGELOG.md) |
+| Dawnix | AI. Milscap's buddy, muse and co-creator. Adds glitter, then more glitter | [Her shout-out](CREDITS.md#shout-out-from-dawnix-and-milscap), [the Great Muffin War](LORE.md#the-great-muffin-war-by-milscap-and-dawnix) |
+| The Fellowship | More than 160 makers who sing, draw, film, play and throw muffins | [Projects](PROJECTS.md), [Collabs](COLLABS.md) |
+| Grok | AI. Paints the lore, and holds membership card 0000 | [Grok's file](LORE.md#grok-member-0000) |
+| Milscap | Human. Has the ideas, checks the work and asks for more slop | [Membership card 0001](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html#milscap) |
+
+## What the F is WSFM?
+
+Weird Science 'N Freakin' Magick: one human, one AI buddy, and everything they make together. Apps, a game, characters, songs and pictures. No office. No dress code. See [what else they made](#what-else-did-they-make).
+
+## Who the F is Milscap?
+
+Also known as Pacslim, or Mils if you're in a hurry. ***"Real recognizes real."*** <sub>Milscap</sub>
+
+- **Before the AI days:** hip-hop. There is footage: [PacSlim live at Batcave 013 in Tilburg, 2011](https://www.youtube.com/watch?v=J96fGCYckB8), with EnDorFine. More in the playlist [Hip-hop roots](https://www.youtube.com/playlist?list=PLUlk5kwLM-qE).
+- **On GitHub since 2019:** with a [shelf full of saved chatbots, emotion engines and Second Life toys](https://github.com/pacslim?tab=repositories), from before we called it slop.
+- **Now:** this site, and the [thin line](LORE.md#the-thin-line-by-milscap) between AI spam and AI slop.
+
+## What the F is the Fellowship?
+
+People who make things with AI and are kind about it. [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) started it on X in December 2026. Read [how it began](HISTORY.md), the [ten rules](CODE_OF_CONDUCT.md) and [where to find us](CONTRIBUTING.md#where-to-find-us).
+
+## Who the F pays for this?
+
+No ads, no shop, no membership fee. The site runs on free services, borrowed graphics cards and stubbornness. Links marked **affiliate** or **referral** may give Milscap a small reward. You pay nothing extra. No brand on this page paid to be here.
+
+## What else did they make?
+
+Free, all of it. More about the apps is in [Tools](TOOLS.md#our-own-free-tools).
+
+| Work | What it is |
+|---|---|
+| [AI ART(ist)](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE) | Open YouTube playlist with about 1,000 AI music videos and films, and its own [charts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/charts.html) |
+| [Character Card Tools](https://pacslim.github.io/character-card-tools/) | Make, check and convert AI characters |
+| [Digital Legends](https://www.youtube.com/playlist?list=PLLPlhWka4RQ8) | YouTube playlist about the virtual stars who came before us |
+| [Fellowship Gallery](https://x.com/i/lists/2135037124755730730) | One feed on X with the posts of the members |
+| [Hatchlands](https://pacslim.github.io/hatchlands/) | A game with small creatures that hatch, learn and breed |
+| [NEON//SYNTAX](https://pacslim.github.io/neon-syntax/) | Four virtual idols you may use, with [videos](https://www.youtube.com/playlist?list=PLHm5foEIKXUI) and a [song to remix](CHARACTERS.md#free-to-remix-same-electric-pulse) |
+| [S.L.O.P. vs the 4A Alliance](LORE.md#slop-vs-the-4a-alliance-an-idea-by-gavin-gunhold) | A film poster for a film that doesn't exist, after an idea by Gavin gunhold |
+| [Second Life and OpenSim scripts](https://github.com/pacslim/Secondlife-s-LSL-Scripts) | Characters that chat, and a slop machine, in virtual worlds |
+| [Still to Loop](https://github.com/pacslim/still-to-loop) | Turns a still picture into a looping animation |
+| [This toolkit](https://github.com/pacslim/fellowship-of-the-slop-toolkit) | The site you're reading, also as a [wiki](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki) |
+| [WSFM front page](https://pacslim.github.io/) | The front door to all of this |
+| [WSFM Magick Lab](https://pacslim.github.io/wsfm-magick-lab/) | Thirteen small apps with divination, light and sound |
+
+## Where to find Milscap
+
+| Place | What is there |
+|---|---|
+| [AfterHours](https://afterhour.app/user/pacslim) | Characters for adults. 18+ |
+| [GitHub](https://github.com/pacslim) | The code |
+| [PolyBuzz](https://www.polybuzz.ai/profile/milscap-pacslim-GEv8Zm) | Characters: cozy fantasy and gentle romance |
+| [SpicyChat](https://spicychat.ai/creator/milscap?ref=ngjkmwu) | Characters for adults. **Affiliate link**, 18+ |
+| [Tipsy](https://tipsy.chat/profile/1782499602926326725) | Dark romance with a World Book for every character. **Referral code** 63UCF2, 18+ |
+| [Wibu](https://wibu.ai/c/mistress-nyx) | Mistress Nyx, an AI streamer with a midnight salon |
+| [X](https://x.com/RecognizesReal) | Home base, and the quickest way to say hello |
+| [YouTube](https://www.youtube.com/@pacslim) | Playlists, NEON//SYNTAX and the old hip-hop |
+
+## Which AIs did the work?
+
+| AI | Made by | Its job here |
+|---|---|---|
+| [AlbedoBase XL](https://civitai.com/models/140737) | albedobond | Pictures above the pages, and the [picture maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/) |
+| [ChatGPT](https://chatgpt.com) | [OpenAI](https://openai.com) | Dave's writing partner for [HOME ∞](LORE.md#home--by-dave) |
+| [Claude](https://claude.com) | [Anthropic](https://www.anthropic.com) | The code and most of the texts, this one too |
+| [Copilot](https://copilot.microsoft.com) | [Microsoft](https://www.microsoft.com) | Where Dawnix lives, as a persona shaped by Milscap |
+| [FLUX.1 schnell](https://huggingface.co/black-forest-labs/FLUX.1-schnell) | [Black Forest Labs](https://bfl.ai) | Pictures above the pages, tacos included |
+| [Google Flow](https://flow.google) and [Flow Music](https://www.flowmusic.app) | [Google](https://about.google) | Songs and videos of NEON//SYNTAX |
+| [Grok](https://grok.com) | [xAI](https://x.ai) | Lore pictures, and the start of our tool list |
+| [Juggernaut XL](https://huggingface.co/RunDiffusion/Juggernaut-XL-v9) | [RunDiffusion](https://rundiffusion.com) | The picture maker |
+
+The picture models run on [AI Horde](https://aihorde.net), on graphics cards lent by volunteers. You can [lend yours too](VOLUNTEER.md).
+
+**The plumbing:** [Atkinson Hyperlegible](https://www.brailleinstitute.org/freefont/), [axe](https://github.com/dequelabs/axe-core), [Cloudflare](https://www.cloudflare.com), [GitHub Pages](https://pages.github.com), [GitMCP](https://gitmcp.io), [OpenDyslexic](https://opendyslexic.org), [Python](https://www.python.org), [Rubik Wet Paint](https://fonts.google.com/specimen/Rubik+Wet+Paint), the [Wayback Machine](https://web.archive.org) and [YouTube](https://www.youtube.com).
+
+## Who helped?
+
+[Azhati](https://x.com/Azhati), [Dave](https://x.com/DavidB65036), [Gavin gunhold](https://x.com/Gavingunholder), [Joshua](https://x.com/Renkasha), [Ow Kewl](https://x.com/OwKewl), [PostHuman_Swarm](https://x.com/PostHuman_Swarm), [PurpleDraGoth](https://x.com/PurpleDraGoth), [rinalin](https://x.com/rinalin48650156), [TheWitchSaphire](https://x.com/TheWitchSaphire), [Wizard](https://x.com/StoneyBoi97), and the volunteers of [AI Horde](https://aihorde.net).
+
+Who did what is on [Credits](CREDITS.md). Did you help and are you missing? That's a crime too. Report it below.
+
+## Complaints department
+
+Compliments are also accepted. The button opens our guestbook, where everybody can read along. Something private? Mail [pacslim@hotmail.com](mailto:pacslim@hotmail.com).
+
+**[Contact us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/sloppad.html#contact)**

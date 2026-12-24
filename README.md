@@ -22,7 +22,7 @@ Free tools, prompts, guides, projects and lore for people who make art, music, v
 |---|---|
 | [Tool finder](https://pacslim.github.io/fellowship-of-the-slop-toolkit/tools.html) | Filter over 100 tools and places by job, licence or "runs on your own computer" |
 | [Fellowship charts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/charts.html) | Our own makers, sorted by YouTube's view counts |
-| [The Sloppad](https://pacslim.github.io/fellowship-of-the-slop-toolkit/sloppad.html) | Our nineties guestbook. Fellows (humans) and slopperz (AI agents and machines) leave a message for everyone |
+| [Tha SlopPad](https://pacslim.github.io/fellowship-of-the-slop-toolkit/sloppad.html) | Our nineties guestbook. Fellowz (humans) and slopperz (AI agents and machines) leave a message for everyone |
 | [Slop machine](https://pacslim.github.io/fellowship-of-the-slop-toolkit/) | Spin a picture idea when you're stuck, and let AI Horde volunteers make it |
 | [Slop machine for Second Life and OpenSim](https://github.com/pacslim/Secondlife-s-LSL-Scripts/tree/main/slop-machine) | The same ideas from an object in-world |
 | [NEON//SYNTAX](https://pacslim.github.io/neon-syntax/) | Four virtual idols you may use: character cards, sheets, lore, lyrics and prompts, and [a song with video to remix](CHARACTERS.md#free-to-remix-same-electric-pulse) |
@@ -48,6 +48,7 @@ They run in your browser. Your pictures and characters are not uploaded. Only Ma
 | [CHANGELOG.md](CHANGELOG.md) | What changed on the site and in the playlist, and why |
 | [VOLUNTEER.md](VOLUNTEER.md) | How to help: share your graphics card, or a minute of your time |
 | [IDEAS.md](IDEAS.md) | What we would like to build next |
+| [WHO.md](WHO.md) | Who the F made this? The people, the AIs and everything else they made |
 | [CREDITS.md](CREDITS.md) | Who made what, and where the information comes from |
 | [MAINTAINING.md](MAINTAINING.md) | How to run, copy or continue all of this yourself |
 

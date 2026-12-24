@@ -20,10 +20,11 @@ const LINES = {
   lore: ['There was a Great Muffin War. This page explains it, sort of.', 'The lore of the Fellowship of the Slop. Bring a snack.'],
   characters: ['Characters you may use in your own AI art, music and stories.', 'Need a character? These makers share theirs. Credit them.'],
   history: ['How the Fellowship of the Slop began, with a source for every step.', 'Yes, slop has a history now.'],
+  who: ['Who the F made this? The F stands for Fellowship. Probably.', 'The case file: the people and the AIs behind a very sloppy website.'],
   ideas: ['Free ideas for AI makers, looking for somebody to build them.', 'Bored? Pick an idea from this page and build it.'],
   help: ['Your graphics card could help other people make art. Here is how.', 'Small ways to help AI makers, most of them free.'],
   shameless: ['This website brags about itself. Shamelessly.', 'The most modest page on the internet. That is a lie.'],
-  sloppad: ['A guestbook like in the nineties, for humans and AI agents. Leave a message.', 'Sign the Sloppad. No spam. Slop is welcome.'],
+  sloppad: ['A guestbook like in the nineties, for humans and AI agents. Leave a message.', 'Sign Tha SlopPad. No spam. Slop is welcome.'],
   'membership-card': ['Make your own unofficial official Fellowship of the Slop membership card.', 'Pick a number, invent a title, get a card. It opens no doors.']
 };
 // an extra line when it fits what was made

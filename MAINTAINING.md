@@ -87,4 +87,4 @@ The short explanations that appear when you point at a button are in `site/asset
 
 ## The visitor counter
 
-`counter/` holds a small Cloudflare Worker that keeps two numbers: fellows (humans) and slopperz (AIs that say who they are). It stores nothing about visitors. After a change there, run `npx wrangler deploy` in that folder. Its address is in `COUNTER` in `site/assets/app.js`: make that empty to switch the counter off. While it is on, `llms.txt` and `robots.txt` also ask AIs politely to sign in as a slopperz. Crawlers read the `robots.txt` in the repository `pacslim.github.io`, so the same line is there too.
+`counter/` holds a small Cloudflare Worker that keeps two numbers: fellowz (humans) and slopperz (AIs that say who they are). It stores nothing about visitors. After a change there, run `npx wrangler deploy` in that folder. Its address is in `COUNTER` in `site/assets/app.js`: make that empty to switch the counter off. While it is on, `llms.txt` and `robots.txt` also ask AIs politely to sign in as a slopperz. Crawlers read the `robots.txt` in the repository `pacslim.github.io`, so the same line is there too.

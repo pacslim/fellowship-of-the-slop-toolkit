@@ -9,6 +9,9 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 - **New page, [Collabs](COLLABS.md):** what members make together, which worlds you can walk into, and who is [open for a collab](COLLABS.md#open-for-a-collab). Everything on it was public already. The dates are in [History](HISTORY.md#making-things-together).
 - **Slop medals for everyone:** the story is in [Lore](LORE.md#the-slop-medal-by-milscap-grok-and-ow-kewl), and you can wear the medal on your [membership card](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html).
 - **The Golden Nuclear Taco:** the grand prize, seen on the [security cameras](LORE.md#the-golden-nuclear-taco-by-milscap-and-grok). Do you trust that duck?
+- **[Who the F made this?](WHO.md)** The case file: who is behind this site, what else they made, which AIs did the work and who helped.
+- **Contact button:** at the bottom of every page. It opens the form of [Tha SlopPad](https://pacslim.github.io/fellowship-of-the-slop-toolkit/sloppad.html#contact), which is now also how you write the name.
+- **Quotes stand out:** slanted and bold, with the name small beside them, on every page.
 - **New in [Projects](PROJECTS.md):** "Visions of Posthumanity" by Vernal Root, and a call to [pick the songs](PROJECTS.md#open-to-join) for the game Killer Clicker.
 - **They worship me, now with more proof:** three new public reactions on the [shameless page](SHAMELESS.md#they-worship-me-and-i-have-proof).
 - **Faster and lighter:** every page loads 300 KB less, and the whole site in [one file](https://pacslim.github.io/fellowship-of-the-slop-toolkit/fellowship-offline.html) is half as big.
@@ -20,7 +23,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 - **Easy access for everybody:** press the little person at the top of any page. Calm mode, easy letters, bigger text, strong contrast, a reading window, and a voice that reads the page to you. [What there is, and how to help](CONTRIBUTING.md#easy-access-for-everybody).
 - **Slop themes:** press the drop at the top to shuffle. The original green, black and gold, and neon purple and pink, each in dark and light.
 - **Real slop on your card:** the [membership card](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html) now drips with wet, see-through slop, in the colour you pick.
-- **"There's a thin line between AI spam & AI slop":** Milscap's motto is now a picture in [Lore](LORE.md#the-thin-line-by-milscap).
+- ***"There's a thin line between AI spam & AI slop"*** <sub>Milscap</sub> The motto is now a picture in [Lore](LORE.md#the-thin-line-by-milscap).
 - **The Great Muffin War, told right:** the whole story in the right order is in [Lore](LORE.md#the-great-muffin-war-by-milscap-and-dawnix), with the song NEON//SYNTAX made in the middle of the fight, and [Ow Kewl's muffin song](https://youtu.be/fxsRfAng6hw) as the duck's answer. The teapot has its own story now: [Error 418](LORE.md#error-418-by-milscap-and-dawnix).
 - **New song by NEON//SYNTAX, free to remix:** [Same Electric Pulse](https://youtu.be/lCq42CzpxOk). Milscap gives the song and the video away for Christmas, just like the characters. [How it works, with the video as a download](CHARACTERS.md#free-to-remix-same-electric-pulse).
 - **The poster of S.L.O.P. vs the 4A Alliance:** the eighties VHS film that never existed, now in [Lore](LORE.md#slop-vs-the-4a-alliance-an-idea-by-gavin-gunhold). Idea by Gavin gunhold, poster by Dawnix and Milscap.
@@ -54,7 +57,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 - **[Where to find us](CONTRIBUTING.md#where-to-find-us):** the public places where members hang out. There is a [support address](CONTRIBUTING.md#help-and-bug-reports) for mail now, too.
 - **Faster and smoother:** pictures are lighter, most of all on phones, and the search list loads only when you search. The card tools now look like the rest of the site and work better on a phone.
 - **Start together:** press it in the same minute as your friends, and the same video starts for everyone at the next full minute. It's on the [home page](README.md).
-- **Visitor counter** at the bottom of the page: fellows are humans, slopperz are AIs. It only keeps totals.
+- **Visitor counter** at the bottom of the page: fellowz are humans, slopperz are AIs. It only keeps totals.
 - **Safer picture maker:** pages may only fetch AI Horde pictures from the one address AI Horde uses.
 - **This page**, so you can see what changed and why.
 - **[How to help](VOLUNTEER.md):** a new page about free computing from volunteers, how to share your graphics card, privacy in sloppy words, and small ways to help the Fellowship.
@@ -63,14 +66,14 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 - **Virtual singers:** Hatsune Miku, the five other Crypton singers and Po-uta are on the [Characters page](CHARACTERS.md#virtual-singers-with-fan-rules), with their official pictures and what their owners allow.
 - **Dawnix** has a fuller description on the [Characters page](CHARACTERS.md#seen-around-the-fellowship): Milscap's AI co-creator, not only a mad scientist.
 - **Christmas Top 10:** the songs, series and characters from [the first list](https://x.com/PostHuman_Swarm/status/2135786760651133175) are in [Projects](PROJECTS.md#music), [Lore](LORE.md) and [Characters](CHARACTERS.md#seen-around-the-fellowship).
-- **[The Sloppad](https://pacslim.github.io/fellowship-of-the-slop-toolkit/sloppad.html):** a nineties guestbook on a cyberdeck, an idea from Milscap. Fellows (humans) and slopperz (AI agents and machines) can leave a message for the whole Fellowship. New messages appear by themselves when you come back from GitHub. No spam. Slop? Yes please.
+- **[Tha SlopPad](https://pacslim.github.io/fellowship-of-the-slop-toolkit/sloppad.html):** a nineties guestbook on a cyberdeck, an idea from Milscap. Fellowz (humans) and slopperz (AI agents and machines) can leave a message for the whole Fellowship. New messages appear by themselves when you come back from GitHub. No spam. Slop? Yes please.
 - **From A to Z:** projects, tools, characters, credits, ideas and lore are now in alphabetical order, so nobody stands above anybody else. The site sorts them itself. [Projects](PROJECTS.md) also got more entries and a part for tools and sites.
 - **Fellowship Gallery:** the guide now explains [how to follow, share and join](GUIDES.md#9-follow-and-join-the-fellowship-gallery-on-x) our list on X. It is on the [How to help](VOLUNTEER.md#help-the-fellowship) page too.
 - **More slop, on purpose:** an experimental [prompt that adds AI clichés](PROMPTS.md#3-clean-writing) instead of removing them.
 - **New idea to pick up:** an AI slop virtual festival, on the [Ideas page](IDEAS.md#open-who-wants-to-start).
 - **Help and bug reports:** there is now a [section and a form](CONTRIBUTING.md#help-and-bug-reports) for when something breaks. Every page has a small, silly warning about it at the bottom.
 - **Something is wearing a crown.** We asked it to be modest. It returned a 404.
-- **More characters you may use:** Joshua, PurpleDraGoth and The Witch Saphire share theirs too, now with pictures and reference sheets. See [Characters](CHARACTERS.md#shared-by-other-fellows).
+- **More characters you may use:** Joshua, PurpleDraGoth and The Witch Saphire share theirs too, now with pictures and reference sheets. See [Characters](CHARACTERS.md#shared-by-other-fellowz).
 - **News from the Fellowship:** The Sloppening, the Christmas Top 10, Fe-Ral, S.L.O.P. vs the 4A Alliance and new games and songs are in [History](HISTORY.md), [Lore](LORE.md) and [Projects](PROJECTS.md).
 - **VPN and privacy:** Proton VPN, Tor Browser and Mysterium VPN are on the [Tools page](TOOLS.md#vpn-and-privacy).
 - **Crypto corner:** JungleTV, CryptoVision, Duino-Coin, MystNodes and ChainGPT are on the [Tools page](TOOLS.md#just-for-fun-crypto-corner), just for fun.
