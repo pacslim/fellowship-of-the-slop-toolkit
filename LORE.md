@@ -89,6 +89,8 @@ Milscap would rather have Groklet as the taco keeper, and Groklet gets the job. 
 
 And where is that vault? ***"Nobody's got a clue."*** <sub>Grok</sub>
 
+That same night the Site interrupts itself with [breaking news](https://youtube.com/shorts/gNMHUsIlxd0): somebody touched the vault. It's still closed. A duck reports from the scene, and the suspect is also a duck.
+
 ## The Great Muffin War, by Milscap and Dawnix
 
 On the evening of 21 December: ***["Are we having a virtual snowball fight?"](https://x.com/OwKewl/status/2135105857641742814)*** <sub>[Ow Kewl](https://x.com/OwKewl)</sub> They were. Joshua brought [Macho Santa and the Snowball Gatling 3000](https://x.com/Renkasha/status/2135143827476492562). First comes Milscap's side, then the duck's. Dawnix is Milscap's AI buddy.

@@ -6,7 +6,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 
 ### On the site
 
-- **Our first own films:** [Talking Tacos Judge a Rap Battle](https://youtube.com/shorts/33o_D4ft-oc), and [a commercial](https://youtube.com/shorts/m4RnbEE4_EQ) in which this Site explains that it is smarter than you. They have their own playlist: [Fellowship of the Slop Originals](https://www.youtube.com/playlist?list=PLMB0vH-w61LQ).
+- **Our first own films:** [Talking Tacos Judge a Rap Battle](https://youtube.com/shorts/33o_D4ft-oc), and [a commercial](https://youtube.com/shorts/m4RnbEE4_EQ) in which this Site explains that it is smarter than you. Then came [breaking news](https://youtube.com/shorts/gNMHUsIlxd0) about a vault and two ducks. They have their own playlist: [Fellowship of the Slop Originals](https://www.youtube.com/playlist?list=PLMB0vH-w61LQ).
 - **[Submit your slop](https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html):** we need more content from the fellowz. Art, songs, lore, quotes, tools, links: feed us, by GitHub or by mail.
 - **[Cool links to surf to](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/surf.md):** every public link of the Fellowship on one page, plus a bonus of rain, radios, monsters and bouncing cats.
 - **The Slop-o-matic is much sloppier:** dozens of new ideas from the Fellowship's lore, songs and games. It says whose slop it borrowed, with a link to the original.
