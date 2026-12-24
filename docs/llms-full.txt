@@ -761,7 +761,7 @@ By Milscap. The [Fellowship Gallery](https://x.com/i/lists/2135037124755730730) 
 
 # Projects
 
-Radio, TV, games, music and shows by makers around the Fellowship. Every entry has a public source. Checked 23 December 2026.
+Radio, TV, games, music and shows by makers around the Fellowship. Every entry has a public source. Checked 24 December 2026.
 
 All lists run from A to Z, so nobody stands above anybody else. A, An and The don't count.
 
@@ -774,6 +774,7 @@ All lists run from A to Z, so nobody stands above anybody else. A, An and The do
 | [AethrMusik charts](https://aethrmusik.com) | AethrMusik, [@AethrMusik](https://x.com/AethrMusik) | Send in songs for the charts and radio stations. |
 | [AI Multiverse: Crisis of Infinite Slop](https://x.com/FadetoDustAi/status/2134182462569975887) | Fade to Dust, [@FadetoDustAi](https://x.com/FadetoDustAi) | A crossover trailer full of other makers' characters. Bring your hero or villain. The full rules are linked in the post. |
 | [Familiars music video](https://x.com/TheWitchSaphire/status/2134022241406902547) | [@TheWitchSaphire](https://x.com/TheWitchSaphire) | Have a familiar, bot or companion? Reply with a reference sheet to say yes. |
+| [Fe-Ral tunes](https://x.com/TalesOfFeRal/status/2135877934896369919) | Bart Allen, [@TalesOfFeRal](https://x.com/TalesOfFeRal) | An album with 14 artists: one song each, in your own style, about the [world of Fe-Ral](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#fe-ral-by-bart-allen). Make music? Ask under the post whether there is still a place. |
 | [NEON//SYNTAX open character pack](https://pacslim.github.io/neon-syntax/) | Milscap, [@RecognizesReal](https://x.com/RecognizesReal) | Four virtual idols with cards, lore, lyrics and prompts. Use them in your work, or draw the first portrait of REN. |
 | [Operation Main Character Energy](https://x.com/DavidB65036/status/2133252434638377347) | Dave, [@DavidB65036](https://x.com/DavidB65036) | Show your character as the star of your own world. |
 | [The Quest Board](https://x.com/DavidB65036/status/2132992230315155477) | Dave, [@DavidB65036](https://x.com/DavidB65036) | 61 ideas you may take, change or ignore. |
@@ -928,6 +929,7 @@ El Diablo has [his own series](https://x.com/DoughnutsinNov) and sometimes leave
 
 - [Lord Krushkull](https://x.com/TalesOfFeRal/status/2135541203995099300): a kaiju about nine metres tall who acts like a pro wrestler and leads the craburi, a race of crab monsters.
 - [The army of Shenkai](https://x.com/TalesOfFeRal/status/2135782345567351105): jade golems that have marched only six times, always in defence.
+- [Fe-Ral tunes](https://x.com/TalesOfFeRal/status/2135877934896369919): an album in the making, with 14 artists and one song each about this world.
 
 ## The Great Muffin War, by Milscap and Dawnix
 
@@ -1175,7 +1177,9 @@ How a chain of character pictures on X became THE FELLOWSHIP OF THE SLOP, Decemb
 | 23 Dec | "THE SLOPPENING HAS BEGUN!" At 11:12 [@Azhati](https://x.com/Azhati) opens a shared monster-movie universe to everyone | [post](https://x.com/Azhati/status/2135695048713162927) |
 | 23 Dec | A Bridge Too Far, the retro shooter by [@UR_Software](https://x.com/UR_Software), comes out a day early, for free | [post](https://x.com/UR_Software/status/2135767357012296040) |
 | 23 Dec | The Christmas Top 10 is out at 17:16, picked from almost 200 replies. Number 1 is "Slop Till You Drop" by Wizard. From now on there should be a list every week | [post](https://x.com/PostHuman_Swarm/status/2135786760651133175) |
-| 24 Dec | The founder's Christmas wish: that producer Rick Rubin listens to the music of this community. In the letter: "the internet is our underground" | [post](https://x.com/PostHuman_Swarm/status/2135886924275691675) |
+| 23 Dec | Tales of Fe-Ral announces an album at 23:19: 14 artists, one song each, all set in the world of Fe-Ral | [post](https://x.com/TalesOfFeRal/status/2135877934896369919) |
+| 23 Dec | The founder's Christmas wish, at 23:55: that producer Rick Rubin listens to the music of this community. In the letter: "the internet is our underground" | [post](https://x.com/PostHuman_Swarm/status/2135886924275691675) |
+| 24 Dec | The day opens at 00:02 with Pixie, who announces a music video for "Exhale" | [post](https://x.com/pixieofficially/status/2135888933280182693) |
 
 ## The first names
 
@@ -1199,6 +1203,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 - **Christmas Top 10:** "Influencers and Slaves" by iNSo, number 6, is now in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#music), so the whole list is there.
 - **Prompts fill themselves in:** type your text in the box above a prompt, and the new, bigger *Copy prompt* button puts it in the right place. Before, Grok got an empty `{p}` and wrote a love story about it.
 - **For card makers:** our [Tavern Card Maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/tavern_card_maker.html) and [Ginger](https://github.com/DominaeDev/ginger), an open source editor that works offline, are now easier to find in [Tools](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#characters-and-games), [Prompts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/prompts.md) and [Characters](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md).
+- **Musicians wanted:** Tales of Fe-Ral is making an album with 14 artists. See [Open to join](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#open-to-join).
 - **New from the Fellowship:** Pixie's debut and the radio show OathBound Road are in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md), and the founder's Christmas letter to Rick Rubin is in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).
 
 ## 23 December 2026

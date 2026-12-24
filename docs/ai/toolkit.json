@@ -2189,7 +2189,7 @@
     {
      "heading": "Projects",
      "level": 1,
-     "text": "Radio, TV, games, music and shows by makers around the Fellowship. Every entry has a public source. Checked 23 December 2026.\n\nAll lists run from A to Z, so nobody stands above anybody else. A, An and The don't count.\n\n**Go to:** [Open to join](#open-to-join) · [Radio](#radio-and-charts) · [TV](#tv-and-video) · [Playlists](#playlists-and-galleries) · [Games](#games) · [Music](#music) · [Shows](#shows-notes-and-writing) · [Tools and sites](#tools-and-sites) · [Challenges](#challenges)",
+     "text": "Radio, TV, games, music and shows by makers around the Fellowship. Every entry has a public source. Checked 24 December 2026.\n\nAll lists run from A to Z, so nobody stands above anybody else. A, An and The don't count.\n\n**Go to:** [Open to join](#open-to-join) · [Radio](#radio-and-charts) · [TV](#tv-and-video) · [Playlists](#playlists-and-galleries) · [Games](#games) · [Music](#music) · [Shows](#shows-notes-and-writing) · [Tools and sites](#tools-and-sites) · [Challenges](#challenges)",
      "tables": []
     },
     {
@@ -2240,6 +2240,25 @@
          {
           "text": "@TheWitchSaphire",
           "url": "https://x.com/TheWitchSaphire"
+         }
+        ]
+       },
+       {
+        "Project": "Fe-Ral tunes",
+        "By": "Bart Allen, @TalesOfFeRal",
+        "How to join": "An album with 14 artists: one song each, in your own style, about the world of Fe-Ral. Make music? Ask under the post whether there is still a place.",
+        "links": [
+         {
+          "text": "Fe-Ral tunes",
+          "url": "https://x.com/TalesOfFeRal/status/2135877934896369919"
+         },
+         {
+          "text": "@TalesOfFeRal",
+          "url": "https://x.com/TalesOfFeRal"
+         },
+         {
+          "text": "world of Fe-Ral",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#fe-ral-by-bart-allen"
          }
         ]
        },
@@ -3583,7 +3602,7 @@
     {
      "heading": "Fe-Ral, by Bart Allen",
      "level": 2,
-     "text": "[Tales of Fe-Ral](https://x.com/TalesOfFeRal/status/2135804775518126515) is an epic fantasy saga with four moons, one of them shattered, and gods that mortals dare to defy. Book 1, *The Man on the Wall*, is being written, and a tabletop-style game for one player is in the works.\n\n- [Lord Krushkull](https://x.com/TalesOfFeRal/status/2135541203995099300): a kaiju about nine metres tall who acts like a pro wrestler and leads the craburi, a race of crab monsters.\n- [The army of Shenkai](https://x.com/TalesOfFeRal/status/2135782345567351105): jade golems that have marched only six times, always in defence.",
+     "text": "[Tales of Fe-Ral](https://x.com/TalesOfFeRal/status/2135804775518126515) is an epic fantasy saga with four moons, one of them shattered, and gods that mortals dare to defy. Book 1, *The Man on the Wall*, is being written, and a tabletop-style game for one player is in the works.\n\n- [Lord Krushkull](https://x.com/TalesOfFeRal/status/2135541203995099300): a kaiju about nine metres tall who acts like a pro wrestler and leads the craburi, a race of crab monsters.\n- [The army of Shenkai](https://x.com/TalesOfFeRal/status/2135782345567351105): jade golems that have marched only six times, always in defence.\n- [Fe-Ral tunes](https://x.com/TalesOfFeRal/status/2135877934896369919): an album in the making, with 14 artists and one song each about this world.",
      "tables": []
     },
     {
@@ -4675,13 +4694,35 @@
         ]
        },
        {
-        "Date": "24 Dec",
-        "What happened": "The founder's Christmas wish: that producer Rick Rubin listens to the music of this community. In the letter: \"the internet is our underground\"",
+        "Date": "23 Dec",
+        "What happened": "Tales of Fe-Ral announces an album at 23:19: 14 artists, one song each, all set in the world of Fe-Ral",
+        "Source": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/TalesOfFeRal/status/2135877934896369919"
+         }
+        ]
+       },
+       {
+        "Date": "23 Dec",
+        "What happened": "The founder's Christmas wish, at 23:55: that producer Rick Rubin listens to the music of this community. In the letter: \"the internet is our underground\"",
         "Source": "post",
         "links": [
          {
           "text": "post",
           "url": "https://x.com/PostHuman_Swarm/status/2135886924275691675"
+         }
+        ]
+       },
+       {
+        "Date": "24 Dec",
+        "What happened": "The day opens at 00:02 with Pixie, who announces a music video for \"Exhale\"",
+        "Source": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/pixieofficially/status/2135888933280182693"
          }
         ]
        }
@@ -4717,7 +4758,7 @@
     {
      "heading": "On the site",
      "level": 3,
-     "text": "- **More places to find us:** Instagram, Spotify and TikTok are now in [Where to find us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md#where-to-find-us), with a thread where creators share their links.\n- **Christmas Top 10:** \"Influencers and Slaves\" by iNSo, number 6, is now in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#music), so the whole list is there.\n- **Prompts fill themselves in:** type your text in the box above a prompt, and the new, bigger *Copy prompt* button puts it in the right place. Before, Grok got an empty `{p}` and wrote a love story about it.\n- **For card makers:** our [Tavern Card Maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/tavern_card_maker.html) and [Ginger](https://github.com/DominaeDev/ginger), an open source editor that works offline, are now easier to find in [Tools](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#characters-and-games), [Prompts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/prompts.md) and [Characters](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md).\n- **New from the Fellowship:** Pixie's debut and the radio show OathBound Road are in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md), and the founder's Christmas letter to Rick Rubin is in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).",
+     "text": "- **More places to find us:** Instagram, Spotify and TikTok are now in [Where to find us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md#where-to-find-us), with a thread where creators share their links.\n- **Christmas Top 10:** \"Influencers and Slaves\" by iNSo, number 6, is now in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#music), so the whole list is there.\n- **Prompts fill themselves in:** type your text in the box above a prompt, and the new, bigger *Copy prompt* button puts it in the right place. Before, Grok got an empty `{p}` and wrote a love story about it.\n- **For card makers:** our [Tavern Card Maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/tavern_card_maker.html) and [Ginger](https://github.com/DominaeDev/ginger), an open source editor that works offline, are now easier to find in [Tools](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#characters-and-games), [Prompts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/prompts.md) and [Characters](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md).\n- **Musicians wanted:** Tales of Fe-Ral is making an album with 14 artists. See [Open to join](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#open-to-join).\n- **New from the Fellowship:** Pixie's debut and the radio show OathBound Road are in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md), and the founder's Christmas letter to Rick Rubin is in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).",
      "tables": []
     },
     {

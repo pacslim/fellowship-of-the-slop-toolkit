@@ -1,6 +1,6 @@
 # Projects
 
-Radio, TV, games, music and shows by makers around the Fellowship. Every entry has a public source. Checked 23 December 2026.
+Radio, TV, games, music and shows by makers around the Fellowship. Every entry has a public source. Checked 24 December 2026.
 
 All lists run from A to Z, so nobody stands above anybody else. A, An and The don't count.
 
@@ -13,6 +13,7 @@ All lists run from A to Z, so nobody stands above anybody else. A, An and The do
 | [AethrMusik charts](https://aethrmusik.com) | AethrMusik, [@AethrMusik](https://x.com/AethrMusik) | Send in songs for the charts and radio stations. |
 | [AI Multiverse: Crisis of Infinite Slop](https://x.com/FadetoDustAi/status/2134182462569975887) | Fade to Dust, [@FadetoDustAi](https://x.com/FadetoDustAi) | A crossover trailer full of other makers' characters. Bring your hero or villain. The full rules are linked in the post. |
 | [Familiars music video](https://x.com/TheWitchSaphire/status/2134022241406902547) | [@TheWitchSaphire](https://x.com/TheWitchSaphire) | Have a familiar, bot or companion? Reply with a reference sheet to say yes. |
+| [Fe-Ral tunes](https://x.com/TalesOfFeRal/status/2135877934896369919) | Bart Allen, [@TalesOfFeRal](https://x.com/TalesOfFeRal) | An album with 14 artists: one song each, in your own style, about the [world of Fe-Ral](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#fe-ral-by-bart-allen). Make music? Ask under the post whether there is still a place. |
 | [NEON//SYNTAX open character pack](https://pacslim.github.io/neon-syntax/) | Milscap, [@RecognizesReal](https://x.com/RecognizesReal) | Four virtual idols with cards, lore, lyrics and prompts. Use them in your work, or draw the first portrait of REN. |
 | [Operation Main Character Energy](https://x.com/DavidB65036/status/2133252434638377347) | Dave, [@DavidB65036](https://x.com/DavidB65036) | Show your character as the star of your own world. |
 | [The Quest Board](https://x.com/DavidB65036/status/2132992230315155477) | Dave, [@DavidB65036](https://x.com/DavidB65036) | 61 ideas you may take, change or ignore. |

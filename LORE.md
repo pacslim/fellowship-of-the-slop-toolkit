@@ -24,6 +24,7 @@ El Diablo has [his own series](https://x.com/DoughnutsinNov) and sometimes leave
 
 - [Lord Krushkull](https://x.com/TalesOfFeRal/status/2135541203995099300): a kaiju about nine metres tall who acts like a pro wrestler and leads the craburi, a race of crab monsters.
 - [The army of Shenkai](https://x.com/TalesOfFeRal/status/2135782345567351105): jade golems that have marched only six times, always in defence.
+- [Fe-Ral tunes](https://x.com/TalesOfFeRal/status/2135877934896369919): an album in the making, with 14 artists and one song each about this world.
 
 ## The Great Muffin War, by Milscap and Dawnix
 
