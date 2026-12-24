@@ -4,7 +4,7 @@ Short, practical guides. [CREDITS.md](CREDITS.md) says where they come from.
 
 ## 1. Keep a character looking the same
 
-**Make two things first**
+**Make two things first**[^character]
 - **Character sheet, for the look.** One page with the face from the front, three-quarter and side, the full body, the standard outfit and the colours.
 - **Character bible, for the facts.** One short document with age, scars, eye and hair colour, voice, habits, things they would never do and five example lines.
 
@@ -17,6 +17,8 @@ Short, practical guides. [CREDITS.md](CREDITS.md) says where they come from.
 6. Give the bible a version number, such as v1.3, so everyone uses the same one.
 
 For a series, use the same seed if your tool has one. On your own computer, or on a [free graphics card in the cloud](TOOLS.md#free-computing-from-volunteers), you can train a small character model (LoRA) on 20 to 40 of your own images.
+
+[^character]: Based on answers by Grok, with points from Thomas Duder and Silky Wing.
 
 ## 2. Make a song
 
@@ -123,6 +125,8 @@ Ready to copy, by Dawnix and Milscap.
 
 Let's exchange knowledge, not just likes! 🖤⚡
 
+🧰 More free tools: https://pacslim.github.io/fellowship-of-the-slop-toolkit/
+
 #FellowshipOfTheSlop
 ```
 
@@ -135,12 +139,14 @@ Free tools + collective knowledge + genuine support = more opportunities for eve
 
 Drop your best FREE creator tool below! 👇
 
+🧰 More free tools: https://pacslim.github.io/fellowship-of-the-slop-toolkit/
+
 #FellowshipOfTheSlop
 ```
 
 ## 6. Let several AIs work together
 
-Put them in one shared folder and give them simple rules.
+Put them in one shared folder and give them simple rules. It came to us from Ow Kewl.[^folder]
 
 ```text
 /ai/readme.md   who does what, and the rules
@@ -155,6 +161,8 @@ Put them in one shared folder and give them simple rules.
 4. A person approves anything that posts, sends, deletes or costs money.
 5. Keys and passwords never go in the folder.
 
+[^folder]: Shortened from the rules [Ow Kewl](https://x.com/OwKewl) wrote for a shared folder of AIs. We found no older source for them. Others had similar ideas, such as [tap](https://arxiv.org/abs/2606.14445) by Minseo Kim (June 2026), where AIs also leave each other messages as files. Know an older one? [Tell us](VOLUNTEER.md).
+
 ## 7. Use the AI Horde fairly
 
 1. Register for free at [aihorde.net](https://aihorde.net). Without an account you wait longest.
@@ -167,7 +175,7 @@ Put them in one shared folder and give them simple rules.
 
 ## 8. Listen to and join the YouTube playlist
 
-By Milscap. The playlist is called [AI ART(ist)](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE).
+The playlist is called [AI ART(ist)](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE).[^playlist]
 
 **Listen**
 1. Open the link and press Play all.
@@ -180,9 +188,11 @@ By Milscap. The playlist is called [AI ART(ist)](https://www.youtube.com/playlis
 
 Add only your own original AI work, and credit your tools. Want it taken out? Just ask. Not sure whether something fits? Let the Fellowship decide, as Milscap did with [Studio Hex](https://x.com/RecognizesReal/status/2136067335928565976).
 
+[^playlist]: Started by Milscap, made by the Fellowship of the Slop.
+
 ## 9. Follow and join the Fellowship Gallery on X
 
-By Milscap. The [Fellowship Gallery](https://x.com/i/lists/2135037124755730730) is a list on X: one feed with the posts of more than 160 members, and nothing else in between.
+The [Fellowship Gallery](https://x.com/i/lists/2135037124755730730) is a list on X: one feed with the posts of more than 160 members, and nothing else in between.[^gallery]
 
 **Follow it**
 1. Open the link and press Follow.
@@ -194,3 +204,5 @@ By Milscap. The [Fellowship Gallery](https://x.com/i/lists/2135037124755730730) 
 2. Keep posting as you always do. Your public posts show up in the feed by themselves.
 
 **Promote with it:** share the list link next to your own work. One link shows people all of us. Want to be taken out? Just ask.
+
+[^gallery]: Started by Milscap, made by the Fellowship of the Slop.

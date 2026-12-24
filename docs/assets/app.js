@@ -124,6 +124,13 @@ function scoreboard(n) {
   }, { threshold: .5 }).observe(at);
 }
 
+// the home page wears its Christmas picture until 1 January, then takes it off by itself
+const hero = document.querySelector('.hero figure img');
+if (hero && new Date() < new Date(2027, 0, 2)) {
+  hero.removeAttribute('srcset'); hero.height = 1104; hero.src = 'images/merry-xmas.jpg';
+  hero.alt = 'Merry Xmas from all fellowz and slopperz: the neon bakery in the snow, where Dawnix, a man, a duck, a cat and a muffin wear Santa hats, and Santa shouts: Ho ho holy slop!';
+}
+
 // footer: the year keeps itself up to date
 const year = new Date().getFullYear(); if (year > 2026) $('[data-years]').textContent = '2026–' + year;
 // visitor counter (folder counter): the address of our own counter, empty means off. One count per visit, nothing else

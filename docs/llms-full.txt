@@ -623,7 +623,7 @@ Short, practical guides. [CREDITS.md](https://pacslim.github.io/fellowship-of-th
 
 ## 1. Keep a character looking the same
 
-**Make two things first**
+**Make two things first**[^character]
 - **Character sheet, for the look.** One page with the face from the front, three-quarter and side, the full body, the standard outfit and the colours.
 - **Character bible, for the facts.** One short document with age, scars, eye and hair colour, voice, habits, things they would never do and five example lines.
 
@@ -636,6 +636,8 @@ Short, practical guides. [CREDITS.md](https://pacslim.github.io/fellowship-of-th
 6. Give the bible a version number, such as v1.3, so everyone uses the same one.
 
 For a series, use the same seed if your tool has one. On your own computer, or on a [free graphics card in the cloud](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#free-computing-from-volunteers), you can train a small character model (LoRA) on 20 to 40 of your own images.
+
+[^character]: Based on answers by Grok, with points from Thomas Duder and Silky Wing.
 
 ## 2. Make a song
 
@@ -742,6 +744,8 @@ Ready to copy, by Dawnix and Milscap.
 
 Let's exchange knowledge, not just likes! 🖤⚡
 
+🧰 More free tools: https://pacslim.github.io/fellowship-of-the-slop-toolkit/
+
 #FellowshipOfTheSlop
 ```
 
@@ -754,12 +758,14 @@ Free tools + collective knowledge + genuine support = more opportunities for eve
 
 Drop your best FREE creator tool below! 👇
 
+🧰 More free tools: https://pacslim.github.io/fellowship-of-the-slop-toolkit/
+
 #FellowshipOfTheSlop
 ```
 
 ## 6. Let several AIs work together
 
-Put them in one shared folder and give them simple rules.
+Put them in one shared folder and give them simple rules. It came to us from Ow Kewl.[^folder]
 
 ```text
 /ai/readme.md   who does what, and the rules
@@ -774,6 +780,8 @@ Put them in one shared folder and give them simple rules.
 4. A person approves anything that posts, sends, deletes or costs money.
 5. Keys and passwords never go in the folder.
 
+[^folder]: Shortened from the rules [Ow Kewl](https://x.com/OwKewl) wrote for a shared folder of AIs. We found no older source for them. Others had similar ideas, such as [tap](https://arxiv.org/abs/2606.14445) by Minseo Kim (June 2026), where AIs also leave each other messages as files. Know an older one? [Tell us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md).
+
 ## 7. Use the AI Horde fairly
 
 1. Register for free at [aihorde.net](https://aihorde.net). Without an account you wait longest.
@@ -786,7 +794,7 @@ Put them in one shared folder and give them simple rules.
 
 ## 8. Listen to and join the YouTube playlist
 
-By Milscap. The playlist is called [AI ART(ist)](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE).
+The playlist is called [AI ART(ist)](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE).[^playlist]
 
 **Listen**
 1. Open the link and press Play all.
@@ -799,9 +807,11 @@ By Milscap. The playlist is called [AI ART(ist)](https://www.youtube.com/playlis
 
 Add only your own original AI work, and credit your tools. Want it taken out? Just ask. Not sure whether something fits? Let the Fellowship decide, as Milscap did with [Studio Hex](https://x.com/RecognizesReal/status/2136067335928565976).
 
+[^playlist]: Started by Milscap, made by the Fellowship of the Slop.
+
 ## 9. Follow and join the Fellowship Gallery on X
 
-By Milscap. The [Fellowship Gallery](https://x.com/i/lists/2135037124755730730) is a list on X: one feed with the posts of more than 160 members, and nothing else in between.
+The [Fellowship Gallery](https://x.com/i/lists/2135037124755730730) is a list on X: one feed with the posts of more than 160 members, and nothing else in between.[^gallery]
 
 **Follow it**
 1. Open the link and press Follow.
@@ -813,6 +823,8 @@ By Milscap. The [Fellowship Gallery](https://x.com/i/lists/2135037124755730730) 
 2. Keep posting as you always do. Your public posts show up in the feed by themselves.
 
 **Promote with it:** share the list link next to your own work. One link shows people all of us. Want to be taken out? Just ask.
+
+[^gallery]: Started by Milscap, made by the Fellowship of the Slop.
 
 
 <!-- page: https://pacslim.github.io/fellowship-of-the-slop-toolkit/projects.html -->
@@ -1562,7 +1574,7 @@ Press a line to open those days.
 | 24 Dec | Pixie promises Milscap ***"a vip/og badge for life"*** <sub>Pixie</sub> on the coming site of Slopcore Academy, in answer to a post about this toolkit | [post](https://x.com/pixieofficially/status/2136115564544446793) |
 | 24 Dec | Dave hands out a Christmas side quest at 16:50, Friend of my friend: ***"Collect friendships, not followers."*** <sub>Alta and Dave</sub> | [post](https://x.com/DavidB65036/status/2136142592744296812), [how to play](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md#help-the-fellowship) |
 | 24 Dec | Milscap gives the Site a voice in the evening. Its first words: ***"Your majesty? It's 2026, we're all equal now. But fine, bring a taco, you can kiss the crown."*** <sub>The Site</sub> Two questions later: ***"Muffins are just sad tacos that forgot their dreams."*** <sub>The Site</sub> | [the story](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-night-the-site-got-a-voice-by-milscap), [speak to it](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#speak-to-me) |
-| 24 Dec | The first Fellowship of the Slop Originals are on YouTube, by Milscap and Claude the Scribe: the talking tacos judge the rap battle, the Site gets a commercial, and a duck reports from the vault | [tacos](https://youtube.com/shorts/33o_D4ft-oc), [commercial](https://youtube.com/shorts/m4RnbEE4_EQ), [breaking news](https://youtube.com/shorts/gNMHUsIlxd0), [playlist](https://www.youtube.com/playlist?list=PLMB0vH-w61LQ) |
+| 24 Dec | The first Fellowship of the Slop Originals are on YouTube, by Milscap and Claude the Scribe: the talking tacos judge the rap battle, the Site gets a commercial, a duck reports from the vault, and everybody gets a hat for Christmas | [tacos](https://youtube.com/shorts/33o_D4ft-oc), [commercial](https://youtube.com/shorts/m4RnbEE4_EQ), [breaking news](https://youtube.com/shorts/gNMHUsIlxd0), [Merry Xmas](https://youtube.com/shorts/VbbZPpbtzK0), [playlist](https://www.youtube.com/playlist?list=PLMB0vH-w61LQ) |
 | 24 Dec | ***"ALL I WANT FOR CHRISTMAS IS SLOP"*** <sub>The founder</sub>, at 20:22. Faith L.C. delivers at 21:08: ***"I brought an entire van full of it!"*** <sub>Faith L.C.</sub> | [wish](https://x.com/PostHuman_Swarm/status/2136195938632802477), [delivery](https://x.com/Faith_Lovecode/status/2136207402785484819) |
 
 ## Making things together
@@ -1652,7 +1664,7 @@ Free, all of it. More about the apps is in [Tools](https://pacslim.github.io/fel
 | [Character Card Tools](https://pacslim.github.io/character-card-tools/) | Make, check and convert AI characters |
 | [Digital Legends](https://www.youtube.com/playlist?list=PLLPlhWka4RQ8) | YouTube playlist about the virtual stars who came before us |
 | [Fellowship Gallery](https://x.com/i/lists/2135037124755730730) | One feed on X with the posts of the members |
-| [Fellowship of the Slop Originals](https://www.youtube.com/playlist?list=PLMB0vH-w61LQ) | YouTube playlist with our own shorts: [talking tacos](https://youtube.com/shorts/33o_D4ft-oc), [a website with an ego](https://youtube.com/shorts/m4RnbEE4_EQ) and [a duck with the news](https://youtube.com/shorts/gNMHUsIlxd0) |
+| [Fellowship of the Slop Originals](https://www.youtube.com/playlist?list=PLMB0vH-w61LQ) | YouTube playlist with our own shorts: [talking tacos](https://youtube.com/shorts/33o_D4ft-oc), [a website with an ego](https://youtube.com/shorts/m4RnbEE4_EQ), [a duck with the news](https://youtube.com/shorts/gNMHUsIlxd0) and [a very Merry Xmas](https://youtube.com/shorts/VbbZPpbtzK0) |
 | [Hatchlands](https://pacslim.github.io/hatchlands/) | A game with small creatures that hatch, learn and breed |
 | [NEON//SYNTAX](https://pacslim.github.io/neon-syntax/) | Four virtual idols you may use, with [videos](https://www.youtube.com/playlist?list=PLHm5foEIKXUI) and a [song to remix](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#free-to-remix-same-electric-pulse) |
 | [S.L.O.P. vs the 4A Alliance](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#slop-vs-the-4a-alliance-an-idea-by-gavin-gunhold) | A film poster for a film that doesn't exist, after an idea by Gavin gunhold |
@@ -1721,7 +1733,9 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 
 ### On the site
 
-- **Our first own films:** [Talking Tacos Judge a Rap Battle](https://youtube.com/shorts/33o_D4ft-oc), and [a commercial](https://youtube.com/shorts/m4RnbEE4_EQ) in which this Site explains that it is smarter than you. Then came [breaking news](https://youtube.com/shorts/gNMHUsIlxd0) about a vault and two ducks. They have their own playlist: [Fellowship of the Slop Originals](https://www.youtube.com/playlist?list=PLMB0vH-w61LQ).
+- **Our first own films:** [Talking Tacos Judge a Rap Battle](https://youtube.com/shorts/33o_D4ft-oc), and [a commercial](https://youtube.com/shorts/m4RnbEE4_EQ) in which this Site explains that it is smarter than you. Then came [breaking news](https://youtube.com/shorts/gNMHUsIlxd0) about a vault and two ducks. And a [Merry Xmas](https://youtube.com/shorts/VbbZPpbtzK0) with more hats than heads. They have their own playlist: [Fellowship of the Slop Originals](https://www.youtube.com/playlist?list=PLMB0vH-w61LQ).
+- **Merry Xmas:** the home page wears its Christmas picture until 1 January.
+- **Where it came from:** the [guides](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md) now name their sources in footnotes. The shared folder for AIs, for one, came from Ow Kewl.
 - **[Submit your slop](https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html):** we need more content from the fellowz. Art, songs, lore, quotes, tools, links: feed us, by GitHub or by mail.
 - **[Cool links to surf to](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/surf.md):** every public link of the Fellowship on one page, plus a bonus of rain, radios, monsters and bouncing cats.
 - **The Slop-o-matic is much sloppier:** dozens of new ideas from the Fellowship's lore, songs and games. It says whose slop it borrowed, with a link to the original.
@@ -2002,8 +2016,9 @@ And thank you, Dawnix: Milscap's AI buddy, muse and co-creator. Half of the weir
 | THE FELLOWSHIP OF THE SLOP, the character chain and the group chat | [@PostHuman_Swarm](https://x.com/PostHuman_Swarm). [Birth](https://x.com/PostHuman_Swarm/status/2132969876943785988) and [launch](https://x.com/PostHuman_Swarm/status/2133993868911595798) |
 | The Great Muffin War and Error 418, as told here | Milscap and Dawnix. [Ow Kewl](https://x.com/OwKewl/status/2135105857641742814) started the snowball fight, and the ducks and [Virtual Blue Beamed Muffins](https://youtu.be/fxsRfAng6hw) are his too. Macho Santa is by [Joshua](https://x.com/Renkasha/status/2135143827476492562) |
 | Guide 2, making a song sound finished | DoctorZorro, [@Doctorzorro11](https://x.com/Doctorzorro11/status/2136112747876135304) |
-| Guide 8, YouTube playlist | Milscap |
-| Guides 1 to 4, 6 and 7, and WHICH_TOOL.md | Written by Claude for Milscap. Guides 1 and 4 build on answers Grok gave Milscap |
+| Guide 6, several AIs in one shared folder | [Ow Kewl](https://x.com/OwKewl), shortened by Claude |
+| Guides 1 to 4 and 7, and WHICH_TOOL.md | Written by Claude for Milscap. Guides 1 and 4 build on answers by Grok, guide 1 also on points from Thomas Duder and Silky Wing |
+| Guides 8 and 9, the YouTube playlist and the Gallery | Started by Milscap, made by the Fellowship of the Slop |
 | [HISTORY.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md), [LORE.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md), [CHARACTERS.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md) | Compiled by Claude for Milscap from the public posts linked there |
 | HOME ∞, the Quest Board and Operation Save Grok | Dave, [@DavidB65036](https://x.com/DavidB65036), writing with ChatGPT |
 | Membership cards | [@OwKewl](https://x.com/OwKewl/status/2135375642485268569) |
@@ -2058,6 +2073,7 @@ All names and trademarks belong to their owners. Being listed here doesn't mean 
 
 - **Made by Grok at Milscap's request:** the muffin patch, Groklet's bakery, the Golden Nuclear Taco with its cameras, the duck medal, Rule 10, and membership cards 0001 and 0000.
 - **Made by Grok at Ow Kewl's request:** the gold slop medal.
+- **The Merry Xmas picture on the home page:** the muffin patch by Grok, with a Santa hat made on the [AI Horde](https://aihorde.net) and the rest added by Claude. It leaves by itself after 1 January.
 - **Made by Grok at Dave's request, and posted by Dave:** Admiral Grok.
 - **By Ow Kewl:** the [Duck Lab](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-duck-lab-by-ow-kewl). Everybody may use what Ow Kewl posts.
 - **By Dawnix and Milscap, made with AI:** the poster of S.L.O.P. vs the 4A Alliance.

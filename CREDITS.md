@@ -21,8 +21,9 @@ And thank you, Dawnix: Milscap's AI buddy, muse and co-creator. Half of the weir
 | THE FELLOWSHIP OF THE SLOP, the character chain and the group chat | [@PostHuman_Swarm](https://x.com/PostHuman_Swarm). [Birth](https://x.com/PostHuman_Swarm/status/2132969876943785988) and [launch](https://x.com/PostHuman_Swarm/status/2133993868911595798) |
 | The Great Muffin War and Error 418, as told here | Milscap and Dawnix. [Ow Kewl](https://x.com/OwKewl/status/2135105857641742814) started the snowball fight, and the ducks and [Virtual Blue Beamed Muffins](https://youtu.be/fxsRfAng6hw) are his too. Macho Santa is by [Joshua](https://x.com/Renkasha/status/2135143827476492562) |
 | Guide 2, making a song sound finished | DoctorZorro, [@Doctorzorro11](https://x.com/Doctorzorro11/status/2136112747876135304) |
-| Guide 8, YouTube playlist | Milscap |
-| Guides 1 to 4, 6 and 7, and WHICH_TOOL.md | Written by Claude for Milscap. Guides 1 and 4 build on answers Grok gave Milscap |
+| Guide 6, several AIs in one shared folder | [Ow Kewl](https://x.com/OwKewl), shortened by Claude |
+| Guides 1 to 4 and 7, and WHICH_TOOL.md | Written by Claude for Milscap. Guides 1 and 4 build on answers by Grok, guide 1 also on points from Thomas Duder and Silky Wing |
+| Guides 8 and 9, the YouTube playlist and the Gallery | Started by Milscap, made by the Fellowship of the Slop |
 | [HISTORY.md](HISTORY.md), [LORE.md](LORE.md), [CHARACTERS.md](CHARACTERS.md) | Compiled by Claude for Milscap from the public posts linked there |
 | HOME ∞, the Quest Board and Operation Save Grok | Dave, [@DavidB65036](https://x.com/DavidB65036), writing with ChatGPT |
 | Membership cards | [@OwKewl](https://x.com/OwKewl/status/2135375642485268569) |
@@ -77,6 +78,7 @@ All names and trademarks belong to their owners. Being listed here doesn't mean 
 
 - **Made by Grok at Milscap's request:** the muffin patch, Groklet's bakery, the Golden Nuclear Taco with its cameras, the duck medal, Rule 10, and membership cards 0001 and 0000.
 - **Made by Grok at Ow Kewl's request:** the gold slop medal.
+- **The Merry Xmas picture on the home page:** the muffin patch by Grok, with a Santa hat made on the [AI Horde](https://aihorde.net) and the rest added by Claude. It leaves by itself after 1 January.
 - **Made by Grok at Dave's request, and posted by Dave:** Admiral Grok.
 - **By Ow Kewl:** the [Duck Lab](LORE.md#the-duck-lab-by-ow-kewl). Everybody may use what Ow Kewl posts.
 - **By Dawnix and Milscap, made with AI:** the poster of S.L.O.P. vs the 4A Alliance.
