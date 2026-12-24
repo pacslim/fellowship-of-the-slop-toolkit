@@ -13,10 +13,19 @@ label();
 const box = $('#search'), q = $('#q'), hits = $('#hits');
 const norm = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 const names = { index: 'Home', 'which-tool': 'Which tool?', contributing: 'Join in' };
+// no words yet: three random finds. A typo: the words it could have been
+function ideas(typos) {
+  const titles = [...new Set(window.INDEX.map(r => r[2]))], all = typos && [...new Set(titles.flatMap(t => norm(t).split(/[^a-z0-9]+/)))];
+  const list = typos ? [...new Set(typos.flatMap(w => closest(w, all)))] : [0, 1, 2].map(() => titles.splice(Math.floor(Math.random() * titles.length), 1)[0]);
+  if (!list.length) return;
+  const p = document.createElement('p'); p.textContent = typos ? 'Did you mean: ' : 'Or try: ';
+  for (const t of list) { const b = document.createElement('button'); b.type = 'button'; b.textContent = t; b.onclick = () => { q.value = t; search(); q.focus() }; p.append(b, ' ') }
+  hits.append(p);
+}
 function search() {
   if (!window.INDEX) return; // the list loads when the search opens
   const words = norm(q.value).split(/\s+/).filter(Boolean); hits.replaceChildren();
-  if (!words.length) return;
+  if (!words.length) return ideas();
   const seen = new Set(), found = window.INDEX.map(([page, a, title, text]) => {
     const t = norm(title), x = norm(text);
     if (!words.every(w => t.includes(w) || x.includes(w))) return null;
@@ -30,10 +39,10 @@ function search() {
   }
   const egg = atob('NDE4'), teapot = words.join('') === egg;
   if (teapot) { const p = document.createElement('p'); p.textContent = "☕ Error 418. The second word is what Dawnix turned into that day. The lore knows."; hits.prepend(p) }
-  if (!found.length && !teapot) { const p = document.createElement('p'); p.textContent = 'Nothing found. Try one shorter word.'; hits.append(p) }
+  if (!found.length && !teapot) { const p = document.createElement('p'); p.textContent = 'Nothing found. Try one shorter word.'; hits.append(p); ideas(words) }
 }
 const openSearch = () => {
-  box.showModal(); q.select();
+  box.showModal(); q.select(); search();
   if (window.INDEX || $('#index')) return;
   const s = document.createElement('script'); s.id = 'index'; s.src = 'assets/search.js'; s.onload = search;
   s.onerror = () => { s.remove(); hits.textContent = 'The search list did not load. Close this and try again.' };
@@ -136,7 +145,7 @@ function initPage() {
   // filter on the tools page
   if (document.body.dataset.page === 'tools') {
     const rows = $$('.doc tbody tr'), bar = document.createElement('div'); bar.className = 'filter';
-    bar.innerHTML = '<input type="search" placeholder="Filter: music, video, voice…" aria-label="Filter tools"><label><input type="checkbox" value="open"> Open source</label><label><input type="checkbox" value="local"> On your own computer</label><output></output>';
+    bar.innerHTML = '<input type="search" placeholder="Filter: music, video, voice…" aria-label="Filter tools"><label><input type="checkbox" value="open"> Open source</label><label><input type="checkbox" value="local"> On your own computer</label><button type="button" data-tool>Pick one for me</button><output></output>';
     $('.doc h2').before(bar);
     const input = $('input', bar), out = $('output', bar);
     const heading = r => { let e = r.closest('.table'); while (e && e.tagName !== 'H2') e = e.previousElementSibling; return e };
@@ -157,6 +166,12 @@ function initPage() {
       out.textContent = n === 1 ? '1 tool' : n + ' tools';
     };
     bar.oninput = run; run();
+    let had;
+    $('[data-tool]', bar).onclick = () => {
+      const free = rows.filter(r => !r.hidden && r !== had); if (!free.length) return;
+      had?.classList.remove('picked'); had = free[Math.floor(Math.random() * free.length)]; had.classList.add('picked');
+      had.scrollIntoView({ block: 'center' }); out.textContent = 'Try ' + $('td', had).textContent;
+    };
   }
 
   // the Sloppad: a guestbook that lives in the issues of our GitHub repository

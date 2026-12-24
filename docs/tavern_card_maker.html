@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-I6MBaxBiPm3hLRhbrFwXd9OF/oirrtBsKH8HQhRm9Rw=' 'sha256-K3tuCCtOq0ZpvRsq7PYQfsPNXLi/PemZJlZWBQ5HzTw=' 'sha256-PgIKWNbltgApq3G5/36inbeuJjc20GVCllBLwlMmUQY=' 'sha256-vT9sKMY/7QRg2iARaSNhTunPPT4T8xC2dA5RVPoyfGY=' 'sha256-wB1zyiOXl4yrJG4X9/mMfq55F9OU42Wc22COgPjP3tQ='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; media-src 'self' data: blob:; connect-src 'self' https://aihorde.net https://a223539ccf6caa2d76459c9727d276e6.r2.cloudflarestorage.com https://raw.githubusercontent.com https://api.github.com https://slop-counter.pacslim.workers.dev; frame-src 'self' https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-I6MBaxBiPm3hLRhbrFwXd9OF/oirrtBsKH8HQhRm9Rw=' 'sha256-K3tuCCtOq0ZpvRsq7PYQfsPNXLi/PemZJlZWBQ5HzTw=' 'sha256-vT9sKMY/7QRg2iARaSNhTunPPT4T8xC2dA5RVPoyfGY=' 'sha256-wB1zyiOXl4yrJG4X9/mMfq55F9OU42Wc22COgPjP3tQ=' 'sha256-y7SmF8ywa015O7AeRaN96w/k4qcaN4MWVd3RVrBUPac='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; media-src 'self' data: blob:; connect-src 'self' https://aihorde.net https://a223539ccf6caa2d76459c9727d276e6.r2.cloudflarestorage.com https://raw.githubusercontent.com https://api.github.com https://slop-counter.pacslim.workers.dev; frame-src 'self' https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tavern Card Maker</title>
@@ -442,6 +442,8 @@ const TIPS = {
   '#menu a[href="history.html"]': 'How it all started, with sources.',
   '.ego': 'Nothing to see here. Certainly not a website with a crown.',
   '#find, [data-search]': 'Search every page at once. The / key works too.',
+  '[data-random]': 'Takes you to a page you did not have yet. The R key works too.',
+  '[data-slop-up]': 'Three levels of slop. After that it is clean again.',
   '#share-open': 'Send this page to people, or hand it to your AI.',
   '#theme': 'Switch between dark and light. This device remembers it.',
   '.edit a': 'See the source of this page and suggest a change.',
@@ -474,6 +476,7 @@ const TIPS = {
   '.filter [type=search]': 'Type a word and the list shrinks to what matches.',
   '.filter label:has([value=open])': 'Only show tools whose code is public.',
   '.filter label:has([value=local])': 'Only show tools that run on your own computer.',
+  '[data-tool]': 'Picks one tool from the list you see.',
   // membership card
   '#member [name=title]': 'Make something up. The sillier the better.',
   '#member [name=number]': 'Pick any number you like. Nobody checks.',

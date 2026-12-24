@@ -25,7 +25,7 @@
   <a class="brand" href="index.html">Fellowship <span>of the</span> Slop</a>
   <button class="burger" aria-expanded="false" aria-controls="menu">Menu</button>
   <nav id="menu">{{MENU}}<a class="ego" href="shameless.html" aria-label="Shameless self-promotion, a joke page">👑</a></nav>
-  <div class="acts"><button id="find" aria-label="Search">{{ISEARCH}}Search</button><button id="share-open">Share</button><button id="theme">Light</button></div>
+  <div class="acts"><button data-random aria-label="Random page">{{IDICE}}<span>Random</span></button><button id="find" aria-label="Search">{{ISEARCH}}Search</button><button id="share-open">Share</button><button id="theme">Light</button></div>
 </header>
 <main id="main">
 {{BODY}}
@@ -37,6 +37,7 @@
   <p class="small">{{SLOP}}</p>
   <p class="small">© <span data-years>2026</span> Milscap / WSFM. Made and maintained since 2026. All rights reserved, except what we share under the licences above.</p>
   <p class="small" data-count hidden></p>
+  <p><button data-slop-up>Make it sloppier</button></p>
 </footer>
 <dialog id="search" aria-label="Search">
   <form method="dialog"><input type="search" id="q" placeholder="Search tools, prompts, guides and lore" autocomplete="off" aria-label="Search"><button>Close</button></form>
@@ -62,6 +63,7 @@
 <script src="assets/share.js" defer></script>
 <script src="assets/horde.js" defer></script>
 <script src="assets/app.js" defer></script>
+<script src="assets/fun.js" defer></script>
 <script src="assets/tips.js" defer></script>
 </body>
 </html>

@@ -14,6 +14,8 @@ const TIPS = {
   '#menu a[href="history.html"]': 'How it all started, with sources.',
   '.ego': 'Nothing to see here. Certainly not a website with a crown.',
   '#find, [data-search]': 'Search every page at once. The / key works too.',
+  '[data-random]': 'Takes you to a page you did not have yet. The R key works too.',
+  '[data-slop-up]': 'Three levels of slop. After that it is clean again.',
   '#share-open': 'Send this page to people, or hand it to your AI.',
   '#theme': 'Switch between dark and light. This device remembers it.',
   '.edit a': 'See the source of this page and suggest a change.',
@@ -46,6 +48,7 @@ const TIPS = {
   '.filter [type=search]': 'Type a word and the list shrinks to what matches.',
   '.filter label:has([value=open])': 'Only show tools whose code is public.',
   '.filter label:has([value=local])': 'Only show tools that run on your own computer.',
+  '[data-tool]': 'Picks one tool from the list you see.',
   // membership card
   '#member [name=title]': 'Make something up. The sillier the better.',
   '#member [name=number]': 'Pick any number you like. Nobody checks.',

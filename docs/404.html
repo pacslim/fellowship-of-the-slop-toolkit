@@ -27,10 +27,10 @@
   <a class="brand" href="index.html">Fellowship <span>of the</span> Slop</a>
   <button class="burger" aria-expanded="false" aria-controls="menu">Menu</button>
   <nav id="menu"><a href="tools.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4a5 5 0 0 0-1 6L4 19l2 2 9-9a5 5 0 0 0 6-6l-3 3-3-1-1-3z"/></svg>Tools</a><a href="prompts.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v16H3zM7 9l3 3-3 3M13 15h4"/></svg>Prompts</a><a href="guides.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7l1 2 1-2h7v15h-7l-1 2-1-2H4zM12 6v15"/></svg>Guides</a><a href="projects.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c4 3 5 7 4 12H8C7 9 8 5 12 2zM8 10l-4 4v4l4-3M16 10l4 4v4l-4-3M10 18v3M14 18v3"/></svg>Projects</a><a href="charts.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20v-9M12 20V4M19 20v-6M2 20h20"/></svg>Charts</a><a href="lore.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c1 5 6 6 6 12a6 6 0 0 1-12 0c0-3 2-4 2-7 2 1 3 2 3 4 1-2 2-5 1-9z"/></svg>Lore</a><a href="characters.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14v12H5zM12 7V3M9 11v2M15 11v2M9 16h6M2 11v4M22 11v4"/></svg>Characters</a><a href="history.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 7v5l4 2"/></svg>History</a><a class="ego" href="shameless.html" aria-label="Shameless self-promotion, a joke page">👑</a></nav>
-  <div class="acts"><button id="find" aria-label="Search"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 4a6 6 0 1 0 0 12 6 6 0 0 0 0-12zM15 15l6 6"/></svg>Search</button><button id="share-open">Share</button><button id="theme">Light</button></div>
+  <div class="acts"><button data-random aria-label="Random page"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4zM8 8v.01M16 8v.01M12 12v.01M8 16v.01M16 16v.01"/></svg><span>Random</span></button><button id="find" aria-label="Search"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 4a6 6 0 1 0 0 12 6 6 0 0 0 0-12zM15 15l6 6"/></svg>Search</button><button id="share-open">Share</button><button id="theme">Light</button></div>
 </header>
 <main id="main">
-<div class="doc"><p class="deck"><img src="https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-eaten.jpg" width="1216" height="456" alt="A green computer monster with pink eyes and a big toothy grin"></p><h1>This page got eaten</h1><p><button class="pip" type="button">Mayor Pip</button> denies everything. Try the <a href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/">home page</a>.</p></div>
+<div class="doc"><p class="deck"><img src="https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-eaten.jpg" width="1216" height="456" alt="A green computer monster with pink eyes and a big toothy grin"></p><h1>This page got eaten</h1><p><button class="pip" type="button">Mayor Pip</button> denies everything. Try the <a href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/">home page</a>, or let the dice decide.</p><p><button class="main-btn" data-random>Random page</button></p></div>
 
 </main>
 <footer>
@@ -40,6 +40,7 @@
   <p class="small">This page is experimental. We are not responsible for runaway muffins, sudden taco cravings, slime in your keyboard, penguins licking your trophies, or saying "just one more picture" at 3 a.m. We don't guarantee results, or that everything works. Lucky for you, there is a <a href="contributing.html#help-and-bug-reports">support and bug report section</a> ;-)</p>
   <p class="small">© <span data-years>2026</span> Milscap / WSFM. Made and maintained since 2026. All rights reserved, except what we share under the licences above.</p>
   <p class="small" data-count hidden></p>
+  <p><button data-slop-up>Make it sloppier</button></p>
 </footer>
 <dialog id="search" aria-label="Search">
   <form method="dialog"><input type="search" id="q" placeholder="Search tools, prompts, guides and lore" autocomplete="off" aria-label="Search"><button>Close</button></form>
@@ -65,6 +66,7 @@
 <script src="assets/share.js" defer></script>
 <script src="assets/horde.js" defer></script>
 <script src="assets/app.js" defer></script>
+<script src="assets/fun.js" defer></script>
 <script src="assets/tips.js" defer></script>
 </body>
 </html>

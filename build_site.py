@@ -270,7 +270,7 @@ def frame(page, title, desc, body, extra=""):
     if page in NAMES_BY_PAGE:
         extra += f'<link rel="alternate" type="text/markdown" href="{SITE}ai/{page}.md" title="This page as Markdown">\n'
     t = (ROOT / "site" / "frame.html").read_text("utf-8")
-    for k, v in dict(TITLE=html.escape(title), DESC=html.escape(desc), URL=url, SITE=SITE, MENU=menu, FOOT=foot, REPO=REPO, PAGE=page, SLOP=SLOP.format(""), ISEARCH=icon("search"), EXTRA=extra, BODY=body).items():
+    for k, v in dict(TITLE=html.escape(title), DESC=html.escape(desc), URL=url, SITE=SITE, MENU=menu, FOOT=foot, REPO=REPO, PAGE=page, SLOP=SLOP.format(""), ISEARCH=icon("search"), IDICE=icon("dice"), EXTRA=extra, BODY=body).items():
         t = t.replace("{{" + k + "}}", v)
     (OUT / f"{page}.html").write_text(with_csp(t), "utf-8", newline="\n")
 
