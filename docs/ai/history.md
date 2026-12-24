@@ -82,6 +82,7 @@ Press a line to open those days.
 | 24 Dec | The founder sees the tides turn, at 14:40: ***"never let meaningless internet numbers discourage you from expressing yourself..."*** <sub>The founder</sub> | [post](https://x.com/PostHuman_Swarm/status/2136109662416093310) |
 | 24 Dec | Pixie promises Milscap ***"a vip/og badge for life"*** <sub>Pixie</sub> on the coming site of Slopcore Academy, in answer to a post about this toolkit | [post](https://x.com/pixieofficially/status/2136115564544446793) |
 | 24 Dec | Dave hands out a Christmas side quest at 16:50, Friend of my friend: ***"Collect friendships, not followers."*** <sub>Alta and Dave</sub> | [post](https://x.com/DavidB65036/status/2136142592744296812), [how to play](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md#help-the-fellowship) |
+| 24 Dec | Milscap gives the Site a voice in the evening. Its first words: ***"Your majesty? It's 2026, we're all equal now. But fine, bring a taco, you can kiss the crown."*** <sub>The Site</sub> Two questions later: ***"Muffins are just sad tacos that forgot their dreams."*** <sub>The Site</sub> | [the story](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-night-the-site-got-a-voice-by-milscap), [speak to it](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#speak-to-me) |
 
 ## Making things together
 

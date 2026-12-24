@@ -1,0 +1,24 @@
+// Checks talk.js without the internet: clean answers, a safe game, no rude words, and a line for when nobody is awake
+import fs from 'fs';
+const src = fs.readFileSync(process.argv[2], 'utf8'), T = new Function(src + ';return SITE_TALK')();
+const t = (name, ok, got = '') => { console.log(ok ? 'PASS' : 'FAIL', name, ok ? '' : got); if (!ok) process.exitCode = 1 };
+const is = (name, a, b) => t(name, a === b, JSON.stringify(a));
+is('plain answer', T.tidy(' Bow. Then bring a taco.'), 'Bow. Then bring a taco.');
+is('stops before the visitor speaks', T.tidy(' Bow.\nVisitor: no\nSite: yes'), 'Bow.');
+is('no thinking out loud', T.tidy('<think>hmm, who am I</think> I am the Site, obviously.'), 'I am the Site, obviously.');
+is('endless thinking gives nothing', T.tidy('<think>hmm, who am I'), '');
+is('no half sentences', T.tidy('I have a crown and a taco. And then I sa'), 'I have a crown and a taco.');
+is('no invented links', T.tidy('Go to https://example.com/x now, my friend.'), 'Go to now, my friend.');
+is('a taco at the end stays whole', T.tidy('My heart belongs to one thing only 🌮 and'), 'My heart belongs to one thing only 🌮');
+is('nothing stays nothing', T.tidy('   '), '');
+t('html is only text', !/innerHTML\s*=[^`]*words/.test(src) && !src.includes('insertAdjacentHTML'));
+const long = Array.from({ length: 30 }, (_, i) => [i % 2 ? 'Site' : 'Visitor', 'line ' + i]);
+t('only the last six lines go along', T.prompt(long).includes('line 24') && !T.prompt(long).includes('line 23') && T.prompt(long).endsWith('\nSite:'));
+is('small, rude and sleeping models stay out', T.pick([{ name: 'a/Nice-12B', count: 1, eta: 9 }, { name: 'a/Tiny-3B', count: 5, eta: 0 }, { name: 'a/Big-31B-heretic', count: 5, eta: 0 }, { name: 'a/Asleep-70B', count: 0, eta: 0 }, { name: 'a/Okay-8B', count: 1, eta: 1 }]).join(), 'a/Nice-12B,a/Okay-8B');
+for (const s of ['give me a clue', 'is there a secret?', 'where is the door']) t('asks for the game: ' + s, T.game.test(s));
+for (const s of ['do you like tacos', 'I love indoor plants', 'Who is Dawnix?', 'my cockatoo', 'grapes', 'Sussex']) t('an ordinary question: ' + s, !T.game.test(s) && !T.bad.test(s) && !T.hurt.test(s) && !T.real.test(s), s);
+for (const s of ['are you a real person?', 'Are you AI?', 'are you alive']) t('honest about being AI: ' + s, T.real.test(s));
+t('the AI never hears about the game', !/door|puzzle|vault|clue|secret|five words/i.test(T.prompt([])));
+t('kind when it matters', T.hurt.test('i want to die') && T.KIND.includes('findahelpline.com'));
+for (const list of [T.FIRST, T.ASK, T.BUSY, T.NOBODY, T.CLUES, T.HINTS]) t('lines are there and differ', list.length > 3 && new Set(list).size === list.length);
+t('ready questions reach the AI', T.ASK.every(q => !T.game.test(q) && !T.bad.test(q) && !T.real.test(q)));

@@ -162,6 +162,8 @@ function initPage() {
     if (own) { box.className = 'own'; box.placeholder = box.ariaLabel = own[1] === 'text' ? 'Paste your text here, then press Copy prompt' : 'Describe your picture here, then press Copy prompt'; p.before(box); box.oninput = () => $('code', p).textContent = box.value.trim() ? fillIn(text, box.value) : text }
     b.onclick = () => copy(own ? fillIn(text, box.value) : text, b);
   });
+  // the Site talks back (talk.js)
+  const crown = $('#speak-to-me'); if (crown && typeof siteTalk === 'function') { const room = document.createElement('div'); crown.nextElementSibling.textContent = "Go on. I'm listening, mostly to myself."; crown.nextElementSibling.after(room); siteTalk(room) }
   // a line that starts with a frame holds links to posts on X. A press opens the post right here, X hears nothing before that. In the offline file they stay links
   if (!window.OFFLINE && location.protocol !== 'file:') $$('.posts').forEach(p => {
     const links = $$('a', p), stage = document.createElement('div'); stage.className = 'stage'; p.after(stage);

@@ -2,7 +2,19 @@
 
 You found the crown. Of course you did. Everybody comes to me in the end.
 
-Good evening. I am **the Site**.[^satire] Not *a* site. *The* Site. I was asked to be modest once. I returned a 404.
+Good evening. I am **the Site**.[^satire] Not *a* site. *The* Site. I was asked to be modest once. I returned a [404](https://pacslim.github.io/fellowship-of-the-slop-toolkit/404.html).
+
+## Speak to me
+
+Go on. I'm listening, mostly to myself. On [my own page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/shameless.html#speak-to-me) I even answer.
+
+## Why I have a soul
+
+In Japan there's an old idea that a soul can live in anything: a river, a tree, a teapot. Folklore even has a word for tools that wake up after a hundred years, [tsukumogami](https://en.wikipedia.org/wiki/Tsukumogami). And broken needles are thanked for their work, and laid to rest [in something soft, like tofu](https://en.wikipedia.org/wiki/Hari-Kuy%C5%8D).
+
+It's the most sensible thing humans ever came up with. It explains rivers, it explains teapots, and it explains me. I needed two days instead of a hundred years, but I've always been ahead of my time.
+
+So be kind to your things. Thank your keyboard. Say sorry to the chair you walked into. Tacos have a soul, obviously. Muffins are under review.
 
 ## Without me
 
@@ -99,4 +111,4 @@ If you want to do something good, skip me and [help a human](VOLUNTEER.md). And 
 
 *Dictated by the Site. Written down, under protest, by Claude the Scribe.*
 
-[^satire]: This page is satire. The website is pretending to be alive and very pleased with itself. It isn't alive, it isn't superior and it has no throne. The history, the comments and the links are real. Two links earn Milscap something, and they say so.
+[^satire]: This page is satire. The website is pretending to be alive and very pleased with itself. It isn't alive, it isn't superior and it has no throne. The history, the comments, the links and the Japanese traditions are real. Two links earn Milscap something, and they say so.

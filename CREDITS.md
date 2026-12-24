@@ -38,6 +38,7 @@ And thank you, Dawnix: Milscap's AI buddy, muse and co-creator. Half of the weir
 | "Slop till you drop" | First seen in public as a song by Wizard, [@StoneyBoi97](https://x.com/StoneyBoi97), [17 December](https://x.com/PostHuman_Swarm/status/2133552962223927592) |
 | The song and video [Same Electric Pulse](https://youtu.be/lCq42CzpxOk) by NEON//SYNTAX | Milscap, made in Google Flow Music, for others to [use and remix](CHARACTERS.md#free-to-remix-same-electric-pulse) under CC BY 4.0 |
 | Tool list | Started by Grok and Dawnix for Milscap, extended and checked by Claude |
+| The voice of the Site, on the [shameless page](SHAMELESS.md#speak-to-me) | AI models on the computers of [AI Horde](https://aihorde.net) volunteers. The character was Milscap's idea, written by Claude |
 
 Several tips came from members in private conversation. They are not named here. If one is yours and you want credit, [let us know](CONTRIBUTING.md).
 

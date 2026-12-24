@@ -319,6 +319,8 @@ def frame(page, title, desc, body, extra=""):
              "isPartOf": {"@type": "WebSite", "name": "Fellowship of the Slop: open toolkit", "url": SITE},
              "publisher": {"@type": "Organization", "name": "Weird Science 'N Freakin' Magick (WSFM)", "url": "https://github.com/pacslim"}}
     extra += f'<script type="application/ld+json">{js_json(about)}</script>\n'
+    if page == "shameless":
+        extra += '<script src="assets/talk.js" defer></script>\n'
     if page in NAMES_BY_PAGE:
         extra += f'<link rel="alternate" type="text/markdown" href="{SITE}ai/{page}.md" title="This page as Markdown">\n'
     t = (ROOT / "site" / "frame.html").read_text("utf-8")

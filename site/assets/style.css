@@ -206,6 +206,12 @@ ol.top a{font-weight:700;overflow-wrap:anywhere}ol.top small{display:block;font-
 /* the hidden crown in the menu */
 .top nav .ego{opacity:.3;font-size:.8rem;align-self:center;transition:opacity .2s}
 .top nav .ego:hover,.top nav .ego:focus{opacity:1}
+/* the Site talks back */
+.talk{max-width:44rem;border:2px solid var(--line);border-radius:16px;background:var(--panel);padding:1rem;margin:1rem 0}
+.talk .lines{max-height:26rem;overflow-y:auto;display:flex;flex-direction:column;gap:.7rem}.talk .lines p{margin:0;padding:.6rem .9rem;border-radius:14px;max-width:88%;overflow-wrap:anywhere}
+.talk .site{background:var(--bg);border-left:3px solid var(--slime)}.talk .you{align-self:flex-end;border:1px solid var(--line)}.talk .lines b{display:block;font-size:.8rem;color:var(--slime)}.talk .you b{color:var(--soft)}
+.talk form{display:flex;flex-wrap:wrap;gap:.6rem;align-items:flex-end}.talk label{flex:1 1 16rem;display:grid;gap:.3rem}.talk .status{min-height:1.6em;margin:.6rem 0;font-style:italic;color:var(--soft)}
+.tries{display:flex;flex-wrap:wrap;gap:.5rem;margin:.8rem 0}.tries button{font-weight:400;padding:.3rem .8rem}.talk .small{margin-bottom:0}
 /* the small print under the joke page */
 [data-page=shameless] .notes{border:0;font-size:.75rem;line-height:1.4}
 /* Tha SlopPad */

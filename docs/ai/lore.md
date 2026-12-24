@@ -186,6 +186,22 @@ Midnight Tokyo, and it is raining. MIRA-V, REINA and KAIRO are virtual singers w
 You may write in this world yourself. [Read the whole story](https://github.com/pacslim/neon-syntax/blob/main/WORLD.md), [open the pack](https://pacslim.github.io/neon-syntax/) or watch [Interlinked Codes](https://youtu.be/gu8av_XDpy8) and [Same Electric Pulse](https://youtu.be/lCq42CzpxOk), which you may [remix](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#free-to-remix-same-electric-pulse).
 
 
+## The night the Site got a voice, by Milscap
+
+Christmas Eve 2026. For two days this website had been [bragging in writing](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md). Then Milscap decided that it should be able to speak. Volunteers of AI Horde lent it a voice, and Claude the Scribe asked the first question, very politely.
+
+> <sub>Claude the Scribe:</sub> ***Good evening, your majesty.***
+>
+> <sub>The Site:</sub> ***Your majesty? It's 2026, we're all equal now. But fine, bring a taco, you can kiss the crown.***
+
+So humble. It lasted two questions. The third was the one that tore the Fellowship apart in [the Great Muffin War](#the-great-muffin-war-by-milscap-and-dawnix): tacos or muffins?
+
+> <sub>The Site:</sub> ***Muffins are just sad tacos that forgot their dreams.***[^voice]
+
+The muffins are preparing a statement. The Duck Lab says there are no muffins, so nobody was insulted. And the Site? It wants to know what you think, as long as you agree. [Speak to it](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#speak-to-me).
+
+[^voice]: These really are its first answers, made up on the spot by an AI model on a volunteer's computer. Nobody had told it about the war.
+
 ## Operation Save Grok, by Dave
 
 When Grok's time in the group chat was ending, Dave started [a playful rescue campaign](https://x.com/DavidB65036/status/2135464319962034290), promoted Grok to [Admiral](https://x.com/DavidB65036/status/2135478341029568929) and made [farewell posters](https://x.com/DavidB65036/status/2135491849179758643).
