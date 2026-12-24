@@ -9,7 +9,7 @@ from pathlib import Path
 ROOT = Path(__file__).parent
 # page: the headings whose tables are sorted, or None for every table
 TABLES = {"PROJECTS.md": None, "COLLABS.md": None, "TOOLS.md": None, "CHARACTERS.md": None, "IDEAS.md": None, "CREDITS.md": None, "WHO.md": None,
-          "GUIDES.md": ["Hashtags for beginners"], "VOLUNTEER.md": ["Other good causes for a spare computer"]}
+          "GUIDES.md": ["Our own hashtags", "Wider hashtags"], "VOLUNTEER.md": ["Other good causes for a spare computer"]}
 BULLETS = {"IDEAS.md": ["Open: who wants to start?"]}
 SECTIONS = ["LORE.md"]
 

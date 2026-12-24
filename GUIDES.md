@@ -27,6 +27,13 @@ For a series, use the same seed if your tool has one. On your own computer, or o
 5. Save your drafts, stems and project files. They show how you made it.
 6. Check that your plan allows what you want to do with the song.
 
+**Make it sound finished, for free.** An AI song often sounds flat and muddy. [DoctorZorro](https://x.com/Doctorzorro11/status/2136112747876135304) shows a song before and after, so you can hear the difference:
+
+1. Split the song into [stems](TOOLS.md#mixing-stems-and-mastering) and open them in a music program. DoctorZorro used [Waveform Free](https://x.com/Doctorzorro11/status/2136144963469476099).
+2. Turn the voice up a little and give it a touch of reverb.
+3. Use EQ and a compressor on the drums and the bass.
+4. Make the whole song louder, up to about -1 dB.
+
 **Download a whole album from Suno:** on a computer, hold Ctrl (Cmd on a Mac) and click the songs in your Library, then right-click and choose Download All. You get one ZIP file. Each new song [counts towards your monthly limit](https://help.suno.com/en/articles/13926209). [Suno's instructions](https://help.suno.com/en/articles/2409921). Tip by Dawnix.
 
 New Wave Order publishes its [song notes](https://github.com/bettercallzaal/new-wave-order), which are a good example of step 2.
@@ -61,21 +68,31 @@ A hashtag is a word with # in front of it, such as #FellowshipOfTheSlop. It's a 
 3. Use one to three that really fit. A long row of them looks like spam.
 4. Click the tag now and then, and leave a real comment on something you like. That helps more than any tag.
 
-These are the tags we share: each was used in public by at least two members. Checked on 23 December 2026.
+### Our own hashtags
 
-The tag itself opens X, where most of the posts are. GitHub finds projects that mention the tag, and Web uses DuckDuckGo.
+**The short answer: #FellowshipOfTheSlop.** Put it on everything you share with the Fellowship. The others are for special moments.
+
+| Hashtag | Use it for | Search elsewhere |
+|---|---|---|
+| [#FellowshipOfTheSlop](https://x.com/hashtag/FellowshipOfTheSlop) | Anything you make or share with the Fellowship | [GitHub](https://github.com/search?q=FellowshipOfTheSlop+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories) · [Web](https://duckduckgo.com/?q=%22FellowshipOfTheSlop%22) |
+| [#FOTS](https://x.com/hashtag/FOTS) | Short for Fellowship of the Slop. Milscap likes it, but others use these letters for other things, so put the long one next to it | [GitHub](https://github.com/search?q=FOTS+slop+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories) · [Web](https://duckduckgo.com/?q=%22FOTS%22+slop) |
+| [#PromoteOthers](https://x.com/hashtag/PromoteOthers) | Putting someone else in the spotlight | [GitHub](https://github.com/search?q=PromoteOthers+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories) · [Web](https://duckduckgo.com/?q=%22PromoteOthers%22) |
+| [#SlopcoreAcademy](https://x.com/hashtag/SlopcoreAcademy) | Slopcore music and videos, led by Pixie and joined by Pixi | [GitHub](https://github.com/search?q=SlopcoreAcademy+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories) · [Web](https://duckduckgo.com/?q=%22SlopcoreAcademy%22) |
+| [#TheFellowshipOfTheSlop](https://x.com/hashtag/TheFellowshipOfTheSlop) | The same, with "The". #FellowshipOfTheSlop is used far more | [GitHub](https://github.com/search?q=TheFellowshipOfTheSlop+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories) · [Web](https://duckduckgo.com/?q=%22TheFellowshipOfTheSlop%22) |
+| [#TheSloppening](https://x.com/hashtag/TheSloppening) | [The Sloppening](LORE.md#the-sloppening-started-by-azhati), started by Azhati | [GitHub](https://github.com/search?q=TheSloppening+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories) · [Web](https://duckduckgo.com/?q=%22TheSloppening%22) |
+
+### Wider hashtags
+
+Many people outside the Fellowship use these too.
 
 | Hashtag | Use it for | Search elsewhere |
 |---|---|---|
 | [#AIart](https://x.com/hashtag/AIart) | AI pictures, far beyond the Fellowship | [GitHub](https://github.com/search?q=AIart+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories) · [Web](https://duckduckgo.com/?q=%22AIart%22) |
 | [#AIMusic](https://x.com/hashtag/AIMusic) | AI music, far beyond the Fellowship | [GitHub](https://github.com/search?q=AIMusic+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories) · [Web](https://duckduckgo.com/?q=%22AIMusic%22) |
 | [#AIvideo](https://x.com/hashtag/AIvideo) | AI video, far beyond the Fellowship | [GitHub](https://github.com/search?q=AIvideo+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories) · [Web](https://duckduckgo.com/?q=%22AIvideo%22) |
-| [#FellowshipOfTheSlop](https://x.com/hashtag/FellowshipOfTheSlop) | Anything you make or share with the Fellowship | [GitHub](https://github.com/search?q=FellowshipOfTheSlop+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories) · [Web](https://duckduckgo.com/?q=%22FellowshipOfTheSlop%22) |
 | [#MaidMonday](https://x.com/hashtag/MaidMonday) | Maid pictures on Monday. A wider trend on X that members join | [GitHub](https://github.com/search?q=MaidMonday+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories) · [Web](https://duckduckgo.com/?q=%22MaidMonday%22) |
-| [#PromoteOthers](https://x.com/hashtag/PromoteOthers) | Putting someone else in the spotlight | [GitHub](https://github.com/search?q=PromoteOthers+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories) · [Web](https://duckduckgo.com/?q=%22PromoteOthers%22) |
-| [#SlopcoreAcademy](https://x.com/hashtag/SlopcoreAcademy) | Slopcore music and videos, led by Pixie and joined by Pixi | [GitHub](https://github.com/search?q=SlopcoreAcademy+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories) · [Web](https://duckduckgo.com/?q=%22SlopcoreAcademy%22) |
-| [#TheFellowshipOfTheSlop](https://x.com/hashtag/TheFellowshipOfTheSlop) | The same, with "The". #FellowshipOfTheSlop is used far more | [GitHub](https://github.com/search?q=TheFellowshipOfTheSlop+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories) · [Web](https://duckduckgo.com/?q=%22TheFellowshipOfTheSlop%22) |
-| [#TheSloppening](https://x.com/hashtag/TheSloppening) | [The Sloppening](LORE.md#the-sloppening-started-by-azhati), started by Azhati | [GitHub](https://github.com/search?q=TheSloppening+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories) · [Web](https://duckduckgo.com/?q=%22TheSloppening%22) |
+
+The tag itself opens X, where most of the posts are. GitHub finds projects that mention the tag, and Web uses DuckDuckGo. Except for #FOTS, at least two members used each tag in public. Checked on 24 December 2026.
 
 A tag doesn't guarantee viewers. It only opens the door.
 
@@ -161,7 +178,7 @@ By Milscap. The playlist is called [AI ART(ist)](https://www.youtube.com/playlis
 1. Ask [@RecognizesReal](https://x.com/RecognizesReal) for the invite link, and open it while you're signed in to YouTube.
 2. Open your video, press Save and pick AI ART(ist).
 
-Add only your own original AI work, and credit your tools. Want it taken out? Just ask.
+Add only your own original AI work, and credit your tools. Want it taken out? Just ask. Not sure whether something fits? Let the Fellowship decide, as Milscap did with [Studio Hex](https://x.com/RecognizesReal/status/2136067335928565976).
 
 ## 9. Follow and join the Fellowship Gallery on X
 

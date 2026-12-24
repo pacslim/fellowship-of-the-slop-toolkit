@@ -39,6 +39,12 @@ Error 418, "I'm a teapot", is a real joke in the rules of the internet, [from 1 
 - [The army of Shenkai](https://x.com/TalesOfFeRal/status/2135782345567351105): jade golems that have marched only six times, always in defence.
 - [Fe-Ral tunes](https://x.com/TalesOfFeRal/status/2135877934896369919): an album in the making, with 14 artists and one song each about this world.
 
+## FOMOOS, by Ow Kewl
+
+***"FOMOOS is real"*** <sub>Ow Kewl</sub>
+
+On 24 December Ow Kewl asked Grok to work out what the word means, with every bit of reasoning it has. The answer: ***"fomoos is fear of missing out on slop."*** <sub>Grok</sub> Do you have it too? There's a cure: press the dice at the top of the page until it stops.
+
 ## The Golden Nuclear Taco, by Milscap and Grok
 
 On the morning of 24 December Milscap wants to be sure that the grand prize of all prizes is still safe. Grok turns on the security cameras.
@@ -134,6 +140,9 @@ Dave ([@DavidB65036](https://x.com/DavidB65036), "David J Belcher x ChatGPT/HOME
 - [Ready Everyone One](https://x.com/DavidB65036/status/2134028851475009579): a world without background characters.
 - [Operation Absolutely No Strategic Value](https://x.com/DavidB65036/status/2135517942683189271): Admiral Alta and the gingerbread civilisation.
 - [Very Municipal Christmas](https://x.com/DavidB65036/status/2134432697380724890): a prompt Dave shares for others to use.
+- [Fellowship, show me your elves!](https://x.com/DavidB65036/status/2135939633586622681): Alta wants to see every kind of elf you can think of.
+- [Friend of my friend](https://x.com/DavidB65036/status/2136142592744296812): a side quest for Christmas, to find somebody new.
+- [Everyone Is Player One](https://x.com/DavidB65036/status/2136149859728331113): a plan for a shared arena with [T.K.](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/collabs.md#worlds-full-of-friends)
 
 ## NEON//SYNTAX, by Milscap
 

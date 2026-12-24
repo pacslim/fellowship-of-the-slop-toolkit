@@ -6,6 +6,10 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 
 ### On the site
 
+- **Evening news:** the video of "Exhale", a remix by Nixed Intentions and the first song of 2027 are in [Projects](PROJECTS.md#music) and [Collabs](COLLABS.md). [Lore](LORE.md#fomoos-by-ow-kewl) explains FOMOOS, and the [shameless page](SHAMELESS.md#they-worship-me-and-i-have-proof) has a badge to brag about.
+- **Our own hashtags first:** the [hashtag guide](GUIDES.md#our-own-hashtags) now starts with the short answer. Thanks to Mila Skye, who [asked](https://x.com/MilaSkye4278/status/2135956055876333580).
+- **Make a song sound finished, for free:** four steps by DoctorZorro, in the [song guide](GUIDES.md#2-make-a-song).
+- **A side quest for Christmas:** find a friend of a friend, with Dave. It's in [How to help](VOLUNTEER.md#help-the-fellowship), and two more [challenges](PROJECTS.md#challenges) are new.
 - **New page, [Collabs](COLLABS.md):** what members make together, which worlds you can walk into, and who is [open for a collab](COLLABS.md#open-for-a-collab). Everything on it was public already. The dates are in [History](HISTORY.md#making-things-together).
 - **Slop medals for everyone:** the story is in [Lore](LORE.md#the-slop-medal-by-milscap-grok-and-ow-kewl), and you can wear the medal on your [membership card](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html).
 - **The Golden Nuclear Taco:** the grand prize, seen on the [security cameras](LORE.md#the-golden-nuclear-taco-by-milscap-and-grok). Do you trust that duck?
@@ -44,6 +48,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 
 - **About 1,000 videos now**, 74 hours, by about 50 makers. The smaller makers are easier to find, and nobody comes twice in a row.
 - **302 videos by Anne Bloom are out.** A quarter of the list came from one maker, and we want room for everybody. 43 stay: the 40 with the fewest views, and three she made with others. The rest is on [her channel](https://www.youtube.com/channel/UCe45qUcNhHwGQ5qSV7IX2qw).
+- **Your vote, please:** may [Studio Hex](https://x.com/vsc1201/status/2136009279949906041) from Korea join with Day Lit, a virtual idol? Milscap says yes. Answer under [the question](https://x.com/RecognizesReal/status/2136067335928565976).
 - **In:** ["Same Electric Pulse"](https://youtu.be/lCq42CzpxOk) by NEON//SYNTAX.
 - **Moved:** ["Artificial Angels"](https://youtu.be/tvGnYM14-1A) by Grimes was filmed with a real crew, so it went to the new playlist.
 - **Out for now:** "The Breach" by The Upbeat Urchin is set to private on YouTube. It can come back when it is public again.

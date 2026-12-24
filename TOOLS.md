@@ -43,6 +43,7 @@ Checked 23 December 2026: links tested, and licences of the open-source projects
 | [Moises](https://moises.ai) | Splitting a song into vocals and instruments | Free plan |
 | [Pixabay](https://pixabay.com) | Music, sounds, photos and video | Free |
 | [Vocal Remover](https://vocalremover.org) | Quick vocal removal | Free plan |
+| [Waveform Free](https://www.tracktion.com/products/waveform-free) | Mixing and mastering a song from its stems, on your own computer. [How](GUIDES.md#2-make-a-song) | Free |
 
 ## Voices
 

@@ -73,7 +73,7 @@ pre button{position:sticky;top:4.4rem;z-index:1;display:block;margin:0 0 .8rem a
 .table{overflow-x:auto;margin:1rem 0}
 table{border-collapse:collapse;width:100%}
 th{text-align:left;color:var(--soft);font-weight:400;border-bottom:2px solid var(--line);padding:.4rem .9rem .4rem 0}
-td{vertical-align:top;border-bottom:1px solid var(--line);padding:.6rem .9rem .6rem 0;overflow-wrap:anywhere}
+td{vertical-align:top;border-bottom:1px solid var(--line);padding:.6rem .9rem .6rem 0;overflow-wrap:break-word}
 td:first-child{font-weight:700;min-width:9rem}td img{width:5.5rem;height:5.5rem;object-fit:cover;border-radius:12px;display:block}
 tr:target,h2:target,h3:target{color:var(--slime)}
 

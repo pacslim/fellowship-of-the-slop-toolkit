@@ -133,6 +133,8 @@ Adult [age] [gender], clear expressive face, [hair, eyes, skin], [modest outfit]
 masterpiece, best quality, [your description], adult, full body character, complete figure visible from head to toe, natural standing pose, balanced anatomy, expressive face, clear clothing and accessory design, strong readable silhouette, clean precise line art, controlled cel shading, soft painterly lighting, modern anime JRPG character concept art, coherent colour palette, uncluttered background ### cropped, cut off feet, cut off head, close-up, photorealistic, 3d, childlike, text, watermark, logo, lowres, blurry, extra fingers, bad hands, extra limbs
 ```
 
+**Want a whole page with poses, faces and labels?** Give one picture of your character to your picture maker, together with [this prompt by @_Eight8Eight](https://x.com/_Eight8Eight/status/2136131530615411169).
+
 ### Living Neon · not tested
 ```
 masterpiece, best quality, [your description], adult, cyberpunk neon portrait, strong magenta and cyan rim light, dark background, glowing eyes, hair strands drifting, light trails, motion blur streaks, holographic glitch accents, high contrast, clean anime cel shading ### childlike, nude, text, watermark, lowres, blurry face, extra fingers, bad hands

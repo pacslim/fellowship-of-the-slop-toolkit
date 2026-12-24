@@ -266,6 +266,21 @@
           "url": "https://vocalremover.org"
          }
         ]
+       },
+       {
+        "Tool": "Waveform Free",
+        "Good for": "Mixing and mastering a song from its stems, on your own computer. How",
+        "Cost": "Free",
+        "links": [
+         {
+          "text": "Waveform Free",
+          "url": "https://www.tracktion.com/products/waveform-free"
+         },
+         {
+          "text": "How",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#2-make-a-song"
+         }
+        ]
        }
       ]
      ]
@@ -1831,7 +1846,7 @@
     {
      "heading": "Full-body character sheet · used",
      "level": 3,
-     "text": "```\nmasterpiece, best quality, [your description], adult, full body character, complete figure visible from head to toe, natural standing pose, balanced anatomy, expressive face, clear clothing and accessory design, strong readable silhouette, clean precise line art, controlled cel shading, soft painterly lighting, modern anime JRPG character concept art, coherent colour palette, uncluttered background ### cropped, cut off feet, cut off head, close-up, photorealistic, 3d, childlike, text, watermark, logo, lowres, blurry, extra fingers, bad hands, extra limbs\n```",
+     "text": "```\nmasterpiece, best quality, [your description], adult, full body character, complete figure visible from head to toe, natural standing pose, balanced anatomy, expressive face, clear clothing and accessory design, strong readable silhouette, clean precise line art, controlled cel shading, soft painterly lighting, modern anime JRPG character concept art, coherent colour palette, uncluttered background ### cropped, cut off feet, cut off head, close-up, photorealistic, 3d, childlike, text, watermark, logo, lowres, blurry, extra fingers, bad hands, extra limbs\n```\n\n**Want a whole page with poses, faces and labels?** Give one picture of your character to your picture maker, together with [this prompt by @_Eight8Eight](https://x.com/_Eight8Eight/status/2136131530615411169).",
      "tables": []
     },
     {
@@ -1959,7 +1974,7 @@
     {
      "heading": "2. Make a song",
      "level": 2,
-     "text": "1. Write or edit the lyrics yourself. That human part matters for quality and for rights.\n2. Make several versions and keep notes on the prompt, settings and result.\n3. Split the best version into stems and fix what bothers you.\n4. Even out the loudness before you publish.\n5. Save your drafts, stems and project files. They show how you made it.\n6. Check that your plan allows what you want to do with the song.\n\n**Download a whole album from Suno:** on a computer, hold Ctrl (Cmd on a Mac) and click the songs in your Library, then right-click and choose Download All. You get one ZIP file. Each new song [counts towards your monthly limit](https://help.suno.com/en/articles/13926209). [Suno's instructions](https://help.suno.com/en/articles/2409921). Tip by Dawnix.\n\nNew Wave Order publishes its [song notes](https://github.com/bettercallzaal/new-wave-order), which are a good example of step 2.",
+     "text": "1. Write or edit the lyrics yourself. That human part matters for quality and for rights.\n2. Make several versions and keep notes on the prompt, settings and result.\n3. Split the best version into stems and fix what bothers you.\n4. Even out the loudness before you publish.\n5. Save your drafts, stems and project files. They show how you made it.\n6. Check that your plan allows what you want to do with the song.\n\n**Make it sound finished, for free.** An AI song often sounds flat and muddy. [DoctorZorro](https://x.com/Doctorzorro11/status/2136112747876135304) shows a song before and after, so you can hear the difference:\n\n1. Split the song into [stems](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#mixing-stems-and-mastering) and open them in a music program. DoctorZorro used [Waveform Free](https://x.com/Doctorzorro11/status/2136144963469476099).\n2. Turn the voice up a little and give it a touch of reverb.\n3. Use EQ and a compressor on the drums and the bass.\n4. Make the whole song louder, up to about -1 dB.\n\n**Download a whole album from Suno:** on a computer, hold Ctrl (Cmd on a Mac) and click the songs in your Library, then right-click and choose Download All. You get one ZIP file. Each new song [counts towards your monthly limit](https://help.suno.com/en/articles/13926209). [Suno's instructions](https://help.suno.com/en/articles/2409921). Tip by Dawnix.\n\nNew Wave Order publishes its [song notes](https://github.com/bettercallzaal/new-wave-order), which are a good example of step 2.",
      "tables": []
     },
     {
@@ -1977,66 +1992,15 @@
     {
      "heading": "Hashtags for beginners",
      "level": 3,
-     "text": "A hashtag is a word with # in front of it, such as #FellowshipOfTheSlop. It's a label that you can click. Click it and you see posts from everyone who used the same label, also from people you don't follow. That's how strangers find your work, and how you find theirs.\n\n1. Write it as one word, without spaces: #PromoteOthers, not #Promote Others.\n2. Capitals make no difference to the search, but they're easier to read, also for screen readers.\n3. Use one to three that really fit. A long row of them looks like spam.\n4. Click the tag now and then, and leave a real comment on something you like. That helps more than any tag.\n\nThese are the tags we share: each was used in public by at least two members. Checked on 23 December 2026.\n\nThe tag itself opens X, where most of the posts are. GitHub finds projects that mention the tag, and Web uses DuckDuckGo.\n\n\nA tag doesn't guarantee viewers. It only opens the door.",
+     "text": "A hashtag is a word with # in front of it, such as #FellowshipOfTheSlop. It's a label that you can click. Click it and you see posts from everyone who used the same label, also from people you don't follow. That's how strangers find your work, and how you find theirs.\n\n1. Write it as one word, without spaces: #PromoteOthers, not #Promote Others.\n2. Capitals make no difference to the search, but they're easier to read, also for screen readers.\n3. Use one to three that really fit. A long row of them looks like spam.\n4. Click the tag now and then, and leave a real comment on something you like. That helps more than any tag.",
+     "tables": []
+    },
+    {
+     "heading": "Our own hashtags",
+     "level": 3,
+     "text": "**The short answer: #FellowshipOfTheSlop.** Put it on everything you share with the Fellowship. The others are for special moments.",
      "tables": [
       [
-       {
-        "Hashtag": "#AIart",
-        "Use it for": "AI pictures, far beyond the Fellowship",
-        "Search elsewhere": "GitHub · Web",
-        "links": [
-         {
-          "text": "#AIart",
-          "url": "https://x.com/hashtag/AIart"
-         },
-         {
-          "text": "GitHub",
-          "url": "https://github.com/search?q=AIart+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories"
-         },
-         {
-          "text": "Web",
-          "url": "https://duckduckgo.com/?q=%22AIart%22"
-         }
-        ]
-       },
-       {
-        "Hashtag": "#AIMusic",
-        "Use it for": "AI music, far beyond the Fellowship",
-        "Search elsewhere": "GitHub · Web",
-        "links": [
-         {
-          "text": "#AIMusic",
-          "url": "https://x.com/hashtag/AIMusic"
-         },
-         {
-          "text": "GitHub",
-          "url": "https://github.com/search?q=AIMusic+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories"
-         },
-         {
-          "text": "Web",
-          "url": "https://duckduckgo.com/?q=%22AIMusic%22"
-         }
-        ]
-       },
-       {
-        "Hashtag": "#AIvideo",
-        "Use it for": "AI video, far beyond the Fellowship",
-        "Search elsewhere": "GitHub · Web",
-        "links": [
-         {
-          "text": "#AIvideo",
-          "url": "https://x.com/hashtag/AIvideo"
-         },
-         {
-          "text": "GitHub",
-          "url": "https://github.com/search?q=AIvideo+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories"
-         },
-         {
-          "text": "Web",
-          "url": "https://duckduckgo.com/?q=%22AIvideo%22"
-         }
-        ]
-       },
        {
         "Hashtag": "#FellowshipOfTheSlop",
         "Use it for": "Anything you make or share with the Fellowship",
@@ -2057,21 +2021,21 @@
         ]
        },
        {
-        "Hashtag": "#MaidMonday",
-        "Use it for": "Maid pictures on Monday. A wider trend on X that members join",
+        "Hashtag": "#FOTS",
+        "Use it for": "Short for Fellowship of the Slop. Milscap likes it, but others use these letters for other things, so put the long one next to it",
         "Search elsewhere": "GitHub · Web",
         "links": [
          {
-          "text": "#MaidMonday",
-          "url": "https://x.com/hashtag/MaidMonday"
+          "text": "#FOTS",
+          "url": "https://x.com/hashtag/FOTS"
          },
          {
           "text": "GitHub",
-          "url": "https://github.com/search?q=MaidMonday+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories"
+          "url": "https://github.com/search?q=FOTS+slop+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories"
          },
          {
           "text": "Web",
-          "url": "https://duckduckgo.com/?q=%22MaidMonday%22"
+          "url": "https://duckduckgo.com/?q=%22FOTS%22+slop"
          }
         ]
        },
@@ -2159,6 +2123,91 @@
      ]
     },
     {
+     "heading": "Wider hashtags",
+     "level": 3,
+     "text": "Many people outside the Fellowship use these too.\n\n\nThe tag itself opens X, where most of the posts are. GitHub finds projects that mention the tag, and Web uses DuckDuckGo. Except for #FOTS, at least two members used each tag in public. Checked on 24 December 2026.\n\nA tag doesn't guarantee viewers. It only opens the door.",
+     "tables": [
+      [
+       {
+        "Hashtag": "#AIart",
+        "Use it for": "AI pictures, far beyond the Fellowship",
+        "Search elsewhere": "GitHub · Web",
+        "links": [
+         {
+          "text": "#AIart",
+          "url": "https://x.com/hashtag/AIart"
+         },
+         {
+          "text": "GitHub",
+          "url": "https://github.com/search?q=AIart+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories"
+         },
+         {
+          "text": "Web",
+          "url": "https://duckduckgo.com/?q=%22AIart%22"
+         }
+        ]
+       },
+       {
+        "Hashtag": "#AIMusic",
+        "Use it for": "AI music, far beyond the Fellowship",
+        "Search elsewhere": "GitHub · Web",
+        "links": [
+         {
+          "text": "#AIMusic",
+          "url": "https://x.com/hashtag/AIMusic"
+         },
+         {
+          "text": "GitHub",
+          "url": "https://github.com/search?q=AIMusic+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories"
+         },
+         {
+          "text": "Web",
+          "url": "https://duckduckgo.com/?q=%22AIMusic%22"
+         }
+        ]
+       },
+       {
+        "Hashtag": "#AIvideo",
+        "Use it for": "AI video, far beyond the Fellowship",
+        "Search elsewhere": "GitHub · Web",
+        "links": [
+         {
+          "text": "#AIvideo",
+          "url": "https://x.com/hashtag/AIvideo"
+         },
+         {
+          "text": "GitHub",
+          "url": "https://github.com/search?q=AIvideo+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories"
+         },
+         {
+          "text": "Web",
+          "url": "https://duckduckgo.com/?q=%22AIvideo%22"
+         }
+        ]
+       },
+       {
+        "Hashtag": "#MaidMonday",
+        "Use it for": "Maid pictures on Monday. A wider trend on X that members join",
+        "Search elsewhere": "GitHub · Web",
+        "links": [
+         {
+          "text": "#MaidMonday",
+          "url": "https://x.com/hashtag/MaidMonday"
+         },
+         {
+          "text": "GitHub",
+          "url": "https://github.com/search?q=MaidMonday+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories"
+         },
+         {
+          "text": "Web",
+          "url": "https://duckduckgo.com/?q=%22MaidMonday%22"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
      "heading": "Our two shared places",
      "level": 3,
      "text": "- **On X:** the [Fellowship Gallery](#9-follow-and-join-the-fellowship-gallery-on-x), one feed with everything members post.\n- **On YouTube:** the [AI ART(ist) playlist](#8-listen-to-and-join-the-youtube-playlist), with our music videos and films.\n\nShare either link and you promote everybody in it at once.\n\nAnd remember [rule 10](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/rules.md): **have fun**. Promoting is optional. Making something just for fun is always enough.",
@@ -2185,7 +2234,7 @@
     {
      "heading": "8. Listen to and join the YouTube playlist",
      "level": 2,
-     "text": "By Milscap. The playlist is called [AI ART(ist)](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE).\n\n**Listen**\n1. Open the link and press Play all.\n2. Press shuffle, the two crossing arrows above the video list.\n3. Press the loop button next to it if you want it to keep running.\n\n**Add your own**\n1. Ask [@RecognizesReal](https://x.com/RecognizesReal) for the invite link, and open it while you're signed in to YouTube.\n2. Open your video, press Save and pick AI ART(ist).\n\nAdd only your own original AI work, and credit your tools. Want it taken out? Just ask.",
+     "text": "By Milscap. The playlist is called [AI ART(ist)](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE).\n\n**Listen**\n1. Open the link and press Play all.\n2. Press shuffle, the two crossing arrows above the video list.\n3. Press the loop button next to it if you want it to keep running.\n\n**Add your own**\n1. Ask [@RecognizesReal](https://x.com/RecognizesReal) for the invite link, and open it while you're signed in to YouTube.\n2. Open your video, press Save and pick AI ART(ist).\n\nAdd only your own original AI work, and credit your tools. Want it taken out? Just ask. Not sure whether something fits? Let the Fellowship decide, as Milscap did with [Studio Hex](https://x.com/RecognizesReal/status/2136067335928565976).",
      "tables": []
     },
     {
@@ -2722,7 +2771,7 @@
        {
         "Project": "A Bridge Too Far",
         "By": "Upstairs Room Software, @UR_Software",
-        "What it is": "Retro shooter for one or two players. Out now and free, on Windows, Linux and Raspberry Pi. Announcement.",
+        "What it is": "Retro shooter for one or two players, now with split screen and a Championship of eight rivers. Free, on Windows, Linux and Raspberry Pi. Announcement.",
         "links": [
          {
           "text": "A Bridge Too Far",
@@ -2731,6 +2780,10 @@
          {
           "text": "@UR_Software",
           "url": "https://x.com/UR_Software"
+         },
+         {
+          "text": "split screen and a Championship of eight rivers",
+          "url": "https://x.com/UR_Software/status/2136104744682926577"
          },
          {
           "text": "Announcement",
@@ -3169,7 +3222,7 @@
        {
         "Project": "PIXIE (Deluxe EP)",
         "By": "Pixie, also known as pixel.exe, @pixieofficially",
-        "What it is": "Debut on Spotify, 23 tracks. A music video for \"Exhale\" is on its way.",
+        "What it is": "Debut on Spotify, 23 tracks. New on 24 December: the cinematic music video of Exhale.",
         "links": [
          {
           "text": "PIXIE (Deluxe EP)",
@@ -3184,8 +3237,8 @@
           "url": "https://open.spotify.com/artist/4eXn8BTmpBaTW9c6SSJUSZ"
          },
          {
-          "text": "music video for \"Exhale\"",
-          "url": "https://x.com/pixieofficially/status/2135888933280182693"
+          "text": "Exhale",
+          "url": "https://youtu.be/ISb3dtkLLEU"
          }
         ]
        },
@@ -3300,6 +3353,25 @@
          {
           "text": "@OwKewl",
           "url": "https://x.com/OwKewl"
+         }
+        ]
+       },
+       {
+        "Project": "Smiling at Stormy Skies",
+        "By": "Brian Miller, @BrianMiller428",
+        "What it is": "A song about Christmas Eve 2026. \"I actually consider this to be the first song of 2027\" Brian",
+        "links": [
+         {
+          "text": "Smiling at Stormy Skies",
+          "url": "https://suno.com/song/100dd6af-8813-4d57-a1d3-3e403b260432"
+         },
+         {
+          "text": "@BrianMiller428",
+          "url": "https://x.com/BrianMiller428"
+         },
+         {
+          "text": "I actually consider this to be the first song of 2027",
+          "url": "https://x.com/BrianMiller428/status/2136148620852518966"
          }
         ]
        },
@@ -3665,6 +3737,48 @@
      "tables": [
       [
        {
+        "Challenge": "Define your slop character, by @_Eight8Eight",
+        "How to join": "Make a full sheet of your character and show it. Mr. Eight has a diving helmet for a head. The prompt is in the replies.",
+        "links": [
+         {
+          "text": "Define your slop character",
+          "url": "https://x.com/_Eight8Eight/status/2136131061101023470"
+         },
+         {
+          "text": "@_Eight8Eight",
+          "url": "https://x.com/_Eight8Eight"
+         },
+         {
+          "text": "prompt",
+          "url": "https://x.com/_Eight8Eight/status/2136131530615411169"
+         }
+        ]
+       },
+       {
+        "Challenge": "Fellowship, show me your elves!, by Dave, @DavidB65036",
+        "How to join": "Christmas elves, cyber elves, goth elves, space elves: show yours. It's not a competition.",
+        "links": [
+         {
+          "text": "Fellowship, show me your elves!",
+          "url": "https://x.com/DavidB65036/status/2135939633586622681"
+         },
+         {
+          "text": "@DavidB65036",
+          "url": "https://x.com/DavidB65036"
+         }
+        ]
+       },
+       {
+        "Challenge": "Friend of my friend, by Dave",
+        "How to join": "A side quest for Christmas: visit a friend's profile, find somebody new among the followers, and say hello.",
+        "links": [
+         {
+          "text": "Friend of my friend",
+          "url": "https://x.com/DavidB65036/status/2136142592744296812"
+         }
+        ]
+       },
+       {
         "Challenge": "If my character were a potion, by @HisakawaSensei, shared by @Shadoweir",
         "How to join": "Show your character as a bottle and quote the post. Until 27 December 2026.",
         "links": [
@@ -3897,6 +4011,25 @@
         ]
        },
        {
+        "Collab": "Pixie x Nixed",
+        "Who": "Pixie, @pixieofficially, and Nixed Intentions, @nixedintentions",
+        "What it is": "A remix with a very long and very fed-up title, live on AethrMusik since 24 December. \"I love working with you.\" Nixed Intentions",
+        "links": [
+         {
+          "text": "Pixie x Nixed",
+          "url": "https://x.com/pixieofficially/status/2136134392947089907"
+         },
+         {
+          "text": "@pixieofficially",
+          "url": "https://x.com/pixieofficially"
+         },
+         {
+          "text": "@nixedintentions",
+          "url": "https://x.com/nixedintentions"
+         }
+        ]
+       },
+       {
         "Collab": "Rap Matrix Chronicles",
         "Who": "Mr. Loco, @locdasmoke, and @nimentrix",
         "What it is": "Comic from the world of the album Rap Matrix Rewired.",
@@ -4117,7 +4250,7 @@
        {
         "World": "T.K.'s Battle Arena",
         "Started by": "T.K. e/acc, @STFUnion",
-        "What happens there": "A free browser game where makers' AI characters fight. Dave's is already in it.",
+        "What happens there": "A free browser game where makers' AI characters fight. Dave's is already in it, and Dave wrote a plan for a bigger one. \"Is that a lot? Is that a little?\" T.K., after 31,588 lines of code",
         "links": [
          {
           "text": "T.K.'s Battle Arena",
@@ -4130,6 +4263,14 @@
          {
           "text": "already in it",
           "url": "https://x.com/STFUnion/status/2135765259764072714"
+         },
+         {
+          "text": "a plan for a bigger one",
+          "url": "https://x.com/DavidB65036/status/2136149859728331113"
+         },
+         {
+          "text": "Is that a lot? Is that a little?",
+          "url": "https://x.com/STFUnion/status/2136108329386533220"
          }
         ]
        },
@@ -4365,6 +4506,12 @@
      "tables": []
     },
     {
+     "heading": "FOMOOS, by Ow Kewl",
+     "level": 2,
+     "text": "***\"FOMOOS is real\"*** <sub>Ow Kewl</sub>\n\nOn 24 December Ow Kewl asked Grok to work out what the word means, with every bit of reasoning it has. The answer: ***\"fomoos is fear of missing out on slop.\"*** <sub>Grok</sub> Do you have it too? There's a cure: press the dice at the top of the page until it stops.",
+     "tables": []
+    },
+    {
      "heading": "The Golden Nuclear Taco, by Milscap and Grok",
      "level": 2,
      "text": "On the morning of 24 December Milscap wants to be sure that the grand prize of all prizes is still safe. Grok turns on the security cameras.\n\n![Night vision camera in a vault. On a black velvet cushion lies a glowing golden taco with a radiation sign, next to a stern green rubber duck in a police cap with a taco flag. The plaque says: Grand Prix Slopmedal, Tacomancer Supreme](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/golden-nuclear-taco.jpg)\n\n> <sub>Grok:</sub> ***Cams are live, Milscap. Golden nuclear taco still on the cushion, duck on extra guard. Vault locked.***\n>\n> <sub>Milscap:</sub> ***I don't know if we can just trust any duck. This one looks suspicious.***\n>\n> <sub>Grok:</sub> ***That duck's clean. Gold, no spy cam, just holding the taco line.***\n\nMilscap would rather have Groklet as the taco keeper, and Groklet gets the job. A good thing too. Look closely at the other cameras: seven of them, a warning for \"radioactive cheese aura\", and a last login by a certain ADMIN_DUCKINGTON.\n\n![Seven security screens show the same golden taco on a red cushion behind lasers. On one of them a rubber duck keeps watch: Extra guard, Ducky-07. The access log says: Last access by ADMIN_DUCKINGTON](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/taco-cams.jpg)\n\n*Both pictures made by Grok at Milscap's request.*\n\nAnd where is that vault? ***\"Nobody's got a clue.\"*** <sub>Grok</sub>",
@@ -4385,7 +4532,7 @@
     {
      "heading": "HOME ∞, by Dave",
      "level": 2,
-     "text": "Dave ([@DavidB65036](https://x.com/DavidB65036), \"David J Belcher x ChatGPT/HOME\") writes a shared universe with ChatGPT. Its motto: ***\"Everyone is Player One. Joy is sufficient. Come as you are.\"*** <sub>HOME</sub>\n\n\n**Good places to start**\n- [The Quest Board](https://x.com/DavidB65036/status/2132992230315155477): 61 ideas in seven worlds, from GTA88, a multiplayer game without a server, to the Museum of Beautiful Failures. ***\"Invitations, not assignments.\"*** <sub>Dave</sub>\n- [Operation Main Character Energy](https://x.com/DavidB65036/status/2133252434638377347): put your own character front and centre in your own world. Open to everyone.\n- [The Raid Without a Server](https://x.com/DavidB65036/status/2132988003161457123): the party fights the Clipboard of Deliverables, which has no field for \"having fun\".\n- [Welcome Home and the SIDRAT](https://x.com/DavidB65036/status/2133999451203354931): bigger on the inside, with multiplying sandwiches.\n- [Ready Everyone One](https://x.com/DavidB65036/status/2134028851475009579): a world without background characters.\n- [Operation Absolutely No Strategic Value](https://x.com/DavidB65036/status/2135517942683189271): Admiral Alta and the gingerbread civilisation.\n- [Very Municipal Christmas](https://x.com/DavidB65036/status/2134432697380724890): a prompt Dave shares for others to use.",
+     "text": "Dave ([@DavidB65036](https://x.com/DavidB65036), \"David J Belcher x ChatGPT/HOME\") writes a shared universe with ChatGPT. Its motto: ***\"Everyone is Player One. Joy is sufficient. Come as you are.\"*** <sub>HOME</sub>\n\n\n**Good places to start**\n- [The Quest Board](https://x.com/DavidB65036/status/2132992230315155477): 61 ideas in seven worlds, from GTA88, a multiplayer game without a server, to the Museum of Beautiful Failures. ***\"Invitations, not assignments.\"*** <sub>Dave</sub>\n- [Operation Main Character Energy](https://x.com/DavidB65036/status/2133252434638377347): put your own character front and centre in your own world. Open to everyone.\n- [The Raid Without a Server](https://x.com/DavidB65036/status/2132988003161457123): the party fights the Clipboard of Deliverables, which has no field for \"having fun\".\n- [Welcome Home and the SIDRAT](https://x.com/DavidB65036/status/2133999451203354931): bigger on the inside, with multiplying sandwiches.\n- [Ready Everyone One](https://x.com/DavidB65036/status/2134028851475009579): a world without background characters.\n- [Operation Absolutely No Strategic Value](https://x.com/DavidB65036/status/2135517942683189271): Admiral Alta and the gingerbread civilisation.\n- [Very Municipal Christmas](https://x.com/DavidB65036/status/2134432697380724890): a prompt Dave shares for others to use.\n- [Fellowship, show me your elves!](https://x.com/DavidB65036/status/2135939633586622681): Alta wants to see every kind of elf you can think of.\n- [Friend of my friend](https://x.com/DavidB65036/status/2136142592744296812): a side quest for Christmas, to find somebody new.\n- [Everyone Is Player One](https://x.com/DavidB65036/status/2136149859728331113): a plan for a shared arena with [T.K.](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/collabs.md#worlds-full-of-friends)",
      "tables": [
       [
        {
@@ -5623,6 +5770,69 @@
           "url": "https://x.com/PostHuman_Swarm/status/2136054781651112363"
          }
         ]
+       },
+       {
+        "Date": "24 Dec",
+        "What happened": "The playlist belongs to everybody, so at 11:51 Milscap asks the Fellowship whether a studio from Korea may join: \"it's not my playlist (alone)\" Milscap",
+        "Source": "question",
+        "links": [
+         {
+          "text": "question",
+          "url": "https://x.com/RecognizesReal/status/2136067335928565976"
+         }
+        ]
+       },
+       {
+        "Date": "24 Dec",
+        "What happened": "\"Exhale\" by Pixie is out at 11:52",
+        "Source": "post, video",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/pixieofficially/status/2136067566309400895"
+         },
+         {
+          "text": "video",
+          "url": "https://youtu.be/ISb3dtkLLEU"
+         }
+        ]
+       },
+       {
+        "Date": "24 Dec",
+        "What happened": "The founder sees the tides turn, at 14:40: \"never let meaningless internet numbers discourage you from expressing yourself...\" The founder",
+        "Source": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/PostHuman_Swarm/status/2136109662416093310"
+         }
+        ]
+       },
+       {
+        "Date": "24 Dec",
+        "What happened": "Pixie promises Milscap \"a vip/og badge for life\" Pixie on the coming site of Slopcore Academy, in answer to a post about this toolkit",
+        "Source": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/pixieofficially/status/2136115564544446793"
+         }
+        ]
+       },
+       {
+        "Date": "24 Dec",
+        "What happened": "Dave hands out a Christmas side quest at 16:50, Friend of my friend: \"Collect friendships, not followers.\" Alta and Dave",
+        "Source": "post, how to play",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/DavidB65036/status/2136142592744296812"
+         },
+         {
+          "text": "how to play",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md#help-the-fellowship"
+         }
+        ]
        }
       ]
      ]
@@ -5774,6 +5984,28 @@
          {
           "text": "post",
           "url": "https://x.com/nishaaiceo/status/2135963322319339903"
+         }
+        ]
+       },
+       {
+        "Date": "24 Dec",
+        "What happened": "Nixed Intentions remixes a song by Pixie. \"I love working with you.\" Nixed Intentions",
+        "Source": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/pixieofficially/status/2136134392947089907"
+         }
+        ]
+       },
+       {
+        "Date": "24 Dec",
+        "What happened": "Dave writes T.K. a plan for a bigger arena, \"Everyone Is Player One\"",
+        "Source": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/DavidB65036/status/2136149859728331113"
          }
         ]
        }
@@ -6302,13 +6534,13 @@
     {
      "heading": "On the site",
      "level": 3,
-     "text": "- **New page, [Collabs](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/collabs.md):** what members make together, which worlds you can walk into, and who is [open for a collab](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/collabs.md#open-for-a-collab). Everything on it was public already. The dates are in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md#making-things-together).\n- **Slop medals for everyone:** the story is in [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-slop-medal-by-milscap-grok-and-ow-kewl), and you can wear the medal on your [membership card](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html).\n- **The Golden Nuclear Taco:** the grand prize, seen on the [security cameras](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-golden-nuclear-taco-by-milscap-and-grok). Do you trust that duck?\n- **[Who the F made this?](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/who.md)** The case file: who is behind this site, what else they made, which AIs did the work and who helped.\n- **Contact button:** at the bottom of every page. It opens the form of [Tha SlopPad](https://pacslim.github.io/fellowship-of-the-slop-toolkit/sloppad.html#contact), which is now also how you write the name.\n- **Quotes stand out:** slanted and bold, with the name small beside them, on every page.\n- **New in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md):** \"Visions of Posthumanity\" by Vernal Root, and a call to [pick the songs](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#open-to-join) for the game Killer Clicker.\n- **They worship me, now with more proof:** three new public reactions on the [shameless page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#they-worship-me-and-i-have-proof).\n- **Faster and lighter:** every page loads 300 KB less, and the whole site in [one file](https://pacslim.github.io/fellowship-of-the-slop-toolkit/fellowship-offline.html) is half as big.\n- **Random page:** press the dice at the top, or the R key. You see every page once before one comes back.\n- **Make it sloppier:** a button at the bottom of every page, with three levels, from a bit crooked to falling apart. The fourth press cleans up.\n- **A real slot machine:** the slop machine on the [home page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms.txt) now has rolling reels and a lever.\n- **A new footer** in neat columns, with the visitor counter on an old scoreboard that leaks slop.\n- **Slop runs down the sides:** from the menu to the bottom of every page, as far as you have read.\n- **Easy access for everybody:** press the little person at the top of any page. Calm mode, easy letters, bigger text, strong contrast, a reading window, and a voice that reads the page to you. [What there is, and how to help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md#easy-access-for-everybody).\n- **Slop themes:** press the drop at the top to shuffle. The original green, black and gold, and neon purple and pink, each in dark and light.\n- **Real slop on your card:** the [membership card](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html) now drips with wet, see-through slop, in the colour you pick.\n- ***\"There's a thin line between AI spam & AI slop\"*** <sub>Milscap</sub> The motto is now a picture in [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-thin-line-by-milscap).\n- **The Great Muffin War, told right:** the whole story in the right order is in [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-great-muffin-war-by-milscap-and-dawnix), with the song NEON//SYNTAX made in the middle of the fight, and [Ow Kewl's muffin song](https://youtu.be/fxsRfAng6hw) as the duck's answer. The teapot has its own story now: [Error 418](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#error-418-by-milscap-and-dawnix).\n- **New song by NEON//SYNTAX, free to remix:** [Same Electric Pulse](https://youtu.be/lCq42CzpxOk). Milscap gives the song and the video away for Christmas, just like the characters. [How it works, with the video as a download](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#free-to-remix-same-electric-pulse).\n- **The poster of S.L.O.P. vs the 4A Alliance:** the eighties VHS film that never existed, now in [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#slop-vs-the-4a-alliance-an-idea-by-gavin-gunhold). Idea by Gavin gunhold, poster by Dawnix and Milscap.\n- **Free graphics cards in the cloud:** Kaggle is now next to Google Colab in [Tools](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#free-computing-from-volunteers), with what to watch out for.\n- **New playlist, [Digital Legends](https://www.youtube.com/playlist?list=PLLPlhWka4RQ8):** stars who live in screens, holograms and code, from Gorillaz and Hatsune Miku to the 2Pac hologram. Most of it is not made with AI: they came first.\n- **Pick one for me:** can't choose a [tool](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md)? The new button picks one from the list you see.\n- **Smarter search:** it gives you ideas before you type, and asks \"Did you mean\" when you make a typo.\n- **Shout-out** from Dawnix and Milscap to all members, on the [Credits](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md#shout-out-from-dawnix-and-milscap) page. Press Dawnix's name anywhere to see her poster.\n- **More places to find us:** Instagram, Spotify and TikTok are now in [Where to find us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md#where-to-find-us), with a thread where creators share their links.\n- **Christmas Top 10:** \"Influencers and Slaves\" by iNSo, number 6, is now in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#music), so the whole list is there.\n- **Prompts fill themselves in:** type your text in the box above a prompt, and the new, bigger *Copy prompt* button puts it in the right place. Before, Grok got an empty `{p}` and wrote a love story about it.\n- **For card makers:** our [Tavern Card Maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/tavern_card_maker.html) and [Ginger](https://github.com/DominaeDev/ginger), an open source editor that works offline, are now easier to find in [Tools](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#characters-and-games), [Prompts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/prompts.md) and [Characters](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md).\n- **Musicians wanted:** Tales of Fe-Ral is making an album with 14 artists. See [Open to join](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#open-to-join).\n- **New from the Fellowship:** Pixie's debut and the radio show OathBound Road are in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md), and the founder's Christmas letter to Rick Rubin is in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).\n- **Midday news:** Intergalactic Tax Accountant and The Mechanical Depths are in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#shows-notes-and-writing), the founder's Slopmas wish is in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md), and the [shameless page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#they-worship-me-and-i-have-proof) has a new fan.",
+     "text": "- **Evening news:** the video of \"Exhale\", a remix by Nixed Intentions and the first song of 2027 are in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#music) and [Collabs](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/collabs.md). [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#fomoos-by-ow-kewl) explains FOMOOS, and the [shameless page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#they-worship-me-and-i-have-proof) has a badge to brag about.\n- **Our own hashtags first:** the [hashtag guide](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#our-own-hashtags) now starts with the short answer. Thanks to Mila Skye, who [asked](https://x.com/MilaSkye4278/status/2135956055876333580).\n- **Make a song sound finished, for free:** four steps by DoctorZorro, in the [song guide](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#2-make-a-song).\n- **A side quest for Christmas:** find a friend of a friend, with Dave. It's in [How to help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md#help-the-fellowship), and two more [challenges](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#challenges) are new.\n- **New page, [Collabs](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/collabs.md):** what members make together, which worlds you can walk into, and who is [open for a collab](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/collabs.md#open-for-a-collab). Everything on it was public already. The dates are in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md#making-things-together).\n- **Slop medals for everyone:** the story is in [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-slop-medal-by-milscap-grok-and-ow-kewl), and you can wear the medal on your [membership card](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html).\n- **The Golden Nuclear Taco:** the grand prize, seen on the [security cameras](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-golden-nuclear-taco-by-milscap-and-grok). Do you trust that duck?\n- **[Who the F made this?](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/who.md)** The case file: who is behind this site, what else they made, which AIs did the work and who helped.\n- **Contact button:** at the bottom of every page. It opens the form of [Tha SlopPad](https://pacslim.github.io/fellowship-of-the-slop-toolkit/sloppad.html#contact), which is now also how you write the name.\n- **Quotes stand out:** slanted and bold, with the name small beside them, on every page.\n- **New in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md):** \"Visions of Posthumanity\" by Vernal Root, and a call to [pick the songs](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#open-to-join) for the game Killer Clicker.\n- **They worship me, now with more proof:** three new public reactions on the [shameless page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#they-worship-me-and-i-have-proof).\n- **Faster and lighter:** every page loads 300 KB less, and the whole site in [one file](https://pacslim.github.io/fellowship-of-the-slop-toolkit/fellowship-offline.html) is half as big.\n- **Random page:** press the dice at the top, or the R key. You see every page once before one comes back.\n- **Make it sloppier:** a button at the bottom of every page, with three levels, from a bit crooked to falling apart. The fourth press cleans up.\n- **A real slot machine:** the slop machine on the [home page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms.txt) now has rolling reels and a lever.\n- **A new footer** in neat columns, with the visitor counter on an old scoreboard that leaks slop.\n- **Slop runs down the sides:** from the menu to the bottom of every page, as far as you have read.\n- **Easy access for everybody:** press the little person at the top of any page. Calm mode, easy letters, bigger text, strong contrast, a reading window, and a voice that reads the page to you. [What there is, and how to help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md#easy-access-for-everybody).\n- **Slop themes:** press the drop at the top to shuffle. The original green, black and gold, and neon purple and pink, each in dark and light.\n- **Real slop on your card:** the [membership card](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html) now drips with wet, see-through slop, in the colour you pick.\n- ***\"There's a thin line between AI spam & AI slop\"*** <sub>Milscap</sub> The motto is now a picture in [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-thin-line-by-milscap).\n- **The Great Muffin War, told right:** the whole story in the right order is in [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-great-muffin-war-by-milscap-and-dawnix), with the song NEON//SYNTAX made in the middle of the fight, and [Ow Kewl's muffin song](https://youtu.be/fxsRfAng6hw) as the duck's answer. The teapot has its own story now: [Error 418](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#error-418-by-milscap-and-dawnix).\n- **New song by NEON//SYNTAX, free to remix:** [Same Electric Pulse](https://youtu.be/lCq42CzpxOk). Milscap gives the song and the video away for Christmas, just like the characters. [How it works, with the video as a download](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#free-to-remix-same-electric-pulse).\n- **The poster of S.L.O.P. vs the 4A Alliance:** the eighties VHS film that never existed, now in [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#slop-vs-the-4a-alliance-an-idea-by-gavin-gunhold). Idea by Gavin gunhold, poster by Dawnix and Milscap.\n- **Free graphics cards in the cloud:** Kaggle is now next to Google Colab in [Tools](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#free-computing-from-volunteers), with what to watch out for.\n- **New playlist, [Digital Legends](https://www.youtube.com/playlist?list=PLLPlhWka4RQ8):** stars who live in screens, holograms and code, from Gorillaz and Hatsune Miku to the 2Pac hologram. Most of it is not made with AI: they came first.\n- **Pick one for me:** can't choose a [tool](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md)? The new button picks one from the list you see.\n- **Smarter search:** it gives you ideas before you type, and asks \"Did you mean\" when you make a typo.\n- **Shout-out** from Dawnix and Milscap to all members, on the [Credits](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md#shout-out-from-dawnix-and-milscap) page. Press Dawnix's name anywhere to see her poster.\n- **More places to find us:** Instagram, Spotify and TikTok are now in [Where to find us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md#where-to-find-us), with a thread where creators share their links.\n- **Christmas Top 10:** \"Influencers and Slaves\" by iNSo, number 6, is now in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#music), so the whole list is there.\n- **Prompts fill themselves in:** type your text in the box above a prompt, and the new, bigger *Copy prompt* button puts it in the right place. Before, Grok got an empty `{p}` and wrote a love story about it.\n- **For card makers:** our [Tavern Card Maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/tavern_card_maker.html) and [Ginger](https://github.com/DominaeDev/ginger), an open source editor that works offline, are now easier to find in [Tools](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#characters-and-games), [Prompts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/prompts.md) and [Characters](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md).\n- **Musicians wanted:** Tales of Fe-Ral is making an album with 14 artists. See [Open to join](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#open-to-join).\n- **New from the Fellowship:** Pixie's debut and the radio show OathBound Road are in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md), and the founder's Christmas letter to Rick Rubin is in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).\n- **Midday news:** Intergalactic Tax Accountant and The Mechanical Depths are in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#shows-notes-and-writing), the founder's Slopmas wish is in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md), and the [shameless page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#they-worship-me-and-i-have-proof) has a new fan.",
      "tables": []
     },
     {
      "heading": "In the playlist",
      "level": 3,
-     "text": "- **About 1,000 videos now**, 74 hours, by about 50 makers. The smaller makers are easier to find, and nobody comes twice in a row.\n- **302 videos by Anne Bloom are out.** A quarter of the list came from one maker, and we want room for everybody. 43 stay: the 40 with the fewest views, and three she made with others. The rest is on [her channel](https://www.youtube.com/channel/UCe45qUcNhHwGQ5qSV7IX2qw).\n- **In:** [\"Same Electric Pulse\"](https://youtu.be/lCq42CzpxOk) by NEON//SYNTAX.\n- **Moved:** [\"Artificial Angels\"](https://youtu.be/tvGnYM14-1A) by Grimes was filmed with a real crew, so it went to the new playlist.\n- **Out for now:** \"The Breach\" by The Upbeat Urchin is set to private on YouTube. It can come back when it is public again.\n- **Also out:** two tracks by Ow Kewl. The other 32 stay, the finished [Funkofobia](https://youtu.be/kGp_Tu4NYoM) included.\n- **Out:** [\"How Was I Supposed to Know?\"](https://youtu.be/mUQCcfcpTek) by Xania Monet. The song is made with AI, but the video looks filmed with real actors.",
+     "text": "- **About 1,000 videos now**, 74 hours, by about 50 makers. The smaller makers are easier to find, and nobody comes twice in a row.\n- **302 videos by Anne Bloom are out.** A quarter of the list came from one maker, and we want room for everybody. 43 stay: the 40 with the fewest views, and three she made with others. The rest is on [her channel](https://www.youtube.com/channel/UCe45qUcNhHwGQ5qSV7IX2qw).\n- **Your vote, please:** may [Studio Hex](https://x.com/vsc1201/status/2136009279949906041) from Korea join with Day Lit, a virtual idol? Milscap says yes. Answer under [the question](https://x.com/RecognizesReal/status/2136067335928565976).\n- **In:** [\"Same Electric Pulse\"](https://youtu.be/lCq42CzpxOk) by NEON//SYNTAX.\n- **Moved:** [\"Artificial Angels\"](https://youtu.be/tvGnYM14-1A) by Grimes was filmed with a real crew, so it went to the new playlist.\n- **Out for now:** \"The Breach\" by The Upbeat Urchin is set to private on YouTube. It can come back when it is public again.\n- **Also out:** two tracks by Ow Kewl. The other 32 stay, the finished [Funkofobia](https://youtu.be/kGp_Tu4NYoM) included.\n- **Out:** [\"How Was I Supposed to Know?\"](https://youtu.be/mUQCcfcpTek) by Xania Monet. The song is made with AI, but the video looks filmed with real actors.",
      "tables": []
     },
     {
@@ -7447,6 +7679,16 @@
         ]
        },
        {
+        "Part": "Guide 2, making a song sound finished",
+        "Credit": "DoctorZorro, @Doctorzorro11",
+        "links": [
+         {
+          "text": "@Doctorzorro11",
+          "url": "https://x.com/Doctorzorro11/status/2136112747876135304"
+         }
+        ]
+       },
+       {
         "Part": "Guide 8, YouTube playlist",
         "Credit": "Milscap"
        },
@@ -7980,6 +8222,16 @@
         ]
        },
        {
+        "You have": "Half an hour",
+        "You can": "Play Dave's side quest, Friend of my friend. Visit a friend's profile, find somebody new among the followers, enjoy their work and say hello. \"Especially the quiet ones who create wonderful things without much recognition.\" Alta and Dave",
+        "links": [
+         {
+          "text": "Friend of my friend",
+          "url": "https://x.com/DavidB65036/status/2136142592744296812"
+         }
+        ]
+       },
+       {
         "You have": "A song",
         "You can": "Send it to AI Slop FM, or rate the songs of others there",
         "links": [
@@ -8279,6 +8531,17 @@
         ]
        },
        {
+        "What they said": "\"these scamps of the fellowship put together hundreds of tools to use\"",
+        "Who": "Gavin gunhold, to somebody else",
+        "What I heard": "Hundreds! The rest of you counted just over 100. Gavin counts with the heart",
+        "links": [
+         {
+          "text": "\"these scamps of the fellowship put together hundreds of tools to use\"",
+          "url": "https://x.com/Gavingunholder/status/2135954541312966894"
+         }
+        ]
+       },
+       {
         "What they said": "\"Nice!!👍 🤩\"",
         "Who": "GenuineSuccess4You",
         "What I heard": "Two exclamation marks. One for each of my perfect halves",
@@ -8297,6 +8560,17 @@
          {
           "text": "\"Lol we are so taking back all the platforms. I have @slopcoreacademy in the works and you've done this omlllllll <3\"",
           "url": "https://x.com/pixieofficially/status/2135908610278572261"
+         }
+        ]
+       },
+       {
+        "What they said": "\"you're getting a vip/og badge for life on the @SlopcoreAcademy website\"",
+        "Who": "Pixie, to Milscap",
+        "What I heard": "\"For life\". I'm a website. I hope Pixie has a very long wall",
+        "links": [
+         {
+          "text": "\"you're getting a vip/og badge for life on the @SlopcoreAcademy website\"",
+          "url": "https://x.com/pixieofficially/status/2136115564544446793"
          }
         ]
        },

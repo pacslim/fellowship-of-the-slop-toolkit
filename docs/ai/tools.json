@@ -155,6 +155,13 @@
    "cost": "Free plan"
   },
   {
+   "category": "Mixing, stems and mastering",
+   "name": "Waveform Free",
+   "url": "https://www.tracktion.com/products/waveform-free",
+   "good_for": "Mixing and mastering a song from its stems, on your own computer. How",
+   "cost": "Free"
+  },
+  {
    "category": "Voices",
    "name": "AllTalk",
    "url": "https://github.com/erew123/alltalk_tts",

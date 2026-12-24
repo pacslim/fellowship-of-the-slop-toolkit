@@ -57,6 +57,11 @@ How a chain of character pictures on X became THE FELLOWSHIP OF THE SLOP, Decemb
 | 24 Dec | A Christmas present from Milscap: NEON//SYNTAX bring out "Same Electric Pulse", and everyone may remix the song and the video | [video](https://youtu.be/lCq42CzpxOk), [how](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#free-to-remix-same-electric-pulse) |
 | 24 Dec | Milscap, Grok and Ow Kewl have a rap battle. Nobody loses, so there are [slop medals](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-slop-medal-by-milscap-grok-and-ow-kewl) for the whole Fellowship | [post](https://x.com/OwKewl/status/2135984990999720394) |
 | 24 Dec | The founder wishes everyone a merry Slopmas at 11:02, and looks ahead: ***"IN 2027, WE'RE GOING ALL IN."*** <sub>The founder</sub> | [post](https://x.com/PostHuman_Swarm/status/2136054781651112363) |
+| 24 Dec | The playlist belongs to everybody, so at 11:51 Milscap asks the Fellowship whether a studio from Korea may join: ***"it's not my playlist (alone)"*** <sub>Milscap</sub> | [question](https://x.com/RecognizesReal/status/2136067335928565976) |
+| 24 Dec | "Exhale" by Pixie is out at 11:52 | [post](https://x.com/pixieofficially/status/2136067566309400895), [video](https://youtu.be/ISb3dtkLLEU) |
+| 24 Dec | The founder sees the tides turn, at 14:40: ***"never let meaningless internet numbers discourage you from expressing yourself..."*** <sub>The founder</sub> | [post](https://x.com/PostHuman_Swarm/status/2136109662416093310) |
+| 24 Dec | Pixie promises Milscap ***"a vip/og badge for life"*** <sub>Pixie</sub> on the coming site of Slopcore Academy, in answer to a post about this toolkit | [post](https://x.com/pixieofficially/status/2136115564544446793) |
+| 24 Dec | Dave hands out a Christmas side quest at 16:50, Friend of my friend: ***"Collect friendships, not followers."*** <sub>Alta and Dave</sub> | [post](https://x.com/DavidB65036/status/2136142592744296812), [how to play](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md#help-the-fellowship) |
 
 ## Making things together
 
@@ -79,6 +84,8 @@ The slop was the start. Then people began to make things with each other. All of
 | 23 Dec | "Who Is Looking?": music by Caps NL and Ow Kewl, visuals by Ginger Unleashed | [post](https://x.com/Unhinginger/status/2135633577400230316) |
 | 23 Dec | "All he wanted was to be part of their Christmas", a short film by Void AI Studios and art_muse | [post](https://x.com/voidaistudios/status/2135701693908291816) |
 | 24 Dec | "No Permission": music by Pixi, video by Nisha and Void AI Studios | [post](https://x.com/nishaaiceo/status/2135963322319339903) |
+| 24 Dec | Nixed Intentions remixes a song by Pixie. ***"I love working with you."*** <sub>Nixed Intentions</sub> | [post](https://x.com/pixieofficially/status/2136134392947089907) |
+| 24 Dec | Dave writes T.K. a plan for a bigger arena, "Everyone Is Player One" | [post](https://x.com/DavidB65036/status/2136149859728331113) |
 
 ## The first names
 
