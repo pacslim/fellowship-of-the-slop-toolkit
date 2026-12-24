@@ -1,7 +1,7 @@
 // Runs the whole SlopPad block with a fake page and clock. GitHub's list stays old for 60 seconds after signing.
 import fs from 'fs';
 const src = fs.readFileSync(process.argv[2], 'utf8').replace(/\r\n/g, '\n');
-const block = src.slice(src.indexOf("const pad = $('#sloppad')"), src.indexOf('// slop machine'));
+const block = src.match(/const REPO = .*;/)[0] + '\n' + src.slice(src.indexOf("const pad = $('#sloppad')"), src.indexOf('// submit your slop'));
 const issue = n => ({ number: n, title: 'SlopPad: x', body: `### Your message\n\nTaco ${n}`, user: { login: 'u' + n }, created_at: '2026-12-23T10:00:00Z' });
 const run = async ({ arrives, text = 'Taco 2', hash = '' }) => {
   let now = 1e6, timers = [], calls = 0, opened = 0; const on = {}, nodes = {};

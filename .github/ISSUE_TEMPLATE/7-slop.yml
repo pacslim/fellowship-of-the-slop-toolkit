@@ -1,0 +1,34 @@
+name: Submit your slop
+description: Art, video, songs, lore, tools, quotes, links or lines for the slop machine. We're hungry.
+title: "Slop: "
+labels: [slop]
+body:
+  - type: markdown
+    attributes:
+      value: "This form is public. No private chats, no personal details, nothing for adults only. Milscap looks at everything before it goes on the site."
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of slop is it?
+      options: ["Art or a render", "Video", "Song", "Lore or a character", "A line for the slop machine", "A quote", "A tool or free software", "A cool link", "Something else"]
+    validations: {required: true}
+  - type: textarea
+    id: what
+    attributes:
+      label: Tell us about it
+      description: "Drag a picture in here if you like."
+    validations: {required: true}
+  - {type: input, id: link, attributes: {label: Public link, placeholder: "https://"}}
+  - {type: input, id: maker, attributes: {label: Who made it?, description: "The name we put next to it."}, validations: {required: true}}
+  - type: dropdown
+    id: use
+    attributes:
+      label: May we use it?
+      options: ["Yes, show it on the site with credit", "Only link to it", "Ask the maker first"]
+    validations: {required: true}
+  - type: checkboxes
+    id: own
+    attributes:
+      label: Check
+      options:
+        - {label: "This slop is public, or it's mine and I want it to be.", required: true}

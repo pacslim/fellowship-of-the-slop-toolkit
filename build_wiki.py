@@ -3,7 +3,7 @@ import pathlib, re, sys
 from build_site import PAGES, REPO, SITE, number_notes
 
 ROOT, OUT = pathlib.Path(__file__).parent, pathlib.Path(sys.argv[1])
-TITLES = {"TOOLS.md": "Tools", "WHICH_TOOL.md": "Which-tool", "PROMPTS.md": "Prompts", "GUIDES.md": "Guides", "PROJECTS.md": "Projects", "COLLABS.md": "Collabs", "LORE.md": "Lore",
+TITLES = {"TOOLS.md": "Tools", "WHICH_TOOL.md": "Which-tool", "PROMPTS.md": "Prompts", "GUIDES.md": "Guides", "PROJECTS.md": "Projects", "COLLABS.md": "Collabs", "SURF.md": "Cool-links", "LORE.md": "Lore",
           "CHARACTERS.md": "Characters", "HISTORY.md": "History", "WHO.md": "Who-the-F-made-this", "CHANGELOG.md": "Updates", "IDEAS.md": "Ideas", "CREDITS.md": "Credits", "CONTRIBUTING.md": "Join-in", "VOLUNTEER.md": "How-to-help", "MAINTAINING.md": "Keep-it-running", "SHAMELESS.md": "Shameless-self-promotion", "CODE_OF_CONDUCT.md": "House-rules", "README.md": "Home"}
 
 

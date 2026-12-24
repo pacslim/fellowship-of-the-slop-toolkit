@@ -403,6 +403,174 @@
    "cost": "Open source, Apache-2.0"
   },
   {
+   "category": "Really free software for makers",
+   "name": "Blender",
+   "url": "https://www.blender.org",
+   "good_for": "3D models, animation, effects and video editing",
+   "cost": "Free, open source, GPL"
+  },
+  {
+   "category": "Really free software for makers",
+   "name": "Blockbench",
+   "url": "https://www.blockbench.net",
+   "good_for": "Blocky 3D models and textures for games",
+   "cost": "Free, open source, GPL-3.0"
+  },
+  {
+   "category": "Really free software for makers",
+   "name": "darktable",
+   "url": "https://www.darktable.org",
+   "good_for": "Developing and correcting photos",
+   "cost": "Free, open source, GPL-3.0"
+  },
+  {
+   "category": "Really free software for makers",
+   "name": "Excalidraw",
+   "url": "https://excalidraw.com",
+   "good_for": "Sketches and storyboards in the browser",
+   "cost": "Free, open source, MIT"
+  },
+  {
+   "category": "Really free software for makers",
+   "name": "FreeCAD",
+   "url": "https://www.freecad.org",
+   "good_for": "Technical 3D models, also for 3D printing",
+   "cost": "Free, open source, LGPL"
+  },
+  {
+   "category": "Really free software for makers",
+   "name": "HandBrake",
+   "url": "https://handbrake.fr",
+   "good_for": "Making video files smaller",
+   "cost": "Free, open source, GPL"
+  },
+  {
+   "category": "Really free software for makers",
+   "name": "Hydrogen",
+   "url": "http://hydrogen-music.org",
+   "good_for": "Drum machine",
+   "cost": "Free, open source, GPL"
+  },
+  {
+   "category": "Really free software for makers",
+   "name": "Inkscape",
+   "url": "https://inkscape.org",
+   "good_for": "Logos and drawings that stay sharp at any size",
+   "cost": "Free, open source, GPL"
+  },
+  {
+   "category": "Really free software for makers",
+   "name": "Krita",
+   "url": "https://krita.org",
+   "good_for": "Digital painting, comics and drawn animation",
+   "cost": "Free, open source, GPL-3.0"
+  },
+  {
+   "category": "Really free software for makers",
+   "name": "LibreOffice",
+   "url": "https://www.libreoffice.org",
+   "good_for": "Writing, tables and slides",
+   "cost": "Free, open source, MPL-2.0"
+  },
+  {
+   "category": "Really free software for makers",
+   "name": "LMMS",
+   "url": "https://lmms.io",
+   "good_for": "Making music with beats, synths and samples",
+   "cost": "Free, open source, GPL-2.0"
+  },
+  {
+   "category": "Really free software for makers",
+   "name": "LosslessCut",
+   "url": "https://github.com/mifi/lossless-cut",
+   "good_for": "Cutting video without losing quality",
+   "cost": "Free, open source, GPL-2.0"
+  },
+  {
+   "category": "Really free software for makers",
+   "name": "Material Maker",
+   "url": "https://www.materialmaker.org",
+   "good_for": "Textures for 3D and games",
+   "cost": "Free, open source, MIT"
+  },
+  {
+   "category": "Really free software for makers",
+   "name": "MuseScore Studio",
+   "url": "https://musescore.org",
+   "good_for": "Writing sheet music and hearing it. The program is free, the sheet music site also sells a subscription",
+   "cost": "Free, open source, GPL-3.0"
+  },
+  {
+   "category": "Really free software for makers",
+   "name": "OpenToonz",
+   "url": "https://opentoonz.github.io/e/",
+   "good_for": "Drawn animation for bigger projects",
+   "cost": "Free, open source, BSD"
+  },
+  {
+   "category": "Really free software for makers",
+   "name": "Pencil2D",
+   "url": "https://www.pencil2d.org",
+   "good_for": "Simple drawn animation",
+   "cost": "Free, open source, GPL-2.0"
+  },
+  {
+   "category": "Really free software for makers",
+   "name": "Pixelorama",
+   "url": "https://pixelorama.org",
+   "good_for": "Pixel art and sprites",
+   "cost": "Free, open source, MIT"
+  },
+  {
+   "category": "Really free software for makers",
+   "name": "Ren'Py",
+   "url": "https://www.renpy.org",
+   "good_for": "Visual novels",
+   "cost": "Free, open source, MIT"
+  },
+  {
+   "category": "Really free software for makers",
+   "name": "Scribus",
+   "url": "https://www.scribus.net",
+   "good_for": "Laying out zines, posters and books",
+   "cost": "Free, open source, GPL"
+  },
+  {
+   "category": "Really free software for makers",
+   "name": "Subtitle Edit",
+   "url": "https://github.com/SubtitleEdit/subtitleedit",
+   "good_for": "Making and fixing subtitles",
+   "cost": "Free, open source, MIT"
+  },
+  {
+   "category": "Really free software for makers",
+   "name": "Surge XT",
+   "url": "https://surge-synthesizer.github.io",
+   "good_for": "A big synthesizer for your music program",
+   "cost": "Free, open source, GPL-3.0"
+  },
+  {
+   "category": "Really free software for makers",
+   "name": "Synfig",
+   "url": "https://www.synfig.org",
+   "good_for": "2D animation without drawing every frame",
+   "cost": "Free, open source, GPL-3.0"
+  },
+  {
+   "category": "Really free software for makers",
+   "name": "Tiled",
+   "url": "https://www.mapeditor.org",
+   "good_for": "Maps and levels for games",
+   "cost": "Free, open source, GPL"
+  },
+  {
+   "category": "Really free software for makers",
+   "name": "Twine",
+   "url": "https://twinery.org",
+   "good_for": "Stories where the reader chooses",
+   "cost": "Free, open source, GPL-3.0"
+  },
+  {
    "category": "Free computing from volunteers",
    "name": "AI Horde",
    "url": "https://aihorde.net",

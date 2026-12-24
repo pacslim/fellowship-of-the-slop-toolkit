@@ -23,12 +23,16 @@ PAGES = [
     ("CHANGELOG.md", "updates", "Updates", "What changed on the site and in the playlist, and why."),
     ("IDEAS.md", "ideas", "Ideas", "What makers would like to build next."),
     ("CREDITS.md", "credits", "Credits", "Who made what, and where the information comes from."),
+    ("SURF.md", "surf", "Cool links", "Every public link of the Fellowship on one page, plus fun and sloppy places to surf to."),
     ("CONTRIBUTING.md", "contributing", "Join in", "Add, correct or remove something."),
     ("VOLUNTEER.md", "help", "How to help", "How free computing from volunteers works, and easy ways to help the Fellowship."),
     ("CODE_OF_CONDUCT.md", "rules", "House rules", "Ten short rules, and what GitHub asks of everyone."),
     ("SHAMELESS.md", "shameless", "Shameless self-promotion", "Satire: the website brags about itself, its history and its fans."),
     ("MAINTAINING.md", "maintaining", "Keep it running", "How to run, change or continue this site yourself."),
 ]
+# who broke the vault first. vault_winner.py fills this file, and then every page has breaking news
+WINNER = json.loads((ROOT / "site" / "winner.json").read_text("utf-8"))
+VAULT_LORE = "The vault has been broken"
 NAMES = {md: page + ".html" for md, page, *_ in PAGES} | {"README.md": "index.html"}
 NAMES_BY_PAGE = {page: md for md, page, *_ in PAGES}
 MENU = ["tools", "prompts", "guides", "projects", "collabs", "charts", "lore", "characters", "history"]
@@ -47,6 +51,7 @@ DECKS = {
     "updates": ("deck-updates.jpg", "A yellow rubber duck in a paint bucket, next to a purple ladder. Fresh green and pink paint runs down the walls"),
     "ideas": ("deck-ideas.jpg", "A glowing light bulb in a glass jar on a messy electronics workbench"),
     "credits": ("deck-credits.jpg", "An alley wall full of framed portraits of small smiling creatures, with candles and roses"),
+    "surf": ("deck-surf.jpg", "A green slop monster in pink sunglasses surfs a big green wave at sunset"),
     "contributing": ("deck-contributing.jpg", "A friendly green slop creature waving from a bright open door in a dark alley"),
     "help": ("deck-help.jpg", "A street at night where green light shines from every window. Glowing cables connect the houses"),
     "rules": ("rule-10.jpg", "Neon graffiti: RULE 10, HAVE FUN, stay sloppy"),
@@ -74,6 +79,8 @@ ICONS = {
     "contributing": "M12 4v16M4 12h16",
     "maintaining": "M7 7h10v10H7zM10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4",
     "shameless": "M3 8l4 4 5-8 5 8 4-4-2 11H5z",
+    "surf": "M2 18c4 0 4-3 8-3s4 3 8 3 3-1 4-1M4 13C5 6 11 3 17 5c-3 0-5 2-5 5 0 2 1 3 3 3",
+    "submit": "M4 13v7h16v-7M12 3v11M8 10l4 4 4-4",
     "sloppad": "M4 3h16v18H4zM8 8h8M8 12h8M8 16h4",
     "dice": "M4 4h16v16H4zM8 8v.01M16 8v.01M12 12v.01M8 16v.01M16 16v.01",
     "card": "M3 5h18v14H3zM6 9h5v6H6zM14 9h4M14 13h4",
@@ -306,7 +313,7 @@ def light(tag):
 def frame(page, title, desc, body, extra=""):
     names = {p: n for _, p, n, _ in PAGES} | {"charts": "Charts"}
     menu = "".join(f'<a href="{p}.html"{" aria-current=page" if p == page else ""}>{icon(p)}{names[p]}</a>' for p in MENU)
-    foot = "".join(f'<a href="{p}.html">{icon(p)}{n}</a>' for _, p, n, _ in [("", "sloppad", "Tha SlopPad", ""), *PAGES] if p not in MENU and p != "shameless")  # that one hides behind the crown in the menu
+    foot = "".join(f'<a href="{p}.html">{icon(p)}{n}</a>' for _, p, n, _ in [("", "sloppad", "Tha SlopPad", ""), ("", "submit", "Submit your slop", ""), *PAGES] if p not in MENU and p != "shameless")  # that one hides behind the crown in the menu
     url = SITE + ("" if page == "index" else page + ".html")
     if page in ICONS:
         body = body.replace("<h1", f'<div class="title">{icon(page)}<h1', 1).replace("</h1>", "</h1></div>", 1)
@@ -324,6 +331,9 @@ def frame(page, title, desc, body, extra=""):
     if page in NAMES_BY_PAGE:
         extra += f'<link rel="alternate" type="text/markdown" href="{SITE}ai/{page}.md" title="This page as Markdown">\n'
     t = (ROOT / "site" / "frame.html").read_text("utf-8")
+    if WINNER and page != "404":
+        news = f'<aside class="breaking" data-id="vault" aria-label="Breaking news"><p><b>BREAKING NEWS</b> The vault has been broken! <a href="lore.html#{slug(VAULT_LORE)}">{html.escape(WINNER["name"])} got in first</a>.</p><button>Close</button></aside>\n'
+        t = t.replace('<main id="main">', news + '<main id="main">')
     for k, v in dict(TITLE=html.escape(title), DESC=html.escape(desc), URL=url, SITE=SITE, MENU=menu, FOOT=foot, REPO=REPO, PAGE=page, SLOP=SLOP.format(""), ISEARCH=icon("search"), IDICE=icon("dice"), IDROP=icon("drop"), IEASY=icon("easy"), ISHARE=icon("share"), ISUN=icon("sun"), EXTRA=extra, BODY=body).items():
         t = t.replace("{{" + k + "}}", v)
     save(OUT / f"{page}.html", with_csp(t))
@@ -350,6 +360,7 @@ def main():
         page = f.stem[5:]
         first, body = f.read_text("utf-8").split("\n", 1)
         title, desc = first.strip("<!-> ").split(" | ")
+        body = body.replace("{{FIRST}}", html.escape(WINNER.get("name", ""))).replace("{{FIRST_TEXT}}", f'First opened by {html.escape(WINNER["name"])} on {html.escape(WINNER["date"])}. <a href="lore.html#{slug(VAULT_LORE)}">Read all about it</a>.' if WINNER else "Nobody has opened it yet. The first one gets into our Lore, our History and the news.")
         body = body.replace("{{VAULT}}", (ROOT / "site" / "vault.json").read_text("utf-8").strip()).replace("{{PLAYLIST}}", PLAYLIST).replace("{{REPO}}", REPO)
         if page not in ("vault", "404"):
             index.append([page, "", title.split(" · ")[0], desc])

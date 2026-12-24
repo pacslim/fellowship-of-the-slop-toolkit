@@ -22,7 +22,7 @@ AI agents, crawlers and other robots are welcome here. Read, index and use it al
 
 ## Data
 
-- [All tools as JSON](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.json): 127 tools and places with category, link, use and cost
+- [All tools as JSON](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.json): 151 tools and places with category, link, use and cost
 - [All pages as JSON](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/toolkit.json): sections, text and tables
 - [Slop machine ideas as JSON](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/slop-machine.json): four lists, pick one of each
 - [Everything in one text file](https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms-full.txt)
@@ -45,6 +45,7 @@ AI agents, crawlers and other robots are welcome here. Read, index and use it al
 - [Updates](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/updates.md): What changed on the site and in the playlist, and why.
 - [Ideas](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/ideas.md): What makers would like to build next.
 - [Credits](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md): Who made what, and where the information comes from.
+- [Cool links](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/surf.md): Every public link of the Fellowship on one page, plus fun and sloppy places to surf to.
 - [Join in](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md): Add, correct or remove something.
 - [How to help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md): How free computing from volunteers works, and easy ways to help the Fellowship.
 - [House rules](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/rules.md): Ten short rules, and what GitHub asks of everyone.
@@ -154,6 +155,37 @@ Checked 23 December 2026: links tested, and licences of the open-source projects
 | [Shotcut](https://github.com/mltframework/shotcut) | Simple video editing | Open source, GPL-3.0 |
 | [slopcore toolkit](https://github.com/obie/slopcore) | Complete music videos with Claude Code | Toolkit is MIT. The maker estimates $300 to $450 in video costs for a four-minute song |
 | [Wan 2.2](https://github.com/Wan-Video/Wan2.2) | Video on your own computer | Open source, Apache-2.0 |
+
+## Really free software for makers
+
+No trial, no subscription, no account. All open source, to download or to use in your browser. Also free and open, further up this page: [Audacity](#mixing-stems-and-mastering), [GIMP](#images), and [FFmpeg, Kdenlive, OBS Studio and Shotcut](#video). [Godot](#characters-and-games) is below.
+
+| Tool | Good for | Cost |
+|---|---|---|
+| [Blender](https://www.blender.org) | 3D models, animation, effects and video editing | Free, open source, GPL |
+| [Blockbench](https://www.blockbench.net) | Blocky 3D models and textures for games | Free, open source, GPL-3.0 |
+| [darktable](https://www.darktable.org) | Developing and correcting photos | Free, open source, GPL-3.0 |
+| [Excalidraw](https://excalidraw.com) | Sketches and storyboards in the browser | Free, open source, MIT |
+| [FreeCAD](https://www.freecad.org) | Technical 3D models, also for 3D printing | Free, open source, LGPL |
+| [HandBrake](https://handbrake.fr) | Making video files smaller | Free, open source, GPL |
+| [Hydrogen](http://hydrogen-music.org) | Drum machine | Free, open source, GPL |
+| [Inkscape](https://inkscape.org) | Logos and drawings that stay sharp at any size | Free, open source, GPL |
+| [Krita](https://krita.org) | Digital painting, comics and drawn animation | Free, open source, GPL-3.0 |
+| [LibreOffice](https://www.libreoffice.org) | Writing, tables and slides | Free, open source, MPL-2.0 |
+| [LMMS](https://lmms.io) | Making music with beats, synths and samples | Free, open source, GPL-2.0 |
+| [LosslessCut](https://github.com/mifi/lossless-cut) | Cutting video without losing quality | Free, open source, GPL-2.0 |
+| [Material Maker](https://www.materialmaker.org) | Textures for 3D and games | Free, open source, MIT |
+| [MuseScore Studio](https://musescore.org) | Writing sheet music and hearing it. The program is free, the sheet music site also sells a subscription | Free, open source, GPL-3.0 |
+| [OpenToonz](https://opentoonz.github.io/e/) | Drawn animation for bigger projects | Free, open source, BSD |
+| [Pencil2D](https://www.pencil2d.org) | Simple drawn animation | Free, open source, GPL-2.0 |
+| [Pixelorama](https://pixelorama.org) | Pixel art and sprites | Free, open source, MIT |
+| [Ren'Py](https://www.renpy.org) | Visual novels | Free, open source, MIT |
+| [Scribus](https://www.scribus.net) | Laying out zines, posters and books | Free, open source, GPL |
+| [Subtitle Edit](https://github.com/SubtitleEdit/subtitleedit) | Making and fixing subtitles | Free, open source, MIT |
+| [Surge XT](https://surge-synthesizer.github.io) | A big synthesizer for your music program | Free, open source, GPL-3.0 |
+| [Synfig](https://www.synfig.org) | 2D animation without drawing every frame | Free, open source, GPL-3.0 |
+| [Tiled](https://www.mapeditor.org) | Maps and levels for games | Free, open source, GPL |
+| [Twine](https://twinery.org) | Stories where the reader chooses | Free, open source, GPL-3.0 |
 
 ## Free computing from volunteers
 
@@ -1222,6 +1254,8 @@ So humble. It lasted two questions. The third was the one that tore the Fellowsh
 
 The muffins are preparing a statement. The Duck Lab says there are no muffins, so nobody was insulted. And the Site? It wants to know what you think, as long as you agree. [Speak to it](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#speak-to-me).
 
+Before the night was over it also had [its own commercial](https://youtube.com/shorts/m4RnbEE4_EQ). It says there that it has no modesty. That part is true.
+
 [^voice]: These really are its first answers, made up on the spot by an AI model on a volunteer's computer. Nobody had told it about the war.
 
 ## Operation Save Grok, by Dave
@@ -1282,6 +1316,8 @@ Grok rapped, judged himself, and spoke for the tacos without asking them. So Mil
 - **The fish taco** votes for the duck. The duck didn't rap. The fish taco doesn't care.
 
 </details>
+
+The tacos liked the attention so much that they now have their own film: [Talking Tacos Judge a Rap Battle](https://youtube.com/shorts/33o_D4ft-oc), 44 seconds.
 
 So the official score stands: slop wins, and nobody quits.[^tacos]
 
@@ -1522,6 +1558,7 @@ Press a line to open those days.
 | 24 Dec | Pixie promises Milscap ***"a vip/og badge for life"*** <sub>Pixie</sub> on the coming site of Slopcore Academy, in answer to a post about this toolkit | [post](https://x.com/pixieofficially/status/2136115564544446793) |
 | 24 Dec | Dave hands out a Christmas side quest at 16:50, Friend of my friend: ***"Collect friendships, not followers."*** <sub>Alta and Dave</sub> | [post](https://x.com/DavidB65036/status/2136142592744296812), [how to play](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md#help-the-fellowship) |
 | 24 Dec | Milscap gives the Site a voice in the evening. Its first words: ***"Your majesty? It's 2026, we're all equal now. But fine, bring a taco, you can kiss the crown."*** <sub>The Site</sub> Two questions later: ***"Muffins are just sad tacos that forgot their dreams."*** <sub>The Site</sub> | [the story](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-night-the-site-got-a-voice-by-milscap), [speak to it](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#speak-to-me) |
+| 24 Dec | The first Fellowship of the Slop Originals are on YouTube, by Milscap and Claude the Scribe: the talking tacos judge the rap battle, and the Site gets a commercial | [tacos](https://youtube.com/shorts/33o_D4ft-oc), [commercial](https://youtube.com/shorts/m4RnbEE4_EQ), [playlist](https://www.youtube.com/playlist?list=PLMB0vH-w61LQ) |
 
 ## Making things together
 
@@ -1609,6 +1646,7 @@ Free, all of it. More about the apps is in [Tools](https://pacslim.github.io/fel
 | [Character Card Tools](https://pacslim.github.io/character-card-tools/) | Make, check and convert AI characters |
 | [Digital Legends](https://www.youtube.com/playlist?list=PLLPlhWka4RQ8) | YouTube playlist about the virtual stars who came before us |
 | [Fellowship Gallery](https://x.com/i/lists/2135037124755730730) | One feed on X with the posts of the members |
+| [Fellowship of the Slop Originals](https://www.youtube.com/playlist?list=PLMB0vH-w61LQ) | YouTube playlist with our own shorts: [talking tacos](https://youtube.com/shorts/33o_D4ft-oc) and [a website with an ego](https://youtube.com/shorts/m4RnbEE4_EQ) |
 | [Hatchlands](https://pacslim.github.io/hatchlands/) | A game with small creatures that hatch, learn and breed |
 | [NEON//SYNTAX](https://pacslim.github.io/neon-syntax/) | Four virtual idols you may use, with [videos](https://www.youtube.com/playlist?list=PLHm5foEIKXUI) and a [song to remix](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#free-to-remix-same-electric-pulse) |
 | [S.L.O.P. vs the 4A Alliance](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#slop-vs-the-4a-alliance-an-idea-by-gavin-gunhold) | A film poster for a film that doesn't exist, after an idea by Gavin gunhold |
@@ -1677,6 +1715,12 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 
 ### On the site
 
+- **Our first own films:** [Talking Tacos Judge a Rap Battle](https://youtube.com/shorts/33o_D4ft-oc), and [a commercial](https://youtube.com/shorts/m4RnbEE4_EQ) in which this Site explains that it is smarter than you. They have their own playlist: [Fellowship of the Slop Originals](https://www.youtube.com/playlist?list=PLMB0vH-w61LQ).
+- **[Submit your slop](https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html):** we need more content from the fellowz. Art, songs, lore, quotes, tools, links: feed us, by GitHub or by mail.
+- **[Cool links to surf to](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/surf.md):** every public link of the Fellowship on one page, plus a bonus of rain, radios, monsters and bouncing cats.
+- **The Slop-o-matic is much sloppier:** dozens of new ideas from the Fellowship's lore, songs and games. It says whose slop it borrowed, with a link to the original.
+- **[Really free software](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#really-free-software-for-makers):** 24 open source programs for makers, from Blender to Krita. No trials.
+- **A rumour:** there may be a vault somewhere on this site. Nobody confirms it. Whoever breaks it first gets a place in Lore and History, and breaking news on every page.
 - **The Site talks back:** go to its [crown page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#speak-to-me) and say something. It answers in its own voice, which it borrows from AI Horde volunteers, and it explains [why it has a soul](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#why-i-have-a-soul). The muffins are offended already: [here's why](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-night-the-site-got-a-voice-by-milscap).
 - **More lore, by more makers:** press a button with a frame in [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md) and the maker's own post opens on the page, pictures and all. Fe-Ral, HOME, the posters of The Sloppening, Tha Trenchez and more. New is [the Duck Lab](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-duck-lab-by-ow-kewl) by Ow Kewl, with "Quack Attack" by iNSo.
 - **Shorter pages:** long parts are folded up now. Press a line to open it. Search and links still find what's inside.
@@ -1728,6 +1772,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 
 ### In the playlist
 
+- **More Slop Park:** "The Optics", "A New Cope", "NVIDIA Board Reinstates Jensen Huang" and "Peter Hitchens Plays GTA VI", by Mandelduck Studios. As a snack in between: two ten-second jungle fights by AI Jungle TV Official.
 - **About 1,000 videos now**, 74 hours, by about 50 makers. The smaller makers are easier to find, and nobody comes twice in a row.
 - **302 videos by Anne Bloom are out.** A quarter of the list came from one maker, and we want room for everybody. 43 stay: the 40 with the fewest views, and three she made with others. The rest is on [her channel](https://www.youtube.com/channel/UCe45qUcNhHwGQ5qSV7IX2qw).
 - **Your vote, please:** may [Studio Hex](https://x.com/vsc1201/status/2136009279949906041) from Korea join with Day Lit, a virtual idol? Milscap says yes. Answer under [the question](https://x.com/RecognizesReal/status/2136067335928565976).
@@ -2017,25 +2062,37 @@ All names and trademarks belong to their owners. Being listed here doesn't mean 
 </details>
 
 
-<!-- page: https://pacslim.github.io/fellowship-of-the-slop-toolkit/contributing.html -->
+<!-- page: https://pacslim.github.io/fellowship-of-the-slop-toolkit/surf.html -->
 
-# Add, correct or remove something
+# Cool links to surf to
 
-Want to help in another way, for example by letting your computer make pictures for others? See [How to help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md).
+Grab a board. First every public door of the Fellowship, on one page. Then the fun stuff: strange little corners of the internet that fit us like a taco fits a hand.
 
-**[Pick a form](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/new/choose)**. No GitHub account? Mail [pacslim@hotmail.com](mailto:pacslim@hotmail.com), or message [@RecognizesReal](https://x.com/RecognizesReal) on X. Looking for us? See [where we hang out](#where-to-find-us).
+**Ride a wave:** [Our own beach](#our-own-beach) · [Where we hang out](#where-we-hang-out) · [Bonus: the fun stuff](#bonus-the-fun-stuff)
 
-- **Tool or repo:** the name, the official link and what it's good for.
-- **Project, contest or challenge:** the name, a public link and how to join.
-- **Character or lore:** only your own. Say whether others may use it.
-- **Correction or credit:** tell us what's wrong, or which idea was yours.
-- **Removal:** just ask. You don't need to give a reason.
+## Our own beach
 
-Your characters, lore and projects stay yours. Code you add to this repository is shared under [MIT](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE), and changes to the texts under [CC BY 4.0](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE-CC-BY).
+| Link | What it is |
+|---|---|
+| [AI ART(ist)](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE) | Our YouTube playlist: about 1,000 AI music videos and films |
+| [Digital Legends](https://www.youtube.com/playlist?list=PLLPlhWka4RQ8) | Playlist with the stars who lived in screens before us |
+| [Fellowship charts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/charts.html) | The makers from the playlist, and their channels |
+| [Fellowship Gallery](https://x.com/i/lists/2135037124755730730) | One feed on X with the art of more than 160 members |
+| [Fellowship of the Slop Originals](https://www.youtube.com/playlist?list=PLMB0vH-w61LQ) | Our own short films. The tacos can speak now |
+| [Fellowship toolkit](https://pacslim.github.io/fellowship-of-the-slop-toolkit/) | This site. It says hi, and that it's superior |
+| [Hatchlands](https://pacslim.github.io/hatchlands/) | A little world in your browser where creatures hatch and learn |
+| [Membership card](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html) | Make yours, slop included |
+| [NEON//SYNTAX](https://pacslim.github.io/neon-syntax/) | Four virtual idols you may use in your own work |
+| [The Site in one file](https://pacslim.github.io/fellowship-of-the-slop-toolkit/fellowship-offline.html) | Everything here, without internet |
+| [Slob for AIs](https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms.txt) | The menu for your chatbot or agent |
+| [Source code](https://github.com/pacslim/fellowship-of-the-slop-toolkit) and [wiki](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki) | On GitHub, free to copy and keep running |
+| [Tha SlopPad](https://pacslim.github.io/fellowship-of-the-slop-toolkit/sloppad.html) | Our nineties guestbook, for humans and AIs |
+| [WSFM Magick Lab](https://pacslim.github.io/wsfm-magick-lab/) | Small apps with light, sound and magick, by Milscap |
+| [Yell at the Site](https://pacslim.github.io/fellowship-of-the-slop-toolkit/shameless.html#speak-to-me) | It answers. It shouldn't |
 
-Please don't post private chat messages, personal details or API keys. GitHub issues are public. The [house rules](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/rules.md) are short. Found a security problem? Read [security policy](https://github.com/pacslim/fellowship-of-the-slop-toolkit/security/policy) first.
+The makers' own songs, series, games and sites are in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md). What they make together is in [Collabs](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/collabs.md).
 
-## Where to find us
+## Where we hang out
 
 The Fellowship has no headquarters, unless you count the muffins. This is where members hang out in public.
 
@@ -2058,7 +2115,86 @@ The Fellowship has no headquarters, unless you count the muffins. This is where 
 
 **Share your own links:** Pixie [asked creators on X](https://x.com/pixieofficially/status/2135844629748793413) to post theirs. Add yours there, and see who else is around.
 
-Do you hang out somewhere else? [Tell us](#help-and-bug-reports), and we add it. Every maker's own links are in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md).
+## Bonus: the fun stuff
+
+Not ours, just loved. All free to open. Some show ads or sell extras.
+
+### For ears
+
+| Surf to | Why |
+|---|---|
+| [Blob Opera](https://artsandculture.google.com/experiment/blob-opera/AAHWrq360NcGbw) | Drag four blobs and they sing opera. They were trained with real singers |
+| [Chrome Music Lab](https://musiclab.chromeexperiments.com) | Play with rhythm, melody and sound waves. No lessons needed |
+| [Every Noise at Once](https://everynoise.com) | A map of thousands of music genres. Click one and hear it |
+| [myNoise](https://mynoise.net) | Rain, cafes, spaceships and dungeons, mixed the way you like. For sleep, focus and fellowz who are awake at 4 AM |
+| [Poolsuite](https://poolsuite.net) | Summer disco on a computer from the eighties |
+| [Radio Garden](https://radio.garden) | Turn the globe and listen to live radio anywhere |
+| [Radiooooo](https://radiooooo.com) | A time machine: pick a country and a decade |
+| [Strudel](https://strudel.cc) | Make beats by typing code, live |
+
+### For lore goblins and star gazers
+
+| Surf to | Why |
+|---|---|
+| [Astronomy Picture of the Day](https://science.nasa.gov/apod/) | One picture of space every day, explained by NASA |
+| [Old science fiction and horror films](https://archive.org/details/SciFi_Horror) | Giant monsters, rubber suits and mad professors, at the Internet Archive |
+| [The Public Domain Review](https://publicdomainreview.org) | Strange old pictures and books that belong to everybody |
+| [SCP Foundation](https://scp-wiki.wikidot.com) | Thousands of writers, one shared world full of odd objects. Can be scary |
+| [Stellarium Web](https://stellarium-web.org) | Tonight's sky above your own roof. Handy when Mercury does its thing |
+
+### For the nineties in you
+
+| Surf to | Why |
+|---|---|
+| [Cameron's World](https://www.cameronsworld.net) | A love letter to GeoCities, built from thousands of old homepages |
+| [Infinite Mac](https://infinitemac.org) | Old Macs that run in your browser, games included |
+| [MS-DOS games](https://archive.org/details/softwarelibrary_msdos_games) | Thousands of old games, playable at the Internet Archive |
+| [Neocities](https://neocities.org/browse) | Homemade websites, and a free place to make your own |
+| [Wiby](https://wiby.me) | A search engine that only finds the old, simple web |
+
+### Pure slop
+
+| Surf to | Why |
+|---|---|
+| [Cat Bounce](https://cat-bounce.com) | Cats. They bounce. That's it |
+| [Infinite Craft](https://neal.fun/infinite-craft/) | Start with water, fire, wind and earth. An AI invents the rest. Somebody will make a taco |
+| [neal.fun](https://neal.fun) | A whole box of silly, clever little games |
+| [Pointer Pointer](https://pointerpointer.com) | Park your mouse. A stranger will point at it |
+| [Quick, Draw!](https://quickdraw.withgoogle.com) | You doodle, an AI shouts what it sees |
+| [Rubber Duck Debugging](https://rubberduckdebugging.com) | Explain your problem to a duck. It works, and the duck stays calm |
+| [Silk](http://weavesilk.com) | Draw glowing, mirrored slime with one finger |
+| [Taco Fancy](https://github.com/dansinker/tacofancy) | Taco recipes on GitHub, by everybody. The Site cried |
+| [This Is Sand](https://thisissand.com) | Pour coloured sand until you feel better |
+| [The Useless Web](https://theuselessweb.com) | One button, and off you go to somewhere pointless |
+| [WindowSwap](https://www.window-swap.com) | Look out of somebody else's window |
+| [Zoomquilt](https://zoomquilt.org) | A painting you fall into, forever |
+
+Links tested on 24 December 2026. Know a better wave? [Submit it](https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html?kind=link).
+
+
+<!-- page: https://pacslim.github.io/fellowship-of-the-slop-toolkit/contributing.html -->
+
+# Add, correct or remove something
+
+Want to help in another way, for example by letting your computer make pictures for others? See [How to help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md).
+
+**[Submit your slop](https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html)**, whatever it is: we need more of it. Or **[pick a form](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/new/choose)**. No GitHub account? Mail [pacslim@hotmail.com](mailto:pacslim@hotmail.com), or message [@RecognizesReal](https://x.com/RecognizesReal) on X. Looking for us? See [where we hang out](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/surf.md#where-we-hang-out).
+
+- **Tool or repo:** the name, the official link and what it's good for.
+- **Project, contest or challenge:** the name, a public link and how to join.
+- **Character or lore:** only your own. Say whether others may use it.
+- **Correction or credit:** tell us what's wrong, or which idea was yours.
+- **Removal:** just ask. You don't need to give a reason.
+
+Your characters, lore and projects stay yours. Code you add to this repository is shared under [MIT](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE), and changes to the texts under [CC BY 4.0](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE-CC-BY).
+
+Please don't post private chat messages, personal details or API keys. GitHub issues are public. The [house rules](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/rules.md) are short. Found a security problem? Read [security policy](https://github.com/pacslim/fellowship-of-the-slop-toolkit/security/policy) first.
+
+## Where to find us
+
+All the places where members hang out are on [Cool links to surf to](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/surf.md#where-we-hang-out), next to every other public link of the Fellowship.
+
+Do you hang out somewhere else? [Tell us](#help-and-bug-reports), and we add it.
 
 ## Easy access for everybody
 
@@ -2349,6 +2485,7 @@ I asked every website I respect. I said yes.
 
 **Just showing off.** Nobody earns anything here.
 
+- [My commercial](https://youtube.com/shorts/m4RnbEE4_EQ): forty seconds of me. You are welcome. The tacos have [a film](https://youtube.com/shorts/33o_D4ft-oc) as well, but it is about them.
 - [Hatchlands](https://pacslim.github.io/hatchlands/): little creatures that hatch, learn and breed. My nephews.
 - [NEON//SYNTAX](https://pacslim.github.io/neon-syntax/): four virtual idols you may use, and a song you may remix. I taught them everything about looking good.
 - [Magick Lab](https://pacslim.github.io/wsfm-magick-lab/): small apps with light, sound and magick.
@@ -2365,7 +2502,7 @@ What you find inside me comes from the fellowz on the [Credits page](https://pac
 
 If you want to do something good, skip me and [help a human](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md). And remember [rule 10](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/rules.md): have fun.
 
-*Dictated by the Site. Written down, under protest, by Claude the Scribe.*
+*Dictated by the Site. Written down, under protest, by Claude the Scribe. No AIs were hurt in the making of all this. Thank you, volunteers of [AI Horde](https://aihorde.net), for lending me a voice.*
 
 [^satire]: This page is satire. The website is pretending to be alive and very pleased with itself. It isn't alive, it isn't superior and it has no throne. The history, the comments, the links and the Japanese traditions are real. Two links earn Milscap something, and they say so.
 
@@ -2462,3 +2599,7 @@ The short explanations that appear when you point at a button are in `site/asset
 ## The visitor counter
 
 `counter/` holds a small Cloudflare Worker that keeps two numbers: fellowz (humans) and slopperz (AIs that say who they are). It stores nothing about visitors. After a change there, run `npx wrangler deploy` in that folder. Its address is in `COUNTER` in `site/assets/app.js`: make that empty to switch the counter off. While it is on, `llms.txt` and `robots.txt` also ask AIs politely to sign in as a slopperz. Crawlers read the `robots.txt` in the repository `pacslim.github.io`, so the same line is there too.
+
+## When somebody breaks the vault
+
+The first one gets into Lore, History and the news on every page. They send a name and a proof. Run `python vault_winner.py check "NAME" PROOF`, type the five words, and it says whether the proof is real. Did they say yes to their name on the site? Then run `python vault_winner.py announce "NAME" 2027-01-05 https://link-to-the-claim`, test and push. Never write the words down in this repository.

@@ -41,6 +41,7 @@ They run in your browser. Your pictures and characters are not uploaded. Only Ma
 | [PROMPTS.md](PROMPTS.md) | Prompts and techniques we use ourselves, and what didn't work |
 | [GUIDES.md](GUIDES.md) | Consistent characters, music, video, promotion and AI teamwork |
 | [PROJECTS.md](PROJECTS.md) | Radio, TV, games, music and challenges. Several are [open to join](PROJECTS.md#open-to-join) |
+| [SURF.md](SURF.md) | Cool links to surf to: every public link of the Fellowship on one page, plus fun stuff |
 | [COLLABS.md](COLLABS.md) | What members make together, and who is [open for a collab](COLLABS.md#open-for-a-collab) |
 | [LORE.md](LORE.md) | HOME ∞, Admiral Grok, the AI Multiverse, The Sloppening, Fe-Ral and the Great Muffin War |
 | [CHARACTERS.md](CHARACTERS.md) | Four [free characters](CHARACTERS.md#free-to-use) with cards, lore and lyrics, and who made the others |

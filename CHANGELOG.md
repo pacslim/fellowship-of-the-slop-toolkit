@@ -6,6 +6,12 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 
 ### On the site
 
+- **Our first own films:** [Talking Tacos Judge a Rap Battle](https://youtube.com/shorts/33o_D4ft-oc), and [a commercial](https://youtube.com/shorts/m4RnbEE4_EQ) in which this Site explains that it is smarter than you. They have their own playlist: [Fellowship of the Slop Originals](https://www.youtube.com/playlist?list=PLMB0vH-w61LQ).
+- **[Submit your slop](https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html):** we need more content from the fellowz. Art, songs, lore, quotes, tools, links: feed us, by GitHub or by mail.
+- **[Cool links to surf to](SURF.md):** every public link of the Fellowship on one page, plus a bonus of rain, radios, monsters and bouncing cats.
+- **The Slop-o-matic is much sloppier:** dozens of new ideas from the Fellowship's lore, songs and games. It says whose slop it borrowed, with a link to the original.
+- **[Really free software](TOOLS.md#really-free-software-for-makers):** 24 open source programs for makers, from Blender to Krita. No trials.
+- **A rumour:** there may be a vault somewhere on this site. Nobody confirms it. Whoever breaks it first gets a place in Lore and History, and breaking news on every page.
 - **The Site talks back:** go to its [crown page](SHAMELESS.md#speak-to-me) and say something. It answers in its own voice, which it borrows from AI Horde volunteers, and it explains [why it has a soul](SHAMELESS.md#why-i-have-a-soul). The muffins are offended already: [here's why](LORE.md#the-night-the-site-got-a-voice-by-milscap).
 - **More lore, by more makers:** press a button with a frame in [Lore](LORE.md) and the maker's own post opens on the page, pictures and all. Fe-Ral, HOME, the posters of The Sloppening, Tha Trenchez and more. New is [the Duck Lab](LORE.md#the-duck-lab-by-ow-kewl) by Ow Kewl, with "Quack Attack" by iNSo.
 - **Shorter pages:** long parts are folded up now. Press a line to open it. Search and links still find what's inside.
@@ -57,6 +63,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 
 ### In the playlist
 
+- **More Slop Park:** "The Optics", "A New Cope", "NVIDIA Board Reinstates Jensen Huang" and "Peter Hitchens Plays GTA VI", by Mandelduck Studios. As a snack in between: two ten-second jungle fights by AI Jungle TV Official.
 - **About 1,000 videos now**, 74 hours, by about 50 makers. The smaller makers are easier to find, and nobody comes twice in a row.
 - **302 videos by Anne Bloom are out.** A quarter of the list came from one maker, and we want room for everybody. 43 stay: the 40 with the fewest views, and three she made with others. The rest is on [her channel](https://www.youtube.com/channel/UCe45qUcNhHwGQ5qSV7IX2qw).
 - **Your vote, please:** may [Studio Hex](https://x.com/vsc1201/status/2136009279949906041) from Korea join with Day Lit, a virtual idol? Milscap says yes. Answer under [the question](https://x.com/RecognizesReal/status/2136067335928565976).

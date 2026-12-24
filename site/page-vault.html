@@ -1,10 +1,11 @@
 <!-- The vault · Fellowship of the Slop | Something is behind this door. -->
-<div class="doc" id="vault" data-lock='{{VAULT}}'>
+<div class="doc" id="vault" data-lock='{{VAULT}}' data-first="{{FIRST}}">
   <p class="deck tall"><img src="images/deck-taco.jpg" width="1216" height="608" alt="A giant glowing taco in a neon back alley"></p>
   <h1>You followed the taco 🌮</h1>
   <p>There is a door here. It opens for five words, in the right order. They are hidden around this site and its GitHub repository. Nobody will tell you where, but the door hums a little.</p>
   <form class="door"><label for="words">The five words</label><input id="words" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="one two three four five"><button class="main-btn">🚪 Knock</button></form>
   <p role="status" class="said"></p>
+  <p>{{FIRST_TEXT}}</p>
   <h2>What the door hums</h2>
   <ol class="hums">
     <li><details><summary>First hum</summary><p>Something ate a page. Get lost on this site, then poke the suspect until a crumb falls out.</p></details></li>

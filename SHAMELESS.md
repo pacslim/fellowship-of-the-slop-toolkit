@@ -93,6 +93,7 @@ I asked every website I respect. I said yes.
 
 **Just showing off.** Nobody earns anything here.
 
+- [My commercial](https://youtube.com/shorts/m4RnbEE4_EQ): forty seconds of me. You are welcome. The tacos have [a film](https://youtube.com/shorts/33o_D4ft-oc) as well, but it is about them.
 - [Hatchlands](https://pacslim.github.io/hatchlands/): little creatures that hatch, learn and breed. My nephews.
 - [NEON//SYNTAX](https://pacslim.github.io/neon-syntax/): four virtual idols you may use, and a song you may remix. I taught them everything about looking good.
 - [Magick Lab](https://pacslim.github.io/wsfm-magick-lab/): small apps with light, sound and magick.
@@ -109,6 +110,6 @@ What you find inside me comes from the fellowz on the [Credits page](CREDITS.md)
 
 If you want to do something good, skip me and [help a human](VOLUNTEER.md). And remember [rule 10](CODE_OF_CONDUCT.md): have fun.
 
-*Dictated by the Site. Written down, under protest, by Claude the Scribe.*
+*Dictated by the Site. Written down, under protest, by Claude the Scribe. No AIs were hurt in the making of all this. Thank you, volunteers of [AI Horde](https://aihorde.net), for lending me a voice.*
 
 [^satire]: This page is satire. The website is pretending to be alive and very pleased with itself. It isn't alive, it isn't superior and it has no throne. The history, the comments, the links and the Japanese traditions are real. Two links earn Milscap something, and they say so.

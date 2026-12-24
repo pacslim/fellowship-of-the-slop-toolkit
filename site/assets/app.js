@@ -139,6 +139,7 @@ if (COUNTER && location.origin === new URL(SITE).origin) {
 // small helpers and a bit of slop
 // Less movement: the visitor picked Calm, or the device asks for it. calm(true) is for things a visitor can roll anyway
 const calm = roll => !!root.dataset.calm || matchMedia('(prefers-reduced-motion:reduce)').matches && !(roll && stored('roll'));
+const REPO = 'pacslim/fellowship-of-the-slop-toolkit';
 const stored = k => { try { return localStorage[k] } catch {} }, store = (k, v) => { try { localStorage[k] = v } catch {} };
 function drip() {
   if ($('.drip') || calm()) return;
@@ -152,6 +153,13 @@ console.log('%cStay sloppy.', 'font:700 24px sans-serif;color:#5f9e00', '\nYou r
 const tableParts = t => { for (const [tag, role] of [['thead, tbody', 'rowgroup'], ['tr', 'row'], ['th', 'columnheader'], ['td', 'cell']]) $$(tag, t).forEach(e => e.setAttribute('role', role)); t.setAttribute('role', 'table') };
 
 // everything below runs again for each page in the one-file version
+// proof that somebody really opened the vault: a short code made from the five words and a name. vault_winner.py makes the same one
+const proofOf = async (words, name) => {
+  const t = new TextEncoder(), base = await crypto.subtle.importKey('raw', t.encode(words), 'PBKDF2', false, ['deriveBits']);
+  const bits = await crypto.subtle.deriveBits({ name: 'PBKDF2', salt: t.encode('first in the vault|' + name.trim().toLowerCase()), iterations: 200000, hash: 'SHA-256' }, base, 48);
+  return [...new Uint8Array(bits)].map(b => b.toString(16).padStart(2, '0')).join('').toUpperCase().replace(/(.{4})(?=.)/g, '$1-');
+};
+
 function initPage() {
   if (calm()) $$('#main video').forEach(v => v.pause());
   $$('#main table').forEach(tableParts);
@@ -220,7 +228,7 @@ function initPage() {
   // Tha SlopPad: a guestbook that lives in the issues of our GitHub repository
   const pad = $('#sloppad');
   if (pad) {
-    const REPO = 'pacslim/fellowship-of-the-slop-toolkit', list = $('.entries', pad), said = $('.said', pad), find = $('[data-find]', pad);
+    const list = $('.entries', pad), said = $('.said', pad), find = $('[data-find]', pad);
     const LINKS = /https?:|www\.|\b[\w-]+\.(com|net|org|io|xyz|ru|cn|shop|store|top|info|link|site|online|club|me|gg|ly|co|app|dev|ai)\b/i;
     // Everything here is written by strangers: it only ever becomes text, never HTML.
     const read = issues => {
@@ -287,19 +295,70 @@ function initPage() {
     };
   }
 
+  // submit your slop: GitHub or the visitor's own mail program sends it, we keep nothing
+  const feed = $('.feed');
+  if (feed) {
+    const say = $('.fed', feed), kind = $('[name=kind]', feed), want = new URLSearchParams(location.search).get('kind');
+    if (want) kind.value = [...kind.options].find(o => o.value.toLowerCase().includes(want.toLowerCase()))?.value || kind.value;
+    feed.onsubmit = e => {
+      e.preventDefault();
+      const f = Object.fromEntries([...new FormData(feed)].map(([k, v]) => [k, String(v).trim()])), title = `Slop: ${f.what.replace(/\s+/g, ' ').slice(0, 60)}`;
+      if (e.submitter?.value === 'mail') {
+        const text = `Kind: ${f.kind}\nWhat: ${f.what}\nLink: ${f.link || 'none'}\nMade by: ${f.maker}\nMay you use it: ${f.use}\n\nThis slop is public, or it is mine and I want it to be.`;
+        location.href = `mailto:pacslim@hotmail.com?subject=${encodeURIComponent(title)}&body=${encodeURIComponent(text)}`;
+        say.textContent = 'Your mail program opens with everything filled in. You can add a picture there. Then press Send.'; return;
+      }
+      const a = document.createElement('a'); a.href = `https://github.com/${REPO}/issues/new?` + new URLSearchParams({ template: '7-slop.yml', title, ...f });
+      a.target = '_blank'; a.rel = 'noopener'; a.textContent = 'Open GitHub here';
+      say.replaceChildren('GitHub opens in another tab with everything filled in. You can drop a picture in there. Then press Create. No new tab? ', a, '.'); open(a.href, '_blank', 'noopener');
+    };
+  }
+
+  // breaking news can be closed, once per headline
+  const news = $('.breaking');
+  if (news) { const id = news.dataset.id; if (stored('news') === id) news.hidden = true; $('button', news).onclick = () => { store('news', id); news.hidden = true } }
+
   // slop machine
   const machine = $('.machine[data-reels]');
   if (machine) {
-    const R = {
-      Who: ['a penguin mayor', 'a duck in a lab coat', 'a retired space admiral', 'a goth magpie', 'a union electrician who turned wizard', 'a dragon who is also a couch', 'a teapot with opinions', 'a mall Santa with a past', 'a very small knight', 'an accountant from the year 3000', 'a raccoon in a trench coat', 'a neon pop idol on her day off'],
-      Does: ['guards the last muffin', 'opens a hotel for lost ideas', 'conducts an orchestra of kettles', 'loses an argument with a clipboard', 'teaches a robot to waltz', 'smuggles glitter across the border', 'signs autographs for pigeons', 'repairs the moon with tape', 'wins a race by accident', 'delivers tacos through a portal'],
-      Where: ['in a neon bakery at 3 AM', 'on a snowed-in space station', 'in a cathedral made of speakers', 'at a flooded amusement park', 'inside a vending machine', 'on the roof of a haunted library', 'in a Dutch canal, underwater', 'at the Christmas market at the end of time', 'in a laundromat on Mars', 'backstage, five minutes before the show'],
-      Style: ['1990s CD-ROM box art', 'watercolour storybook', 'cyberpunk anime, magenta and cyan', 'stop-motion clay', 'velvet blacklight poster', 'old Dutch oil painting', 'claymation Christmas special', 'pixel art, 16 colours', 'black-and-white monster film', 'stained glass']
+    // an idea from a fellow is ['the idea', 'maker'], and MAKER says where the original lives
+    const MAKER = {
+      'AI Slop FM': 'projects.html#radio-and-charts', 'Adam Howe': 'projects.html#music', Acidsmooth: 'projects.html#music', 'Andy Imp Labs': 'projects.html#games', Azhati: 'lore.html#the-sloppening-started-by-azhati',
+      'Bart Allen': 'lore.html#fe-ral-by-bart-allen', 'Ben Griffin': 'lore.html#tha-trenchez-by-ben-griffin', 'Christine Castro': 'projects.html#shows-notes-and-writing', 'Cyrene Corvain': 'projects.html#music', Dave: 'lore.html#home--by-dave',
+      Dawnix: 'lore.html#error-418-by-milscap-and-dawnix', 'Doughnuts in November': 'lore.html#doughnuts-in-november', Eight8Eight: 'projects.html#shows-notes-and-writing', 'Fade to Dust': 'lore.html#ai-multiverse-by-fade-to-dust', 'Gavin gunhold': 'lore.html#slop-vs-the-4a-alliance-an-idea-by-gavin-gunhold',
+      Grok: 'lore.html#the-golden-nuclear-taco-by-milscap-and-grok', iNSo: 'lore.html#the-duck-lab-by-ow-kewl', Joshua: 'lore.html#the-great-muffin-war-by-milscap-and-dawnix', metsofny: 'projects.html#music', Milscap: 'lore.html#the-great-muffin-war-by-milscap-and-dawnix',
+      'NEON//SYNTAX': 'lore.html#neonsyntax-by-milscap', 'Nivok Spilkommen': 'projects.html#music', 'Ow Kewl': 'lore.html#the-duck-lab-by-ow-kewl', Pixie: 'projects.html#open-to-join', 'Purple Wisdom': 'lore.html#agents-of-masokist-by-purple-wisdom',
+      'the Site': 'shameless.html', 'TheLionKD': 'projects.html#games', 'Upstairs Room Software': 'projects.html#games'
     };
+    const R = {
+      Who: ['a duck in a lab coat', 'a retired space admiral', 'a goth magpie', 'a union electrician who turned wizard', 'a mall Santa with a past', 'a very small knight', 'an accountant from the year 3000', 'a raccoon in a trench coat', 'a neon pop idol on her day off',
+        ['a penguin mayor', 'Dave'], ['a dragon who is also a couch', 'Dave'], ['an elf admiral under an enormous velvet hat', 'Dave'], ['a teapot with opinions', 'Dawnix'], ['a rubber duck working under cover', 'Ow Kewl'], ['a crab monster who thinks he is a pro wrestler', 'Bart Allen'],
+        ['a punk band of masked wrestlers', 'Doughnuts in November'], ['two AI music agents on the run', 'Purple Wisdom'], ['an intergalactic tax accountant', 'Christine Castro'], ['a space kitten with a tiny helmet', 'Christine Castro'], ['a macho Santa with a snowball cannon', 'Joshua'],
+        ['a golden taco with its own security team', 'Grok'], ['a goblin in goggles who guards tacos', 'Grok'], ['a jury of talking tacos', 'Milscap'], ['a website that thinks it is a king', 'the Site'], ['a sad muffin that forgot its dreams', 'the Site'], ['a vampire rock singer with a broken heart', 'Fade to Dust'],
+        ['a secret legion of overdosed prompt wranglers', 'Gavin gunhold'], ['a snail on a special mission', 'Andy Imp Labs'], ['a psychedelic jester', 'Acidsmooth'], ['a vampire made of chocolate cereal', 'TheLionKD'], ['a singing hologram who refuses to switch off', 'NEON//SYNTAX']],
+      Does: ['guards the last muffin', 'opens a hotel for lost ideas', 'conducts an orchestra of kettles', 'teaches a robot to waltz', 'smuggles glitter across the border', 'signs autographs for pigeons', 'repairs the moon with tape', 'wins a race by accident', 'delivers tacos through a portal',
+        ['loses an argument with a clipboard', 'Dave'], ['hands out sandwiches that multiply', 'Dave'], ['taps a foot after 47,382,609 tokens', 'Ow Kewl'], ['lets the hips capitulate', 'Ow Kewl'], ['hands out slop medals', 'Ow Kewl'], ['has FOMOOS, the fear of missing out on slop', 'Ow Kewl'],
+        ['fires muffins from a super soaker', 'Milscap'], ['raps like a machine, mean, not alike a bean', 'Milscap'], ['apologizes to a bean taco, in writing', 'Milscap'], ['presses CTRL+Z on the whole battlefield', 'Dawnix'], ['launches a currency backed by muffins', 'Dawnix'],
+        ['turns into kitchenware halfway through', 'Dawnix'], ['holds the taco line', 'Grok'], ['steals a bassline from a laboratory', 'iNSo'], ['escapes from a streaming giant', 'Purple Wisdom'], ['rescues Santa from a mad professor', 'Doughnuts in November'], ['protects a picture from an angry mob of monsters', 'Azhati'],
+        ['hosts a radio show that plays anything', 'AI Slop FM'], ['kisses the crown, but only for a taco', 'the Site']],
+      Where: ['in a neon bakery at 3 AM', 'on a snowed-in space station', 'in a cathedral made of speakers', 'at a flooded amusement park', 'inside a vending machine', 'on the roof of a haunted library', 'in a Dutch canal, underwater', 'at the Christmas market at the end of time', 'in a laundromat on Mars', 'backstage, five minutes before the show',
+        ['under four moons, one of them shattered', 'Bart Allen'], ['in a vault with seven security cameras', 'Grok'], ['in an orange lab full of synthesizers', 'Ow Kewl'], ['on a rooftop in Tokyo, in the midnight rain', 'NEON//SYNTAX'], ['in a huge city underground', 'Ben Griffin'], ['in the Museum of Beautiful Failures', 'Dave'],
+        ['at a dark carnival', 'Cyrene Corvain'], ['at the bottom of a mechanical sea', 'Eight8Eight'], ['on a river with far too many bridges', 'Upstairs Room Software'], ['on a beach holiday of exactly four minutes', 'Nivok Spilkommen'], ['on the witness stand of the taco court', 'Milscap'], ['in a video shop that never existed', 'Gavin gunhold'], ['behind a crown in a menu', 'the Site']],
+      Style: ['1990s CD-ROM box art', 'watercolour storybook', 'cyberpunk anime, magenta and cyan', 'stop-motion clay', 'velvet blacklight poster', 'old Dutch oil painting', 'claymation Christmas special', 'pixel art, 16 colours', 'black-and-white monster film', 'stained glass',
+        ['worn VHS cover, eighties action', 'Gavin gunhold'], ['vintage monster movie poster', 'Azhati'], ['toy bricks and clay figures', 'metsofny'], ['night vision security camera', 'Grok'], ['Commodore 64 loading screen', 'Upstairs Room Software'], ['psychedelic blues album cover', 'Adam Howe'], ['glittery homepage from 1999', 'Pixie'], ['neon graffiti, dripping with slop', 'Milscap']]
+    }, by = {};
+    for (const k in R) R[k] = R[k].map(v => { if (typeof v === 'string') return v; by[v[0]] = v[1]; return v[0] });
     const pick = (a, not) => { let v; do v = a[Math.floor(Math.random() * a.length)]; while (v === not); return v };
     const reels = $('.reels', machine), text = $('code', machine), now = {};
     const idea = () => `${now.Who[0].toUpperCase() + now.Who.slice(1)} ${now.Does} ${now.Where}`;
-    const show = () => text.textContent = `${idea()}. Style: ${now.Style}. One clear subject, strong lighting, readable as a small picture, no text, no logo.`;
+    const thanks = document.createElement('p'); thanks.className = 'small'; text.closest('pre').after(thanks);
+    const show = () => {
+      text.textContent = `${idea()}. Style: ${now.Style}. One clear subject, strong lighting, readable as a small picture, no text, no logo.`;
+      const who = [...new Set(Object.values(now).map(v => by[v]).filter(Boolean))].sort((a, b) => a.localeCompare(b));
+      thanks.replaceChildren(...(who.length ? ['Slop borrowed from '] : ['House slop, straight from our own barrel.']));
+      who.forEach((n, i) => { const a = document.createElement('a'); a.href = MAKER[n]; a.textContent = n; thanks.append(i ? (i === who.length - 1 ? ' and ' : ', ') : '', a) });
+      if (who.length) thanks.append('. Go and see the original.');
+    };
     // a reel shows its idea in the middle, with a bit of its neighbours above and below
     const strip = (b, old) => {
       const list = R[b.dataset.k], cells = [pick(list, now[b.dataset.k]), now[b.dataset.k], ...(old ? [...Array(12)].map(() => pick(list)) : []), ...(old ? [old] : []), pick(list, old || now[b.dataset.k])];
@@ -474,6 +533,18 @@ function initPage() {
       store('keeper', words); const p = document.createElement('p');
       p.innerHTML = 'Your <a href="membership-card.html">membership card</a> now has a gold seal. Tell people you found it, but please don\u2019t tell them how.';
       vault.innerHTML = '<h1>The door opens</h1>' + text; vault.append(p); drip();
+      // the first one gets into the Lore, the History and the news
+      const first = vault.dataset.first, claim = document.createElement('div'); vault.append(claim);
+      if (first) { claim.innerHTML = '<h2>You are not the first</h2><p></p>'; $('p', claim).textContent = `${first} got here before you. But the vault still counts you as family.`; return }
+      claim.innerHTML = '<h2>Are you the first?</h2><p>Nobody has claimed the vault yet. The first one gets a place in our Lore and our History, and breaking news on every page. Type the name you want to be known by. You get a proof that only somebody who opened this door can make.</p><form class="door"><label for="claimer">Your name</label><input id="claimer" maxlength="60" required><button class="main-btn">Make my proof</button></form><div role="status"></div>';
+      $('form', claim).onsubmit = async e => {
+        e.preventDefault(); const name = $('#claimer').value.trim(), out = $('[role=status]', claim); if (!name) return;
+        const code = await proofOf(words, name), body = `I opened the vault.\n\nName: ${name}\nProof: ${code}\n\nYou may put this name on the site, in the Lore, the History and the breaking news.`;
+        out.innerHTML = '<p>Your proof is <strong></strong>. The words are not in it, so it gives nothing away. Send it to Milscap:</p><p class="row"><a class="btn main-btn" target="_blank" rel="noopener">Claim it on GitHub</a><a class="btn">Claim it by mail</a></p><p class="small">On GitHub everybody can see your claim and its date. By sending it you say that your name may be on the site.</p>';
+        $('strong', out).textContent = code; const [git, mail] = $$('a', out);
+        git.href = `https://github.com/${REPO}/issues/new?` + new URLSearchParams({ title: 'Vault: ' + name, body });
+        mail.href = `mailto:pacslim@hotmail.com?subject=${encodeURIComponent('Vault: ' + name)}&body=${encodeURIComponent(body)}`;
+      };
     };
     $('form', vault).onsubmit = async e => {
       e.preventDefault(); const w = $('#words').value.toLowerCase().match(/[a-z]+/g) || [];

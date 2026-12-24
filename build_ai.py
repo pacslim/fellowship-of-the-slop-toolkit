@@ -121,8 +121,10 @@ AI agents, crawlers and other robots are welcome here. Read, index and use it al
 """
     save(OUT / "llms.txt", llms)
     # the slop machine's ideas as data, also read by the Slop Machine in Second Life and OpenSim
-    reels = re.search(r"const R = (\{.*?\n    \});", (ROOT / "site/assets/app.js").read_text("utf-8"), re.S)[1]
-    ideas = json.loads(re.sub(r"(\w+): \[", r'"\1": [', reels).replace("'", '"'))
+    reels = re.search(r"const R = (\{.*?\n    \}), by = ", (ROOT / "site/assets/app.js").read_text("utf-8"), re.S)[1]
+    reels = json.loads(re.sub(r"(\w+): \[", r'"\1": [', reels).replace("'", '"'))
+    # an idea from a fellow is a pair: the idea and its maker
+    ideas = {k: [v if isinstance(v, str) else v[0] for v in reel] for k, reel in reels.items()}
     assert list(ideas) == ["Who", "Does", "Where", "Style"]
     save(AI / "slop-machine.json", json.dumps(ideas, ensure_ascii=False) + "\n")
     full = "\n\n".join(f"<!-- page: {SITE}{page}.html -->\n\n{text}" for page, text in texts.items())

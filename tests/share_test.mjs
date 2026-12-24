@@ -2,7 +2,8 @@
 import fs from 'fs';
 const src = fs.readFileSync(process.argv[2], 'utf8'), app = fs.readFileSync(process.argv[2].replace('share.js', 'app.js'), 'utf8');
 const { LINES, PEOPLE, PAGES_ONLY, SITE, shareText, OWN, fillIn } = new Function(src + ';return { LINES, PEOPLE, PAGES_ONLY, SITE, shareText, OWN, fillIn }')();
-const R = new Function('return ' + app.match(/const R = (\{[\s\S]*?\n    \});/)[1])();
+const R = new Function('return ' + app.match(/const R = (\{[\s\S]*?\n    \}), by = /)[1])();
+for (const k in R) R[k] = R[k].map(v => [v].flat()[0]);
 const t = (name, ok, got = '') => { console.log(ok ? 'PASS' : 'FAIL', name, ok ? '' : got); if (!ok) process.exitCode = 1 };
 const size = s => s.replace(/https:\/\/\S+/g, 'x'.repeat(23)).length;
 let long = '', cut = '', missing = '', same = '', odd = '';
@@ -14,7 +15,11 @@ const look = (thing, last, want) => {
   if (!s.endsWith(`\n${thing.url} #FellowshipOfTheSlop`)) missing = s;
   if (/\{it\}|undefined|\.\.|  |[?!]\./.test(s)) odd = s;
 };
-for (const kind of ['picture', 'idea']) for (const w of R.Who) for (const d of R.Does) for (const p of R.Where) for (const s of R.Style) {
+// the five longest of every reel together, and every other idea at least once
+const top = Object.fromEntries(Object.entries(R).map(([k, l]) => [k, [...l].sort((a, b) => b.length - a.length).slice(0, 5)])), mixes = [];
+for (const w of top.Who) for (const d of top.Does) for (const p of top.Where) for (const s of top.Style) mixes.push([w, d, p, s]);
+Object.keys(R).forEach((k, i) => R[k].forEach(v => { const m = Object.values(top).map(l => l[0]); m[i] = v; mixes.push(m) }));
+for (const kind of ['picture', 'idea']) for (const [w, d, p, s] of mixes) {
   const it = `${w[0].toUpperCase() + w.slice(1)} ${d} ${p}, ${s}`, last = {}; look({ kind, it, url: SITE }, last, it); look({ kind, it, url: SITE }, last, it);
 }
 t('every slop machine idea fits on X, in full', !long && !cut, long || cut); long = cut = '';

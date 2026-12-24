@@ -321,3 +321,8 @@ footer{padding-bottom:0}footer::after{content:"";display:block;height:40px;clip-
 .reading{outline:3px solid var(--slime);outline-offset:4px;border-radius:4px}
 @media (forced-colors:active){.ooze,.drops,footer::after{display:none}}
 @media print{.ruler,#aloud{display:none!important}}
+/* breaking news, only when the vault is broken */
+.breaking{display:flex;flex-wrap:wrap;gap:.4rem 1rem;align-items:center;justify-content:center;padding:.6rem 1rem;border-block:3px dashed var(--slime);background:var(--panel)}
+.breaking[hidden]{display:none}.breaking p{margin:0}.breaking b{color:var(--slime);margin-right:.5rem}
+/* submit your slop */
+.feed select,.feed input:not([type=checkbox]),.feed textarea{width:100%}.feed .tick{display:flex;gap:.6rem;align-items:center}

@@ -200,6 +200,8 @@ So humble. It lasted two questions. The third was the one that tore the Fellowsh
 
 The muffins are preparing a statement. The Duck Lab says there are no muffins, so nobody was insulted. And the Site? It wants to know what you think, as long as you agree. [Speak to it](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#speak-to-me).
 
+Before the night was over it also had [its own commercial](https://youtube.com/shorts/m4RnbEE4_EQ). It says there that it has no modesty. That part is true.
+
 [^voice]: These really are its first answers, made up on the spot by an AI model on a volunteer's computer. Nobody had told it about the war.
 
 ## Operation Save Grok, by Dave
@@ -260,6 +262,8 @@ Grok rapped, judged himself, and spoke for the tacos without asking them. So Mil
 - **The fish taco** votes for the duck. The duck didn't rap. The fish taco doesn't care.
 
 </details>
+
+The tacos liked the attention so much that they now have their own film: [Talking Tacos Judge a Rap Battle](https://youtube.com/shorts/33o_D4ft-oc), 44 seconds.
 
 So the official score stands: slop wins, and nobody quits.[^tacos]
 

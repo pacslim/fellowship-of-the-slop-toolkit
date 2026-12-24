@@ -94,6 +94,37 @@ Checked 23 December 2026: links tested, and licences of the open-source projects
 | [slopcore toolkit](https://github.com/obie/slopcore) | Complete music videos with Claude Code | Toolkit is MIT. The maker estimates $300 to $450 in video costs for a four-minute song |
 | [Wan 2.2](https://github.com/Wan-Video/Wan2.2) | Video on your own computer | Open source, Apache-2.0 |
 
+## Really free software for makers
+
+No trial, no subscription, no account. All open source, to download or to use in your browser. Also free and open, further up this page: [Audacity](#mixing-stems-and-mastering), [GIMP](#images), and [FFmpeg, Kdenlive, OBS Studio and Shotcut](#video). [Godot](#characters-and-games) is below.
+
+| Tool | Good for | Cost |
+|---|---|---|
+| [Blender](https://www.blender.org) | 3D models, animation, effects and video editing | Free, open source, GPL |
+| [Blockbench](https://www.blockbench.net) | Blocky 3D models and textures for games | Free, open source, GPL-3.0 |
+| [darktable](https://www.darktable.org) | Developing and correcting photos | Free, open source, GPL-3.0 |
+| [Excalidraw](https://excalidraw.com) | Sketches and storyboards in the browser | Free, open source, MIT |
+| [FreeCAD](https://www.freecad.org) | Technical 3D models, also for 3D printing | Free, open source, LGPL |
+| [HandBrake](https://handbrake.fr) | Making video files smaller | Free, open source, GPL |
+| [Hydrogen](http://hydrogen-music.org) | Drum machine | Free, open source, GPL |
+| [Inkscape](https://inkscape.org) | Logos and drawings that stay sharp at any size | Free, open source, GPL |
+| [Krita](https://krita.org) | Digital painting, comics and drawn animation | Free, open source, GPL-3.0 |
+| [LibreOffice](https://www.libreoffice.org) | Writing, tables and slides | Free, open source, MPL-2.0 |
+| [LMMS](https://lmms.io) | Making music with beats, synths and samples | Free, open source, GPL-2.0 |
+| [LosslessCut](https://github.com/mifi/lossless-cut) | Cutting video without losing quality | Free, open source, GPL-2.0 |
+| [Material Maker](https://www.materialmaker.org) | Textures for 3D and games | Free, open source, MIT |
+| [MuseScore Studio](https://musescore.org) | Writing sheet music and hearing it. The program is free, the sheet music site also sells a subscription | Free, open source, GPL-3.0 |
+| [OpenToonz](https://opentoonz.github.io/e/) | Drawn animation for bigger projects | Free, open source, BSD |
+| [Pencil2D](https://www.pencil2d.org) | Simple drawn animation | Free, open source, GPL-2.0 |
+| [Pixelorama](https://pixelorama.org) | Pixel art and sprites | Free, open source, MIT |
+| [Ren'Py](https://www.renpy.org) | Visual novels | Free, open source, MIT |
+| [Scribus](https://www.scribus.net) | Laying out zines, posters and books | Free, open source, GPL |
+| [Subtitle Edit](https://github.com/SubtitleEdit/subtitleedit) | Making and fixing subtitles | Free, open source, MIT |
+| [Surge XT](https://surge-synthesizer.github.io) | A big synthesizer for your music program | Free, open source, GPL-3.0 |
+| [Synfig](https://www.synfig.org) | 2D animation without drawing every frame | Free, open source, GPL-3.0 |
+| [Tiled](https://www.mapeditor.org) | Maps and levels for games | Free, open source, GPL |
+| [Twine](https://twinery.org) | Stories where the reader chooses | Free, open source, GPL-3.0 |
+
 ## Free computing from volunteers
 
 | Tool | Good for | Cost |
