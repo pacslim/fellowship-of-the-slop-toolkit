@@ -36,6 +36,16 @@ if (typeof document !== 'undefined') {
     if (e.key === 'r' && !e.ctrlKey && !e.metaKey && !e.altKey && !$('dialog[open]') && !/INPUT|TEXTAREA|SELECT|IFRAME/.test(document.activeElement.tagName)) roll();
   });
 
+  // Slop runs down both sides, from the menu to the bottom: as far as you have read
+  const bar = $('.top'); bar.insertAdjacentHTML('beforeend', `<div class="ooze${stored('roll') ? ' roll' : ''}" aria-hidden="true"><i></i><i></i><i></i><i></i></div>`);
+  const run = () => {
+    const room = root.scrollHeight - innerHeight, read = room > 9 ? Math.min(1, scrollY / room) : 1;
+    bar.style.setProperty('--far', read * (innerHeight - bar.offsetHeight) + 'px');
+    // on small screens the menu stays behind at the top
+    bar.style.setProperty('--gone', (getComputedStyle(bar).position === 'sticky' ? 0 : scrollY) + 'px');
+  };
+  addEventListener('scroll', run, { passive: true }); addEventListener('resize', run); run();
+
   // Make it sloppier: three levels, then clean again. style.css does the rest
   const SAYS = ['Make it sloppier', 'Sloppier', 'Even sloppier', 'Help, clean it up'], slop = $('[data-slop-up]');
   const level = n => { root.dataset.slop = n; slop.textContent = SAYS[n]; keep('slop', n) };

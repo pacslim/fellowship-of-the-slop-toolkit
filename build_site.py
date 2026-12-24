@@ -32,7 +32,7 @@ NAMES_BY_PAGE = {page: md for md, page, *_ in PAGES}
 MENU = ["tools", "prompts", "guides", "projects", "charts", "lore", "characters", "history"]
 # page: picture in site/../images, what it shows
 DECKS = {
-    "tools": ("deck-tools.jpg", "A cluttered workbench with a slimy green suitcase computer, a grinning slime face on one screen and loose circuit boards"),
+    "tools": ("deck-tools.jpg", "A cluttered workbench with a green suitcase computer covered in slop, a grinning slop face on one screen and loose circuit boards"),
     "guides": ("deck-guides.jpg", "A pile of cassettes, floppy drives, blank manuals and an old green computer next to a coffee mug"),
     "lore": ("deck-lore.jpg", "A junkyard at night where a penguin stands on a glowing green television"),
     "projects": ("deck-projects.jpg", "A green robot fox with goggles tinkering at a cluttered workbench"),
@@ -43,10 +43,10 @@ DECKS = {
     "updates": ("deck-maintaining.jpg", "A small rusty repair robot standing inside an open machine"),
     "ideas": ("deck-ideas.jpg", "A glowing light bulb in a glass jar on a messy electronics workbench"),
     "credits": ("deck-credits.jpg", "An alley wall full of framed portraits of small smiling creatures, with candles and roses"),
-    "contributing": ("deck-contributing.jpg", "A friendly green slime creature waving from a bright open door in a dark alley"),
-    "help": ("deck-contributing.jpg", "A friendly green slime creature waving from a bright open door in a dark alley"),
+    "contributing": ("deck-contributing.jpg", "A friendly green slop creature waving from a bright open door in a dark alley"),
+    "help": ("deck-contributing.jpg", "A friendly green slop creature waving from a bright open door in a dark alley"),
     "rules": ("rule-10.jpg", "Neon graffiti: RULE 10, HAVE FUN, stay sloppy"),
-    "shameless": ("deck-shameless.jpg", "A penguin licks the plaque of a golden trophy next to a huge slimy cake. The plaque says: Fellowship of the Slop, 1st place, maximalist chaos"),
+    "shameless": ("deck-shameless.jpg", "A penguin licks the plaque of a golden trophy next to a huge sloppy cake. The plaque says: Fellowship of the Slop, 1st place, maximalist chaos"),
     "maintaining": ("deck-maintaining.jpg", "A small rusty repair robot standing inside an open machine"),
 }
 # simple line icons, drawn for this site
@@ -78,7 +78,7 @@ ICONS = {
 PLAYLIST = "https://www.youtube.com/playlist?list=PLZc0aQXOYoTE"
 
 # the line at the bottom of every page; {} is where the link starts
-SLOP = ("This page is experimental. We are not responsible for runaway muffins, sudden taco cravings, slime in your keyboard, penguins licking your trophies, "
+SLOP = ("This page is experimental. We are not responsible for runaway muffins, sudden taco cravings, slop in your keyboard, penguins licking your trophies, "
         "or saying \"just one more picture\" at 3 a.m. We don't guarantee results, or that everything works. "
         'Lucky for you, there is a <a href="{}contributing.html#help-and-bug-reports">support and bug report section</a> ;-)')
 

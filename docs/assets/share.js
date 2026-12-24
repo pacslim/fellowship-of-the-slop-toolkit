@@ -10,7 +10,7 @@ const LINES = {
   member: ['It\'s official. Well, unofficially official: {it} of the Fellowship of the Slop.', 'New card, who dis? {it}, at your service.', 'I have a membership card now: {it}. It opens no doors at all.', 'Please update your records: {it}.', 'Card-carrying member of the Fellowship of the Slop: {it}.'],
   character: ['Meet {it}. I just made the character card.', 'New character, ready to chat: {it}.', '{it} has entered the chat.', 'Say hello to {it}, freshly packed inside a picture.'],
   page: ['Worth a look: {it}, in the free toolkit of the Fellowship of the Slop.', 'Found this in the Fellowship of the Slop toolkit: {it}.', 'If you make things with AI, have a look at this: {it}.'],
-  index: ['Free tools, prompts, guides and lore for people who make weird things with AI.', 'Stuck? This site has a slop machine that hands out picture ideas.', 'A free toolkit for AI makers, with a slime problem.'],
+  index: ['Free tools, prompts, guides and lore for people who make weird things with AI.', 'Stuck? This site has a slop machine that hands out picture ideas.', 'A free toolkit for AI makers, with a slop problem.'],
   tools: ['A list of free and open tools for AI music, art, video and games.', 'Looking for a free AI tool? Start with this list.'],
   'which-tool': ['Too many AI tools? This page helps you pick one.', 'Which free AI tool for which job? Here is a short answer.'],
   prompts: ['Prompts you can copy, with notes on what was tested.', 'Steal these prompts. That is what they are for.'],

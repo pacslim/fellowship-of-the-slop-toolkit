@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-I6MBaxBiPm3hLRhbrFwXd9OF/oirrtBsKH8HQhRm9Rw=' 'sha256-K3tuCCtOq0ZpvRsq7PYQfsPNXLi/PemZJlZWBQ5HzTw=' 'sha256-vT9sKMY/7QRg2iARaSNhTunPPT4T8xC2dA5RVPoyfGY=' 'sha256-wB1zyiOXl4yrJG4X9/mMfq55F9OU42Wc22COgPjP3tQ=' 'sha256-y7SmF8ywa015O7AeRaN96w/k4qcaN4MWVd3RVrBUPac='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; media-src 'self' data: blob:; connect-src 'self' https://aihorde.net https://a223539ccf6caa2d76459c9727d276e6.r2.cloudflarestorage.com https://raw.githubusercontent.com https://api.github.com https://slop-counter.pacslim.workers.dev; frame-src 'self' https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-C38rWrsnYppWhSYS0Ihu2s5VcW7vNJCOBDwaXrEcXmg=' 'sha256-K3tuCCtOq0ZpvRsq7PYQfsPNXLi/PemZJlZWBQ5HzTw=' 'sha256-Qhe/qTSnizpcGgoAWaL4BmRubXIVm9u2iuCBPefsnjA=' 'sha256-vT9sKMY/7QRg2iARaSNhTunPPT4T8xC2dA5RVPoyfGY=' 'sha256-wB1zyiOXl4yrJG4X9/mMfq55F9OU42Wc22COgPjP3tQ='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; media-src 'self' data: blob:; connect-src 'self' https://aihorde.net https://a223539ccf6caa2d76459c9727d276e6.r2.cloudflarestorage.com https://raw.githubusercontent.com https://api.github.com https://slop-counter.pacslim.workers.dev; frame-src 'self' https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tavern Card Maker</title>
@@ -98,7 +98,7 @@ const LINES = {
   member: ['It\'s official. Well, unofficially official: {it} of the Fellowship of the Slop.', 'New card, who dis? {it}, at your service.', 'I have a membership card now: {it}. It opens no doors at all.', 'Please update your records: {it}.', 'Card-carrying member of the Fellowship of the Slop: {it}.'],
   character: ['Meet {it}. I just made the character card.', 'New character, ready to chat: {it}.', '{it} has entered the chat.', 'Say hello to {it}, freshly packed inside a picture.'],
   page: ['Worth a look: {it}, in the free toolkit of the Fellowship of the Slop.', 'Found this in the Fellowship of the Slop toolkit: {it}.', 'If you make things with AI, have a look at this: {it}.'],
-  index: ['Free tools, prompts, guides and lore for people who make weird things with AI.', 'Stuck? This site has a slop machine that hands out picture ideas.', 'A free toolkit for AI makers, with a slime problem.'],
+  index: ['Free tools, prompts, guides and lore for people who make weird things with AI.', 'Stuck? This site has a slop machine that hands out picture ideas.', 'A free toolkit for AI makers, with a slop problem.'],
   tools: ['A list of free and open tools for AI music, art, video and games.', 'Looking for a free AI tool? Start with this list.'],
   'which-tool': ['Too many AI tools? This page helps you pick one.', 'Which free AI tool for which job? Here is a short answer.'],
   prompts: ['Prompts you can copy, with notes on what was tested.', 'Steal these prompts. That is what they are for.'],
@@ -452,6 +452,7 @@ const TIPS = {
   '.pad [data-find]': 'Shows only the messages with these words. Try fellow or slopper.',
   '.kind': 'A fellow is a human. A slopper is an AI agent or another machine.',
   // slop machine
+  '.lever': 'Go on, pull it.',
   '.reel': 'Press to hold this box. Held boxes stay put when you spin.',
   '[data-spin]': 'Gives every box you did not hold a new idea.',
   '[data-copy]': 'Copies the idea as a prompt for any picture AI.',
@@ -480,7 +481,7 @@ const TIPS = {
   // membership card
   '#member [name=title]': 'Make something up. The sillier the better.',
   '#member [name=number]': 'Pick any number you like. Nobody checks.',
-  '#member [name=color]': 'The colour of the slime.',
+  '#member [name=color]': 'The colour of the slop.',
   '#photo': 'Your picture stays on your own device.',
   '#member .main-btn': 'Saves your card as a picture.',
   // charts and vault
@@ -535,6 +536,6 @@ const TIPS = {
   addEventListener('pointerdown', hide); addEventListener('scroll', hide, true);
 })();
 </script>
-<p style="max-width:60rem;margin:2rem auto;padding:0 1rem;font-size:.8rem;opacity:.75">This page is experimental. We are not responsible for runaway muffins, sudden taco cravings, slime in your keyboard, penguins licking your trophies, or saying "just one more picture" at 3 a.m. We don't guarantee results, or that everything works. Lucky for you, there is a <a style="color:inherit" href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/contributing.html#help-and-bug-reports">support and bug report section</a> ;-)</p>
+<p style="max-width:60rem;margin:2rem auto;padding:0 1rem;font-size:.8rem;opacity:.75">This page is experimental. We are not responsible for runaway muffins, sudden taco cravings, slop in your keyboard, penguins licking your trophies, or saying "just one more picture" at 3 a.m. We don't guarantee results, or that everything works. Lucky for you, there is a <a style="color:inherit" href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/contributing.html#help-and-bug-reports">support and bug report section</a> ;-)</p>
 </body>
 </html>

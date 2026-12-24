@@ -104,6 +104,29 @@ addEventListener('click', e => {
   e.preventDefault(); e.stopImmediatePropagation(); card.showModal(); if (card === badge) $('video', badge).play().catch(() => {});
 });
 
+// the visitor counter as an old scoreboard: a new number slides into its black tile. Later pages only move what changed
+function scoreboard(n) {
+  const at = $('[data-board]'); let was = []; try { was = (sessionStorage.score || '').split(','); sessionStorage.score = [n.fellows, n.slobbers] } catch {}
+  const moves = [], digit = (old, now) => {
+    const tile = document.createElement('i'), num = t => { const s = document.createElement('span'); s.textContent = t; tile.append(s); return s };
+    if (old !== now) moves.push([num(old), num(now)]); else num(now);
+    return tile;
+  };
+  at.replaceChildren(...[['Fellows', n.fellows, was[0]], ['Slopperz', n.slobbers, was[1]]].map(([name, now, old]) => {
+    const row = document.createElement('p'), text = String(now).padStart(4, '0'), from = old ? old.padStart(text.length, '0') : ' '.repeat(text.length);
+    row.append(name, ...[...text].map((d, i) => digit(from[i], d))); return row;
+  }));
+  at.insertAdjacentHTML('beforeend', '<small>Humans and AIs who came by. We count visits, nothing else.</small><div class="drops"><i></i><i></i><i></i><i></i><i></i></div>');
+  at.hidden = false;
+  if (calm && !stored('roll')) return moves.forEach(([old]) => old.remove());
+  const slide = (e, from, to, delay) => e.animate([{ transform: `translateY(${from}%)` }, { transform: `translateY(${to}%)` }], { duration: 650, delay, easing: 'cubic-bezier(.3,1.5,.6,1)', fill: 'both' });
+  moves.forEach(([, now]) => now.style.transform = 'translateY(-100%)');
+  new IntersectionObserver((seen, eye) => {
+    if (!seen.some(s => s.isIntersecting)) return; eye.disconnect();
+    moves.forEach(([old, now], i) => { slide(old, 0, 100, i * 130); slide(now, -100, 0, i * 130) });
+  }, { threshold: .5 }).observe(at);
+}
+
 // footer: the year keeps itself up to date
 const year = new Date().getFullYear(); if (year > 2026) $('[data-years]').textContent = '2026–' + year;
 // visitor counter (folder counter): the address of our own counter, empty means off. One count per visit, nothing else
@@ -112,11 +135,11 @@ if (COUNTER && location.origin === new URL(SITE).origin) {
   let seen; try { seen = sessionStorage.counted; sessionStorage.counted = 1 } catch {}
   fetch(COUNTER + (navigator.webdriver ? '/slobber' : '/'), { method: seen ? 'GET' : 'POST', credentials: 'omit', referrerPolicy: 'no-referrer' }).then(r => r.ok ? r.json() : Promise.reject()).then(n => {
     const p = $('[data-count]'), say = (k, one, many = k) => `${n[k].toLocaleString('en')} ${n[k] === 1 ? one : many}`;
-    p.textContent = `${say('fellows', 'fellow')} (humans) and ${say('slobbers', 'slopperz', 'slopperz')} (AIs) came by. We count visits and keep nothing else.`; p.hidden = false;
+    p.textContent = `${say('fellows', 'fellow')} (humans) and ${say('slobbers', 'slopperz', 'slopperz')} (AIs) came by. We count visits and keep nothing else.`; p.hidden = false; scoreboard(n);
   }).catch(() => {});
 }
 
-// small helpers and a bit of slime
+// small helpers and a bit of slop
 const stored = k => { try { return localStorage[k] } catch {} }, store = (k, v) => { try { localStorage[k] = v } catch {} };
 function drip() {
   if ($('.drip') || matchMedia('(prefers-reduced-motion:reduce)').matches) return;
@@ -252,18 +275,52 @@ function initPage() {
     const reels = $('.reels', machine), text = $('code', machine), now = {};
     const idea = () => `${now.Who[0].toUpperCase() + now.Who.slice(1)} ${now.Does} ${now.Where}`;
     const show = () => text.textContent = `${idea()}. Style: ${now.Style}. One clear subject, strong lighting, readable as a small picture, no text, no logo.`;
+    // a reel shows its idea in the middle, with a bit of its neighbours above and below
+    const strip = (b, old) => {
+      const list = R[b.dataset.k], cells = [pick(list, now[b.dataset.k]), now[b.dataset.k], ...(old ? [...Array(12)].map(() => pick(list)) : []), ...(old ? [old] : []), pick(list, old || now[b.dataset.k])];
+      $('.strip', b).replaceChildren(...cells.map((t, i) => { const s = document.createElement('span'); s.textContent = t; if (i !== 1) s.ariaHidden = 'true'; return s }));
+      return cells.length;
+    };
+    const slot = document.createElement('div'), sign = document.createElement('p'), lever = document.createElement('button');
+    slot.className = 'slot'; sign.className = 'neon'; sign.textContent = 'Slop-o-matic'; sign.ariaHidden = 'true';
+    lever.className = 'lever'; lever.type = 'button'; lever.tabIndex = -1; lever.ariaHidden = 'true'; lever.innerHTML = '<span></span>';
+    reels.replaceWith(slot); slot.append(sign, reels, lever);
+    slot.insertAdjacentHTML('beforeend', '<div class="drops" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>');
     for (const k in R) {
       now[k] = pick(R[k]); const b = document.createElement('button'); b.className = 'reel'; b.setAttribute('aria-pressed', false);
-      b.innerHTML = `<b>${k}<i></i></b><span></span>`; $('span', b).textContent = now[k]; b.dataset.k = k;
+      b.innerHTML = `<b>${k}<i></i></b><span class="win"><span class="strip"></span></span>`; b.dataset.k = k; strip(b);
       b.onclick = () => { const h = b.getAttribute('aria-pressed') !== 'true'; b.setAttribute('aria-pressed', h); $('i', b).textContent = h ? 'held' : '' };
       reels.append(b);
     }
     const perfect = () => now.Who.startsWith('a duck') && now.Does.includes('last muffin') && now.Where.includes('bakery');
     const check = () => { if (perfect()) { text.textContent += '\n\n🦆 Quack. You found the perfect picture. Third word: the first thing the duck does.' } };
     show();
-    $('[data-spin]', machine).onclick = () => {
-      $$('.reel', machine).forEach(b => { if (b.getAttribute('aria-pressed') !== 'true') $('span', b).textContent = now[b.dataset.k] = pick(R[b.dataset.k], now[b.dataset.k]) }); show(); check(); $('[data-share-place]', machine).replaceChildren();
+    // a device can ask for less motion. Then the reels stand still, unless this visitor wants them to roll
+    let still = calm && !stored('roll'); slot.classList.toggle('roll', !still);
+    if (still) {
+      const p = document.createElement('p'), b = document.createElement('button'); p.className = 'small'; b.type = 'button'; b.textContent = 'Roll anyway';
+      p.append('Your device asks for less movement, so the reels stand still. ', b); slot.after(p);
+      b.onclick = () => { still = false; store('roll', 1); slot.classList.add('roll'); p.remove(); spin() };
+    }
+    // the reels stop one by one
+    const spin = async () => {
+      if (slot.classList.contains('spinning')) return;
+      const free = $$('.reel', machine).filter(b => b.getAttribute('aria-pressed') !== 'true'), buttons = $$('[data-spin], [data-copy], [data-share-idea]', machine);
+      $('[data-share-place]', machine).replaceChildren(); slot.classList.remove('landed');
+      const rolls = free.map((b, i) => {
+        const k = b.dataset.k, old = now[k]; now[k] = pick(R[k], old);
+        const n = strip(b, !still && old), y = v => ({ transform: `translateY(calc(var(--cell) * ${v}))` });
+        return still ? 0 : $('.strip', b).animate([y(2.5 - n), { ...y(-.3), offset: .93 }, y(-.5)], { duration: 1000 + i * 450, easing: 'cubic-bezier(.2,.5,.3,1)' }).finished.then(() => strip(b));
+      });
+      if (!still && free.length) {
+        slot.classList.add('spinning'); sign.textContent = 'Sloppin…'; buttons.forEach(b => b.disabled = true);
+        await Promise.allSettled(rolls);
+        slot.classList.remove('spinning'); slot.classList.add('landed'); buttons.forEach(b => b.disabled = false);
+      }
+      sign.textContent = free.length ? pick(['Fresh slop!', 'Extra sloppy!', 'Slop jackpot!', 'Certified slop!', 'Slop till you drop!'], sign.textContent) : 'Let one go!';
+      show(); check();
     };
+    $('[data-spin]', machine).onclick = lever.onclick = spin;
     $('[data-copy]', machine).onclick = e => copy(text.textContent, e.target);
     shareButton($('[data-share-idea]', machine), $('[data-share-place]', machine), () => ({ kind: 'idea', it: `${idea()}, ${now.Style}`, url: SITE }));
 

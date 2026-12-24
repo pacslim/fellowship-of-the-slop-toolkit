@@ -17,14 +17,15 @@ const visit = async ({ origin = 'https://pacslim.github.io', storage = {}, webdr
     if (down) throw new TypeError('Failed to fetch');
     return { ok: status < 400, json: async () => text === null ? reply : JSON.parse(text) };
   };
-  new Function('$', 'SITE', 'location', 'sessionStorage', 'navigator', 'fetch', 'URL', block)(() => p, 'https://pacslim.github.io/fellowship-of-the-slop-toolkit/', { origin }, storage, { webdriver }, fetch, URL);
+  new Function('$', 'SITE', 'location', 'sessionStorage', 'navigator', 'fetch', 'URL', 'scoreboard', block)(() => p, 'https://pacslim.github.io/fellowship-of-the-slop-toolkit/', { origin }, storage, { webdriver }, fetch, URL, n => { p.board = `${n.fellows},${n.slobbers}` });
   await new Promise(r => setTimeout(r, 20));
-  return { calls: calls.join(' | '), shown: p.hidden ? '(hidden)' : p.textContent };
+  return { calls: calls.join(' | '), shown: p.hidden ? '(hidden)' : p.textContent, board: p.board };
 };
 const end1 = ' came by. We count visits and keep nothing else.';
 const session = {};
 let v = await visit({ storage: session });
 check('first page of a visit counts once', v.calls, `POST ${ADDRESS}/ omit no-referrer`);
+check('the scoreboard gets the numbers', v.board, '1,1');
 check('one of each', v.shown, '1 fellow (humans) and 1 slopperz (AIs)' + end1);
 v = await visit({ storage: session, reply: { fellows: 1234, slobbers: 56 } });
 check('next page in the same visit only reads', v.calls, `GET ${ADDRESS}/ omit no-referrer`);

@@ -8,6 +8,9 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 
 - **Random page:** press the dice at the top, or the R key. You see every page once before one comes back.
 - **Make it sloppier:** a button at the bottom of every page, with three levels, from a bit crooked to falling apart. The fourth press cleans up.
+- **A real slot machine:** the slop machine on the [home page](README.md) now has rolling reels and a lever.
+- **A new footer** in neat columns, with the visitor counter on an old scoreboard that leaks slop.
+- **Slop runs down the sides:** from the menu to the bottom of every page, as far as you have read.
 - **Pick one for me:** can't choose a [tool](TOOLS.md)? The new button picks one from the list you see.
 - **Smarter search:** it gives you ideas before you type, and asks "Did you mean" when you make a typo.
 - **Shout-out** from Dawnix and Milscap to all members, on the [Credits](CREDITS.md#shout-out-from-dawnix-and-milscap) page. Press Dawnix's name anywhere to see her poster.

@@ -24,6 +24,7 @@ const TIPS = {
   '.pad [data-find]': 'Shows only the messages with these words. Try fellow or slopper.',
   '.kind': 'A fellow is a human. A slopper is an AI agent or another machine.',
   // slop machine
+  '.lever': 'Go on, pull it.',
   '.reel': 'Press to hold this box. Held boxes stay put when you spin.',
   '[data-spin]': 'Gives every box you did not hold a new idea.',
   '[data-copy]': 'Copies the idea as a prompt for any picture AI.',
@@ -52,7 +53,7 @@ const TIPS = {
   // membership card
   '#member [name=title]': 'Make something up. The sillier the better.',
   '#member [name=number]': 'Pick any number you like. Nobody checks.',
-  '#member [name=color]': 'The colour of the slime.',
+  '#member [name=color]': 'The colour of the slop.',
   '#photo': 'Your picture stays on your own device.',
   '#member .main-btn': 'Saves your card as a picture.',
   // charts and vault
