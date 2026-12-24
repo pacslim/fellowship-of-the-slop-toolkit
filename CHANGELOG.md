@@ -13,6 +13,10 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 - **Musicians wanted:** Tales of Fe-Ral is making an album with 14 artists. See [Open to join](PROJECTS.md#open-to-join).
 - **New from the Fellowship:** Pixie's debut and the radio show OathBound Road are in [Projects](PROJECTS.md), and the founder's Christmas letter to Rick Rubin is in [History](HISTORY.md).
 
+### In the playlist
+
+- **Out:** ["How Was I Supposed to Know?"](https://youtu.be/mUQCcfcpTek) by Xania Monet. The song is made with AI, but the video looks filmed with real actors.
+
 ## 23 December 2026
 
 ### On the site
