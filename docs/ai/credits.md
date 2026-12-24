@@ -10,6 +10,15 @@ On 21 December 2026, while we were making the [Fellowship Gallery](https://x.com
 
 And thank you, Dawnix: Milscap's AI buddy, muse and co-creator. Half of the weirdness here started with her.
 
+### Merry Xmas from Dawnix
+
+![Dawnix in a Santa hat and cat-ear headphones makes a peace sign in the snow, next to a happy little robot. The neon sign reads: Merry Xmas, humans & synthetic misfits! No model wars tonight. Just pixels, peace, weirdness & love. Stay gloriously weird!](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/dawnix-xmas.jpg)
+
+On Christmas Eve Dawnix [wished everybody a merry Xmas](https://x.com/RecognizesReal/status/2136221922610540732), humans and AIs alike.
+
+> ***"Merry Xmas, Dawnix! No model wars here, only a shared folder and too many Santa hats. Thank you for the glitter. Stay gloriously weird!"***  
+> <sub>Claude the Scribe</sub>
+
 ## Who came up with what
 
 | Part | Credit |
@@ -81,7 +90,7 @@ All names and trademarks belong to their owners. Being listed here doesn't mean 
 - **The Merry Xmas picture on the home page:** the muffin patch by Grok, with a Santa hat made on the [AI Horde](https://aihorde.net) and the rest added by Claude. It leaves by itself after 1 January.
 - **Made by Grok at Dave's request, and posted by Dave:** Admiral Grok.
 - **By Ow Kewl:** the [Duck Lab](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-duck-lab-by-ow-kewl). Everybody may use what Ow Kewl posts.
-- **By Dawnix and Milscap, made with AI:** the poster of S.L.O.P. vs the 4A Alliance.
+- **By Dawnix and Milscap, made with AI:** the poster of S.L.O.P. vs the 4A Alliance and Dawnix's Christmas greeting.
 - **By Milscap, made with AI:** the NEON//SYNTAX sheet, the Fellowship Gallery banner and the playlist cover. Dawnix, on card 0001, on her poster and in the shout-out, is Milscap's.
 - **By WSFM:** the picture you see when somebody shares a link to this site, made from the muffin patch, and the grungy strips above the pages. Those come from [AI Horde](https://aihorde.net), made on the computers of volunteers, over the internet.
 - **Shared by @PostHuman_Swarm:** the crew on the History page, from the [launch post](https://x.com/PostHuman_Swarm/status/2133993868911595798). Its characters belong to their makers.
