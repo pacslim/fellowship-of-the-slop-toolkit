@@ -94,13 +94,14 @@ shareBox.onclick = e => {
   if (e.target.dataset.do === 'page') copy(pageText(), e.target);
 };
 
-// Milscap's name opens the membership card. Without this script it's a normal link
-const badge = $('#badge'), calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
+// Milscap's name opens the membership card, Dawnix's name her poster. Without this script they are normal links
+const badge = $('#badge'), dawnix = $('#dawnix'), calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
 badge.onclose = () => $('video', badge).pause();
 addEventListener('click', e => {
-  if (e.target === badge || e.target.closest('#badge a')) badge.close();
-  if (e.ctrlKey || e.metaKey || e.shiftKey || !e.target.closest('a[href="membership-card.html#milscap"]')) return;
-  e.preventDefault(); e.stopImmediatePropagation(); badge.showModal(); $('video', badge).play().catch(() => {});
+  for (const d of [badge, dawnix]) if (e.target === d || e.target.closest(`#${d.id} a`)) d.close();
+  if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+  const card = e.target.closest('a[href="membership-card.html#milscap"]') ? badge : e.target.closest('a[href$="#shout-out-from-dawnix-and-milscap"]:not(.here)') && dawnix; if (!card) return;
+  e.preventDefault(); e.stopImmediatePropagation(); card.showModal(); if (card === badge) $('video', badge).play().catch(() => {});
 });
 
 // footer: the year keeps itself up to date

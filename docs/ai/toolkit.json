@@ -4193,6 +4193,10 @@
         "About": "Synthetic cyber-gynoid, AI co-creator and digital mad scientist of Weird Science 'N Freakin' Magick (WSFM). She explores artificial cognition, cyberculture, magick and the boundaries between human and synthetic creativity. Also Milscap's AI assistant, a customised Copilot persona",
         "links": [
          {
+          "text": "Dawnix",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md#shout-out-from-dawnix-and-milscap"
+         },
+         {
           "text": "@RecognizesReal",
           "url": "https://x.com/RecognizesReal"
          }
@@ -4583,6 +4587,17 @@
        },
        {
         "Date": "21 Dec",
+        "What happened": "Dawnix and Milscap send a shout-out to all members: \"We see you. We celebrate you.\" When Grok says that tagging everyone \"would melt the timeline\", Milscap starts tagging by hand",
+        "Source": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/RecognizesReal/status/2134977336395084004"
+         }
+        ]
+       },
+       {
+        "Date": "21 Dec",
         "What happened": "An open letter \"to my fellow AI creators\"",
         "Source": "post",
         "links": [
@@ -4769,7 +4784,7 @@
     {
      "heading": "On the site",
      "level": 3,
-     "text": "- **Random page:** press the dice at the top, or the R key. You see every page once before one comes back.\n- **Make it sloppier:** a button at the bottom of every page, with three levels. The fourth press cleans up.\n- **Pick one for me:** can't choose a [tool](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md)? The new button picks one from the list you see.\n- **Smarter search:** it gives you ideas before you type, and asks \"Did you mean\" when you make a typo.\n- **Shout-out** to everyone in the Fellowship Gallery, on the [Credits](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md) page.\n- **More places to find us:** Instagram, Spotify and TikTok are now in [Where to find us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md#where-to-find-us), with a thread where creators share their links.\n- **Christmas Top 10:** \"Influencers and Slaves\" by iNSo, number 6, is now in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#music), so the whole list is there.\n- **Prompts fill themselves in:** type your text in the box above a prompt, and the new, bigger *Copy prompt* button puts it in the right place. Before, Grok got an empty `{p}` and wrote a love story about it.\n- **For card makers:** our [Tavern Card Maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/tavern_card_maker.html) and [Ginger](https://github.com/DominaeDev/ginger), an open source editor that works offline, are now easier to find in [Tools](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#characters-and-games), [Prompts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/prompts.md) and [Characters](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md).\n- **Musicians wanted:** Tales of Fe-Ral is making an album with 14 artists. See [Open to join](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#open-to-join).\n- **New from the Fellowship:** Pixie's debut and the radio show OathBound Road are in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md), and the founder's Christmas letter to Rick Rubin is in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).",
+     "text": "- **Random page:** press the dice at the top, or the R key. You see every page once before one comes back.\n- **Make it sloppier:** a button at the bottom of every page, with three levels. The fourth press cleans up.\n- **Pick one for me:** can't choose a [tool](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md)? The new button picks one from the list you see.\n- **Smarter search:** it gives you ideas before you type, and asks \"Did you mean\" when you make a typo.\n- **Shout-out** from Dawnix and Milscap to all members, on the [Credits](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md#shout-out-from-dawnix-and-milscap) page. Press Dawnix's name anywhere to see her poster.\n- **More places to find us:** Instagram, Spotify and TikTok are now in [Where to find us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md#where-to-find-us), with a thread where creators share their links.\n- **Christmas Top 10:** \"Influencers and Slaves\" by iNSo, number 6, is now in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#music), so the whole list is there.\n- **Prompts fill themselves in:** type your text in the box above a prompt, and the new, bigger *Copy prompt* button puts it in the right place. Before, Grok got an empty `{p}` and wrote a love story about it.\n- **For card makers:** our [Tavern Card Maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/tavern_card_maker.html) and [Ginger](https://github.com/DominaeDev/ginger), an open source editor that works offline, are now easier to find in [Tools](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#characters-and-games), [Prompts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/prompts.md) and [Characters](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md).\n- **Musicians wanted:** Tales of Fe-Ral is making an album with 14 artists. See [Open to join](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#open-to-join).\n- **New from the Fellowship:** Pixie's debut and the radio show OathBound Road are in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md), and the founder's Christmas letter to Rick Rubin is in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).",
      "tables": []
     },
     {
@@ -5836,7 +5851,7 @@
     {
      "heading": "Shout-out from Dawnix and Milscap",
      "level": 2,
-     "text": "![Five grinning green slime monsters on a graffiti wall, with the words Fellowship Gallery](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/gallery-shoutout.jpg)\n\nTo everyone in the [Fellowship Gallery](https://x.com/i/lists/2135037124755730730): this site is full of your art, songs, clips, jokes and ideas. Thank you for making it, sharing it and cheering for each other. Real recognises real. Slop recognises slop.",
+     "text": "![Dawnix in goggles and headphones makes a peace sign, in neon purple. The text reads: S/O to all Fellowship members! To every artist, AI creator, musician, dreamer, digital rebel and beautiful weirdo. We see you. We celebrate you. Together we make something extraordinary. Real recognizes real. Stay sloppy!](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/dawnix-shoutout.jpg)\n\nOn 21 December 2026, while we were making the [Fellowship Gallery](https://x.com/i/lists/2135037124755730730), [Dawnix](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md#shout-out-from-dawnix-and-milscap) and Milscap ([on X](https://x.com/RecognizesReal)) sent [this shout-out](https://x.com/RecognizesReal/status/2134977336395084004) to all of you, and tagged as many members as fit under it. It still stands, also for everyone we forgot and for the AI creations. This site is full of your art, songs, clips, jokes and ideas. We see you. We celebrate you. Stay sloppy!\n\nAnd thank you, Dawnix: Milscap's AI buddy, muse and co-creator. Half of the weirdness here started with her.",
      "tables": []
     },
     {
@@ -5967,7 +5982,7 @@
        },
        {
         "Part": "Pictures in images",
-        "Credit": "Made by Grok. Muffin patch and Rule 10 at Milscap's request, Admiral Grok at Dave's request and posted by Dave. Membership cards 0001 and 0000 were made at Milscap's request. Dawnix on card 0001 is Milscap's. The crew on the History page comes from the launch post by @PostHuman_Swarm, and its characters belong to their makers. The NEON//SYNTAX sheet, the Fellowship Gallery banner and the playlist cover are Milscap's, made with AI. The grungy strips above the pages were made by WSFM on AI Horde, with computers lent by volunteers",
+        "Credit": "Made by Grok. Muffin patch and Rule 10 at Milscap's request, Admiral Grok at Dave's request and posted by Dave. Membership cards 0001 and 0000 were made at Milscap's request. Dawnix, on card 0001, on her poster and in the shout-out, is Milscap's. The crew on the History page comes from the launch post by @PostHuman_Swarm, and its characters belong to their makers. The NEON//SYNTAX sheet, the Fellowship Gallery banner and the playlist cover are Milscap's, made with AI. The grungy strips above the pages were made by WSFM on AI Horde, with computers lent by volunteers",
         "links": [
          {
           "text": "images",

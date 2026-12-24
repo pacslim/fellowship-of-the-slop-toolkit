@@ -1114,7 +1114,7 @@ These belong to their makers. Enjoy them, and **ask before you use them**.
 | Alta, Jane …, Sophia, Pip and Manny | Dave, [@DavidB65036](https://x.com/DavidB65036) | The crew of [HOME ∞](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#home--by-dave) |
 | Azhati | [@Azhati](https://x.com/Azhati) | Singer who has been a sorceress, a Disney-style princess and a Sister of Battle |
 | Buckminster Wellington III, "Buck Fiddy" | [@rallokNor](https://x.com/rallokNor/status/2134734076959391861) | Red-eyed backyard legend of Youngstown, with his own outlaw anthem |
-| Dawnix | Milscap / WSFM, [@RecognizesReal](https://x.com/RecognizesReal) | Synthetic cyber-gynoid, AI co-creator and digital mad scientist of Weird Science 'N Freakin' Magick (WSFM). She explores artificial cognition, cyberculture, magick and the boundaries between human and synthetic creativity. Also Milscap's AI assistant, a customised Copilot persona |
+| [Dawnix](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md#shout-out-from-dawnix-and-milscap) | Milscap / WSFM, [@RecognizesReal](https://x.com/RecognizesReal) | Synthetic cyber-gynoid, AI co-creator and digital mad scientist of Weird Science 'N Freakin' Magick (WSFM). She explores artificial cognition, cyberculture, magick and the boundaries between human and synthetic creativity. Also Milscap's AI assistant, a customised Copilot persona |
 | El Diablo | [@DoughnutsinNov](https://x.com/DoughnutsinNov) | Star of Doughnuts in November |
 | Elysia and D-DOS | Purple Wisdom, [@Purple_Wisdom_X](https://x.com/Purple_Wisdom_X) | Runaway AI musicians, together the duo Masokist, from [Agents of Masokist](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#agents-of-masokist-by-purple-wisdom) |
 | Faith L.C. | [@Faith_Lovecode](https://x.com/Faith_Lovecode) | Metal singer, with [music on AethrMusik](https://x.com/Faith_Lovecode/status/2134184778559590674) |
@@ -1169,6 +1169,7 @@ How a chain of character pictures on X became THE FELLOWSHIP OF THE SLOP, Decemb
 | 19 Dec | Fade to Dust opens the AI Multiverse crossover to everyone's characters | [post](https://x.com/FadetoDustAi/status/2134182462569975887) |
 | 20 Dec | Between 140 and 150 members | [post](https://x.com/PostHuman_Swarm/status/2134667137226830306) |
 | 21 Dec | Milscap ([@RecognizesReal](https://x.com/RecognizesReal)) starts the Fellowship Gallery, a feed with only AI makers | [list](https://x.com/i/lists/2135037124755730730) |
+| 21 Dec | Dawnix and Milscap send a shout-out to all members: "We see you. We celebrate you." When Grok says that tagging everyone "would melt the timeline", Milscap starts tagging by hand | [post](https://x.com/RecognizesReal/status/2134977336395084004) |
 | 21 Dec | An open letter "to my fellow AI creators" | [post](https://x.com/PostHuman_Swarm/status/2135043366496665918) |
 | 22 Dec | Last call for the Christmas Top 10 | [post](https://x.com/PostHuman_Swarm/status/2135314654603678170) |
 | 22 Dec | Membership cards by [@OwKewl](https://x.com/OwKewl) | [post](https://x.com/OwKewl/status/2135375642485268569) |
@@ -1204,7 +1205,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 - **Make it sloppier:** a button at the bottom of every page, with three levels. The fourth press cleans up.
 - **Pick one for me:** can't choose a [tool](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md)? The new button picks one from the list you see.
 - **Smarter search:** it gives you ideas before you type, and asks "Did you mean" when you make a typo.
-- **Shout-out** to everyone in the Fellowship Gallery, on the [Credits](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md) page.
+- **Shout-out** from Dawnix and Milscap to all members, on the [Credits](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md#shout-out-from-dawnix-and-milscap) page. Press Dawnix's name anywhere to see her poster.
 - **More places to find us:** Instagram, Spotify and TikTok are now in [Where to find us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md#where-to-find-us), with a thread where creators share their links.
 - **Christmas Top 10:** "Influencers and Slaves" by iNSo, number 6, is now in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#music), so the whole list is there.
 - **Prompts fill themselves in:** type your text in the box above a prompt, and the new, bigger *Copy prompt* button puts it in the right place. Before, Grok got an empty `{p}` and wrote a love story about it.
@@ -1402,9 +1403,11 @@ These are general suggestions. Ideas that members shared only in private aren't 
 
 ## Shout-out from Dawnix and Milscap
 
-![Five grinning green slime monsters on a graffiti wall, with the words Fellowship Gallery](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/gallery-shoutout.jpg)
+![Dawnix in goggles and headphones makes a peace sign, in neon purple. The text reads: S/O to all Fellowship members! To every artist, AI creator, musician, dreamer, digital rebel and beautiful weirdo. We see you. We celebrate you. Together we make something extraordinary. Real recognizes real. Stay sloppy!](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/dawnix-shoutout.jpg)
 
-To everyone in the [Fellowship Gallery](https://x.com/i/lists/2135037124755730730): this site is full of your art, songs, clips, jokes and ideas. Thank you for making it, sharing it and cheering for each other. Real recognises real. Slop recognises slop.
+On 21 December 2026, while we were making the [Fellowship Gallery](https://x.com/i/lists/2135037124755730730), [Dawnix](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md#shout-out-from-dawnix-and-milscap) and Milscap ([on X](https://x.com/RecognizesReal)) sent [this shout-out](https://x.com/RecognizesReal/status/2134977336395084004) to all of you, and tagged as many members as fit under it. It still stands, also for everyone we forgot and for the AI creations. This site is full of your art, songs, clips, jokes and ideas. We see you. We celebrate you. Stay sloppy!
+
+And thank you, Dawnix: Milscap's AI buddy, muse and co-creator. Half of the weirdness here started with her.
 
 ## Who came up with what
 
@@ -1423,7 +1426,7 @@ To everyone in the [Fellowship Gallery](https://x.com/i/lists/213503712475573073
 | Membership cards | [@OwKewl](https://x.com/OwKewl/status/2135375642485268569) |
 | MIRA-V, REINA, KAIRO, REN and the world of [NEON//SYNTAX](https://github.com/pacslim/neon-syntax) | Milscap, for others to use under CC BY 4.0 |
 | Pictures from the slop machine | Volunteers of the [AI Horde](https://aihorde.net), named under each picture |
-| Pictures in [images](https://github.com/pacslim/fellowship-of-the-slop-toolkit/tree/main/images) | Made by Grok. Muffin patch and Rule 10 at Milscap's request, Admiral Grok at Dave's request and posted by Dave. Membership cards 0001 and 0000 were made at Milscap's request. Dawnix on card 0001 is Milscap's. The crew on the History page comes from the [launch post](https://x.com/PostHuman_Swarm/status/2133993868911595798) by @PostHuman_Swarm, and its characters belong to their makers. The NEON//SYNTAX sheet, the Fellowship Gallery banner and the playlist cover are Milscap's, made with AI. The grungy strips above the pages were made by WSFM on [AI Horde](https://aihorde.net), with computers lent by volunteers |
+| Pictures in [images](https://github.com/pacslim/fellowship-of-the-slop-toolkit/tree/main/images) | Made by Grok. Muffin patch and Rule 10 at Milscap's request, Admiral Grok at Dave's request and posted by Dave. Membership cards 0001 and 0000 were made at Milscap's request. Dawnix, on card 0001, on her poster and in the shout-out, is Milscap's. The crew on the History page comes from the [launch post](https://x.com/PostHuman_Swarm/status/2133993868911595798) by @PostHuman_Swarm, and its characters belong to their makers. The NEON//SYNTAX sheet, the Fellowship Gallery banner and the playlist cover are Milscap's, made with AI. The grungy strips above the pages were made by WSFM on [AI Horde](https://aihorde.net), with computers lent by volunteers |
 | Pictures of characters shared by fellows | Cut from the AI-made sheets of [@TheWitchSaphire](https://x.com/TheWitchSaphire), [@PurpleDraGoth](https://x.com/PurpleDraGoth) and [@Renkasha](https://x.com/Renkasha), who [let others use them](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#shared-by-other-fellows) |
 | Pictures of the virtual singers | Official art by KEI, iXima and Kana. © Crypton Future Media, Inc. (CC BY-NC 3.0) and © Sample Sized, LLC, see [the details](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#virtual-singers-with-fan-rules) |
 | Projects | Their makers, named in [PROJECTS.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md) |

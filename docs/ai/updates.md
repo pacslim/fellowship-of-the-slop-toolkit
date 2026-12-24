@@ -10,7 +10,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 - **Make it sloppier:** a button at the bottom of every page, with three levels. The fourth press cleans up.
 - **Pick one for me:** can't choose a [tool](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md)? The new button picks one from the list you see.
 - **Smarter search:** it gives you ideas before you type, and asks "Did you mean" when you make a typo.
-- **Shout-out** to everyone in the Fellowship Gallery, on the [Credits](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md) page.
+- **Shout-out** from Dawnix and Milscap to all members, on the [Credits](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md#shout-out-from-dawnix-and-milscap) page. Press Dawnix's name anywhere to see her poster.
 - **More places to find us:** Instagram, Spotify and TikTok are now in [Where to find us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md#where-to-find-us), with a thread where creators share their links.
 - **Christmas Top 10:** "Influencers and Slaves" by iNSo, number 6, is now in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#music), so the whole list is there.
 - **Prompts fill themselves in:** type your text in the box above a prompt, and the new, bigger *Copy prompt* button puts it in the right place. Before, Grok got an empty `{p}` and wrote a love story about it.

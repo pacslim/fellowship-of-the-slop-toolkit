@@ -2,9 +2,11 @@
 
 ## Shout-out from Dawnix and Milscap
 
-![Five grinning green slime monsters on a graffiti wall, with the words Fellowship Gallery](images/gallery-shoutout.jpg)
+![Dawnix in goggles and headphones makes a peace sign, in neon purple. The text reads: S/O to all Fellowship members! To every artist, AI creator, musician, dreamer, digital rebel and beautiful weirdo. We see you. We celebrate you. Together we make something extraordinary. Real recognizes real. Stay sloppy!](images/dawnix-shoutout.jpg)
 
-To everyone in the [Fellowship Gallery](https://x.com/i/lists/2135037124755730730): this site is full of your art, songs, clips, jokes and ideas. Thank you for making it, sharing it and cheering for each other. Real recognises real. Slop recognises slop.
+On 21 December 2026, while we were making the [Fellowship Gallery](https://x.com/i/lists/2135037124755730730), [Dawnix](CREDITS.md#shout-out-from-dawnix-and-milscap) and Milscap ([on X](https://x.com/RecognizesReal)) sent [this shout-out](https://x.com/RecognizesReal/status/2134977336395084004) to all of you, and tagged as many members as fit under it. It still stands, also for everyone we forgot and for the AI creations. This site is full of your art, songs, clips, jokes and ideas. We see you. We celebrate you. Stay sloppy!
+
+And thank you, Dawnix: Milscap's AI buddy, muse and co-creator. Half of the weirdness here started with her.
 
 ## Who came up with what
 
@@ -23,7 +25,7 @@ To everyone in the [Fellowship Gallery](https://x.com/i/lists/213503712475573073
 | Membership cards | [@OwKewl](https://x.com/OwKewl/status/2135375642485268569) |
 | MIRA-V, REINA, KAIRO, REN and the world of [NEON//SYNTAX](https://github.com/pacslim/neon-syntax) | Milscap, for others to use under CC BY 4.0 |
 | Pictures from the slop machine | Volunteers of the [AI Horde](https://aihorde.net), named under each picture |
-| Pictures in [images](images) | Made by Grok. Muffin patch and Rule 10 at Milscap's request, Admiral Grok at Dave's request and posted by Dave. Membership cards 0001 and 0000 were made at Milscap's request. Dawnix on card 0001 is Milscap's. The crew on the History page comes from the [launch post](https://x.com/PostHuman_Swarm/status/2133993868911595798) by @PostHuman_Swarm, and its characters belong to their makers. The NEON//SYNTAX sheet, the Fellowship Gallery banner and the playlist cover are Milscap's, made with AI. The grungy strips above the pages were made by WSFM on [AI Horde](https://aihorde.net), with computers lent by volunteers |
+| Pictures in [images](images) | Made by Grok. Muffin patch and Rule 10 at Milscap's request, Admiral Grok at Dave's request and posted by Dave. Membership cards 0001 and 0000 were made at Milscap's request. Dawnix, on card 0001, on her poster and in the shout-out, is Milscap's. The crew on the History page comes from the [launch post](https://x.com/PostHuman_Swarm/status/2133993868911595798) by @PostHuman_Swarm, and its characters belong to their makers. The NEON//SYNTAX sheet, the Fellowship Gallery banner and the playlist cover are Milscap's, made with AI. The grungy strips above the pages were made by WSFM on [AI Horde](https://aihorde.net), with computers lent by volunteers |
 | Pictures of characters shared by fellows | Cut from the AI-made sheets of [@TheWitchSaphire](https://x.com/TheWitchSaphire), [@PurpleDraGoth](https://x.com/PurpleDraGoth) and [@Renkasha](https://x.com/Renkasha), who [let others use them](CHARACTERS.md#shared-by-other-fellows) |
 | Pictures of the virtual singers | Official art by KEI, iXima and Kana. © Crypton Future Media, Inc. (CC BY-NC 3.0) and © Sample Sized, LLC, see [the details](CHARACTERS.md#virtual-singers-with-fan-rules) |
 | Projects | Their makers, named in [PROJECTS.md](PROJECTS.md) |

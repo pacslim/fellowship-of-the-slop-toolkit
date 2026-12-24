@@ -162,7 +162,7 @@ ol.top a{font-weight:700;overflow-wrap:anywhere}ol.top small{display:block;font-
 @media (max-width:70rem){.top nav .i{display:inline-block;color:var(--slime)}}
 @media print{.deck,.top,footer,.filter,pre button,.edit{display:none}}
 .doc img[src$="fellowship-launch.jpg"]{max-height:85vh;width:auto}
-#share{width:min(34rem,94vw)}:is(#share,#badge) form{justify-content:space-between;align-items:center}:is(#share,#badge) h2{font:2rem/1.1 Wet,Atkinson,sans-serif;color:var(--slime);margin:0}#share h3{margin:1.2rem 0 .4rem}:is(#share,#badge) p{margin:.6rem 0}
+#share{width:min(34rem,94vw)}:is(#share,#badge,#dawnix) form{justify-content:space-between;align-items:center}:is(#share,#badge,#dawnix) h2{font:2rem/1.1 Wet,Atkinson,sans-serif;color:var(--slime);margin:0}#share h3{margin:1.2rem 0 .4rem}:is(#share,#badge,#dawnix) p{margin:.6rem 0}
 .row{display:flex;flex-wrap:wrap;gap:.6rem}
 @media (min-width:70.01rem) and (max-width:76rem){.top{gap:1rem}.top nav{gap:.85rem}.brand{font-size:1.2rem}#find{font-size:0}#find .i{font-size:1.05rem;margin:0}}
 #badge video,.owncard video{width:100%;height:auto;border-radius:12px;display:block}.owncard{max-width:44rem;margin:0}
@@ -203,3 +203,4 @@ textarea{font:inherit;background:var(--bg);color:var(--ink);border:2px solid var
 @keyframes wobble{50%{transform:skewX(-6deg) scaleY(1.08)}}
 [data-slop] main{overflow-x:clip}
 @media (max-width:30rem),(min-width:70.01rem) and (max-width:94rem){[data-random] span{display:none}}
+#dawnix{width:min(28rem,94vw);max-height:92vh;margin-top:3vh}#dawnix img{border-radius:12px;margin:auto;max-height:66vh;width:auto}
