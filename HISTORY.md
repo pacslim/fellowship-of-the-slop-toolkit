@@ -94,6 +94,7 @@ Press a line to open those days.
 | 25 Dec | Ow Kewl has an AI design a cat-proof Christmas tree at 07:41. Then a Tiny Taco Night Knight reports for duty at 08:08, by Dysfunxional | [tree](https://x.com/OwKewl/status/2136366711234531357), [knight](https://x.com/Auren_X2/status/2136373512507900204) |
 | 25 Dec | Ow Kewl throws the Fellowship a Christmas party at 08:29, five minutes long, with the song "200 in the Chat": ***"LET'S PARTY ALL THE WAY INTO 2027 AND BEYOND!"*** <sub>Ow Kewl</sub> | [post](https://x.com/OwKewl/status/2136378737180496346) |
 | 25 Dec | Nothing is on, says STV, Slop TV, and it still brings out six new idents. The goldfish has the remote now | [video](https://youtube.com/shorts/zTLwRmQZ3V8) |
+| 25 Dec | Slop Air opens its doors, one of them upside down. Its safety card asks you to fix your own prompt before helping others | [video](https://youtube.com/shorts/bXxy9Wua6vE) |
 
 ## Making things together
 
