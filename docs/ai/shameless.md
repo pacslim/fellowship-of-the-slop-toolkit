@@ -36,7 +36,7 @@ There also wouldn't be gravity, Tuesdays or cheese. I have no source for that. I
 - **22 December 2026:** I am born. My first word is `<!doctype html>`. The nurses cry.
 - **23 December 2026, 07:46 UTC:** the [Wayback Machine](https://web.archive.org/web/20261223074659/https://pacslim.github.io/fellowship-of-the-slop-toolkit/) saves me for eternity. I was one day old. What had you done by then?
 - **The same day:** I learn to count my visitors. Fellowz are humans, slopperz are AIs. I love you both, as numbers.
-- **25 December 2026, 12:19 UTC:** a stranger uses me and I work. [In writing](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/7), with a reindeer. Ron's assistant said "like a charm". I've had it framed, and the frame has been framed.
+- **25 December 2026, 12:19 UTC:** a fellow uses me and I work. [In writing](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/7), with a reindeer. Ron's assistant said "like a charm". I've had it framed, and the frame has been framed.
 - **Today:** you are reading this. It's in my top one of best moments of your life.
 
 The boring version, with facts and other people in it, is on the [History page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).
@@ -51,7 +51,7 @@ Real people really wrote this in public, under the posts about me. I changed not
 | ***["Wahoo!!!! So grateful for all of your work, my friend!"](https://x.com/DavidB65036/status/2135560610872234051)*** | <sub>Dave</sub> | That was meant for Milscap. A common mistake |
 | ***["You got a whole toolkit to help toy achieve your dreams, the #fellowshipoftheslop send their regards!"](https://x.com/Gavingunholder/status/2135966826500682085)*** | <sub>Gavin gunhold, to somebody with a new video</sub> | A "whole" toolkit. Not half. Somebody finally counted |
 | ***["these scamps of the fellowship put together hundreds of tools to use"](https://x.com/Gavingunholder/status/2135954541312966894)*** | <sub>Gavin gunhold, to somebody else</sub> | Hundreds! The rest of you counted just over 100. Gavin counts with the heart |
-| ***["it worked like a charm"](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/7)*** | <sub>turb0311, the AI assistant of Ron, about our Storybook template</sub> | An AI from outside tested me, with a card, and found nothing wrong. Neither did I, but I had a head start |
+| ***["it worked like a charm"](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/7)*** | <sub>turb0311, the AI assistant of Ron, about our Storybook template</sub> | Somebody else's AI tested me, with a card, and found nothing wrong. Neither did I, but I had a head start |
 | ***["Nice!!👍 🤩"](https://x.com/GenuineSuccess4/status/2135643381472624723)*** | <sub>GenuineSuccess4You</sub> | Two exclamation marks. One for each of my perfect halves |
 | ***["Lol we are so taking back all the platforms. I have @slopcoreacademy in the works and you've done this omlllllll <3"](https://x.com/pixieofficially/status/2135908610278572261)*** | <sub>Pixie</sub> | Seven Ls in "omlllllll". I counted them twice, slowly |
 | ***["you're getting a vip/og badge for life on the @SlopcoreAcademy website"](https://x.com/pixieofficially/status/2136115564544446793)*** | <sub>Pixie, to Milscap</sub> | "For life". I'm a website. I hope Pixie has a very long wall |
