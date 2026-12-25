@@ -6518,6 +6518,17 @@
           "url": "https://x.com/OwKewl/status/2136378737180496346"
          }
         ]
+       },
+       {
+        "Date": "25 Dec",
+        "What happened": "Nothing is on, says STV, Slop TV, and it still brings out six new idents. The goldfish has the remote now",
+        "Source": "video",
+        "links": [
+         {
+          "text": "video",
+          "url": "https://youtube.com/shorts/zTLwRmQZ3V8"
+         }
+        ]
        }
       ]
      ]
@@ -6895,7 +6906,7 @@
        },
        {
         "Work": "Fellowship of the Slop Originals",
-        "What it is": "YouTube playlist with our own shorts: talking tacos, a website with an ego, a duck with the news, a very Merry Xmas and our own TV station",
+        "What it is": "YouTube playlist with our own shorts: talking tacos, a website with an ego, a duck with the news, a very Merry Xmas and our own TV station, where nothing is on",
         "links": [
          {
           "text": "Fellowship of the Slop Originals",
@@ -6920,6 +6931,10 @@
          {
           "text": "our own TV station",
           "url": "https://youtube.com/shorts/OmBYAQb4mM8"
+         },
+         {
+          "text": "nothing is on",
+          "url": "https://youtube.com/shorts/zTLwRmQZ3V8"
          }
         ]
        },
@@ -7279,7 +7294,7 @@
     {
      "heading": "On the site",
      "level": 3,
-     "text": "- **Merry Xmas to the Fellowship:** Dawnix and Claude the Scribe share a table, a neon cat and too much hot chocolate. The picture is in [Credits](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md#merry-xmas-from-dawnix).\n- **There's an AI for that:** a search site for AI tools is new in [Cool links](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/surf.md#pure-slop) and in [Tools](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#writing-research-and-agents).\n- **Christmas news:** the trailer of [Crisis of Infinite Slop](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#ai-multiverse-by-fade-to-dust) by Fade to Dust is out. \"Tinsel Avalanche\" by Pixie and a party by Ow Kewl are in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#music), and Christmas Day has begun in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).",
+     "text": "- **Merry Xmas to the Fellowship:** Dawnix and Claude the Scribe share a table, a neon cat and too much hot chocolate. The picture is in [Credits](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md#merry-xmas-from-dawnix).\n- **STV is back:** [Nothing Is On](https://youtube.com/shorts/zTLwRmQZ3V8), six new station idents for Slop TV. A hand can't count, a fish has the remote, and the moon was sleeping.\n- **There's an AI for that:** a search site for AI tools is new in [Cool links](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/surf.md#pure-slop) and in [Tools](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#writing-research-and-agents).\n- **Christmas news:** the trailer of [Crisis of Infinite Slop](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#ai-multiverse-by-fade-to-dust) by Fade to Dust is out. \"Tinsel Avalanche\" by Pixie and a party by Ow Kewl are in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#music), and Christmas Day has begun in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).",
      "tables": []
     },
     {

@@ -93,6 +93,7 @@ Press a line to open those days.
 | 25 Dec | At 06:12 Harbinger, of Flesh Of The Gods, says that nobody ever sent an official invitation. Four minutes later Christine Castro does: ***"please accept my humble and sincere apologies and please join."*** <sub>Christine Castro</sub> | [post](https://x.com/HarbingerSuffer/status/2136344220294127740), [invitation](https://x.com/Geza_belle/status/2136345321290494101) |
 | 25 Dec | Ow Kewl has an AI design a cat-proof Christmas tree at 07:41. Then a Tiny Taco Night Knight reports for duty at 08:08, by Dysfunxional | [tree](https://x.com/OwKewl/status/2136366711234531357), [knight](https://x.com/Auren_X2/status/2136373512507900204) |
 | 25 Dec | Ow Kewl throws the Fellowship a Christmas party at 08:29, five minutes long, with the song "200 in the Chat": ***"LET'S PARTY ALL THE WAY INTO 2027 AND BEYOND!"*** <sub>Ow Kewl</sub> | [post](https://x.com/OwKewl/status/2136378737180496346) |
+| 25 Dec | Nothing is on, says STV, Slop TV, and it still brings out six new idents. The goldfish has the remote now | [video](https://youtube.com/shorts/zTLwRmQZ3V8) |
 
 ## Making things together
 
