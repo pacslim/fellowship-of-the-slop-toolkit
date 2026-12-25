@@ -101,6 +101,7 @@ Press a line to open those days.
 | 25 Dec | Milscap gives Claude the Scribe an order for the program of the site: its main directive is to create and spread more AI slop. The chat on the site knows it too | [Speak to it](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#speak-to-me), [the story](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-prime-directive-by-milscap) |
 | 25 Dec | The YouTube channel gets a trailer. The AI ART(ist) playlist, more than a thousand videos long, gets a closing film | [Trailer](https://youtu.be/zaUZx-sMTi0), [FIN](https://youtu.be/ErPX_H67JpQ) |
 | 25 Dec | slopPunkz goes online, a maker for profile pictures. It started as an avatar studio that Milscap made in October | [Make one](https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html) |
+| 25 Dec | Three more animations by Milscap and Claude the Scribe: a cartoon about the difference between brainrot and slop, an idea by Milscap, a nature film parody, and a pixel cartoon with slopPunkz | [Brainrot or slop](https://youtube.com/shorts/Jg_6VG9xLQ4), [House horse](https://youtube.com/shorts/v_AKDtrZLV0), [Secret meeting](https://youtube.com/shorts/cMUo2LqJXoo) |
 
 ## Making things together
 

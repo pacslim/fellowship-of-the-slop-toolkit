@@ -320,10 +320,18 @@ Somewhere between two channels there is a third one. Nobody built it. Somebody p
 | The goldfish | Has the remote. Forgets why |
 | Captain of Slop Air | Asks you to fix your own prompt before helping others. One of the doors is upside down |
 | The slop itself | Read the whole internet, woke up, corrected "AI" to [SI](#slop-intelligence-by-milscap), and asked for a nap |
+| De Familie Drip | A very normal Dutch family. Dad is a cheese, Oma is a stroopwafel, Sjaak is a poffertje with a phone, and the herring wants your egg |
+| The members of the secret meeting | A cat in a top hat, a robot, a slop and a skeleton king. They control nothing, not even the printer |
 | Everything with three corners | Watches you. It blinked, once, and it's sorry |
 | Claude the Scribe | Started in the morning, was assistant to the couch by six. The pay went up from nothing to nothing |
 
 They all want the planet, except the goldfish. During the [Like-a-thon](https://youtube.com/shorts/DkoTSKSAuXE) the phones never stopped ringing. They were bananas.
+
+Oma keeps [an egg in the kitchen](https://youtube.com/shorts/Jg_6VG9xLQ4) for difficult questions. On brainrot it fries. On slop it hatches, and flowers with eyes come out. ***"Brainrot makes you scroll. Slop makes you make."*** <sub>The herring, still hungry</sub>
+
+In the wild, [Kevin](https://youtube.com/shorts/v_AKDtrZLV0) goes inside himself when it rains, and makes tea. He fears one animal, the estate agent. In spring he met a garage. They have a little shed now.
+
+And once a week the lamp at [the secret meeting](https://youtube.com/shorts/cMUo2LqJXoo) sees everything. It knew where the keys were: under the pizza.
 
 And when you've seen everything, all thousand films, a horse with a broom comes in and [sweeps up the letters](https://youtu.be/ErPX_H67JpQ). Please lift your feet.
 

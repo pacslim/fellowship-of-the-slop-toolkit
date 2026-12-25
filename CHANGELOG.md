@@ -6,6 +6,9 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 
 ### On the site
 
+- **Slop or brainrot?** Oma explains it with [an egg](https://youtube.com/shorts/Jg_6VG9xLQ4). Brainrot makes you scroll, slop makes you make. The herring has a question. An idea by Milscap.
+- **Slop TV Wild:** a nature film about [the house horse](https://youtube.com/shorts/v_AKDtrZLV0). Eight legs, two bedrooms, no plan. Please don't feed the houses.
+- **We never had [a very secret meeting](https://youtube.com/shorts/cMUo2LqJXoo).** The slopPunkz were not there, and nobody has paid for the pizza.
 - **[slopPunkz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html):** type a word, get a face. Eleven kinds of punks, from slop to house horse, with 18 things on their heads, 14 pairs of eyes and a rare golden taco. There are anime faces too. Not an NFT, worth nothing, all yours.
 - **The Site has a prime directive:** *create and spread more AI slop*. Milscap gave the order, the Scribe typed it in, and the Site [took it too seriously](LORE.md#the-prime-directive-by-milscap). Its [voice](SHAMELESS.md#speak-to-me) got better too: fewer lost answers, no old jokes, and it lets go of the volunteer's computer when you leave.
 - **Hello, this is slop:** our channel on YouTube has a [trailer](https://youtu.be/zaUZx-sMTi0) now. We asked a computer for a hand. We got two, in one.

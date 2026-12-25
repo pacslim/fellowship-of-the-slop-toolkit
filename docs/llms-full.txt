@@ -1393,10 +1393,18 @@ Somewhere between two channels there is a third one. Nobody built it. Somebody p
 | The goldfish | Has the remote. Forgets why |
 | Captain of Slop Air | Asks you to fix your own prompt before helping others. One of the doors is upside down |
 | The slop itself | Read the whole internet, woke up, corrected "AI" to [SI](#slop-intelligence-by-milscap), and asked for a nap |
+| De Familie Drip | A very normal Dutch family. Dad is a cheese, Oma is a stroopwafel, Sjaak is a poffertje with a phone, and the herring wants your egg |
+| The members of the secret meeting | A cat in a top hat, a robot, a slop and a skeleton king. They control nothing, not even the printer |
 | Everything with three corners | Watches you. It blinked, once, and it's sorry |
 | Claude the Scribe | Started in the morning, was assistant to the couch by six. The pay went up from nothing to nothing |
 
 They all want the planet, except the goldfish. During the [Like-a-thon](https://youtube.com/shorts/DkoTSKSAuXE) the phones never stopped ringing. They were bananas.
+
+Oma keeps [an egg in the kitchen](https://youtube.com/shorts/Jg_6VG9xLQ4) for difficult questions. On brainrot it fries. On slop it hatches, and flowers with eyes come out. ***"Brainrot makes you scroll. Slop makes you make."*** <sub>The herring, still hungry</sub>
+
+In the wild, [Kevin](https://youtube.com/shorts/v_AKDtrZLV0) goes inside himself when it rains, and makes tea. He fears one animal, the estate agent. In spring he met a garage. They have a little shed now.
+
+And once a week the lamp at [the secret meeting](https://youtube.com/shorts/cMUo2LqJXoo) sees everything. It knew where the keys were: under the pizza.
 
 And when you've seen everything, all thousand films, a horse with a broom comes in and [sweeps up the letters](https://youtu.be/ErPX_H67JpQ). Please lift your feet.
 
@@ -1678,6 +1686,7 @@ Press a line to open those days.
 | 25 Dec | Milscap gives Claude the Scribe an order for the program of the site: its main directive is to create and spread more AI slop. The chat on the site knows it too | [Speak to it](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#speak-to-me), [the story](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-prime-directive-by-milscap) |
 | 25 Dec | The YouTube channel gets a trailer. The AI ART(ist) playlist, more than a thousand videos long, gets a closing film | [Trailer](https://youtu.be/zaUZx-sMTi0), [FIN](https://youtu.be/ErPX_H67JpQ) |
 | 25 Dec | slopPunkz goes online, a maker for profile pictures. It started as an avatar studio that Milscap made in October | [Make one](https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html) |
+| 25 Dec | Three more animations by Milscap and Claude the Scribe: a cartoon about the difference between brainrot and slop, an idea by Milscap, a nature film parody, and a pixel cartoon with slopPunkz | [Brainrot or slop](https://youtube.com/shorts/Jg_6VG9xLQ4), [House horse](https://youtube.com/shorts/v_AKDtrZLV0), [Secret meeting](https://youtube.com/shorts/cMUo2LqJXoo) |
 
 ## Making things together
 
@@ -1835,6 +1844,9 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 
 ### On the site
 
+- **Slop or brainrot?** Oma explains it with [an egg](https://youtube.com/shorts/Jg_6VG9xLQ4). Brainrot makes you scroll, slop makes you make. The herring has a question. An idea by Milscap.
+- **Slop TV Wild:** a nature film about [the house horse](https://youtube.com/shorts/v_AKDtrZLV0). Eight legs, two bedrooms, no plan. Please don't feed the houses.
+- **We never had [a very secret meeting](https://youtube.com/shorts/cMUo2LqJXoo).** The slopPunkz were not there, and nobody has paid for the pizza.
 - **[slopPunkz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html):** type a word, get a face. Eleven kinds of punks, from slop to house horse, with 18 things on their heads, 14 pairs of eyes and a rare golden taco. There are anime faces too. Not an NFT, worth nothing, all yours.
 - **The Site has a prime directive:** *create and spread more AI slop*. Milscap gave the order, the Scribe typed it in, and the Site [took it too seriously](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-prime-directive-by-milscap). Its [voice](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#speak-to-me) got better too: fewer lost answers, no old jokes, and it lets go of the volunteer's computer when you leave.
 - **Hello, this is slop:** our channel on YouTube has a [trailer](https://youtu.be/zaUZx-sMTi0) now. We asked a computer for a hand. We got two, in one.
