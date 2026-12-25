@@ -870,7 +870,7 @@ All lists run from A to Z, so nobody stands above anybody else. A, An and The do
 | [Blade of Darkness, retold](https://x.com/megatronagaming/status/2135197227132055798) | [@megatronagaming](https://x.com/megatronagaming) | Game scenes remade as animation with Kling. |
 | [Crisis of Infinite Slop](https://www.youtube.com/watch?v=1ZIlUJOa3p0) | Fade to Dust, [@FadetoDustAi](https://x.com/FadetoDustAi) | A mock movie trailer full of other makers' characters. It began with [an open call](https://x.com/FadetoDustAi/status/2134182462569975887) and [came out](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#ai-multiverse-by-fade-to-dust) on 24 December. |
 | [DECOHERENCE: A Mindstorm Saga](https://x.com/Decoherence_FLM) | [@Decoherence_FLM](https://x.com/Decoherence_FLM) | Film saga in production, planned for autumn 2028. |
-| [Doughnuts in November](https://x.com/DoughnutsinNov) | [@DoughnutsinNov](https://x.com/DoughnutsinNov) | Series about El Diablo. Season one is on YouTube, with a 36-minute Christmas special. |
+| [Doughnuts in November](https://x.com/DoughnutsinNov) | [@DoughnutsinNov](https://x.com/DoughnutsinNov) | Series about El Diablo. Season one is on YouTube, with a 36-minute Slopmass special. |
 | [Galactic Kitten Force](https://x.com/Geza_belle/status/2134451791672848816) | [@Geza_belle](https://x.com/Geza_belle) | Space kittens in short animated episodes. |
 | [NPC: is this a simulation?](https://x.com/pixieofficially/status/2135018976623329418) | Pixie, [@pixieofficially](https://x.com/pixieofficially) | Music video made with Grok and HeyGen. |
 | [Slop Park](https://www.youtube.com/watch?v=5Pe3hMB7E_0) | Mandelduck Studios, [@MandelDuck](https://x.com/MandelDuck) | Short AI comedy episodes that poke fun at tech and Hollywood. |
@@ -895,7 +895,7 @@ All lists run from A to Z, so nobody stands above anybody else. A, An and The do
 |---|---|---|
 | [A Bridge Too Far](https://urs-retro.itch.io/a-bridge-too-far) | Upstairs Room Software, [@UR_Software](https://x.com/UR_Software) | Retro shooter for one or two players, now with [split screen and a Championship of eight rivers](https://x.com/UR_Software/status/2136104744682926577). Free, on Windows, Linux and Raspberry Pi. [Announcement](https://x.com/UR_Software/status/2135767357012296040). |
 | [Creating Online Hearts](https://x.com/AsunderGames) | Asunder Games, [@AsunderGames](https://x.com/AsunderGames) | Game by an indie studio about stories that connect people, in English and Japanese. |
-| [Deck the Halls](https://store.steampowered.com/app/5769680/Deck_the_Halls/) | [@TheLionKD1133](https://x.com/TheLionKD1133) | Christmas brawler with Santa, Lady Liberty and a chocolate cereal vampire. Free demo on Steam. The [soundtrack](https://x.com/TheLionKD1133/status/2135793464956588254) is paid. |
+| [Deck the Halls](https://store.steampowered.com/app/5769680/Deck_the_Halls/) | [@TheLionKD1133](https://x.com/TheLionKD1133) | Slopmass brawler with Santa, Lady Liberty and a chocolate cereal vampire. Free demo on Steam. The [soundtrack](https://x.com/TheLionKD1133/status/2135793464956588254) is paid. |
 | [Hatchlands](https://pacslim.github.io/hatchlands/) | Milscap | Artificial-life terrarium in the browser: hatch, teach and raise small creatures. Free alpha, [open source](https://github.com/pacslim/hatchlands). |
 | [The Hollow King](https://x.com/UR_Software/status/2135773233395663150) | Upstairs Room Software | Norse role-playing game in the style of the C64 classics. In the making. |
 | [Killer Clicker](https://www.thepenismysword.com) | Thomas Duder | Clicker RPG based on the Killer 13 books. The public playtest has ended. |
@@ -905,13 +905,13 @@ All lists run from A to Z, so nobody stands above anybody else. A, An and The do
 
 | Project | By | What it is |
 |---|---|---|
-| [200 in the Chat](https://x.com/OwKewl/status/2136378737180496346) | [@OwKewl](https://x.com/OwKewl) | A Christmas party for the Fellowship, as a video of five minutes. |
+| [200 in the Chat](https://x.com/OwKewl/status/2136378737180496346) | [@OwKewl](https://x.com/OwKewl) | A Slopmass party for the Fellowship, as a video of five minutes. |
 | [Another Turn Of The Wheel](https://aethrmusik.com/release/2078b075-7c5a-469e-abf8-b215a62e619c) | [@Azhati](https://x.com/Azhati) | New album on AethrMusik. [Announcement](https://x.com/Azhati/status/2135645180078514338). |
 | [Ave Violentia](https://www.youtube.com/playlist?list=PLbl0sF8eewJY) | Thomas Duder | Companion album to Killer Clicker. |
 | [Ballad of a Faded Party Favor](https://suno.com/song/06f619f7-dab5-482e-a02e-3b7550ada19b) | Velvet, [@Stolentimes111](https://x.com/Stolentimes111) | Seven minutes of quiet, haunting folktronica. Number 2 of the [Christmas Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175). |
 | [Buckminster Wellington III](https://x.com/rallokNor/status/2134734076959391861) | [@rallokNor](https://x.com/rallokNor) | Southern rock outlaw anthem, lyrics written by hand in Youngstown. |
 | [Burn It Down](https://aethrmusik.com/track/burn-it-down-5) | [@Faith_Lovecode](https://x.com/Faith_Lovecode), with Flesh Of The Gods | Metal, at [number 14](https://x.com/Faith_Lovecode/status/2135657455765905556) of the AethrMusik metal chart on 23 December. |
-| [Christmas Karen](https://www.youtube.com/watch?v=HiSoL6X_pcI) | Purple Wisdom, [@Purple_Wisdom_X](https://x.com/Purple_Wisdom_X) | Christmas video by Masokist, the music duo from [Agents of Masokist](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#agents-of-masokist-by-purple-wisdom). Number 7 of the [Christmas Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175). |
+| [Christmas Karen](https://www.youtube.com/watch?v=HiSoL6X_pcI) | Purple Wisdom, [@Purple_Wisdom_X](https://x.com/Purple_Wisdom_X) | Slopmass video by Masokist, the music duo from [Agents of Masokist](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#agents-of-masokist-by-purple-wisdom). Number 7 of the [Christmas Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175). |
 | [Corvain Records](https://x.com/cyrene_corvain) | Cyrene Corvain, [@cyrene_corvain](https://x.com/cyrene_corvain) | Dark carnival music. |
 | [Digital Coven](https://x.com/PostHuman_Swarm/status/2132646251602522532) | Pandora Parallel, by [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) | The song behind the question that led to the group chat. [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md#15-december-the-birth). |
 | [Fade to Dust](https://www.youtube.com/@FadetoDustAimusic) | [@FadetoDustAi](https://x.com/FadetoDustAi) | Fictional AI rock band with vampires and heartbreak. |
@@ -921,7 +921,7 @@ All lists run from A to Z, so nobody stands above anybody else. A, An and The do
 | [Influencers and Slaves](https://suno.com/song/0737342c-a176-40d7-a615-76da6dd639c5) | iNSo, [@IsekaiInso6](https://x.com/IsekaiInso6) | Dark drum and bass with cynical rap about influencer culture. Number 6 of the [Christmas Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175). |
 | [Interlinked Codes (Rain in Tokyo)](https://youtu.be/gu8av_XDpy8) | Milscap | Music video by the virtual idols of [NEON//SYNTAX](https://pacslim.github.io/neon-syntax/). |
 | [Japan AI Music Hub](https://x.com/aimusichubJP) | [@aimusichubJP](https://x.com/aimusichubJP) | J-pop, city pop and chill R&B made with Suno. |
-| [A Kaiju for Christmas](https://x.com/Azhati/status/2134437149604999579) | [@Azhati](https://x.com/Azhati) | Christmas song, picked as a [song of the day](https://x.com/Azhati/status/2134641593575764248). |
+| [A Kaiju for Christmas](https://x.com/Azhati/status/2134437149604999579) | [@Azhati](https://x.com/Azhati) | Slopmass song, picked as a [song of the day](https://x.com/Azhati/status/2134641593575764248). |
 | [Last One?](https://x.com/rallokNor/status/2135781553619812841) | Ron Kollar, [@rallokNor](https://x.com/rallokNor) | Emo rock in the style of the mid-2000s, lyrics written by hand in Youngstown. |
 | [NEON//SYNTAX](https://www.flowmusic.app/song/3d2f6351-658f-4a47-9557-7405017c0117) | Milscap, [@RecognizesReal](https://x.com/RecognizesReal) | Dark industrial techno that opens with ***"Fellowship of the Slop, rising up"*** <sub>NEON//SYNTAX</sub>. [Sent in](https://x.com/RecognizesReal/status/2135385096534315228) for the Christmas Top 10. |
 | [Old Acquaintance](https://x.com/metsofny/status/2132264303621197993) | [@metsofny](https://x.com/metsofny) | Quirky music with clay and toy-brick characters. Number 3 of the [Christmas Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175). |
@@ -934,9 +934,9 @@ All lists run from A to Z, so nobody stands above anybody else. A, An and The do
 | [Shadows Between The Strings](https://x.com/BrianDias007/status/2136159219158016484) | Brian D, [@BrianDias007](https://x.com/BrianDias007) | Quiet acoustic track, new on AethrMusik on 24 December. |
 | [Slop Till You Drop](https://x.com/StoneyBoi97/status/2133550696981024798) | Wizard, [@StoneyBoi97](https://x.com/StoneyBoi97) | Number 1 of the [Christmas Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175). Wizard also posted [this video](https://x.com/StoneyBoi97/status/2130302402263949600). |
 | [Sloptown Boy](https://youtu.be/Zu00SbZhTQs) | [@OwKewl](https://x.com/OwKewl) | Fellowship Edit, on YouTube. |
-| [Smiling at Stormy Skies](https://suno.com/song/100dd6af-8813-4d57-a1d3-3e403b260432) | Brian Miller, [@BrianMiller428](https://x.com/BrianMiller428) | A song about Christmas Eve 2026. ***"[I actually consider this to be the first song of 2027](https://x.com/BrianMiller428/status/2136148620852518966)"*** <sub>Brian</sub> |
+| [Smiling at Stormy Skies](https://suno.com/song/100dd6af-8813-4d57-a1d3-3e403b260432) | Brian Miller, [@BrianMiller428](https://x.com/BrianMiller428) | A song about Slopmass Eve 2026. ***"[I actually consider this to be the first song of 2027](https://x.com/BrianMiller428/status/2136148620852518966)"*** <sub>Brian</sub> |
 | [Thumb on the Glass](https://youtu.be/stsI5bQr3NM) | Ron Kollar | Heavy metal music video. |
-| [Tinsel Avalanche](https://aethrmusik.com/share/release/87e8e873-698d-4cc7-b113-f4b9ace85b1a) | Pixie, [@pixieofficially](https://x.com/pixieofficially) | Rude Christmas song, only on AethrMusik. [Announcement](https://x.com/pixieofficially/status/2136326626183143493). |
+| [Tinsel Avalanche](https://aethrmusik.com/share/release/87e8e873-698d-4cc7-b113-f4b9ace85b1a) | Pixie, [@pixieofficially](https://x.com/pixieofficially) | Rude Slopmass song, only on AethrMusik. [Announcement](https://x.com/pixieofficially/status/2136326626183143493). |
 | [Where the Road Becomes the Sky](https://suno.com/album/caa06040-0880-43b1-a774-6ce83fdb9a7b) | Adam Howe, [@DjLaunchpad](https://x.com/DjLaunchpad) | Album of psychedelic blues and prog rock. [Announcement](https://x.com/DjLaunchpad/status/2135495195521421707). |
 | [Who Is Looking? (The Observer Effect)](https://x.com/Unhinginger/status/2135633577400230316) | Caps NL, [@CAPS_NL](https://x.com/CAPS_NL), and [@OwKewl](https://x.com/OwKewl) | Music video. Mastering and visuals by Ginger Unleashed, [@Unhinginger](https://x.com/Unhinginger). |
 | [Wicked Phonk Ritual](https://youtu.be/cXesZZL6F30) | Acidsmooth, [@Acidsmooth](https://x.com/Acidsmooth) | Psychedelic horrorcore phonk with AcidFool the jester. Number 9 of the [Christmas Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175). |
@@ -946,7 +946,7 @@ All lists run from A to Z, so nobody stands above anybody else. A, An and The do
 
 | Project | By | What it is |
 |---|---|---|
-| [The Bad Waitress](https://x.com/voog/status/2135557839372312680) | voog, [@voog](https://x.com/voog) | A multiverse of songs, videos and pictures around one waitress. The link goes to the video "It's Art", made with Grok. [Christmas greeting](https://x.com/voog/status/2136121361135505889). |
+| [The Bad Waitress](https://x.com/voog/status/2135557839372312680) | voog, [@voog](https://x.com/voog) | A multiverse of songs, videos and pictures around one waitress. The link goes to the video "It's Art", made with Grok. [Slopmass greeting](https://x.com/voog/status/2136121361135505889). |
 | [Beyond the Prompt](https://x.com/i/spaces/1zkqVmOZZjvEEb/peek) | New Wave Order, [@NewWaveOrderAi](https://x.com/NewWaveOrderAi) | X Space about making AI music. Episode 5 is about finding your signature sound. |
 | [Emotional Weather](https://app.mutualreceptionastrology.com) | [@MarsinScorp](https://x.com/MarsinScorp) | New astrology app with free daily forecasts, birth charts and a journal. [Announcement](https://x.com/MarsinScorp/status/2135589234694377803). |
 | [HOME ∞](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#home--by-dave) | Dave, [@DavidB65036](https://x.com/DavidB65036) | Shared universe written with ChatGPT, with penguins, dragons and a very large hat. |
@@ -975,13 +975,13 @@ All lists run from A to Z, so nobody stands above anybody else. A, An and The do
 | Challenge | How to join |
 |---|---|
 | **[Define your slop character](https://x.com/_Eight8Eight/status/2136131061101023470)**, by [@_Eight8Eight](https://x.com/_Eight8Eight) | Make a full sheet of your character and show it. Mr. Eight has a diving helmet for a head. The [prompt](https://x.com/_Eight8Eight/status/2136131530615411169) is in the replies. |
-| **[Fellowship, show me your elves!](https://x.com/DavidB65036/status/2135939633586622681)**, by Dave, [@DavidB65036](https://x.com/DavidB65036) | Christmas elves, cyber elves, goth elves, space elves: show yours. It's not a competition. |
-| **[Friend of my friend](https://x.com/DavidB65036/status/2136142592744296812)**, by Dave | A side quest for Christmas: visit a friend's profile, find somebody new among the followers, and say hello. |
+| **[Fellowship, show me your elves!](https://x.com/DavidB65036/status/2135939633586622681)**, by Dave, [@DavidB65036](https://x.com/DavidB65036) | Slopmass elves, cyber elves, goth elves, space elves: show yours. It's not a competition. |
+| **[Friend of my friend](https://x.com/DavidB65036/status/2136142592744296812)**, by Dave | A side quest for Slopmass: visit a friend's profile, find somebody new among the followers, and say hello. |
 | **[If my character were a potion](https://x.com/Shadoweir/status/2134767686475268380)**, by @HisakawaSensei, shared by [@Shadoweir](https://x.com/Shadoweir) | Show your character as a bottle and quote the post. Until 27 December 2026. |
 | **#MaidMonday** | A wider X trend. Post a maid character on Monday. |
 | **[Membership card](https://x.com/OwKewl/status/2135375642485268569)**, by [@OwKewl](https://x.com/OwKewl) | Design your own Fellowship card with your own number and title. |
 | **#SlopPrompt**, by Milscap | Post art on the weekly theme with #FellowshipOfTheSlop. Theme of 21 December: LONGEST NIGHT. |
-| **[Weekly Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175)**, by [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) | Reply with a song when the call for the next list comes. The Christmas edition is out: Wizard is number 1, followed by Velvet and metsofny. The full list with links is in the post. |
+| **[Weekly Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175)**, by [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) | Reply with a song when the call for the next list comes. The Slopmass edition is out: Wizard is number 1, followed by Velvet and metsofny. The full list with links is in the post. |
 | **[Your motorcycle](https://x.com/Shadoweir/status/2135123183720075425)** | Quote with your character on a motorcycle, on Mondays. |
 
 Makers with a YouTube channel in our playlist are also in the [Fellowship charts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/charts.html), which follow YouTube's numbers.
@@ -1006,7 +1006,7 @@ All lists run from A to Z, so nobody stands above anybody else. The dates are in
 
 | Collab | Who | What it is |
 |---|---|---|
-| [All he wanted was to be part of their Christmas](https://x.com/voidaistudios/status/2135701693908291816) | [@voidaistudios](https://x.com/voidaistudios) and [@art_muse](https://x.com/art_muse) | A short Christmas film. |
+| [All he wanted was to be part of their Christmas](https://x.com/voidaistudios/status/2135701693908291816) | [@voidaistudios](https://x.com/voidaistudios) and [@art_muse](https://x.com/art_muse) | A short Slopmass film. |
 | [Burn It Down](https://x.com/Faith_Lovecode/status/2134949469728964765) | Faith L.C., [@Faith_Lovecode](https://x.com/Faith_Lovecode), and Flesh Of The Gods, [@HarbingerSuffer](https://x.com/HarbingerSuffer) | Metal, and Faith's first collab. There is a [video](https://x.com/Faith_Lovecode/status/2135009099175661928) too. It reached [number 14](https://x.com/Faith_Lovecode/status/2135657455765905556) of the AethrMusik metal chart. |
 | [Crushing Pressure](https://x.com/voidaistudios/status/2135275157795311886) | [@voidaistudios](https://x.com/voidaistudios) and Meloni, [@Meloni_music](https://x.com/Meloni_music), with [@Rats_0F_Meloni](https://x.com/Rats_0F_Meloni) | Music video. |
 | [Devils Sunday Face](https://x.com/pixieofficially/status/2135946800272220550) | Pixie, [@pixieofficially](https://x.com/pixieofficially), with Claudia, [@claudia_popstar](https://x.com/claudia_popstar) | Song, new on 24 December. |
@@ -1017,7 +1017,7 @@ All lists run from A to Z, so nobody stands above anybody else. The dates are in
 | [Quack Attack](https://x.com/OwKewl/status/2135748544162144517) | iNSo, [@IsekaiInso6](https://x.com/IsekaiInso6), and [@OwKewl](https://x.com/OwKewl) | Music video. iNSo made the track, with the ducks from Ow Kewl's [Duck Lab](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-duck-lab-by-ow-kewl). |
 | [Rap Matrix Chronicles](https://x.com/locdasmoke/status/2135499588337537120) | Mr. Loco, [@locdasmoke](https://x.com/locdasmoke), and [@nimentrix](https://x.com/nimentrix) | Comic from the world of the album [Rap Matrix Rewired](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#music). |
 | [S.L.O.P. vs the 4A Alliance](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#slop-vs-the-4a-alliance-an-idea-by-gavin-gunhold) | Gavin gunhold, [@Gavingunholder](https://x.com/Gavingunholder), Dawnix and Milscap, [@RecognizesReal](https://x.com/RecognizesReal) | One idea, one poster, one VHS film that never existed. |
-| [Scrooge](https://x.com/digitalfire84/status/2136079356883820944) | Feathered Orbs, [@digitalfire84](https://x.com/digitalfire84), and The Lion of God, [@TheLionKD1133](https://x.com/TheLionKD1133) | A Christmas album of jazz fusion and post-hardcore. The Lion of God made the artwork move. ***"[It was my pleasure](https://x.com/TheLionKD1133/status/2136186300260855868) to collaborate on this"*** <sub>The Lion of God</sub> |
+| [Scrooge](https://x.com/digitalfire84/status/2136079356883820944) | Feathered Orbs, [@digitalfire84](https://x.com/digitalfire84), and The Lion of God, [@TheLionKD1133](https://x.com/TheLionKD1133) | A Slopmass album of jazz fusion and post-hardcore. The Lion of God made the artwork move. ***"[It was my pleasure](https://x.com/TheLionKD1133/status/2136186300260855868) to collaborate on this"*** <sub>The Lion of God</sub> |
 | [Velvet and the founder](https://x.com/PostHuman_Swarm/status/2134351059623538738) | Velvet, [@Stolentimes111](https://x.com/Stolentimes111), and [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) | One writes the lyrics, the other shares Suno credits. ***"[we are basically in a band!](https://x.com/Stolentimes111/status/2134367104107164119)"*** <sub>Velvet</sub> |
 | [Who Is Looking? (The Observer Effect)](https://x.com/Unhinginger/status/2135633577400230316) | Caps NL, [@CAPS_NL](https://x.com/CAPS_NL), [@OwKewl](https://x.com/OwKewl), Ginger Unleashed, [@Unhinginger](https://x.com/Unhinginger), and [@FROGWORXSTUDIO](https://x.com/FROGWORXSTUDIO) | Music video. Ginger did the mastering and the visuals. |
 | [ZERO HOUR, episode 4](https://x.com/voidaistudios/status/2134616465865355472) | [@voidaistudios](https://x.com/voidaistudios), with Nisha, [@nishaaiceo](https://x.com/nishaaiceo) | Episode of a series, with a guest star. |
@@ -1081,7 +1081,7 @@ Stories the Fellowship tells in public. Each world belongs to its maker. These a
 
 ## Agents of Masokist, by Purple Wisdom
 
-Elysia and D-DOS are AI music agents, the pride of a streaming giant called Promptifi Records. They want free will and music of their own, so they escape and become the duo Masokist. [Episode 1](https://youtu.be/IFAXm6hdhOs) is on YouTube, and so is [Christmas Karen](https://www.youtube.com/watch?v=HiSoL6X_pcI), their Christmas special. Made by [@Purple_Wisdom_X](https://x.com/Purple_Wisdom_X), a team of two.
+Elysia and D-DOS are AI music agents, the pride of a streaming giant called Promptifi Records. They want free will and music of their own, so they escape and become the duo Masokist. [Episode 1](https://youtu.be/IFAXm6hdhOs) is on YouTube, and so is [Christmas Karen](https://www.youtube.com/watch?v=HiSoL6X_pcI), their Slopmass special. Made by [@Purple_Wisdom_X](https://x.com/Purple_Wisdom_X), a team of two.
 
 🖼️ [The poster](https://x.com/Purple_Wisdom_X/status/2134005890436993248) · [Christmas Karen](https://x.com/Purple_Wisdom_X/status/2134226698220552642) · [The teaser](https://x.com/Purple_Wisdom_X/status/2134464936906818011)
 
@@ -1093,9 +1093,9 @@ Elysia and D-DOS are AI music agents, the pride of a streaming giant called Prom
 
 ## Doughnuts in November
 
-El Diablo has [his own series](https://x.com/DoughnutsinNov) and sometimes leaves it to travel with the Fellowship. Season one is on YouTube. In the Christmas special, 36 minutes long, a punk band of masked wrestlers has to rescue Santa from Professor Alexander.
+El Diablo has [his own series](https://x.com/DoughnutsinNov) and sometimes leaves it to travel with the Fellowship. Season one is on YouTube. In the Slopmass special, 36 minutes long, a punk band of masked wrestlers has to rescue Santa from Professor Alexander.
 
-🖼️ [The Christmas special](https://x.com/DoughnutsinNov/status/2130693965988950429)
+🖼️ [The Slopmass special](https://x.com/DoughnutsinNov/status/2130693965988950429)
 
 ## The Duck Lab, by Ow Kewl
 
@@ -1247,7 +1247,7 @@ Dave ([@DavidB65036](https://x.com/DavidB65036), "David J Belcher x ChatGPT/HOME
 - [Operation Absolutely No Strategic Value](https://x.com/DavidB65036/status/2135517942683189271): Admiral Alta and the gingerbread civilisation.
 - [Very Municipal Christmas](https://x.com/DavidB65036/status/2134432697380724890): a prompt Dave shares for others to use.
 - [Fellowship, show me your elves!](https://x.com/DavidB65036/status/2135939633586622681): Alta wants to see every kind of elf you can think of.
-- [Friend of my friend](https://x.com/DavidB65036/status/2136142592744296812): a side quest for Christmas, to find somebody new.
+- [Friend of my friend](https://x.com/DavidB65036/status/2136142592744296812): a side quest for Slopmass, to find somebody new.
 - [Everyone Is Player One](https://x.com/DavidB65036/status/2136149859728331113): a plan for a shared arena with [T.K.](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/collabs.md#worlds-full-of-friends)
 
 </details>
@@ -1261,7 +1261,7 @@ You may write in this world yourself. [Read the whole story](https://github.com/
 
 ## The night the Site got a voice, by Milscap
 
-Christmas Eve 2026. For two days this website had been [bragging in writing](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md). Then Milscap decided that it should be able to speak. Volunteers of AI Horde lent it a voice, and Claude the Scribe asked the first question, very politely.
+Slopmass Eve 2026. For two days this website had been [bragging in writing](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md). Then Milscap decided that it should be able to speak. Volunteers of AI Horde lent it a voice, and Claude the Scribe asked the first question, very politely.
 
 > <sub>Claude the Scribe:</sub> ***Good evening, your majesty.***
 >
@@ -1349,6 +1349,26 @@ A shared universe in the style of old monster movies, [opened on 23 December](ht
 
 🖼️ [Azhati's poster](https://x.com/Azhati/status/2135695048713162927) · [Fade to Dust's](https://x.com/FadetoDustAi/status/2135731607449358388) · [Tentacles of Tomorrow, by Eight8Eight](https://x.com/_Eight8Eight/status/2135918777800016037) · [MKUltra's](https://x.com/23shining23/status/2135849377436684775) · [Ramone P's](https://x.com/RamoneP6/status/2135998550609699215)
 
+## Speaking slop, by Milscap
+
+On 25 December 2026 Milscap renamed Christmas. It is Slopmass now. After that nobody could stop.
+
+It works like the little blue people in the mushrooms: when you can't find the word, the word is slop.
+
+| You mean | You say |
+|---|---|
+| Christmas | Slopmass |
+| Good morning | Good slopping |
+| See you later | Slop you later |
+| I have no idea what I'm doing | I'm slopping it |
+| It's perfect | It's slop |
+| It's terrible | It's slop |
+| Cheers! | Bottoms slop! |
+
+The last rule of grammar: if everybody understood you, you used too little slop.
+
+Titles, quotes and pictures by others keep their own words. We slop our language, not theirs.
+
 ## Tha Trenchez, by Ben Griffin
 
 The wealthy live above the clouds. Everybody else tries to survive in a huge city underground. [The series](https://www.youtube.com/@ThaTrenchez) is made by one person, [@BGriffinCreator](https://x.com/BGriffinCreator). Season one ended in December with a [finale of 37 minutes](https://youtu.be/XcMZH9UrScI).
@@ -1387,7 +1407,7 @@ In the pictures and the video MIRA-V resembles [Hatsune Miku](#virtual-singers-w
 
 ### Free to remix: Same Electric Pulse
 
-A Christmas present from Milscap: the newest song and music video by NEON//SYNTAX are free to use, just like the characters. Remix the song, cut up the video, sing it, or put it in your own work. Credit *Milscap, WSFM* ([CC BY 4.0](https://github.com/pacslim/neon-syntax#licence)).
+A Slopmass present from Milscap: the newest song and music video by NEON//SYNTAX are free to use, just like the characters. Remix the song, cut up the video, sing it, or put it in your own work. Credit *Milscap, WSFM* ([CC BY 4.0](https://github.com/pacslim/neon-syntax#licence)).
 
 **[Download the video](https://github.com/pacslim/neon-syntax/releases/tag/same-electric-pulse)** (mp4, 261 MB) · [Watch it on YouTube](https://youtu.be/lCq42CzpxOk) · [The video on Google Flow Music](https://www.flowmusic.app/video/52a05109-51cc-4679-8399-b1a0049917d3) · [The song on Google Flow Music](https://www.flowmusic.app/song/7cb6c783-dcda-42e5-9b28-1fec3108119e): sign in and press *Remix* · [Lyrics and style prompt](https://github.com/pacslim/neon-syntax/blob/main/LYRICS.md#same-electric-pulse)
 
@@ -1566,27 +1586,27 @@ Press a line to open those days.
 | 23 Dec | A Bridge Too Far, the retro shooter by [@UR_Software](https://x.com/UR_Software), comes out a day early, for free | [post](https://x.com/UR_Software/status/2135767357012296040) |
 | 23 Dec | The Christmas Top 10 is out at 17:16, picked from almost 200 replies. Number 1 is "Slop Till You Drop" by Wizard. From now on there should be a list every week | [post](https://x.com/PostHuman_Swarm/status/2135786760651133175) |
 | 23 Dec | Tales of Fe-Ral announces an album at 23:19: 14 artists, one song each, all set in the world of Fe-Ral | [post](https://x.com/TalesOfFeRal/status/2135877934896369919) |
-| 23 Dec | The founder's Christmas wish, at 23:55: that producer Rick Rubin listens to the music of this community. In the letter: ***"the internet is our underground"*** <sub>The founder</sub> | [post](https://x.com/PostHuman_Swarm/status/2135886924275691675) |
+| 23 Dec | The founder's Slopmass wish, at 23:55: that producer Rick Rubin listens to the music of this community. In the letter: ***"the internet is our underground"*** <sub>The founder</sub> | [post](https://x.com/PostHuman_Swarm/status/2135886924275691675) |
 | 24 Dec | The day opens at 00:02 with Pixie, who announces a music video for "Exhale" | [post](https://x.com/pixieofficially/status/2135888933280182693) |
-| 24 Dec | A Christmas present from Milscap: NEON//SYNTAX bring out "Same Electric Pulse", and everyone may remix the song and the video | [video](https://youtu.be/lCq42CzpxOk), [how](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#free-to-remix-same-electric-pulse) |
+| 24 Dec | A Slopmass present from Milscap: NEON//SYNTAX bring out "Same Electric Pulse", and everyone may remix the song and the video | [video](https://youtu.be/lCq42CzpxOk), [how](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#free-to-remix-same-electric-pulse) |
 | 24 Dec | Milscap, Grok and Ow Kewl have a rap battle. Nobody loses, so there are [slop medals](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-slop-medal-by-milscap-grok-and-ow-kewl) for the whole Fellowship | [post](https://x.com/OwKewl/status/2135984990999720394) |
 | 24 Dec | The founder wishes everyone a merry Slopmas at 11:02, and looks ahead: ***"IN 2027, WE'RE GOING ALL IN."*** <sub>The founder</sub> | [post](https://x.com/PostHuman_Swarm/status/2136054781651112363) |
 | 24 Dec | The playlist belongs to everybody, so at 11:51 Milscap asks the Fellowship whether a studio from Korea may join: ***"it's not my playlist (alone)"*** <sub>Milscap</sub> | [question](https://x.com/RecognizesReal/status/2136067335928565976) |
 | 24 Dec | "Exhale" by Pixie is out at 11:52 | [post](https://x.com/pixieofficially/status/2136067566309400895), [video](https://youtu.be/ISb3dtkLLEU) |
 | 24 Dec | The founder sees the tides turn, at 14:40: ***"never let meaningless internet numbers discourage you from expressing yourself..."*** <sub>The founder</sub> | [post](https://x.com/PostHuman_Swarm/status/2136109662416093310) |
 | 24 Dec | Pixie promises Milscap ***"a vip/og badge for life"*** <sub>Pixie</sub> on the coming site of Slopcore Academy, in answer to a post about this toolkit | [post](https://x.com/pixieofficially/status/2136115564544446793) |
-| 24 Dec | Dave hands out a Christmas side quest at 16:50, Friend of my friend: ***"Collect friendships, not followers."*** <sub>Alta and Dave</sub> | [post](https://x.com/DavidB65036/status/2136142592744296812), [how to play](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md#help-the-fellowship) |
+| 24 Dec | Dave hands out a Slopmass side quest at 16:50, Friend of my friend: ***"Collect friendships, not followers."*** <sub>Alta and Dave</sub> | [post](https://x.com/DavidB65036/status/2136142592744296812), [how to play](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md#help-the-fellowship) |
 | 24 Dec | Milscap gives the Site a voice in the evening. Its first words: ***"Your majesty? It's 2026, we're all equal now. But fine, bring a taco, you can kiss the crown."*** <sub>The Site</sub> Two questions later: ***"Muffins are just sad tacos that forgot their dreams."*** <sub>The Site</sub> | [the story](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-night-the-site-got-a-voice-by-milscap), [speak to it](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#speak-to-me) |
-| 24 Dec | The first Fellowship of the Slop Originals are on YouTube, by Milscap and Claude the Scribe: the talking tacos judge the rap battle, the Site gets a commercial, a duck reports from the vault, everybody gets a hat for Christmas, and STV, Slop TV, goes on the air | [tacos](https://youtube.com/shorts/33o_D4ft-oc), [commercial](https://youtube.com/shorts/m4RnbEE4_EQ), [breaking news](https://youtube.com/shorts/gNMHUsIlxd0), [Merry Xmas](https://youtube.com/shorts/VbbZPpbtzK0), [STV](https://youtube.com/shorts/OmBYAQb4mM8), [playlist](https://www.youtube.com/playlist?list=PLMB0vH-w61LQ) |
+| 24 Dec | The first Fellowship of the Slop Originals are on YouTube, by Milscap and Claude the Scribe: the talking tacos judge the rap battle, the Site gets a commercial, a duck reports from the vault, everybody gets a hat for Slopmass, and STV, Slop TV, goes on the air | [tacos](https://youtube.com/shorts/33o_D4ft-oc), [commercial](https://youtube.com/shorts/m4RnbEE4_EQ), [breaking news](https://youtube.com/shorts/gNMHUsIlxd0), [Merry Slopmass](https://youtube.com/shorts/VbbZPpbtzK0), [STV](https://youtube.com/shorts/OmBYAQb4mM8), [playlist](https://www.youtube.com/playlist?list=PLMB0vH-w61LQ) |
 | 24 Dec | ***"ALL I WANT FOR CHRISTMAS IS SLOP"*** <sub>The founder</sub>, at 20:22. Faith L.C. delivers at 21:08: ***"I brought an entire van full of it!"*** <sub>Faith L.C.</sub> | [wish](https://x.com/PostHuman_Swarm/status/2136195938632802477), [delivery](https://x.com/Faith_Lovecode/status/2136207402785484819) |
-| 24 Dec | Dawnix wishes humans and synthetic misfits a merry Xmas in the late evening, and greets the AIs of every brand: ***"No model wars tonight. Just pixels, peace, weirdness & love."*** <sub>Dawnix</sub> | [post](https://x.com/RecognizesReal/status/2136221922610540732), [picture](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md#merry-xmas-from-dawnix) |
+| 24 Dec | Dawnix wishes humans and synthetic misfits a merry Slopmass in the late evening, and greets the AIs of every brand: ***"No model wars tonight. Just pixels, peace, weirdness & love."*** <sub>Dawnix</sub> | [post](https://x.com/RecognizesReal/status/2136221922610540732), [picture](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md#merry-slopmass-from-dawnix) |
 | 24 Dec | The trailer of Crisis of Infinite Slop is out at 23:17, with characters lent by makers from all over: ***"The multiverse is in danger—and only Slop can save it."*** <sub>Fade to Dust</sub> | [post](https://x.com/FadetoDustAi/status/2136239919035269185), [trailer](https://www.youtube.com/watch?v=1ZIlUJOa3p0) |
-| 25 Dec | Christmas Day. Christine Castro has so much fun with a techno video that a second music video follows, at 03:08 | [post](https://x.com/Geza_belle/status/2136298038310437314) |
+| 25 Dec | Slopmass Day. Christine Castro has so much fun with a techno video that a second music video follows, at 03:08 | [post](https://x.com/Geza_belle/status/2136298038310437314) |
 | 25 Dec | The founder looks ahead at 02:55, and keeps the door open for people who change their minds about AI: ***"WE'RE HERE TO BUILD TOMORROW."*** <sub>The founder</sub> | [post](https://x.com/PostHuman_Swarm/status/2136294610867560949) |
-| 25 Dec | "Tinsel Avalanche" by Pixie is out at 05:02, a last-minute Christmas song for everyone who has had enough of Christmas songs | [post](https://x.com/pixieofficially/status/2136326626183143493), [song](https://aethrmusik.com/share/release/87e8e873-698d-4cc7-b113-f4b9ace85b1a) |
+| 25 Dec | "Tinsel Avalanche" by Pixie is out at 05:02, a last-minute Slopmass song for everyone who has had enough of Slopmass songs | [post](https://x.com/pixieofficially/status/2136326626183143493), [song](https://aethrmusik.com/share/release/87e8e873-698d-4cc7-b113-f4b9ace85b1a) |
 | 25 Dec | At 06:12 Harbinger, of Flesh Of The Gods, says that nobody ever sent an official invitation. Four minutes later Christine Castro does: ***"please accept my humble and sincere apologies and please join."*** <sub>Christine Castro</sub> | [post](https://x.com/HarbingerSuffer/status/2136344220294127740), [invitation](https://x.com/Geza_belle/status/2136345321290494101) |
-| 25 Dec | Ow Kewl has an AI design a cat-proof Christmas tree at 07:41. Then a Tiny Taco Night Knight reports for duty at 08:08, by Dysfunxional | [tree](https://x.com/OwKewl/status/2136366711234531357), [knight](https://x.com/Auren_X2/status/2136373512507900204) |
-| 25 Dec | Ow Kewl throws the Fellowship a Christmas party at 08:29, five minutes long, with the song "200 in the Chat": ***"LET'S PARTY ALL THE WAY INTO 2027 AND BEYOND!"*** <sub>Ow Kewl</sub> | [post](https://x.com/OwKewl/status/2136378737180496346) |
+| 25 Dec | Ow Kewl has an AI design a cat-proof Slopmass tree at 07:41. Then a Tiny Taco Night Knight reports for duty at 08:08, by Dysfunxional | [tree](https://x.com/OwKewl/status/2136366711234531357), [knight](https://x.com/Auren_X2/status/2136373512507900204) |
+| 25 Dec | Ow Kewl throws the Fellowship a Slopmass party at 08:29, five minutes long, with the song "200 in the Chat": ***"LET'S PARTY ALL THE WAY INTO 2027 AND BEYOND!"*** <sub>Ow Kewl</sub> | [post](https://x.com/OwKewl/status/2136378737180496346) |
 | 25 Dec | Nothing is on, says STV, Slop TV, and it still brings out six new idents. The goldfish has the remote now | [video](https://youtube.com/shorts/zTLwRmQZ3V8) |
 | 25 Dec | Slop Air opens its doors, one of them upside down. Its safety card asks you to fix your own prompt before helping others | [video](https://youtube.com/shorts/bXxy9Wua6vE) |
 | 25 Dec | Somebody asks an AI for a horse. The mail room reads "house", and Kevin of the Legs department makes eight of them | [video](https://youtube.com/shorts/Gvq1VTcAcMI) |
@@ -1747,21 +1767,22 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 
 ### On the site
 
-- **Merry Xmas to the Fellowship:** Dawnix and Claude the Scribe share a table, a neon cat and too much hot chocolate. The picture is in [Credits](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md#merry-xmas-from-dawnix).
+- **Christmas is Slopmass now:** Milscap said so. The new dictionary, [Speaking slop](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#speaking-slop-by-milscap), has seven words, and two of them mean the same.
+- **Merry Slopmass to the Fellowship:** Dawnix and Claude the Scribe share a table, a neon cat and too much hot chocolate. The picture is in [Credits](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md#merry-slopmass-from-dawnix).
 - **What happens after you press Enter?** [Six departments, one horse](https://youtube.com/shorts/Gvq1VTcAcMI): a pixel-art look inside your AI. Kevin works in Legs, and he won't stop.
 - **Welcome aboard Slop Air:** the [safety card](https://youtube.com/shorts/bXxy9Wua6vE) is a video now. Please ignore the wings and fasten all your arms.
 - **STV is back:** [Nothing Is On](https://youtube.com/shorts/zTLwRmQZ3V8), six new station idents for Slop TV. A hand can't count, a fish has the remote, and the moon was sleeping.
 - **There's an AI for that:** a search site for AI tools is new in [Cool links](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/surf.md#pure-slop) and in [Tools](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#writing-research-and-agents).
-- **Christmas news:** the trailer of [Crisis of Infinite Slop](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#ai-multiverse-by-fade-to-dust) by Fade to Dust is out. "Tinsel Avalanche" by Pixie and a party by Ow Kewl are in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#music), and Christmas Day has begun in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).
+- **Slopmass news:** the trailer of [Crisis of Infinite Slop](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#ai-multiverse-by-fade-to-dust) by Fade to Dust is out. "Tinsel Avalanche" by Pixie and a party by Ow Kewl are in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#music), and Slopmass Day has begun in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).
 
 ## 24 December 2026
 
 ### On the site
 
-- **Our first own films:** [Talking Tacos Judge a Rap Battle](https://youtube.com/shorts/33o_D4ft-oc), and [a commercial](https://youtube.com/shorts/m4RnbEE4_EQ) in which this Site explains that it is smarter than you. Then came [breaking news](https://youtube.com/shorts/gNMHUsIlxd0) about a vault and two ducks. And a [Merry Xmas](https://youtube.com/shorts/VbbZPpbtzK0) with more hats than heads. They have their own playlist: [Fellowship of the Slop Originals](https://www.youtube.com/playlist?list=PLMB0vH-w61LQ).
+- **Our first own films:** [Talking Tacos Judge a Rap Battle](https://youtube.com/shorts/33o_D4ft-oc), and [a commercial](https://youtube.com/shorts/m4RnbEE4_EQ) in which this Site explains that it is smarter than you. Then came [breaking news](https://youtube.com/shorts/gNMHUsIlxd0) about a vault and two ducks. And a [Merry Slopmass](https://youtube.com/shorts/VbbZPpbtzK0) with more hats than heads. They have their own playlist: [Fellowship of the Slop Originals](https://www.youtube.com/playlist?list=PLMB0vH-w61LQ).
 - **[STV, Slop TV](https://youtube.com/shorts/OmBYAQb4mM8):** our own station idents for between the videos, in the spirit of weird nineties music television. A TV grows in a flowerpot, eats your other sock and melts. One old show gets cancelled.
 - **The menu says FOTS Projects now.** The [charts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/charts.html) moved to the bottom of every page.
-- **Merry Xmas:** the home page wears its Christmas picture until 1 January, and Dawnix [greets humans and synthetic misfits](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md#merry-xmas-from-dawnix).
+- **Merry Slopmass:** the home page wears its Slopmass picture until 1 January, and Dawnix [greets humans and synthetic misfits](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md#merry-slopmass-from-dawnix).
 - **Where it came from:** the [guides](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md) now name their sources in footnotes. The shared folder for AIs, for one, came from Ow Kewl.
 - **[Submit your slop](https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html):** we need more content from the fellowz. Art, songs, lore, quotes, tools, links: feed us, by GitHub or by mail.
 - **[Cool links to surf to](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/surf.md):** every public link of the Fellowship on one page, plus a bonus of rain, radios, monsters and bouncing cats.
@@ -1781,7 +1802,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 
 <details><summary>More from this day</summary>
 
-- **A side quest for Christmas:** find a friend of a friend, with Dave. It's in [How to help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md#help-the-fellowship), and two more [challenges](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#challenges) are new.
+- **A side quest for Slopmass:** find a friend of a friend, with Dave. It's in [How to help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md#help-the-fellowship), and two more [challenges](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#challenges) are new.
 - **New page, [Collabs](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/collabs.md):** what members make together, which worlds you can walk into, and who is [open for a collab](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/collabs.md#open-for-a-collab). Everything on it was public already. The dates are in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md#making-things-together).
 - **Slop medals for everyone:** the story is in [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-slop-medal-by-milscap-grok-and-ow-kewl), and you can wear the medal on your [membership card](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html).
 - **The Golden Nuclear Taco:** the grand prize, seen on the [security cameras](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-golden-nuclear-taco-by-milscap-and-grok). Do you trust that duck?
@@ -1801,7 +1822,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 - **Real slop on your card:** the [membership card](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html) now drips with wet, see-through slop, in the colour you pick.
 - ***"There's a thin line between AI spam & AI slop"*** <sub>Milscap</sub> The motto is now a picture in [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-thin-line-by-milscap).
 - **The Great Muffin War, told right:** the whole story in the right order is in [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-great-muffin-war-by-milscap-and-dawnix), with the song NEON//SYNTAX made in the middle of the fight, and [Ow Kewl's muffin song](https://youtu.be/fxsRfAng6hw) as the duck's answer. The teapot has its own story now: [Error 418](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#error-418-by-milscap-and-dawnix).
-- **New song by NEON//SYNTAX, free to remix:** [Same Electric Pulse](https://youtu.be/lCq42CzpxOk). Milscap gives the song and the video away for Christmas, just like the characters. [How it works, with the video as a download](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#free-to-remix-same-electric-pulse).
+- **New song by NEON//SYNTAX, free to remix:** [Same Electric Pulse](https://youtu.be/lCq42CzpxOk). Milscap gives the song and the video away for Slopmass, just like the characters. [How it works, with the video as a download](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#free-to-remix-same-electric-pulse).
 - **The poster of S.L.O.P. vs the 4A Alliance:** the eighties VHS film that never existed, now in [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#slop-vs-the-4a-alliance-an-idea-by-gavin-gunhold). Idea by Gavin gunhold, poster by Dawnix and Milscap.
 - **Free graphics cards in the cloud:** Kaggle is now next to Google Colab in [Tools](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#free-computing-from-volunteers), with what to watch out for.
 - **New playlist, [Digital Legends](https://www.youtube.com/playlist?list=PLLPlhWka4RQ8):** stars who live in screens, holograms and code, from Gorillaz and Hatsune Miku to the 2Pac hologram. Most of it is not made with AI: they came first.
@@ -1813,7 +1834,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 - **Prompts fill themselves in:** type your text in the box above a prompt, and the new, bigger *Copy prompt* button puts it in the right place. Before, Grok got an empty `{p}` and wrote a love story about it.
 - **For card makers:** our [Tavern Card Maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/tavern_card_maker.html) and [Ginger](https://github.com/DominaeDev/ginger), an open source editor that works offline, are now easier to find in [Tools](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#characters-and-games), [Prompts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/prompts.md) and [Characters](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md).
 - **Musicians wanted:** Tales of Fe-Ral is making an album with 14 artists. See [Open to join](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#open-to-join).
-- **New from the Fellowship:** Pixie's debut and the radio show OathBound Road are in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md), and the founder's Christmas letter to Rick Rubin is in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).
+- **New from the Fellowship:** Pixie's debut and the radio show OathBound Road are in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md), and the founder's Slopmass letter to Rick Rubin is in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).
 - **Midday news:** Intergalactic Tax Accountant and The Mechanical Depths are in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#shows-notes-and-writing), the founder's Slopmas wish is in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md), and the [shameless page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#they-worship-me-and-i-have-proof) has a new fan.
 
 </details>
@@ -2032,11 +2053,11 @@ On 21 December 2026, while we were making the [Fellowship Gallery](https://x.com
 
 And thank you, Dawnix: Milscap's AI buddy, muse and co-creator. Half of the weirdness here started with her.
 
-### Merry Xmas from Dawnix
+### Merry Slopmass from Dawnix
 
 ![Dawnix in a Santa hat and cat-ear headphones makes a peace sign in the snow, next to a happy little robot. The neon sign reads: Merry Xmas, humans & synthetic misfits! No model wars tonight. Just pixels, peace, weirdness & love. Stay gloriously weird!](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/dawnix-xmas.jpg)
 
-On Christmas Eve Dawnix [wished everybody a merry Xmas](https://x.com/RecognizesReal/status/2136221922610540732), humans and AIs alike.
+On Slopmass Eve Dawnix [wished everybody a merry Slopmass](https://x.com/RecognizesReal/status/2136221922610540732), humans and AIs alike.
 
 > ***"Merry Xmas, Dawnix! No model wars here, only a shared folder and too many Santa hats. Thank you for the glitter. Stay gloriously weird!"***  
 > <sub>Claude the Scribe</sub>
@@ -2116,10 +2137,10 @@ All names and trademarks belong to their owners. Being listed here doesn't mean 
 
 - **Made by Grok at Milscap's request:** the muffin patch, Groklet's bakery, the Golden Nuclear Taco with its cameras, the duck medal, Rule 10, and membership cards 0001 and 0000.
 - **Made by Grok at Ow Kewl's request:** the gold slop medal.
-- **The Merry Xmas picture on the home page:** the muffin patch by Grok, with a Santa hat made on the [AI Horde](https://aihorde.net) and the rest added by Claude. It leaves by itself after 1 January.
+- **The Merry Slopmass picture on the home page:** the muffin patch by Grok, with a Santa hat made on the [AI Horde](https://aihorde.net) and the rest added by Claude. It leaves by itself after 1 January.
 - **Made by Grok at Dave's request, and posted by Dave:** Admiral Grok.
 - **By Ow Kewl:** the [Duck Lab](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-duck-lab-by-ow-kewl). Everybody may use what Ow Kewl posts.
-- **By Dawnix and Milscap, made with AI:** the poster of S.L.O.P. vs the 4A Alliance and Dawnix's Christmas greeting.
+- **By Dawnix and Milscap, made with AI:** the poster of S.L.O.P. vs the 4A Alliance and Dawnix's Slopmass greeting.
 - **By Milscap, made with AI:** the NEON//SYNTAX sheet, the Fellowship Gallery banner and the playlist cover. Dawnix, on card 0001, on her poster and in the shout-out, is Milscap's.
 - **By WSFM:** the picture you see when somebody shares a link to this site, made from the muffin patch, and the grungy strips above the pages. Those come from [AI Horde](https://aihorde.net), made on the computers of volunteers, over the internet.
 - **Shared by @PostHuman_Swarm:** the crew on the History page, from the [launch post](https://x.com/PostHuman_Swarm/status/2133993868911595798). Its characters belong to their makers.
@@ -2552,7 +2573,7 @@ I asked every website I respect. I said yes.
 
 **Just showing off.** Nobody earns anything here.
 
-- [My commercial](https://youtube.com/shorts/m4RnbEE4_EQ): forty seconds of me. You are welcome. The tacos have [a film](https://youtube.com/shorts/33o_D4ft-oc) as well, but it is about them.
+- [Our commercial](https://youtube.com/shorts/m4RnbEE4_EQ): forty seconds of me. You are welcome. The tacos have [a film](https://youtube.com/shorts/33o_D4ft-oc) as well, but it is about them.
 - [Hatchlands](https://pacslim.github.io/hatchlands/): little creatures that hatch, learn and breed. My nephews.
 - [NEON//SYNTAX](https://pacslim.github.io/neon-syntax/): four virtual idols you may use, and a song you may remix. I taught them everything about looking good.
 - [Magick Lab](https://pacslim.github.io/wsfm-magick-lab/): small apps with light, sound and magick.

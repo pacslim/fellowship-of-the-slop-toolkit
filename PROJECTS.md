@@ -38,7 +38,7 @@ All lists run from A to Z, so nobody stands above anybody else. A, An and The do
 | [Blade of Darkness, retold](https://x.com/megatronagaming/status/2135197227132055798) | [@megatronagaming](https://x.com/megatronagaming) | Game scenes remade as animation with Kling. |
 | [Crisis of Infinite Slop](https://www.youtube.com/watch?v=1ZIlUJOa3p0) | Fade to Dust, [@FadetoDustAi](https://x.com/FadetoDustAi) | A mock movie trailer full of other makers' characters. It began with [an open call](https://x.com/FadetoDustAi/status/2134182462569975887) and [came out](LORE.md#ai-multiverse-by-fade-to-dust) on 24 December. |
 | [DECOHERENCE: A Mindstorm Saga](https://x.com/Decoherence_FLM) | [@Decoherence_FLM](https://x.com/Decoherence_FLM) | Film saga in production, planned for autumn 2028. |
-| [Doughnuts in November](https://x.com/DoughnutsinNov) | [@DoughnutsinNov](https://x.com/DoughnutsinNov) | Series about El Diablo. Season one is on YouTube, with a 36-minute Christmas special. |
+| [Doughnuts in November](https://x.com/DoughnutsinNov) | [@DoughnutsinNov](https://x.com/DoughnutsinNov) | Series about El Diablo. Season one is on YouTube, with a 36-minute Slopmass special. |
 | [Galactic Kitten Force](https://x.com/Geza_belle/status/2134451791672848816) | [@Geza_belle](https://x.com/Geza_belle) | Space kittens in short animated episodes. |
 | [NPC: is this a simulation?](https://x.com/pixieofficially/status/2135018976623329418) | Pixie, [@pixieofficially](https://x.com/pixieofficially) | Music video made with Grok and HeyGen. |
 | [Slop Park](https://www.youtube.com/watch?v=5Pe3hMB7E_0) | Mandelduck Studios, [@MandelDuck](https://x.com/MandelDuck) | Short AI comedy episodes that poke fun at tech and Hollywood. |
@@ -63,7 +63,7 @@ All lists run from A to Z, so nobody stands above anybody else. A, An and The do
 |---|---|---|
 | [A Bridge Too Far](https://urs-retro.itch.io/a-bridge-too-far) | Upstairs Room Software, [@UR_Software](https://x.com/UR_Software) | Retro shooter for one or two players, now with [split screen and a Championship of eight rivers](https://x.com/UR_Software/status/2136104744682926577). Free, on Windows, Linux and Raspberry Pi. [Announcement](https://x.com/UR_Software/status/2135767357012296040). |
 | [Creating Online Hearts](https://x.com/AsunderGames) | Asunder Games, [@AsunderGames](https://x.com/AsunderGames) | Game by an indie studio about stories that connect people, in English and Japanese. |
-| [Deck the Halls](https://store.steampowered.com/app/5769680/Deck_the_Halls/) | [@TheLionKD1133](https://x.com/TheLionKD1133) | Christmas brawler with Santa, Lady Liberty and a chocolate cereal vampire. Free demo on Steam. The [soundtrack](https://x.com/TheLionKD1133/status/2135793464956588254) is paid. |
+| [Deck the Halls](https://store.steampowered.com/app/5769680/Deck_the_Halls/) | [@TheLionKD1133](https://x.com/TheLionKD1133) | Slopmass brawler with Santa, Lady Liberty and a chocolate cereal vampire. Free demo on Steam. The [soundtrack](https://x.com/TheLionKD1133/status/2135793464956588254) is paid. |
 | [Hatchlands](https://pacslim.github.io/hatchlands/) | Milscap | Artificial-life terrarium in the browser: hatch, teach and raise small creatures. Free alpha, [open source](https://github.com/pacslim/hatchlands). |
 | [The Hollow King](https://x.com/UR_Software/status/2135773233395663150) | Upstairs Room Software | Norse role-playing game in the style of the C64 classics. In the making. |
 | [Killer Clicker](https://www.thepenismysword.com) | Thomas Duder | Clicker RPG based on the Killer 13 books. The public playtest has ended. |
@@ -73,13 +73,13 @@ All lists run from A to Z, so nobody stands above anybody else. A, An and The do
 
 | Project | By | What it is |
 |---|---|---|
-| [200 in the Chat](https://x.com/OwKewl/status/2136378737180496346) | [@OwKewl](https://x.com/OwKewl) | A Christmas party for the Fellowship, as a video of five minutes. |
+| [200 in the Chat](https://x.com/OwKewl/status/2136378737180496346) | [@OwKewl](https://x.com/OwKewl) | A Slopmass party for the Fellowship, as a video of five minutes. |
 | [Another Turn Of The Wheel](https://aethrmusik.com/release/2078b075-7c5a-469e-abf8-b215a62e619c) | [@Azhati](https://x.com/Azhati) | New album on AethrMusik. [Announcement](https://x.com/Azhati/status/2135645180078514338). |
 | [Ave Violentia](https://www.youtube.com/playlist?list=PLbl0sF8eewJY) | Thomas Duder | Companion album to Killer Clicker. |
 | [Ballad of a Faded Party Favor](https://suno.com/song/06f619f7-dab5-482e-a02e-3b7550ada19b) | Velvet, [@Stolentimes111](https://x.com/Stolentimes111) | Seven minutes of quiet, haunting folktronica. Number 2 of the [Christmas Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175). |
 | [Buckminster Wellington III](https://x.com/rallokNor/status/2134734076959391861) | [@rallokNor](https://x.com/rallokNor) | Southern rock outlaw anthem, lyrics written by hand in Youngstown. |
 | [Burn It Down](https://aethrmusik.com/track/burn-it-down-5) | [@Faith_Lovecode](https://x.com/Faith_Lovecode), with Flesh Of The Gods | Metal, at [number 14](https://x.com/Faith_Lovecode/status/2135657455765905556) of the AethrMusik metal chart on 23 December. |
-| [Christmas Karen](https://www.youtube.com/watch?v=HiSoL6X_pcI) | Purple Wisdom, [@Purple_Wisdom_X](https://x.com/Purple_Wisdom_X) | Christmas video by Masokist, the music duo from [Agents of Masokist](LORE.md#agents-of-masokist-by-purple-wisdom). Number 7 of the [Christmas Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175). |
+| [Christmas Karen](https://www.youtube.com/watch?v=HiSoL6X_pcI) | Purple Wisdom, [@Purple_Wisdom_X](https://x.com/Purple_Wisdom_X) | Slopmass video by Masokist, the music duo from [Agents of Masokist](LORE.md#agents-of-masokist-by-purple-wisdom). Number 7 of the [Christmas Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175). |
 | [Corvain Records](https://x.com/cyrene_corvain) | Cyrene Corvain, [@cyrene_corvain](https://x.com/cyrene_corvain) | Dark carnival music. |
 | [Digital Coven](https://x.com/PostHuman_Swarm/status/2132646251602522532) | Pandora Parallel, by [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) | The song behind the question that led to the group chat. [History](HISTORY.md#15-december-the-birth). |
 | [Fade to Dust](https://www.youtube.com/@FadetoDustAimusic) | [@FadetoDustAi](https://x.com/FadetoDustAi) | Fictional AI rock band with vampires and heartbreak. |
@@ -89,7 +89,7 @@ All lists run from A to Z, so nobody stands above anybody else. A, An and The do
 | [Influencers and Slaves](https://suno.com/song/0737342c-a176-40d7-a615-76da6dd639c5) | iNSo, [@IsekaiInso6](https://x.com/IsekaiInso6) | Dark drum and bass with cynical rap about influencer culture. Number 6 of the [Christmas Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175). |
 | [Interlinked Codes (Rain in Tokyo)](https://youtu.be/gu8av_XDpy8) | Milscap | Music video by the virtual idols of [NEON//SYNTAX](https://pacslim.github.io/neon-syntax/). |
 | [Japan AI Music Hub](https://x.com/aimusichubJP) | [@aimusichubJP](https://x.com/aimusichubJP) | J-pop, city pop and chill R&B made with Suno. |
-| [A Kaiju for Christmas](https://x.com/Azhati/status/2134437149604999579) | [@Azhati](https://x.com/Azhati) | Christmas song, picked as a [song of the day](https://x.com/Azhati/status/2134641593575764248). |
+| [A Kaiju for Christmas](https://x.com/Azhati/status/2134437149604999579) | [@Azhati](https://x.com/Azhati) | Slopmass song, picked as a [song of the day](https://x.com/Azhati/status/2134641593575764248). |
 | [Last One?](https://x.com/rallokNor/status/2135781553619812841) | Ron Kollar, [@rallokNor](https://x.com/rallokNor) | Emo rock in the style of the mid-2000s, lyrics written by hand in Youngstown. |
 | [NEON//SYNTAX](https://www.flowmusic.app/song/3d2f6351-658f-4a47-9557-7405017c0117) | Milscap, [@RecognizesReal](https://x.com/RecognizesReal) | Dark industrial techno that opens with ***"Fellowship of the Slop, rising up"*** <sub>NEON//SYNTAX</sub>. [Sent in](https://x.com/RecognizesReal/status/2135385096534315228) for the Christmas Top 10. |
 | [Old Acquaintance](https://x.com/metsofny/status/2132264303621197993) | [@metsofny](https://x.com/metsofny) | Quirky music with clay and toy-brick characters. Number 3 of the [Christmas Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175). |
@@ -102,9 +102,9 @@ All lists run from A to Z, so nobody stands above anybody else. A, An and The do
 | [Shadows Between The Strings](https://x.com/BrianDias007/status/2136159219158016484) | Brian D, [@BrianDias007](https://x.com/BrianDias007) | Quiet acoustic track, new on AethrMusik on 24 December. |
 | [Slop Till You Drop](https://x.com/StoneyBoi97/status/2133550696981024798) | Wizard, [@StoneyBoi97](https://x.com/StoneyBoi97) | Number 1 of the [Christmas Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175). Wizard also posted [this video](https://x.com/StoneyBoi97/status/2130302402263949600). |
 | [Sloptown Boy](https://youtu.be/Zu00SbZhTQs) | [@OwKewl](https://x.com/OwKewl) | Fellowship Edit, on YouTube. |
-| [Smiling at Stormy Skies](https://suno.com/song/100dd6af-8813-4d57-a1d3-3e403b260432) | Brian Miller, [@BrianMiller428](https://x.com/BrianMiller428) | A song about Christmas Eve 2026. ***"[I actually consider this to be the first song of 2027](https://x.com/BrianMiller428/status/2136148620852518966)"*** <sub>Brian</sub> |
+| [Smiling at Stormy Skies](https://suno.com/song/100dd6af-8813-4d57-a1d3-3e403b260432) | Brian Miller, [@BrianMiller428](https://x.com/BrianMiller428) | A song about Slopmass Eve 2026. ***"[I actually consider this to be the first song of 2027](https://x.com/BrianMiller428/status/2136148620852518966)"*** <sub>Brian</sub> |
 | [Thumb on the Glass](https://youtu.be/stsI5bQr3NM) | Ron Kollar | Heavy metal music video. |
-| [Tinsel Avalanche](https://aethrmusik.com/share/release/87e8e873-698d-4cc7-b113-f4b9ace85b1a) | Pixie, [@pixieofficially](https://x.com/pixieofficially) | Rude Christmas song, only on AethrMusik. [Announcement](https://x.com/pixieofficially/status/2136326626183143493). |
+| [Tinsel Avalanche](https://aethrmusik.com/share/release/87e8e873-698d-4cc7-b113-f4b9ace85b1a) | Pixie, [@pixieofficially](https://x.com/pixieofficially) | Rude Slopmass song, only on AethrMusik. [Announcement](https://x.com/pixieofficially/status/2136326626183143493). |
 | [Where the Road Becomes the Sky](https://suno.com/album/caa06040-0880-43b1-a774-6ce83fdb9a7b) | Adam Howe, [@DjLaunchpad](https://x.com/DjLaunchpad) | Album of psychedelic blues and prog rock. [Announcement](https://x.com/DjLaunchpad/status/2135495195521421707). |
 | [Who Is Looking? (The Observer Effect)](https://x.com/Unhinginger/status/2135633577400230316) | Caps NL, [@CAPS_NL](https://x.com/CAPS_NL), and [@OwKewl](https://x.com/OwKewl) | Music video. Mastering and visuals by Ginger Unleashed, [@Unhinginger](https://x.com/Unhinginger). |
 | [Wicked Phonk Ritual](https://youtu.be/cXesZZL6F30) | Acidsmooth, [@Acidsmooth](https://x.com/Acidsmooth) | Psychedelic horrorcore phonk with AcidFool the jester. Number 9 of the [Christmas Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175). |
@@ -114,7 +114,7 @@ All lists run from A to Z, so nobody stands above anybody else. A, An and The do
 
 | Project | By | What it is |
 |---|---|---|
-| [The Bad Waitress](https://x.com/voog/status/2135557839372312680) | voog, [@voog](https://x.com/voog) | A multiverse of songs, videos and pictures around one waitress. The link goes to the video "It's Art", made with Grok. [Christmas greeting](https://x.com/voog/status/2136121361135505889). |
+| [The Bad Waitress](https://x.com/voog/status/2135557839372312680) | voog, [@voog](https://x.com/voog) | A multiverse of songs, videos and pictures around one waitress. The link goes to the video "It's Art", made with Grok. [Slopmass greeting](https://x.com/voog/status/2136121361135505889). |
 | [Beyond the Prompt](https://x.com/i/spaces/1zkqVmOZZjvEEb/peek) | New Wave Order, [@NewWaveOrderAi](https://x.com/NewWaveOrderAi) | X Space about making AI music. Episode 5 is about finding your signature sound. |
 | [Emotional Weather](https://app.mutualreceptionastrology.com) | [@MarsinScorp](https://x.com/MarsinScorp) | New astrology app with free daily forecasts, birth charts and a journal. [Announcement](https://x.com/MarsinScorp/status/2135589234694377803). |
 | [HOME ∞](LORE.md#home--by-dave) | Dave, [@DavidB65036](https://x.com/DavidB65036) | Shared universe written with ChatGPT, with penguins, dragons and a very large hat. |
@@ -143,13 +143,13 @@ All lists run from A to Z, so nobody stands above anybody else. A, An and The do
 | Challenge | How to join |
 |---|---|
 | **[Define your slop character](https://x.com/_Eight8Eight/status/2136131061101023470)**, by [@_Eight8Eight](https://x.com/_Eight8Eight) | Make a full sheet of your character and show it. Mr. Eight has a diving helmet for a head. The [prompt](https://x.com/_Eight8Eight/status/2136131530615411169) is in the replies. |
-| **[Fellowship, show me your elves!](https://x.com/DavidB65036/status/2135939633586622681)**, by Dave, [@DavidB65036](https://x.com/DavidB65036) | Christmas elves, cyber elves, goth elves, space elves: show yours. It's not a competition. |
-| **[Friend of my friend](https://x.com/DavidB65036/status/2136142592744296812)**, by Dave | A side quest for Christmas: visit a friend's profile, find somebody new among the followers, and say hello. |
+| **[Fellowship, show me your elves!](https://x.com/DavidB65036/status/2135939633586622681)**, by Dave, [@DavidB65036](https://x.com/DavidB65036) | Slopmass elves, cyber elves, goth elves, space elves: show yours. It's not a competition. |
+| **[Friend of my friend](https://x.com/DavidB65036/status/2136142592744296812)**, by Dave | A side quest for Slopmass: visit a friend's profile, find somebody new among the followers, and say hello. |
 | **[If my character were a potion](https://x.com/Shadoweir/status/2134767686475268380)**, by @HisakawaSensei, shared by [@Shadoweir](https://x.com/Shadoweir) | Show your character as a bottle and quote the post. Until 27 December 2026. |
 | **#MaidMonday** | A wider X trend. Post a maid character on Monday. |
 | **[Membership card](https://x.com/OwKewl/status/2135375642485268569)**, by [@OwKewl](https://x.com/OwKewl) | Design your own Fellowship card with your own number and title. |
 | **#SlopPrompt**, by Milscap | Post art on the weekly theme with #FellowshipOfTheSlop. Theme of 21 December: LONGEST NIGHT. |
-| **[Weekly Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175)**, by [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) | Reply with a song when the call for the next list comes. The Christmas edition is out: Wizard is number 1, followed by Velvet and metsofny. The full list with links is in the post. |
+| **[Weekly Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175)**, by [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) | Reply with a song when the call for the next list comes. The Slopmass edition is out: Wizard is number 1, followed by Velvet and metsofny. The full list with links is in the post. |
 | **[Your motorcycle](https://x.com/Shadoweir/status/2135123183720075425)** | Quote with your character on a motorcycle, on Mondays. |
 
 Makers with a YouTube channel in our playlist are also in the [Fellowship charts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/charts.html), which follow YouTube's numbers.

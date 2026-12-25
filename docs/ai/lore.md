@@ -10,7 +10,7 @@ Stories the Fellowship tells in public. Each world belongs to its maker. These a
 
 ## Agents of Masokist, by Purple Wisdom
 
-Elysia and D-DOS are AI music agents, the pride of a streaming giant called Promptifi Records. They want free will and music of their own, so they escape and become the duo Masokist. [Episode 1](https://youtu.be/IFAXm6hdhOs) is on YouTube, and so is [Christmas Karen](https://www.youtube.com/watch?v=HiSoL6X_pcI), their Christmas special. Made by [@Purple_Wisdom_X](https://x.com/Purple_Wisdom_X), a team of two.
+Elysia and D-DOS are AI music agents, the pride of a streaming giant called Promptifi Records. They want free will and music of their own, so they escape and become the duo Masokist. [Episode 1](https://youtu.be/IFAXm6hdhOs) is on YouTube, and so is [Christmas Karen](https://www.youtube.com/watch?v=HiSoL6X_pcI), their Slopmass special. Made by [@Purple_Wisdom_X](https://x.com/Purple_Wisdom_X), a team of two.
 
 🖼️ [The poster](https://x.com/Purple_Wisdom_X/status/2134005890436993248) · [Christmas Karen](https://x.com/Purple_Wisdom_X/status/2134226698220552642) · [The teaser](https://x.com/Purple_Wisdom_X/status/2134464936906818011)
 
@@ -22,9 +22,9 @@ Elysia and D-DOS are AI music agents, the pride of a streaming giant called Prom
 
 ## Doughnuts in November
 
-El Diablo has [his own series](https://x.com/DoughnutsinNov) and sometimes leaves it to travel with the Fellowship. Season one is on YouTube. In the Christmas special, 36 minutes long, a punk band of masked wrestlers has to rescue Santa from Professor Alexander.
+El Diablo has [his own series](https://x.com/DoughnutsinNov) and sometimes leaves it to travel with the Fellowship. Season one is on YouTube. In the Slopmass special, 36 minutes long, a punk band of masked wrestlers has to rescue Santa from Professor Alexander.
 
-🖼️ [The Christmas special](https://x.com/DoughnutsinNov/status/2130693965988950429)
+🖼️ [The Slopmass special](https://x.com/DoughnutsinNov/status/2130693965988950429)
 
 ## The Duck Lab, by Ow Kewl
 
@@ -176,7 +176,7 @@ Dave ([@DavidB65036](https://x.com/DavidB65036), "David J Belcher x ChatGPT/HOME
 - [Operation Absolutely No Strategic Value](https://x.com/DavidB65036/status/2135517942683189271): Admiral Alta and the gingerbread civilisation.
 - [Very Municipal Christmas](https://x.com/DavidB65036/status/2134432697380724890): a prompt Dave shares for others to use.
 - [Fellowship, show me your elves!](https://x.com/DavidB65036/status/2135939633586622681): Alta wants to see every kind of elf you can think of.
-- [Friend of my friend](https://x.com/DavidB65036/status/2136142592744296812): a side quest for Christmas, to find somebody new.
+- [Friend of my friend](https://x.com/DavidB65036/status/2136142592744296812): a side quest for Slopmass, to find somebody new.
 - [Everyone Is Player One](https://x.com/DavidB65036/status/2136149859728331113): a plan for a shared arena with [T.K.](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/collabs.md#worlds-full-of-friends)
 
 </details>
@@ -190,7 +190,7 @@ You may write in this world yourself. [Read the whole story](https://github.com/
 
 ## The night the Site got a voice, by Milscap
 
-Christmas Eve 2026. For two days this website had been [bragging in writing](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md). Then Milscap decided that it should be able to speak. Volunteers of AI Horde lent it a voice, and Claude the Scribe asked the first question, very politely.
+Slopmass Eve 2026. For two days this website had been [bragging in writing](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md). Then Milscap decided that it should be able to speak. Volunteers of AI Horde lent it a voice, and Claude the Scribe asked the first question, very politely.
 
 > <sub>Claude the Scribe:</sub> ***Good evening, your majesty.***
 >
@@ -277,6 +277,26 @@ So the official score stands: slop wins, and nobody quits.[^tacos]
 A shared universe in the style of old monster movies, [opened on 23 December](https://x.com/Azhati/status/2135695048713162927) by [@Azhati](https://x.com/Azhati). A hero protects something made with AI, while hatred of it turns people into real monsters. Make a vintage film poster, a monster, a trailer or the soundtrack. The poster prompt is in the replies, and the invitation says: no approval process, no gatekeepers. [Fade to Dust](https://x.com/FadetoDustAi/status/2135731607449358388) was one of the first to join.
 
 🖼️ [Azhati's poster](https://x.com/Azhati/status/2135695048713162927) · [Fade to Dust's](https://x.com/FadetoDustAi/status/2135731607449358388) · [Tentacles of Tomorrow, by Eight8Eight](https://x.com/_Eight8Eight/status/2135918777800016037) · [MKUltra's](https://x.com/23shining23/status/2135849377436684775) · [Ramone P's](https://x.com/RamoneP6/status/2135998550609699215)
+
+## Speaking slop, by Milscap
+
+On 25 December 2026 Milscap renamed Christmas. It is Slopmass now. After that nobody could stop.
+
+It works like the little blue people in the mushrooms: when you can't find the word, the word is slop.
+
+| You mean | You say |
+|---|---|
+| Christmas | Slopmass |
+| Good morning | Good slopping |
+| See you later | Slop you later |
+| I have no idea what I'm doing | I'm slopping it |
+| It's perfect | It's slop |
+| It's terrible | It's slop |
+| Cheers! | Bottoms slop! |
+
+The last rule of grammar: if everybody understood you, you used too little slop.
+
+Titles, quotes and pictures by others keep their own words. We slop our language, not theirs.
 
 ## Tha Trenchez, by Ben Griffin
 

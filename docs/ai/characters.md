@@ -21,7 +21,7 @@ In the pictures and the video MIRA-V resembles [Hatsune Miku](#virtual-singers-w
 
 ### Free to remix: Same Electric Pulse
 
-A Christmas present from Milscap: the newest song and music video by NEON//SYNTAX are free to use, just like the characters. Remix the song, cut up the video, sing it, or put it in your own work. Credit *Milscap, WSFM* ([CC BY 4.0](https://github.com/pacslim/neon-syntax#licence)).
+A Slopmass present from Milscap: the newest song and music video by NEON//SYNTAX are free to use, just like the characters. Remix the song, cut up the video, sing it, or put it in your own work. Credit *Milscap, WSFM* ([CC BY 4.0](https://github.com/pacslim/neon-syntax#licence)).
 
 **[Download the video](https://github.com/pacslim/neon-syntax/releases/tag/same-electric-pulse)** (mp4, 261 MB) · [Watch it on YouTube](https://youtu.be/lCq42CzpxOk) · [The video on Google Flow Music](https://www.flowmusic.app/video/52a05109-51cc-4679-8399-b1a0049917d3) · [The song on Google Flow Music](https://www.flowmusic.app/song/7cb6c783-dcda-42e5-9b28-1fec3108119e): sign in and press *Remix* · [Lyrics and style prompt](https://github.com/pacslim/neon-syntax/blob/main/LYRICS.md#same-electric-pulse)
 

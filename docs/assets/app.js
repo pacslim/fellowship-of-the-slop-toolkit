@@ -124,11 +124,11 @@ function scoreboard(n) {
   }, { threshold: .5 }).observe(at);
 }
 
-// the home page wears its Christmas picture until 1 January, then takes it off by itself
+// the home page wears its Slopmass picture until 1 January, then takes it off by itself
 const hero = document.querySelector('.hero figure img');
 if (hero && new Date() < new Date(2027, 0, 2)) {
   hero.removeAttribute('srcset'); hero.height = 1104; hero.src = 'images/merry-xmas.jpg';
-  hero.alt = 'Merry Xmas from all fellowz and slopperz: the neon bakery in the snow, where Dawnix, a man, a duck, a cat and a muffin wear Santa hats, and Santa shouts: Ho ho holy slop!';
+  hero.alt = 'Merry Slopmass from all fellowz and slopperz: the neon bakery in the snow, where Dawnix, a man, a duck, a cat and a muffin wear Santa hats, and Santa shouts: Ho ho holy slop!';
 }
 
 // footer: the year keeps itself up to date
@@ -348,10 +348,10 @@ function initPage() {
         ['fires muffins from a super soaker', 'Milscap'], ['raps like a machine, mean, not alike a bean', 'Milscap'], ['apologizes to a bean taco, in writing', 'Milscap'], ['presses CTRL+Z on the whole battlefield', 'Dawnix'], ['launches a currency backed by muffins', 'Dawnix'],
         ['turns into kitchenware halfway through', 'Dawnix'], ['holds the taco line', 'Grok'], ['steals a bassline from a laboratory', 'iNSo'], ['escapes from a streaming giant', 'Purple Wisdom'], ['rescues Santa from a mad professor', 'Doughnuts in November'], ['protects a picture from an angry mob of monsters', 'Azhati'],
         ['hosts a radio show that plays anything', 'AI Slop FM'], ['kisses the crown, but only for a taco', 'the Site']],
-      Where: ['in a neon bakery at 3 AM', 'on a snowed-in space station', 'in a cathedral made of speakers', 'at a flooded amusement park', 'inside a vending machine', 'on the roof of a haunted library', 'in a Dutch canal, underwater', 'at the Christmas market at the end of time', 'in a laundromat on Mars', 'backstage, five minutes before the show',
+      Where: ['in a neon bakery at 3 AM', 'on a snowed-in space station', 'in a cathedral made of speakers', 'at a flooded amusement park', 'inside a vending machine', 'on the roof of a haunted library', 'in a Dutch canal, underwater', 'at the Slopmass market at the end of time', 'in a laundromat on Mars', 'backstage, five minutes before the show',
         ['under four moons, one of them shattered', 'Bart Allen'], ['in a vault with seven security cameras', 'Grok'], ['in an orange lab full of synthesizers', 'Ow Kewl'], ['on a rooftop in Tokyo, in the midnight rain', 'NEON//SYNTAX'], ['in a huge city underground', 'Ben Griffin'], ['in the Museum of Beautiful Failures', 'Dave'],
         ['at a dark carnival', 'Cyrene Corvain'], ['at the bottom of a mechanical sea', 'Eight8Eight'], ['on a river with far too many bridges', 'Upstairs Room Software'], ['on a beach holiday of exactly four minutes', 'Nivok Spilkommen'], ['on the witness stand of the taco court', 'Milscap'], ['in a video shop that never existed', 'Gavin gunhold'], ['behind a crown in a menu', 'the Site']],
-      Style: ['1990s CD-ROM box art', 'watercolour storybook', 'cyberpunk anime, magenta and cyan', 'stop-motion clay', 'velvet blacklight poster', 'old Dutch oil painting', 'claymation Christmas special', 'pixel art, 16 colours', 'black-and-white monster film', 'stained glass',
+      Style: ['1990s CD-ROM box art', 'watercolour storybook', 'cyberpunk anime, magenta and cyan', 'stop-motion clay', 'velvet blacklight poster', 'old Dutch oil painting', 'claymation Slopmass special', 'pixel art, 16 colours', 'black-and-white monster film', 'stained glass',
         ['worn VHS cover, eighties action', 'Gavin gunhold'], ['vintage monster movie poster', 'Azhati'], ['toy bricks and clay figures', 'metsofny'], ['night vision security camera', 'Grok'], ['Commodore 64 loading screen', 'Upstairs Room Software'], ['psychedelic blues album cover', 'Adam Howe'], ['glittery homepage from 1999', 'Pixie'], ['neon graffiti, dripping with slop', 'Milscap']]
     }, by = {};
     for (const k in R) R[k] = R[k].map(v => { if (typeof v === 'string') return v; by[v[0]] = v[1]; return v[0] });

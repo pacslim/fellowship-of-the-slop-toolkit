@@ -29,7 +29,7 @@ const LINES = {
 };
 // an extra line when it fits what was made
 const EXTRA = [
-  [/christmas|santa|snow/i, ['Merry Slopmas.', 'Ho ho slop.']], [/robot|cyber|vending machine/i, ['Beep boop.', 'The robots are fine with it.']],
+  [/christmas|slopmass|santa|snow/i, ['Merry Slopmass.', 'Ho ho slop.', 'Slop bells, slop bells, slop all the way.']], [/robot|cyber|vending machine/i, ['Beep boop.', 'The robots are fine with it.']],
   [/space|moon|mars\b|astronaut/i, ['Houston, we have slop.', 'One small step for slop.']], [/tacos?\b/i, ['Taco approved. 🌮', 'Extra sauce, please. 🌮']],
   [/neon|idol|pop star|concert|show\b/i, ['Turn it up.', 'Encore!']], [/underwater|canal|flooded/i, ['Bring a towel.', 'Mind the fish.']],
   [/haunted|goth|monster|witch|vampire/i, ['Boo.', 'Sleep well.']], [/penguin/i, ['The penguin has spoken.']], [/dragon/i, ['Here be slop.']],
