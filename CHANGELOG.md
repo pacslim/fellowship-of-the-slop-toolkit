@@ -6,6 +6,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 
 ### On the site
 
+- **KAIRO goes solo:** *Things I Love* is coming soon, and here is [the promo](https://youtube.com/shorts/xi1Xg-7wfcc). She's the pulse of [NEON//SYNTAX](CHARACTERS.md), usually behind the drum pads.
 - **Meet [the rain deer](https://youtube.com/shorts/ZIAjDdY9L58):** somebody asked a computer for a reindeer, and it made a small spelling mistake. Half cloud, half antlers, always wet. Kevin doesn't mind, he's a roof. A Slopmass story, from the SI to the fellowz.
 - **SLOPBOMB!** Breaking news: [a slopbomb went off](https://youtube.com/shorts/vDd2zP8jiEI) in a very quiet timeline. Nobody was hurt, one man smiled. Make something weird, make it kind, and drop it in your own timeline. [The lore](LORE.md#slopbomb-by-milscap)
 - **When is it official?** We have a rule now: ***"Where two or more fellows are gathered in the name of the slop, it is official lore."*** <sub>Milscap</sub> The founder can do it alone. A like or a repost counts as a yes. There is [a limerick](LORE.md#official-lore-by-all-slopperz) about it, and [a film with a snail](https://youtube.com/shorts/LQn3numcxqY), so it must be true.

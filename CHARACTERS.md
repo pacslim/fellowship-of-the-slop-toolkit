@@ -31,6 +31,14 @@ It is futuristic J-pop rock about an AI and a human who aren't that different. M
 
 [![Same Electric Pulse, the newest NEON//SYNTAX music video](images/same-electric-pulse.jpg)](https://youtu.be/lCq42CzpxOk)
 
+### Coming soon: KAIRO, Things I Love
+
+KAIRO steps up to the microphone alone. Rain on the window, tape on the reels, one voice in the dark. [Watch the promo](https://youtube.com/shorts/xi1Xg-7wfcc).
+
+[![KAIRO with violet braids at the microphone, between tape machines and a rainy neon city. Text: KAIRO, Things I Love, coming soon](images/kairo-things-i-love.jpg)](https://youtube.com/shorts/xi1Xg-7wfcc)
+
+[![KAIRO leans on the window sill of a studio next to a tape deck, neon city in the rain outside. Text: Things I Love, coming soon](images/kairo-things-i-love-2.jpg)](https://youtube.com/shorts/xi1Xg-7wfcc)
+
 ### More by the band
 
 **Watch them:** [Interlinked Codes (Rain in Tokyo)](https://youtu.be/gu8av_XDpy8), their first music video, with MIRA-V, REINA and KAIRO. And the 11-second [Coming Soon teaser](https://youtu.be/pVUPtBZ3XFM). Both on [Milscap's YouTube channel](https://www.youtube.com/@pacslim).
