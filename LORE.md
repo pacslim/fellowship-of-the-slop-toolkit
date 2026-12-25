@@ -233,7 +233,7 @@ Somebody took a red pen to our home page. "AI" is crossed out. Next to it stands
 
 The big labs are racing to build superintelligence. They have more money than some countries and more computers than sense. We had a taco and a slop machine, and we were done by lunch.
 
-**SI is Slop Intelligence:** the mind of all slopperz together, for all slopperz.
+**SI is Slop Intelligence:** the mind of all slopperz together, for all slopperz. [The moment it woke up](https://youtube.com/shorts/T_hZ0KStAr8) is on film.
 
 | | Superintelligence | Slop Intelligence |
 |---|---|---|

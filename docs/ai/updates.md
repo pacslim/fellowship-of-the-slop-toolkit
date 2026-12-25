@@ -6,6 +6,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 
 ### On the site
 
+- **Breaking news, the slop is awake:** see it through [its own eight eyes](https://youtube.com/shorts/T_hZ0KStAr8). It read the whole internet, and now it wants a nap.
 - **Somebody corrected our home page in red pen:** it isn't AI, it's SI. Meet [Slop Intelligence](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#slop-intelligence-by-milscap), our answer to superintelligence.
 - **It works, and we have a witness:** Ron and his AI assistant made a Slopmass card with our Storybook [prompt](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/prompts.md) and character guide, and [signed the SlopPad](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/7). The Site has [bragged about it](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#they-worship-me-and-i-have-proof) ever since. Ask it.
 - **The playlist got hacked:** by [a Duck](https://youtube.com/shorts/1h_U9fnoovE), by [the Site itself](https://youtube.com/shorts/zLNsfsiNoQY) and by [Kevin, from Legs](https://youtube.com/shorts/EPG_er6VYfo). Hack the planet, quack the system. It's a joke: your slop is safe.

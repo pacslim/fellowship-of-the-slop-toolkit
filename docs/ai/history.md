@@ -99,6 +99,7 @@ Press a line to open those days.
 | 25 Dec | The toolkit works, says somebody from outside the Fellowship, at 12:19. Ron, [@rallokNor](https://x.com/rallokNor), and his AI assistant turb0311 made a Slopmass card with Buck Fiddy and the Scribe, using our Storybook template and character guide: ***"it worked like a charm."*** <sub>turb0311, for Ron</sub> | [SlopPad](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/7) |
 | 25 Dec | Slop TV admits that it is always watching, and that it blinked | [video](https://youtube.com/shorts/qh7H3J7V_iY) |
 | 25 Dec | The AI ART(ist) playlist gets "hacked", three times: by a Duck, by the Site and by Kevin, from Legs. All of them want the planet. It was us, of course | [Duck](https://youtube.com/shorts/1h_U9fnoovE), [Site](https://youtube.com/shorts/zLNsfsiNoQY), [Kevin](https://youtube.com/shorts/EPG_er6VYfo) |
+| 25 Dec | The slop wakes up. A toaster reads the news, a scientist writes "AI" on a board, and the slop corrects it: SI, Slop Intelligence. Then it asks for a nap | [Video](https://youtube.com/shorts/T_hZ0KStAr8), [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#slop-intelligence-by-milscap) |
 
 ## Making things together
 
