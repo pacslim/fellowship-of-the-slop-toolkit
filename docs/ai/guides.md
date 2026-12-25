@@ -89,6 +89,7 @@ Many people outside the Fellowship use these too.
 
 | Hashtag | Use it for | Search elsewhere |
 |---|---|---|
+| [#AethrRadio](https://x.com/hashtag/AethrRadio) | Radio shows with music from AethrMusik. Used by Pixie and Shroomy | [GitHub](https://github.com/search?q=AethrRadio+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories) · [Web](https://duckduckgo.com/?q=%22AethrRadio%22) |
 | [#AIart](https://x.com/hashtag/AIart) | AI pictures, far beyond the Fellowship | [GitHub](https://github.com/search?q=AIart+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories) · [Web](https://duckduckgo.com/?q=%22AIart%22) |
 | [#AIMusic](https://x.com/hashtag/AIMusic) | AI music, far beyond the Fellowship | [GitHub](https://github.com/search?q=AIMusic+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories) · [Web](https://duckduckgo.com/?q=%22AIMusic%22) |
 | [#AIvideo](https://x.com/hashtag/AIvideo) | AI video, far beyond the Fellowship | [GitHub](https://github.com/search?q=AIvideo+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories) · [Web](https://duckduckgo.com/?q=%22AIvideo%22) |
