@@ -98,9 +98,10 @@ Not ours, just loved. All free to open. Some show ads or sell extras.
 | [Rubber Duck Debugging](https://rubberduckdebugging.com) | Explain your problem to a duck. It works, and the duck stays calm |
 | [Silk](http://weavesilk.com) | Draw glowing, mirrored slime with one finger |
 | [Taco Fancy](https://github.com/dansinker/tacofancy) | Taco recipes on GitHub, by everybody. The Site cried |
+| [There's An AI For That](https://theresanaiforthat.com) | Type what you want done and see which AI claims it can. There is one for nearly everything. Some parts ask for a free account |
 | [This Is Sand](https://thisissand.com) | Pour coloured sand until you feel better |
 | [The Useless Web](https://theuselessweb.com) | One button, and off you go to somewhere pointless |
 | [WindowSwap](https://www.window-swap.com) | Look out of somebody else's window |
 | [Zoomquilt](https://zoomquilt.org) | A painting you fall into, forever |
 
-Links tested on 24 December 2026. Know a better wave? [Submit it](https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html?kind=link).
+Links tested on 24 December 2026, the newest one on 25 December. Know a better wave? [Submit it](https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html?kind=link).

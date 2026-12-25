@@ -712,6 +712,13 @@
   },
   {
    "category": "Writing, research and agents",
+   "name": "There's An AI For That",
+   "url": "https://theresanaiforthat.com",
+   "good_for": "Finding an AI tool for almost any job, when this page has none",
+   "cost": "Free to search, some parts need a free account. Many listed tools are paid"
+  },
+  {
+   "category": "Writing, research and agents",
    "name": "Venice",
    "url": "https://venice.ai",
    "good_for": "Chat and images with a privacy focus",

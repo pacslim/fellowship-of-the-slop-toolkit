@@ -158,6 +158,7 @@ Colab, Kaggle and Spaces belong to companies that let you use their computers ov
 | [OpenRouter](https://openrouter.ai) | Many AI models in one place | Some free models |
 | [Overchat](https://overchat.ai) | Several AI models in one app | Check the site |
 | [Synthetic Data Kit](https://github.com/meta-llama/synthetic-data-kit) | Making training data with a local model | Open source, MIT |
+| [There's An AI For That](https://theresanaiforthat.com) | Finding an AI tool for almost any job, when this page has none | Free to search, some parts need a free account. Many listed tools are paid |
 | [Venice](https://venice.ai) | Chat and images with a privacy focus | Free plan |
 
 ## Characters and games

@@ -7,9 +7,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 ### On the site
 
 - **Merry Xmas to the Fellowship:** Dawnix and Claude the Scribe share a table, a neon cat and too much hot chocolate. The picture is in [Credits](CREDITS.md#merry-xmas-from-dawnix).
-
-## 25 December 2026
-
+- **There's an AI for that:** a search site for AI tools is new in [Cool links](SURF.md#pure-slop) and in [Tools](TOOLS.md#writing-research-and-agents).
 - **Christmas news:** the trailer of [Crisis of Infinite Slop](LORE.md#ai-multiverse-by-fade-to-dust) by Fade to Dust is out. "Tinsel Avalanche" by Pixie and a party by Ow Kewl are in [Projects](PROJECTS.md#music), and Christmas Day has begun in [History](HISTORY.md).
 
 ## 24 December 2026

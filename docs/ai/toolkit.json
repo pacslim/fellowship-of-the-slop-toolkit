@@ -1203,6 +1203,17 @@
         ]
        },
        {
+        "Tool": "There's An AI For That",
+        "Good for": "Finding an AI tool for almost any job, when this page has none",
+        "Cost": "Free to search, some parts need a free account. Many listed tools are paid",
+        "links": [
+         {
+          "text": "There's An AI For That",
+          "url": "https://theresanaiforthat.com"
+         }
+        ]
+       },
+       {
         "Tool": "Venice",
         "Good for": "Chat and images with a privacy focus",
         "Cost": "Free plan",
@@ -6443,6 +6454,17 @@
        },
        {
         "Date": "25 Dec",
+        "What happened": "The founder looks ahead at 02:55, and keeps the door open for people who change their minds about AI: \"WE'RE HERE TO BUILD TOMORROW.\" The founder",
+        "Source": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/PostHuman_Swarm/status/2136294610867560949"
+         }
+        ]
+       },
+       {
+        "Date": "25 Dec",
         "What happened": "\"Tinsel Avalanche\" by Pixie is out at 05:02, a last-minute Christmas song for everyone who has had enough of Christmas songs",
         "Source": "post, song",
         "links": [
@@ -6453,6 +6475,36 @@
          {
           "text": "song",
           "url": "https://aethrmusik.com/share/release/87e8e873-698d-4cc7-b113-f4b9ace85b1a"
+         }
+        ]
+       },
+       {
+        "Date": "25 Dec",
+        "What happened": "At 06:12 Harbinger, of Flesh Of The Gods, says that nobody ever sent an official invitation. Four minutes later Christine Castro does: \"please accept my humble and sincere apologies and please join.\" Christine Castro",
+        "Source": "post, invitation",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/HarbingerSuffer/status/2136344220294127740"
+         },
+         {
+          "text": "invitation",
+          "url": "https://x.com/Geza_belle/status/2136345321290494101"
+         }
+        ]
+       },
+       {
+        "Date": "25 Dec",
+        "What happened": "Ow Kewl has an AI design a cat-proof Christmas tree at 07:41. Then a Tiny Taco Night Knight reports for duty at 08:08, by Dysfunxional",
+        "Source": "tree, knight",
+        "links": [
+         {
+          "text": "tree",
+          "url": "https://x.com/OwKewl/status/2136366711234531357"
+         },
+         {
+          "text": "knight",
+          "url": "https://x.com/Auren_X2/status/2136373512507900204"
          }
         ]
        },
@@ -7227,13 +7279,7 @@
     {
      "heading": "On the site",
      "level": 3,
-     "text": "- **Merry Xmas to the Fellowship:** Dawnix and Claude the Scribe share a table, a neon cat and too much hot chocolate. The picture is in [Credits](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md#merry-xmas-from-dawnix).",
-     "tables": []
-    },
-    {
-     "heading": "25 December 2026",
-     "level": 2,
-     "text": "- **Christmas news:** the trailer of [Crisis of Infinite Slop](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#ai-multiverse-by-fade-to-dust) by Fade to Dust is out. \"Tinsel Avalanche\" by Pixie and a party by Ow Kewl are in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#music), and Christmas Day has begun in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).",
+     "text": "- **Merry Xmas to the Fellowship:** Dawnix and Claude the Scribe share a table, a neon cat and too much hot chocolate. The picture is in [Credits](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md#merry-xmas-from-dawnix).\n- **There's an AI for that:** a search site for AI tools is new in [Cool links](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/surf.md#pure-slop) and in [Tools](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#writing-research-and-agents).\n- **Christmas news:** the trailer of [Crisis of Infinite Slop](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#ai-multiverse-by-fade-to-dust) by Fade to Dust is out. \"Tinsel Avalanche\" by Pixie and a party by Ow Kewl are in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#music), and Christmas Day has begun in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).",
      "tables": []
     },
     {
@@ -9202,7 +9248,7 @@
     {
      "heading": "Pure slop",
      "level": 3,
-     "text": "Links tested on 24 December 2026. Know a better wave? [Submit it](https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html?kind=link).",
+     "text": "Links tested on 24 December 2026, the newest one on 25 December. Know a better wave? [Submit it](https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html?kind=link).",
      "tables": [
       [
        {
@@ -9282,6 +9328,16 @@
          {
           "text": "Taco Fancy",
           "url": "https://github.com/dansinker/tacofancy"
+         }
+        ]
+       },
+       {
+        "Surf to": "There's An AI For That",
+        "Why": "Type what you want done and see which AI claims it can. There is one for nearly everything. Some parts ask for a free account",
+        "links": [
+         {
+          "text": "There's An AI For That",
+          "url": "https://theresanaiforthat.com"
          }
         ]
        },

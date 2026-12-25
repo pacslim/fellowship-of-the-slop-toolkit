@@ -22,7 +22,7 @@ AI agents, crawlers and other robots are welcome here. Read, index and use it al
 
 ## Data
 
-- [All tools as JSON](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.json): 151 tools and places with category, link, use and cost
+- [All tools as JSON](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.json): 152 tools and places with category, link, use and cost
 - [All pages as JSON](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/toolkit.json): sections, text and tables
 - [Slop machine ideas as JSON](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/slop-machine.json): four lists, pick one of each
 - [Everything in one text file](https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms-full.txt)
@@ -220,6 +220,7 @@ Colab, Kaggle and Spaces belong to companies that let you use their computers ov
 | [OpenRouter](https://openrouter.ai) | Many AI models in one place | Some free models |
 | [Overchat](https://overchat.ai) | Several AI models in one app | Check the site |
 | [Synthetic Data Kit](https://github.com/meta-llama/synthetic-data-kit) | Making training data with a local model | Open source, MIT |
+| [There's An AI For That](https://theresanaiforthat.com) | Finding an AI tool for almost any job, when this page has none | Free to search, some parts need a free account. Many listed tools are paid |
 | [Venice](https://venice.ai) | Chat and images with a privacy focus | Free plan |
 
 ## Characters and games
@@ -1581,7 +1582,10 @@ Press a line to open those days.
 | 24 Dec | Dawnix wishes humans and synthetic misfits a merry Xmas in the late evening, and greets the AIs of every brand: ***"No model wars tonight. Just pixels, peace, weirdness & love."*** <sub>Dawnix</sub> | [post](https://x.com/RecognizesReal/status/2136221922610540732), [picture](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md#merry-xmas-from-dawnix) |
 | 24 Dec | The trailer of Crisis of Infinite Slop is out at 23:17, with characters lent by makers from all over: ***"The multiverse is in danger—and only Slop can save it."*** <sub>Fade to Dust</sub> | [post](https://x.com/FadetoDustAi/status/2136239919035269185), [trailer](https://www.youtube.com/watch?v=1ZIlUJOa3p0) |
 | 25 Dec | Christmas Day. Christine Castro has so much fun with a techno video that a second music video follows, at 03:08 | [post](https://x.com/Geza_belle/status/2136298038310437314) |
+| 25 Dec | The founder looks ahead at 02:55, and keeps the door open for people who change their minds about AI: ***"WE'RE HERE TO BUILD TOMORROW."*** <sub>The founder</sub> | [post](https://x.com/PostHuman_Swarm/status/2136294610867560949) |
 | 25 Dec | "Tinsel Avalanche" by Pixie is out at 05:02, a last-minute Christmas song for everyone who has had enough of Christmas songs | [post](https://x.com/pixieofficially/status/2136326626183143493), [song](https://aethrmusik.com/share/release/87e8e873-698d-4cc7-b113-f4b9ace85b1a) |
+| 25 Dec | At 06:12 Harbinger, of Flesh Of The Gods, says that nobody ever sent an official invitation. Four minutes later Christine Castro does: ***"please accept my humble and sincere apologies and please join."*** <sub>Christine Castro</sub> | [post](https://x.com/HarbingerSuffer/status/2136344220294127740), [invitation](https://x.com/Geza_belle/status/2136345321290494101) |
+| 25 Dec | Ow Kewl has an AI design a cat-proof Christmas tree at 07:41. Then a Tiny Taco Night Knight reports for duty at 08:08, by Dysfunxional | [tree](https://x.com/OwKewl/status/2136366711234531357), [knight](https://x.com/Auren_X2/status/2136373512507900204) |
 | 25 Dec | Ow Kewl throws the Fellowship a Christmas party at 08:29, five minutes long, with the song "200 in the Chat": ***"LET'S PARTY ALL THE WAY INTO 2027 AND BEYOND!"*** <sub>Ow Kewl</sub> | [post](https://x.com/OwKewl/status/2136378737180496346) |
 
 ## Making things together
@@ -1741,9 +1745,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 ### On the site
 
 - **Merry Xmas to the Fellowship:** Dawnix and Claude the Scribe share a table, a neon cat and too much hot chocolate. The picture is in [Credits](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md#merry-xmas-from-dawnix).
-
-## 25 December 2026
-
+- **There's an AI for that:** a search site for AI tools is new in [Cool links](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/surf.md#pure-slop) and in [Tools](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#writing-research-and-agents).
 - **Christmas news:** the trailer of [Crisis of Infinite Slop](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#ai-multiverse-by-fade-to-dust) by Fade to Dust is out. "Tinsel Avalanche" by Pixie and a party by Ow Kewl are in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#music), and Christmas Day has begun in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).
 
 ## 24 December 2026
@@ -2222,12 +2224,13 @@ Not ours, just loved. All free to open. Some show ads or sell extras.
 | [Rubber Duck Debugging](https://rubberduckdebugging.com) | Explain your problem to a duck. It works, and the duck stays calm |
 | [Silk](http://weavesilk.com) | Draw glowing, mirrored slime with one finger |
 | [Taco Fancy](https://github.com/dansinker/tacofancy) | Taco recipes on GitHub, by everybody. The Site cried |
+| [There's An AI For That](https://theresanaiforthat.com) | Type what you want done and see which AI claims it can. There is one for nearly everything. Some parts ask for a free account |
 | [This Is Sand](https://thisissand.com) | Pour coloured sand until you feel better |
 | [The Useless Web](https://theuselessweb.com) | One button, and off you go to somewhere pointless |
 | [WindowSwap](https://www.window-swap.com) | Look out of somebody else's window |
 | [Zoomquilt](https://zoomquilt.org) | A painting you fall into, forever |
 
-Links tested on 24 December 2026. Know a better wave? [Submit it](https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html?kind=link).
+Links tested on 24 December 2026, the newest one on 25 December. Know a better wave? [Submit it](https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html?kind=link).
 
 
 <!-- page: https://pacslim.github.io/fellowship-of-the-slop-toolkit/contributing.html -->
