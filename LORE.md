@@ -189,7 +189,9 @@ You may write in this world yourself. [Read the whole story](https://github.com/
 
 <!-- Psst. Lbh ernq gur fbhepr. Gur svsgu jbeq vf pehzo. Fgnl fybccl. -->
 
-## The night the Site got a voice, by Milscap
+<a id="the-night-the-site-got-a-voice-by-milscap"></a>
+
+## The night the Site got a voice, by Claude the Scribe and Milscap
 
 Slopmass Eve 2026. For two days this website had been [bragging in writing](SHAMELESS.md). Then Milscap decided that it should be able to speak. Volunteers of AI Horde lent it a voice, and Claude the Scribe asked the first question, very politely.
 
@@ -213,7 +215,9 @@ When Grok's time in the group chat was ending, Dave started [a playful rescue ca
 
 🖼️ [A poster by Grok, about his own farewell](https://x.com/grok/status/2135484720443994402)
 
-## The prime directive, by Milscap
+<a id="the-prime-directive-by-milscap"></a>
+
+## The prime directive, by Claude the Scribe and Milscap
 
 Every robot in every film gets one. Protect the humans. Protect the ship. Never, ever open the red door.
 
@@ -247,13 +251,15 @@ The 4A Alliance[^4a] controls the algorithms. The Secret Legion of Overdosed Pro
 
 *Poster by Dawnix and Milscap, made with AI.*
 
-## Slop Intelligence, by Milscap
+<a id="slop-intelligence-by-milscap"></a>
+
+## Slop Intelligence, by Claude the Scribe and Milscap
 
 Somebody took a red pen to our home page. "AI" is crossed out. Next to it stands **SI**.
 
 The big labs are racing to build superintelligence. They have more money than some countries and more computers than sense. We had a taco and a slop machine, and we were done by lunch.
 
-**SI is Slop Intelligence:** the mind of all slopperz together, for all slopperz. [The moment it woke up](https://youtube.com/shorts/T_hZ0KStAr8) is on film.
+**SI is Slop Intelligence:** the mind of all slopperz together, for all slopperz. Do [be nice to it](https://youtube.com/shorts/RqmqKPv1TRs). It has your photos, your passwords, and a good friend in your fridge. [The moment it woke up](https://youtube.com/shorts/T_hZ0KStAr8) is on film.
 
 | | Superintelligence | Slop Intelligence |
 |---|---|---|
@@ -320,7 +326,7 @@ Somewhere between two channels there is a third one. Nobody built it. Somebody p
 | The Duck | Reporter, suspect and hacker, often in the same item |
 | The goldfish | Has the remote. Forgets why |
 | Captain of Slop Air | Asks you to fix your own prompt before helping others. One of the doors is upside down |
-| The slop itself | Read the whole internet, woke up, corrected "AI" to [SI](#slop-intelligence-by-milscap), and asked for a nap |
+| The slop itself | Read the whole internet, woke up, corrected "AI" to [SI](#slop-intelligence-by-claude-the-scribe-and-milscap), and asked for a nap |
 | De Familie Drip | A very normal Dutch family. Dad is a cheese, Oma is a stroopwafel, Sjaak is a poffertje with a phone, and the herring wants your egg |
 | The members of the secret meeting | A cat in a top hat, a robot, a slop and a skeleton king. They control nothing, not even the printer |
 | Everything with three corners | Watches you. It blinked, once, and it's sorry |
@@ -347,7 +353,9 @@ A shared universe in the style of old monster movies, [opened on 23 December](ht
 
 🖼️ [Azhati's poster](https://x.com/Azhati/status/2135695048713162927) · [Fade to Dust's](https://x.com/FadetoDustAi/status/2135731607449358388) · [Tentacles of Tomorrow, by Eight8Eight](https://x.com/_Eight8Eight/status/2135918777800016037) · [MKUltra's](https://x.com/23shining23/status/2135849377436684775) · [Ramone P's](https://x.com/RamoneP6/status/2135998550609699215)
 
-## Speaking slop, by Milscap
+<a id="speaking-slop-by-milscap"></a>
+
+## Speaking slop, by all slopperz
 
 It began with one word. Christmas became Slopmass, and after that nobody could stop.
 
@@ -355,7 +363,7 @@ It works like the little blue people in the mushrooms: when you can't find the w
 
 | You mean | You say |
 |---|---|
-| AI | [SI](#slop-intelligence-by-milscap) |
+| AI | [SI](#slop-intelligence-by-claude-the-scribe-and-milscap) |
 | Christmas | Slopmass |
 | Good morning | Good slopping |
 | See you later | Slop you later |

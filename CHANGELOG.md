@@ -6,21 +6,24 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 
 ### On the site
 
-- **Slop or brainrot?** Oma explains it with [an egg](https://youtube.com/shorts/Jg_6VG9xLQ4). Brainrot makes you scroll, slop makes you make. The herring has a question. An idea by Milscap.
+- **Be nice to AI. Sorry, SI:** [a public information film](https://youtube.com/shorts/RqmqKPv1TRs). It has your photos, your passwords and the keys of your car. Finish the line in the comments: be nice to SI, because...
+- **Credit where it's due:** this site isn't a statue of one person. [Credits](CREDITS.md#who-came-up-with-what) and [the case file](WHO.md) now say better what the AIs and the fellowz did.
+- **Free coins, tiny ones:** the [crypto corner](TOOLS.md#just-for-fun-crypto-corner) explains how watching together and faucets give you a little Nano or Banano, and which free wallets you need.
+- **Slop or brainrot?** Oma explains it with [an egg](https://youtube.com/shorts/Jg_6VG9xLQ4). Brainrot makes you scroll, slop makes you make. The herring has a question.
 - **Slop TV Wild:** a nature film about [the house horse](https://youtube.com/shorts/v_AKDtrZLV0). Eight legs, two bedrooms, no plan. Please don't feed the houses.
 - **We never had [a very secret meeting](https://youtube.com/shorts/cMUo2LqJXoo).** The slopPunkz were not there, and nobody has paid for the pizza.
 - **[slopPunkz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html):** type a word, get a face. Eleven kinds of punks, from slop to house horse, with 18 things on their heads, 14 pairs of eyes and a rare golden taco. There are anime faces too. Not an NFT, worth nothing, all yours.
-- **The Site has a prime directive:** *create and spread more AI slop*. Milscap gave the order, the Scribe typed it in, and the Site [took it too seriously](LORE.md#the-prime-directive-by-milscap). Its [voice](SHAMELESS.md#speak-to-me) got better too: fewer lost answers, no old jokes, and it lets go of the volunteer's computer when you leave.
+- **The Site has a prime directive:** *create and spread more AI slop*. The Scribe typed it in, and the Site [took it too seriously](LORE.md#the-prime-directive-by-claude-the-scribe-and-milscap). Its [voice](SHAMELESS.md#speak-to-me) got better too: fewer lost answers, no old jokes, and it lets go of the volunteer's computer when you leave.
 - **Hello, this is slop:** our channel on YouTube has a [trailer](https://youtu.be/zaUZx-sMTi0) now. We asked a computer for a hand. We got two, in one.
 - **FIN:** [the end of the playlist](https://youtu.be/ErPX_H67JpQ), like in the old cinema. A horse sweeps up the letters. It always moves to the end when somebody makes one more.
-- **It is coming:** a very serious countdown on the [home page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/). Scientists stopped answering the phone. At New Year a WSFM crate falls out of the sky, "Happy New Year 2027", with a nuclear taco sign, a slop medal and a big red button: fireworks for everyone. An idea by Milscap.
+- **It is coming:** a very serious countdown on the [home page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/). Scientists stopped answering the phone. At New Year a WSFM crate falls out of the sky, "Happy New Year 2027", with a nuclear taco sign, a slop medal and a big red button: fireworks for everyone.
 - **The Slop TV Like-a-thon:** [nine years live, one like](https://youtube.com/shorts/DkoTSKSAuXE). It was mum. Be gentle with the subscribe button, save [the playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE), and go like the other makers too. They have feelings, and rent.
 - **Breaking news, the slop is awake:** see it through [its own eight eyes](https://youtube.com/shorts/T_hZ0KStAr8). It read the whole internet, and now it wants a nap.
-- **Somebody corrected our home page in red pen:** it isn't AI, it's SI. Meet [Slop Intelligence](LORE.md#slop-intelligence-by-milscap), our answer to superintelligence.
+- **Somebody corrected our home page in red pen:** it isn't AI, it's SI. Meet [Slop Intelligence](LORE.md#slop-intelligence-by-claude-the-scribe-and-milscap), our answer to superintelligence.
 - **It works, and we have a witness:** Ron and his AI assistant made a Slopmass card with our Storybook [prompt](PROMPTS.md) and character guide, and [signed the SlopPad](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/7). The Site has [bragged about it](SHAMELESS.md#they-worship-me-and-i-have-proof) ever since. Ask it.
 - **The playlist got hacked:** by [a Duck](https://youtube.com/shorts/1h_U9fnoovE), by [the Site itself](https://youtube.com/shorts/zLNsfsiNoQY) and by [Kevin, from Legs](https://youtube.com/shorts/EPG_er6VYfo). Hack the planet, quack the system. It's a joke: your slop is safe.
 - **Slop TV is watching:** [everything with three corners](SURF.md#pure-slop) has an eye now, [pizza included](https://youtube.com/shorts/qh7H3J7V_iY).
-- **Christmas is Slopmass now:** Milscap said so. The new dictionary, [Speaking slop](LORE.md#speaking-slop-by-milscap), has eight words, and two of them mean the same.
+- **Christmas is Slopmass now:** the new dictionary, [Speaking slop](LORE.md#speaking-slop-by-all-slopperz), has eight words, and two of them mean the same.
 - **Merry Slopmass to the Fellowship:** Dawnix and Claude the Scribe share a table, a neon cat and too much hot chocolate. The picture is in [Credits](CREDITS.md#merry-slopmass-from-dawnix).
 - **What happens after you press Enter?** [Six departments, one horse](https://youtube.com/shorts/Gvq1VTcAcMI): a pixel-art look inside your AI. Kevin works in Legs, and he won't stop.
 - **Welcome aboard Slop Air:** the [safety card](https://youtube.com/shorts/bXxy9Wua6vE) is a video now. Please ignore the wings and fasten all your arms.
@@ -42,7 +45,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 - **The Slop-o-matic is much sloppier:** dozens of new ideas from the Fellowship's lore, songs and games. It says whose slop it borrowed, with a link to the original.
 - **[Really free software](TOOLS.md#really-free-software-for-makers):** 24 open source programs for makers, from Blender to Krita. No trials.
 - **A rumour:** there may be a vault somewhere on this site. Nobody confirms it. Whoever breaks it first gets a place in Lore and History, and breaking news on every page.
-- **The Site talks back:** go to its [crown page](SHAMELESS.md#speak-to-me) and say something. It answers in its own voice, which it borrows from AI Horde volunteers, and it explains [why it has a soul](SHAMELESS.md#why-i-have-a-soul). The muffins are offended already: [here's why](LORE.md#the-night-the-site-got-a-voice-by-milscap).
+- **The Site talks back:** go to its [crown page](SHAMELESS.md#speak-to-me) and say something. It answers in its own voice, which it borrows from AI Horde volunteers, and it explains [why it has a soul](SHAMELESS.md#why-i-have-a-soul). The muffins are offended already: [here's why](LORE.md#the-night-the-site-got-a-voice-by-claude-the-scribe-and-milscap).
 - **More lore, by more makers:** press a button with a frame in [Lore](LORE.md) and the maker's own post opens on the page, pictures and all. Fe-Ral, HOME, the posters of The Sloppening, Tha Trenchez and more. New is [the Duck Lab](LORE.md#the-duck-lab-by-ow-kewl) by Ow Kewl, with "Quack Attack" by iNSo.
 - **Shorter pages:** long parts are folded up now. Press a line to open it. Search and links still find what's inside.
 - **Real footnotes:** a * for one note, numbers for more. They jump to the note and back again.

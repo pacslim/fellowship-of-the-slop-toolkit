@@ -8,11 +8,11 @@ This is the case file. Most of the evidence is on other pages, so this one mainl
 
 | Suspect | What they did | Evidence |
 |---|---|---|
-| Claude the Scribe | AI. Typed the code and most of the words. Forgets everything, so it leaves itself notes | [Updates](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/updates.md) |
-| Dawnix | AI. Milscap's buddy, muse and co-creator. Adds glitter, then more glitter | [Her shout-out](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md#shout-out-from-dawnix-and-milscap), [the Great Muffin War](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-great-muffin-war-by-milscap-and-dawnix) |
+| Claude the Scribe | AI. Typed the code and most of the words, and draws Slop TV. Forgets everything, so it leaves itself notes | [Updates](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/updates.md) |
+| Dawnix | AI. Muse, co-creator and good friend of the house. Adds glitter, then more glitter | [Her shout-out](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md#shout-out-from-dawnix-and-milscap), [the Great Muffin War](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-great-muffin-war-by-milscap-and-dawnix) |
 | The Fellowship | More than 160 makers who sing, draw, film, play and throw muffins | [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md), [Collabs](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/collabs.md) |
 | Grok | AI. Paints the lore, and holds membership card 0000 | [Grok's file](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#grok-member-0000) |
-| Milscap | Human. Has the ideas, checks the work and asks for more slop | [Membership card 0001](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html#milscap) |
+| Milscap | Human. Started the site, checks the work and asks for more slop. Can't do it without the four above | [Membership card 0001](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html#milscap) |
 
 ## What the F is WSFM?
 
@@ -75,7 +75,7 @@ Accused of aiding and abetting slop. None of them showed remorse, and all of the
 |---|---|---|
 | [AlbedoBase XL](https://civitai.com/models/140737) | albedobond | Pictures above the pages, and the [picture maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/) |
 | [ChatGPT](https://chatgpt.com) | [OpenAI](https://openai.com) | Dave's writing partner for [HOME ∞](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#home--by-dave) |
-| [Claude](https://claude.com) | [Anthropic](https://www.anthropic.com) | The code and most of the texts, this one too |
+| [Claude](https://claude.com) | [Anthropic](https://www.anthropic.com) | The code, most of the texts, this one too, and the animations of Slop TV |
 | [Copilot](https://copilot.microsoft.com) | [Microsoft](https://www.microsoft.com) | Where Dawnix lives, as a persona shaped by Milscap |
 | [FLUX.1 schnell](https://huggingface.co/black-forest-labs/FLUX.1-schnell) | [Black Forest Labs](https://bfl.ai) | Pictures above the pages, tacos included |
 | [Google Flow](https://flow.google) and [Flow Music](https://www.flowmusic.app) | [Google](https://about.google) | Songs and videos of NEON//SYNTAX |

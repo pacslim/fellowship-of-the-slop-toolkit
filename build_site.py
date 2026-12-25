@@ -227,6 +227,9 @@ def render(md, page, index):
             here = (plain(m[2]), a)
             index.append([page, a, here[0], ""])
             i += 1
+        elif re.fullmatch(r'<a id="[\w-]+"></a>', s.strip()):  # an old address of the heading below, so old links keep working
+            out.append(s.strip())
+            i += 1
         elif m := re.fullmatch(r"<details><summary>(.+)</summary>", s.strip()):  # long texts fold up: the same words work on GitHub and in the wiki
             out.append(f'<details class="fold"><summary>{inline(m[1])}</summary>')
             i += 1

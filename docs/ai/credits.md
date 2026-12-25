@@ -32,15 +32,15 @@ On Slopmass Eve Dawnix [wished everybody a merry Slopmass](https://x.com/Recogni
 |---|---|
 | Community building on X | [@PostHuman_Swarm](https://x.com/PostHuman_Swarm), see [this post](https://x.com/PostHuman_Swarm/status/2135153297401270761) |
 | Creator toolkit posts in guide 5, promotion network idea | Dawnix, who works with Milscap |
-| Fellowship charts, the vault and its story | Milscap, built with Claude. View counts and subscriber counts come from YouTube |
+| Fellowship charts, the vault and its story | Built by Claude, with ideas from Milscap. View counts and subscriber counts come from YouTube |
 | Fellowship Gallery, YouTube collab playlist, #SlopPrompt | Milscap, [@RecognizesReal](https://x.com/RecognizesReal) |
 | THE FELLOWSHIP OF THE SLOP, the character chain and the group chat | [@PostHuman_Swarm](https://x.com/PostHuman_Swarm). [Birth](https://x.com/PostHuman_Swarm/status/2132969876943785988) and [launch](https://x.com/PostHuman_Swarm/status/2133993868911595798) |
 | The Great Muffin War and Error 418, as told here | Milscap and Dawnix. [Ow Kewl](https://x.com/OwKewl/status/2135105857641742814) started the snowball fight, and the ducks and [Virtual Blue Beamed Muffins](https://youtu.be/fxsRfAng6hw) are his too. Macho Santa is by [Joshua](https://x.com/Renkasha/status/2135143827476492562) |
 | Guide 2, making a song sound finished | DoctorZorro, [@Doctorzorro11](https://x.com/Doctorzorro11/status/2136112747876135304) |
 | Guide 6, several AIs in one shared folder | [Ow Kewl](https://x.com/OwKewl), shortened by Claude |
-| Guides 1 to 4 and 7, and WHICH_TOOL.md | Written by Claude for Milscap. Guides 1 and 4 build on answers by Grok, guide 1 also on points from Thomas Duder and Silky Wing |
+| Guides 1 to 4 and 7, and WHICH_TOOL.md | Written by Claude. Guides 1 and 4 build on answers by Grok, guide 1 also on points from Thomas Duder and Silky Wing |
 | Guides 8 and 9, the YouTube playlist and the Gallery | Started by Milscap, made by the Fellowship of the Slop |
-| [HISTORY.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md), [LORE.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md), [CHARACTERS.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md) | Compiled by Claude for Milscap from the public posts linked there |
+| [HISTORY.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md), [LORE.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md), [CHARACTERS.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md) | Written by Claude, from the public posts linked there. The stories belong to the fellowz in them |
 | HOME ∞, the Quest Board and Operation Save Grok | Dave, [@DavidB65036](https://x.com/DavidB65036), writing with ChatGPT |
 | Membership cards | [@OwKewl](https://x.com/OwKewl/status/2135375642485268569) |
 | MIRA-V, REINA, KAIRO, REN and the world of [NEON//SYNTAX](https://github.com/pacslim/neon-syntax) | Milscap, for others to use under CC BY 4.0 |
@@ -51,11 +51,12 @@ On Slopmass Eve Dawnix [wished everybody a merry Slopmass](https://x.com/Recogni
 | Projects | Their makers, named in [PROJECTS.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md) |
 | [PROMPTS.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/prompts.md) | Milscap and Dawnix, edited by Claude. Token saving builds on [Caveman](https://github.com/JuliusBrussee/caveman) by Julius Brussee. Story phases from Gwen Hayes, *Romancing the Beat* |
 | S.L.O.P. vs the 4A Alliance | An idea by Gavin gunhold, developed further by Milscap. [Poster](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#slop-vs-the-4a-alliance-an-idea-by-gavin-gunhold) by Dawnix and Milscap, made with AI: [post](https://x.com/RecognizesReal/status/2135487498046353757) |
-| Shameless self-promotion | Idea by Milscap. Written by Claude, who signs there as Claude the Scribe |
+| Shameless self-promotion | Written by Claude, who signs there as Claude the Scribe, after an idea by Milscap |
 | "Slop till you drop" | First seen in public as a song by Wizard, [@StoneyBoi97](https://x.com/StoneyBoi97), [17 December](https://x.com/PostHuman_Swarm/status/2133552962223927592) |
+| [Slop TV](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#slop-tv-by-milscap-and-claude-the-scribe) and [slopPunkz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html) | Written, drawn and coded by Claude, with ideas from Milscap and jokes from the group chat. slopPunkz grew out of an avatar studio by Milscap |
 | The song and video [Same Electric Pulse](https://youtu.be/lCq42CzpxOk) by NEON//SYNTAX | Milscap, made in Google Flow Music, for others to [use and remix](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#free-to-remix-same-electric-pulse) under CC BY 4.0 |
-| Tool list | Started by Grok and Dawnix for Milscap, extended and checked by Claude |
-| The voice of the Site, on the [shameless page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#speak-to-me) | AI models on the computers of [AI Horde](https://aihorde.net) volunteers. The character was Milscap's idea, written by Claude |
+| Tool list | Started by Grok and Dawnix, extended and checked by Claude |
+| The voice of the Site, on the [shameless page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#speak-to-me) | AI models on the computers of [AI Horde](https://aihorde.net) volunteers. Claude wrote the character, after an idea by Milscap |
 
 Several tips came from members in private conversation. They are not named here. If one is yours and you want credit, [let us know](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md).
 

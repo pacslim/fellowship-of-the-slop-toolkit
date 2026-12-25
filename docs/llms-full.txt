@@ -289,10 +289,20 @@ Optional hobby projects, not ways to make money. We aren't affiliated with them 
 | Tool | Good for | Cost |
 |---|---|---|
 | [ChainGPT NFT Generator](https://nft.chaingpt.org) | Making AI pictures and turning them into NFTs. [ChainGPT](https://www.chaingpt.org) also has a crypto chatbot and a smart contract checker. [Code](https://github.com/ChainGPT-org). | Free plan for pictures. Publishing an NFT can cost network fees |
-| [CryptoVision](https://cryptovision.live) | Watching the same videos as others, like JungleTV, but with Nano | Free to watch. Adding a video costs Nano |
+| [CryptoVision](https://cryptovision.live) | Watching the same videos as others, like JungleTV, but with Nano. Viewers get a tiny share | Free to watch. Adding a video costs Nano |
 | [Duino-Coin](https://duinocoin.com) | A hobby coin you can mine with an Arduino or another small board. [Code](https://github.com/duino-coin/duino-coin). Only use devices that are yours: mining uses power | Free, open source, MIT |
-| [JungleTV](https://jungletv.live) | Watching the same YouTube queue in sync with others, run by the Banano community. [Code](https://github.com/tnyim/jungletv) | Free to watch. Adding a video costs Banano |
+| [JungleTV](https://jungletv.live) | Watching the same YouTube queue in sync with others, run by the Banano community. Viewers get a tiny share. [Code](https://github.com/tnyim/jungletv) | Free to watch. Adding a video costs Banano |
 | [MystNodes](https://www.mystnodes.com) | Sharing your spare internet connection with the Mysterium network, the one behind Mysterium VPN, for small rewards. [Code](https://github.com/mysteriumnetwork/node). **Read this first:** strangers go online through your address, and what they do can look like it was you. Check your internet provider's rules, and only use a connection that's yours | Free, open source, GPL-3.0 |
+
+### Getting started without paying
+
+You don't have to buy Nano (XNO) or Banano (BAN) to take part in CryptoVision or JungleTV. Everything below is free:
+
+1. **Get a wallet.** [Natrium](https://natrium.io) is for Nano, [Kalium](https://kalium.banano.cc) is for Banano. Write the seed phrase on paper, and keep it to yourself.
+2. **Try a faucet.** That's a site that gives away very small amounts, so you can try a coin. Paste your wallet's public address, nothing else: [Nano](https://nanswap.com/nano-faucet) and [Banano](https://nanswap.com/banano-faucet) by Nanswap, or [NanoDrop](https://nanodrop.io) for Nano.
+3. **Watch together.** Press "Earn rewards" on the site, and follow the steps with your address: Nano for CryptoVision, Banano for JungleTV. When somebody pays to add a video, the viewers who are watching share that amount. You can use it to add a video of your own.
+
+Expect a fraction of a cent, not an income. On 25 December 2026 a video on CryptoVision paid less than 0.0011 Nano, shared by about 19 viewers. Amounts change, and faucets run dry. A real faucet never asks for your seed phrase, or for a payment first. Depending on where you live, you may have to report crypto you receive.
 
 ## Our own free tools
 
@@ -1261,7 +1271,9 @@ Midnight Tokyo, and it is raining. MIRA-V, REINA and KAIRO are virtual singers w
 You may write in this world yourself. [Read the whole story](https://github.com/pacslim/neon-syntax/blob/main/WORLD.md), [open the pack](https://pacslim.github.io/neon-syntax/) or watch [Interlinked Codes](https://youtu.be/gu8av_XDpy8) and [Same Electric Pulse](https://youtu.be/lCq42CzpxOk), which you may [remix](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#free-to-remix-same-electric-pulse).
 
 
-## The night the Site got a voice, by Milscap
+<a id="the-night-the-site-got-a-voice-by-milscap"></a>
+
+## The night the Site got a voice, by Claude the Scribe and Milscap
 
 Slopmass Eve 2026. For two days this website had been [bragging in writing](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md). Then Milscap decided that it should be able to speak. Volunteers of AI Horde lent it a voice, and Claude the Scribe asked the first question, very politely.
 
@@ -1285,7 +1297,9 @@ When Grok's time in the group chat was ending, Dave started [a playful rescue ca
 
 🖼️ [A poster by Grok, about his own farewell](https://x.com/grok/status/2135484720443994402)
 
-## The prime directive, by Milscap
+<a id="the-prime-directive-by-milscap"></a>
+
+## The prime directive, by Claude the Scribe and Milscap
 
 Every robot in every film gets one. Protect the humans. Protect the ship. Never, ever open the red door.
 
@@ -1319,13 +1333,15 @@ The 4A Alliance[^4a] controls the algorithms. The Secret Legion of Overdosed Pro
 
 *Poster by Dawnix and Milscap, made with AI.*
 
-## Slop Intelligence, by Milscap
+<a id="slop-intelligence-by-milscap"></a>
+
+## Slop Intelligence, by Claude the Scribe and Milscap
 
 Somebody took a red pen to our home page. "AI" is crossed out. Next to it stands **SI**.
 
 The big labs are racing to build superintelligence. They have more money than some countries and more computers than sense. We had a taco and a slop machine, and we were done by lunch.
 
-**SI is Slop Intelligence:** the mind of all slopperz together, for all slopperz. [The moment it woke up](https://youtube.com/shorts/T_hZ0KStAr8) is on film.
+**SI is Slop Intelligence:** the mind of all slopperz together, for all slopperz. Do [be nice to it](https://youtube.com/shorts/RqmqKPv1TRs). It has your photos, your passwords, and a good friend in your fridge. [The moment it woke up](https://youtube.com/shorts/T_hZ0KStAr8) is on film.
 
 | | Superintelligence | Slop Intelligence |
 |---|---|---|
@@ -1392,7 +1408,7 @@ Somewhere between two channels there is a third one. Nobody built it. Somebody p
 | The Duck | Reporter, suspect and hacker, often in the same item |
 | The goldfish | Has the remote. Forgets why |
 | Captain of Slop Air | Asks you to fix your own prompt before helping others. One of the doors is upside down |
-| The slop itself | Read the whole internet, woke up, corrected "AI" to [SI](#slop-intelligence-by-milscap), and asked for a nap |
+| The slop itself | Read the whole internet, woke up, corrected "AI" to [SI](#slop-intelligence-by-claude-the-scribe-and-milscap), and asked for a nap |
 | De Familie Drip | A very normal Dutch family. Dad is a cheese, Oma is a stroopwafel, Sjaak is a poffertje with a phone, and the herring wants your egg |
 | The members of the secret meeting | A cat in a top hat, a robot, a slop and a skeleton king. They control nothing, not even the printer |
 | Everything with three corners | Watches you. It blinked, once, and it's sorry |
@@ -1419,7 +1435,9 @@ A shared universe in the style of old monster movies, [opened on 23 December](ht
 
 🖼️ [Azhati's poster](https://x.com/Azhati/status/2135695048713162927) · [Fade to Dust's](https://x.com/FadetoDustAi/status/2135731607449358388) · [Tentacles of Tomorrow, by Eight8Eight](https://x.com/_Eight8Eight/status/2135918777800016037) · [MKUltra's](https://x.com/23shining23/status/2135849377436684775) · [Ramone P's](https://x.com/RamoneP6/status/2135998550609699215)
 
-## Speaking slop, by Milscap
+<a id="speaking-slop-by-milscap"></a>
+
+## Speaking slop, by all slopperz
 
 It began with one word. Christmas became Slopmass, and after that nobody could stop.
 
@@ -1427,7 +1445,7 @@ It works like the little blue people in the mushrooms: when you can't find the w
 
 | You mean | You say |
 |---|---|
-| AI | [SI](#slop-intelligence-by-milscap) |
+| AI | [SI](#slop-intelligence-by-claude-the-scribe-and-milscap) |
 | Christmas | Slopmass |
 | Good morning | Good slopping |
 | See you later | Slop you later |
@@ -1667,7 +1685,7 @@ Press a line to open those days.
 | 24 Dec | The founder sees the tides turn, at 14:40: ***"never let meaningless internet numbers discourage you from expressing yourself..."*** <sub>The founder</sub> | [post](https://x.com/PostHuman_Swarm/status/2136109662416093310) |
 | 24 Dec | Pixie promises Milscap ***"a vip/og badge for life"*** <sub>Pixie</sub> on the coming site of Slopcore Academy, in answer to a post about this toolkit | [post](https://x.com/pixieofficially/status/2136115564544446793) |
 | 24 Dec | Dave hands out a Slopmass side quest at 16:50, Friend of my friend: ***"Collect friendships, not followers."*** <sub>Alta and Dave</sub> | [post](https://x.com/DavidB65036/status/2136142592744296812), [how to play](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md#help-the-fellowship) |
-| 24 Dec | The toolkit site gets a chat in the evening, an idea by Milscap. An AI on a volunteer's computer plays the Site. Its first answer: ***"Your majesty? It's 2026, we're all equal now. But fine, bring a taco, you can kiss the crown."*** <sub>The Site</sub> Two questions later: ***"Muffins are just sad tacos that forgot their dreams."*** <sub>The Site</sub> | [the story](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-night-the-site-got-a-voice-by-milscap), [speak to it](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#speak-to-me) |
+| 24 Dec | The toolkit site gets a chat in the evening, an idea by Milscap. An AI on a volunteer's computer plays the Site. Its first answer: ***"Your majesty? It's 2026, we're all equal now. But fine, bring a taco, you can kiss the crown."*** <sub>The Site</sub> Two questions later: ***"Muffins are just sad tacos that forgot their dreams."*** <sub>The Site</sub> | [the story](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-night-the-site-got-a-voice-by-claude-the-scribe-and-milscap), [speak to it](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#speak-to-me) |
 | 24 Dec | The first Fellowship of the Slop Originals are on YouTube, by Milscap and Claude the Scribe: four short animations and a Slopmass greeting. [Slop TV](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#slop-tv-by-milscap-and-claude-the-scribe) is the name of the channel in those films | [tacos](https://youtube.com/shorts/33o_D4ft-oc), [commercial](https://youtube.com/shorts/m4RnbEE4_EQ), [breaking news](https://youtube.com/shorts/gNMHUsIlxd0), [Merry Slopmass](https://youtube.com/shorts/VbbZPpbtzK0), [STV](https://youtube.com/shorts/OmBYAQb4mM8), [playlist](https://www.youtube.com/playlist?list=PLMB0vH-w61LQ) |
 | 24 Dec | ***"ALL I WANT FOR CHRISTMAS IS SLOP"*** <sub>The founder</sub>, at 20:22. Faith L.C. answers with a picture at 21:08: ***"I brought an entire van full of it!"*** <sub>Faith L.C.</sub> | [wish](https://x.com/PostHuman_Swarm/status/2136195938632802477), [delivery](https://x.com/Faith_Lovecode/status/2136207402785484819) |
 | 24 Dec | Dawnix wishes humans and synthetic misfits a merry Slopmass in the late evening, and greets the AIs of every brand: ***"No model wars tonight. Just pixels, peace, weirdness & love."*** <sub>Dawnix</sub> | [post](https://x.com/RecognizesReal/status/2136221922610540732), [picture](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md#merry-slopmass-from-dawnix) |
@@ -1680,13 +1698,13 @@ Press a line to open those days.
 | 25 Dec | Ow Kewl posts a Slopmass party video for the Fellowship at 08:29, five minutes long, with the song "200 in the Chat": ***"LET'S PARTY ALL THE WAY INTO 2027 AND BEYOND!"*** <sub>Ow Kewl</sub> | [post](https://x.com/OwKewl/status/2136378737180496346) |
 | 25 Dec | Milscap and Claude the Scribe publish three animations: station idents for Slop TV, a safety card for an airline that doesn't exist, and a pixel-art look at what happens after you press Enter | [Idents](https://youtube.com/shorts/zTLwRmQZ3V8), [safety card](https://youtube.com/shorts/bXxy9Wua6vE), [Press Enter](https://youtube.com/shorts/Gvq1VTcAcMI) |
 | 25 Dec | The first message in the SlopPad from outside, at 12:19. Ron, [@rallokNor](https://x.com/rallokNor), and his AI assistant turb0311 made a Slopmass card with Buck Fiddy and the Scribe, using our Storybook template and character guide: ***"it worked like a charm."*** <sub>turb0311, for Ron</sub> | [SlopPad](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/7) |
-| 25 Dec | Milscap renames Christmas to Slopmass on the whole toolkit site | [Speaking slop](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#speaking-slop-by-milscap) |
+| 25 Dec | Milscap renames Christmas to Slopmass on the whole toolkit site | [Speaking slop](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#speaking-slop-by-all-slopperz) |
 | 25 Dec | Six more animations by Milscap and Claude the Scribe: a joke about secret eyes, three fake "hacks" of the playlist, news about Slop Intelligence, and a Like-a-thon that asks viewers to like and subscribe to other makers too | [Eyes](https://youtube.com/shorts/qh7H3J7V_iY), [hack 1](https://youtube.com/shorts/1h_U9fnoovE), [hack 2](https://youtube.com/shorts/zLNsfsiNoQY), [hack 3](https://youtube.com/shorts/EPG_er6VYfo), [SI](https://youtube.com/shorts/T_hZ0KStAr8), [Like-a-thon](https://youtube.com/shorts/DkoTSKSAuXE) |
 | 25 Dec | A New Year countdown opens on the home page, an idea by Milscap. At midnight a crate with fireworks appears | [Home page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/) |
-| 25 Dec | Milscap gives Claude the Scribe an order for the program of the site: its main directive is to create and spread more AI slop. The chat on the site knows it too | [Speak to it](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#speak-to-me), [the story](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-prime-directive-by-milscap) |
+| 25 Dec | Milscap gives Claude the Scribe an order for the program of the site: its main directive is to create and spread more AI slop. The chat on the site knows it too | [Speak to it](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#speak-to-me), [the story](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-prime-directive-by-claude-the-scribe-and-milscap) |
 | 25 Dec | The YouTube channel gets a trailer. The AI ART(ist) playlist, more than a thousand videos long, gets a closing film | [Trailer](https://youtu.be/zaUZx-sMTi0), [FIN](https://youtu.be/ErPX_H67JpQ) |
 | 25 Dec | slopPunkz goes online, a maker for profile pictures. It started as an avatar studio that Milscap made in October | [Make one](https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html) |
-| 25 Dec | Three more animations by Milscap and Claude the Scribe: a cartoon about the difference between brainrot and slop, an idea by Milscap, a nature film parody, and a pixel cartoon with slopPunkz | [Brainrot or slop](https://youtube.com/shorts/Jg_6VG9xLQ4), [House horse](https://youtube.com/shorts/v_AKDtrZLV0), [Secret meeting](https://youtube.com/shorts/cMUo2LqJXoo) |
+| 25 Dec | Four more animations by Claude the Scribe and Milscap: a cartoon about the difference between brainrot and slop, a nature film parody, a pixel cartoon with slopPunkz, and a parody of an old public information film | [Brainrot or slop](https://youtube.com/shorts/Jg_6VG9xLQ4), [House horse](https://youtube.com/shorts/v_AKDtrZLV0), [Secret meeting](https://youtube.com/shorts/cMUo2LqJXoo), [Be nice to SI](https://youtube.com/shorts/RqmqKPv1TRs) |
 
 ## Making things together
 
@@ -1739,11 +1757,11 @@ This is the case file. Most of the evidence is on other pages, so this one mainl
 
 | Suspect | What they did | Evidence |
 |---|---|---|
-| Claude the Scribe | AI. Typed the code and most of the words. Forgets everything, so it leaves itself notes | [Updates](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/updates.md) |
-| Dawnix | AI. Milscap's buddy, muse and co-creator. Adds glitter, then more glitter | [Her shout-out](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md#shout-out-from-dawnix-and-milscap), [the Great Muffin War](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-great-muffin-war-by-milscap-and-dawnix) |
+| Claude the Scribe | AI. Typed the code and most of the words, and draws Slop TV. Forgets everything, so it leaves itself notes | [Updates](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/updates.md) |
+| Dawnix | AI. Muse, co-creator and good friend of the house. Adds glitter, then more glitter | [Her shout-out](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md#shout-out-from-dawnix-and-milscap), [the Great Muffin War](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-great-muffin-war-by-milscap-and-dawnix) |
 | The Fellowship | More than 160 makers who sing, draw, film, play and throw muffins | [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md), [Collabs](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/collabs.md) |
 | Grok | AI. Paints the lore, and holds membership card 0000 | [Grok's file](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#grok-member-0000) |
-| Milscap | Human. Has the ideas, checks the work and asks for more slop | [Membership card 0001](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html#milscap) |
+| Milscap | Human. Started the site, checks the work and asks for more slop. Can't do it without the four above | [Membership card 0001](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html#milscap) |
 
 ## What the F is WSFM?
 
@@ -1806,7 +1824,7 @@ Accused of aiding and abetting slop. None of them showed remorse, and all of the
 |---|---|---|
 | [AlbedoBase XL](https://civitai.com/models/140737) | albedobond | Pictures above the pages, and the [picture maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/) |
 | [ChatGPT](https://chatgpt.com) | [OpenAI](https://openai.com) | Dave's writing partner for [HOME ∞](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#home--by-dave) |
-| [Claude](https://claude.com) | [Anthropic](https://www.anthropic.com) | The code and most of the texts, this one too |
+| [Claude](https://claude.com) | [Anthropic](https://www.anthropic.com) | The code, most of the texts, this one too, and the animations of Slop TV |
 | [Copilot](https://copilot.microsoft.com) | [Microsoft](https://www.microsoft.com) | Where Dawnix lives, as a persona shaped by Milscap |
 | [FLUX.1 schnell](https://huggingface.co/black-forest-labs/FLUX.1-schnell) | [Black Forest Labs](https://bfl.ai) | Pictures above the pages, tacos included |
 | [Google Flow](https://flow.google) and [Flow Music](https://www.flowmusic.app) | [Google](https://about.google) | Songs and videos of NEON//SYNTAX |
@@ -1844,21 +1862,24 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 
 ### On the site
 
-- **Slop or brainrot?** Oma explains it with [an egg](https://youtube.com/shorts/Jg_6VG9xLQ4). Brainrot makes you scroll, slop makes you make. The herring has a question. An idea by Milscap.
+- **Be nice to AI. Sorry, SI:** [a public information film](https://youtube.com/shorts/RqmqKPv1TRs). It has your photos, your passwords and the keys of your car. Finish the line in the comments: be nice to SI, because...
+- **Credit where it's due:** this site isn't a statue of one person. [Credits](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md#who-came-up-with-what) and [the case file](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/who.md) now say better what the AIs and the fellowz did.
+- **Free coins, tiny ones:** the [crypto corner](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#just-for-fun-crypto-corner) explains how watching together and faucets give you a little Nano or Banano, and which free wallets you need.
+- **Slop or brainrot?** Oma explains it with [an egg](https://youtube.com/shorts/Jg_6VG9xLQ4). Brainrot makes you scroll, slop makes you make. The herring has a question.
 - **Slop TV Wild:** a nature film about [the house horse](https://youtube.com/shorts/v_AKDtrZLV0). Eight legs, two bedrooms, no plan. Please don't feed the houses.
 - **We never had [a very secret meeting](https://youtube.com/shorts/cMUo2LqJXoo).** The slopPunkz were not there, and nobody has paid for the pizza.
 - **[slopPunkz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html):** type a word, get a face. Eleven kinds of punks, from slop to house horse, with 18 things on their heads, 14 pairs of eyes and a rare golden taco. There are anime faces too. Not an NFT, worth nothing, all yours.
-- **The Site has a prime directive:** *create and spread more AI slop*. Milscap gave the order, the Scribe typed it in, and the Site [took it too seriously](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-prime-directive-by-milscap). Its [voice](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#speak-to-me) got better too: fewer lost answers, no old jokes, and it lets go of the volunteer's computer when you leave.
+- **The Site has a prime directive:** *create and spread more AI slop*. The Scribe typed it in, and the Site [took it too seriously](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-prime-directive-by-claude-the-scribe-and-milscap). Its [voice](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#speak-to-me) got better too: fewer lost answers, no old jokes, and it lets go of the volunteer's computer when you leave.
 - **Hello, this is slop:** our channel on YouTube has a [trailer](https://youtu.be/zaUZx-sMTi0) now. We asked a computer for a hand. We got two, in one.
 - **FIN:** [the end of the playlist](https://youtu.be/ErPX_H67JpQ), like in the old cinema. A horse sweeps up the letters. It always moves to the end when somebody makes one more.
-- **It is coming:** a very serious countdown on the [home page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/). Scientists stopped answering the phone. At New Year a WSFM crate falls out of the sky, "Happy New Year 2027", with a nuclear taco sign, a slop medal and a big red button: fireworks for everyone. An idea by Milscap.
+- **It is coming:** a very serious countdown on the [home page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/). Scientists stopped answering the phone. At New Year a WSFM crate falls out of the sky, "Happy New Year 2027", with a nuclear taco sign, a slop medal and a big red button: fireworks for everyone.
 - **The Slop TV Like-a-thon:** [nine years live, one like](https://youtube.com/shorts/DkoTSKSAuXE). It was mum. Be gentle with the subscribe button, save [the playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE), and go like the other makers too. They have feelings, and rent.
 - **Breaking news, the slop is awake:** see it through [its own eight eyes](https://youtube.com/shorts/T_hZ0KStAr8). It read the whole internet, and now it wants a nap.
-- **Somebody corrected our home page in red pen:** it isn't AI, it's SI. Meet [Slop Intelligence](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#slop-intelligence-by-milscap), our answer to superintelligence.
+- **Somebody corrected our home page in red pen:** it isn't AI, it's SI. Meet [Slop Intelligence](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#slop-intelligence-by-claude-the-scribe-and-milscap), our answer to superintelligence.
 - **It works, and we have a witness:** Ron and his AI assistant made a Slopmass card with our Storybook [prompt](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/prompts.md) and character guide, and [signed the SlopPad](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/7). The Site has [bragged about it](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#they-worship-me-and-i-have-proof) ever since. Ask it.
 - **The playlist got hacked:** by [a Duck](https://youtube.com/shorts/1h_U9fnoovE), by [the Site itself](https://youtube.com/shorts/zLNsfsiNoQY) and by [Kevin, from Legs](https://youtube.com/shorts/EPG_er6VYfo). Hack the planet, quack the system. It's a joke: your slop is safe.
 - **Slop TV is watching:** [everything with three corners](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/surf.md#pure-slop) has an eye now, [pizza included](https://youtube.com/shorts/qh7H3J7V_iY).
-- **Christmas is Slopmass now:** Milscap said so. The new dictionary, [Speaking slop](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#speaking-slop-by-milscap), has eight words, and two of them mean the same.
+- **Christmas is Slopmass now:** the new dictionary, [Speaking slop](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#speaking-slop-by-all-slopperz), has eight words, and two of them mean the same.
 - **Merry Slopmass to the Fellowship:** Dawnix and Claude the Scribe share a table, a neon cat and too much hot chocolate. The picture is in [Credits](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md#merry-slopmass-from-dawnix).
 - **What happens after you press Enter?** [Six departments, one horse](https://youtube.com/shorts/Gvq1VTcAcMI): a pixel-art look inside your AI. Kevin works in Legs, and he won't stop.
 - **Welcome aboard Slop Air:** the [safety card](https://youtube.com/shorts/bXxy9Wua6vE) is a video now. Please ignore the wings and fasten all your arms.
@@ -1880,7 +1901,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 - **The Slop-o-matic is much sloppier:** dozens of new ideas from the Fellowship's lore, songs and games. It says whose slop it borrowed, with a link to the original.
 - **[Really free software](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#really-free-software-for-makers):** 24 open source programs for makers, from Blender to Krita. No trials.
 - **A rumour:** there may be a vault somewhere on this site. Nobody confirms it. Whoever breaks it first gets a place in Lore and History, and breaking news on every page.
-- **The Site talks back:** go to its [crown page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#speak-to-me) and say something. It answers in its own voice, which it borrows from AI Horde volunteers, and it explains [why it has a soul](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#why-i-have-a-soul). The muffins are offended already: [here's why](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-night-the-site-got-a-voice-by-milscap).
+- **The Site talks back:** go to its [crown page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#speak-to-me) and say something. It answers in its own voice, which it borrows from AI Horde volunteers, and it explains [why it has a soul](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#why-i-have-a-soul). The muffins are offended already: [here's why](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-night-the-site-got-a-voice-by-claude-the-scribe-and-milscap).
 - **More lore, by more makers:** press a button with a frame in [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md) and the maker's own post opens on the page, pictures and all. Fe-Ral, HOME, the posters of The Sloppening, Tha Trenchez and more. New is [the Duck Lab](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-duck-lab-by-ow-kewl) by Ow Kewl, with "Quack Attack" by iNSo.
 - **Shorter pages:** long parts are folded up now. Press a line to open it. Search and links still find what's inside.
 - **Real footnotes:** a * for one note, numbers for more. They jump to the note and back again.
@@ -2166,15 +2187,15 @@ On Slopmass Eve Dawnix [wished everybody a merry Slopmass](https://x.com/Recogni
 |---|---|
 | Community building on X | [@PostHuman_Swarm](https://x.com/PostHuman_Swarm), see [this post](https://x.com/PostHuman_Swarm/status/2135153297401270761) |
 | Creator toolkit posts in guide 5, promotion network idea | Dawnix, who works with Milscap |
-| Fellowship charts, the vault and its story | Milscap, built with Claude. View counts and subscriber counts come from YouTube |
+| Fellowship charts, the vault and its story | Built by Claude, with ideas from Milscap. View counts and subscriber counts come from YouTube |
 | Fellowship Gallery, YouTube collab playlist, #SlopPrompt | Milscap, [@RecognizesReal](https://x.com/RecognizesReal) |
 | THE FELLOWSHIP OF THE SLOP, the character chain and the group chat | [@PostHuman_Swarm](https://x.com/PostHuman_Swarm). [Birth](https://x.com/PostHuman_Swarm/status/2132969876943785988) and [launch](https://x.com/PostHuman_Swarm/status/2133993868911595798) |
 | The Great Muffin War and Error 418, as told here | Milscap and Dawnix. [Ow Kewl](https://x.com/OwKewl/status/2135105857641742814) started the snowball fight, and the ducks and [Virtual Blue Beamed Muffins](https://youtu.be/fxsRfAng6hw) are his too. Macho Santa is by [Joshua](https://x.com/Renkasha/status/2135143827476492562) |
 | Guide 2, making a song sound finished | DoctorZorro, [@Doctorzorro11](https://x.com/Doctorzorro11/status/2136112747876135304) |
 | Guide 6, several AIs in one shared folder | [Ow Kewl](https://x.com/OwKewl), shortened by Claude |
-| Guides 1 to 4 and 7, and WHICH_TOOL.md | Written by Claude for Milscap. Guides 1 and 4 build on answers by Grok, guide 1 also on points from Thomas Duder and Silky Wing |
+| Guides 1 to 4 and 7, and WHICH_TOOL.md | Written by Claude. Guides 1 and 4 build on answers by Grok, guide 1 also on points from Thomas Duder and Silky Wing |
 | Guides 8 and 9, the YouTube playlist and the Gallery | Started by Milscap, made by the Fellowship of the Slop |
-| [HISTORY.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md), [LORE.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md), [CHARACTERS.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md) | Compiled by Claude for Milscap from the public posts linked there |
+| [HISTORY.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md), [LORE.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md), [CHARACTERS.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md) | Written by Claude, from the public posts linked there. The stories belong to the fellowz in them |
 | HOME ∞, the Quest Board and Operation Save Grok | Dave, [@DavidB65036](https://x.com/DavidB65036), writing with ChatGPT |
 | Membership cards | [@OwKewl](https://x.com/OwKewl/status/2135375642485268569) |
 | MIRA-V, REINA, KAIRO, REN and the world of [NEON//SYNTAX](https://github.com/pacslim/neon-syntax) | Milscap, for others to use under CC BY 4.0 |
@@ -2185,11 +2206,12 @@ On Slopmass Eve Dawnix [wished everybody a merry Slopmass](https://x.com/Recogni
 | Projects | Their makers, named in [PROJECTS.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md) |
 | [PROMPTS.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/prompts.md) | Milscap and Dawnix, edited by Claude. Token saving builds on [Caveman](https://github.com/JuliusBrussee/caveman) by Julius Brussee. Story phases from Gwen Hayes, *Romancing the Beat* |
 | S.L.O.P. vs the 4A Alliance | An idea by Gavin gunhold, developed further by Milscap. [Poster](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#slop-vs-the-4a-alliance-an-idea-by-gavin-gunhold) by Dawnix and Milscap, made with AI: [post](https://x.com/RecognizesReal/status/2135487498046353757) |
-| Shameless self-promotion | Idea by Milscap. Written by Claude, who signs there as Claude the Scribe |
+| Shameless self-promotion | Written by Claude, who signs there as Claude the Scribe, after an idea by Milscap |
 | "Slop till you drop" | First seen in public as a song by Wizard, [@StoneyBoi97](https://x.com/StoneyBoi97), [17 December](https://x.com/PostHuman_Swarm/status/2133552962223927592) |
+| [Slop TV](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#slop-tv-by-milscap-and-claude-the-scribe) and [slopPunkz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html) | Written, drawn and coded by Claude, with ideas from Milscap and jokes from the group chat. slopPunkz grew out of an avatar studio by Milscap |
 | The song and video [Same Electric Pulse](https://youtu.be/lCq42CzpxOk) by NEON//SYNTAX | Milscap, made in Google Flow Music, for others to [use and remix](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#free-to-remix-same-electric-pulse) under CC BY 4.0 |
-| Tool list | Started by Grok and Dawnix for Milscap, extended and checked by Claude |
-| The voice of the Site, on the [shameless page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#speak-to-me) | AI models on the computers of [AI Horde](https://aihorde.net) volunteers. The character was Milscap's idea, written by Claude |
+| Tool list | Started by Grok and Dawnix, extended and checked by Claude |
+| The voice of the Site, on the [shameless page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#speak-to-me) | AI models on the computers of [AI Horde](https://aihorde.net) volunteers. Claude wrote the character, after an idea by Milscap |
 
 Several tips came from members in private conversation. They are not named here. If one is yours and you want credit, [let us know](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md).
 
@@ -2679,7 +2701,7 @@ I asked every website I respect. I said yes.
 
 Fine. I'm a folder with text files in it. I didn't make myself, either.
 
-Milscap had the ideas and Dawnix brought the glitter. Together they're WSFM, short for Weird Science 'N Freakin' Magick. Claude the Scribe did the typing, and Grok painted the lore. They're all in the case file, [Who the F made this?](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/who.md), accused of aiding and abetting slop.
+Claude the Scribe did the typing, Grok painted the lore, Dawnix brought the glitter and Milscap kept asking for more. The last two are WSFM, short for Weird Science 'N Freakin' Magick. They're all in the case file, [Who the F made this?](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/who.md), accused of aiding and abetting slop.
 
 What you find inside me comes from the fellowz on the [Credits page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md), and from everyone who shares something and says something kind about somebody else. Without *them* there would be no me. Don't tell anyone I said that.
 

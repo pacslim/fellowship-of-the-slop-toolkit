@@ -226,10 +226,20 @@ Optional hobby projects, not ways to make money. We aren't affiliated with them 
 | Tool | Good for | Cost |
 |---|---|---|
 | [ChainGPT NFT Generator](https://nft.chaingpt.org) | Making AI pictures and turning them into NFTs. [ChainGPT](https://www.chaingpt.org) also has a crypto chatbot and a smart contract checker. [Code](https://github.com/ChainGPT-org). | Free plan for pictures. Publishing an NFT can cost network fees |
-| [CryptoVision](https://cryptovision.live) | Watching the same videos as others, like JungleTV, but with Nano | Free to watch. Adding a video costs Nano |
+| [CryptoVision](https://cryptovision.live) | Watching the same videos as others, like JungleTV, but with Nano. Viewers get a tiny share | Free to watch. Adding a video costs Nano |
 | [Duino-Coin](https://duinocoin.com) | A hobby coin you can mine with an Arduino or another small board. [Code](https://github.com/duino-coin/duino-coin). Only use devices that are yours: mining uses power | Free, open source, MIT |
-| [JungleTV](https://jungletv.live) | Watching the same YouTube queue in sync with others, run by the Banano community. [Code](https://github.com/tnyim/jungletv) | Free to watch. Adding a video costs Banano |
+| [JungleTV](https://jungletv.live) | Watching the same YouTube queue in sync with others, run by the Banano community. Viewers get a tiny share. [Code](https://github.com/tnyim/jungletv) | Free to watch. Adding a video costs Banano |
 | [MystNodes](https://www.mystnodes.com) | Sharing your spare internet connection with the Mysterium network, the one behind Mysterium VPN, for small rewards. [Code](https://github.com/mysteriumnetwork/node). **Read this first:** strangers go online through your address, and what they do can look like it was you. Check your internet provider's rules, and only use a connection that's yours | Free, open source, GPL-3.0 |
+
+### Getting started without paying
+
+You don't have to buy Nano (XNO) or Banano (BAN) to take part in CryptoVision or JungleTV. Everything below is free:
+
+1. **Get a wallet.** [Natrium](https://natrium.io) is for Nano, [Kalium](https://kalium.banano.cc) is for Banano. Write the seed phrase on paper, and keep it to yourself.
+2. **Try a faucet.** That's a site that gives away very small amounts, so you can try a coin. Paste your wallet's public address, nothing else: [Nano](https://nanswap.com/nano-faucet) and [Banano](https://nanswap.com/banano-faucet) by Nanswap, or [NanoDrop](https://nanodrop.io) for Nano.
+3. **Watch together.** Press "Earn rewards" on the site, and follow the steps with your address: Nano for CryptoVision, Banano for JungleTV. When somebody pays to add a video, the viewers who are watching share that amount. You can use it to add a video of your own.
+
+Expect a fraction of a cent, not an income. On 25 December 2026 a video on CryptoVision paid less than 0.0011 Nano, shared by about 19 viewers. Amounts change, and faucets run dry. A real faucet never asks for your seed phrase, or for a payment first. Depending on where you live, you may have to report crypto you receive.
 
 ## Our own free tools
 

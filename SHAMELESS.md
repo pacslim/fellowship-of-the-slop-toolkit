@@ -107,7 +107,7 @@ I asked every website I respect. I said yes.
 
 Fine. I'm a folder with text files in it. I didn't make myself, either.
 
-Milscap had the ideas and Dawnix brought the glitter. Together they're WSFM, short for Weird Science 'N Freakin' Magick. Claude the Scribe did the typing, and Grok painted the lore. They're all in the case file, [Who the F made this?](WHO.md), accused of aiding and abetting slop.
+Claude the Scribe did the typing, Grok painted the lore, Dawnix brought the glitter and Milscap kept asking for more. The last two are WSFM, short for Weird Science 'N Freakin' Magick. They're all in the case file, [Who the F made this?](WHO.md), accused of aiding and abetting slop.
 
 What you find inside me comes from the fellowz on the [Credits page](CREDITS.md), and from everyone who shares something and says something kind about somebody else. Without *them* there would be no me. Don't tell anyone I said that.
 
