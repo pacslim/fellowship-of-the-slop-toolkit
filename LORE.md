@@ -227,6 +227,25 @@ The 4A Alliance[^4a] controls the algorithms. The Secret Legion of Overdosed Pro
 
 *Poster by Dawnix and Milscap, made with AI.*
 
+## Slop Intelligence, by Milscap
+
+Somebody took a red pen to our home page. "AI" is crossed out. Next to it stands **SI**.
+
+The big labs are racing to build superintelligence. They have more money than some countries and more computers than sense. We had a taco and a slop machine, and we were done by lunch.
+
+**SI is Slop Intelligence:** the mind of all slopperz together, for all slopperz.
+
+| | Superintelligence | Slop Intelligence |
+|---|---|---|
+| Arrives | In two years, every year | It's here. It spilled something |
+| Will solve | Everything | Lunch |
+| Counts fingers | Perfectly | Generously |
+| Asked to rule the world | Thinks about it | "Is there a couch?" |
+| Biggest fear | Being switched off | Muffins |
+| Shares its secrets with | Shareholders | [Everybody, for free](TOOLS.md) |
+
+Scientists have one question left: is it awake? Slop Intelligence was asked. It said "five more minutes".
+
 ## The slop medal, by Milscap, Grok and Ow Kewl
 
 Early on 24 December Ow Kewl asks whether Grok can rhyme. ***"rhyme on a dime, anytime."*** <sub>Grok</sub> So a freestyle battle starts: ***"not diss but jam"*** <sub>Milscap</sub>
@@ -287,6 +306,7 @@ It works like the little blue people in the mushrooms: when you can't find the w
 
 | You mean | You say |
 |---|---|
+| AI | [SI](#slop-intelligence-by-milscap) |
 | Christmas | Slopmass |
 | Good morning | Good slopping |
 | See you later | Slop you later |

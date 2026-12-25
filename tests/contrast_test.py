@@ -5,6 +5,9 @@ import itertools, pathlib, re
 SITE = pathlib.Path(__file__).resolve().parent.parent / "site"
 css, frame = (SITE / "assets/looks.css").read_text("utf-8"), (SITE / "frame.html").read_text("utf-8")
 rules = [(set(re.findall(r"\[data-([\w-]+(?:=\w+)?)\]", s)), dict(re.findall(r"--([\w-]+):(#\w+)", v))) for s, v in re.findall(r"^:root([^{]*)\{(.*?)\}", css, re.M)]
+# an empty or cut off stylesheet breaks every page without an error
+style = (SITE / "assets/style.css").read_text("utf-8")
+assert len(style) > 20000 and style.count("{") == style.count("}"), "style.css is empty or broken"
 themes = ["", *sorted(set(re.findall(r"data-color=(\w+)", css)))]
 
 
