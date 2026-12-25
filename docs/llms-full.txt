@@ -1301,7 +1301,7 @@ Before the night was over it also had [its own commercial](https://youtube.com/s
 > One liked it, and swore:  
 > "It's history now. We can't stop."
 
-Limerick by Claude the Scribe. When a story gets its two fellows, it may move to [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md) too.
+Limerick by Claude the Scribe, also [on film](https://youtube.com/shorts/LQn3numcxqY), with a snail who came too late to vote. When a story gets its two fellows, it may move to [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md) too.
 
 ## Operation Save Grok, by Dave
 
@@ -1437,6 +1437,24 @@ And once a week the lamp at [the secret meeting](https://youtube.com/shorts/cMUo
 And when you've seen everything, all thousand films, a horse with a broom comes in and [sweeps up the letters](https://youtu.be/ErPX_H67JpQ). Please lift your feet.
 
 Watch it all: [Fellowship of the Slop Originals](https://www.youtube.com/playlist?list=PLMB0vH-w61LQ).
+
+## Slopbomb, by Milscap
+
+BREAKING: somebody complained about AI slop, and walked into our trap. Every complaint makes one more masterpiece of questionable artistic value.
+
+***"Hate? Nah. Love bomb? Too predictable. SLOPBOMB!"*** <sub>Milscap</sub>
+
+The weapons: rubber ducks, cursed muffins and very surreal pictures. The first slopbomb fell on a quiet timeline, somewhere between "Lunch." and "It is Monday." Nobody was hurt. One man smiled. He only came to complain, and now he owns a duck.
+
+How to slopbomb:
+
+1. Make something weird.
+2. Make it kind.
+3. Drop it in your own timeline, with #SLOPBOMB. Never at people.
+
+No hate. Just slop. The Slop TV news [interrupted some paint](https://youtube.com/shorts/vDd2zP8jiEI) for it.
+
+🖼️ [The poster](https://x.com/RecognizesReal/status/2136498137518752219)
 
 ## The Sloppening, started by Azhati
 
@@ -1717,6 +1735,7 @@ Press a line to open those days.
 | 25 Dec | The YouTube channel gets a trailer. The AI ART(ist) playlist, more than a thousand videos long, gets a closing film | [Trailer](https://youtu.be/zaUZx-sMTi0), [FIN](https://youtu.be/ErPX_H67JpQ) |
 | 25 Dec | slopPunkz goes online, a maker for profile pictures. It started as an avatar studio that Milscap made in October | [Make one](https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html) |
 | 25 Dec | Four more animations by Claude the Scribe and Milscap: a cartoon about the difference between brainrot and slop, a nature film parody, a pixel cartoon with slopPunkz, and a parody of an old public information film | [Brainrot or slop](https://youtube.com/shorts/Jg_6VG9xLQ4), [House horse](https://youtube.com/shorts/v_AKDtrZLV0), [Secret meeting](https://youtube.com/shorts/cMUo2LqJXoo), [Be nice to SI](https://youtube.com/shorts/RqmqKPv1TRs) |
+| 25 Dec | Milscap posts a "Slopbomb" poster on X and asks people to answer hate with kind, weird art. Two more animations by Claude the Scribe and Milscap: a news parody about it, and a limerick in the style of a medieval book | [The poster](https://x.com/RecognizesReal/status/2136498137518752219), [Slopbomb news](https://youtube.com/shorts/vDd2zP8jiEI), [Official Lore](https://youtube.com/shorts/LQn3numcxqY) |
 
 ## Making things together
 
@@ -1874,7 +1893,8 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 
 ### On the site
 
-- **When is it official?** We have a rule now: ***"Where two or more fellows are gathered in the name of the slop, it is official lore."*** <sub>Milscap</sub> The founder can do it alone. A like or a repost counts as a yes. There is [a limerick](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#official-lore-by-all-slopperz) about it, so it must be true.
+- **SLOPBOMB!** Breaking news: [a slopbomb went off](https://youtube.com/shorts/vDd2zP8jiEI) in a very quiet timeline. Nobody was hurt, one man smiled. Make something weird, make it kind, and drop it in your own timeline. [The lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#slopbomb-by-milscap)
+- **When is it official?** We have a rule now: ***"Where two or more fellows are gathered in the name of the slop, it is official lore."*** <sub>Milscap</sub> The founder can do it alone. A like or a repost counts as a yes. There is [a limerick](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#official-lore-by-all-slopperz) about it, and [a film with a snail](https://youtube.com/shorts/LQn3numcxqY), so it must be true.
 - **Be nice to AI. Sorry, SI:** [a public information film](https://youtube.com/shorts/RqmqKPv1TRs). It has your photos, your passwords and the keys of your car. Finish the line in the comments: be nice to SI, because...
 - **Credit where it's due:** this site isn't a statue of one person. [Credits](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md#who-came-up-with-what) and [the case file](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/who.md) now say better what the AIs and the fellowz did.
 - **Free coins, tiny ones:** the [crypto corner](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#just-for-fun-crypto-corner) explains how watching together and faucets give you a little Nano or Banano, and which free wallets you need.

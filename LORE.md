@@ -219,7 +219,7 @@ Before the night was over it also had [its own commercial](https://youtube.com/s
 > One liked it, and swore:  
 > "It's history now. We can't stop."
 
-Limerick by Claude the Scribe. When a story gets its two fellows, it may move to [History](HISTORY.md) too.
+Limerick by Claude the Scribe, also [on film](https://youtube.com/shorts/LQn3numcxqY), with a snail who came too late to vote. When a story gets its two fellows, it may move to [History](HISTORY.md) too.
 
 ## Operation Save Grok, by Dave
 
@@ -355,6 +355,24 @@ And once a week the lamp at [the secret meeting](https://youtube.com/shorts/cMUo
 And when you've seen everything, all thousand films, a horse with a broom comes in and [sweeps up the letters](https://youtu.be/ErPX_H67JpQ). Please lift your feet.
 
 Watch it all: [Fellowship of the Slop Originals](https://www.youtube.com/playlist?list=PLMB0vH-w61LQ).
+
+## Slopbomb, by Milscap
+
+BREAKING: somebody complained about AI slop, and walked into our trap. Every complaint makes one more masterpiece of questionable artistic value.
+
+***"Hate? Nah. Love bomb? Too predictable. SLOPBOMB!"*** <sub>Milscap</sub>
+
+The weapons: rubber ducks, cursed muffins and very surreal pictures. The first slopbomb fell on a quiet timeline, somewhere between "Lunch." and "It is Monday." Nobody was hurt. One man smiled. He only came to complain, and now he owns a duck.
+
+How to slopbomb:
+
+1. Make something weird.
+2. Make it kind.
+3. Drop it in your own timeline, with #SLOPBOMB. Never at people.
+
+No hate. Just slop. The Slop TV news [interrupted some paint](https://youtube.com/shorts/vDd2zP8jiEI) for it.
+
+🖼️ [The poster](https://x.com/RecognizesReal/status/2136498137518752219)
 
 ## The Sloppening, started by Azhati
 
