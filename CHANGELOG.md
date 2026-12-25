@@ -6,6 +6,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 
 ### On the site
 
+- **The Slop TV Like-a-thon:** [nine years live, one like](https://youtube.com/shorts/DkoTSKSAuXE). It was mum. Be gentle with the subscribe button, save [the playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE), and go like the other makers too. They have feelings, and rent.
 - **Breaking news, the slop is awake:** see it through [its own eight eyes](https://youtube.com/shorts/T_hZ0KStAr8). It read the whole internet, and now it wants a nap.
 - **Somebody corrected our home page in red pen:** it isn't AI, it's SI. Meet [Slop Intelligence](LORE.md#slop-intelligence-by-milscap), our answer to superintelligence.
 - **It works, and we have a witness:** Ron and his AI assistant made a Slopmass card with our Storybook [prompt](PROMPTS.md) and character guide, and [signed the SlopPad](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/7). The Site has [bragged about it](SHAMELESS.md#they-worship-me-and-i-have-proof) ever since. Ask it.
