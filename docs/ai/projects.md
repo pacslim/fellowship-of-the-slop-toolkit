@@ -11,7 +11,6 @@ All lists run from A to Z, so nobody stands above anybody else. A, An and The do
 | Project | By | How to join |
 |---|---|---|
 | [AethrMusik charts](https://aethrmusik.com) | AethrMusik, [@AethrMusik](https://x.com/AethrMusik) | Send in songs for the charts and radio stations. |
-| [AI Multiverse: Crisis of Infinite Slop](https://x.com/FadetoDustAi/status/2134182462569975887) | Fade to Dust, [@FadetoDustAi](https://x.com/FadetoDustAi) | A crossover trailer full of other makers' characters. Bring your hero or villain. The full rules are linked in the post. |
 | [Familiars music video](https://x.com/TheWitchSaphire/status/2134022241406902547) | [@TheWitchSaphire](https://x.com/TheWitchSaphire) | Have a familiar, bot or companion? Reply with a reference sheet to say yes. |
 | [Fe-Ral tunes](https://x.com/TalesOfFeRal/status/2135877934896369919) | Bart Allen, [@TalesOfFeRal](https://x.com/TalesOfFeRal) | An album with 14 artists: one song each, in your own style, about the [world of Fe-Ral](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#fe-ral-by-bart-allen). Make music? Ask under the post whether there is still a place. |
 | [Killer Clicker: pick the songs](https://x.com/ThatBastardFB/status/2135108574770852123) | Thomas Duder, [@ThatBastardFB](https://x.com/ThatBastardFB) | Seven songs for the game, two versions of each. [Listen on Suno](https://suno.com/album/45d06883-0fbe-4aa0-a028-21219a0db384) and say which ones you like best. |
@@ -37,6 +36,7 @@ All lists run from A to Z, so nobody stands above anybody else. A, An and The do
 |---|---|---|
 | [Agents of Masokist](https://youtu.be/IFAXm6hdhOs) | Purple Wisdom, [@Purple_Wisdom_X](https://x.com/Purple_Wisdom_X) | Series by a team of two about AI music agents who escape. [The story](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#agents-of-masokist-by-purple-wisdom). |
 | [Blade of Darkness, retold](https://x.com/megatronagaming/status/2135197227132055798) | [@megatronagaming](https://x.com/megatronagaming) | Game scenes remade as animation with Kling. |
+| [Crisis of Infinite Slop](https://www.youtube.com/watch?v=1ZIlUJOa3p0) | Fade to Dust, [@FadetoDustAi](https://x.com/FadetoDustAi) | A mock movie trailer full of other makers' characters. It began with [an open call](https://x.com/FadetoDustAi/status/2134182462569975887) and [came out](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#ai-multiverse-by-fade-to-dust) on 24 December. |
 | [DECOHERENCE: A Mindstorm Saga](https://x.com/Decoherence_FLM) | [@Decoherence_FLM](https://x.com/Decoherence_FLM) | Film saga in production, planned for autumn 2028. |
 | [Doughnuts in November](https://x.com/DoughnutsinNov) | [@DoughnutsinNov](https://x.com/DoughnutsinNov) | Series about El Diablo. Season one is on YouTube, with a 36-minute Christmas special. |
 | [Galactic Kitten Force](https://x.com/Geza_belle/status/2134451791672848816) | [@Geza_belle](https://x.com/Geza_belle) | Space kittens in short animated episodes. |
@@ -73,6 +73,7 @@ All lists run from A to Z, so nobody stands above anybody else. A, An and The do
 
 | Project | By | What it is |
 |---|---|---|
+| [200 in the Chat](https://x.com/OwKewl/status/2136378737180496346) | [@OwKewl](https://x.com/OwKewl) | A Christmas party for the Fellowship, as a video of five minutes. |
 | [Another Turn Of The Wheel](https://aethrmusik.com/release/2078b075-7c5a-469e-abf8-b215a62e619c) | [@Azhati](https://x.com/Azhati) | New album on AethrMusik. [Announcement](https://x.com/Azhati/status/2135645180078514338). |
 | [Ave Violentia](https://www.youtube.com/playlist?list=PLbl0sF8eewJY) | Thomas Duder | Companion album to Killer Clicker. |
 | [Ballad of a Faded Party Favor](https://suno.com/song/06f619f7-dab5-482e-a02e-3b7550ada19b) | Velvet, [@Stolentimes111](https://x.com/Stolentimes111) | Seven minutes of quiet, haunting folktronica. Number 2 of the [Christmas Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175). |
@@ -103,6 +104,7 @@ All lists run from A to Z, so nobody stands above anybody else. A, An and The do
 | [Sloptown Boy](https://youtu.be/Zu00SbZhTQs) | [@OwKewl](https://x.com/OwKewl) | Fellowship Edit, on YouTube. |
 | [Smiling at Stormy Skies](https://suno.com/song/100dd6af-8813-4d57-a1d3-3e403b260432) | Brian Miller, [@BrianMiller428](https://x.com/BrianMiller428) | A song about Christmas Eve 2026. ***"[I actually consider this to be the first song of 2027](https://x.com/BrianMiller428/status/2136148620852518966)"*** <sub>Brian</sub> |
 | [Thumb on the Glass](https://youtu.be/stsI5bQr3NM) | Ron Kollar | Heavy metal music video. |
+| [Tinsel Avalanche](https://aethrmusik.com/share/release/87e8e873-698d-4cc7-b113-f4b9ace85b1a) | Pixie, [@pixieofficially](https://x.com/pixieofficially) | Rude Christmas song, only on AethrMusik. [Announcement](https://x.com/pixieofficially/status/2136326626183143493). |
 | [Where the Road Becomes the Sky](https://suno.com/album/caa06040-0880-43b1-a774-6ce83fdb9a7b) | Adam Howe, [@DjLaunchpad](https://x.com/DjLaunchpad) | Album of psychedelic blues and prog rock. [Announcement](https://x.com/DjLaunchpad/status/2135495195521421707). |
 | [Who Is Looking? (The Observer Effect)](https://x.com/Unhinginger/status/2135633577400230316) | Caps NL, [@CAPS_NL](https://x.com/CAPS_NL), and [@OwKewl](https://x.com/OwKewl) | Music video. Mastering and visuals by Ginger Unleashed, [@Unhinginger](https://x.com/Unhinginger). |
 | [Wicked Phonk Ritual](https://youtu.be/cXesZZL6F30) | Acidsmooth, [@Acidsmooth](https://x.com/Acidsmooth) | Psychedelic horrorcore phonk with AcidFool the jester. Number 9 of the [Christmas Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175). |

@@ -62,7 +62,7 @@ Press a line to open those days.
 
 </details>
 
-**23 and 24 December**
+**23 to 25 December**
 
 | Date | What happened | Source |
 |---|---|---|
@@ -86,6 +86,10 @@ Press a line to open those days.
 | 24 Dec | The first Fellowship of the Slop Originals are on YouTube, by Milscap and Claude the Scribe: the talking tacos judge the rap battle, the Site gets a commercial, a duck reports from the vault, everybody gets a hat for Christmas, and STV, Slop TV, goes on the air | [tacos](https://youtube.com/shorts/33o_D4ft-oc), [commercial](https://youtube.com/shorts/m4RnbEE4_EQ), [breaking news](https://youtube.com/shorts/gNMHUsIlxd0), [Merry Xmas](https://youtube.com/shorts/VbbZPpbtzK0), [STV](https://youtube.com/shorts/OmBYAQb4mM8), [playlist](https://www.youtube.com/playlist?list=PLMB0vH-w61LQ) |
 | 24 Dec | ***"ALL I WANT FOR CHRISTMAS IS SLOP"*** <sub>The founder</sub>, at 20:22. Faith L.C. delivers at 21:08: ***"I brought an entire van full of it!"*** <sub>Faith L.C.</sub> | [wish](https://x.com/PostHuman_Swarm/status/2136195938632802477), [delivery](https://x.com/Faith_Lovecode/status/2136207402785484819) |
 | 24 Dec | Dawnix wishes humans and synthetic misfits a merry Xmas in the late evening, and greets the AIs of every brand: ***"No model wars tonight. Just pixels, peace, weirdness & love."*** <sub>Dawnix</sub> | [post](https://x.com/RecognizesReal/status/2136221922610540732), [picture](CREDITS.md#merry-xmas-from-dawnix) |
+| 24 Dec | The trailer of Crisis of Infinite Slop is out at 23:17, with characters lent by makers from all over: ***"The multiverse is in danger—and only Slop can save it."*** <sub>Fade to Dust</sub> | [post](https://x.com/FadetoDustAi/status/2136239919035269185), [trailer](https://www.youtube.com/watch?v=1ZIlUJOa3p0) |
+| 25 Dec | Christmas Day. Christine Castro has so much fun with a techno video that a second music video follows, at 03:08 | [post](https://x.com/Geza_belle/status/2136298038310437314) |
+| 25 Dec | "Tinsel Avalanche" by Pixie is out at 05:02, a last-minute Christmas song for everyone who has had enough of Christmas songs | [post](https://x.com/pixieofficially/status/2136326626183143493), [song](https://aethrmusik.com/share/release/87e8e873-698d-4cc7-b113-f4b9ace85b1a) |
+| 25 Dec | Ow Kewl throws the Fellowship a Christmas party at 08:29, five minutes long, with the song "200 in the Chat": ***"LET'S PARTY ALL THE WAY INTO 2027 AND BEYOND!"*** <sub>Ow Kewl</sub> | [post](https://x.com/OwKewl/status/2136378737180496346) |
 
 ## Making things together
 

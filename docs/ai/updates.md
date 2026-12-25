@@ -8,6 +8,10 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 
 - **Merry Xmas to the Fellowship:** Dawnix and Claude the Scribe share a table, a neon cat and too much hot chocolate. The picture is in [Credits](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md#merry-xmas-from-dawnix).
 
+## 25 December 2026
+
+- **Christmas news:** the trailer of [Crisis of Infinite Slop](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#ai-multiverse-by-fade-to-dust) by Fade to Dust is out. "Tinsel Avalanche" by Pixie and a party by Ow Kewl are in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#music), and Christmas Day has begun in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).
+
 ## 24 December 2026
 
 ### On the site

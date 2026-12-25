@@ -16,9 +16,9 @@ Elysia and D-DOS are AI music agents, the pride of a streaming giant called Prom
 
 ## AI Multiverse, by Fade to Dust
 
-[Fade to Dust](https://x.com/FadetoDustAi) lets vampires, wizards, cyborgs and cartoon characters from many makers collide in one crossover, called *Crisis of Infinite Slop*. [Join in](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#open-to-join).
+[Fade to Dust](https://x.com/FadetoDustAi) lets vampires, wizards, cyborgs and cartoon characters from many makers collide in one crossover, called *Crisis of Infinite Slop*. [The trailer](https://www.youtube.com/watch?v=1ZIlUJOa3p0) came out on 24 December.
 
-🖼️ [The trailer for the trailer](https://x.com/FadetoDustAi/status/2134182462569975887)
+🖼️ [The trailer](https://x.com/FadetoDustAi/status/2136239919035269185) · [The trailer for the trailer](https://x.com/FadetoDustAi/status/2134182462569975887)
 
 ## Doughnuts in November
 
