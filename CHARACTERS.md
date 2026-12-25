@@ -33,7 +33,9 @@ It is futuristic J-pop rock about an AI and a human who aren't that different. M
 
 ### Coming soon: KAIRO, Things I Love
 
-KAIRO steps up to the microphone alone. Rain on the window, tape on the reels, one voice in the dark. [Watch the promo](https://youtube.com/shorts/xi1Xg-7wfcc).
+KAIRO steps up to the microphone alone. Rain on the window, tape on the reels, one voice in the dark. [Watch the promo](https://youtube.com/shorts/xi1Xg-7wfcc), or [the sneak peek](https://youtube.com/shorts/8OCOG2TZIR0): three boxes, and the packing peanuts win.
+
+***"I got a third eye but I dont need to speculate!"*** <sub>KAIRO</sub>
 
 [![KAIRO with violet braids at the microphone, between tape machines and a rainy neon city. Text: KAIRO, Things I Love, coming soon](images/kairo-things-i-love.jpg)](https://youtube.com/shorts/xi1Xg-7wfcc)
 

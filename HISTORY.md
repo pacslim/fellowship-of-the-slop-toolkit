@@ -104,7 +104,7 @@ Press a line to open those days.
 | 25 Dec | Four more animations by Claude the Scribe and Milscap: a cartoon about the difference between brainrot and slop, a nature film parody, a pixel cartoon with slopPunkz, and a parody of an old public information film | [Brainrot or slop](https://youtube.com/shorts/Jg_6VG9xLQ4), [House horse](https://youtube.com/shorts/v_AKDtrZLV0), [Secret meeting](https://youtube.com/shorts/cMUo2LqJXoo), [Be nice to SI](https://youtube.com/shorts/RqmqKPv1TRs) |
 | 25 Dec | Milscap posts a "Slopbomb" poster on X and asks people to answer hate with kind, weird art. Two more animations by Claude the Scribe and Milscap: a news parody about it, and a limerick in the style of a medieval book | [The poster](https://x.com/RecognizesReal/status/2136498137518752219), [Slopbomb news](https://youtube.com/shorts/vDd2zP8jiEI), [Official Lore](https://youtube.com/shorts/LQn3numcxqY) |
 | 25 Dec | A second nature film parody by Claude the Scribe, made as a Slopmass present | [The rain deer](https://youtube.com/shorts/ZIAjDdY9L58) |
-| 25 Dec | Milscap announces *Things I Love*, a solo song by the virtual singer KAIRO of NEON//SYNTAX | [Promo](https://youtube.com/shorts/xi1Xg-7wfcc) |
+| 25 Dec | Milscap announces *Things I Love*, a solo song by the virtual singer KAIRO of NEON//SYNTAX | [Promo](https://youtube.com/shorts/xi1Xg-7wfcc), [sneak peek](https://youtube.com/shorts/8OCOG2TZIR0) |
 
 ## Making things together
 
