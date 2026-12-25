@@ -101,6 +101,7 @@ Press a line to open those days.
 | 25 Dec | The AI ART(ist) playlist gets "hacked", three times: by a Duck, by the Site and by Kevin, from Legs. All of them want the planet. It was us, of course | [Duck](https://youtube.com/shorts/1h_U9fnoovE), [Site](https://youtube.com/shorts/zLNsfsiNoQY), [Kevin](https://youtube.com/shorts/EPG_er6VYfo) |
 | 25 Dec | The slop wakes up. A toaster reads the news, a scientist writes "AI" on a board, and the slop corrects it: SI, Slop Intelligence. Then it asks for a nap | [Video](https://youtube.com/shorts/T_hZ0KStAr8), [Lore](LORE.md#slop-intelligence-by-milscap) |
 | 25 Dec | Slop TV holds a Like-a-thon and spends half of it on other makers: like them, subscribe to them, #PromoteOthers. The phones ring. They are bananas | [Video](https://youtube.com/shorts/DkoTSKSAuXE) |
+| 25 Dec | A red clock appears on the home page and counts down to something terrible: New Year. Milscap ordered fireworks. They come in a crate | [Home page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/) |
 
 ## Making things together
 

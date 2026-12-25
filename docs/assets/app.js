@@ -168,6 +168,7 @@ const proofOf = async (words, name) => {
 };
 
 function initPage() {
+  if ($('[data-doom]')) doom($('[data-doom]'), () => calm());
   if (calm()) $$('#main video').forEach(v => v.pause());
   $$('#main table').forEach(tableParts);
   $$('.doc pre').forEach(p => {

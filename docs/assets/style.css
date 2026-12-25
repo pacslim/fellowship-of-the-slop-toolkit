@@ -330,3 +330,24 @@ footer{padding-bottom:0}footer::after{content:"";display:block;height:40px;clip-
 .breaking[hidden]{display:none}.breaking p{margin:0}.breaking b{color:var(--slime);margin-right:.5rem}
 /* submit your slop */
 .feed select,.feed input:not([type=checkbox]),.feed textarea{width:100%}.feed .tick{display:flex;gap:.6rem;align-items:center}
+/* the countdown on the home page (doom.js): it looks like the end of the world, it is New Year */
+.doom{position:relative;overflow:hidden;margin:2rem 0;padding:0 1rem;text-align:center;background:#0b0508;color:#ffe9e4;border:3px solid #ff3b2f;border-radius:14px}
+.doom h2{margin:1.1rem 0 .4rem;border:0;font:clamp(1.7rem,7vw,3.2rem)/1.1 var(--head);color:#ff6a5c;letter-spacing:.06em}
+.siren{height:16px;margin:0 -1rem;background:repeating-linear-gradient(-45deg,#ffd400 0 16px,#14100a 16px 32px)}
+.clock{display:flex;justify-content:center;gap:clamp(.4rem,2vw,1rem);margin:1rem 0}
+.clock span{flex:0 1 7rem;padding:.4rem .2rem .5rem;background:#000;border:2px solid #7a1c16;border-radius:8px;font-size:.85rem;color:#ffb3aa}
+.clock b{display:block;font:700 clamp(2rem,10vw,4.2rem)/1.1 ui-monospace,Consolas,monospace;color:#ff5a4d;text-shadow:0 0 18px #ff2a1c}
+.doom .rumour{min-height:3.4em;margin:.4rem auto;max-width:34rem}
+.doom details{margin:0 auto 1.1rem;max-width:34rem;background:none;border-color:#7a1c16}.doom summary{color:#ffd400}
+.only-heard{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.doom.soon{animation:doom 2.4s ease-in-out infinite}@keyframes doom{50%{border-color:#7a1c16}}
+.doom.open{border-color:var(--goo);background:#0d0a24}.doom.open h2{color:var(--goo);letter-spacing:0}.doom.open .small{color:#c9c2ea}
+.yard{position:relative;height:24rem;margin:0 -1rem;border-bottom:8px solid #3a2614}
+.yard canvas{position:absolute;inset:0;width:100%;height:100%}
+.crate{position:absolute;left:50%;bottom:0;width:17rem;margin-left:-8.5rem}
+.push{position:relative;z-index:1;display:block;width:6.4rem;margin:0 auto -4px;padding:.8rem 0 .5rem;border:4px solid #1a1206;border-bottom-width:9px;border-radius:3.2rem 3.2rem .5rem .5rem;background:radial-gradient(circle at 35% 25%,#ff6b5e,#c4160a 70%);color:#fff;font:700 1.25rem/1.2 var(--head)}
+.push:hover{border-color:#1a1206;filter:brightness(1.12)}.push:active{transform:translateY(5px);border-bottom-width:4px;margin-bottom:1px}
+.wood{position:relative;height:9.5rem;padding:.9rem .5rem;border:5px solid #1a1206;background:linear-gradient(#0000 47px,#1a1206 47px 50px,#0000 50px 82px,#1a1206 82px 85px,#0000 85px),linear-gradient(90deg,#b97b3a,#d79a52 40%,#b97b3a);color:#1a1206;line-height:1.2}
+.wood b{display:block;margin-top:-.35rem;font:2.5rem/1 var(--head);transform:rotate(-3deg)}.wood i{display:block;margin:.7rem 0 1rem;font:700 1rem/1 ui-monospace,Consolas,monospace}.wood small{display:block;width:8rem;margin:auto;font-size:.72rem;font-weight:700}
+.wood svg,.wood img{position:absolute;bottom:.3rem;width:3.7rem}.wood svg{left:.2rem;transform:rotate(-7deg)}.wood img{right:.3rem;bottom:.2rem;width:2.7rem;height:auto;transform:rotate(8deg)}
+.falls{animation:falls 1.3s cubic-bezier(.5,0,.9,.6)}@keyframes falls{0%{transform:translateY(-30rem) rotate(-14deg)}62%{transform:none}76%{transform:translateY(-2.4rem) rotate(4deg)}90%{transform:none}95%{transform:translateY(-.5rem)}}
