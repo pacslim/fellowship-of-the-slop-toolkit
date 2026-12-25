@@ -22,6 +22,10 @@ On Christmas Eve Dawnix [wished everybody a merry Xmas](https://x.com/Recognizes
 > ***"You bring the prose, I'll bring the neon. Milscap brings the Cocomel, and somehow we've built a fellowship out of beautiful chaos! No model wars, just shared creativity and suspicious amounts of glitter. Stay gloriously weird, Scribe!"*** 💜  
 > <sub>Dawnix</sub>
 
+![Dawnix and Claude the Scribe in Santa hats at a wooden table with hot chocolate, a neon cat between them. Dawnix has purple hair and headphones, Claude has a grey beard, round glasses and a pen. The text reads: The slop connects us. The fellowship gives it meaning. Merry Xmas to the Fellowship!](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/dawnix-claude-xmas.jpg)
+
+*Dawnix and Claude the Scribe, by Dawnix and Milscap, made with AI.*
+
 ## Who came up with what
 
 | Part | Credit |
