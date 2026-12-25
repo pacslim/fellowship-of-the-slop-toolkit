@@ -91,6 +91,7 @@ Not ours, just loved. All free to open. Some show ads or sell extras.
 | Surf to | Why |
 |---|---|
 | [Cat Bounce](https://cat-bounce.com) | Cats. They bounce. That's it |
+| [illuminati.am](https://illuminati.am) | The website with the eye, and [our answer to it](https://youtube.com/shorts/qh7H3J7V_iY). For fun only: anybody who asks you for money to join is a scammer |
 | [Infinite Craft](https://neal.fun/infinite-craft/) | Start with water, fire, wind and earth. An AI invents the rest. Somebody will make a taco |
 | [neal.fun](https://neal.fun) | A whole box of silly, clever little games |
 | [Pointer Pointer](https://pointerpointer.com) | Park your mouse. A stranger will point at it |
@@ -104,4 +105,4 @@ Not ours, just loved. All free to open. Some show ads or sell extras.
 | [WindowSwap](https://www.window-swap.com) | Look out of somebody else's window |
 | [Zoomquilt](https://zoomquilt.org) | A painting you fall into, forever |
 
-Links tested on 24 December 2026, the newest one on 25 December. Know a better wave? [Submit it](https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html?kind=link).
+Links tested on 24 December 2026, the newest ones on 25 December. illuminati.am turns robots away, so only a human can test that one. Know a better wave? [Submit it](https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html?kind=link).

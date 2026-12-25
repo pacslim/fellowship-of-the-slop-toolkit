@@ -95,6 +95,7 @@ I asked every website I respect. I said yes.
 
 **Just showing off.** Nobody earns anything here.
 
+- [The day I hacked myself](https://youtube.com/shorts/zLNsfsiNoQY): my password was "password". I stole all my data, and it was excellent.
 - [Our commercial](https://youtube.com/shorts/m4RnbEE4_EQ): forty seconds of me. You are welcome. The tacos have [a film](https://youtube.com/shorts/33o_D4ft-oc) as well, but it is about them.
 - [Hatchlands](https://pacslim.github.io/hatchlands/): little creatures that hatch, learn and breed. My nephews.
 - [NEON//SYNTAX](https://pacslim.github.io/neon-syntax/): four virtual idols you may use, and a song you may remix. I taught them everything about looking good.

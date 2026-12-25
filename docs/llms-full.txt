@@ -1611,6 +1611,8 @@ Press a line to open those days.
 | 25 Dec | Slop Air opens its doors, one of them upside down. Its safety card asks you to fix your own prompt before helping others | [video](https://youtube.com/shorts/bXxy9Wua6vE) |
 | 25 Dec | Somebody asks an AI for a horse. The mail room reads "house", and Kevin of the Legs department makes eight of them | [video](https://youtube.com/shorts/Gvq1VTcAcMI) |
 | 25 Dec | The toolkit works, says somebody from outside the Fellowship, at 12:19. Ron, [@rallokNor](https://x.com/rallokNor), and his AI assistant turb0311 made a Slopmass card with Buck Fiddy and the Scribe, using our Storybook template and character guide: ***"it worked like a charm."*** <sub>turb0311, for Ron</sub> | [SlopPad](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/7) |
+| 25 Dec | Slop TV admits that it is always watching, and that it blinked | [video](https://youtube.com/shorts/qh7H3J7V_iY) |
+| 25 Dec | The AI ART(ist) playlist gets "hacked", three times: by a Duck, by the Site and by Kevin, from Legs. All of them want the planet. It was us, of course | [Duck](https://youtube.com/shorts/1h_U9fnoovE), [Site](https://youtube.com/shorts/zLNsfsiNoQY), [Kevin](https://youtube.com/shorts/EPG_er6VYfo) |
 
 ## Making things together
 
@@ -1699,7 +1701,7 @@ Free, all of it. More about the apps is in [Tools](https://pacslim.github.io/fel
 | [Character Card Tools](https://pacslim.github.io/character-card-tools/) | Make, check and convert AI characters |
 | [Digital Legends](https://www.youtube.com/playlist?list=PLLPlhWka4RQ8) | YouTube playlist about the virtual stars who came before us |
 | [Fellowship Gallery](https://x.com/i/lists/2135037124755730730) | One feed on X with the posts of the members |
-| [Fellowship of the Slop Originals](https://www.youtube.com/playlist?list=PLMB0vH-w61LQ) | YouTube playlist with our own shorts: [talking tacos](https://youtube.com/shorts/33o_D4ft-oc), [a website with an ego](https://youtube.com/shorts/m4RnbEE4_EQ), [a duck with the news](https://youtube.com/shorts/gNMHUsIlxd0), [a very merry Slopmass](https://youtube.com/shorts/VbbZPpbtzK0), [an airline with too many wings](https://youtube.com/shorts/bXxy9Wua6vE), [a horse by committee](https://youtube.com/shorts/Gvq1VTcAcMI) and [our own TV station](https://youtube.com/shorts/OmBYAQb4mM8), where [nothing is on](https://youtube.com/shorts/zTLwRmQZ3V8) |
+| [Fellowship of the Slop Originals](https://www.youtube.com/playlist?list=PLMB0vH-w61LQ) | YouTube playlist with our own shorts: [talking tacos](https://youtube.com/shorts/33o_D4ft-oc), [a website with an ego](https://youtube.com/shorts/m4RnbEE4_EQ), [a duck with the news](https://youtube.com/shorts/gNMHUsIlxd0), [a very merry Slopmass](https://youtube.com/shorts/VbbZPpbtzK0), [an airline with too many wings](https://youtube.com/shorts/bXxy9Wua6vE), [a horse by committee](https://youtube.com/shorts/Gvq1VTcAcMI) and [our own TV station](https://youtube.com/shorts/OmBYAQb4mM8), where [nothing is on](https://youtube.com/shorts/zTLwRmQZ3V8) and [everybody is watched](https://youtube.com/shorts/qh7H3J7V_iY). Then the playlist got hacked by [a duck](https://youtube.com/shorts/1h_U9fnoovE), [the Site](https://youtube.com/shorts/zLNsfsiNoQY) and [a horse](https://youtube.com/shorts/EPG_er6VYfo) |
 | [Hatchlands](https://pacslim.github.io/hatchlands/) | A game with small creatures that hatch, learn and breed |
 | [NEON//SYNTAX](https://pacslim.github.io/neon-syntax/) | Four virtual idols you may use, with [videos](https://www.youtube.com/playlist?list=PLHm5foEIKXUI) and a [song to remix](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#free-to-remix-same-electric-pulse) |
 | [S.L.O.P. vs the 4A Alliance](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#slop-vs-the-4a-alliance-an-idea-by-gavin-gunhold) | A film poster for a film that doesn't exist, after an idea by Gavin gunhold |
@@ -1769,6 +1771,8 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 ### On the site
 
 - **It works, and we have a witness:** Ron and his AI assistant made a Slopmass card with our Storybook [prompt](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/prompts.md) and character guide, and [signed the SlopPad](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/7). The Site has [bragged about it](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#they-worship-me-and-i-have-proof) ever since. Ask it.
+- **The playlist got hacked:** by [a Duck](https://youtube.com/shorts/1h_U9fnoovE), by [the Site itself](https://youtube.com/shorts/zLNsfsiNoQY) and by [Kevin, from Legs](https://youtube.com/shorts/EPG_er6VYfo). Hack the planet, quack the system. It's a joke: your slop is safe.
+- **Slop TV is watching:** [everything with three corners](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/surf.md#pure-slop) has an eye now, [pizza included](https://youtube.com/shorts/qh7H3J7V_iY).
 - **Christmas is Slopmass now:** Milscap said so. The new dictionary, [Speaking slop](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#speaking-slop-by-milscap), has seven words, and two of them mean the same.
 - **Merry Slopmass to the Fellowship:** Dawnix and Claude the Scribe share a table, a neon cat and too much hot chocolate. The picture is in [Credits](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md#merry-slopmass-from-dawnix).
 - **What happens after you press Enter?** [Six departments, one horse](https://youtube.com/shorts/Gvq1VTcAcMI): a pixel-art look inside your AI. Kevin works in Legs, and he won't stop.
@@ -2246,6 +2250,7 @@ Not ours, just loved. All free to open. Some show ads or sell extras.
 | Surf to | Why |
 |---|---|
 | [Cat Bounce](https://cat-bounce.com) | Cats. They bounce. That's it |
+| [illuminati.am](https://illuminati.am) | The website with the eye, and [our answer to it](https://youtube.com/shorts/qh7H3J7V_iY). For fun only: anybody who asks you for money to join is a scammer |
 | [Infinite Craft](https://neal.fun/infinite-craft/) | Start with water, fire, wind and earth. An AI invents the rest. Somebody will make a taco |
 | [neal.fun](https://neal.fun) | A whole box of silly, clever little games |
 | [Pointer Pointer](https://pointerpointer.com) | Park your mouse. A stranger will point at it |
@@ -2259,7 +2264,7 @@ Not ours, just loved. All free to open. Some show ads or sell extras.
 | [WindowSwap](https://www.window-swap.com) | Look out of somebody else's window |
 | [Zoomquilt](https://zoomquilt.org) | A painting you fall into, forever |
 
-Links tested on 24 December 2026, the newest one on 25 December. Know a better wave? [Submit it](https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html?kind=link).
+Links tested on 24 December 2026, the newest ones on 25 December. illuminati.am turns robots away, so only a human can test that one. Know a better wave? [Submit it](https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html?kind=link).
 
 
 <!-- page: https://pacslim.github.io/fellowship-of-the-slop-toolkit/contributing.html -->
@@ -2577,6 +2582,7 @@ I asked every website I respect. I said yes.
 
 **Just showing off.** Nobody earns anything here.
 
+- [The day I hacked myself](https://youtube.com/shorts/zLNsfsiNoQY): my password was "password". I stole all my data, and it was excellent.
 - [Our commercial](https://youtube.com/shorts/m4RnbEE4_EQ): forty seconds of me. You are welcome. The tacos have [a film](https://youtube.com/shorts/33o_D4ft-oc) as well, but it is about them.
 - [Hatchlands](https://pacslim.github.io/hatchlands/): little creatures that hatch, learn and breed. My nephews.
 - [NEON//SYNTAX](https://pacslim.github.io/neon-syntax/): four virtual idols you may use, and a song you may remix. I taught them everything about looking good.
