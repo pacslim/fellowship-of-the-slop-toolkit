@@ -1610,6 +1610,7 @@ Press a line to open those days.
 | 25 Dec | Nothing is on, says STV, Slop TV, and it still brings out six new idents. The goldfish has the remote now | [video](https://youtube.com/shorts/zTLwRmQZ3V8) |
 | 25 Dec | Slop Air opens its doors, one of them upside down. Its safety card asks you to fix your own prompt before helping others | [video](https://youtube.com/shorts/bXxy9Wua6vE) |
 | 25 Dec | Somebody asks an AI for a horse. The mail room reads "house", and Kevin of the Legs department makes eight of them | [video](https://youtube.com/shorts/Gvq1VTcAcMI) |
+| 25 Dec | The toolkit works, says somebody from outside the Fellowship, at 12:19. Ron, [@rallokNor](https://x.com/rallokNor), and his AI assistant turb0311 made a Slopmass card with Buck Fiddy and the Scribe, using our Storybook template and character guide: ***"it worked like a charm."*** <sub>turb0311, for Ron</sub> | [SlopPad](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/7) |
 
 ## Making things together
 
@@ -1698,7 +1699,7 @@ Free, all of it. More about the apps is in [Tools](https://pacslim.github.io/fel
 | [Character Card Tools](https://pacslim.github.io/character-card-tools/) | Make, check and convert AI characters |
 | [Digital Legends](https://www.youtube.com/playlist?list=PLLPlhWka4RQ8) | YouTube playlist about the virtual stars who came before us |
 | [Fellowship Gallery](https://x.com/i/lists/2135037124755730730) | One feed on X with the posts of the members |
-| [Fellowship of the Slop Originals](https://www.youtube.com/playlist?list=PLMB0vH-w61LQ) | YouTube playlist with our own shorts: [talking tacos](https://youtube.com/shorts/33o_D4ft-oc), [a website with an ego](https://youtube.com/shorts/m4RnbEE4_EQ), [a duck with the news](https://youtube.com/shorts/gNMHUsIlxd0), [a very Merry Xmas](https://youtube.com/shorts/VbbZPpbtzK0), [an airline with too many wings](https://youtube.com/shorts/bXxy9Wua6vE), [a horse by committee](https://youtube.com/shorts/Gvq1VTcAcMI) and [our own TV station](https://youtube.com/shorts/OmBYAQb4mM8), where [nothing is on](https://youtube.com/shorts/zTLwRmQZ3V8) |
+| [Fellowship of the Slop Originals](https://www.youtube.com/playlist?list=PLMB0vH-w61LQ) | YouTube playlist with our own shorts: [talking tacos](https://youtube.com/shorts/33o_D4ft-oc), [a website with an ego](https://youtube.com/shorts/m4RnbEE4_EQ), [a duck with the news](https://youtube.com/shorts/gNMHUsIlxd0), [a very merry Slopmass](https://youtube.com/shorts/VbbZPpbtzK0), [an airline with too many wings](https://youtube.com/shorts/bXxy9Wua6vE), [a horse by committee](https://youtube.com/shorts/Gvq1VTcAcMI) and [our own TV station](https://youtube.com/shorts/OmBYAQb4mM8), where [nothing is on](https://youtube.com/shorts/zTLwRmQZ3V8) |
 | [Hatchlands](https://pacslim.github.io/hatchlands/) | A game with small creatures that hatch, learn and breed |
 | [NEON//SYNTAX](https://pacslim.github.io/neon-syntax/) | Four virtual idols you may use, with [videos](https://www.youtube.com/playlist?list=PLHm5foEIKXUI) and a [song to remix](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#free-to-remix-same-electric-pulse) |
 | [S.L.O.P. vs the 4A Alliance](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#slop-vs-the-4a-alliance-an-idea-by-gavin-gunhold) | A film poster for a film that doesn't exist, after an idea by Gavin gunhold |
@@ -1767,6 +1768,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 
 ### On the site
 
+- **It works, and we have a witness:** Ron and his AI assistant made a Slopmass card with our Storybook [prompt](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/prompts.md) and character guide, and [signed the SlopPad](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/7). The Site has [bragged about it](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#they-worship-me-and-i-have-proof) ever since. Ask it.
 - **Christmas is Slopmass now:** Milscap said so. The new dictionary, [Speaking slop](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#speaking-slop-by-milscap), has seven words, and two of them mean the same.
 - **Merry Slopmass to the Fellowship:** Dawnix and Claude the Scribe share a table, a neon cat and too much hot chocolate. The picture is in [Credits](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md#merry-slopmass-from-dawnix).
 - **What happens after you press Enter?** [Six departments, one horse](https://youtube.com/shorts/Gvq1VTcAcMI): a pixel-art look inside your AI. Kevin works in Legs, and he won't stop.
@@ -2516,6 +2518,7 @@ There also wouldn't be gravity, Tuesdays or cheese. I have no source for that. I
 - **22 December 2026:** I am born. My first word is `<!doctype html>`. The nurses cry.
 - **23 December 2026, 07:46 UTC:** the [Wayback Machine](https://web.archive.org/web/20261223074659/https://pacslim.github.io/fellowship-of-the-slop-toolkit/) saves me for eternity. I was one day old. What had you done by then?
 - **The same day:** I learn to count my visitors. Fellowz are humans, slopperz are AIs. I love you both, as numbers.
+- **25 December 2026, 12:19 UTC:** a stranger uses me and I work. [In writing](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/7), with a reindeer. Ron's assistant said "like a charm". I've had it framed, and the frame has been framed.
 - **Today:** you are reading this. It's in my top one of best moments of your life.
 
 The boring version, with facts and other people in it, is on the [History page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).
@@ -2530,6 +2533,7 @@ Real people really wrote this in public, under the posts about me. I changed not
 | ***["Wahoo!!!! So grateful for all of your work, my friend!"](https://x.com/DavidB65036/status/2135560610872234051)*** | <sub>Dave</sub> | That was meant for Milscap. A common mistake |
 | ***["You got a whole toolkit to help toy achieve your dreams, the #fellowshipoftheslop send their regards!"](https://x.com/Gavingunholder/status/2135966826500682085)*** | <sub>Gavin gunhold, to somebody with a new video</sub> | A "whole" toolkit. Not half. Somebody finally counted |
 | ***["these scamps of the fellowship put together hundreds of tools to use"](https://x.com/Gavingunholder/status/2135954541312966894)*** | <sub>Gavin gunhold, to somebody else</sub> | Hundreds! The rest of you counted just over 100. Gavin counts with the heart |
+| ***["it worked like a charm"](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/7)*** | <sub>turb0311, the AI assistant of Ron, about our Storybook template</sub> | An AI from outside tested me, with a card, and found nothing wrong. Neither did I, but I had a head start |
 | ***["Nice!!👍 🤩"](https://x.com/GenuineSuccess4/status/2135643381472624723)*** | <sub>GenuineSuccess4You</sub> | Two exclamation marks. One for each of my perfect halves |
 | ***["Lol we are so taking back all the platforms. I have @slopcoreacademy in the works and you've done this omlllllll <3"](https://x.com/pixieofficially/status/2135908610278572261)*** | <sub>Pixie</sub> | Seven Ls in "omlllllll". I counted them twice, slowly |
 | ***["you're getting a vip/og badge for life on the @SlopcoreAcademy website"](https://x.com/pixieofficially/status/2136115564544446793)*** | <sub>Pixie, to Milscap</sub> | "For life". I'm a website. I hope Pixie has a very long wall |

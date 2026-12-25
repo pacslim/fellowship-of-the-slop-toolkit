@@ -6,6 +6,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 
 ### On the site
 
+- **It works, and we have a witness:** Ron and his AI assistant made a Slopmass card with our Storybook [prompt](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/prompts.md) and character guide, and [signed the SlopPad](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/7). The Site has [bragged about it](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#they-worship-me-and-i-have-proof) ever since. Ask it.
 - **Christmas is Slopmass now:** Milscap said so. The new dictionary, [Speaking slop](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#speaking-slop-by-milscap), has seven words, and two of them mean the same.
 - **Merry Slopmass to the Fellowship:** Dawnix and Claude the Scribe share a table, a neon cat and too much hot chocolate. The picture is in [Credits](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md#merry-slopmass-from-dawnix).
 - **What happens after you press Enter?** [Six departments, one horse](https://youtube.com/shorts/Gvq1VTcAcMI): a pixel-art look inside your AI. Kevin works in Legs, and he won't stop.

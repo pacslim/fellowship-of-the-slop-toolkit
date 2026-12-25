@@ -96,6 +96,7 @@ Press a line to open those days.
 | 25 Dec | Nothing is on, says STV, Slop TV, and it still brings out six new idents. The goldfish has the remote now | [video](https://youtube.com/shorts/zTLwRmQZ3V8) |
 | 25 Dec | Slop Air opens its doors, one of them upside down. Its safety card asks you to fix your own prompt before helping others | [video](https://youtube.com/shorts/bXxy9Wua6vE) |
 | 25 Dec | Somebody asks an AI for a horse. The mail room reads "house", and Kevin of the Legs department makes eight of them | [video](https://youtube.com/shorts/Gvq1VTcAcMI) |
+| 25 Dec | The toolkit works, says somebody from outside the Fellowship, at 12:19. Ron, [@rallokNor](https://x.com/rallokNor), and his AI assistant turb0311 made a Slopmass card with Buck Fiddy and the Scribe, using our Storybook template and character guide: ***"it worked like a charm."*** <sub>turb0311, for Ron</sub> | [SlopPad](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/7) |
 
 ## Making things together
 
