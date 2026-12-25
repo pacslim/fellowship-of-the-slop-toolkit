@@ -7,6 +7,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 ### On the site
 
 - **Merry Xmas to the Fellowship:** Dawnix and Claude the Scribe share a table, a neon cat and too much hot chocolate. The picture is in [Credits](CREDITS.md#merry-xmas-from-dawnix).
+- **What happens after you press Enter?** [Six departments, one horse](https://youtube.com/shorts/Gvq1VTcAcMI): a pixel-art look inside your AI. Kevin works in Legs, and he won't stop.
 - **Welcome aboard Slop Air:** the [safety card](https://youtube.com/shorts/bXxy9Wua6vE) is a video now. Please ignore the wings and fasten all your arms.
 - **STV is back:** [Nothing Is On](https://youtube.com/shorts/zTLwRmQZ3V8), six new station idents for Slop TV. A hand can't count, a fish has the remote, and the moon was sleeping.
 - **There's an AI for that:** a search site for AI tools is new in [Cool links](SURF.md#pure-slop) and in [Tools](TOOLS.md#writing-research-and-agents).

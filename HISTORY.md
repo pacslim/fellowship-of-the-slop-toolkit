@@ -95,6 +95,7 @@ Press a line to open those days.
 | 25 Dec | Ow Kewl throws the Fellowship a Christmas party at 08:29, five minutes long, with the song "200 in the Chat": ***"LET'S PARTY ALL THE WAY INTO 2027 AND BEYOND!"*** <sub>Ow Kewl</sub> | [post](https://x.com/OwKewl/status/2136378737180496346) |
 | 25 Dec | Nothing is on, says STV, Slop TV, and it still brings out six new idents. The goldfish has the remote now | [video](https://youtube.com/shorts/zTLwRmQZ3V8) |
 | 25 Dec | Slop Air opens its doors, one of them upside down. Its safety card asks you to fix your own prompt before helping others | [video](https://youtube.com/shorts/bXxy9Wua6vE) |
+| 25 Dec | Somebody asks an AI for a horse. The mail room reads "house", and Kevin of the Legs department makes eight of them | [video](https://youtube.com/shorts/Gvq1VTcAcMI) |
 
 ## Making things together
 

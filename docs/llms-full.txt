@@ -1589,6 +1589,7 @@ Press a line to open those days.
 | 25 Dec | Ow Kewl throws the Fellowship a Christmas party at 08:29, five minutes long, with the song "200 in the Chat": ***"LET'S PARTY ALL THE WAY INTO 2027 AND BEYOND!"*** <sub>Ow Kewl</sub> | [post](https://x.com/OwKewl/status/2136378737180496346) |
 | 25 Dec | Nothing is on, says STV, Slop TV, and it still brings out six new idents. The goldfish has the remote now | [video](https://youtube.com/shorts/zTLwRmQZ3V8) |
 | 25 Dec | Slop Air opens its doors, one of them upside down. Its safety card asks you to fix your own prompt before helping others | [video](https://youtube.com/shorts/bXxy9Wua6vE) |
+| 25 Dec | Somebody asks an AI for a horse. The mail room reads "house", and Kevin of the Legs department makes eight of them | [video](https://youtube.com/shorts/Gvq1VTcAcMI) |
 
 ## Making things together
 
@@ -1677,7 +1678,7 @@ Free, all of it. More about the apps is in [Tools](https://pacslim.github.io/fel
 | [Character Card Tools](https://pacslim.github.io/character-card-tools/) | Make, check and convert AI characters |
 | [Digital Legends](https://www.youtube.com/playlist?list=PLLPlhWka4RQ8) | YouTube playlist about the virtual stars who came before us |
 | [Fellowship Gallery](https://x.com/i/lists/2135037124755730730) | One feed on X with the posts of the members |
-| [Fellowship of the Slop Originals](https://www.youtube.com/playlist?list=PLMB0vH-w61LQ) | YouTube playlist with our own shorts: [talking tacos](https://youtube.com/shorts/33o_D4ft-oc), [a website with an ego](https://youtube.com/shorts/m4RnbEE4_EQ), [a duck with the news](https://youtube.com/shorts/gNMHUsIlxd0), [a very Merry Xmas](https://youtube.com/shorts/VbbZPpbtzK0), [an airline with too many wings](https://youtube.com/shorts/bXxy9Wua6vE) and [our own TV station](https://youtube.com/shorts/OmBYAQb4mM8), where [nothing is on](https://youtube.com/shorts/zTLwRmQZ3V8) |
+| [Fellowship of the Slop Originals](https://www.youtube.com/playlist?list=PLMB0vH-w61LQ) | YouTube playlist with our own shorts: [talking tacos](https://youtube.com/shorts/33o_D4ft-oc), [a website with an ego](https://youtube.com/shorts/m4RnbEE4_EQ), [a duck with the news](https://youtube.com/shorts/gNMHUsIlxd0), [a very Merry Xmas](https://youtube.com/shorts/VbbZPpbtzK0), [an airline with too many wings](https://youtube.com/shorts/bXxy9Wua6vE), [a horse by committee](https://youtube.com/shorts/Gvq1VTcAcMI) and [our own TV station](https://youtube.com/shorts/OmBYAQb4mM8), where [nothing is on](https://youtube.com/shorts/zTLwRmQZ3V8) |
 | [Hatchlands](https://pacslim.github.io/hatchlands/) | A game with small creatures that hatch, learn and breed |
 | [NEON//SYNTAX](https://pacslim.github.io/neon-syntax/) | Four virtual idols you may use, with [videos](https://www.youtube.com/playlist?list=PLHm5foEIKXUI) and a [song to remix](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#free-to-remix-same-electric-pulse) |
 | [S.L.O.P. vs the 4A Alliance](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#slop-vs-the-4a-alliance-an-idea-by-gavin-gunhold) | A film poster for a film that doesn't exist, after an idea by Gavin gunhold |
@@ -1747,6 +1748,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 ### On the site
 
 - **Merry Xmas to the Fellowship:** Dawnix and Claude the Scribe share a table, a neon cat and too much hot chocolate. The picture is in [Credits](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md#merry-xmas-from-dawnix).
+- **What happens after you press Enter?** [Six departments, one horse](https://youtube.com/shorts/Gvq1VTcAcMI): a pixel-art look inside your AI. Kevin works in Legs, and he won't stop.
 - **Welcome aboard Slop Air:** the [safety card](https://youtube.com/shorts/bXxy9Wua6vE) is a video now. Please ignore the wings and fasten all your arms.
 - **STV is back:** [Nothing Is On](https://youtube.com/shorts/zTLwRmQZ3V8), six new station idents for Slop TV. A hand can't count, a fish has the remote, and the moon was sleeping.
 - **There's an AI for that:** a search site for AI tools is new in [Cool links](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/surf.md#pure-slop) and in [Tools](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#writing-research-and-agents).
