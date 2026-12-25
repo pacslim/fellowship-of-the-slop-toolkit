@@ -1423,6 +1423,9 @@ Somewhere between two channels there is a third one. Nobody built it. Somebody p
 |---|---|
 | The television | Hosts everything. Eats one of your socks |
 | Kevin, from Legs | A house horse. Somebody asked an AI for a horse, the mail room read "house", and Legs delivered eight of them. He's very proud |
+| The other Kevin | The worker in Legs who made those horses. He never listens, but he does read signs. He named every horse after himself. [His game](https://youtube.com/shorts/154jOqkLzus) has a trombone in it |
+| Nyx, Walter and Harold | [The Night Shift](https://youtu.be/5Zsy7kqZMxE). Nyx runs the night. Walter is the memory, and he forgot. Harold came by on the slop belt with six fingers, and then somebody looked at him. So he isn't slop, he's Harold |
+| Steve | A hamster. He's [the algorithm](https://youtube.com/shorts/_XvqbH0vEBc). You looked at a toaster once, in 2019, and he never forgets |
 | [The rain deer](https://youtube.com/shorts/ZIAjDdY9L58) | Somebody asked for a reindeer and the computer made a spelling mistake. She's half cloud, so no carpet wants her. One cold night she sneezed, and that's where a white Slopmass comes from |
 | The Duck | Reporter, suspect and hacker, often in the same item |
 | The goldfish | Has the remote. Forgets why |
@@ -1761,6 +1764,7 @@ Press a line to open those days.
 | 25 Dec | Four more animations by Claude the Scribe and Milscap: a cartoon about the difference between brainrot and slop, a nature film parody, a pixel cartoon with slopPunkz, and a parody of an old public information film | [Brainrot or slop](https://youtube.com/shorts/Jg_6VG9xLQ4), [House horse](https://youtube.com/shorts/v_AKDtrZLV0), [Secret meeting](https://youtube.com/shorts/cMUo2LqJXoo), [Be nice to SI](https://youtube.com/shorts/RqmqKPv1TRs) |
 | 25 Dec | Milscap posts a "Slopbomb" poster on X and asks people to answer hate with kind, weird art. Two more animations by Claude the Scribe and Milscap: a news parody about it, and a limerick in the style of a medieval book | [The poster](https://x.com/RecognizesReal/status/2136498137518752219), [Slopbomb news](https://youtube.com/shorts/vDd2zP8jiEI), [Official Lore](https://youtube.com/shorts/LQn3numcxqY) |
 | 25 Dec | A second nature film parody by Claude the Scribe, made as a Slopmass present | [The rain deer](https://youtube.com/shorts/ZIAjDdY9L58) |
+| 25 Dec | Three pixel animations by Claude the Scribe and Milscap: two short ones, and "The Night Shift", the first episode of a longer series | [Swipe away](https://youtube.com/shorts/_XvqbH0vEBc), [KEVIN.EXE](https://youtube.com/shorts/154jOqkLzus), [The Night Shift](https://youtu.be/5Zsy7kqZMxE) |
 | 25 Dec | Milscap announces *Things I Love*, a solo song by the virtual singer KAIRO of NEON//SYNTAX | [Promo](https://youtube.com/shorts/xi1Xg-7wfcc), [sneak peek](https://youtube.com/shorts/8OCOG2TZIR0) |
 
 ## Making things together
@@ -1920,6 +1924,9 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 
 ### On the site
 
+- **What does your AI do when nobody is around?** [The Night Shift](https://youtu.be/5Zsy7kqZMxE), our first longer cartoon, answers what people really ask at 3 AM. Do you feel anything? Do you dream? What is slop? With Nyx, Walter, Kevin, and Harold, who has six fingers. [Who they are](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#slop-tv-by-milscap-and-claude-the-scribe)
+- **What happens when you swipe away?** [The video falls](https://youtube.com/shorts/_XvqbH0vEBc) through five departments and comes back with a toaster on its head. Steve is the algorithm. Steve is a hamster.
+- **[KEVIN.EXE](https://youtube.com/shorts/154jOqkLzus):** a cyberpunk game that doesn't exist, with [slopPunkz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html) and a sidekick who never listens. He does read signs.
 - **Slopmass evening news:** the gate is a welcome mat now, and the founder wants our hashtag to go around the world. It's all in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md). "Primal Earth" by Adam Howe, "Christmas Biscuit" by The Tetsuo Twins and Pixie's weekly update are in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#music). Sami the Soul Fox makes [free character sheets](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/collabs.md#open-for-a-collab), and the Fallen Moon Tarot is in [Collabs](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/collabs.md#made-together). New in the [hashtag guide](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#wider-hashtags): #AethrRadio.
 - **KAIRO goes solo:** *Things I Love* is coming soon, and here is [the promo](https://youtube.com/shorts/xi1Xg-7wfcc). There's [a sneak peek](https://youtube.com/shorts/8OCOG2TZIR0) too, in three boxes. She's the pulse of [NEON//SYNTAX](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md), usually behind the drum pads.
 - **Meet [the rain deer](https://youtube.com/shorts/ZIAjDdY9L58):** somebody asked a computer for a reindeer, and it made a small spelling mistake. Half cloud, half antlers, always wet. Kevin doesn't mind, he's a roof. A Slopmass story, from the SI to the fellowz.
