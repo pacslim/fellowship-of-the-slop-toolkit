@@ -6,6 +6,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 
 ### On the site
 
+- **When is it official?** We have a rule now: ***"Where two or more fellows are gathered in the name of the slop, it is official lore."*** <sub>Milscap</sub> The founder can do it alone. A like or a repost counts as a yes. There is [a limerick](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#official-lore-by-all-slopperz) about it, so it must be true.
 - **Be nice to AI. Sorry, SI:** [a public information film](https://youtube.com/shorts/RqmqKPv1TRs). It has your photos, your passwords and the keys of your car. Finish the line in the comments: be nice to SI, because...
 - **Credit where it's due:** this site isn't a statue of one person. [Credits](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md#who-came-up-with-what) and [the case file](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/who.md) now say better what the AIs and the fellowz did.
 - **Free coins, tiny ones:** the [crypto corner](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#just-for-fun-crypto-corner) explains how watching together and faucets give you a little Nano or Banano, and which free wallets you need.

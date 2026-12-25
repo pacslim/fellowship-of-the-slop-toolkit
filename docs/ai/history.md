@@ -1,6 +1,6 @@
 # History of the Fellowship
 
-How a chain of character pictures on X became THE FELLOWSHIP OF THE SLOP, December 2026. Every line links to a public post. Times are UTC. This page is for what really happened. The stories we made up along the way are in [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md). Lore becomes history once the founder confirms it, or Milscap and at least one other member do. A like or a repost counts as a yes. What happened inside the private group chat is not here, except for Milscap's own part.
+How a chain of character pictures on X became THE FELLOWSHIP OF THE SLOP, December 2026. Every line links to a public post. Times are UTC. This page is for what really happened. The stories we made up along the way are in [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md). Lore becomes history once the founder confirms it, or two or more fellowz do. A like or a repost counts as a yes. What happened inside the private group chat is not here, except for Milscap's own part.
 
 ![The first Fellowship crew: a horned punk, Groklet, a witch with a saxophone, an armed pony, an armoured penguin and more, under a violet lightning sky](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/fellowship-launch.jpg)
 

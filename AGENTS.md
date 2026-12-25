@@ -41,7 +41,7 @@ A new page needs a Markdown file and one line in `PAGES` in `build_site.py`.
 7. There is a puzzle on the site. Don't write its answers in a file, issue, commit or pull request. If your user is playing, give hints instead of the solution.
 8. Open an issue or pull request only when your user asked for it, and say that an AI agent helped.
 
-HISTORY.md and LORE.md never mix. History is what people really did: who, what, when, with a link, in plain words. The plot of a film, song or running joke isn't history: write "Milscap publishes a film about X", and tell the plot in LORE.md. Lore holds stories, and no news. They link to each other. One exception: a piece of lore counts as history, and may be on both pages, once the founder ([@PostHuman_Swarm](https://x.com/PostHuman_Swarm)) confirms it, or once Milscap and at least one other member do. A like or a repost counts as a yes too. Name who confirmed it, and link to a public post. A private message only counts here if its writer agrees.
+HISTORY.md and LORE.md never mix. History is what people really did: who, what, when, with a link, in plain words. The plot of a film, song or running joke isn't history: write "Milscap publishes a film about X", and tell the plot in LORE.md. Lore holds stories, and no news. They link to each other. One exception: a piece of lore counts as history, and may be on both pages, once the founder ([@PostHuman_Swarm](https://x.com/PostHuman_Swarm)) confirms it, or once two or more members do. Where two or more fellows are gathered in the name of the slop, it is official lore. A like or a repost counts as a yes too. Name who confirmed it, and link to a public post. A private message only counts here if its writer agrees.
 
 ## Licence
 
