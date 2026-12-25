@@ -127,7 +127,7 @@ function scoreboard(n) {
 // the home page wears its Slopmass picture until 1 January, then takes it off by itself
 const hero = document.querySelector('.hero figure img');
 if (hero && new Date() < new Date(2027, 0, 2)) {
-  hero.removeAttribute('srcset'); hero.height = 1104; hero.src = 'images/merry-slopmass.jpg';
+  const light = 'images/web/merry-slopmass-fb0bf36b-'; hero.srcset = `${light}800.webp 800w, ${light}1248.webp 1248w`; hero.sizes = '(max-width: 48rem) 60vw, 45rem'; hero.height = 1104; hero.src = 'images/merry-slopmass.jpg';
   hero.alt = 'Merry Slopmass from all fellowz and slopperz: the neon bakery in the snow, where Dawnix, a man, a duck, a cat and a muffin wear Santa hats, and Santa shouts: Ho ho holy slop!';
 }
 

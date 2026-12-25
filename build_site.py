@@ -309,6 +309,8 @@ def light(tag):
     copies = sorted((int(c.stem.rsplit("-", 1)[1]), c.name) for c in (ROOT / "images" / "web").glob(f"{m[1]}-{code}-*.webp"))
     if copies:
         extra += ' srcset="' + ", ".join(f"images/web/{n} {w}w" for w, n in copies) + '" sizes="(max-width: 48rem) 60vw, 64rem"'
+    elif len(data) >= 50_000:
+        print(f"{f.name} has no light copy yet: run make_web_images.py")
     if "loading=" not in tag:
         extra += ' fetchpriority="high"'
     return tag[:-1] + extra + ">"
