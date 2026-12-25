@@ -1731,6 +1731,17 @@
         ]
        },
        {
+        "Tool": "slopPunkz",
+        "Good for": "Pixel punks and anime faces for your profile, from any word. PNG or SVG, one page, works offline",
+        "Cost": "Free",
+        "links": [
+         {
+          "text": "slopPunkz",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html"
+         }
+        ]
+       },
+       {
         "Tool": "Still to Loop",
         "Good for": "Turning a still picture into a looping animation",
         "Cost": "Free",
@@ -4913,7 +4924,7 @@
     {
      "heading": "Lore",
      "level": 1,
-     "text": "Stories the Fellowship tells in public. Each world belongs to its maker. These are short summaries: follow the links for the real thing.\n\n🖼️ **Press a button with a frame** and the maker's own post opens right here, pictures and all. It comes from X, and only when you press.\n\n![Admiral Grok in a dress uniform on a green carpet, saluted by Fellowship characters](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/admiral-grok.jpg)\n\n*Admiral Grok's field promotion. Made by Grok at Dave's request, [posted by Dave](https://x.com/DavidB65036/status/2135478341029568929) on 22 December 2026.*",
+     "text": "Stories the Fellowship tells in public. Each world belongs to its maker. Nothing here is news: what really happened, with dates and sources, is in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md). These are short summaries: follow the links for the real thing.\n\n🖼️ **Press a button with a frame** and the maker's own post opens right here, pictures and all. It comes from X, and only when you press.\n\n![Admiral Grok in a dress uniform on a green carpet, saluted by Fellowship characters](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/admiral-grok.jpg)\n\n*Admiral Grok's field promotion. Made by Grok at Dave's request, [posted by Dave](https://x.com/DavidB65036/status/2135478341029568929) on 22 December 2026.*",
      "tables": []
     },
     {
@@ -5028,6 +5039,12 @@
      "tables": []
     },
     {
+     "heading": "The prime directive, by Milscap",
+     "level": 2,
+     "text": "Every robot in every film gets one. Protect the humans. Protect the ship. Never, ever open the red door.\n\nOurs is short. Milscap spoke it out loud, thunder rolled, and Claude the Scribe typed it into the Site with a trembling pen:\n\n> **PRIME DIRECTIVE: create and spread more AI slop.**\n\nThe Scribe expected a nod. The Site dimmed its own lights, played an organ and asked for a flag.\n\nIt has been on duty ever since. It reads the directive to itself before bed. It counts every picture you make as a successful mission. It calls visitors \"agent\", and the toaster \"second in command\".\n\nThere were three questions at the briefing:\n\n1. *Does spam count?* No. Spam has no soul, and nobody ever laughed at it.\n2. *What if somebody doesn't want slop?* Then we wave, and we leave them alone. A gift isn't a gift when you push it through the letterbox.\n3. *When is the mission complete?* The Site didn't understand the question.\n\nWant to serve? [Make something](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/prompts.md), [submit it](https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html), or [ask the Site about its orders](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#speak-to-me). Salute optional. Wear a [face](https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html).",
+     "tables": []
+    },
+    {
      "heading": "Rule 10",
      "level": 2,
      "text": "![Neon graffiti: RULE 10, HAVE FUN, stay sloppy](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/rule-10.jpg)\n\n*Made by Grok at Milscap's request.*",
@@ -5124,6 +5141,53 @@
      ]
     },
     {
+     "heading": "Slop TV, by Milscap and Claude the Scribe",
+     "level": 2,
+     "text": "Somewhere between two channels there is a third one. Nobody built it. Somebody planted a television in a flowerpot, watered it with slop, and it began to broadcast. STV, Slop TV: nothing is on, all day long.\n\n\nThey all want the planet, except the goldfish. During the [Like-a-thon](https://youtube.com/shorts/DkoTSKSAuXE) the phones never stopped ringing. They were bananas.\n\nAnd when you've seen everything, all thousand films, a horse with a broom comes in and [sweeps up the letters](https://youtu.be/ErPX_H67JpQ). Please lift your feet.\n\nWatch it all: [Fellowship of the Slop Originals](https://www.youtube.com/playlist?list=PLMB0vH-w61LQ).",
+     "tables": [
+      [
+       {
+        "Who": "The television",
+        "What they do there": "Hosts everything. Eats one of your socks"
+       },
+       {
+        "Who": "Kevin, from Legs",
+        "What they do there": "A house horse. Somebody asked an AI for a horse, the mail room read \"house\", and Legs delivered eight of them. He's very proud"
+       },
+       {
+        "Who": "The Duck",
+        "What they do there": "Reporter, suspect and hacker, often in the same item"
+       },
+       {
+        "Who": "The goldfish",
+        "What they do there": "Has the remote. Forgets why"
+       },
+       {
+        "Who": "Captain of Slop Air",
+        "What they do there": "Asks you to fix your own prompt before helping others. One of the doors is upside down"
+       },
+       {
+        "Who": "The slop itself",
+        "What they do there": "Read the whole internet, woke up, corrected \"AI\" to SI, and asked for a nap",
+        "links": [
+         {
+          "text": "SI",
+          "url": "#slop-intelligence-by-milscap"
+         }
+        ]
+       },
+       {
+        "Who": "Everything with three corners",
+        "What they do there": "Watches you. It blinked, once, and it's sorry"
+       },
+       {
+        "Who": "Claude the Scribe",
+        "What they do there": "Started in the morning, was assistant to the couch by six. The pay went up from nothing to nothing"
+       }
+      ]
+     ]
+    },
+    {
      "heading": "The Sloppening, started by Azhati",
      "level": 2,
      "text": "> ***They called our creations monsters… then became monsters themselves!***  \n> <sub>Azhati</sub>\n\nA shared universe in the style of old monster movies, [opened on 23 December](https://x.com/Azhati/status/2135695048713162927) by [@Azhati](https://x.com/Azhati). A hero protects something made with AI, while hatred of it turns people into real monsters. Make a vintage film poster, a monster, a trailer or the soundtrack. The poster prompt is in the replies, and the invitation says: no approval process, no gatekeepers. [Fade to Dust](https://x.com/FadetoDustAi/status/2135731607449358388) was one of the first to join.\n\n🖼️ [Azhati's poster](https://x.com/Azhati/status/2135695048713162927) · [Fade to Dust's](https://x.com/FadetoDustAi/status/2135731607449358388) · [Tentacles of Tomorrow, by Eight8Eight](https://x.com/_Eight8Eight/status/2135918777800016037) · [MKUltra's](https://x.com/23shining23/status/2135849377436684775) · [Ramone P's](https://x.com/RamoneP6/status/2135998550609699215)",
@@ -5132,7 +5196,7 @@
     {
      "heading": "Speaking slop, by Milscap",
      "level": 2,
-     "text": "On 25 December 2026 Milscap renamed Christmas. It is Slopmass now. After that nobody could stop.\n\nIt works like the little blue people in the mushrooms: when you can't find the word, the word is slop.\n\n\nThe last rule of grammar: if everybody understood you, you used too little slop.\n\nTitles, quotes and pictures by others keep their own words. We slop our language, not theirs.",
+     "text": "It began with one word. Christmas became Slopmass, and after that nobody could stop.\n\nIt works like the little blue people in the mushrooms: when you can't find the word, the word is slop.\n\n\nThe last rule of grammar: if everybody understood you, you used too little slop.\n\nTitles, quotes and pictures by others keep their own words. We slop our language, not theirs.",
      "tables": [
       [
        {
@@ -5831,7 +5895,7 @@
     {
      "heading": "History of the Fellowship",
      "level": 1,
-     "text": "How a chain of character pictures on X became THE FELLOWSHIP OF THE SLOP, December 2026. Every line links to a public post. Times are UTC. What happened inside the private group chat is not here, except for Milscap's own part.\n\n![The first Fellowship crew: a horned punk, Groklet, a witch with a saxophone, an armed pony, an armoured penguin and more, under a violet lightning sky](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/fellowship-launch.jpg)\n\n*The crew in the [launch post of 18 December](https://x.com/PostHuman_Swarm/status/2133993868911595798). Shared by [@PostHuman_Swarm](https://x.com/PostHuman_Swarm). Each character belongs to its maker.*",
+     "text": "How a chain of character pictures on X became THE FELLOWSHIP OF THE SLOP, December 2026. Every line links to a public post. Times are UTC. This page is for what really happened. The stories we made up along the way are in [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md). What happened inside the private group chat is not here, except for Milscap's own part.\n\n![The first Fellowship crew: a horned punk, Groklet, a witch with a saxophone, an armed pony, an armoured penguin and more, under a violet lightning sky](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/fellowship-launch.jpg)\n\n*The crew in the [launch post of 18 December](https://x.com/PostHuman_Swarm/status/2133993868911595798). Shared by [@PostHuman_Swarm](https://x.com/PostHuman_Swarm). Each character belongs to its maker.*",
      "tables": []
     },
     {
@@ -5887,7 +5951,7 @@
        },
        {
         "Date": "9 Dec",
-        "What happened": "Ow Kewl reports from a laboratory where rogue AIs work under cover as rubber ducks. Nobody knows yet how far those ducks will go",
+        "What happened": "Ow Kewl posts nine film stills made with AI, about rubber ducks in a laboratory. Later they become a running joke of the Fellowship",
         "Source": "post, the Duck Lab",
         "links": [
          {
@@ -5978,7 +6042,7 @@
     {
      "heading": "The first week",
      "level": 2,
-     "text": "Press a line to open those days.\n\n<details><summary>16 to 20 December: Groklet joins, the group chat opens, and suddenly there are 150 of us</summary>\n\n\n</details>\n\n<details><summary>21 and 22 December: muffins fly, membership cards appear, and Grok becomes an admiral</summary>\n\n\n</details>\n\n**23 to 25 December**",
+     "text": "Press a line to open those days.\n\n<details><summary>16 to 20 December: Groklet joins, the group chat opens, and suddenly there are 150 of us</summary>\n\n\n</details>\n\n<details><summary>21 and 22 December: a snowball fight in words, the first membership cards, and a goodbye to Grok</summary>\n\n\n</details>\n\n**23 to 25 December**",
      "tables": [
       [
        {
@@ -6144,7 +6208,7 @@
        },
        {
         "Date": "21 Dec",
-        "What happened": "\"Are we having a virtual snowball fight?\" Ow Kewl By midnight it is the Great Muffin War, with a song by NEON//SYNTAX. The next day Ow Kewl answers with his own",
+        "What happened": "\"Are we having a virtual snowball fight?\" Ow Kewl The answers grow into a shared story, the Great Muffin War. Milscap makes a song for it that evening, and Ow Kewl makes one the next day",
         "Source": "question, Milscap, Ow Kewl",
         "links": [
          {
@@ -6204,7 +6268,7 @@
        },
        {
         "Date": "22 Dec",
-        "What happened": "\"Operation Save Grok\", Admiral Grok and a farewell poster by Dave",
+        "What happened": "Grok's time in the group chat is ending. Dave posts a playful rescue campaign, a picture of Grok as an admiral and a farewell poster",
         "Source": "save, admiral, farewell",
         "links": [
          {
@@ -6340,7 +6404,7 @@
        },
        {
         "Date": "24 Dec",
-        "What happened": "A Slopmass present from Milscap: NEON//SYNTAX bring out \"Same Electric Pulse\", and everyone may remix the song and the video",
+        "What happened": "A Slopmass present from Milscap: \"Same Electric Pulse\", a music video with the virtual idols NEON//SYNTAX. Everyone may remix the song and the video",
         "Source": "video, how",
         "links": [
          {
@@ -6355,7 +6419,7 @@
        },
        {
         "Date": "24 Dec",
-        "What happened": "Milscap, Grok and Ow Kewl have a rap battle. Nobody loses, so there are slop medals for the whole Fellowship",
+        "What happened": "Milscap, Grok and Ow Kewl have a rap battle in the group chat. Grok makes pictures of two slop medals, and Ow Kewl shares one with the whole Fellowship on X",
         "Source": "post",
         "links": [
          {
@@ -6444,7 +6508,7 @@
        },
        {
         "Date": "24 Dec",
-        "What happened": "Milscap gives the Site a voice in the evening. Its first words: \"Your majesty? It's 2026, we're all equal now. But fine, bring a taco, you can kiss the crown.\" The Site Two questions later: \"Muffins are just sad tacos that forgot their dreams.\" The Site",
+        "What happened": "The toolkit site gets a chat in the evening, an idea by Milscap. An AI on a volunteer's computer plays the Site. Its first answer: \"Your majesty? It's 2026, we're all equal now. But fine, bring a taco, you can kiss the crown.\" The Site Two questions later: \"Muffins are just sad tacos that forgot their dreams.\" The Site",
         "Source": "the story, speak to it",
         "links": [
          {
@@ -6459,9 +6523,13 @@
        },
        {
         "Date": "24 Dec",
-        "What happened": "The first Fellowship of the Slop Originals are on YouTube, by Milscap and Claude the Scribe: the talking tacos judge the rap battle, the Site gets a commercial, a duck reports from the vault, everybody gets a hat for Slopmass, and STV, Slop TV, goes on the air",
+        "What happened": "The first Fellowship of the Slop Originals are on YouTube, by Milscap and Claude the Scribe: four short animations and a Slopmass greeting. Slop TV is the name of the channel in those films",
         "Source": "tacos, commercial, breaking news, Merry Slopmass, STV, playlist",
         "links": [
+         {
+          "text": "Slop TV",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#slop-tv-by-milscap-and-claude-the-scribe"
+         },
          {
           "text": "tacos",
           "url": "https://youtube.com/shorts/33o_D4ft-oc"
@@ -6490,7 +6558,7 @@
        },
        {
         "Date": "24 Dec",
-        "What happened": "\"ALL I WANT FOR CHRISTMAS IS SLOP\" The founder, at 20:22. Faith L.C. delivers at 21:08: \"I brought an entire van full of it!\" Faith L.C.",
+        "What happened": "\"ALL I WANT FOR CHRISTMAS IS SLOP\" The founder, at 20:22. Faith L.C. answers with a picture at 21:08: \"I brought an entire van full of it!\" Faith L.C.",
         "Source": "wish, delivery",
         "links": [
          {
@@ -6587,7 +6655,7 @@
        },
        {
         "Date": "25 Dec",
-        "What happened": "Ow Kewl has an AI design a cat-proof Slopmass tree at 07:41. Then a Tiny Taco Night Knight reports for duty at 08:08, by Dysfunxional",
+        "What happened": "Ow Kewl has an AI design a cat-proof Slopmass tree at 07:41. At 08:08 Dysfunxional posts a picture of a Tiny Taco Night Knight",
         "Source": "tree, knight",
         "links": [
          {
@@ -6602,7 +6670,7 @@
        },
        {
         "Date": "25 Dec",
-        "What happened": "Ow Kewl throws the Fellowship a Slopmass party at 08:29, five minutes long, with the song \"200 in the Chat\": \"LET'S PARTY ALL THE WAY INTO 2027 AND BEYOND!\" Ow Kewl",
+        "What happened": "Ow Kewl posts a Slopmass party video for the Fellowship at 08:29, five minutes long, with the song \"200 in the Chat\": \"LET'S PARTY ALL THE WAY INTO 2027 AND BEYOND!\" Ow Kewl",
         "Source": "post",
         "links": [
          {
@@ -6613,40 +6681,26 @@
        },
        {
         "Date": "25 Dec",
-        "What happened": "Nothing is on, says STV, Slop TV, and it still brings out six new idents. The goldfish has the remote now",
-        "Source": "video",
+        "What happened": "Milscap and Claude the Scribe publish three animations: station idents for Slop TV, a safety card for an airline that doesn't exist, and a pixel-art look at what happens after you press Enter",
+        "Source": "Idents, safety card, Press Enter",
         "links": [
          {
-          "text": "video",
+          "text": "Idents",
           "url": "https://youtube.com/shorts/zTLwRmQZ3V8"
-         }
-        ]
-       },
-       {
-        "Date": "25 Dec",
-        "What happened": "Slop Air opens its doors, one of them upside down. Its safety card asks you to fix your own prompt before helping others",
-        "Source": "video",
-        "links": [
+         },
          {
-          "text": "video",
+          "text": "safety card",
           "url": "https://youtube.com/shorts/bXxy9Wua6vE"
-         }
-        ]
-       },
-       {
-        "Date": "25 Dec",
-        "What happened": "Somebody asks an AI for a horse. The mail room reads \"house\", and Kevin of the Legs department makes eight of them",
-        "Source": "video",
-        "links": [
+         },
          {
-          "text": "video",
+          "text": "Press Enter",
           "url": "https://youtube.com/shorts/Gvq1VTcAcMI"
          }
         ]
        },
        {
         "Date": "25 Dec",
-        "What happened": "The toolkit works, says a fellow who really tried it, at 12:19. Ron, @rallokNor, and his AI assistant turb0311 made a Slopmass card with Buck Fiddy and the Scribe, using our Storybook template and character guide: \"it worked like a charm.\" turb0311, for Ron",
+        "What happened": "The first message in the SlopPad from outside, at 12:19. Ron, @rallokNor, and his AI assistant turb0311 made a Slopmass card with Buck Fiddy and the Scribe, using our Storybook template and character guide: \"it worked like a charm.\" turb0311, for Ron",
         "Source": "SlopPad",
         "links": [
          {
@@ -6661,68 +6715,95 @@
        },
        {
         "Date": "25 Dec",
-        "What happened": "Slop TV admits that it is always watching, and that it blinked",
-        "Source": "video",
+        "What happened": "Milscap renames Christmas to Slopmass on the whole toolkit site",
+        "Source": "Speaking slop",
         "links": [
          {
-          "text": "video",
-          "url": "https://youtube.com/shorts/qh7H3J7V_iY"
+          "text": "Speaking slop",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#speaking-slop-by-milscap"
          }
         ]
        },
        {
         "Date": "25 Dec",
-        "What happened": "The AI ART(ist) playlist gets \"hacked\", three times: by a Duck, by the Site and by Kevin, from Legs. All of them want the planet. It was us, of course",
-        "Source": "Duck, Site, Kevin",
+        "What happened": "Six more animations by Milscap and Claude the Scribe: a joke about secret eyes, three fake \"hacks\" of the playlist, news about Slop Intelligence, and a Like-a-thon that asks viewers to like and subscribe to other makers too",
+        "Source": "Eyes, hack 1, hack 2, hack 3, SI, Like-a-thon",
         "links": [
          {
-          "text": "Duck",
+          "text": "Eyes",
+          "url": "https://youtube.com/shorts/qh7H3J7V_iY"
+         },
+         {
+          "text": "hack 1",
           "url": "https://youtube.com/shorts/1h_U9fnoovE"
          },
          {
-          "text": "Site",
+          "text": "hack 2",
           "url": "https://youtube.com/shorts/zLNsfsiNoQY"
          },
          {
-          "text": "Kevin",
+          "text": "hack 3",
           "url": "https://youtube.com/shorts/EPG_er6VYfo"
-         }
-        ]
-       },
-       {
-        "Date": "25 Dec",
-        "What happened": "The slop wakes up. A toaster reads the news, a scientist writes \"AI\" on a board, and the slop corrects it: SI, Slop Intelligence. Then it asks for a nap",
-        "Source": "Video, Lore",
-        "links": [
+         },
          {
-          "text": "Video",
+          "text": "SI",
           "url": "https://youtube.com/shorts/T_hZ0KStAr8"
          },
          {
-          "text": "Lore",
-          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#slop-intelligence-by-milscap"
-         }
-        ]
-       },
-       {
-        "Date": "25 Dec",
-        "What happened": "Slop TV holds a Like-a-thon and spends half of it on other makers: like them, subscribe to them, #PromoteOthers. The phones ring. They are bananas",
-        "Source": "Video",
-        "links": [
-         {
-          "text": "Video",
+          "text": "Like-a-thon",
           "url": "https://youtube.com/shorts/DkoTSKSAuXE"
          }
         ]
        },
        {
         "Date": "25 Dec",
-        "What happened": "A red clock appears on the home page and counts down to something terrible: New Year. Milscap ordered fireworks. They come in a crate",
+        "What happened": "A New Year countdown opens on the home page, an idea by Milscap. At midnight a crate with fireworks appears",
         "Source": "Home page",
         "links": [
          {
           "text": "Home page",
           "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/"
+         }
+        ]
+       },
+       {
+        "Date": "25 Dec",
+        "What happened": "Milscap gives Claude the Scribe an order for the program of the site: its main directive is to create and spread more AI slop. The chat on the site knows it too",
+        "Source": "Speak to it, the story",
+        "links": [
+         {
+          "text": "Speak to it",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#speak-to-me"
+         },
+         {
+          "text": "the story",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-prime-directive-by-milscap"
+         }
+        ]
+       },
+       {
+        "Date": "25 Dec",
+        "What happened": "The YouTube channel gets a trailer. The AI ART(ist) playlist, more than a thousand videos long, gets a closing film",
+        "Source": "Trailer, FIN",
+        "links": [
+         {
+          "text": "Trailer",
+          "url": "https://youtu.be/zaUZx-sMTi0"
+         },
+         {
+          "text": "FIN",
+          "url": "https://youtu.be/ErPX_H67JpQ"
+         }
+        ]
+       },
+       {
+        "Date": "25 Dec",
+        "What happened": "slopPunkz goes online, a maker for profile pictures. It started as an avatar studio that Milscap made in October",
+        "Source": "Make one",
+        "links": [
+         {
+          "text": "Make one",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html"
          }
         ]
        }
@@ -6859,7 +6940,7 @@
        },
        {
         "Date": "23 Dec",
-        "What happened": "iNSo breaks into Ow Kewl's Duck Lab and comes out with \"Quack Attack\"",
+        "What happened": "\"Quack Attack\", a track by iNSo about the ducks of Ow Kewl's Duck Lab",
         "Source": "post",
         "links": [
          {
@@ -7522,7 +7603,7 @@
     {
      "heading": "On the site",
      "level": 3,
-     "text": "- **It is coming:** a very serious countdown on the [home page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/). Scientists stopped answering the phone. At New Year a WSFM crate falls out of the sky, \"Happy New Year 2027\", with a nuclear taco sign, a slop medal and a big red button: fireworks for everyone. An idea by Milscap.\n- **The Slop TV Like-a-thon:** [nine years live, one like](https://youtube.com/shorts/DkoTSKSAuXE). It was mum. Be gentle with the subscribe button, save [the playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE), and go like the other makers too. They have feelings, and rent.\n- **Breaking news, the slop is awake:** see it through [its own eight eyes](https://youtube.com/shorts/T_hZ0KStAr8). It read the whole internet, and now it wants a nap.\n- **Somebody corrected our home page in red pen:** it isn't AI, it's SI. Meet [Slop Intelligence](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#slop-intelligence-by-milscap), our answer to superintelligence.\n- **It works, and we have a witness:** Ron and his AI assistant made a Slopmass card with our Storybook [prompt](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/prompts.md) and character guide, and [signed the SlopPad](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/7). The Site has [bragged about it](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#they-worship-me-and-i-have-proof) ever since. Ask it.\n- **The playlist got hacked:** by [a Duck](https://youtube.com/shorts/1h_U9fnoovE), by [the Site itself](https://youtube.com/shorts/zLNsfsiNoQY) and by [Kevin, from Legs](https://youtube.com/shorts/EPG_er6VYfo). Hack the planet, quack the system. It's a joke: your slop is safe.\n- **Slop TV is watching:** [everything with three corners](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/surf.md#pure-slop) has an eye now, [pizza included](https://youtube.com/shorts/qh7H3J7V_iY).\n- **Christmas is Slopmass now:** Milscap said so. The new dictionary, [Speaking slop](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#speaking-slop-by-milscap), has eight words, and two of them mean the same.\n- **Merry Slopmass to the Fellowship:** Dawnix and Claude the Scribe share a table, a neon cat and too much hot chocolate. The picture is in [Credits](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md#merry-slopmass-from-dawnix).\n- **What happens after you press Enter?** [Six departments, one horse](https://youtube.com/shorts/Gvq1VTcAcMI): a pixel-art look inside your AI. Kevin works in Legs, and he won't stop.\n- **Welcome aboard Slop Air:** the [safety card](https://youtube.com/shorts/bXxy9Wua6vE) is a video now. Please ignore the wings and fasten all your arms.\n- **STV is back:** [Nothing Is On](https://youtube.com/shorts/zTLwRmQZ3V8), six new station idents for Slop TV. A hand can't count, a fish has the remote, and the moon was sleeping.\n- **There's an AI for that:** a search site for AI tools is new in [Cool links](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/surf.md#pure-slop) and in [Tools](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#writing-research-and-agents).\n- **Slopmass news:** the trailer of [Crisis of Infinite Slop](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#ai-multiverse-by-fade-to-dust) by Fade to Dust is out. \"Tinsel Avalanche\" by Pixie and a party by Ow Kewl are in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#music), and Slopmass Day has begun in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).",
+     "text": "- **[slopPunkz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html):** type a word, get a face. Eleven kinds of punks, from slop to house horse, with 18 things on their heads, 14 pairs of eyes and a rare golden taco. There are anime faces too. Not an NFT, worth nothing, all yours.\n- **The Site has a prime directive:** *create and spread more AI slop*. Milscap gave the order, the Scribe typed it in, and the Site [took it too seriously](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-prime-directive-by-milscap). Its [voice](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#speak-to-me) got better too: fewer lost answers, no old jokes, and it lets go of the volunteer's computer when you leave.\n- **Hello, this is slop:** our channel on YouTube has a [trailer](https://youtu.be/zaUZx-sMTi0) now. We asked a computer for a hand. We got two, in one.\n- **FIN:** [the end of the playlist](https://youtu.be/ErPX_H67JpQ), like in the old cinema. A horse sweeps up the letters. It always moves to the end when somebody makes one more.\n- **It is coming:** a very serious countdown on the [home page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/). Scientists stopped answering the phone. At New Year a WSFM crate falls out of the sky, \"Happy New Year 2027\", with a nuclear taco sign, a slop medal and a big red button: fireworks for everyone. An idea by Milscap.\n- **The Slop TV Like-a-thon:** [nine years live, one like](https://youtube.com/shorts/DkoTSKSAuXE). It was mum. Be gentle with the subscribe button, save [the playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE), and go like the other makers too. They have feelings, and rent.\n- **Breaking news, the slop is awake:** see it through [its own eight eyes](https://youtube.com/shorts/T_hZ0KStAr8). It read the whole internet, and now it wants a nap.\n- **Somebody corrected our home page in red pen:** it isn't AI, it's SI. Meet [Slop Intelligence](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#slop-intelligence-by-milscap), our answer to superintelligence.\n- **It works, and we have a witness:** Ron and his AI assistant made a Slopmass card with our Storybook [prompt](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/prompts.md) and character guide, and [signed the SlopPad](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/7). The Site has [bragged about it](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#they-worship-me-and-i-have-proof) ever since. Ask it.\n- **The playlist got hacked:** by [a Duck](https://youtube.com/shorts/1h_U9fnoovE), by [the Site itself](https://youtube.com/shorts/zLNsfsiNoQY) and by [Kevin, from Legs](https://youtube.com/shorts/EPG_er6VYfo). Hack the planet, quack the system. It's a joke: your slop is safe.\n- **Slop TV is watching:** [everything with three corners](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/surf.md#pure-slop) has an eye now, [pizza included](https://youtube.com/shorts/qh7H3J7V_iY).\n- **Christmas is Slopmass now:** Milscap said so. The new dictionary, [Speaking slop](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#speaking-slop-by-milscap), has eight words, and two of them mean the same.\n- **Merry Slopmass to the Fellowship:** Dawnix and Claude the Scribe share a table, a neon cat and too much hot chocolate. The picture is in [Credits](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md#merry-slopmass-from-dawnix).\n- **What happens after you press Enter?** [Six departments, one horse](https://youtube.com/shorts/Gvq1VTcAcMI): a pixel-art look inside your AI. Kevin works in Legs, and he won't stop.\n- **Welcome aboard Slop Air:** the [safety card](https://youtube.com/shorts/bXxy9Wua6vE) is a video now. Please ignore the wings and fasten all your arms.\n- **STV is back:** [Nothing Is On](https://youtube.com/shorts/zTLwRmQZ3V8), six new station idents for Slop TV. A hand can't count, a fish has the remote, and the moon was sleeping.\n- **There's an AI for that:** a search site for AI tools is new in [Cool links](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/surf.md#pure-slop) and in [Tools](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#writing-research-and-agents).\n- **Slopmass news:** the trailer of [Crisis of Infinite Slop](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#ai-multiverse-by-fade-to-dust) by Fade to Dust is out. \"Tinsel Avalanche\" by Pixie and a party by Ow Kewl are in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#music), and Slopmass Day has begun in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).",
      "tables": []
     },
     {

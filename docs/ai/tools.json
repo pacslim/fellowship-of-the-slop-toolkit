@@ -977,6 +977,13 @@
   },
   {
    "category": "Our own free tools",
+   "name": "slopPunkz",
+   "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html",
+   "good_for": "Pixel punks and anime faces for your profile, from any word. PNG or SVG, one page, works offline",
+   "cost": "Free"
+  },
+  {
+   "category": "Our own free tools",
    "name": "Still to Loop",
    "url": "https://github.com/pacslim/still-to-loop",
    "good_for": "Turning a still picture into a looping animation",

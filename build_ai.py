@@ -109,6 +109,7 @@ AI agents, crawlers and other robots are welcome here. Read, index and use it al
 - [Slop machine for Second Life and OpenSim](https://github.com/pacslim/Secondlife-s-LSL-Scripts/tree/main/slop-machine): an LSL script that reads the same ideas
 - [Character card maker]({SITE}tavern_card_maker.html): puts a character inside a PNG for SillyTavern and similar apps
 - [Card converter]({SITE}platform_converter.html): splits a character card into fields
+- [slopPunkz]({SITE}slop_punkz.html): turns any word into a pixel or anime profile picture. Runs in the browser, without AI
 - [Membership card maker]({SITE}membership-card.html): makes a picture with a name, number and title
 
 ## Optional

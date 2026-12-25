@@ -240,6 +240,7 @@ Made by Milscap (WSFM). They run in your browser or on your own computer.
 | [Character Card Tools](https://pacslim.github.io/character-card-tools/) | Making, checking and converting character cards. [Code](https://github.com/pacslim/character-card-tools) | Free |
 | [Hatchlands](https://pacslim.github.io/hatchlands/) | A small artificial-life game: hatch, teach and raise creatures. [Code](https://github.com/pacslim/hatchlands) | Free, open source, LGPL-2.1 |
 | [Second Life and OpenSim scripts](https://github.com/pacslim/Secondlife-s-LSL-Scripts) | Characters who chat in your own OpenSim world | Free |
+| [slopPunkz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html) | Pixel punks and anime faces for your profile, from any word. PNG or SVG, one page, works offline | Free |
 | [Still to Loop](https://github.com/pacslim/still-to-loop) | Turning a still picture into a looping animation | Free |
 | [Tavern Card Maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/tavern_card_maker.html) | Putting a character inside a picture for SillyTavern, Ginger, Chub and RisuAI. Nothing to install | Free |
 | [WSFM Magick Lab](https://pacslim.github.io/wsfm-magick-lab/) | Thirteen apps for divination, correspondences, light and sound. [Code](https://github.com/pacslim/wsfm-magick-lab) | Free |

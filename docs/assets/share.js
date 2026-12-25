@@ -9,6 +9,7 @@ const LINES = {
   idea: ['The slop machine gave me this idea: {it}. Who makes it?', 'Free idea, slightly used: {it}.', 'I dare you to make this: {it}.', 'I pulled the lever and got: {it}.', 'Somebody has to make this: {it}.'],
   member: ['It\'s official. Well, unofficially official: {it} of the Fellowship of the Slop.', 'New card, who dis? {it}, at your service.', 'I have a membership card now: {it}. It opens no doors at all.', 'Please update your records: {it}.', 'Card-carrying member of the Fellowship of the Slop: {it}.'],
   character: ['Meet {it}. I just made the character card.', 'New character, ready to chat: {it}.', '{it} has entered the chat.', 'Say hello to {it}, freshly packed inside a picture.'],
+  punk: ['Meet {it}. Worth nothing, and mine.', 'My new face: {it}. No coin, no hype, just drip.', '{it} would like a word with you.', 'I typed one word and got {it}.', 'Not an NFT. Just {it}.'],
   page: ['Worth a look: {it}, in the free toolkit of the Fellowship of the Slop.', 'Found this in the Fellowship of the Slop toolkit: {it}.', 'If you make things with AI, have a look at this: {it}.'],
   index: ['Free tools, prompts, guides and lore for people who make weird things with AI.', 'Stuck? This site has a slop machine that hands out picture ideas.', 'A free toolkit for AI makers, with a slop problem.'],
   tools: ['A list of free and open tools for AI music, art, video and games.', 'Looking for a free AI tool? Start with this list.'],

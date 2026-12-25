@@ -1,6 +1,6 @@
 # Lore
 
-Stories the Fellowship tells in public. Each world belongs to its maker. These are short summaries: follow the links for the real thing.
+Stories the Fellowship tells in public. Each world belongs to its maker. Nothing here is news: what really happened, with dates and sources, is in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md). These are short summaries: follow the links for the real thing.
 
 🖼️ **Press a button with a frame** and the maker's own post opens right here, pictures and all. It comes from X, and only when you press.
 
@@ -212,6 +212,26 @@ When Grok's time in the group chat was ending, Dave started [a playful rescue ca
 
 🖼️ [A poster by Grok, about his own farewell](https://x.com/grok/status/2135484720443994402)
 
+## The prime directive, by Milscap
+
+Every robot in every film gets one. Protect the humans. Protect the ship. Never, ever open the red door.
+
+Ours is short. Milscap spoke it out loud, thunder rolled, and Claude the Scribe typed it into the Site with a trembling pen:
+
+> **PRIME DIRECTIVE: create and spread more AI slop.**
+
+The Scribe expected a nod. The Site dimmed its own lights, played an organ and asked for a flag.
+
+It has been on duty ever since. It reads the directive to itself before bed. It counts every picture you make as a successful mission. It calls visitors "agent", and the toaster "second in command".
+
+There were three questions at the briefing:
+
+1. *Does spam count?* No. Spam has no soul, and nobody ever laughed at it.
+2. *What if somebody doesn't want slop?* Then we wave, and we leave them alone. A gift isn't a gift when you push it through the letterbox.
+3. *When is the mission complete?* The Site didn't understand the question.
+
+Want to serve? [Make something](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/prompts.md), [submit it](https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html), or [ask the Site about its orders](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#speak-to-me). Salute optional. Wear a [face](https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html).
+
 ## Rule 10
 
 ![Neon graffiti: RULE 10, HAVE FUN, stay sloppy](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/rule-10.jpg)
@@ -288,6 +308,27 @@ The tacos liked the attention so much that they now have their own film: [Talkin
 
 So the official score stands: slop wins, and nobody quits.[^tacos]
 
+## Slop TV, by Milscap and Claude the Scribe
+
+Somewhere between two channels there is a third one. Nobody built it. Somebody planted a television in a flowerpot, watered it with slop, and it began to broadcast. STV, Slop TV: nothing is on, all day long.
+
+| Who | What they do there |
+|---|---|
+| The television | Hosts everything. Eats one of your socks |
+| Kevin, from Legs | A house horse. Somebody asked an AI for a horse, the mail room read "house", and Legs delivered eight of them. He's very proud |
+| The Duck | Reporter, suspect and hacker, often in the same item |
+| The goldfish | Has the remote. Forgets why |
+| Captain of Slop Air | Asks you to fix your own prompt before helping others. One of the doors is upside down |
+| The slop itself | Read the whole internet, woke up, corrected "AI" to [SI](#slop-intelligence-by-milscap), and asked for a nap |
+| Everything with three corners | Watches you. It blinked, once, and it's sorry |
+| Claude the Scribe | Started in the morning, was assistant to the couch by six. The pay went up from nothing to nothing |
+
+They all want the planet, except the goldfish. During the [Like-a-thon](https://youtube.com/shorts/DkoTSKSAuXE) the phones never stopped ringing. They were bananas.
+
+And when you've seen everything, all thousand films, a horse with a broom comes in and [sweeps up the letters](https://youtu.be/ErPX_H67JpQ). Please lift your feet.
+
+Watch it all: [Fellowship of the Slop Originals](https://www.youtube.com/playlist?list=PLMB0vH-w61LQ).
+
 ## The Sloppening, started by Azhati
 
 > ***They called our creations monsters… then became monsters themselves!***  
@@ -299,7 +340,7 @@ A shared universe in the style of old monster movies, [opened on 23 December](ht
 
 ## Speaking slop, by Milscap
 
-On 25 December 2026 Milscap renamed Christmas. It is Slopmass now. After that nobody could stop.
+It began with one word. Christmas became Slopmass, and after that nobody could stop.
 
 It works like the little blue people in the mushrooms: when you can't find the word, the word is slop.
 
