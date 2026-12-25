@@ -3,7 +3,7 @@
 > ***"It's also about fellowship, not just slop. The slop connects us."*** 💜  
 > <sub>Milscap</sub>
 
-What members make together. Only collabs that the makers showed or announced in public are here, each with a link to the post. Nothing comes from the private chat. Checked 24 December 2026.
+What members make together. Only collabs that the makers showed or announced in public are here, each with a link to the post. Nothing comes from the private chat. Checked 25 December 2026.
 
 All lists run from A to Z, so nobody stands above anybody else. The dates are in [History](HISTORY.md#making-things-together).
 
@@ -18,6 +18,7 @@ All lists run from A to Z, so nobody stands above anybody else. The dates are in
 | [Crushing Pressure](https://x.com/voidaistudios/status/2135275157795311886) | [@voidaistudios](https://x.com/voidaistudios) and Meloni, [@Meloni_music](https://x.com/Meloni_music), with [@Rats_0F_Meloni](https://x.com/Rats_0F_Meloni) | Music video. |
 | [Devils Sunday Face](https://x.com/pixieofficially/status/2135946800272220550) | Pixie, [@pixieofficially](https://x.com/pixieofficially), with Claudia, [@claudia_popstar](https://x.com/claudia_popstar) | Song, new on 24 December. |
 | [Everybody Made One](https://youtu.be/RCe3-0HD3yU) | Pixie and Claudia | Song with a video. [Announcement](https://x.com/pixieofficially/status/2134059358158008586). |
+| [Fallen Moon Tarot](https://x.com/MarsinScorp/status/2136517882653687966) | Mutual Reception Astrology, [@MarsinScorp](https://x.com/MarsinScorp), and [@Thesarcasticbu1](https://x.com/Thesarcasticbu1) | A coming tarot project with songs. Shown so far: "[The Fool](https://x.com/MarsinScorp/status/2132249093254860918)" and "The Hierophant". |
 | [Horn Torus Song](https://x.com/Renkasha/status/2134677450097631292) | Joshua, [@Renkasha](https://x.com/Renkasha), and Freya's Flame, [@FreyasFlame_9](https://x.com/FreyasFlame_9) | Song about a shape: a doughnut whose hole has closed to a single point. |
 | [No Permission](https://x.com/nishaaiceo/status/2135963322319339903) | Music by Pixi, [@Pixi_Punk](https://x.com/Pixi_Punk), video by Nisha, [@nishaaiceo](https://x.com/nishaaiceo), and [@voidaistudios](https://x.com/voidaistudios) | Music video, new on 24 December. ***"[It was so much fun](https://x.com/Pixi_Punk/status/2135980916925157705) to collab with Nisha!"*** <sub>Pixi</sub> |
 | [Pixie x Nixed](https://x.com/pixieofficially/status/2136134392947089907) | Pixie, [@pixieofficially](https://x.com/pixieofficially), and Nixed Intentions, [@nixedintentions](https://x.com/nixedintentions) | A remix with a very long and very fed-up title, live on AethrMusik since 24 December. ***"I love working with you."*** <sub>Nixed Intentions</sub> |
@@ -62,6 +63,7 @@ These makers said it in public. The link goes to that post, so you can answer ri
 | Pixi, [@Pixi_Punk](https://x.com/Pixi_Punk) | [Open for collabs](https://x.com/Pixi_Punk/status/2135259531634418145). Music. |
 | Pixie, [@pixieofficially](https://x.com/pixieofficially) | [Collabs through Slopcore Academy](https://x.com/pixieofficially/status/2135081229271863450). |
 | Ron Kollar, [@rallokNor](https://x.com/rallokNor) | [This song is free to remix](https://x.com/rallokNor/status/2135394993850536443). |
+| Sami the Soul Fox, [@SamiSoulFox](https://x.com/SamiSoulFox) | [Makes a character sheet for you](https://x.com/SamiSoulFox/status/2136514802956877849), free, as a Slopmass present. |
 | Sara Seraphine, [@Seraphinesongs](https://x.com/Seraphinesongs) | [Open for collabs](https://x.com/Seraphinesongs/status/2134417629943373911). |
 
 ## Start your own
