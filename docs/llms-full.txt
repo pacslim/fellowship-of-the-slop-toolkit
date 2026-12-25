@@ -882,6 +882,7 @@ All lists run from A to Z, so nobody stands above anybody else. A, An and The do
 | [Agents of Masokist](https://youtu.be/IFAXm6hdhOs) | Purple Wisdom, [@Purple_Wisdom_X](https://x.com/Purple_Wisdom_X) | Series by a team of two about AI music agents who escape. [The story](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#agents-of-masokist-by-purple-wisdom). |
 | [Blade of Darkness, retold](https://x.com/megatronagaming/status/2135197227132055798) | [@megatronagaming](https://x.com/megatronagaming) | Game scenes remade as animation with Kling. |
 | [Crisis of Infinite Slop](https://www.youtube.com/watch?v=1ZIlUJOa3p0) | Fade to Dust, [@FadetoDustAi](https://x.com/FadetoDustAi) | A mock movie trailer full of other makers' characters. It began with [an open call](https://x.com/FadetoDustAi/status/2134182462569975887) and [came out](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#ai-multiverse-by-fade-to-dust) on 24 December. |
+| [The Daily Prompt](https://x.com/DailyPromptShow/status/2136477084864106548) | Clayton, [@DailyPromptShow](https://x.com/DailyPromptShow) | Comedy show about AI news. The Christmas special is 15 minutes long, and [the founder recommends it](https://x.com/PostHuman_Swarm/status/2136574872964764000). |
 | [DECOHERENCE: A Mindstorm Saga](https://x.com/Decoherence_FLM) | [@Decoherence_FLM](https://x.com/Decoherence_FLM) | Film saga in production, planned for autumn 2028. |
 | [Doughnuts in November](https://x.com/DoughnutsinNov) | [@DoughnutsinNov](https://x.com/DoughnutsinNov) | Series about El Diablo. Season one is on YouTube, with a 36-minute Slopmass special. |
 | [Galactic Kitten Force](https://x.com/Geza_belle/status/2134451791672848816) | [@Geza_belle](https://x.com/Geza_belle) | Space kittens in short animated episodes. |
@@ -1755,6 +1756,7 @@ Press a line to open those days.
 | 25 Dec | Sami the Soul Fox gives a Slopmass present at 17:29: a character sheet for anyone who needs one, free. Sara Seraphine passes it on to the Fellowship | [offer](https://x.com/SamiSoulFox/status/2136514802956877849), [Sara](https://x.com/Seraphinesongs/status/2136558046793154943) |
 | 25 Dec | Christine Castro asks the gatekeepers of art at 18:05: ***"How attached are you to the gate?"*** <sub>Christine Castro</sub> Three minutes later there is a video in which the gate is a welcome mat. The founder joins in at 20:12: ***"we're opening the gates for everyone."*** <sub>The founder</sub> | [question](https://x.com/Geza_belle/status/2136523697376649563), [welcome mat](https://x.com/Geza_belle/status/2136524554092855800), [the founder](https://x.com/PostHuman_Swarm/status/2136555579921543320) |
 | 25 Dec | Pixie has more than 1,000 subscribers on YouTube, and shows it at 19:46 | [post](https://x.com/pixieofficially/status/2136549170123325876) |
+| 25 Dec | Clayton of The Daily Prompt, a comedy show about AI news, posts a Christmas special at 15:00, with stories about how AI makes the world better. The founder passes it on at 21:28: ***"this deserves a MUCH bigger audience."*** <sub>The founder</sub> | [special](https://x.com/DailyPromptShow/status/2136477084864106548), [founder](https://x.com/PostHuman_Swarm/status/2136574872964764000) |
 | 25 Dec | Milscap renames Christmas to Slopmass on the whole toolkit site | [Speaking slop](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#speaking-slop-by-all-slopperz) |
 | 25 Dec | Six more animations by Milscap and Claude the Scribe: a joke about secret eyes, three fake "hacks" of the playlist, news about Slop Intelligence, and a Like-a-thon that asks viewers to like and subscribe to other makers too | [Eyes](https://youtube.com/shorts/qh7H3J7V_iY), [hack 1](https://youtube.com/shorts/1h_U9fnoovE), [hack 2](https://youtube.com/shorts/zLNsfsiNoQY), [hack 3](https://youtube.com/shorts/EPG_er6VYfo), [SI](https://youtube.com/shorts/T_hZ0KStAr8), [Like-a-thon](https://youtube.com/shorts/DkoTSKSAuXE) |
 | 25 Dec | A New Year countdown opens on the home page, an idea by Milscap. At midnight a crate with fireworks appears | [Home page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/) |
@@ -1919,6 +1921,12 @@ Compliments are also accepted. The button opens our guestbook, where everybody c
 # Updates
 
 What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE), newest first. Small fixes are in the [list of commits](https://github.com/pacslim/fellowship-of-the-slop-toolkit/commits/main).
+
+## 26 December 2026
+
+### On the site
+
+- **After midnight:** The Daily Prompt, a comedy show about AI news, is new in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#tv-and-video). The founder says it deserves a much bigger audience, and that is in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).
 
 ## 25 December 2026
 

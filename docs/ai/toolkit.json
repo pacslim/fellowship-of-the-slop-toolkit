@@ -2881,6 +2881,25 @@
         ]
        },
        {
+        "Project": "The Daily Prompt",
+        "By": "Clayton, @DailyPromptShow",
+        "What it is": "Comedy show about AI news. The Christmas special is 15 minutes long, and the founder recommends it.",
+        "links": [
+         {
+          "text": "The Daily Prompt",
+          "url": "https://x.com/DailyPromptShow/status/2136477084864106548"
+         },
+         {
+          "text": "@DailyPromptShow",
+          "url": "https://x.com/DailyPromptShow"
+         },
+         {
+          "text": "the founder recommends it",
+          "url": "https://x.com/PostHuman_Swarm/status/2136574872964764000"
+         }
+        ]
+       },
+       {
         "Project": "DECOHERENCE: A Mindstorm Saga",
         "By": "@Decoherence_FLM",
         "What it is": "Film saga in production, planned for autumn 2028.",
@@ -6993,6 +7012,21 @@
        },
        {
         "Date": "25 Dec",
+        "What happened": "Clayton of The Daily Prompt, a comedy show about AI news, posts a Christmas special at 15:00, with stories about how AI makes the world better. The founder passes it on at 21:28: \"this deserves a MUCH bigger audience.\" The founder",
+        "Source": "special, founder",
+        "links": [
+         {
+          "text": "special",
+          "url": "https://x.com/DailyPromptShow/status/2136477084864106548"
+         },
+         {
+          "text": "founder",
+          "url": "https://x.com/PostHuman_Swarm/status/2136574872964764000"
+         }
+        ]
+       },
+       {
+        "Date": "25 Dec",
         "What happened": "Milscap renames Christmas to Slopmass on the whole toolkit site",
         "Source": "Speaking slop",
         "links": [
@@ -7972,6 +8006,18 @@
      "heading": "Updates",
      "level": 1,
      "text": "What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE), newest first. Small fixes are in the [list of commits](https://github.com/pacslim/fellowship-of-the-slop-toolkit/commits/main).",
+     "tables": []
+    },
+    {
+     "heading": "26 December 2026",
+     "level": 2,
+     "text": "",
+     "tables": []
+    },
+    {
+     "heading": "On the site",
+     "level": 3,
+     "text": "- **After midnight:** The Daily Prompt, a comedy show about AI news, is new in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#tv-and-video). The founder says it deserves a much bigger audience, and that is in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).",
      "tables": []
     },
     {

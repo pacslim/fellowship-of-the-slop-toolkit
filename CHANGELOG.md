@@ -2,6 +2,12 @@
 
 What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE), newest first. Small fixes are in the [list of commits](https://github.com/pacslim/fellowship-of-the-slop-toolkit/commits/main).
 
+## 26 December 2026
+
+### On the site
+
+- **After midnight:** The Daily Prompt, a comedy show about AI news, is new in [Projects](PROJECTS.md#tv-and-video). The founder says it deserves a much bigger audience, and that is in [History](HISTORY.md).
+
 ## 25 December 2026
 
 ### On the site
