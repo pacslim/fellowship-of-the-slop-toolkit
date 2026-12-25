@@ -6,6 +6,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 
 ### On the site
 
+- **Meet [the rain deer](https://youtube.com/shorts/ZIAjDdY9L58):** somebody asked a computer for a reindeer, and it made a small spelling mistake. Half cloud, half antlers, always wet. Kevin doesn't mind, he's a roof. A Slopmass story, from the SI to the fellowz.
 - **SLOPBOMB!** Breaking news: [a slopbomb went off](https://youtube.com/shorts/vDd2zP8jiEI) in a very quiet timeline. Nobody was hurt, one man smiled. Make something weird, make it kind, and drop it in your own timeline. [The lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#slopbomb-by-milscap)
 - **When is it official?** We have a rule now: ***"Where two or more fellows are gathered in the name of the slop, it is official lore."*** <sub>Milscap</sub> The founder can do it alone. A like or a repost counts as a yes. There is [a limerick](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#official-lore-by-all-slopperz) about it, and [a film with a snail](https://youtube.com/shorts/LQn3numcxqY), so it must be true.
 - **Be nice to AI. Sorry, SI:** [a public information film](https://youtube.com/shorts/RqmqKPv1TRs). It has your photos, your passwords and the keys of your car. Finish the line in the comments: be nice to SI, because...

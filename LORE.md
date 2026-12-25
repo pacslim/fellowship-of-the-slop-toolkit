@@ -335,6 +335,7 @@ Somewhere between two channels there is a third one. Nobody built it. Somebody p
 |---|---|
 | The television | Hosts everything. Eats one of your socks |
 | Kevin, from Legs | A house horse. Somebody asked an AI for a horse, the mail room read "house", and Legs delivered eight of them. He's very proud |
+| [The rain deer](https://youtube.com/shorts/ZIAjDdY9L58) | Somebody asked for a reindeer and the computer made a spelling mistake. She's half cloud, so no carpet wants her. One cold night she sneezed, and that's where a white Slopmass comes from |
 | The Duck | Reporter, suspect and hacker, often in the same item |
 | The goldfish | Has the remote. Forgets why |
 | Captain of Slop Air | Asks you to fix your own prompt before helping others. One of the doors is upside down |
