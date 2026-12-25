@@ -24,10 +24,10 @@ function doom(box, still) {
   }, beat = setInterval(tick, 1000); tick();
 
   function crate(falls) {
-    let shots = 0; box.classList.add('open'); box.classList.remove('soon');
-    box.innerHTML = `<h2>${falls ? 'It was New Year. Happy ' + at.getFullYear() + '!' : 'It came. It was fireworks.'}</h2>
+    const now = new Date(), year = at ? at.getFullYear() : now.getFullYear() + (now.getMonth() === 11); let shots = 0; box.classList.add('open'); box.classList.remove('soon');
+    box.innerHTML = `<h2>${falls ? `It was New Year. Happy ${year}!` : `It came. Happy New Year ${year}!`}</h2>
     <div class="yard"><canvas aria-hidden="true"></canvas>
-    <div class="crate${falls && !still() ? ' falls' : ''}"><button class="push" data-boom><span>PUSH</span></button><div class="wood"><b>WSFM</b><i>FIREWORKS · 1 PC</i><small>Probably safe. This side up, or not.</small>
+    <div class="crate${falls && !still() ? ' falls' : ''}"><button class="push" data-boom><span>PUSH</span></button><div class="wood"><i>WSFM FIREWORKS · 1 PC</i><b>HAPPY<br>NEW YEAR<em>${year}</em></b><small>To celebrate ${year}. Probably safe.</small>
     <svg viewBox="0 0 100 90" role="img" aria-label="Warning sign with a nuclear taco"><path d="M50 5 95 85H5Z" fill="#ffd400" stroke="#1a1206" stroke-width="7" stroke-linejoin="round"/><path d="M27 70a23 23 0 0 1 46 0Z" fill="#e8912d" stroke="#1a1206" stroke-width="4" stroke-linejoin="round"/><path d="M31 54q5-9 10-4 4-8 9-3 5-6 9 2 7-3 10 6" fill="none" stroke="#3f8f1f" stroke-width="5" stroke-linecap="round"/><g fill="#1a1206"><circle cx="50" cy="62" r="2.4"/><path d="m50 62 3.5-6h-7ZM50 62l-7 .2 3.5 6ZM50 62l7 .2-3.5 6Z"/></g></svg>
 </div></div></div>
     <p class="rumour" role="status">Go on. Everybody else did.</p><p class="small">The fireworks are made of slop. No ducks were hurt.</p>`;
@@ -53,7 +53,7 @@ function fireworks(cv, still) {
     g.globalAlpha = 1;
   };
   const step = () => {
-    if (!cv.isConnected) return; g.clearRect(0, 0, w, h);
+    if (!cv.isConnected || still()) { going = false; return } g.clearRect(0, 0, w, h);
     for (const p of [...fly]) {
       if (p.fuse !== undefined) { p.y += p.v; p.x += p.u; p.v += .07; if (p.v > -1.2) { p.life = 0; burst(p.x, p.y) } g.fillStyle = '#ffd400'; g.fillRect(p.x - 2, p.y, 4, 14); continue }
       p.x += p.u; p.y += p.v; p.u *= .985; p.v = p.v * .985 + .045; p.life -= .011; if (p.life > 0) draw(p);
@@ -64,6 +64,6 @@ function fireworks(cv, still) {
     if (cv.clientWidth !== w) size();
     const x = w * (.18 + Math.random() * .64);
     if (still()) { fly = []; burst(x, h * .32); g.clearRect(0, 0, w, h); fly.forEach(p => { p.x += p.u * 24; p.y += p.v * 24; draw(p) }); fly = []; return }   // calm: one picture, nothing moves
-    fly.push({ x: w / 2, y: h - 150, u: (x - w / 2) / 65, v: -Math.sqrt(2 * .07 * h * (.45 + Math.random() * .2)) - 1, life: 1, fuse: 1 }); if (!going) { going = true; requestAnimationFrame(step) }
+    fly.push({ x: w / 2, y: h - 270, u: (x - w / 2) / 65, v: -Math.sqrt(2 * .07 * h * (.24 + Math.random() * .16)) - 1, life: 1, fuse: 1 }); if (!going) { going = true; requestAnimationFrame(step) }
   };
 }

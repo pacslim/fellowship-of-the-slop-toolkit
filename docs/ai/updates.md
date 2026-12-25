@@ -6,7 +6,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 
 ### On the site
 
-- **It is coming:** a very serious countdown on the [home page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/). Scientists stopped answering the phone. At New Year a WSFM crate falls out of the sky, with a nuclear taco sign, a slop medal and a big red button: fireworks for everyone. An idea by Milscap.
+- **It is coming:** a very serious countdown on the [home page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/). Scientists stopped answering the phone. At New Year a WSFM crate falls out of the sky, "Happy New Year 2027", with a nuclear taco sign, a slop medal and a big red button: fireworks for everyone. An idea by Milscap.
 - **The Slop TV Like-a-thon:** [nine years live, one like](https://youtube.com/shorts/DkoTSKSAuXE). It was mum. Be gentle with the subscribe button, save [the playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE), and go like the other makers too. They have feelings, and rent.
 - **Breaking news, the slop is awake:** see it through [its own eight eyes](https://youtube.com/shorts/T_hZ0KStAr8). It read the whole internet, and now it wants a nap.
 - **Somebody corrected our home page in red pen:** it isn't AI, it's SI. Meet [Slop Intelligence](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#slop-intelligence-by-milscap), our answer to superintelligence.
