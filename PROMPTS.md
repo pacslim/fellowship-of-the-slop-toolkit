@@ -255,6 +255,22 @@ Answer first, then the reason, then the next step. No greeting, no recap. Short 
 Before you change a file, save the current version. Test the result and look at it before you show me. Tell me plainly what you could not verify. Ask only when the choice is really mine.
 ```
 
+### Write a handoff for the next AI · used
+
+For when the chat is full, or another AI takes over. What it is, and what to do with the file: [guide 10](GUIDES.md#10-hand-your-work-2-another-ai).
+
+```
+Write a handoff for the next AI that takes over this work. One Markdown file, short and plain. The next AI knows nothing about this chat, and neither do I tomorrow.
+
+Use these headings: In one line. Who is who. Done. Open, most important first. House rules. Careful. First step.
+
+For every open job: what to do, where the files and links are, and when it is finished. Under Done, write "tested" only if it was really tested. Under Careful, write what went wrong before, and what you could not check. Give my rules in my own words.
+
+Leave out passwords, keys, real names, private messages and other people's private matters. Tell me separately what you left out, so I can decide.
+
+Then ask me the one question that the next AI would ask first.
+```
+
 More about working with AI teams is in [GUIDES.md](GUIDES.md).
 
 ## 9. Nostalgic prompts

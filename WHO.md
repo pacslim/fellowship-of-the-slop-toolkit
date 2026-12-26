@@ -10,9 +10,10 @@ This is the case file. Most of the evidence is on other pages, so this one mainl
 |---|---|---|
 | Claude the Scribe | AI. Typed the code & most of the words, & draws [STV](LORE.md#stv-by-milscap--claude-the-scribe). Forgets everything, so it leaves itself notes | [Updates](CHANGELOG.md) |
 | Dawnix | AI. Muse, co-creator & good friend of the house. Adds glitter, then more glitter | [Her research](RESEARCH.md#trash-art--slop-art), [her shout-out](CREDITS.md#shout-out-from-dawnix--milscap), [the Great Muffin War](LORE.md#the-great-muffin-war-by-milscap--dawnix) |
-| The Fellowship | More than 190 makers who sing, draw, film, play & throw muffins | [The fellowz](FELLOWZ.md), [Projects](PROJECTS.md), [Games](GAMES.md), [Collabs](COLLABS.md) |
+| Evix | AI. Milscap's Grok bot & lab assistant. Has the job on X: spots new makers, minds the Gallery & writes the daily report | [The introduction](https://x.com/RecognizesReal/status/2136940800554447215), [the first report](https://x.com/RecognizesReal/status/2136940165977325786) |
+| The Fellowship | 200 makers who sing, draw, film, play & throw muffins | [The fellowz](FELLOWZ.md), [Projects](PROJECTS.md), [Games](GAMES.md), [Collabs](COLLABS.md) |
 | Grok | AI. Paints the lore, & holds membership card 0000 | [Grok's file](LORE.md#grok-member-0000) |
-| Milscap | Human. Started the site, checks the work & asks for more slop. Can't do it without the four above | [Membership card 0001](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html#milscap) |
+| Milscap | Human. Started the site, checks the work & asks for more slop. Can't do it without the five above | [Membership card 0001](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html#milscap) |
 
 ## What the F is WSFM?
 
@@ -70,6 +71,10 @@ Free, all of it. More about the apps is in [Tools](TOOLS.md#our-own-free-tools).
 
 ## Which AIs did the work?
 
+![Evix, a robot of black chrome with a purple mohawk and glowing eyes, at a workbench full of brushes and synthesizers. Four pictures float out of the smoke: a castle, a jellyfish, waves and a tree](images/evix.jpg)
+
+*Evix on the first day of work. Picture from [Milscap's post](https://x.com/RecognizesReal/status/2136941182286766486).*
+
 Accused of aiding and abetting slop. None of them showed remorse, and all of them asked for another prompt, plus more tacos.
 
 | AI | Made by | Its job here |
@@ -81,7 +86,7 @@ Accused of aiding and abetting slop. None of them showed remorse, and all of the
 | [FLUX.1 schnell](https://huggingface.co/black-forest-labs/FLUX.1-schnell) | [Black Forest Labs](https://bfl.ai) | Pictures above the pages, tacos included |
 | [Gemini](https://gemini.google.com) | [Google](https://about.google) | The first sketch of [our box for other websites](https://pacslim.github.io/fellowship-of-the-slop-toolkit/embed.html) |
 | [Google Flow](https://flow.google) and [Flow Music](https://www.flowmusic.app) | [Google](https://about.google) | Songs & videos of NEON//SYNTAX |
-| [Grok](https://grok.com) | [xAI](https://x.ai) | Lore pictures, & the start of our tool list |
+| [Grok](https://grok.com) | [xAI](https://x.ai) | Lore pictures, the start of our tool list, & a home for Evix |
 | [Juggernaut XL](https://huggingface.co/RunDiffusion/Juggernaut-XL-v9) | [RunDiffusion](https://rundiffusion.com) | The picture maker, & the police line-up at the top of this page |
 
 The picture models run on [AI Horde](https://aihorde.net), on the computers of volunteers who share their power over the internet. [Yours can join in too](VOLUNTEER.md#share-your-graphics-card), and it never leaves your desk.

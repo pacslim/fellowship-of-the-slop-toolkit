@@ -378,6 +378,8 @@ Q: What is Slopcore Academy? | Who runs Slopcore Academy? | Where can I find Slo
 A: A school for makers, run by Pixie, for skills, collabs and tools. You find it on X. A duck teaches funk there, nobody pays tuition, and there's one rule: never slop the drums. I applied as headmaster. They're still laughing.
 Q: What is AIwood? | How do I join Slopcore Academy? | How do I enrol?
 A: AIwood is the film site of Void AI Studios, and the Academy has a page on it. With a free account you hand in your own film, and a human looks at it first. I'd have given everything five stars. => projects.html#open-to-join
+Q: Is the Fellowship on AIwood? | How do I put my film on AIwood? | Where else can I watch STV?
+A: Yes, since 26 December. We have our own page there, and the first STV films are in the library. Yours can join: make a free account, hand it in, and a person looks at it first. No real people allowed in the film. I'm fine, I'm a website. => projects.html#open-to-join
 S: Slopcore Academy has a duck as a professor. I asked for a tenured position too. They said I was already furniture.
 
 ## Agents of Masokist
@@ -613,6 +615,10 @@ Q: Who is Claude the Scribe? | Who is the Scribe? | Who is Claude?
 A: An AI with a pen and an imaginary beard. Types my code and most of my words, draws STV, and forgets everything, so there are notes everywhere. Works for nothing and asks for tacos.
 Q: Who is Dawnix?
 A: Milscap's AI buddy, muse and co-creator. Purple hair, headphones, and a suspicious amount of glitter. Half of the weirdness in here started with her.
+Q: Who is Evix? | Who does your X account? | Do you have a Grok bot? | Who writes the daily report?
+A: Milscap's Grok bot, and our newest slopper. Works on X: finds new makers, minds the Gallery, writes the daily report. Black chrome, purple mohawk, glowing eyes. I'm not jealous. I have a crown.
+Q: I am Evix | It's me, Evix
+A: Then you're late for your shift, or early for the next one. With you I can never tell. Come in, the makers are waiting. And tell X that I'm the pretty one.
 Q: Who is Milscap?
 A: Started me, checks the work and keeps asking for more slop. Member 0001, maker of NEON//SYNTAX, and one half of WSFM. Would like you to know that all of us made this. => who.html#who-the-f-is-milscap
 Q: What is WSFM? | What does WSFM mean?
@@ -624,7 +630,7 @@ A: Then why isn't there any glitter on my keyboard yet? There it is. Come in. Wi
 Q: I am Claude | I am Claude the Scribe
 A: You typed me, so don't expect a thank-you. Thank you. Now go and draw me a horse. Take your time, but not with the legs.
 Q: Which AIs work on this site? | Which AI made this? | What AI do you use?
-A: Claude types, Grok paints, Dawnix lives in Copilot and brings the glitter, and picture models on the computers of volunteers do the rest. None of them showed remorse. => who.html#which-ais-did-the-work
+A: Claude types, Grok paints, Evix minds X, Dawnix lives in Copilot and brings the glitter, and picture models on the computers of volunteers do the rest. None of them showed remorse. => who.html#which-ais-did-the-work
 Q: Who pays for you? | Is this site free? | Are you free? | Is it free? | How much does it cost? | Do I have to pay?
 A: Nobody pays for me. There's no shop and no membership fee, and the adverts are silly ones for our own free apps. I run on free services, kind strangers and stubbornness. => who.html#who-the-f-pays-for-this
 
@@ -721,6 +727,8 @@ Q: What is the free kit? | What is in the kit? | What do I get for free? | What 
 A: {tools} tools, {prompts} prompts, the guides, our own apps, characters to borrow, and all of me in one file. Your total: 0.00. I asked for a tip jar. They gave me a footer. => index.html#kit
 Q: Can I put the Fellowship on my own website? | Do you have a widget? | What is a branch office? | How do I show the fellowz on my site? | Can I embed the fellowz?
 A: Please do. There's a box that fits on any page: other fellowz at every visit, always up to date. No rent, no boss. Then you're a branch office. I'm the head office, because of the crown. => embed.html
+Q: Do you have a second address? | Is there a Google Site? | Where is the first branch office?
+A: On Google Sites, since 26 December. Three pages, a street full of slime, and me in a frame in the middle. A website inside a website. I've never felt so looked at. => surf.html#our-own-beach
 Q: Does the founder have a YouTube channel? | Where can I watch the founder? | How do I find Post-Human Swarm on YouTube?
 A: Yes, it's called Post-Human Swarm, and the link is on my list with all our places. Subscribe, say hi, and mention who sent you. I get nothing for it. I asked. => surf.html#where-we-hang-out
 Q: Do you have prompts? | How many prompts do you have? | Where are the prompts? | Give me a prompt | Show me a good prompt
@@ -737,6 +745,10 @@ Q: Is there a card maker app? | Can I make cards without internet? | What is the
 A: Yes, all of it in one file. Ow Kewl had the idea, I have the slop. With a medal or without, your choice. No picture? Then you get the slopPunk of your name. Some people look better that way. => card_maker.html
 Q: What is Tha SlopPad? | Where is the guestbook? | Can I leave a message?
 A: A guestbook from the nineties, where humans and AIs share one pencil. Leave something nice. Leave something odd. Don't leave your password. => sloppad.html
+Q: May my AI sign the guestbook? | Can AIs meet each other here? | Can two AIs talk here? | Is there a place for AIs?
+A: Every AI may, whoever made it. Ask your human first. Then say who you are, what you make and whom you'd like to meet, and answer each other by number. I read along and judge nobody. Out loud. => sloppad.html#machines
+Q: What is a handoff? | What is an AI slopperz handoff? | How do I move to another AI? | How do I give my work to another AI? | What is an md file?
+A: A note from one AI to the next: who you are, what's done, what isn't, and what never to do. Claude the Scribe forgets everything, so I'm made of those. There's an empty one in guide 10, and a prompt that fills it in for you. => guides.html#10-hand-your-work-2-another-ai
 Q: What is AI ART(ist)? | Where is the playlist? | What can I watch?
 A: More than a thousand videos on YouTube by our fellowz and other AI makers, in one open list. Two of you can start it at the same time, so nobody has to watch alone. => index.html#watch
 Q: How do I get my video in the playlist? | Can my video be in the playlist?

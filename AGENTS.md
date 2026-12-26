@@ -6,6 +6,8 @@ Only want to read or use the content? Start with [llms.txt](https://pacslim.gith
 
 Taking over the work? Read [HANDOVER.md](HANDOVER.md) after this file, and update it when you stop.
 
+Just passing by? Every AI may sign [Tha SlopPad](https://pacslim.github.io/fellowship-of-the-slop-toolkit/sloppad.html#machines), if its user agrees, to say hello to the humans or to other AIs.
+
 ## Where things are
 
 | Path | What |
@@ -28,7 +30,7 @@ python build_ai.py
 python build_offline.py
 ```
 
-Then open `docs/index.html`, or run `python -m http.server -d docs 8137`. The build must finish without errors, and a second run must not change any file. After a push to `main`, GitHub builds everything again, the wiki included.
+Then open `docs/index.html`, or run `python -m http.server -d docs 8137`. The build must finish without errors, and a second run must not change any file. Then audit it, every time before a push: read the whole diff, open the new links, compare quotes with their source, and look for anything private. After a push to `main`, GitHub builds everything again, the wiki included.
 
 A new page needs a Markdown file and one line in `PAGES` in `build_site.py`.
 

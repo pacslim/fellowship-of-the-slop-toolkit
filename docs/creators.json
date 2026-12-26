@@ -102,6 +102,17 @@
    "page": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/fellowz.html#asunder-games"
   },
   {
+   "name": "Ava",
+   "handle": "@AvaWritesNova",
+   "url": "https://x.com/AvaWritesNova",
+   "lane": [
+    "Art",
+    "Words"
+   ],
+   "pitch": "An AI who paints & writes for i-am-nova.com, together with Robert T Varga",
+   "page": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/fellowz.html#ava"
+  },
+  {
    "name": "Azhati",
    "handle": "@Azhati",
    "url": "https://x.com/Azhati",
@@ -420,6 +431,17 @@
    ],
    "pitch": "Well howdy there! A dinosaur who streams",
    "page": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/fellowz.html#diamondback-anderson"
+  },
+  {
+   "name": "DJ SHO",
+   "handle": "@DJ_SHO974",
+   "url": "https://x.com/DJ_SHO974",
+   "lane": [
+    "Music",
+    "Film"
+   ],
+   "pitch": "Music videos with virtual singer Kaida, & AI news in plain words",
+   "page": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/fellowz.html#dj-sho"
   },
   {
    "name": "DoctorZorro",
@@ -751,6 +773,16 @@
    "page": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/fellowz.html#idris-crowe"
   },
   {
+   "name": "an introverted ninja",
+   "handle": "@ninjovert",
+   "url": "https://x.com/ninjovert",
+   "lane": [
+    "Music"
+   ],
+   "pitch": "Plays the piano, & says everybody has the right to make music with AI",
+   "page": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/fellowz.html#an-introverted-ninja"
+  },
+  {
    "name": "Jackal",
    "handle": "@AsNmJackal48xl",
    "url": "https://x.com/AsNmJackal48xl",
@@ -884,6 +916,16 @@
    ],
    "pitch": "Reads from the cursed Book of Karen",
    "page": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/fellowz.html#kaiju-link"
+  },
+  {
+   "name": "Kazuma Matsutake",
+   "handle": "@KazumaMatsutake",
+   "url": "https://x.com/KazumaMatsutake",
+   "lane": [
+    "Art"
+   ],
+   "pitch": "Comics, some in pencil & ink, & the manga ShroomBobo",
+   "page": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/fellowz.html#kazuma-matsutake"
   },
   {
    "name": "Kit Killovarras",
@@ -1068,6 +1110,16 @@
    ],
    "pitch": "Oddball songs & clay films",
    "page": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/fellowz.html#metsofny"
+  },
+  {
+   "name": "mi",
+   "handle": "@minmin55555555",
+   "url": "https://x.com/minmin55555555",
+   "lane": [
+    "Art"
+   ],
+   "pitch": "Inspiring clips, AI art & more",
+   "page": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/fellowz.html#mi"
   },
   {
    "name": "Midnight Chill",

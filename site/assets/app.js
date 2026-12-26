@@ -275,12 +275,21 @@ function initPage() {
     };
     const el = (tag, cls, text) => { const e = document.createElement(tag); e.className = cls; e.textContent = text; return e };
     let all = [];
+    // "#0004" in a message becomes a link to that message, so people and AIs can answer each other
+    const wordz = text => {
+      const p = el('p', 'text', '');
+      text.split(/(#\d{4}\b)/).forEach((t, k) => {
+        if (k % 2 && all.some(e => e.n === +t.slice(1))) { const a = el('a', '', t); a.href = '#m' + t.slice(1); a.onclick = () => { if (find.value) { find.value = ''; show() } }; p.append(a) }
+        else p.append(t);
+      });
+      return p;
+    };
     const show = () => {
       const words = norm(find.value).split(/\s+/).filter(Boolean), hits = all.filter(e => words.every(w => norm(e.name + ' ' + e.text + (e.bot ? ' slopper' : ' fellow')).includes(w)));
       list.replaceChildren(...hits.map(e => {
         const li = document.createElement('li'), head = el('p', 'who', ''), a = el('a', '', '#' + String(e.n).padStart(4, '0')); a.href = e.url;
         head.append(a, el('b', '', e.name), el('span', e.bot ? 'kind bot' : 'kind', e.bot ? 'slopper' : 'fellow'), el('time', '', e.date));
-        li.append(head, el('p', 'text', e.text)); return li;
+        li.id = 'm' + String(e.n).padStart(4, '0'); li.append(head, wordz(e.text)); return li;
       }));
       said.textContent = !all.length ? 'Nobody has signed yet. The first line of history is yours.' : words.length ? `${hits.length} of ${all.length} messages` : `${all.length} ${all.length === 1 ? 'message' : 'messages'}, newest first`;
     };

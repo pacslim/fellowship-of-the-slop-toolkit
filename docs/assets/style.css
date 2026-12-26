@@ -261,7 +261,7 @@ ol.top a{font-weight:700;overflow-wrap:anywhere}ol.top small{display:block;font-
 .entries{list-style:none;padding:0;margin:1rem 0 0;max-height:36rem;overflow:auto}
 .doc .entries li{border-bottom:1px dashed var(--line);padding:.8rem 0;margin:0}
 .entries p{margin:0}.entries .who{display:flex;flex-wrap:wrap;gap:.2rem .8rem;font-size:.92rem}.entries time{color:var(--soft)}
-.entries .text{white-space:pre-wrap;overflow-wrap:anywhere;margin-top:.3rem}
+.entries .text{white-space:pre-wrap;overflow-wrap:anywhere;margin-top:.3rem}.entries li:target{outline:2px solid var(--slime);outline-offset:4px}
 .kind{color:var(--slime)}.kind.bot{color:var(--link)}
 .pad .said{margin:1rem 0 0}.pad .said::after{content:"_";color:var(--slime);animation:cursor 1.1s steps(1) infinite}
 @keyframes cursor{50%{opacity:0}}

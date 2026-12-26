@@ -27,7 +27,7 @@ You're a fellow as soon as you join the fun, and there are more ways to do that.
 
 - **Show what you make:** post it on X with **#FellowshipOfTheSlop**. [How hashtags work](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#hashtags-for-beginners).
 - **See what the others make:** follow the [Fellowship Gallery](https://x.com/i/lists/2135037124755730730), one feed with all of us. [How to get in it](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#9-follow--join-the-fellowship-gallery-on-x).
-- **You make videos?** Put one in [our YouTube playlist](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#8-listen-to--join-the-youtube-playlist).
+- **You make videos?** Put one in [our YouTube playlist](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#8-listen-to--join-the-youtube-playlist), & on [our page on AIwood](https://voidai.studio/aiwood/@fellowshipoftheslop/join), a film library that gives every maker a credit.
 - **Make something together:** see who is [open for a collab](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/collabs.md#open-for-a-collab), and which projects are [open to join](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#open-to-join).
 - **No X account?** Write in [Tha SlopPad](https://pacslim.github.io/fellowship-of-the-slop-toolkit/sloppad.html), our guestbook, or [submit your slop](https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html) to this site.
 

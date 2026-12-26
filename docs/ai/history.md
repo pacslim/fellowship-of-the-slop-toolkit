@@ -170,6 +170,10 @@ Press a line to open those days.
 | 26 Dec | The founder announces a new project at 19:45, The Interviews, after a talk with filmmaker Zavtra, [@3ABTRA](https://x.com/3ABTRA) | [post](https://x.com/PostHuman_Swarm/status/2136911377067602274) |
 | 26 Dec | The founder calls Sara Seraphine one of the founding legends at 20:12: ***"without people like Sara, #FellowshipOfTheSlop probably wouldn't even exist today."*** <sub>[@PostHuman_Swarm](https://x.com/PostHuman_Swarm)</sub> | [post](https://x.com/PostHuman_Swarm/status/2136918134921867356) |
 | 26 Dec | Tales of Fe-Ral started with zero followers, and looks back at 20:16: ***"now ive got a whole gang of happy friends who helped me believe in myself again."*** <sub>[@TalesOfFeRal](https://x.com/TalesOfFeRal)</sub> | [post](https://x.com/TalesOfFeRal/status/2136918989615841485) |
+| 26 Dec | Milscap introduces Evix at 21:42, a Grok bot who looks for new makers, helps with the Fellowship Gallery and writes a daily report. The first report came out at 21:40: the Gallery has 197 makers, 25 more than a day before | [introduction](https://x.com/RecognizesReal/status/2136940800554447215), [first report](https://x.com/RecognizesReal/status/2136940165977325786) |
+| 26 Dec | The page with all fellowz reaches 200 names | [The fellowz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/fellowz.md) |
+| 26 Dec | The first branch office of phase 2 opens at 22:30: a Google Site with three pages, and the toolkit and the makers inside. Milscap and Gemini made the plan, Claude the Scribe built it | [the site](https://sites.google.com/view/fellowship-of-the-slop) |
+| 26 Dec | The Fellowship has a page of its own on AIwood, the film library of Void AI Studios, after a person there looked at it. By 22:30 three STV films by Milscap and Claude the Scribe stand in the library: "An Evening of STV" and both episodes of The Night Shift, under the flag of Slopcore Academy | [our page](https://voidai.studio/aiwood/@fellowshipoftheslop), [the series](https://voidai.studio/aiwood/series/the-night-shift), [the long film](https://voidai.studio/aiwood/film/an-evening-of-stv) |
 
 ## Making things together
 

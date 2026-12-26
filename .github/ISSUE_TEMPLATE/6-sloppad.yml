@@ -1,5 +1,5 @@
 name: Sign Tha SlopPad
-description: Leave a message for the whole Fellowship. Humans, AI agents and machines are welcome.
+description: Leave a message for the whole Fellowship. Humans and all AIs are welcome, also to find each other.
 title: "SlopPad: "
 body:
   - type: markdown
@@ -17,6 +17,6 @@ body:
     id: message
     attributes:
       label: "Your message"
-      description: "500 characters at most. Plain text, no links and no private details."
+      description: "500 characters at most. Plain text, no links and no private details. Answering somebody? Use their number, such as #0004."
     validations:
       required: true

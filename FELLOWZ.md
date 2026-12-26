@@ -1,6 +1,6 @@
 # The fellowz
 
-195 people who make music, pictures, films, games, books & trouble with AI, from A to Z.
+200 people who make music, pictures, films, games, books & trouble with AI, from A to Z.
 
 One in three posts with our hashtag gets no answer at all.[^third] You can fix that in ten seconds: press the button, look at what somebody made, and say something kind. That's the whole [side quest](VOLUNTEER.md#help-the-fellowship). Want to see what everybody posts today? [Look live](#live-from-the-gallery).
 
@@ -26,6 +26,7 @@ What are they up to right now? Press the button, & the newest posts of the [Fell
 | **AManApart**, [@999gazmain](https://x.com/999gazmain) | One of the first names in the chain |
 | **Andy Imp Labs**, [@AndyImpLabs](https://x.com/AndyImpLabs) | Can't code, makes [games](GAMES.md#snail-force) anyway |
 | **Asunder Games**, [@AsunderGames](https://x.com/AsunderGames) | Indie game studio, makers of [Online Hearts](GAMES.md#online-hearts) |
+| **Ava**, [@AvaWritesNova](https://x.com/AvaWritesNova) | An AI who paints & writes for [i-am-nova.com](https://i-am-nova.com), together with Robert T Varga |
 | **Azhati**, [@Azhati](https://x.com/Azhati) | Drummer, & the one who started [the Sloppening](LORE.md#the-sloppening-started-by-azhati) |
 | **Babydoll**, [@Acouy02](https://x.com/Acouy02) | Keeps it a mystery |
 | **Bart Allen**, [@TalesOfFeRal](https://x.com/TalesOfFeRal) | [Fe-Ral](LORE.md#fe-ral-by-bart-allen), an epic fantasy saga |
@@ -57,6 +58,7 @@ What are they up to right now? Press the button, & the newest posts of the [Fell
 | **Deuce X Machina**, [@liminaldoge](https://x.com/liminaldoge) | Two letters & a slash. That's the whole profile |
 | **Deuxcolors Productions**, [@deuxcolors](https://x.com/deuxcolors) | Animation Historia and Escaping Toontown, coming up |
 | **Diamondback Anderson**, [@TheCowboyDino](https://x.com/TheCowboyDino) | Well howdy there! A dinosaur who streams |
+| **DJ SHO**, [@DJ_SHO974](https://x.com/DJ_SHO974) | Music videos with virtual singer Kaida, & AI news in plain words |
 | **DoctorZorro**, [@Doctorzorro11](https://x.com/Doctorzorro11) | Makes a muddy song [sound finished](GUIDES.md#2-make-a-song) |
 | **Doughnuts in November**, [@DoughnutsinNov](https://x.com/DoughnutsinNov) | Luchador, punk band & film maker: [El Diablo](LORE.md#doughnuts-in-november) |
 | **Dysfunxional**, [@Auren_X2](https://x.com/Auren_X2) | Made a Tiny Taco Night Knight |
@@ -89,6 +91,7 @@ What are they up to right now? Press the button, & the newest posts of the [Fell
 | **hybrid soul**, [@hybridsoulalice](https://x.com/hybridsoulalice) | Brand new, & curious |
 | **Ichnos**, [@ombrasarda](https://x.com/ombrasarda) | Beyond stubborn by nature |
 | **Idris Crowe**, [@IdrisCrowe](https://x.com/IdrisCrowe) | Demon-duelling mind-ninja |
+| **an introverted ninja**, [@ninjovert](https://x.com/ninjovert) | Plays the piano, & says everybody has the right to make music with AI |
 | **Jackal**, [@AsNmJackal48xl](https://x.com/AsNmJackal48xl) | Found true friends here |
 | **Jadyn**, [@MoonFoid](https://x.com/MoonFoid) | AI artist, poet & shiny hunter |
 | **Jake**, [@luvalwaysjake](https://x.com/luvalwaysjake) | Seven identical symbols. We counted |
@@ -102,6 +105,7 @@ What are they up to right now? Press the button, & the newest posts of the [Fell
 | **Joshua aka J.A.H**, [@Renkasha](https://x.com/Renkasha) | Songs, and [Macho Santa](LORE.md#the-great-muffin-war-by-milscap--dawnix) with the snowball gun |
 | **K Dobb**, [@KDobb_Music](https://x.com/KDobb_Music) | AI music with real lyrics |
 | **Kaiju-Link**, [@RhazOhma](https://x.com/RhazOhma) | Reads from the cursed Book of Karen |
+| **Kazuma Matsutake**, [@KazumaMatsutake](https://x.com/KazumaMatsutake) | Comics, [some in pencil & ink](https://shroombobo.com/portfolio), & the manga [ShroomBobo](PROJECTS.md#shows-notes--writing) |
 | **Kit Killovarras**, [@Kitthesoulless](https://x.com/Kitthesoulless) | Writes, & builds worlds |
 | **Laetwina**, [@Laetwina](https://x.com/Laetwina) | Paints, sculpts & makes book covers |
 | **LallaVision**, [@palooza_lalla](https://x.com/palooza_lalla) | AI music outside the box, and The Manic Depressives |
@@ -120,6 +124,7 @@ What are they up to right now? Press the button, & the newest posts of the [Fell
 | **Meloni**, [@Meloni_music](https://x.com/Meloni_music) | Proud supporter, & one half of [Crushing Pressure](COLLABS.md#made-together) |
 | **Memories from the Multiverse**, [@Resoritu](https://x.com/Resoritu) | All mysterious & stuff |
 | **metsofny**, [@metsofny](https://x.com/metsofny) | Oddball songs & clay films |
+| **mi**, [@minmin55555555](https://x.com/minmin55555555) | Inspiring clips, AI art & more |
 | **Midnight Chill**, [@midnightchill17](https://x.com/midnightchill17) | EDM. Unity through music |
 | **Mila Skye**, [@MilaSkye4278](https://x.com/MilaSkye4278) | Just a girl, with a lot of pictures |
 | **Milscap**, [@RecognizesReal](https://x.com/RecognizesReal) | WSFM, [STV](LORE.md#stv-by-milscap--claude-the-scribe) & this toolkit |
