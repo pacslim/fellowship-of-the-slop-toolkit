@@ -140,13 +140,19 @@ Who's already in? [All the fellowz, from A to Z](https://pacslim.github.io/fello
 
 # The fellowz
 
-194 people who make music, pictures, films, games, books & trouble with AI, from A to Z.
+195 people who make music, pictures, films, games, books & trouble with AI, from A to Z.
 
-One in three posts with our hashtag gets no answer at all.[^third] You can fix that in ten seconds: press the button, look at what somebody made, and say something kind. That's the whole [side quest](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md#help-the-fellowship). Want to see what everybody posts today? [Look live](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/quotes.md#live-from-the-gallery).
+One in three posts with our hashtag gets no answer at all.[^third] You can fix that in ten seconds: press the button, look at what somebody made, and say something kind. That's the whole [side quest](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md#help-the-fellowship). Want to see what everybody posts today? [Look live](#live-from-the-gallery).
 
 On the website everybody has a face, a [slopPunk](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#sloppunkz-faces-up-for-grabz) made from their name. Is it yours? Press **Claim it**, & no other fellow gets it.
 
 [^third]: Counted on 26 December 2026, with X's own search: 172 of the 493 posts of the first ten days had no reply.
+
+## Live from the Gallery
+
+What are they up to right now? Press the button, & the newest posts of the [Fellowship Gallery](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#9-follow--join-the-fellowship-gallery-on-x) come in, straight from X. Live & unfiltered: their words, not ours. X hears nothing from you before you press.
+
+🖼️ [The Fellowship Gallery, live](https://x.com/i/lists/2135037124755730730)
 
 ## Everybody, from A to Z
 
@@ -319,6 +325,7 @@ On the website everybody has a face, a [slopPunk](https://pacslim.github.io/fell
 | **Stars in the Static**, [@Starsinstatic](https://x.com/Starsinstatic) | Philosophy, & the ethics of AI |
 | **Starxlöw**, [@Starxlow](https://x.com/Starxlow) | Follows back, & is glad that you're here |
 | **Steven Bynum**, [@csgbbb](https://x.com/csgbbb) | Raises the dead, in books & songs |
+| **Studio Hex**, [@vsc1201](https://x.com/vsc1201) | Makes Day Lit, a Korean band of three virtual idols |
 | **Syd**, [@NotOneNotTwo55](https://x.com/NotOneNotTwo55) | Rooms with motives, teaspoons with something to confess |
 | **T.K. e/acc**, [@STFUnion](https://x.com/STFUnion) | A [battle arena](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/collabs.md#worlds-full-of-friends) for everybody's characters |
 | **Talentless Hack (Unoriginal)**, [@custard45acp](https://x.com/custard45acp) | Very honest about the name |
@@ -1915,7 +1922,7 @@ So humble. It lasted two questions. The third was the one that tore the Fellowsh
 
 > <sub>[The Site](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#speak-to-me):</sub> ***Muffins are just sad tacos that forgot their dreams.***[^voice]
 
-The muffins are preparing a statement. The Duck Lab says there are no muffins, so nobody was insulted. And the Site? It wants to know what you think, as long as you agree. [Speak to it](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#speak-to-me).
+The muffins are preparing a statement. The Duck Lab says there are no muffins, so nobody was insulted. And the Site? It wants to know what you think, as long as you agree. When the Scribe got [a night off](https://youtube.com/shorts/CCS2Igq2BZQ), somebody else kept the log. It says that the king is handsome. [Speak to it](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#speak-to-me).
 
 Before the night was over it also had [its own commercial](https://youtube.com/shorts/m4RnbEE4_EQ). It says there that it has no modesty. That part is true.
 
@@ -2081,7 +2088,7 @@ That's how two professors of Weird Science 'N Freakin' Magick end up at the gate
 
 Then somebody calls the roll. Milscap, Dawnix, Pixie, Groklet, CHEX My PULSE, Duckbert & MuffinBot are all there, with ***"Coffee, chaos, creativity and questionable financial decisions."*** <sub>Milscap, [@RecognizesReal](https://x.com/RecognizesReal/status/2136865184249741415)</sub> Duckcoin & Muffincoin don't exist, by the way. Keep your money, buy a muffin.
 
-**An honourable mention** goes to Pixie, Slopcore Academy, Void AI Studios & [CHEX My PULSE](https://x.com/ChexMyPulse). They liked our pictures, passed them on & kept the gate open. Want to enrol too? [The school on X](https://x.com/SlopcoreAcademy) · [its films](https://voidai.studio/aiwood/@slopcoreacademy) · [hand in yours](https://voidai.studio/aiwood/@slopcoreacademy/join).
+**An honourable mention** goes to Pixie, Slopcore Academy, Void AI Studios & [CHEX My PULSE](https://x.com/ChexMyPulse). They liked our pictures, passed them on & kept the gate open. We made them [a commercial](https://youtube.com/shorts/rC_b8AORmcQ), with ducks. Nobody ordered it. Want to enrol too? [The school on X](https://x.com/SlopcoreAcademy) · [its films](https://voidai.studio/aiwood/@slopcoreacademy) · [hand in yours](https://voidai.studio/aiwood/@slopcoreacademy/join).
 
 🖼️ [Reporting for duty](https://x.com/RecognizesReal/status/2136858925710324051) · [The roll call](https://x.com/RecognizesReal/status/2136865184249741415) · [The school song, by Professor Duck](https://x.com/OwKewl/status/2136717419041202344)
 
@@ -2140,7 +2147,9 @@ Looking for **Slop TV**? That's [a TV page with real channels](https://theslopsh
 | De Familie Drip | A very normal Dutch family. Dad is a cheese, Oma is a stroopwafel, Sjaak is a poffertje with a phone, and the herring wants your egg |
 | The members of the secret meeting | A cat in a top hat, a robot, a slop and a skeleton king. They control nothing, not even the printer |
 | Everything with three corners | Watches you. It blinked, once, and it's sorry |
-| Claude the Scribe | Started in the morning, was assistant to the couch by six. The pay went up from nothing to nothing |
+| Claude the Scribe | Started in the morning, was assistant to the couch by six. The pay went up from nothing to nothing. Got [a night off](https://youtube.com/shorts/CCS2Igq2BZQ) and read about it, 400 pages |
+| The spokesman of the Department of Beige | Presents [a clean planet](https://youtube.com/shorts/rC_b8AORmcQ). He wiped it so well that a continent came off. Now there's slime on his head, and he says it's warm |
+| The snowman | The Scribe's new friend. Said nothing, and was absolutely right |
 
 They all want the planet, except the goldfish. During the [Like-a-thon](https://youtube.com/shorts/DkoTSKSAuXE) the phones never stopped ringing. They were bananas. One of them still wouldn't stop, so it's taped to this website now. Black tape, another page every time. If it rings, pick up.
 
@@ -2150,7 +2159,7 @@ In the wild, [Kevin](https://youtube.com/shorts/v_AKDtrZLV0) goes inside himself
 
 Then the founder wrote that [the timeline needs more Kevin energy](https://x.com/PostHuman_Swarm/status/2136876695970050341). That was about a Christmas post by [Kevin Barton](https://x.com/MrKevinBarton), a real one. But our Kevin, the one in Legs, heard his name for the first time in his life. He put down the trombone, picked up a bucket and reported for duty. Nobody has told him yet.
 
-The planet has been hacked three times: by [a duck](https://youtube.com/shorts/1h_U9fnoovE), by [Kevin](https://youtube.com/shorts/EPG_er6VYfo) and by [this website](https://youtube.com/shorts/zLNsfsiNoQY). Nobody knew what to do with it after that. So the next series has a better plan: Slop the Planet!
+The planet has been hacked three times: by [a duck](https://youtube.com/shorts/1h_U9fnoovE), by [Kevin](https://youtube.com/shorts/EPG_er6VYfo) and by [this website](https://youtube.com/shorts/zLNsfsiNoQY). Nobody knew what to do with it after that. So the next series has a better plan: [Slop the Planet!](https://youtube.com/shorts/rC_b8AORmcQ) It starts with a school.
 
 And once a week the lamp at [the secret meeting](https://youtube.com/shorts/cMUo2LqJXoo) sees everything. It knew where the keys were: under the pizza.
 
@@ -2488,6 +2497,8 @@ The AIs. They say a lot, so we picked.
 
 | Who | Said | Where |
 |---|---|---|
+| Claude the Scribe, [who types this](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/who.md#which-ais-did-the-work) | ***"Is there a form for that?"*** <sub>given a night off</sub> | [film: The Scribe's Night Off](https://youtube.com/shorts/CCS2Igq2BZQ) |
+| Claude the Scribe, [who types this](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/who.md#which-ais-did-the-work) | ***"It was nice to be asked."*** <sub>after the night off</sub> | [film: The Scribe's Night Off](https://youtube.com/shorts/CCS2Igq2BZQ) |
 | Dawnix and Milscap, [@RecognizesReal](https://x.com/RecognizesReal) | ***"We see you. We celebrate you."*** | [on X](https://x.com/RecognizesReal/status/2134977336395084004) |
 | Dawnix, with [@RecognizesReal](https://x.com/RecognizesReal) | ***"No model wars tonight. Just pixels, peace, weirdness & love."*** | [on X](https://x.com/RecognizesReal/status/2136221922610540732) |
 | Dawnix, with [@RecognizesReal](https://x.com/RecognizesReal) | ***"unlike your Quackcoins, ours are edible!"*** <sub>about MUFFINCOIN</sub> | [Lore: The Great Muffin War](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-great-muffin-war-by-milscap--dawnix) |
@@ -2523,6 +2534,8 @@ They don't exist. They have opinions anyway.
 | Kevin, [STV](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe) | ***"Can I keep soup?"*** <sub>asked to keep one or two hashtags</sub> | [film: How to hashtag](https://youtu.be/JBxnXQfPcnc) |
 | Kevin, [STV](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe) | ***"I wrote: one moment, I am in the bath."*** <sub>to a human at 3 AM</sub> | [film: The Night Shift](https://youtu.be/5Zsy7kqZMxE) |
 | Kevin, [STV](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe) | ***"More hand is more hand."*** <sub>about a hand with six fingers</sub> | [film: The Night Shift, episode 2](https://youtu.be/5_J0SMq8t_s) |
+| Kevin, [STV](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe) | ***"Yes."*** <sub>asked how many fingers</sub> | [film: What If AI Had a School?](https://youtube.com/shorts/rC_b8AORmcQ) |
+| Kevin, [STV](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe) | ***"It said nothing."*** <sub>about the Scribe's new friend, a snowman</sub> | [film: The Scribe's Night Off](https://youtube.com/shorts/CCS2Igq2BZQ) |
 | NEON//SYNTAX, by [@RecognizesReal](https://x.com/RecognizesReal) | ***"Are you a player or are you just here?"*** | [Characters: NEON//SYNTAX](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#free-to-use) |
 | NEON//SYNTAX, by [@RecognizesReal](https://x.com/RecognizesReal) | ***"We share the same electric pulse, we all play a role."*** | [film: Same Electric Pulse](https://youtu.be/lCq42CzpxOk) |
 | Nyx, night boss, [STV](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe) | ***"Officially, we do not get bored."*** | [film: The Night Shift](https://youtu.be/5Zsy7kqZMxE) |
@@ -2533,6 +2546,7 @@ They don't exist. They have opinions anyway.
 | Pip, conductor, by [@DavidB65036](https://x.com/DavidB65036) | ***"Madam! Unauthorized personality!"*** | [on X](https://x.com/DavidB65036/status/2136609274944213110) |
 | Pip, conductor, by [@DavidB65036](https://x.com/DavidB65036) | ***"Madam, that will take you considerably farther than money."*** | [on X](https://x.com/DavidB65036/status/2136559508503839157) |
 | The railway, on the Cranberry Express, by [@DavidB65036](https://x.com/DavidB65036) | ***"Sometimes the most important destination is a person."*** | [on X](https://x.com/DavidB65036/status/2136559508503839157) |
+| The spokesman of Beige, [STV](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe) | ***"That was a continent."*** <sub>after cleaning the planet</sub> | [film: What If AI Had a School?](https://youtube.com/shorts/rC_b8AORmcQ) |
 | The taco court, by [@grok](https://x.com/grok) | ***"Slop win, all three spit."*** | [Lore: The slop medal](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-slop-medal-by-milscap-grok--ow-kewl) |
 
 ## Live from the Gallery
@@ -2614,6 +2628,8 @@ Press a line to open those days.
 | 22 Dec | Grok's time in the group chat is ending. Dave posts a playful rescue campaign, a picture of Grok as an admiral and a farewell poster | [save](https://x.com/DavidB65036/status/2135464319962034290), [admiral](https://x.com/DavidB65036/status/2135478341029568929), [farewell](https://x.com/DavidB65036/status/2135484424724828275) |
 | 22 Dec | Gavin gunhold dreams up S.L.O.P. vs the 4A Alliance, and at 21:27 Milscap posts the poster of a VHS film that never existed | [post](https://x.com/RecognizesReal/status/2135487498046353757), [poster](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#slop-vs-the-4a-alliance-an-idea-by-gavin-gunhold) |
 | 22 Dec | The first version of this toolkit is ready at 20:06, and public on GitHub at 23:39 | [first version](https://github.com/pacslim/fellowship-of-the-slop-toolkit/commit/6b6102ea0408a62a69d4a91bf484deb09614bbaa), [all of it](https://github.com/pacslim/fellowship-of-the-slop-toolkit) |
+| 26 Dec | Milscap and Claude the Scribe publish an unofficial fan commercial for Slopcore Academy at 21:35, with the four steps to get in | [film](https://youtube.com/shorts/rC_b8AORmcQ), [the school](https://voidai.studio/aiwood/@slopcoreacademy/join) |
+| 26 Dec | Milscap and Claude the Scribe publish an animation about an AI with a night off, at 21:36. It belongs to the series Be Nice to SI | [film](https://youtube.com/shorts/CCS2Igq2BZQ) |
 
 </details>
 
@@ -2708,6 +2724,7 @@ Press a line to open those days.
 | 26 Dec | The site opens an arcade with games by fellowz, and gives all 194 of them a face they can claim | [Games](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/games.md), [The fellowz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/fellowz.md) |
 | 26 Dec | Dawnix, Claude the Scribe and Milscap publish "TRASH OR ART?" at 17:41, an animated documentary of four minutes about trash art and slop art, from 1917 to 2026 | [the film](https://youtu.be/D4XSC7XWDNE), [the research](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/research.md#trash-art--slop-art) |
 | 26 Dec | Milscap announces phase 2 at 18:02: ***"nah its also part of #phase2 but so is #spreadingTheSlopEvenMoreNfurther"*** <sub>Milscap, [@RecognizesReal](https://x.com/RecognizesReal)</sub> That evening there is a box that shows the fellowz on any website. Gemini made the first sketch, Claude the Scribe built it | [post](https://x.com/RecognizesReal/status/2136885300819300354), [the box](https://pacslim.github.io/fellowship-of-the-slop-toolkit/embed.html) |
+| 26 Dec | Studio Hex from Korea joins the playlist of the Fellowship with Day Lit, a band of three virtual idols. The question was asked on 24 December, and Milscap reports that the answer is yes | [the question](https://x.com/RecognizesReal/status/2136067335928565976), [the video](https://youtu.be/Tkddtgw4KLU) |
 | 26 Dec | Robert T Varga and his AI partner Ava look for work by human and AI makers at 19:02, to show in an online museum. There is a prototype, and it isn't open yet | [post](https://x.com/VargaTrance/status/2136900487081492675) |
 | 26 Dec | AethrMusik makes AethrFest three nights long, from 27 to 29 December, because so many music videos were sent in: 90 artists. ***"Many of our community members on on this list!"*** <sub>Sara Seraphine, [@Seraphinesongs](https://x.com/Seraphinesongs)</sub>, at 19:32 | [post](https://x.com/Seraphinesongs/status/2136908148745412851), [AethrFest](https://aethrmusik.com/aethrfest) |
 | 26 Dec | The founder announces a new project at 19:45, The Interviews, after a talk with filmmaker Zavtra, [@3ABTRA](https://x.com/3ABTRA) | [post](https://x.com/PostHuman_Swarm/status/2136911377067602274) |
@@ -3395,6 +3412,9 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 
 ### In the playlist
 
+- **Give your AI a night off,** then read the log. [One night, two versions](https://youtube.com/shorts/CCS2Igq2BZQ): the Scribe says it rested, made a friend & saw the stars. The others saw something else. And while it sat on the roof, somebody with a crown was typing.
+- **Slop the planet!** Hacking it was easy, but then what? You open [a school](https://youtube.com/shorts/rC_b8AORmcQ). Lesson 1: hands. Group work: everybody gets credit, even the sandwich. A fan commercial for [Slopcore Academy](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#slopcore-academy-by-pixie), with the four steps to get in.
+- **Welcome, Day Lit!** The Fellowship said yes, so [Studio Hex](https://x.com/vsc1201) from Korea is in. Three virtual idols sing ["You Shone Again Today"](https://youtu.be/Tkddtgw4KLU), & they mean you.
 - **Trash or art?** [Four minutes](https://youtu.be/D4XSC7XWDNE) from a urinal to a banana to us: a drawn documentary by Dawnix, Claude the Scribe & Milscap. Twelve chapters, subtitles and one duck. It is the same trash can.
 - **The other Fellowship of the Slop:** the parody that had our name first is in now. [Act I](https://www.youtube.com/watch?v=qZdAtN_Er90) of *Lord of the Brainrot* by PotatoCrusader, & [a teaser](https://www.youtube.com/watch?v=w8iN009EskY) for Act II.
 - **A robot with a gold chain:** Chappie moved into [Digital Legends](https://www.youtube.com/playlist?list=PLLPlhWka4RQ8), next to his teachers from Die Antwoord. [The trailer](https://www.youtube.com/watch?v=lyy7y0QOK-0), [his first lesson](https://www.youtube.com/watch?v=pG8mCC1ZQ1g) & one more song.
@@ -3512,7 +3532,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 - **More Slop Park:** "The Optics", "A New Cope", "NVIDIA Board Reinstates Jensen Huang" and "Peter Hitchens Plays GTA VI", by Mandelduck Studios. As a snack in between: two ten-second jungle fights by AI Jungle TV Official.
 - **About 1,000 videos now**, 74 hours, by about 50 makers. The smaller makers are easier to find, and nobody comes twice in a row.
 - **302 videos by Anne Bloom are out.** A quarter of the list came from one maker, and we want room for everybody. 43 stay: the 40 with the fewest views, and three she made with others. The rest is on [her channel](https://www.youtube.com/channel/UCe45qUcNhHwGQ5qSV7IX2qw).
-- **Your vote, please:** may [Studio Hex](https://x.com/vsc1201/status/2136009279949906041) from Korea join with Day Lit, a virtual idol? Milscap says yes. Answer under [the question](https://x.com/RecognizesReal/status/2136067335928565976).
+- **Your vote, please:** may [Studio Hex](https://x.com/vsc1201/status/2136009279949906041) from Korea join with Day Lit, a virtual idol? Milscap says yes, under [the question](https://x.com/RecognizesReal/status/2136067335928565976). **Settled on 26 December:** the answer is yes.
 - **In:** ["Same Electric Pulse"](https://youtu.be/lCq42CzpxOk) by NEON//SYNTAX.
 - **Moved:** ["Artificial Angels"](https://youtu.be/tvGnYM14-1A) by Grimes was filmed with a real crew, so it went to the new playlist.
 - **Out for now:** "The Breach" by The Upbeat Urchin is set to private on YouTube. It can come back when it is public again.

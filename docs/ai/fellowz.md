@@ -1,12 +1,18 @@
 # The fellowz
 
-194 people who make music, pictures, films, games, books & trouble with AI, from A to Z.
+195 people who make music, pictures, films, games, books & trouble with AI, from A to Z.
 
-One in three posts with our hashtag gets no answer at all.[^third] You can fix that in ten seconds: press the button, look at what somebody made, and say something kind. That's the whole [side quest](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md#help-the-fellowship). Want to see what everybody posts today? [Look live](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/quotes.md#live-from-the-gallery).
+One in three posts with our hashtag gets no answer at all.[^third] You can fix that in ten seconds: press the button, look at what somebody made, and say something kind. That's the whole [side quest](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md#help-the-fellowship). Want to see what everybody posts today? [Look live](#live-from-the-gallery).
 
 On the website everybody has a face, a [slopPunk](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#sloppunkz-faces-up-for-grabz) made from their name. Is it yours? Press **Claim it**, & no other fellow gets it.
 
 [^third]: Counted on 26 December 2026, with X's own search: 172 of the 493 posts of the first ten days had no reply.
+
+## Live from the Gallery
+
+What are they up to right now? Press the button, & the newest posts of the [Fellowship Gallery](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#9-follow--join-the-fellowship-gallery-on-x) come in, straight from X. Live & unfiltered: their words, not ours. X hears nothing from you before you press.
+
+🖼️ [The Fellowship Gallery, live](https://x.com/i/lists/2135037124755730730)
 
 ## Everybody, from A to Z
 
@@ -179,6 +185,7 @@ On the website everybody has a face, a [slopPunk](https://pacslim.github.io/fell
 | **Stars in the Static**, [@Starsinstatic](https://x.com/Starsinstatic) | Philosophy, & the ethics of AI |
 | **Starxlöw**, [@Starxlow](https://x.com/Starxlow) | Follows back, & is glad that you're here |
 | **Steven Bynum**, [@csgbbb](https://x.com/csgbbb) | Raises the dead, in books & songs |
+| **Studio Hex**, [@vsc1201](https://x.com/vsc1201) | Makes Day Lit, a Korean band of three virtual idols |
 | **Syd**, [@NotOneNotTwo55](https://x.com/NotOneNotTwo55) | Rooms with motives, teaspoons with something to confess |
 | **T.K. e/acc**, [@STFUnion](https://x.com/STFUnion) | A [battle arena](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/collabs.md#worlds-full-of-friends) for everybody's characters |
 | **Talentless Hack (Unoriginal)**, [@custard45acp](https://x.com/custard45acp) | Very honest about the name |

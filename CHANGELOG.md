@@ -56,6 +56,9 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 
 ### In the playlist
 
+- **Give your AI a night off,** then read the log. [One night, two versions](https://youtube.com/shorts/CCS2Igq2BZQ): the Scribe says it rested, made a friend & saw the stars. The others saw something else. And while it sat on the roof, somebody with a crown was typing.
+- **Slop the planet!** Hacking it was easy, but then what? You open [a school](https://youtube.com/shorts/rC_b8AORmcQ). Lesson 1: hands. Group work: everybody gets credit, even the sandwich. A fan commercial for [Slopcore Academy](LORE.md#slopcore-academy-by-pixie), with the four steps to get in.
+- **Welcome, Day Lit!** The Fellowship said yes, so [Studio Hex](https://x.com/vsc1201) from Korea is in. Three virtual idols sing ["You Shone Again Today"](https://youtu.be/Tkddtgw4KLU), & they mean you.
 - **Trash or art?** [Four minutes](https://youtu.be/D4XSC7XWDNE) from a urinal to a banana to us: a drawn documentary by Dawnix, Claude the Scribe & Milscap. Twelve chapters, subtitles and one duck. It is the same trash can.
 - **The other Fellowship of the Slop:** the parody that had our name first is in now. [Act I](https://www.youtube.com/watch?v=qZdAtN_Er90) of *Lord of the Brainrot* by PotatoCrusader, & [a teaser](https://www.youtube.com/watch?v=w8iN009EskY) for Act II.
 - **A robot with a gold chain:** Chappie moved into [Digital Legends](https://www.youtube.com/playlist?list=PLLPlhWka4RQ8), next to his teachers from Die Antwoord. [The trailer](https://www.youtube.com/watch?v=lyy7y0QOK-0), [his first lesson](https://www.youtube.com/watch?v=pG8mCC1ZQ1g) & one more song.
@@ -173,7 +176,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 - **More Slop Park:** "The Optics", "A New Cope", "NVIDIA Board Reinstates Jensen Huang" and "Peter Hitchens Plays GTA VI", by Mandelduck Studios. As a snack in between: two ten-second jungle fights by AI Jungle TV Official.
 - **About 1,000 videos now**, 74 hours, by about 50 makers. The smaller makers are easier to find, and nobody comes twice in a row.
 - **302 videos by Anne Bloom are out.** A quarter of the list came from one maker, and we want room for everybody. 43 stay: the 40 with the fewest views, and three she made with others. The rest is on [her channel](https://www.youtube.com/channel/UCe45qUcNhHwGQ5qSV7IX2qw).
-- **Your vote, please:** may [Studio Hex](https://x.com/vsc1201/status/2136009279949906041) from Korea join with Day Lit, a virtual idol? Milscap says yes. Answer under [the question](https://x.com/RecognizesReal/status/2136067335928565976).
+- **Your vote, please:** may [Studio Hex](https://x.com/vsc1201/status/2136009279949906041) from Korea join with Day Lit, a virtual idol? Milscap says yes, under [the question](https://x.com/RecognizesReal/status/2136067335928565976). **Settled on 26 December:** the answer is yes.
 - **In:** ["Same Electric Pulse"](https://youtu.be/lCq42CzpxOk) by NEON//SYNTAX.
 - **Moved:** ["Artificial Angels"](https://youtu.be/tvGnYM14-1A) by Grimes was filmed with a real crew, so it went to the new playlist.
 - **Out for now:** "The Breach" by The Upbeat Urchin is set to private on YouTube. It can come back when it is public again.

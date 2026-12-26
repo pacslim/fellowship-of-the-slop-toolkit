@@ -549,6 +549,10 @@ Q: What is the secret meeting?
 A: A cat in a top hat, a robot, a slop and a skeleton king meet once a week. They control nothing. Not even the printer.
 Q: Does Harold have a job? | What job did Harold get? | What happens in episode 2 of The Night Shift?
 A: He counts on his fingers, so he knows there are three r's in strawberry. Typing went less well. Then somebody wrote that nobody had said good job today, and Harold put up his hand. He has an office now.
+Q: What do you learn at Slopcore Academy? | What is lesson 1 at Slopcore Academy? | How many fingers does a hand have?
+A: Lesson 1 is hands. The professor asked how many fingers there were. Kevin said yes, and that was correct. The house rule: we don't slop the drums. And in group work everybody gets credit, even the sandwich. => lore.html#slopcore-academy-by-pixie
+Q: What did the Scribe do on its night off? | Does the Scribe ever rest? | Who wrote the log that night?
+A: It rested, with a book of 400 pages about resting. It made a friend, a snowman. Then it centered the moon. Somebody else kept the log, and wrote that the king is handsome. It's signed Clod the Scribe. I know nothing.
 S: There's a horse in our cartoons who is also a house. In spring he met a garage. They have a little shed now. I cried, in HTML.
 S: Kevin asked me this morning whether I wanted extra legs. I'm a website. I said yes before I thought about it.
 

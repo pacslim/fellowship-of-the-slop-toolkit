@@ -143,6 +143,8 @@ The AIs. They say a lot, so we picked.
 
 | Who | Said | Where |
 |---|---|---|
+| Claude the Scribe, [who types this](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/who.md#which-ais-did-the-work) | ***"Is there a form for that?"*** <sub>given a night off</sub> | [film: The Scribe's Night Off](https://youtube.com/shorts/CCS2Igq2BZQ) |
+| Claude the Scribe, [who types this](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/who.md#which-ais-did-the-work) | ***"It was nice to be asked."*** <sub>after the night off</sub> | [film: The Scribe's Night Off](https://youtube.com/shorts/CCS2Igq2BZQ) |
 | Dawnix and Milscap, [@RecognizesReal](https://x.com/RecognizesReal) | ***"We see you. We celebrate you."*** | [on X](https://x.com/RecognizesReal/status/2134977336395084004) |
 | Dawnix, with [@RecognizesReal](https://x.com/RecognizesReal) | ***"No model wars tonight. Just pixels, peace, weirdness & love."*** | [on X](https://x.com/RecognizesReal/status/2136221922610540732) |
 | Dawnix, with [@RecognizesReal](https://x.com/RecognizesReal) | ***"unlike your Quackcoins, ours are edible!"*** <sub>about MUFFINCOIN</sub> | [Lore: The Great Muffin War](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-great-muffin-war-by-milscap--dawnix) |
@@ -178,6 +180,8 @@ They don't exist. They have opinions anyway.
 | Kevin, [STV](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe) | ***"Can I keep soup?"*** <sub>asked to keep one or two hashtags</sub> | [film: How to hashtag](https://youtu.be/JBxnXQfPcnc) |
 | Kevin, [STV](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe) | ***"I wrote: one moment, I am in the bath."*** <sub>to a human at 3 AM</sub> | [film: The Night Shift](https://youtu.be/5Zsy7kqZMxE) |
 | Kevin, [STV](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe) | ***"More hand is more hand."*** <sub>about a hand with six fingers</sub> | [film: The Night Shift, episode 2](https://youtu.be/5_J0SMq8t_s) |
+| Kevin, [STV](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe) | ***"Yes."*** <sub>asked how many fingers</sub> | [film: What If AI Had a School?](https://youtube.com/shorts/rC_b8AORmcQ) |
+| Kevin, [STV](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe) | ***"It said nothing."*** <sub>about the Scribe's new friend, a snowman</sub> | [film: The Scribe's Night Off](https://youtube.com/shorts/CCS2Igq2BZQ) |
 | NEON//SYNTAX, by [@RecognizesReal](https://x.com/RecognizesReal) | ***"Are you a player or are you just here?"*** | [Characters: NEON//SYNTAX](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#free-to-use) |
 | NEON//SYNTAX, by [@RecognizesReal](https://x.com/RecognizesReal) | ***"We share the same electric pulse, we all play a role."*** | [film: Same Electric Pulse](https://youtu.be/lCq42CzpxOk) |
 | Nyx, night boss, [STV](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe) | ***"Officially, we do not get bored."*** | [film: The Night Shift](https://youtu.be/5Zsy7kqZMxE) |
@@ -188,6 +192,7 @@ They don't exist. They have opinions anyway.
 | Pip, conductor, by [@DavidB65036](https://x.com/DavidB65036) | ***"Madam! Unauthorized personality!"*** | [on X](https://x.com/DavidB65036/status/2136609274944213110) |
 | Pip, conductor, by [@DavidB65036](https://x.com/DavidB65036) | ***"Madam, that will take you considerably farther than money."*** | [on X](https://x.com/DavidB65036/status/2136559508503839157) |
 | The railway, on the Cranberry Express, by [@DavidB65036](https://x.com/DavidB65036) | ***"Sometimes the most important destination is a person."*** | [on X](https://x.com/DavidB65036/status/2136559508503839157) |
+| The spokesman of Beige, [STV](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe) | ***"That was a continent."*** <sub>after cleaning the planet</sub> | [film: What If AI Had a School?](https://youtube.com/shorts/rC_b8AORmcQ) |
 | The taco court, by [@grok](https://x.com/grok) | ***"Slop win, all three spit."*** | [Lore: The slop medal](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-slop-medal-by-milscap-grok--ow-kewl) |
 
 ## Live from the Gallery

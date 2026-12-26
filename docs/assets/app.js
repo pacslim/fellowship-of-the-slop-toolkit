@@ -171,7 +171,7 @@ const postOnX = (id, title) => {
   const f = document.createElement('iframe'); f.dataset.post = id; f.title = title; f.loading = 'lazy'; f.height = 480; f.scrolling = 'no'; f.allow = 'fullscreen';
   f.src = `https://platform.twitter.com/embed/Tweet.html?id=${id}&dnt=true&theme=${getComputedStyle(root).colorScheme}`; return f;
 };
-// a whole list on X, live. The box is X's own, and now and then it is broken over there. No sign of life after eight seconds? Then three posts by people on this page stand in for it
+// a whole list on X, live. The box is X's own, and now and then it is broken over there. No sign of life after eight seconds? Then three posts from our wall of quotes stand in for it
 const liveList = (b, a, id, stage) => {
   const open = stage.children.length; b.setAttribute('aria-expanded', !open); if (open) return stage.replaceChildren();
   const f = document.createElement('iframe'), say = document.createElement('p'), go = document.createElement('a'); say.setAttribute('role', 'status'); say.textContent = 'Asking X…'; go.href = a.href; go.className = 'btn'; go.textContent = 'Open the list on X';
@@ -180,8 +180,8 @@ const liveList = (b, a, id, stage) => {
   f.alive = () => { clearTimeout(wait); f.hidden = false; say.replaceChildren('Live from X, newest first. ', go); $$('[data-post]', stage).forEach(p => p.remove()) };
   const wait = setTimeout(() => {
     if (!f.isConnected) return; f.hidden = true;   // it stays there: if X wakes up later, alive() brings it back
-    const posts = [...new Set($$('.wall .fellow cite a[href*="/status/"]').map(l => l.href.match(/status\/(\d+)/)[1]))], some = []; while (some.length < 3 && posts.length) some.push(...posts.splice(Math.floor(Math.random() * posts.length), 1));
-    say.replaceChildren('X\'s own live box is taking a nap: its script is broken on their side. Until they fix it, here are three posts from the wall, picked by the dice. ', go); stage.append(...some.map(n => postOnX(n, 'A post on X by a fellow')));
+    const posts = stage.previousElementSibling.dataset.wall.split(' '), some = []; while (some.length < 3 && posts.length) some.push(...posts.splice(Math.floor(Math.random() * posts.length), 1));
+    say.replaceChildren('X\'s own live box is taking a nap: its script is broken on their side. Until they fix it, here are three posts by fellowz on our wall of quotes, picked by the dice. ', go); stage.append(...some.map(n => postOnX(n, 'A post on X by a fellow')));
   }, 8000);
 };
 

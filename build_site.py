@@ -187,7 +187,7 @@ def scripts_in(page):
 def frames(page):
     """What a page may show in a frame. The players and the posts are everywhere, the games only on their own page, and the live list only where it stands."""
     games = re.findall(r"\[(?:Play here|Shop card)\]\((https://[^/)]+)", (ROOT / "GAMES.md").read_text("utf-8")) if page == "games" else []
-    return ["'self'", "https://www.youtube-nocookie.com", "https://platform.twitter.com"] + sorted(set(games)) + ["https://syndication.twitter.com"] * (page == "quotes")
+    return ["'self'", "https://www.youtube-nocookie.com", "https://platform.twitter.com"] + sorted(set(games)) + ["https://syndication.twitter.com"] * (page in ("quotes", "fellowz"))
 
 
 def with_csp(page, extra=(), name=""):
@@ -281,6 +281,11 @@ def quotes():
     assert len({p["id"] for p in wall.values()}) == len(wall), "QUOTES.md: two names get the same address"
     assert len({p["kind"] for p in wall.values()}) == 3, "QUOTES.md: Fellowz, Slopperz or Characters is gone"
     return list(wall.values())
+
+
+def wall_posts():
+    """The numbers of all posts on X that stand on the wall, by fellowz only."""
+    return " ".join(sorted({n for p in quotes() if p["kind"] == "fellow" for line in p["lines"] for n in re.findall(r"x\.com/\w+/status/(\d+)", line[3])}))
 
 
 def claims():
@@ -467,7 +472,9 @@ def render(md, page, index):
                 j += 1
             para = " ".join(lines[i:j])
             # a line that starts with this frame holds links to posts on X: app.js turns them into buttons that open the post on the page
-            out.append(f'<p class="posts">{inline(para)}</p>' if para.startswith("\U0001f5bc") else f"<p>{inline(para)}</p>")
+            # the live list also gets the posts of our own wall, as a stand-in for when X's box is broken
+            spare = f' data-wall="{wall_posts()}"' if "/lists/" in para else ""
+            out.append(f'<p class="posts"{spare}>{inline(para)}</p>' if para.startswith("\U0001f5bc") else f"<p>{inline(para)}</p>")
             if not para.startswith("!"):
                 index.append([page, here[1], here[0], plain(para)])
             i = j

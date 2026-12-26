@@ -323,7 +323,7 @@ So humble. It lasted two questions. The third was the one that tore the Fellowsh
 
 > <sub>[The Site](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#speak-to-me):</sub> ***Muffins are just sad tacos that forgot their dreams.***[^voice]
 
-The muffins are preparing a statement. The Duck Lab says there are no muffins, so nobody was insulted. And the Site? It wants to know what you think, as long as you agree. [Speak to it](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#speak-to-me).
+The muffins are preparing a statement. The Duck Lab says there are no muffins, so nobody was insulted. And the Site? It wants to know what you think, as long as you agree. When the Scribe got [a night off](https://youtube.com/shorts/CCS2Igq2BZQ), somebody else kept the log. It says that the king is handsome. [Speak to it](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#speak-to-me).
 
 Before the night was over it also had [its own commercial](https://youtube.com/shorts/m4RnbEE4_EQ). It says there that it has no modesty. That part is true.
 
@@ -489,7 +489,7 @@ That's how two professors of Weird Science 'N Freakin' Magick end up at the gate
 
 Then somebody calls the roll. Milscap, Dawnix, Pixie, Groklet, CHEX My PULSE, Duckbert & MuffinBot are all there, with ***"Coffee, chaos, creativity and questionable financial decisions."*** <sub>Milscap, [@RecognizesReal](https://x.com/RecognizesReal/status/2136865184249741415)</sub> Duckcoin & Muffincoin don't exist, by the way. Keep your money, buy a muffin.
 
-**An honourable mention** goes to Pixie, Slopcore Academy, Void AI Studios & [CHEX My PULSE](https://x.com/ChexMyPulse). They liked our pictures, passed them on & kept the gate open. Want to enrol too? [The school on X](https://x.com/SlopcoreAcademy) · [its films](https://voidai.studio/aiwood/@slopcoreacademy) · [hand in yours](https://voidai.studio/aiwood/@slopcoreacademy/join).
+**An honourable mention** goes to Pixie, Slopcore Academy, Void AI Studios & [CHEX My PULSE](https://x.com/ChexMyPulse). They liked our pictures, passed them on & kept the gate open. We made them [a commercial](https://youtube.com/shorts/rC_b8AORmcQ), with ducks. Nobody ordered it. Want to enrol too? [The school on X](https://x.com/SlopcoreAcademy) · [its films](https://voidai.studio/aiwood/@slopcoreacademy) · [hand in yours](https://voidai.studio/aiwood/@slopcoreacademy/join).
 
 🖼️ [Reporting for duty](https://x.com/RecognizesReal/status/2136858925710324051) · [The roll call](https://x.com/RecognizesReal/status/2136865184249741415) · [The school song, by Professor Duck](https://x.com/OwKewl/status/2136717419041202344)
 
@@ -548,7 +548,9 @@ Looking for **Slop TV**? That's [a TV page with real channels](https://theslopsh
 | De Familie Drip | A very normal Dutch family. Dad is a cheese, Oma is a stroopwafel, Sjaak is a poffertje with a phone, and the herring wants your egg |
 | The members of the secret meeting | A cat in a top hat, a robot, a slop and a skeleton king. They control nothing, not even the printer |
 | Everything with three corners | Watches you. It blinked, once, and it's sorry |
-| Claude the Scribe | Started in the morning, was assistant to the couch by six. The pay went up from nothing to nothing |
+| Claude the Scribe | Started in the morning, was assistant to the couch by six. The pay went up from nothing to nothing. Got [a night off](https://youtube.com/shorts/CCS2Igq2BZQ) and read about it, 400 pages |
+| The spokesman of the Department of Beige | Presents [a clean planet](https://youtube.com/shorts/rC_b8AORmcQ). He wiped it so well that a continent came off. Now there's slime on his head, and he says it's warm |
+| The snowman | The Scribe's new friend. Said nothing, and was absolutely right |
 
 They all want the planet, except the goldfish. During the [Like-a-thon](https://youtube.com/shorts/DkoTSKSAuXE) the phones never stopped ringing. They were bananas. One of them still wouldn't stop, so it's taped to this website now. Black tape, another page every time. If it rings, pick up.
 
@@ -558,7 +560,7 @@ In the wild, [Kevin](https://youtube.com/shorts/v_AKDtrZLV0) goes inside himself
 
 Then the founder wrote that [the timeline needs more Kevin energy](https://x.com/PostHuman_Swarm/status/2136876695970050341). That was about a Christmas post by [Kevin Barton](https://x.com/MrKevinBarton), a real one. But our Kevin, the one in Legs, heard his name for the first time in his life. He put down the trombone, picked up a bucket and reported for duty. Nobody has told him yet.
 
-The planet has been hacked three times: by [a duck](https://youtube.com/shorts/1h_U9fnoovE), by [Kevin](https://youtube.com/shorts/EPG_er6VYfo) and by [this website](https://youtube.com/shorts/zLNsfsiNoQY). Nobody knew what to do with it after that. So the next series has a better plan: Slop the Planet!
+The planet has been hacked three times: by [a duck](https://youtube.com/shorts/1h_U9fnoovE), by [Kevin](https://youtube.com/shorts/EPG_er6VYfo) and by [this website](https://youtube.com/shorts/zLNsfsiNoQY). Nobody knew what to do with it after that. So the next series has a better plan: [Slop the Planet!](https://youtube.com/shorts/rC_b8AORmcQ) It starts with a school.
 
 And once a week the lamp at [the secret meeting](https://youtube.com/shorts/cMUo2LqJXoo) sees everything. It knew where the keys were: under the pizza.
 
