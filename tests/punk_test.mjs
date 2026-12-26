@@ -1,6 +1,6 @@
 // Checks slopPunkz without a browser: same word, same punk. Every part draws, nothing leaves the page
 import fs from 'fs';
-const html = fs.readFileSync(process.argv[2], 'utf8'), parts = [...html.matchAll(/<script>([\s\S]*?)<\/script>/g)].map(m => m[1]), engine = parts.find(s => s.includes('const PUNKZ')), src = engine + parts.at(-1);
+const html = fs.readFileSync(process.argv[2], 'utf8'), parts = html.split('<script>').slice(1).map(p => p.split('</script>')[0]), engine = parts.find(s => s.includes('const PUNKZ')), src = engine + parts.at(-1);
 const T = new Function(engine.replace(/if \(typeof module[^\n]*/, '') + ';return PUNKZ')();
 const t = (name, ok, got = '') => { console.log(ok ? 'PASS' : 'FAIL', name, ok ? '' : got); if (!ok) process.exitCode = 1 };
 const all = o => ({ crew: 'any', head: 'any', eyes: 'any', mouth: 'any', wear: 'any', back: 'any', vibe: 'any', ...o }), art = (seed, o = {}, alpha = false) => T.pixels(seed, T.punk(seed, all(o)), alpha);

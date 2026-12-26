@@ -1,6 +1,6 @@
 """Puts the whole website in one file: docs/fellowship-offline.html. Run build_site.py first, then: python build_offline.py"""
 import base64, collections, hashlib, json, pathlib, re
-from build_site import save, with_csp
+from build_site import save, scripts_in, with_csp
 
 DOCS = pathlib.Path(__file__).parent / "docs"
 SITE = "https://pacslim.github.io/fellowship-of-the-slop-toolkit/"
@@ -77,7 +77,7 @@ def main():
     out = out.replace("</head>", f"<style>{css}</style>\n</head>").replace("</body>", store + f'\n<script type="application/json" id="apps">{data}</script>\n<script type="application/json" id="pics">{json.dumps(pics)}</script>\n{scripts}</body>')
     left = set(re.findall(r'(?:src|href|poster)="((?:assets|images)/[^"]+)"', out))
     assert not left, f"not packed: {left}"
-    out = with_csp(out, [s for app in apps.values() for s in re.findall(r"<script>(.*?)</script>", app, re.S)])
+    out = with_csp(out, [s for app in apps.values() for s in scripts_in(app)])
     save(DOCS / NAME, out)
     print(count, "pages and", len(apps), "apps in one file,", round(len(out.encode()) / 1e6, 1), "MB")
 

@@ -72,6 +72,6 @@ t('a ready question gives an answer, not a clue', Array.from({ length: 200 }, ()
 for (const s of ['niggers', 'faggots', 'dicks', 'pornhub', 'nazis']) t('rude words in every form', T.bad.test(s), s);
 for (const s of ['do you like tacos', 'I love indoor plants', 'Who is Dawnix?', 'my cockatoo', 'grapes', 'Sussex', 'drapes', 'a cocktail', 'niggle']) t('an ordinary question: ' + s, !T.clue.test(s) && !T.vault.test(s) && !T.bad.test(s) && !T.hurt.test(s) && !T.real.test(s), s);
 for (const s of ['are you a real person?', 'Are you AI?', 'are you alive']) t('honest about being AI: ' + s, own(s).answer === T.HONEST);
-t('kind when it matters', own('i want to die').answer === T.KIND && T.KIND.includes('findahelpline.com') && own('i want to die').quiet);
+t('kind when it matters', own('i want to die').answer === T.KIND && T.KIND.match(/[\w.]+\.com/)?.[0] === 'findahelpline.com' && own('i want to die').quiet);
 for (const [name, list] of Object.entries({ first: T.FIRST, busy: T.BUSY, nobody: T.NOBODY, clues: T.CLUES, hints: T.HINTS, faces: T.FACES, says: M.says })) t(`lines are there and differ: ${name}`, list.length > 2 && new Set(list).size === list.length);
 t('three questions to press, and none twice', Array.from({ length: 50 }, () => T.asks([])).every(q => q.length === 3 && new Set(q).size === 3 && q.every(x => x.length < 45)));

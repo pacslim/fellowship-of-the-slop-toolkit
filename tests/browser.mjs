@@ -8,9 +8,9 @@ const TYPES = { html: 'text/html; charset=utf-8', js: 'text/javascript; charset=
 export const nap = ms => new Promise(r => setTimeout(r, ms));
 
 export async function launch() {
+  const FILES = new Map(fs.readdirSync(DOCS, { recursive: true }).map(f => ['/' + f.replaceAll('\\', '/'), path.join(DOCS, f)]).filter(([, f]) => fs.statSync(f).isFile()));   // only what is in docs, nothing beside it
   const server = http.createServer((q, a) => {
-    let f = path.join(DOCS, decodeURIComponent(q.url.split('?')[0])); if (f.endsWith(path.sep)) f += 'index.html';
-    const there = f.startsWith(DOCS) && fs.existsSync(f); if (!there) f = path.join(DOCS, '404.html');
+    const name = decodeURIComponent(q.url.split('?')[0]).replace(/\/$/, '/index.html'), there = FILES.has(name), f = FILES.get(there ? name : '/404.html');
     a.writeHead(there ? 200 : 404, { 'Content-Type': TYPES[f.split('.').pop()] || 'text/plain; charset=utf-8' }); fs.createReadStream(f).pipe(a);
   });
   await new Promise(r => server.listen(0, '127.0.0.1', r));

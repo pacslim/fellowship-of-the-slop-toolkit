@@ -167,10 +167,19 @@ CSP = ("default-src 'self'; script-src 'self' {scripts}; style-src 'self' 'unsaf
        "object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests")
 
 
+def scripts_in(page):
+    """The text of every plain <script> in a page."""
+    out, at = [], 0
+    while (start := page.find("<script>", at)) >= 0:
+        at = page.index("</script>", start)
+        out.append(page[start + 8:at])
+    return out
+
+
 def with_csp(page, extra=()):
     """Adds the Content Security Policy. An inline script runs only if its hash is listed, so an injected one cannot."""
     page = re.sub(r'<meta http-equiv="Content-Security-Policy"[^>]*>\n?', "", page)
-    found = re.findall(r"<script>(.*?)</script>", page, re.S) + list(extra)
+    found = scripts_in(page) + list(extra)
     scripts = " ".join(sorted({"'sha256-" + base64.b64encode(hashlib.sha256(s.encode()).digest()).decode() + "'" for s in found}))
     counter = re.search(r"const COUNTER = '(https://[^/']+)", (ROOT / "site" / "assets" / "app.js").read_text("utf-8"))
     hosts = ["'self'", "https://aihorde.net", "https://a223539ccf6caa2d76459c9727d276e6.r2.cloudflarestorage.com", "https://raw.githubusercontent.com", "https://api.github.com"] + ([counter[1]] if counter else [])

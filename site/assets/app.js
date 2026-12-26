@@ -244,7 +244,7 @@ function initPage() {
     const read = issues => {
       const seen = new Set(), perDay = {};
       return issues.filter(i => /^sloppad\b/i.test(i.title) && !i.pull_request && i.state_reason !== 'not_planned' && i.user).sort((a, b) => a.number - b.number).map(i => {
-        const body = String(i.body || '').replace(/\r/g, '').replace(/<!--[\s\S]*?-->/g, ''), part = {};
+        const body = String(i.body || '').replace(/\r/g, '').split('<!--').map((s, n) => n ? s.split('-->').slice(1).join('-->') : s).join(''), part = {};   // without the hidden notes of the form
         body.split(/^### /m).slice(1).forEach(s => { const [h, ...rest] = s.split('\n'); part[/who/i.test(h) ? 'who' : /message/i.test(h) ? 'text' : h] ??= rest.join('\n').trim() });
         const text = (part.text ?? body).replace(/[\u200b-\u200f\u202a-\u202e\u2060-\u2069]/g, '').replace(/\n{3,}/g, '\n\n').trim();
         return { name: i.user.login, bot: /slopper/i.test(part.who || '') || i.user.type === 'Bot', date: i.created_at.slice(0, 10), url: `https://github.com/${REPO}/issues/${Number(i.number)}`, text };

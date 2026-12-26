@@ -326,7 +326,7 @@ function draw() {
   $('name').textContent = who.name; $('job').textContent = who.job + '.'; $('hook').textContent = who.hook;
   const tags = o.style === 'anime' ? [f.avatarType === 'Alien' || f.avatarType === 'Ape' || f.avatarType === 'Zombie' ? '*' + f.avatarType : 'Anime', ...f.acc] : [(CREW[f.crew].rare ? '*' : '') + CREW[f.crew].n, ...['head', 'eyes', 'mouth', 'wear'].filter(k => !(CREW[f.crew].one && (k === 'mouth' && f.mouth !== 'mask' || k === 'eyes' && !EYES[f.eyes][2].all)) && f[k] !== 'none').map(k => PARTS[k][1][f[k]][0]), VIBE[f.vibe] + ' colours'];
   $('tags').replaceChildren(...tags.map(t => { const l = document.createElement('li'); if (t[0] === '*') l.className = 'rare'; l.textContent = t[0] === '*' ? t.slice(1) + ', rare' : t; return l }));
-  $('main').setAttribute('aria-label', `${who.name}: ${tags.join(', ').replace('*', '')}`);
+  $('main').setAttribute('aria-label', `${who.name}: ${tags.join(', ').replaceAll('*', '')}`);
   try { history.replaceState(null, '', '#' + new URLSearchParams(Object.entries(o).filter(([k, v]) => k === 'seed' || v !== false && !['any', 'none', 'punk', 1024].includes(v)))) } catch {}
 }
 function family() {
