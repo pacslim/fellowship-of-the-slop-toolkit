@@ -40,7 +40,7 @@ Free, all of it. More about the apps is in [Tools](https://pacslim.github.io/fel
 
 | Work | What it is |
 |---|---|
-| [AI ART(ist)](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE) | Open YouTube playlist with about 1,000 AI music videos and films, and its own [charts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/charts.html) |
+| [AI ART(ist)](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE) | Open YouTube playlist with more than 1,000 AI music videos and films, and its own [charts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/charts.html) |
 | [Character Card Tools](https://pacslim.github.io/character-card-tools/) | Make, check and convert AI characters |
 | [Digital Legends](https://www.youtube.com/playlist?list=PLLPlhWka4RQ8) | YouTube playlist about the virtual stars who came before us |
 | [Fellowship Gallery](https://x.com/i/lists/2135037124755730730) | One feed on X with the posts of the members |
@@ -53,6 +53,7 @@ Free, all of it. More about the apps is in [Tools](https://pacslim.github.io/fel
 | [This toolkit](https://github.com/pacslim/fellowship-of-the-slop-toolkit) | The site you're reading, also as a [wiki](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki) |
 | [WSFM front page](https://pacslim.github.io/) | The front door to all of this |
 | [WSFM Magick Lab](https://pacslim.github.io/wsfm-magick-lab/) | Thirteen small apps with divination, light and sound |
+| [WSFM on YouTube](https://www.youtube.com/playlist?list=PLbHrvOLfeg9Y) | Our own playlist: songs, characters, and the repaired films of two old Creatures games |
 
 ## Where to find Milscap
 

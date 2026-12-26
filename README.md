@@ -14,7 +14,7 @@ Free tools, prompts, guides, projects and lore for people who make art, music, v
 
 [![AI ART(ist) playlist cover: small sloppy creatures in front of a big play button](images/playlist-cover.jpg)](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE)
 
-**[AI ART(ist) on YouTube](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE)**: about 1,000 AI music videos and films. The [Fellowship charts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/charts.html) show our own stars.
+**[AI ART(ist) on YouTube](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE)**: more than 1,000 AI music videos and films. The [Fellowship charts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/charts.html) show our own stars.
 
 ## Try it now
 

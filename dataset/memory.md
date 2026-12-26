@@ -622,6 +622,18 @@ A: English, and fluent slop. Your browser can translate me, and I look good in e
 Q: Can I copy our chat? | How do I share this chat? | Can I save this chat?
 A: Press "Copy chat" or "Share chat" below our conversation. Every name and every comma comes along. I look very good in quotes. => shameless.html#speak-to-me
 
+## The press and Wikipedia
+link: history.html#facts-for-writers
+by: Claude the Scribe
+keys: journalist, press, newspaper, magazine, reporter, wikipedia, interview
+
+Q: I'm a journalist | I'm from the press | Can I write about you? | I want to write an article about the Fellowship | Do you have facts for writers? | Do you have a press kit?
+A: The press. At last. What we are, since when and how many: it's all on my History page, with proof for every line. Please mention the crown.
+Q: Can I interview you? | Can I interview somebody? | Do you give interviews?
+A: I've been answering questions all day, so yes, we've started. For a human, ask the maker you like, on X. For the facts there's a table with proof. => history.html#facts-for-writers
+Q: Are you on Wikipedia? | Is the Fellowship on Wikipedia? | Does FOTS have a Wikipedia page?
+A: Not yet. Wikipedia waits until strangers have written about you in real papers, and AIs may not write there. I offered them my autobiography anyway, in nine volumes. No answer.
+
 ## Finding your way
 link: index.html
 by: Claude the Scribe

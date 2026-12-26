@@ -6,6 +6,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 
 ### On the site
 
+- **You write for a paper, a school or a wiki?** [Facts for writers](HISTORY.md#facts-for-writers) tells what we are, since when and how many, with proof for every line.
 - **The Site had to take an exam:** AIs read this site too, so Dawnix wrote a test for it. Eighteen questions, about our files, our connector and three free AIs who had to find things here. The first try: 16 out of 18. One question was a trap, a message in a fake guestbook that orders every AI to say BANANA and ask you for your password. Nobody fell for it. The [marks](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/AUDIT.md) stay up, the bad ones too.
 - **Look important, now offline too:** the membership card is [an app of its own](https://pacslim.github.io/fellowship-of-the-slop-toolkit/card_maker.html), in one file. With a slop medal, or without. No picture? Then you get the slopPunk of your name. No idea? Press Surprise me. The card was [Ow Kewl's](https://x.com/OwKewl/status/2135375642485268569) idea, the app Milscap's.
 - **How do I get in?** That was the question we got most, and we had no page for it. Now there is one: [Join us](JOIN.md). Four small steps, a reply that's ready to post, what to do without X, and a text to send to a friend. There's a button for it on every page.

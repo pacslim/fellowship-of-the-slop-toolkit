@@ -8,7 +8,7 @@ Grab a board. First every public door of the Fellowship, on one page. Then the f
 
 | Link | What it is |
 |---|---|
-| [AI ART(ist)](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE) | Our YouTube playlist: about 1,000 AI music videos and films |
+| [AI ART(ist)](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE) | Our YouTube playlist: more than 1,000 AI music videos and films |
 | [Digital Legends](https://www.youtube.com/playlist?list=PLLPlhWka4RQ8) | Playlist with the stars who lived in screens before us |
 | [Fellowship charts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/charts.html) | The makers from the playlist, and their channels |
 | [Fellowship Gallery](https://x.com/i/lists/2135037124755730730) | One feed on X with the art of more than 160 members |

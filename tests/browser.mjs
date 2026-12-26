@@ -35,7 +35,7 @@ export async function launch() {
     await s('Emulation.setDeviceMetricsOverride', { width, height, deviceScaleFactor: 1, mobile: width < 700 });
     const js = async expression => { const r = await s('Runtime.evaluate', { expression, awaitPromise: true, returnByValue: true, userGesture: true, replMode: true }); if (r.exceptionDetails) throw Error(r.exceptionDetails.exception?.description || r.exceptionDetails.text); return r.result.value };
     const until = async (expression, ms = 15000) => { for (const end = Date.now() + ms; Date.now() < end; await nap(40)) { try { if (await js(expression)) return true } catch {} } return false };
-    const go = async url => { await s('Page.navigate', { url: /^\w+:/.test(url) ? url : base + url }); return until("location.href !== 'about:blank' && document.readyState === 'complete'") };
+    const go = async url => { await js('window.before = 1'); const { loaderId } = await s('Page.navigate', { url: /^\w+:/.test(url) ? url : base + url }); return until(`${loaderId ? '!window.before && ' : ''}location.href !== 'about:blank' && document.readyState === 'complete'`) };   // the old page is complete too, so wait for the new one
     return { s, js, until, go, log, asked, base };
   };
   const close = async () => { try { await send('Browser.close') } catch {} server.close(); server.closeAllConnections(); await nap(300); app.kill(); try { fs.rmSync(dir, { recursive: true, force: true, maxRetries: 5 }) } catch {} };

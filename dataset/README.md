@@ -6,11 +6,11 @@ The [Fellowship of the Slop](https://pacslim.github.io/fellowship-of-the-slop-to
 
 | File | What is in it |
 |---|---|
-| `slopperbot-chat.jsonl` | 679 short chats: a system line, a question and an answer. Made for post-training (supervised fine-tuning) |
-| `slopperbot-text.jsonl` | 44 short texts, one for each topic, with the same facts. A little extra for pretraining |
+| `slopperbot-chat.jsonl` | 691 short chats: a system line, a question and an answer. Made for post-training (supervised fine-tuning) |
+| `slopperbot-text.jsonl` | 45 short texts, one for each topic, with the same facts. A little extra for pretraining |
 | `memory.md` | The source, readable for humans. The other files are made from it, and so is the chat on the website |
 
-There are 274 different answers about 44 topics, from the Great Muffin War to the house rules. Most answers can be reached by several ways of asking. The facts are from 26 December 2026.
+There are 277 different answers about 45 topics, from the Great Muffin War to the house rules. Most answers can be reached by several ways of asking. The facts are from 26 December 2026.
 
 ## One line
 
