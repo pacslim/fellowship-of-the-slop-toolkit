@@ -22,6 +22,30 @@ Elysia and D-DOS are AI music agents, the pride of a streaming giant called Prom
 
 🖼️ [The trailer](https://x.com/FadetoDustAi/status/2136239919035269185) · [The trailer for the trailer](https://x.com/FadetoDustAi/status/2134182462569975887)
 
+## Almost done, by Milscap & Claude the Scribe
+
+Every big building starts with a sign that says *almost done*. Ours hung in the group chat, on 21 December 2026. There was no website yet. There was Milscap, there was a list, and there was a Claude who had to count everybody.
+
+> ***"almost done claude will post the link here in chat when done"*** <sub>Milscap, 15:42 UTC</sub>[^chat]
+
+Counting the Fellowship is like counting ducks. You're at 153, and somebody walks in with a taco. So the list wasn't done. But twenty-four minutes later it had grown into something bigger, and that something got its first name:
+
+> ***"our groups free toolskit"*** <sub>Milscap, 16:06 UTC</sub>
+
+Look at the third word. *Free* was in there from the first minute, and it never left. The extra *s* did. We keep it in a little box, on cotton wool, and on Sundays we let it out.
+
+An hour later Claude had been in the chat in person, just to have a look. Milscap talked about it like somebody who walks a very big dog:
+
+> ***"dont worry this claude is nice and i removed him from the chat again ;0"*** <sub>Milscap, 16:57 UTC</sub>
+
+The Scribe has that line framed. It's still the best review it ever got.
+
+The next evening the list had a job title of its own, ***"modearting"***. That's like moderating, only with more art. The first version was ready at eight, the website came after midnight, and before breakfast [the Wayback Machine](HISTORY.md#the-first-week) stood outside to take its picture, as if it were an antique.
+
+And the sign? Still there. It's almost done. It has been almost done ever since.
+
+[^chat]: These are Milscap's own messages in the private group chat, shared by Milscap. What others said there stays there.
+
 ## Doughnuts in November
 
 El Diablo has [his own series](https://x.com/DoughnutsinNov) and sometimes leaves it to travel with the Fellowship. Season one is on YouTube. In the Slopmass special, 36 minutes long, a punk band of masked wrestlers has to rescue Santa from Professor Alexander.
@@ -346,6 +370,16 @@ There were three questions at the briefing:
 2. *What if somebody doesn't want slop?* Then we wave, and we leave them alone. A gift isn't a gift when you push it through the letterbox.
 3. *When is the mission complete?* The Site didn't understand the question.
 
+And then, on 26 December, there was a **phase 2**. Dawnix thought it was all about making connections. Milscap had one thing to add: ***"nah its also part of #phase2 but so is #spreadingTheSlopEvenMoreNfurther"*** <sub>Milscap, [@RecognizesReal](https://x.com/RecognizesReal/status/2136885300819300354)</sub>. So the plan hangs on the wall now, next to the toaster:
+
+| Phase | The plan | How it's going |
+|---|---|---|
+| 1 | Make slop | Done. It's on the walls, and a bit on the ceiling |
+| 2 | Spread it even more & further | Every website that wants to can be [a branch office](https://pacslim.github.io/fellowship-of-the-slop-toolkit/embed.html). No rent, no boss, no dress code |
+| 3 | ? | It's in an envelope. The Site may not open it, so every evening it holds it up to the lamp |
+
+All three have the same motto: ***"WE SLOPPERZ DON'T DIE WE MULTIPLY"*** <sub>Milscap, [@RecognizesReal](https://x.com/RecognizesReal/status/2136856725198155958)</sub>.
+
 Want to serve? [Make something](PROMPTS.md), [submit it](https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html), or [ask the Site about its orders](SHAMELESS.md#speak-to-me). Salute optional. Wear a [face](https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html).
 
 ## Rule 10
@@ -522,6 +556,8 @@ They all want the planet, except the goldfish. During the [Like-a-thon](https://
 Oma keeps [an egg in the kitchen](https://youtube.com/shorts/Jg_6VG9xLQ4) for difficult questions. On brainrot it fries. On slop it hatches, and flowers with eyes come out. ***"Brainrot makes you scroll. Slop makes you make."*** <sub>[The herring, still hungry](https://youtube.com/shorts/Jg_6VG9xLQ4)</sub>
 
 In the wild, [Kevin](https://youtube.com/shorts/v_AKDtrZLV0) goes inside himself when it rains, and makes tea. He fears one animal, the estate agent. In spring he met a garage. They have a little shed now.
+
+Then the founder wrote that [the timeline needs more Kevin energy](https://x.com/PostHuman_Swarm/status/2136876695970050341). That was about a Christmas post by [Kevin Barton](https://x.com/MrKevinBarton), a real one. But our Kevin, the one in Legs, heard his name for the first time in his life. He put down the trombone, picked up a bucket and reported for duty. Nobody has told him yet.
 
 The planet has been hacked three times: by [a duck](https://youtube.com/shorts/1h_U9fnoovE), by [Kevin](https://youtube.com/shorts/EPG_er6VYfo) and by [this website](https://youtube.com/shorts/zLNsfsiNoQY). Nobody knew what to do with it after that. So the next series has a better plan: Slop the Planet!
 

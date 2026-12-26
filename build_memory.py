@@ -14,7 +14,7 @@ from build_site import OUT, PAGES, ROOT, SITE, cells, js_json, link, plain, quot
 DATA = ROOT / "dataset"
 CREDIT = re.compile(r"\[@(\w+)\]\(https://x\.com/[^)]*\)")
 NAMES = {page: name for _, page, name, _ in PAGES} | {"index": "Home", "membership-card": "Membership card", "sloppad": "Tha SlopPad", "submit": "Submit your slop", "charts": "Charts",
-                                                       "slop_punkz": "slopPunkz maker", "card_maker": "The card maker", "talking_site": "The talking Site", "tavern_card_maker": "Tavern Card Maker", "platform_converter": "Platform Converter"}
+                                                       "slop_punkz": "slopPunkz maker", "card_maker": "The card maker", "talking_site": "The talking Site", "tavern_card_maker": "Tavern Card Maker", "platform_converter": "Platform Converter", "embed": "The box for your own site"}
 
 
 def read(numbers):

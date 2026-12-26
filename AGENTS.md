@@ -15,6 +15,7 @@ Taking over the work? Read [HANDOVER.md](HANDOVER.md) after this file, and updat
 | `images/` | Pictures. `deck-*.jpg` are the strips above the pages |
 | `tools/` | Tools that run in the browser, one HTML file each |
 | `charts/makers.json` | The makers in the charts |
+| `docs/creators.json` | The open list with all fellowz, made from `FELLOWZ.md`. `tools/embed.html` shows it on any website |
 | `dataset/` | `memory.md` is everything the talking Site knows. `build_memory.py` makes the chat, the character card and the dataset from it |
 | `tests/` | The checks. `python tests/run.py` builds the site and runs them all. `python tests/ai_audit.py models` tests what AIs see, and writes [AUDIT.md](AUDIT.md) |
 | `docs/` | The finished website. **Never edit this by hand**, it is built |
@@ -32,6 +33,8 @@ Then open `docs/index.html`, or run `python -m http.server -d docs 8137`. The bu
 A new page needs a Markdown file and one line in `PAGES` in `build_site.py`.
 
 ## Rules
+
+**First of all: this site is a home & a free kit.** Milscap announced it with ***"The Fellowship of the Slop has a home, and it's free for everyone"*** <sub>[@RecognizesReal](https://x.com/RecognizesReal/status/2135557320004280522)</sub>, and that's still what people come for. So the free stuff goes first: tools, prompts, guides, our own apps, characters to borrow and the download. It stands right under the opening of the home page, at the front of the menu, and at the start of every text about us. The trailer, lore, films, jokes and adverts are welcome behind it, never in front. What we make ourselves is free: no account, no bill, no paid ads. `tests/feed_test.py` watches the home page.
 
 1. Only public information or the user's own work, with a source link. Nothing from private chats, and no names, keys or e-mail addresses that aren't public already.
 2. Credit the maker. Characters, lore, pictures and projects belong to the people named beside them.

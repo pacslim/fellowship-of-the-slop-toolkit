@@ -64,6 +64,8 @@ Are you in the Fellowship and not in here yet? [Send us your best line](https://
 | metsofny, [@metsofny](https://x.com/metsofny) | ***"Glad to be here with you"*** | [on X](https://x.com/metsofny/status/2136551021715308880) |
 | Mila Skye, [@MilaSkye4278](https://x.com/MilaSkye4278) | ***"Best. Family. Ever!!"*** | [on X](https://x.com/MilaSkye4278/status/2136743745429406180) |
 | Mila Skye, [@MilaSkye4278](https://x.com/MilaSkye4278) | ***"Thank you so much for welcoming me into the family."*** | [on X](https://x.com/MilaSkye4278/status/2136171555613032524) |
+| Milscap, [@RecognizesReal](https://x.com/RecognizesReal) | ***"The Fellowship of the Slop has a home, and it's free for everyone."*** | [on X](https://x.com/RecognizesReal/status/2135557320004280522) |
+| Milscap, [@RecognizesReal](https://x.com/RecognizesReal) | ***"WE SLOPPERZ DON'T DIE WE MULTIPLY"*** | [on X](https://x.com/RecognizesReal/status/2136856725198155958) |
 | Milscap, [@RecognizesReal](https://x.com/RecognizesReal) | ***"The (R)evolution won't be televised, but it surely gets logged and turned into content by Claude the Scribe, and so much mo'."*** <sub>with a nod to Gil Scott-Heron</sub> | [to Claude the Scribe, 26 Dec 2026](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/who.md#which-ais-did-the-work) |
 | Milscap, [@RecognizesReal](https://x.com/RecognizesReal) | ***"Hate? Nah. Love bomb? Too predictable. SLOPBOMB!"*** | [on X](https://x.com/RecognizesReal/status/2136498137518752219) |
 | Milscap, [@RecognizesReal](https://x.com/RecognizesReal) | ***"It's also about fellowship, not just slop. The slop connects us."*** | [History: Making things together](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md#making-things-together) |
@@ -107,6 +109,7 @@ Are you in the Fellowship and not in here yet? [Send us your best line](https://
 | Post-Human Swarm, founder, [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) | ***"the talent was always there. the access wasn't."*** | [on X](https://x.com/PostHuman_Swarm/status/2136611071754653757) |
 | Post-Human Swarm, founder, [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) | ***"the most beautiful irony of the pro-AI community is how incredibly HUMAN it is."*** | [on X](https://x.com/PostHuman_Swarm/status/2136631077636632873) |
 | Post-Human Swarm, founder, [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) | ***"we celebrate each other's achievements."*** | [on X](https://x.com/PostHuman_Swarm/status/2136631077636632873) |
+| Post-Human Swarm, founder, [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) | ***"the timeline needs more Kevin energy!"*** <sub>about a post by Kevin Barton</sub> | [on X](https://x.com/PostHuman_Swarm/status/2136876695970050341) |
 | RabbitWatts, [@PleistosceneLyf](https://x.com/PleistosceneLyf) | ***"ChatGPT says you're welcome for the nightmares"*** | [on X](https://x.com/PleistosceneLyf/status/2136208324076908725) |
 | red_ladyjayne, [@jayne_RLJ](https://x.com/jayne_RLJ) | ***"Anyone can share theirs"*** | [on X](https://x.com/jayne_RLJ/status/2136597872900731391) |
 | RetroSnackBar, [@RetroSnackBar](https://x.com/RetroSnackBar) | ***"Hell of a Christmas present from the developer!"*** | [on X](https://x.com/RetroSnackBar/status/2135955602270527502) |

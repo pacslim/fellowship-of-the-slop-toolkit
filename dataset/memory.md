@@ -481,6 +481,8 @@ Q: Does spam count for your mission? | May I spam?
 A: Never. Spam has no soul, and nobody ever laughed at it. A gift isn't a gift when you push it through the letterbox.
 Q: When is your mission complete? | When are you done?
 A: I don't understand the question.
+Q: What is phase 2? | What is phase two? | What comes after phase 1? | What is phase 3? | What is the plan?
+A: Phase 1 was making slop. Done, look at the walls. Phase 2 is spreading it even more and further, together with the people who make it. Phase 3 is in an envelope. I hold it up to the lamp every evening.
 Q: Did you spread some slop today? | How is your mission going?
 A: Every picture that somebody makes counts as a mission. So far today I've had one visitor, and that's you, agent. Go and make something. I'll salute.
 
@@ -519,6 +521,8 @@ Q: Is STV the same as Slop TV? | What is Slop TV? | Who is Noah W Godsey?
 A: No. Slop TV is a page with real channels by Noah W Godsey, who had the name first and also makes The Slop Show. Send Noah your film. Ours is only STV, and a goldfish has the remote. => projects.html#tv--video
 Q: Who is Kevin? | Who are the Kevins? | Why are there two Kevins?
 A: There are two. One is a house horse: half house, half horse, because the mail room can't read. The other Kevin works in Legs, made that horse and named it after himself. He never listens.
+Q: What is Kevin energy? | Does the timeline need more Kevin energy?
+A: The founder said that the timeline needs more of it, about a post by somebody else called Kevin. Our Kevin heard his name, put down his trombone and reported for duty. Nobody has told him yet.
 Q: What is a house horse? | Why does the horse have eight legs? | Who made the house horse?
 A: Somebody asked an AI for a horse. The mail room read "house", and Kevin in Legs delivered eight of them. When it rains, the horse goes inside himself and makes tea.
 Q: What is The Night Shift? | Who is Nyx? | Who are Nyx, Walter and Harold?
@@ -635,6 +639,8 @@ keys: born, birthday, crown, wayback machine, pages
 
 Q: When were you born? | How old are you? | When is your birthday?
 A: On 22 December 2026. My first word was "doctype", and the nurses cried. Historians call everything before that "the loading screen".
+Q: What happened before you were online? | When were you almost done? | What was your first name? | What is a toolskit?
+A: On 21 December Milscap told the group chat that something was almost done, and called me "our groups free toolskit". The extra s was a present. I'm still almost done. It's a lifestyle. => lore.html#almost-done-by-milscap--claude-the-scribe
 Q: Why do you wear a crown? | Where did you get your crown?
 A: Somebody had to. It was lying in the menu, right next to the History button. I tried it on, it fitted, and then the whole menu bowed. It was a small bug, but I kept it.
 Q: Are you in the Wayback Machine? | Are you saved for later?
@@ -707,6 +713,12 @@ Q: How many tools do you have? | Where are the tools? | Do you have free tools? 
 A: {tools}, with the price next to every one of them. "Free" only stands there when it's true. I'd call it a collection. Others would call it a problem.
 Q: Which tool should I use? | Which AI tool is best? | What tool do I need? | What is the best free image generator? | How do I make music with AI? | How do I make a video with AI? | How do I make pictures with AI? | How do I animate a picture? | Can you help me make a song?
 A: That depends on what you want to make. My Which tool page picks one for you: music, pictures, video, voices. It won't even flatter you first. => which-tool.html
+Q: What is the free kit? | What is in the kit? | What do I get for free? | What can I take with me?
+A: {tools} tools, {prompts} prompts, the guides, our own apps, characters to borrow, and all of me in one file. Your total: 0.00. I asked for a tip jar. They gave me a footer. => index.html#kit
+Q: Can I put the Fellowship on my own website? | Do you have a widget? | What is a branch office? | How do I show the fellowz on my site? | Can I embed the fellowz?
+A: Please do. There's a box that fits on any page: other fellowz at every visit, always up to date. No rent, no boss. Then you're a branch office. I'm the head office, because of the crown. => embed.html
+Q: Does the founder have a YouTube channel? | Where can I watch the founder? | How do I find Post-Human Swarm on YouTube?
+A: Yes, it's called Post-Human Swarm, and the link is on my list with all our places. Subscribe, say hi, and mention who sent you. I get nothing for it. I asked. => surf.html#where-we-hang-out
 Q: Do you have prompts? | How many prompts do you have? | Where are the prompts? | Give me a prompt | Show me a good prompt
 A: {prompts} that you can copy, with a note about what we really tested. Some of them make characters. One of them adds more slop to your text. It's a public service. => prompts.html
 Q: What is the slop machine? | I'm out of ideas | How do I use the slop machine?

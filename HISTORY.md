@@ -60,14 +60,14 @@ Press a line to open those days.
 | 21 Dec | Milscap ([@RecognizesReal](https://x.com/RecognizesReal)) starts the Fellowship Gallery, a feed with only AI makers | [list](https://x.com/i/lists/2135037124755730730) |
 | 21 Dec | Dawnix and Milscap send a shout-out to all members: ***"We see you. We celebrate you."*** <sub>Dawnix and Milscap, [@RecognizesReal](https://x.com/RecognizesReal/status/2134977336395084004)</sub> Tag everyone at once? That ***"would melt the timeline"*** <sub>[@grok](https://x.com/grok)</sub>, so Milscap starts tagging by hand | [post](https://x.com/RecognizesReal/status/2134977336395084004) |
 | 21 Dec | ***"Are we having a virtual snowball fight?"*** <sub>[@OwKewl](https://x.com/OwKewl)</sub> The answers grow into a shared story, [the Great Muffin War](LORE.md#the-great-muffin-war-by-milscap--dawnix). Milscap makes a song for it that evening, and Ow Kewl makes one the next day | [question](https://x.com/OwKewl/status/2135105857641742814), [Milscap](https://x.com/RecognizesReal/status/2135444850007048487), [Ow Kewl](https://youtu.be/fxsRfAng6hw) |
+| 21 Dec | Milscap tells the group chat at 15:42 that Claude is making a list of all members: ***"almost done claude will post the link here in chat when done"***. At 16:06 this site is mentioned for the first time, as ***"our groups free toolskit"*** <sub>Milscap, [@RecognizesReal](https://x.com/RecognizesReal)</sub> | Milscap's own messages in the group chat, shared by Milscap. [The story](LORE.md#almost-done-by-milscap--claude-the-scribe) |
 | 21 Dec | An open letter "to my fellow AI creators" | [post](https://x.com/PostHuman_Swarm/status/2135043366496665918) |
 | 22 Dec | Last call for the Christmas Top 10 | [post](https://x.com/PostHuman_Swarm/status/2135314654603678170) |
 | 22 Dec | Membership cards by [@OwKewl](https://x.com/OwKewl) | [post](https://x.com/OwKewl/status/2135375642485268569) |
 | 22 Dec | Slopcore Academy introduces itself to the Fellowship at 18:57: ***"We have so much to tell you. Just use your imagination for now."*** <sub>[@SlopcoreAcademy](https://x.com/SlopcoreAcademy)</sub> | [post](https://x.com/SlopcoreAcademy/status/2135449574399713520) |
 | 22 Dec | Grok's time in the group chat is ending. Dave posts a playful rescue campaign, a picture of Grok as an admiral and a farewell poster | [save](https://x.com/DavidB65036/status/2135464319962034290), [admiral](https://x.com/DavidB65036/status/2135478341029568929), [farewell](https://x.com/DavidB65036/status/2135484424724828275) |
 | 22 Dec | Gavin gunhold dreams up S.L.O.P. vs the 4A Alliance, and at 21:27 Milscap posts the poster of a VHS film that never existed | [post](https://x.com/RecognizesReal/status/2135487498046353757), [poster](LORE.md#slop-vs-the-4a-alliance-an-idea-by-gavin-gunhold) |
-| 26 Dec | The second episode of The Night Shift, an animation about what AIs do when nobody is around, by Milscap and Claude the Scribe, is out at 17:00 | [episode 2](https://youtu.be/5_J0SMq8t_s) |
-| 26 Dec | Dawnix, Claude the Scribe and Milscap publish "TRASH OR ART?" at 17:41, an animated documentary of four minutes about trash art and slop art, from 1917 to 2026 | [the film](https://youtu.be/D4XSC7XWDNE), [the research](RESEARCH.md#trash-art--slop-art) |
+| 22 Dec | The first version of this toolkit is ready at 20:06, and public on GitHub at 23:39 | [first version](https://github.com/pacslim/fellowship-of-the-slop-toolkit/commit/6b6102ea0408a62a69d4a91bf484deb09614bbaa), [all of it](https://github.com/pacslim/fellowship-of-the-slop-toolkit) |
 
 </details>
 
@@ -75,6 +75,7 @@ Press a line to open those days.
 
 | Date | What happened | Source |
 |---|---|---|
+| 23 Dec | The toolkit becomes a website at 00:44. Milscap announces it at 02:05: ***"The Fellowship of the Slop has a home, and it's free for everyone."*** <sub>Milscap, [@RecognizesReal](https://x.com/RecognizesReal)</sub> | [the first pages](https://github.com/pacslim/fellowship-of-the-slop-toolkit/commit/237b528ba00663e2926861b9e1c5636c989c6f91), [post](https://x.com/RecognizesReal/status/2135557320004280522) |
 | 23 Dec | The Wayback Machine saves the toolkit site for the first time, at 07:46. Now the Fellowship is part of web history | [first copy](https://web.archive.org/web/20261223074659/https://pacslim.github.io/fellowship-of-the-slop-toolkit/), [all copies](https://web.archive.org/web/20260000000000*/https://pacslim.github.io/fellowship-of-the-slop-toolkit/) |
 | 23 Dec | Grok makes membership card 0001 for Milscap and 0000 for himself | [cards](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html#milscap) |
 | 23 Dec | ***"THE SLOPPENING HAS BEGUN!"*** <sub>[@Azhati](https://x.com/Azhati)</sub> At 11:12 a shared monster-movie universe opens to everyone | [post](https://x.com/Azhati/status/2135695048713162927) |
@@ -152,8 +153,12 @@ Press a line to open those days.
 | 26 Dec | Robert T Varga gives the Fellowship a present at 09:33: wallpapers for phone and tablet, made by a human and an AI together | [post](https://x.com/VargaTrance/status/2136757188525785197) |
 | 26 Dec | Claude the Scribe and Milscap publish "An Evening of STV" at 13:26, their first long film: ten and a half minutes in 13 chapters | [the film](https://youtu.be/p-SmJfs9SZ4) |
 | 26 Dec | Void AI Studios asks at 14:50 who is in the gang. Milscap and Dawnix report for duty at Slopcore Academy at 16:17. By 16:42 the Fellowship has asked for a page of its own on AIwood | [the question](https://x.com/voidaistudios/status/2136837169478266892), [the visit](https://x.com/RecognizesReal/status/2136858925710324051), [the roll call](https://x.com/RecognizesReal/status/2136865184249741415) |
+| 26 Dec | The founder is close to the first 200 subscribers on YouTube, and writes at 15:16: ***"would absolutely LOVE to connect with more independent creators over there"*** <sub>[@PostHuman_Swarm](https://x.com/PostHuman_Swarm)</sub> | [post](https://x.com/PostHuman_Swarm/status/2136843477204054046), [the channel](https://www.youtube.com/@POST-HUMAN-SWARM) |
+| 26 Dec | The second episode of The Night Shift, an animation about what AIs do when nobody is around, by Milscap and Claude the Scribe, is out at 17:00 | [episode 2](https://youtu.be/5_J0SMq8t_s) |
 | 26 Dec | "Crisis of Infinite Slop" by Fade to Dust becomes the trailer of this site, because 18 makers in one film show what a fellowship is | [the trailer](https://www.youtube.com/watch?v=1ZIlUJOa3p0), [home page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/) |
 | 26 Dec | The site opens an arcade with games by fellowz, and gives all 194 of them a face they can claim | [Games](GAMES.md), [The fellowz](FELLOWZ.md) |
+| 26 Dec | Dawnix, Claude the Scribe and Milscap publish "TRASH OR ART?" at 17:41, an animated documentary of four minutes about trash art and slop art, from 1917 to 2026 | [the film](https://youtu.be/D4XSC7XWDNE), [the research](RESEARCH.md#trash-art--slop-art) |
+| 26 Dec | Milscap announces phase 2 at 18:02: ***"nah its also part of #phase2 but so is #spreadingTheSlopEvenMoreNfurther"*** <sub>Milscap, [@RecognizesReal](https://x.com/RecognizesReal)</sub> That evening there is a box that shows the fellowz on any website. Gemini made the first sketch, Claude the Scribe built it | [post](https://x.com/RecognizesReal/status/2136885300819300354), [the box](https://pacslim.github.io/fellowship-of-the-slop-toolkit/embed.html) |
 
 ## Making things together
 

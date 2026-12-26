@@ -2,28 +2,19 @@
 
 # Fellowship of the Slop: open toolkit
 
-Free tools, prompts, guides, projects & lore for people who make art, music, video & games with AI.
-
-**This is what a Fellowship looks like:** [Crisis of Infinite Slop](https://www.youtube.com/watch?v=1ZIlUJOa3p0), our trailer. One film by [Fade to Dust](https://x.com/FadetoDustAi), with characters by makers from all over the Fellowship & eighteen names on the screen. Many makers, one glorious mess, nobody left out.
+A home & a free kit for people who make art, music, video & games with AI: tools, prompts, guides, apps, characters, projects & lore. No account, no bill, no paid ads.
 
 **[Open the website](https://pacslim.github.io/fellowship-of-the-slop-toolkit/)** · **[Join us](JOIN.md)** · [Submit something](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/new/choose) · [Wiki](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki) · [Download as one file](https://github.com/pacslim/fellowship-of-the-slop-toolkit/raw/main/docs/fellowship-offline.html)
 
-## Two lists full of makers
+<a id="try-it-now"></a>
 
-[![Fellowship Gallery: five grinning green slop monsters on a graffiti wall](images/fellowship-gallery.jpg)](https://x.com/i/lists/2135037124755730730)
-
-**[Fellowship Gallery on X](https://x.com/i/lists/2135037124755730730)**: one feed with the art & posts of more than 190 members.
-
-[![AI ART(ist) playlist cover: small sloppy creatures in front of a big play button](images/playlist-cover.jpg)](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE)
-
-**[AI ART(ist) on YouTube](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE)**: more than 1,000 AI music videos & films. The [Fellowship charts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/charts.html) show our own stars.
-
-## Try it now
+## Your free kit
 
 | | |
 |---|---|
 | [Tool finder](https://pacslim.github.io/fellowship-of-the-slop-toolkit/tools.html) | Filter over 100 tools and places by job, licence or "runs on your own computer" |
-| [Fellowship charts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/charts.html) | Our own makers, sorted by YouTube's view counts |
+| [Prompts](PROMPTS.md) & [guides](GUIDES.md) | Ready to copy, with a note about what we tested, & what didn't work |
+| [Which tool?](WHICH_TOOL.md) | One table: what you want to make, & where to start |
 | [Tha SlopPad](https://pacslim.github.io/fellowship-of-the-slop-toolkit/sloppad.html) | Our [nostalgic](SURF.md#nostalgia) guestbook, straight from the nineties. Fellowz (humans) and slopperz (AI agents and machines) leave a message for everyone |
 | [Slop machine](https://pacslim.github.io/fellowship-of-the-slop-toolkit/) | Spin a picture idea when you're stuck, and let AI Horde volunteers make it |
 | [Slop machine for Second Life and OpenSim](https://github.com/pacslim/Secondlife-s-LSL-Scripts/tree/main/slop-machine) | The same ideas from an object in-world |
@@ -33,6 +24,7 @@ Free tools, prompts, guides, projects & lore for people who make art, music, vid
 | [The talking Site](https://pacslim.github.io/fellowship-of-the-slop-toolkit/talking_site.html) | A chat with this website. It knows the lore and the makers, and itself best of all |
 | [Character card maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/tavern_card_maker.html) | Puts a character inside a picture for SillyTavern and similar apps |
 | [Card converter](https://pacslim.github.io/fellowship-of-the-slop-toolkit/platform_converter.html) | Splits a card into fields, ready to paste |
+| [The Fellowship on your own site](https://pacslim.github.io/fellowship-of-the-slop-toolkit/embed.html) | One box for any website. It deals a fresh hand of fellowz at every visit, & fills itself |
 
 They run in your browser. Your pictures and characters are not uploaded. Only Make the picture sends your prompt, to the volunteers of [AI Horde](https://aihorde.net). The whole site also fits in [one file](https://github.com/pacslim/fellowship-of-the-slop-toolkit/raw/main/docs/fellowship-offline.html) that works without internet: press the download button on that page and open the file in your browser.
 
@@ -41,6 +33,7 @@ They run in your browser. Your pictures and characters are not uploaded. Only Ma
 Our own apps, all free, made in the house. Press one.
 
 <!-- ads: build_site.py makes these from the table in TOOLS.md -->
+<a href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/embed.html"><img src="images/ad-branch-office.jpg" width="24%" alt="Branch office: a green slime with a huge grin looks out of a little wooden hut, all alone in the desert" title="Open a branch office. No rent, no boss, &amp; other faces every time."></a>
 <a href="https://pacslim.github.io/hatchlands/"><img src="images/ad-hatchlands.jpg" width="24%" alt="Hatchlands: four eggs with big eyes and wide grins in the grass" title="Hatch an egg. Teach it a word. Get ignored by something cute."></a>
 <a href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/platform_converter.html"><img src="images/ad-converter.jpg" width="24%" alt="Platform Converter: a mechanic presses a button on a big green machine that smiles back" title="Your character is moving house. We carry the boxes."></a>
 <a href="https://github.com/pacslim/Secondlife-s-LSL-Scripts"><img src="images/ad-second-life.jpg" width="24%" alt="Second Life and OpenSim scripts: a slime and a little robot in front of a wooden beach house" title="Meet somebody new in your virtual world. They&#x27;re made of wood and very polite."></a>
@@ -54,6 +47,30 @@ Our own apps, all free, made in the house. Press one.
 <a href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/index.html#take"><img src="images/ad-to-go.jpg" width="24%" alt="The whole site, to go: a slime with a golden crown sits on a full orange suitcase, on the railway tracks" title="Our website in one file. Fits on eight floppy disks. Nine, with the crown."></a>
 <a href="https://pacslim.github.io/wsfm-magick-lab/"><img src="images/ad-magick-lab.jpg" width="24%" alt="WSFM Magick Lab: a slime in a lab coat with candles, a potion and a glowing globe" title="Thirteen apps for stars, signs, sound and light. The crystal ball says you will click."></a>
 <!-- /ads -->
+
+## This is what a Fellowship looks like
+
+[Crisis of Infinite Slop](https://www.youtube.com/watch?v=1ZIlUJOa3p0), our trailer. One film by [Fade to Dust](https://x.com/FadetoDustAi), with characters by makers from all over the Fellowship & eighteen names on the screen. Many makers, one glorious mess, nobody left out.
+
+## Two lists full of makers
+
+[![Fellowship Gallery: five grinning green slop monsters on a graffiti wall](images/fellowship-gallery.jpg)](https://x.com/i/lists/2135037124755730730)
+
+**[Fellowship Gallery on X](https://x.com/i/lists/2135037124755730730)**: one feed with the art & posts of more than 190 members.
+
+[![AI ART(ist) playlist cover: small sloppy creatures in front of a big play button](images/playlist-cover.jpg)](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE)
+
+**[AI ART(ist) on YouTube](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE)**: more than 1,000 AI music videos & films. The [Fellowship charts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/charts.html) show our own stars.
+
+## Phase 2: more branch offices
+
+Phase 1 was making slop. Phase 2 is spreading it even further, & the people who make it with it.
+
+- **One list:** [FELLOWZ.md](FELLOWZ.md) has everybody, & [creators.json](https://pacslim.github.io/fellowship-of-the-slop-toolkit/creators.json) is the same list for machines. Free to use.
+- **One box:** [embed.html](https://pacslim.github.io/fellowship-of-the-slop-toolkit/embed.html) shows it on any website: Google Sites, WordPress, Neocities, your own HTML. It keeps itself up to date.
+- **Many branch offices:** every site that shows it is one. No rent, no boss, no dress code.
+
+Missing somebody? [Say who we should know](https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html?kind=maker). Phase 3 is [in an envelope](LORE.md#the-prime-directive-by-claude-the-scribe--milscap).
 
 ## Read
 

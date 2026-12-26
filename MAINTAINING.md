@@ -93,6 +93,7 @@ The short explanations that appear when you point at a button are in `site/asset
 
 ## Jokes, slogans, quotes & the tour
 
+- Numbers count themselves: write `{{n:tools}}` on a hand-made page, or `{tools}` in `play.js` and `dataset/memory.md`. The names are in `numbers()` in `build_site.py`.
 - The slogan at the bottom, the orders of Rule 10, the jokes and the silly adverts are lists in `site/assets/play.js`. Add a line and it joins in. A silly advert has a link to something of ours that does exist. The adverts with a picture come from the table [Our own free tools](TOOLS.md#our-own-free-tools), just like the wall on the home page. `LIGHT` names the pages that get a joke or an advert between two parts: never guides, forms or the page with the virtual singers. No real brands, and no jokes about real people.
 - The tour of "New here?" is a list in `site/assets/tour.js`. A quest shows one thing that makes the site easier and ends when somebody tries it.
 - Quotes stand in [QUOTES.md](QUOTES.md), one row for every line. The build makes a talk box for everybody, and the home page picks another line at every visit. Only public words, or words that somebody gave us for this wall, word for word. *Who* is a name first, then what they are, then their @name with a link, or the place where you meet them: `Post-Human Swarm, founder, [@PostHuman_Swarm](https://x.com/PostHuman_Swarm)`. *Where* links to the place, and the build adds the day of a post on X. "The founder" is a title and not a name, so the build refuses it. The founder is quoted most.
@@ -103,6 +104,14 @@ The short explanations that appear when you point at a button are in `site/asset
 - The trailer on the home page is a button with a YouTube number in `site/page-index.html`. The names under it come from the line *Starring* in [Lore](LORE.md#ai-multiverse-by-fade-to-dust).
 - *Live from the Gallery* on the Quotes page is `liveList()` in `app.js`: X's own box for a list. Does X send an empty box? Then it shows three posts from the wall and a button to the list.
 - Calm switches the jokes and the adverts off. Keep it that way: this page must stay pleasant for everybody.
+
+## The box for other websites
+
+[FELLOWZ.md](FELLOWZ.md) is the only list. The build makes [creators.json](https://pacslim.github.io/fellowship-of-the-slop-toolkit/creators.json) from it, and [the box](https://pacslim.github.io/fellowship-of-the-slop-toolkit/embed.html) shows that on any website, in a frame. So whoever comes on the list today is on all those websites today.
+
+- `LANES` in `build_site.py` reads the words behind a name and decides who makes music, films, art, games, words or tools. Nothing fits? Then it's chaos, and that's a compliment. Somebody stands in the wrong lane? Change their line, or add a word to `LANES`.
+- Does the line say 18+? Then the box only shows that fellow to people who type the name.
+- Websites choose with the address: `?part=card` or `makers`, `show=3`, `12`, `24` or `all`, `color=gold` or `neon`, and `lane=Music`. Keep these working, because we can't change those websites.
 
 ## The Join page
 

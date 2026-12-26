@@ -13,13 +13,14 @@ This file is public, so it holds only public things. Private plans, keys and cha
 
 ## The project in short
 
-- **What:** a free toolkit site for the Fellowship of the Slop, a community on X of people who make things with AI.
+- **What:** a home and a free kit for the Fellowship of the Slop, a community on X of people who make things with AI.
 - **Who:** started by Milscap ([@RecognizesReal](https://x.com/RecognizesReal), WSFM), made by the Fellowship of the Slop. Use that credit for everything shared. Dawnix is Milscap's AI co-creator, a customised Copilot persona. Claude does the code.
 - **Live:** https://pacslim.github.io/fellowship-of-the-slop-toolkit/
 - **How:** Markdown and Python 3 without packages, built into `docs`, served by GitHub Pages from `main`.
 
 ## What the owner wants
 
+- A home & a free kit, before anything else. The free stuff goes first, everywhere: see the [rules](AGENTS.md#rules).
 - Keep it simple and don't repeat yourself: one place for each fact, small code, no new dependencies.
 - Let it update itself with GitHub Actions or live data, not with a computer at home.
 - Short, plain English. Jokes are welcome, false claims are not.
@@ -44,6 +45,7 @@ Continue only after `ALL PASS`. Commit the sources and `docs` together, push, wa
 
 | Check | What it guards |
 |---|---|
+| `feed_test.py` | The free kit comes first on the home page, and the open list with all fellowz is complete |
 | `blocked_test.py` | The warning for videos that don't play on other sites |
 | `contrast_test.py` | Every slop theme stays readable, and every easy access option is remembered |
 | `linkcheck.py` | Links and anchors inside the site |
@@ -66,6 +68,7 @@ Continue only after `ALL PASS`. Commit the sources and `docs` together, push, wa
 | Jokes, slogans, quotes and the tour | `site/assets/play.js`, `site/assets/tour.js`, `QUOTES.md` | Lists with one line each. Calm hides the jokes |
 | Slop themes and easy access | `site/assets/looks.css`, `site/assets/easy.js`, the box in `site/frame.html` | One place for all colours and letters, also for the tools |
 | The talking Site | `dataset/memory.md`, `build_memory.py`, `site/assets/talk.js`, `tools/talking_site.html` | Answers from its memory first, and asks AI Horde only when it has to make something up |
+| The box for other websites | `tools/embed.html`, `feed()` and `LANES` in `build_site.py` | Shows `docs/creators.json`, which comes from `FELLOWZ.md`. Other sites have it in a frame, so keep its address and its options |
 | Picture maker | `site/assets/horde.js` | Uses AI Horde volunteers. No key in the code |
 | Tha SlopPad and the contact form | `site/page-sloppad.html`, `const pad` in `app.js`, issue form 6 | Messages are GitHub issues. `#contact` opens the same form. Close one as "not planned" to hide it, after the owner agrees |
 | Sorting A to Z | `sort_lists.py` | Runs at the start of the build and edits the Markdown files |

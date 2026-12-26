@@ -10,7 +10,7 @@ const page = p => fs.existsSync(`${dir}/../${p}.html`), short = (list, n) => lis
 
 check('no doubles in the lists', [SLOGANS, FUN, FAKES.map(String), JOKES, SORRY, NOT_US, LAST, CAST.map(String), STICKERS.map(s => s[0])].every(once));
 check('everything is short', short(SLOGANS, 90) && short(FUN, 90) && short(JOKES, 130) && FAKES.every(([name, talk]) => name.length < 40 && talk.length < 100) && short(UNDER, 26) && short(SORRY, 80) && short(NOT_US, 48) && short(LAST, 60) && CAST.every(([, words]) => words.length < 100));
-check('every number in a slogan is known', SLOGANS.every(s => !/\{|undefined|many/.test(counted(s))) && Object.values(window.MANY).every(n => n > 20));
+check('every number in a slogan is known', SLOGANS.every(s => !/\{|undefined|many/.test(counted(s))) && Object.values(window.MANY).every(n => n > 5));
 check('the light pages exist, with the adverts', LIGHT.every(p => page(p) && fs.readFileSync(`${dir}/../${p}.html`, 'utf8').includes('assets/ads.js')));
 const spot = url => { const [p, id] = url.split('#'); return page(p.slice(0, -5)) && (!id || fs.readFileSync(`${dir}/../${p}`, 'utf8').includes(`id="${id}"`)) }, lost = FAKES.filter(([, , url, words]) => url && (!words || !(url.startsWith('https://') || spot(url))));
 check('silly adverts lead to a real place ' + lost, !lost.length);

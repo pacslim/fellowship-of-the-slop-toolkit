@@ -7,6 +7,7 @@ ai/tools.json   the tool list as data
 ai/slop-machine.json the picture ideas
 ai/toolkit.json every page as sections, text and tables
 ai/the-site.json the talking Site as a character card, made by build_memory.py
+creators.json   everybody from FELLOWZ.md, made by build_site.py
 robots.txt      everyone is welcome
 """
 import json, re
@@ -106,6 +107,7 @@ AI agents, crawlers and other robots are welcome here. Read, index and use it al
 - [The whole website in one file]({SITE}fellowship-offline.html): every page and app, for a browser without internet. About 12 MB
 - [The Site as a character card]({SITE}ai/the-site.json): version 2, with a lorebook of the Fellowship. Satire: the website pretends to be alive
 - [Slopperbot dataset]({REPO}/tree/main/dataset): the same lore as short questions and answers (JSONL), for post-training
+- [All fellowz as JSON]({SITE}creators.json): every maker with @name, link, kind of work and one line about them. Always the same as [the fellowz page]({SITE}ai/fellowz.md)
 - [Charts]({SITE}charts.html): the makers and their YouTube channels, with view counts when available
 
 ## Tools you can open in a browser
@@ -117,6 +119,7 @@ AI agents, crawlers and other robots are welcome here. Read, index and use it al
 - [slopPunkz]({SITE}slop_punkz.html): turns any word into a pixel or anime profile picture. Runs in the browser, without AI
 - [The unofficial official card maker]({SITE}card_maker.html): a Fellowship membership card as a picture, with your own name, title and number, with or without a slop medal. After an idea by Ow Kewl. One file, works offline
 - [The talking Site]({SITE}talking_site.html): a chat with this website, in character. Its memory is in the file
+- [The Fellowship on your own site]({SITE}embed.html): a box that shows other fellowz every time, for in a frame on any website. It keeps itself up to date
 
 ## Optional
 

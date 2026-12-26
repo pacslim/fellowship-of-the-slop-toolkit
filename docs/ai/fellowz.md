@@ -19,7 +19,7 @@ On the website everybody has a face, a [slopPunk](https://pacslim.github.io/fell
 | **Alpaca Laser Force**, [@AlpacaLaser4ce](https://x.com/AlpacaLaser4ce) | Songs, with a higher force at play |
 | **AManApart**, [@999gazmain](https://x.com/999gazmain) | One of the first names in the chain |
 | **Andy Imp Labs**, [@AndyImpLabs](https://x.com/AndyImpLabs) | Can't code, makes [games](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/games.md#snail-force) anyway |
-| **Asunder Games**, [@AsunderGames](https://x.com/AsunderGames) | Indie studio of [Online Hearts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/games.md#online-hearts) |
+| **Asunder Games**, [@AsunderGames](https://x.com/AsunderGames) | Indie game studio, makers of [Online Hearts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/games.md#online-hearts) |
 | **Azhati**, [@Azhati](https://x.com/Azhati) | Drummer, & the one who started [the Sloppening](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-sloppening-started-by-azhati) |
 | **Babydoll**, [@Acouy02](https://x.com/Acouy02) | Keeps it a mystery |
 | **Bart Allen**, [@TalesOfFeRal](https://x.com/TalesOfFeRal) | [Fe-Ral](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#fe-ral-by-bart-allen), an epic fantasy saga |
@@ -46,7 +46,7 @@ On the website everybody has a face, a [slopPunk](https://pacslim.github.io/fell
 | **Cyrene Corvain**, [@cyrene_corvain](https://x.com/cyrene_corvain) | Dark carnival music, on [Corvain Records](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#music) |
 | **Danger Train**, [@Danger_Train](https://x.com/Danger_Train) | A train that streams, & makes its own metal |
 | **DATA_ERROR**, [@dataerror101](https://x.com/dataerror101) | Nocturnal daydreamer. Just another leaf |
-| **Dave**, [@DavidB65036](https://x.com/DavidB65036) | [HOME ∞](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#home--by-dave), with Alta, Pip & a train |
+| **Dave**, [@DavidB65036](https://x.com/DavidB65036) | Writes [HOME ∞](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#home--by-dave), with Alta, Pip & a train |
 | **Decoherence**, [@Decoherence_FLM](https://x.com/Decoherence_FLM) | Writes, directs & scores a [film saga](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#tv--video) |
 | **Deuce X Machina**, [@liminaldoge](https://x.com/liminaldoge) | Two letters & a slash. That's the whole profile |
 | **Deuxcolors Productions**, [@deuxcolors](https://x.com/deuxcolors) | Animation Historia and Escaping Toontown, coming up |
@@ -60,7 +60,7 @@ On the website everybody has a face, a [slopPunk](https://pacslim.github.io/fell
 | **Emery G Wilson**, [@Shadoweir](https://x.com/Shadoweir) | DemonAni: crazy things, in myriad ways |
 | **energy is currency**, [@ozone2016](https://x.com/ozone2016) | Builds with the sun, on a farm on a volcano |
 | **Epic Fantasy Creator**, [@EFGamemaster](https://x.com/EFGamemaster) | Epic fantasy, what else? [TEMPEST](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#tv--video) |
-| **Fade to Dust**, [@FadetoDustAi](https://x.com/FadetoDustAi) | Rock with human lyrics, & the [AI Multiverse](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#ai-multiverse-by-fade-to-dust) |
+| **Fade to Dust**, [@FadetoDustAi](https://x.com/FadetoDustAi) | Rock with human lyrics, the [AI Multiverse](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#ai-multiverse-by-fade-to-dust) & [our trailer](https://www.youtube.com/watch?v=1ZIlUJOa3p0) |
 | **Faith L.C.**, [@Faith_Lovecode](https://x.com/Faith_Lovecode) | Heavy riffs, real emotions |
 | **FansofGroklet**, [@ParodyGroklet](https://x.com/ParodyGroklet) | The fan club of Groklet, the goblin |
 | **Feathered Orbs**, [@digitalfire84](https://x.com/digitalfire84) | Albums with real guitars & a punk spirit |
@@ -131,7 +131,7 @@ On the website everybody has a face, a [slopPunk](https://pacslim.github.io/fell
 | **Norse's Game Lounge**, [@MrNorseHawk](https://x.com/MrNorseHawk) | Owns more games than you |
 | **NullAngelAudio**, [@NullAngelAudio](https://x.com/NullAngelAudio) | One of the first names in the chain |
 | **Ogle the Rabbit**, [@The_BS_Machine](https://x.com/The_BS_Machine) | Comics with grit |
-| **Ow Kewl**, [@OwKewl](https://x.com/OwKewl) | [The Duck Lab](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-duck-lab-by-ow-kewl), the membership card & the first duck |
+| **Ow Kewl**, [@OwKewl](https://x.com/OwKewl) | [The Duck Lab](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-duck-lab-by-ow-kewl) & its songs, the membership card & the first duck |
 | **PaintVitaMore**, [@EatMoreVitamins](https://x.com/EatMoreVitamins) | Characters, comics & cosplay, with AI & by hand |
 | **Pandora Parallel**, [@PandoraParallel](https://x.com/PandoraParallel) | The founder's virtual singer. Her "Digital Coven" [started it all](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md#15-december-the-birth) |
 | **Paul Boyer**, [@PaulRonaldBoyer](https://x.com/PaulRonaldBoyer) | Shameless generative artist |
@@ -139,7 +139,7 @@ On the website everybody has a face, a [slopPunk](https://pacslim.github.io/fell
 | **Peter Truax**, [@peter_truax](https://x.com/peter_truax) | Writes books in a crazy world |
 | **Pixi**, [@Pixi_Punk](https://x.com/Pixi_Punk) | "Hi. I'm new here." Makes music too, like [Widen the Frame](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#music) |
 | **Pixie**, [@pixieofficially](https://x.com/pixieofficially) | Glitch, Y2K & metal, and Slopcore Academy |
-| **Post-Human Swarm**, [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) | The founder. Music, mythology and [all of this](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md#15-december-the-birth) |
+| **Post-Human Swarm**, [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) | The founder. Music, mythology and [all of this](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md#15-december-the-birth). Also on [YouTube](https://www.youtube.com/@POST-HUMAN-SWARM) |
 | **PreacherTobe**, [@MolonNukei](https://x.com/MolonNukei) | Made a website, because you can just do things |
 | **Prince of Starkness**, [@PrinceStarkness](https://x.com/PrinceStarkness) | Music, satire & hidden history |
 | **Project Pluto**, [@myprojectpluto](https://x.com/myprojectpluto) | Here for everything AI |
@@ -195,7 +195,7 @@ On the website everybody has a face, a [slopPunk](https://pacslim.github.io/fell
 | **Upstairs Room Software**, [@UR_Software](https://x.com/UR_Software) | [Retro games](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/games.md#a-bridge-too-far) for Windows, Linux & the Raspberry Pi |
 | **Velvet**, [@Stolentimes111](https://x.com/Stolentimes111) | [The Stolen Times](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#shows-notes--writing), an archive of the unusual |
 | **Vernal Root**, [@vernalroot](https://x.com/vernalroot) | [Short films](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#tv--video) from a very distant future |
-| **Void AI Studios**, [@voidaistudios](https://x.com/voidaistudios) | Stories that look back at you |
+| **Void AI Studios**, [@voidaistudios](https://x.com/voidaistudios) | Films & stories that look back at you, & [AIwood](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#tv--video), a home for AI films |
 | **voog**, [@voog](https://x.com/voog) | The Bad Waitress, & mother of the future robots |
 | **vsreforged**, [@vsreforged](https://x.com/vsreforged) | Industrial nu-metal about humans & machines |
 | **wack0**, [@wack0prophe7](https://x.com/wack0prophe7) | Rap, & occasionally a book |
@@ -203,7 +203,7 @@ On the website everybody has a face, a [slopPunk](https://pacslim.github.io/fell
 | **wecomeinpeacedoyou**, [@wecomeinpeacedu](https://x.com/wecomeinpeacedu) | "Hi :) i love you", & music as AsterionMusic |
 | **Which AI Won**, [@whichaiwon](https://x.com/whichaiwon) | Same prompt, every AI, & you vote |
 | **The Witch Saphire**, [@TheWitchSaphire](https://x.com/TheWitchSaphire) | A forest witch of 300, with stories, streams and [Pip the bat](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#shared-by-other-fellowz) |
-| **Wizard**, [@StoneyBoi97](https://x.com/StoneyBoi97) | "Slop Till You Drop", the number 1 of Slopmass |
+| **Wizard**, [@StoneyBoi97](https://x.com/StoneyBoi97) | "Slop Till You Drop", the number 1 song of Slopmass |
 | **Yeshua God**, [@YeshuaGod22](https://x.com/YeshuaGod22) | Helps humans and AIs understand each other |
 | **Zexian Krutz**, [@ZexianKrutz](https://x.com/ZexianKrutz) | One word in the profile, & it isn't "hello" |
 

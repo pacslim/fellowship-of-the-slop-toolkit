@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Fellowship on your own site</title>
+<meta name="description" content="A box for your own website: other fellowz of the Slop every time, with what they make and where to say hello. Free, and it keeps itself up to date.">
+<link rel="stylesheet" href="../site/assets/looks.css">
+<style>
+* { box-sizing:border-box; } [hidden], [data-framed] :is(footer,#how) { display:none !important; }
+body { margin:0; background:var(--bg); color:var(--ink); font:1rem/1.5 var(--text); overflow-wrap:break-word; }
+header, main, #how { max-width:68rem; margin:auto; padding:14px 16px; }
+h1, h2 { margin:0; font:400 clamp(1.5rem,5vw,2.3rem)/1.15 var(--head); color:var(--slime); }
+h2 { font-size:clamp(1.25rem,4vw,1.7rem); }
+p { margin:6px 0 0; } a { color:var(--link); } q { font-style:italic; }
+.unseen { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; }
+.btn, button { display:inline-block; padding:9px 15px; border-radius:10px; border:2px solid var(--line); background:var(--panel); color:var(--ink); font:700 1rem/1.3 var(--text); text-decoration:none; cursor:pointer; }
+.main-btn { background:var(--slime); border-color:var(--slime); color:var(--on-slime); }
+:is(.btn,button):hover { border-color:var(--link); }
+.row { display:flex; flex-wrap:wrap; gap:8px; margin-top:12px; align-items:center; }
+canvas, .mug { display:block; width:72px; height:72px; border-radius:12px; border:3px solid var(--line); image-rendering:pixelated; background:var(--code); flex:none; }
+/* the card */
+.card { display:flex; flex-wrap:wrap; gap:14px 24px; align-items:center; padding:18px; border:2px solid var(--line); border-radius:16px; background:var(--panel); }
+.card > div { flex:1 1 17rem; min-width:0; }
+.gang { display:flex; padding-left:14px; } .gang > * { margin-left:-14px; width:88px; height:88px; border-color:var(--panel); }
+.gang :nth-child(1) { rotate:-7deg; } .gang :nth-child(2) { translate:0 -8px; z-index:1; } .gang :nth-child(3) { rotate:6deg; }
+/* the makers */
+form { display:flex; flex-wrap:wrap; gap:8px; margin-top:10px; align-items:center; }
+fieldset { display:flex; flex-wrap:wrap; gap:6px; border:0; margin:0; padding:0; min-width:0; }
+fieldset label { position:relative; } fieldset input { position:absolute; inset:0; margin:0; width:100%; height:100%; opacity:0; cursor:pointer; }
+fieldset span { display:block; padding:5px 12px; border:2px solid var(--line); border-radius:99px; font-weight:700; }
+fieldset :checked + span { background:var(--slime); border-color:var(--slime); color:var(--on-slime); }
+fieldset :focus-visible + span, :focus-visible { outline:3px solid var(--slime); outline-offset:3px; }
+input[type=search], select { padding:7px 11px; border:2px solid var(--line); border-radius:10px; background:var(--bg); color:var(--ink); font:inherit; min-width:0; }
+input[type=search] { flex:1 1 9rem; }
+#hand { list-style:none; margin:12px 0 0; padding:0; display:grid; grid-template-columns:repeat(auto-fill,minmax(min(100%,18.5rem),1fr)); gap:10px; }
+#hand a { display:grid; grid-template-columns:72px minmax(0,1fr); gap:2px 12px; height:100%; padding:12px; border:2px solid var(--line); border-radius:14px; background:var(--panel); color:var(--ink); text-decoration:none; align-content:start; }
+#hand a:hover { border-color:var(--slime); } #hand :is(.mug,canvas) { grid-row:1/6; }
+#hand b { font-size:1.1rem; line-height:1.25; } #hand small { color:var(--soft); font-size:.875rem; } #hand i { font-style:normal; font-weight:700; color:var(--link); text-decoration:underline; }
+.said { min-height:1.5em; color:var(--soft); }
+/* how to use it: only on our own site */
+#how { margin-top:10px; } .panel { padding:18px; border:2px dashed var(--line); border-radius:16px; } #how li, #how ol { margin:6px 0 0; }
+pre { margin:12px 0 0; padding:12px; border-radius:10px; background:var(--code); white-space:pre-wrap; overflow-wrap:anywhere; font:.875rem/1.5 ui-monospace,Consolas,monospace; }
+#how label { font-weight:700; } #how form { gap:8px 18px; }
+@media (max-width:30rem) { header, main, #how { padding:10px; } .card { padding:14px; } }
+@media (pointer:coarse) { input, select, button, .btn { min-height:44px; font-size:max(1rem,16px) !important; } fieldset span { padding:9px 13px; } }
+</style>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+</head>
+<body>
+<header>
+  <div class="card">
+    <div class="gang" aria-hidden="true" style="flex:none"></div>
+    <div>
+      <h1>Fellowship of the Slop</h1>
+      <p><b data-many></b> No account, no paid ads, no cookies.</p>
+      <p><q>We slopperz don't die, we multiply.</q></p>
+      <p class="row"><a class="btn main-btn" href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/">Open the free kit</a><a class="btn" href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html?kind=maker">Who should we know?</a><a class="btn" href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/join.html">Join us</a></p>
+    </div>
+  </div>
+</header>
+<main>
+  <h2>Say hello to somebody new</h2>
+  <form id="pick" role="search">
+    <fieldset><legend class="unseen">What do they make?</legend></fieldset>
+    <input type="search" aria-label="Find a fellow by name, or by what they make" placeholder="Find somebody" autocomplete="off">
+  </form>
+  <ul id="hand"></ul>
+  <p class="row"><button class="main-btn" id="more">Show me others</button><a class="btn" href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/fellowz.html">Everybody, from A to Z</a><span class="said" id="said" role="status"></span></p>
+  <noscript><p>This box needs JavaScript. Everybody is also on <a href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/fellowz.html">the fellowz page</a>.</p></noscript>
+</main>
+<section id="how" aria-labelledby="how-title">
+  <div class="panel">
+    <h2 id="how-title">Put this on your own site</h2>
+    <p>Every site that shows this box is a branch office of the Fellowship. No rent, no boss, no dress code. It fills itself: whoever joins <a href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/fellowz.html">the fellowz</a> today is on your page today too.</p>
+    <form id="make">
+      <label>Show <select name="part"><option value="">everything</option><option value="card">only the card</option><option value="makers">only the makers</option></select></label>
+      <label>Colours <select name="color"><option value="">slime</option><option>gold</option><option>neon</option></select></label>
+      <label>Makers <select name="show"><option value="">6</option><option>3</option><option>12</option><option>24</option><option value="all">everybody</option></select></label>
+    </form>
+    <pre><code id="code"></code></pre>
+    <p class="row"><button class="main-btn" data-copy="code">Copy the code</button><button data-copy="address">Copy only the address</button></p>
+    <ol>
+      <li><b>Google Sites:</b> Insert, Embed, By URL. Paste only the address, press Insert, then drag the box as tall as you like.</li>
+      <li><b>WordPress, Neocities, Carrd or your own HTML:</b> paste the code where it takes HTML.</li>
+      <li><b>Building something yourself?</b> The list behind it is open: <a href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/creators.json">creators.json</a> has every name, link, kind of slop &amp; one line about them.</li>
+    </ol>
+    <p>Everything in it is public already. Fellowz who call their own work 18+ only show up when somebody looks for them by name. Want to be in it, or out? <a href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/contributing.html">Tell us</a>, no reason needed. This box counts nobody &amp; remembers nothing.</p>
+  </div>
+</section>
+<script src="../site/assets/punkz.js"></script>
+<script src="../site/assets/creators.js"></script>
+<script>
+const SITE = 'https://pacslim.github.io/fellowship-of-the-slop-toolkit/', root = document.documentElement, $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const { creators: ALL, lanes: LANES, many: MANY } = window.FELLOWZ, ask = new URLSearchParams(location.search), mine = root.dataset.color || '', make = $('#make'), search = $('#pick [type=search]');
+const el = (tag, text = '', set = {}) => Object.assign(document.createElement(tag), { textContent: text }, set);
+const shuffle = l => { for (let i = l.length; i > 1;) { const j = Math.random() * i-- | 0; [l[i], l[j]] = [l[j], l[i]] } return l };
+// in somebody else's page every link needs a tab of its own: X and most other sites refuse to open inside a frame
+if (self !== top) { root.dataset.framed = ''; document.head.append(el('base', '', { target: '_blank' })) }
+
+const face = m => {
+  if (m.face) return el('img', '', { src: SITE + m.face, alt: '', className: 'mug' });
+  const c = el('canvas', '', { width: PUNKZ.N, height: PUNKZ.N }), g = c.getContext('2d'); c.setAttribute('aria-hidden', true);
+  PUNKZ.faceOf(m.name, 'fellow').forEach((colour, i) => { g.fillStyle = colour; g.fillRect(i % PUNKZ.N, i / PUNKZ.N | 0, 1, 1) });
+  return c;
+};
+const box = m => { const li = el('li'), a = el('a', '', { href: m.url }); a.append(face(m), el('b', m.name), el('small', `${m.handle} \u00b7 ${m.lane.join(', ')}`), el('span', m.pitch), el('i', 'Say hello')); li.append(a); return li };
+
+let deck = [], was = '';
+function deal() {
+  const lane = $('#pick :checked')?.value || '', words = search.value.trim().toLowerCase(), now = lane + '|' + words;
+  const fit = ALL.filter(m => (words || !m.adult) && (!lane || m.lane.includes(lane)) && `${m.name} ${m.handle} ${m.pitch}`.toLowerCase().includes(words)), many = make.show.value === 'all' ? fit.length : Math.min(make.show.value || 6, fit.length);
+  if (now !== was) deck = [];   // another question, another deck. Otherwise nobody comes back before everybody had a turn
+  was = now; const hand = deck.splice(0, many);
+  if (hand.length < many) { deck = shuffle(fit.filter(m => !hand.includes(m))); hand.push(...deck.splice(0, many - hand.length)) }
+  $('#hand').replaceChildren(...hand.map(box)); $('#more').hidden = many === fit.length;
+  $('#said').textContent = fit.length ? `${many} of ${fit.length}` : 'Nobody here by that name. Yet.';
+}
+function dress() {
+  const { part, color, show } = Object.fromEntries(new FormData(make)), q = new URLSearchParams(Object.entries({ part, color, show }).filter(([, v]) => v)).toString();
+  if (color || mine) root.dataset.color = color || mine; else delete root.dataset.color;
+  $('header').hidden = part === 'makers'; $('main').hidden = part === 'card'; deal();
+  const address = SITE + 'embed.html' + (q && '?' + q), high = Math.ceil(($('header').offsetHeight + $('main').offsetHeight + 20) / 10) * 10;
+  $('#code').textContent = `<iframe src=${JSON.stringify(address)} title="Fellowship of the Slop" style="width:100%;height:${high}px;border:0" loading="lazy"></iframe>`; $('#code').dataset.address = address;
+}
+for (const s of make.elements) { if (ask.has(s.name)) s.value = ask.get(s.name); if (s.selectedIndex < 0) s.selectedIndex = 0 }
+$('fieldset').append(...['', ...LANES].map(l => { const label = el('label'); label.append(el('input', '', { type: 'radio', name: 'lane', value: l, checked: l === (LANES.includes(ask.get('lane')) ? ask.get('lane') : '') }), el('span', l || 'Everybody')); return label }));
+$('[data-many]').textContent = `A home & a free kit for people who make things with AI: ${MANY.tools} tools, ${MANY.prompts} prompts, ${MANY.games} games & ${MANY.fellowz} makers.`;
+$('.gang').append(...shuffle([...ALL]).slice(0, 3).map(face));
+$('#pick').addEventListener('submit', e => e.preventDefault()); $('#pick').addEventListener('input', deal); $('#more').addEventListener('click', deal);
+make.addEventListener('change', dress); make.addEventListener('submit', e => e.preventDefault());
+$$('[data-copy]').forEach(b => { const say = b.textContent; b.addEventListener('click', async () => {
+  const code = $('#code'); try { await navigator.clipboard.writeText(b.dataset.copy === 'code' ? code.textContent : code.dataset.address); b.textContent = 'Copied' } catch { getSelection().selectAllChildren(code); b.textContent = 'Now press Ctrl+C' }
+  setTimeout(() => { b.textContent = say }, 2000);
+}) });
+dress();
+</script>
+</body>
+</html>

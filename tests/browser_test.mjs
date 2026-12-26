@@ -50,6 +50,20 @@ async function card() {
   check('and it asks nothing from the internet', !p.asked.some(u => /^https?:/.test(u)) && !p.log.length, [...p.asked.filter(u => /^https?:/.test(u)), ...p.log].slice(0, 5).join(' | '));
   fs.rmSync(dir, { recursive: true, force: true });
 }
+// the box for other sites: on its own page it explains itself, and in a frame only the fellowz are left
+async function branch() {
+  const p = await B.page(), names = (at = '') => p.js(`[...${at || 'document'}.querySelectorAll('#hand b')].map(b => b.textContent).join()`);
+  await p.go('embed.html'); const first = await names(); await p.js(click('#more')); const next = await names();
+  check('the box shows six fellowz, and then six others', first.split(',').length > 5 && !first.split(',').some(n => next.split(',').includes(n)), first + ' / ' + next);
+  await p.js(click('[value=Music]')); check('a button picks what they make', await p.js("[...document.querySelectorAll('#hand small')].every(s => /Music/.test(s.textContent))"));
+  await p.js(type('#pick [type=search]', 'zzzz')); check('and it says so when nobody fits', await p.js("!document.querySelector('#hand li') && /Nobody/.test(document.querySelector('#said').textContent)"));
+  await p.js("document.querySelector('#make').part.value = 'makers'; document.querySelector('#make').show.value = '12'; document.querySelector('#make').dispatchEvent(new Event('change'))");
+  check('the code follows your choice', /embed\.html\?part=makers&show=12"/.test(await p.js("document.querySelector('#code').textContent")));
+  await p.go('index.html'); await p.js("document.body.append(Object.assign(document.createElement('iframe'), { id: 'box', src: 'embed.html?part=makers&show=3&color=gold' }))");
+  const inside = "document.querySelector('#box').contentDocument", ok = await p.until(`${inside}?.querySelectorAll('#hand li').length === 3`);
+  check('in a frame it is only the fellowz, in the colour you asked for', ok && await p.js(`(d => ['header', 'footer', '#how'].every(s => getComputedStyle(d.querySelector(s)).display === 'none') && d.documentElement.dataset.color === 'gold' && d.querySelector('base').target === '_blank')(${inside})`));
+  check('no script trips over it', !p.log.length, p.log.slice(0, 3).join(' | '));
+}
 async function offline() {
   const p = await B.page(), bad = [], low = [];
   await p.go(pathToFileURL(`${DOCS}/fellowship-offline.html`).href);
@@ -66,5 +80,5 @@ async function offline() {
   const out = [...new Set(p.asked.filter(u => /^https?:/.test(u) && !/\/data\/charts\.json$|\/issues\?state=all/.test(u)))];   // the numbers of the charts and the messages of the SlopPad are live
   check('it asks nothing else from the internet', !out.length && !broken, out.slice(0, 5));
 }
-try { await Promise.all([onPhone(), tour(), card(), offline()]) } catch (e) { check('the browser test itself', false, e.stack) } finally { await B.close() }
+try { await Promise.all([onPhone(), tour(), card(), branch(), offline()]) } catch (e) { check('the browser test itself', false, e.stack) } finally { await B.close() }
 process.exit(failed ? 1 : 0);

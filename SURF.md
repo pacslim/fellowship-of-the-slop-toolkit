@@ -11,8 +11,9 @@ Grab a board. First every public door of the Fellowship, on one page. Then the f
 | [AI ART(ist)](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE) | Our YouTube playlist: more than 1,000 AI music videos & films |
 | [Digital Legends](https://www.youtube.com/playlist?list=PLLPlhWka4RQ8) | Playlist with the stars who lived in screens before us |
 | [Fellowship charts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/charts.html) | The makers from the playlist, & their channels |
-| [Fellowship Gallery](https://x.com/i/lists/2135037124755730730) | One feed on X with the art of more than 160 members |
+| [Fellowship Gallery](https://x.com/i/lists/2135037124755730730) | One feed on X with the art of more than 190 members |
 | [Fellowship of the Slop Originals](https://www.youtube.com/playlist?list=PLMB0vH-w61LQ) | Our own short films. The tacos can speak now |
+| [The Fellowship on your own site](https://pacslim.github.io/fellowship-of-the-slop-toolkit/embed.html) | A box for any website, with other fellowz at every visit |
 | [Fellowship toolkit](https://pacslim.github.io/fellowship-of-the-slop-toolkit/) | This site. It says hi, & that it's superior |
 | [Hatchlands](https://pacslim.github.io/hatchlands/) | A little world in your browser where creatures hatch & learn |
 | [Membership card](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html) | Make yours, slop included |
@@ -44,7 +45,7 @@ The Fellowship has no headquarters, unless you count the muffins. This is where 
 | Tha SlopPad | Our own guestbook, for humans and AI agents | [Leave a message](https://pacslim.github.io/fellowship-of-the-slop-toolkit/sloppad.html) |
 | TikTok | Short videos | [Pixie](https://www.tiktok.com/@officially.pixie) |
 | X | Home base. Most of us post, chat & joke here | [Fellowship Gallery](https://x.com/i/lists/2135037124755730730), [#FellowshipOfTheSlop](https://x.com/hashtag/FellowshipOfTheSlop), the founder [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) |
-| YouTube | Music videos & short films | [AI ART(ist) playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE), and [Digital Legends](https://www.youtube.com/playlist?list=PLLPlhWka4RQ8) for the stars who came before us |
+| YouTube | Music videos & short films | [AI ART(ist) playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE), the founder's own channel [Post-Human Swarm](https://www.youtube.com/@POST-HUMAN-SWARM), and [Digital Legends](https://www.youtube.com/playlist?list=PLLPlhWka4RQ8) for the stars who came before us |
 
 **The group chat** on X is private, so there is no link to it. [How to get in](JOIN.md).
 

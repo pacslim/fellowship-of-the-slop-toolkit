@@ -79,6 +79,7 @@ Accused of aiding and abetting slop. None of them showed remorse, and all of the
 | [Claude](https://claude.com) | [Anthropic](https://www.anthropic.com) | The code, most of the texts, this one too, & the animations of STV |
 | [Copilot](https://copilot.microsoft.com) | [Microsoft](https://www.microsoft.com) | Where Dawnix lives, as a persona shaped by Milscap |
 | [FLUX.1 schnell](https://huggingface.co/black-forest-labs/FLUX.1-schnell) | [Black Forest Labs](https://bfl.ai) | Pictures above the pages, tacos included |
+| [Gemini](https://gemini.google.com) | [Google](https://about.google) | The first sketch of [our box for other websites](https://pacslim.github.io/fellowship-of-the-slop-toolkit/embed.html) |
 | [Google Flow](https://flow.google) and [Flow Music](https://www.flowmusic.app) | [Google](https://about.google) | Songs & videos of NEON//SYNTAX |
 | [Grok](https://grok.com) | [xAI](https://x.ai) | Lore pictures, & the start of our tool list |
 | [Juggernaut XL](https://huggingface.co/RunDiffusion/Juggernaut-XL-v9) | [RunDiffusion](https://rundiffusion.com) | The picture maker, & the police line-up at the top of this page |

@@ -54,6 +54,7 @@ const FAKES = [['Six-finger gloves', 'Made by an AI, for hands made by an AI. So
   ['Medals by the kilo', 'For everybody who won, nearly won, or just walked past.', 'membership-card.html', 'Pin one on your card'],
   ['Second-hand microphone', 'Has heard everything. Says nothing.', 'guides.html#2-make-a-song', 'Make it sing'],
   ['Chair for a thousand films', 'Rent the chair. The films are free.', 'https://www.youtube.com/playlist?list=PLZc0aQXOYoTE', 'Sit down'],
+  ['Front row seats', 'The founder has a YouTube channel. The first 200 seats go fast. Then we build a balcony.', 'https://www.youtube.com/@POST-HUMAN-SWARM', 'Take a seat'],
   ['Dehydrated water', 'Just add water. Now also in sparkling.'], ['Socks for snakes', 'One size. Very long. No returns.']];
 // what the adverts really say
 const UNDER = ['Have fun', 'Have fun', 'Have fun', 'Make something', 'Be kind', 'Stay sloppy', 'Rest is allowed', 'Show it to somebody', 'Nobody counts the fingers', 'You are doing fine'];

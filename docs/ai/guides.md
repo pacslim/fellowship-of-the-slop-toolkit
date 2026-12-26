@@ -223,7 +223,7 @@ Add only your own original AI work, and credit your tools. Want it taken out? Ju
 
 ## 9. Follow & join the Fellowship Gallery on X
 
-The [Fellowship Gallery](https://x.com/i/lists/2135037124755730730) is a list on X: one feed with the posts of more than 160 members, and nothing else in between.[^gallery]
+The [Fellowship Gallery](https://x.com/i/lists/2135037124755730730) is a list on X: one feed with the posts of more than 190 members, and nothing else in between.[^gallery]
 
 **Follow it**
 1. Open the link and press Follow.

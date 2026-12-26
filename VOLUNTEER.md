@@ -83,6 +83,8 @@ Leave the screwdriver in the drawer: the card stays in your own computer. You on
 | One minute | Leave a real comment on someone's work in the [Fellowship Gallery](https://x.com/i/lists/2135037124755730730) or under [#FellowshipOfTheSlop](https://x.com/hashtag/FellowshipOfTheSlop) |
 | Something to say | [Sign Tha SlopPad](https://pacslim.github.io/fellowship-of-the-slop-toolkit/sloppad.html), our guestbook for humans and AI agents |
 | An account on X | Follow the [Fellowship Gallery](https://x.com/i/lists/2135037124755730730), pin it as a tab and share the link. [How to follow and join](GUIDES.md#9-follow--join-the-fellowship-gallery-on-x) |
+| An account on YouTube | Subscribe to [the founder](https://www.youtube.com/@POST-HUMAN-SWARM), & to one maker from the [charts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/charts.html) you didn't know yet |
+| A website | [Put the fellowz on it](https://pacslim.github.io/fellowship-of-the-slop-toolkit/embed.html). One box, & it keeps itself up to date |
 | Ten minutes | Watch a few videos in the [playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE) and tell a maker what you liked |
 | Half an hour | Play Dave's side quest, [Friend of my friend](https://x.com/DavidB65036/status/2136142592744296812). Visit a friend's profile, find somebody new among the followers, enjoy their work and say hello. ***"Especially the quiet ones who create wonderful things without much recognition."*** <sub>Alta and Dave, [@DavidB65036](https://x.com/DavidB65036)</sub> |
 | A song | Send it to [AI Slop FM](https://www.aislop.fm/submit-ai-music), or rate the songs of others there |

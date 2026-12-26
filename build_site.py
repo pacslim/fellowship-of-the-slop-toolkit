@@ -99,6 +99,8 @@ ICONS = {
     "submit": "M4 13v7h16v-7M12 3v11M8 10l4 4 4-4",
     "sloppad": "M4 3h16v18H4zM8 8h8M8 12h8M8 16h4",
     "tv": "M4 8h16v12H4zM8 3l4 5 4-5M8 12v2M13 12v2M8 17h6M17 12v.01M17 15v.01",
+    "machine": "M4 3h13v18H4zM7 6h7v5H7zM7 15h7M17 13h3V7M20 5v.01",
+    "play": "M3 5h18v14H3zM10 9v6l5-3z",
     "dice": "M4 4h16v16H4zM8 8v.01M16 8v.01M12 12v.01M8 16v.01M16 16v.01",
     "card": "M3 5h18v14H3zM6 9h5v6H6zM14 9h4M14 13h4",
     "search": "M10 4a6 6 0 1 0 0 12 6 6 0 0 0 0-12zM15 15l6 6",
@@ -297,10 +299,36 @@ def mug(name, kind="fellow", pic="", plate=True):
     return f'<a class="claim" href="{attr(to)}">{face}<span>Claim it<span class="unseen">, the face of {html.escape(name)}</span></span></a>'
 
 
+FELLOW = re.compile(r"^\| \*\*(.+?)\*\*, \[(@\w+)\]\((https://x\.com/\w+)\) \| (.+) \|$", re.M)
+# what somebody makes, read from their own line on the fellowz page. Whoever fits nowhere is Chaos
+LANES = {
+    "Music": r"music|songs?|sing|singer|albums?|band|radio|DJ|raps?|lyrics?|tunes?|riffs|metal|EDM|rock|bass|trance|drummer|genre|mastering|hymns|vocals|horror pop|cyberpop|scores",
+    "Film": r"films?|videos?|movies?|cinema|animation|series|trailer|S?TV|AI Studios|streams|VTuber|YouTube|skits|directs",
+    "Art": r"art|artist|pictures?|drawing|draws|paints|sculpts|visuals?|graphics?|comics?|characters?|prompts?|wallpapers|crafts|cosplay",
+    "Games": r"games?|RPG|arena|arcade",
+    "Words": r"writes|poet|poems|poetry|books?(?! covers)|novels?|stories|story|chapters|philosophy|ethics|satire|saga|fantasy|diary|archive|podcast|explained|builds worlds",
+    "Tools": r"tools?|toolkit|apps?|software|website|agents?|hacker|skills|builds(?! worlds)|card",
+}
+
+
+def lanes(text):
+    return [lane for lane, words in LANES.items() if re.search(rf"\b(?:{words})\b", text, re.I)] or ["Chaos"]
+
+
+def feed():
+    """The open list with everybody from FELLOWZ.md, for creators.json and for the box that other sites show (tools/embed.html)."""
+    day = re.search(r"^## (\d+ \w+ \d{4})$", (ROOT / "CHANGELOG.md").read_text("utf-8"), re.M)[1]
+    one = lambda name, tag, to, what: {"name": name, "handle": tag, "url": to, "lane": lanes(plain(what)), "pitch": plain(what), "page": f"{SITE}fellowz.html#{slug(name)}"} | ({"adult": True} if "18+" in what else {}) | ({"face": pic} if (ROOT / (pic := f"images/face-{slug(name)}.png")).exists() else {})
+    return {"network": "Fellowship of the Slop", "phase": 2, "about": "Everybody from the Fellowship Gallery and our hashtag, with what they make. All of it is public. Show it wherever you like.",
+            "canonical_url": SITE, "box": SITE + "embed.html", "add_or_remove": SITE + "contributing.html", "hashtags": ["#FellowshipOfTheSlop", "#PromoteOthers"],
+            "credit": "The Fellowship was started on X by @PostHuman_Swarm. The toolkit was started by Milscap, and is made by the Fellowship of the Slop.",
+            "updated": datetime.datetime.strptime(day, "%d %B %Y").date().isoformat(), "lanes": [*LANES, "Chaos"], "creators": [one(*row) for row in FELLOW.findall((ROOT / "FELLOWZ.md").read_text("utf-8"))]}
+
+
 def fellowz(lines):
     """The wall with everybody: the table of FELLOWZ.md, with a face for everyone."""
     said = {p["to"].lower(): p["id"] for p in quotes()}
-    for name, tag, to, what in re.findall(r"^\| \*\*(.+?)\*\*, \[(@\w+)\]\((https://x\.com/\w+)\) \| (.+) \|$", "\n".join(lines), re.M):
+    for name, tag, to, what in FELLOW.findall("\n".join(lines)):
         wall = f' <a class="small" href="quotes.html#{said[to.lower()]}">Quoted</a>' if to.lower() in said else ""
         pic = f"images/face-{slug(name)}.png"
         yield slug(name), name, f"{tag} \u00b7 {plain(what)}", f'<div class="say fellow">{mug(name, pic=pic if (ROOT / pic).exists() else "")}<h3 class="who" id="{slug(name)}">{html.escape(name)} <small><a href="{to}">{tag}</a></small></h3><div><p>{inline(what)}{wall}</p></div></div>'
@@ -334,9 +362,9 @@ def cast():
 
 
 def numbers():
-    """How much there is, for the slogans in play.js and for the Site itself."""
+    """How much there is: {{n:tools}} on the hand-made pages, {tools} in the slogans of play.js and in the Site's memory."""
     own = {f.stem[5:] for f in (ROOT / "site").glob("page-*.html")} - {"vault", "404"}
-    return {"tools": len(rows("TOOLS.md")), "prompts": (ROOT / "PROMPTS.md").read_text("utf-8").count("\n```") // 2, "quotes": sum(len(p["lines"]) for p in quotes()), "fellowz": len(rows("FELLOWZ.md")), "games": len(rows("GAMES.md")), "pages": len(PAGES) + len(own) + len(list((ROOT / "tools").glob("*.html")))}
+    return {"tools": len(rows("TOOLS.md")), "prompts": (ROOT / "PROMPTS.md").read_text("utf-8").count("\n```") // 2, "quotes": sum(len(p["lines"]) for p in quotes()), "fellowz": len(rows("FELLOWZ.md")), "games": len(rows("GAMES.md")), "guides": len(re.findall(r"(?m)^## \d", (ROOT / "GUIDES.md").read_text("utf-8"))), "apps": len(list(ads())), "pages": len(PAGES) + len(own) + len(list((ROOT / "tools").glob("*.html")))}
 
 
 def ads():
@@ -548,17 +576,21 @@ def main():
         edit = f'<p class="edit"><a href="{REPO}/blob/main/{md}">See this page on GitHub</a></p>'
         frame(page, name + " · Fellowship of the Slop", desc, f'<article class="doc">{body}{edit}</article>')
     born = next({**p, "lines": p["lines"][:1]} for p in quotes() if p["what"].startswith("founder"))  # the box on the home page, before play.js takes another one
+    count = numbers()
     for f in sorted((ROOT / "site").glob("page-*.html"), key=lambda f: f.name):
         page = f.stem[5:]
         first, body = f.read_text("utf-8").split("\n", 1)
         title, desc = first.strip("<!-> ").split(" | ")
         body = body.replace("{{FIRST}}", html.escape(WINNER.get("name", ""))).replace("{{FIRST_TEXT}}", f'First opened by {html.escape(WINNER["name"])} on {html.escape(WINNER["date"])}. <a href="lore.html#{slug(VAULT_LORE)}">Read all about it</a>.' if WINNER else "Nobody has opened it yet. The first one gets into our Lore, our History and the news.")
         body = body.replace("{{VAULT}}", (ROOT / "site" / "vault.json").read_text("utf-8").strip()).replace("{{PLAYLIST}}", PLAYLIST).replace("{{REPO}}", REPO).replace("{{QUOTE}}", box(born, "p")).replace("{{CAST}}", cast()).replace("{{ADS}}", "\n    ".join(f"<li>{ad(*a)}</li>" for a in ads()))
+        body = re.sub(r"\{\{n:(\w+)\}\}", lambda m: str(count[m[1]]), body)
         if page not in ("vault", "404"):
             index.append([page, "", title.split(" · ")[0], desc])
         frame(page, title, desc, body)
-    count = numbers()
     build_memory.main(count, index)
+    everybody = feed()
+    save(OUT / "creators.json", json.dumps(everybody, ensure_ascii=False, indent=1) + "\n")
+    save(OUT / "assets" / "creators.js", "window.FELLOWZ=" + js_json({k: everybody[k] for k in ("creators", "lanes")} | {"many": count}) + ";\n")
     for f in sorted((ROOT / "tools").glob("*.html"), key=lambda f: f.name):
         # shared scripts and styles go inside, so every tool stays one file
         page = re.sub(r'<script src="\.\./site/assets/([\w.-]+)"></script>', lambda m: "<script>\n" + (OUT / "assets" / m[1]).read_text("utf-8") + "</script>", f.read_text("utf-8"))

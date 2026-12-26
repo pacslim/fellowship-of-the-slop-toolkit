@@ -24,13 +24,14 @@ AI agents, crawlers and other robots are welcome here. Read, index and use it al
 
 ## Data
 
-- [All tools as JSON](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.json): 159 tools and places with category, link, use and cost
+- [All tools as JSON](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.json): 160 tools and places with category, link, use and cost
 - [All pages as JSON](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/toolkit.json): sections, text and tables
 - [Slop machine ideas as JSON](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/slop-machine.json): four lists, pick one of each
 - [Everything in one text file](https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms-full.txt)
 - [The whole website in one file](https://pacslim.github.io/fellowship-of-the-slop-toolkit/fellowship-offline.html): every page and app, for a browser without internet. About 12 MB
 - [The Site as a character card](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/the-site.json): version 2, with a lorebook of the Fellowship. Satire: the website pretends to be alive
 - [Slopperbot dataset](https://github.com/pacslim/fellowship-of-the-slop-toolkit/tree/main/dataset): the same lore as short questions and answers (JSONL), for post-training
+- [All fellowz as JSON](https://pacslim.github.io/fellowship-of-the-slop-toolkit/creators.json): every maker with @name, link, kind of work and one line about them. Always the same as [the fellowz page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/fellowz.md)
 - [Charts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/charts.html): the makers and their YouTube channels, with view counts when available
 
 ## Tools you can open in a browser
@@ -42,6 +43,7 @@ AI agents, crawlers and other robots are welcome here. Read, index and use it al
 - [slopPunkz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html): turns any word into a pixel or anime profile picture. Runs in the browser, without AI
 - [The unofficial official card maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/card_maker.html): a Fellowship membership card as a picture, with your own name, title and number, with or without a slop medal. After an idea by Ow Kewl. One file, works offline
 - [The talking Site](https://pacslim.github.io/fellowship-of-the-slop-toolkit/talking_site.html): a chat with this website, in character. Its memory is in the file
+- [The Fellowship on your own site](https://pacslim.github.io/fellowship-of-the-slop-toolkit/embed.html): a box that shows other fellowz every time, for in a frame on any website. It keeps itself up to date
 
 ## Optional
 
