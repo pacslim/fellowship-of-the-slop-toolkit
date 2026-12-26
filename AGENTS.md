@@ -16,7 +16,7 @@ Taking over the work? Read [HANDOVER.md](HANDOVER.md) after this file, and updat
 | `tools/` | Tools that run in the browser, one HTML file each |
 | `charts/makers.json` | The makers in the charts |
 | `dataset/` | `memory.md` is everything the talking Site knows. `build_memory.py` makes the chat, the character card and the dataset from it |
-| `tests/` | The checks. `python tests/run.py` builds the site and runs them all |
+| `tests/` | The checks. `python tests/run.py` builds the site and runs them all. `python tests/ai_audit.py models` tests what AIs see, and writes [AUDIT.md](AUDIT.md) |
 | `docs/` | The finished website. **Never edit this by hand**, it is built |
 
 ## Build and check

@@ -162,7 +162,7 @@ dialog form{display:flex;gap:.6rem}
 :is(.lists,.ads) img{border-radius:12px;width:100%;margin-bottom:.7rem}
 :is(.lists,.ads) b{display:block;color:var(--link);font-size:1.2rem;text-decoration:underline;text-underline-offset:.2em}
 :is(.lists,.ads) a:hover b{text-decoration-thickness:2px}
-.ads{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(11.5rem,45%),1fr));gap:1.5rem 1.3rem;list-style:none;padding:0;margin:1rem 0 2.5rem}
+.ads{display:grid;grid-template-columns:repeat(auto-fill,minmax(max(min(11.5rem,45%),22%),1fr));gap:1.5rem 1.3rem;list-style:none;padding:0;margin:1rem 0 2.5rem}
 .ads img{aspect-ratio:3/2;object-fit:cover}
 .ads span{font-size:.95rem}
 .faces{display:flex;flex-wrap:wrap;gap:.7rem}.faces img{width:6rem;height:6rem;border-radius:14px}
