@@ -2,6 +2,12 @@
 
 What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE), newest first. Small fixes are in the [list of commits](https://github.com/pacslim/fellowship-of-the-slop-toolkit/commits/main).
 
+## 27 December 2026
+
+### On the site
+
+- **Midnight news:** two short films by Zavtra are in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#tv--video), & the founder says to remember that name. And Ravens Of Oz has a flag now, made by BearClaw. Both are in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).
+
 ## 26 December 2026
 
 ### On the site

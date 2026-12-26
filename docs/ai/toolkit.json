@@ -5819,6 +5819,25 @@
           "url": "https://x.com/SilkyWingAI"
          }
         ]
+       },
+       {
+        "Project": "Zavtra's post-Soviet world",
+        "By": "Zavtra, @3ABTRA",
+        "What it is": "Short films from an alternate, dystopian world. One came out on 25 December, \"Rescue operation\" a day later.",
+        "links": [
+         {
+          "text": "Zavtra's post-Soviet world",
+          "url": "https://x.com/3ABTRA/status/2136905695346008559"
+         },
+         {
+          "text": "@3ABTRA",
+          "url": "https://x.com/3ABTRA"
+         },
+         {
+          "text": "One",
+          "url": "https://x.com/3ABTRA/status/2136476338416762920"
+         }
+        ]
        }
       ]
      ]
@@ -14470,6 +14489,29 @@
        },
        {
         "Date": "26 Dec",
+        "What happened": "Zavtra, @3ABTRA, publishes \"Rescue operation\" at 19:23, a film of 70 seconds from an alternate post-Soviet world. The founder shares it at 22:09: \"REMEMBER THIS NAME.\" @PostHuman_Swarm",
+        "Source": "the film, the founder",
+        "links": [
+         {
+          "text": "@3ABTRA",
+          "url": "https://x.com/3ABTRA"
+         },
+         {
+          "text": "@PostHuman_Swarm",
+          "url": "https://x.com/PostHuman_Swarm"
+         },
+         {
+          "text": "the film",
+          "url": "https://x.com/3ABTRA/status/2136905695346008559"
+         },
+         {
+          "text": "the founder",
+          "url": "https://x.com/PostHuman_Swarm/status/2136947546094498065"
+         }
+        ]
+       },
+       {
+        "Date": "26 Dec",
         "What happened": "AethrMusik makes AethrFest three nights long, from 27 to 29 December, because so many music videos were sent in: 90 artists. \"Many of our community members on on this list!\" Sara Seraphine, @Seraphinesongs, at 19:32",
         "Source": "post, AethrFest",
         "links": [
@@ -14529,6 +14571,21 @@
          {
           "text": "post",
           "url": "https://x.com/TalesOfFeRal/status/2136918989615841485"
+         }
+        ]
+       },
+       {
+        "Date": "26 Dec",
+        "What happened": "@BearClaw2004 made a flag for Ravens Of Oz. Mila Skye says thank you in public at 21:12",
+        "Source": "post",
+        "links": [
+         {
+          "text": "@BearClaw2004",
+          "url": "https://x.com/BearClaw2004"
+         },
+         {
+          "text": "post",
+          "url": "https://x.com/MilaSkye4278/status/2136933072310546603"
          }
         ]
        },
@@ -16185,6 +16242,18 @@
      "heading": "Updates",
      "level": 1,
      "text": "What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE), newest first. Small fixes are in the [list of commits](https://github.com/pacslim/fellowship-of-the-slop-toolkit/commits/main).",
+     "tables": []
+    },
+    {
+     "heading": "27 December 2026",
+     "level": 2,
+     "text": "",
+     "tables": []
+    },
+    {
+     "heading": "On the site",
+     "level": 3,
+     "text": "- **Midnight news:** two short films by Zavtra are in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#tv--video), & the founder says to remember that name. And Ravens Of Oz has a flag now, made by BearClaw. Both are in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).",
      "tables": []
     },
     {

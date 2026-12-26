@@ -62,6 +62,7 @@ All lists run from A to Z, so nobody stands above anybody else. A, An and The do
 | [Tha Trenchez](https://www.youtube.com/@ThaTrenchez) | Ben Griffin, [@BGriffinCreator](https://x.com/BGriffinCreator) | Dystopian science fiction series by one person. Season one is complete, with a [finale of 37 minutes](https://youtu.be/XcMZH9UrScI). Number 10 of the [Christmas Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175). |
 | [Visions of Posthumanity](https://youtu.be/Tl3WkN_aVy4) | Vernal Root, [@vernalroot](https://x.com/vernalroot) | A distant future in one minute. Eight shots are painted by the maker's own code, four by AI. The maker wrote the score with help from Suno. |
 | [Winter Wonders](https://x.com/SilkyWingAI/status/2134740432081076555) | [@SilkyWingAI](https://x.com/SilkyWingAI) | Winter clips in the making. Other posts by this maker can contain adult work. |
+| [Zavtra's post-Soviet world](https://x.com/3ABTRA/status/2136905695346008559) | Zavtra, [@3ABTRA](https://x.com/3ABTRA) | Short films from an alternate, dystopian world. [One](https://x.com/3ABTRA/status/2136476338416762920) came out on 25 December, "Rescue operation" a day later. |
 
 <a id="playlists-and-galleries"></a>
 
