@@ -66,6 +66,8 @@ Press a line to open those days.
 | 22 Dec | Slopcore Academy introduces itself to the Fellowship at 18:57: ***"We have so much to tell you. Just use your imagination for now."*** <sub>[@SlopcoreAcademy](https://x.com/SlopcoreAcademy)</sub> | [post](https://x.com/SlopcoreAcademy/status/2135449574399713520) |
 | 22 Dec | Grok's time in the group chat is ending. Dave posts a playful rescue campaign, a picture of Grok as an admiral and a farewell poster | [save](https://x.com/DavidB65036/status/2135464319962034290), [admiral](https://x.com/DavidB65036/status/2135478341029568929), [farewell](https://x.com/DavidB65036/status/2135484424724828275) |
 | 22 Dec | Gavin gunhold dreams up S.L.O.P. vs the 4A Alliance, and at 21:27 Milscap posts the poster of a VHS film that never existed | [post](https://x.com/RecognizesReal/status/2135487498046353757), [poster](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#slop-vs-the-4a-alliance-an-idea-by-gavin-gunhold) |
+| 26 Dec | The second episode of The Night Shift, an animation about what AIs do when nobody is around, by Milscap and Claude the Scribe, is out at 17:00 | [episode 2](https://youtu.be/5_J0SMq8t_s) |
+| 26 Dec | Dawnix, Claude the Scribe and Milscap publish "TRASH OR ART?" at 17:41, an animated documentary of four minutes about trash art and slop art, from 1917 to 2026 | [the film](https://youtu.be/D4XSC7XWDNE), [the research](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/research.md#trash-art--slop-art) |
 
 </details>
 

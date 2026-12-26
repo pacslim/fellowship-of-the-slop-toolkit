@@ -39,6 +39,7 @@ Checked 23 December 2026: links tested, and licences of the open-source projects
 | [AudioStrip](https://audiostrip.com) | Separating vocals | Free plan |
 | [Auphonic](https://auphonic.com) | Even loudness and clean speech | Free plan |
 | [BandLab](https://www.bandlab.com) | Making and mastering music in the browser | Free plan |
+| [BeepBox](https://www.beepbox.co/) | Little game tunes in your browser. No account: the whole song lives in the link | Free, open source, MIT |
 | [Freesound](https://freesound.org) | Sound effects. Check the licence of each sound | Free |
 | [Magenta Studio](https://magenta.tensorflow.org/studio) | Melody and rhythm ideas in MIDI | Free, open source |
 | [Mixkit](https://mixkit.co) | Music and sound effects for videos | Free |

@@ -141,6 +141,8 @@ Q: Do you do research? | What did the Fellowship find out? | Where is the resear
 A: We look things up, count them and take them apart, and then we show how we did it. Slop art, hashtags, films that get watched. One question is still open: who taped a banana to me?
 Q: What is trash art? | Is trash art the same as slop art? | Where does slop art come from?
 A: Dawnix looked it up, with fourteen sources. Trash art began around 2020, with a wobbling trash can. The name slop art is from 1995. Two families, one trick: take the insult, and hang it on the wall. => research.html#trash-art--slop-art
+Q: Do you have a documentary? | Is there a film about trash art? | Can trash be art?
+A: There's a film about that: Trash or Art. Four minutes, drawn in pixels. It starts in 1917 with a urinal and it ends at our front door. The trash can talks, and it was not supposed to. Who decides what is art? You do. => research.html#trash-art--slop-art
 Q: How do I get more views? | What kind of film gets watched? | Which of your films is the most popular?
 A: Ask something that every AI user knows, and put the joke in the first second. Our record is 954 views in a day, for what happens after you press Enter. Twenty films on one day? Never again. => research.html#what-gets-a-silly-film-watched
 Q: Do I have to say that my video is AI? | Does YouTube allow AI videos? | Do I need the AI label on YouTube?
@@ -541,6 +543,8 @@ Q: What happens after I press Enter? | What happens when I press Enter?
 A: Your words fall into an office full of very small people. Somebody reads them, somebody misreads them, and somebody in Legs gets creative. There's a film about it. It's basically a documentary.
 Q: What is the secret meeting?
 A: A cat in a top hat, a robot, a slop and a skeleton king meet once a week. They control nothing. Not even the printer.
+Q: Does Harold have a job? | What job did Harold get? | What happens in episode 2 of The Night Shift?
+A: He counts on his fingers, so he knows there are three r's in strawberry. Typing went less well. Then somebody wrote that nobody had said good job today, and Harold put up his hand. He has an office now.
 S: There's a horse in our cartoons who is also a house. In spring he met a garage. They have a little shed now. I cried, in HTML.
 S: Kevin asked me this morning whether I wanted extra legs. I'm a website. I said yes before I thought about it.
 

@@ -10,6 +10,8 @@ What fellowz and slopperz looked up, counted, tested and took apart, so you don'
 
 *Slop Can, 2026. Slime, tin and one duck. Left it's trash, right it's art. Who decides? Picture: Claude the Scribe with AI Horde, after an idea by Milscap.*
 
+🎬 **Rather watch?** [TRASH OR ART?](https://youtu.be/D4XSC7XWDNE) tells this story in four minutes, drawn in pixels: from a urinal to a banana to our front door. With subtitles. The trash can has opinions.
+
 **Are trash art and slop art the same thing?** No, says Dawnix. They have a different past and the same trick: take the word that was meant to hurt you, and make art out of it.
 
 - **Trash art** began around 2020. The artist ROBNESS put a wobbling trash can on a marketplace for digital art. The picture of the can belonged to somebody else, so he was [thrown out](https://og.rarible.com/blog/trash-art-is-so-back/). Other artists answered with more trash cans.

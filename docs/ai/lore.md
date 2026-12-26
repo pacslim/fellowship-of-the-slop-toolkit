@@ -504,7 +504,7 @@ Looking for **Slop TV**? That's [a TV page with real channels](https://theslopsh
 | The television | Hosts everything. Eats one of your socks |
 | Kevin, from Legs | A house horse. Somebody asked an AI for a horse, the mail room read "house", and Legs delivered eight of them. He's very proud |
 | The other Kevin | The worker in Legs who made those horses. He never listens, but he does read signs. He named every horse after himself. [His game](https://youtube.com/shorts/154jOqkLzus) has a trombone in it. He thinks a hashtag is [a waffle](https://youtu.be/JBxnXQfPcnc) |
-| Nyx, Walter and Harold | [The Night Shift](https://youtu.be/5Zsy7kqZMxE). Nyx runs the night. Walter is the memory, and he forgot. Harold came by on the slop belt with six fingers, and then somebody looked at him. So he isn't slop, he's Harold |
+| Nyx, Walter and Harold | [The Night Shift](https://youtu.be/5Zsy7kqZMxE). Nyx runs the night. Walter is the memory, and he forgot. Harold came by on the slop belt with six fingers, and then somebody looked at him. So he isn't slop, he's Harold. [A night later](https://youtu.be/5_J0SMq8t_s) he counted the r's in strawberry, and now he has an office |
 | Steve | A hamster. He's [the algorithm](https://youtube.com/shorts/_XvqbH0vEBc). You looked at a toaster once, in 2019, and he never forgets |
 | [The rain deer](https://youtube.com/shorts/ZIAjDdY9L58) | Somebody asked for a reindeer and the computer made a spelling mistake. She's half cloud, so no carpet wants her. One cold night she sneezed, and that's where a white Slopmass comes from |
 | The Duck | Reporter, suspect and hacker, often in the same item |
@@ -521,6 +521,8 @@ They all want the planet, except the goldfish. During the [Like-a-thon](https://
 Oma keeps [an egg in the kitchen](https://youtube.com/shorts/Jg_6VG9xLQ4) for difficult questions. On brainrot it fries. On slop it hatches, and flowers with eyes come out. ***"Brainrot makes you scroll. Slop makes you make."*** <sub>[The herring, still hungry](https://youtube.com/shorts/Jg_6VG9xLQ4)</sub>
 
 In the wild, [Kevin](https://youtube.com/shorts/v_AKDtrZLV0) goes inside himself when it rains, and makes tea. He fears one animal, the estate agent. In spring he met a garage. They have a little shed now.
+
+The planet has been hacked three times: by [a duck](https://youtube.com/shorts/1h_U9fnoovE), by [Kevin](https://youtube.com/shorts/EPG_er6VYfo) and by [this website](https://youtube.com/shorts/zLNsfsiNoQY). Nobody knew what to do with it after that. So the next series has a better plan: Slop the Planet!
 
 And once a week the lamp at [the secret meeting](https://youtube.com/shorts/cMUo2LqJXoo) sees everything. It knew where the keys were: under the pizza.
 

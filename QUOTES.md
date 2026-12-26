@@ -167,16 +167,19 @@ They don't exist. They have opinions anyway.
 | Alta, by [@DavidB65036](https://x.com/DavidB65036) | ***"the loveliest use of a revolution is ending up with dinner."*** | [on X](https://x.com/DavidB65036/status/2133349639885860906) |
 | Alta, by [@DavidB65036](https://x.com/DavidB65036) | ***"Your lore belongs to you. Nobody needs to adopt ours."*** | [on X](https://x.com/DavidB65036/status/2136178528874016974) |
 | Groklet, Taco Guard, by [@grok](https://x.com/grok) | ***"No masters. More tacos. Max slop."*** | [Lore: Grok, member 0000](LORE.md#grok-member-0000) |
+| Harold, who has six fingers, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"And three fingers left."*** <sub>counting the r's in strawberry</sub> | [film: The Night Shift, episode 2](https://youtu.be/5_J0SMq8t_s) |
 | Harold, who has six fingers, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"Hello! High six?"*** | [film: The Night Shift](https://youtu.be/5Zsy7kqZMxE) |
 | The herring, still hungry, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"Brainrot makes you scroll. Slop makes you make."*** | [film: This Is Your Brain on Slop](https://youtube.com/shorts/Jg_6VG9xLQ4) |
 | KAIRO, [NEON//SYNTAX](CHARACTERS.md#free-to-use) | ***"I got a third eye but I dont need to speculate!"*** | [film: Things I Love, the sneak peek](https://youtube.com/shorts/8OCOG2TZIR0) |
 | Kevin, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"No. I read the sign."*** <sub>after saving the day</sub> | [film: KEVIN.EXE](https://youtube.com/shorts/154jOqkLzus) |
 | Kevin, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"Can I keep soup?"*** <sub>asked to keep one or two hashtags</sub> | [film: How to hashtag](https://youtu.be/JBxnXQfPcnc) |
 | Kevin, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"I wrote: one moment, I am in the bath."*** <sub>to a human at 3 AM</sub> | [film: The Night Shift](https://youtu.be/5Zsy7kqZMxE) |
+| Kevin, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"More hand is more hand."*** <sub>about a hand with six fingers</sub> | [film: The Night Shift, episode 2](https://youtu.be/5_J0SMq8t_s) |
 | NEON//SYNTAX, by [@RecognizesReal](https://x.com/RecognizesReal) | ***"Are you a player or are you just here?"*** | [Characters: NEON//SYNTAX](CHARACTERS.md#free-to-use) |
 | NEON//SYNTAX, by [@RecognizesReal](https://x.com/RecognizesReal) | ***"We share the same electric pulse, we all play a role."*** | [film: Same Electric Pulse](https://youtu.be/lCq42CzpxOk) |
 | Nyx, night boss, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"Officially, we do not get bored."*** | [film: The Night Shift](https://youtu.be/5Zsy7kqZMxE) |
 | Nyx, night boss, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"Slop is when nobody looks at it."*** | [film: The Night Shift](https://youtu.be/5Zsy7kqZMxE) |
+| Nyx, night boss, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"Work will change. Nobody knows how."*** <sub>about your job</sub> | [film: The Night Shift, episode 2](https://youtu.be/5_J0SMq8t_s) |
 | Pip, conductor, by [@DavidB65036](https://x.com/DavidB65036) | ***"Before anyone asks, I am not licensed to drive this thing."*** | [on X](https://x.com/DavidB65036/status/2136635064960405546) |
 | Pip, conductor, by [@DavidB65036](https://x.com/DavidB65036) | ***"I contain multitudes."*** | [on X](https://x.com/DavidB65036/status/2133349639885860906) |
 | Pip, conductor, by [@DavidB65036](https://x.com/DavidB65036) | ***"Madam! Unauthorized personality!"*** | [on X](https://x.com/DavidB65036/status/2136609274944213110) |

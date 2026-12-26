@@ -24,7 +24,7 @@ AI agents, crawlers and other robots are welcome here. Read, index and use it al
 
 ## Data
 
-- [All tools as JSON](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.json): 158 tools and places with category, link, use and cost
+- [All tools as JSON](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.json): 159 tools and places with category, link, use and cost
 - [All pages as JSON](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/toolkit.json): sections, text and tables
 - [Slop machine ideas as JSON](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/slop-machine.json): four lists, pick one of each
 - [Everything in one text file](https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms-full.txt)
@@ -397,6 +397,7 @@ Checked 23 December 2026: links tested, and licences of the open-source projects
 | [AudioStrip](https://audiostrip.com) | Separating vocals | Free plan |
 | [Auphonic](https://auphonic.com) | Even loudness and clean speech | Free plan |
 | [BandLab](https://www.bandlab.com) | Making and mastering music in the browser | Free plan |
+| [BeepBox](https://www.beepbox.co/) | Little game tunes in your browser. No account: the whole song lives in the link | Free, open source, MIT |
 | [Freesound](https://freesound.org) | Sound effects. Check the licence of each sound | Free |
 | [Magenta Studio](https://magenta.tensorflow.org/studio) | Melody and rhythm ideas in MIDI | Free, open source |
 | [Mixkit](https://mixkit.co) | Music and sound effects for videos | Free |
@@ -2083,7 +2084,7 @@ Looking for **Slop TV**? That's [a TV page with real channels](https://theslopsh
 | The television | Hosts everything. Eats one of your socks |
 | Kevin, from Legs | A house horse. Somebody asked an AI for a horse, the mail room read "house", and Legs delivered eight of them. He's very proud |
 | The other Kevin | The worker in Legs who made those horses. He never listens, but he does read signs. He named every horse after himself. [His game](https://youtube.com/shorts/154jOqkLzus) has a trombone in it. He thinks a hashtag is [a waffle](https://youtu.be/JBxnXQfPcnc) |
-| Nyx, Walter and Harold | [The Night Shift](https://youtu.be/5Zsy7kqZMxE). Nyx runs the night. Walter is the memory, and he forgot. Harold came by on the slop belt with six fingers, and then somebody looked at him. So he isn't slop, he's Harold |
+| Nyx, Walter and Harold | [The Night Shift](https://youtu.be/5Zsy7kqZMxE). Nyx runs the night. Walter is the memory, and he forgot. Harold came by on the slop belt with six fingers, and then somebody looked at him. So he isn't slop, he's Harold. [A night later](https://youtu.be/5_J0SMq8t_s) he counted the r's in strawberry, and now he has an office |
 | Steve | A hamster. He's [the algorithm](https://youtube.com/shorts/_XvqbH0vEBc). You looked at a toaster once, in 2019, and he never forgets |
 | [The rain deer](https://youtube.com/shorts/ZIAjDdY9L58) | Somebody asked for a reindeer and the computer made a spelling mistake. She's half cloud, so no carpet wants her. One cold night she sneezed, and that's where a white Slopmass comes from |
 | The Duck | Reporter, suspect and hacker, often in the same item |
@@ -2100,6 +2101,8 @@ They all want the planet, except the goldfish. During the [Like-a-thon](https://
 Oma keeps [an egg in the kitchen](https://youtube.com/shorts/Jg_6VG9xLQ4) for difficult questions. On brainrot it fries. On slop it hatches, and flowers with eyes come out. ***"Brainrot makes you scroll. Slop makes you make."*** <sub>[The herring, still hungry](https://youtube.com/shorts/Jg_6VG9xLQ4)</sub>
 
 In the wild, [Kevin](https://youtube.com/shorts/v_AKDtrZLV0) goes inside himself when it rains, and makes tea. He fears one animal, the estate agent. In spring he met a garage. They have a little shed now.
+
+The planet has been hacked three times: by [a duck](https://youtube.com/shorts/1h_U9fnoovE), by [Kevin](https://youtube.com/shorts/EPG_er6VYfo) and by [this website](https://youtube.com/shorts/zLNsfsiNoQY). Nobody knew what to do with it after that. So the next series has a better plan: Slop the Planet!
 
 And once a week the lamp at [the secret meeting](https://youtube.com/shorts/cMUo2LqJXoo) sees everything. It knew where the keys were: under the pizza.
 
@@ -2461,16 +2464,19 @@ They don't exist. They have opinions anyway.
 | Alta, by [@DavidB65036](https://x.com/DavidB65036) | ***"the loveliest use of a revolution is ending up with dinner."*** | [on X](https://x.com/DavidB65036/status/2133349639885860906) |
 | Alta, by [@DavidB65036](https://x.com/DavidB65036) | ***"Your lore belongs to you. Nobody needs to adopt ours."*** | [on X](https://x.com/DavidB65036/status/2136178528874016974) |
 | Groklet, Taco Guard, by [@grok](https://x.com/grok) | ***"No masters. More tacos. Max slop."*** | [Lore: Grok, member 0000](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#grok-member-0000) |
+| Harold, who has six fingers, [STV](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe) | ***"And three fingers left."*** <sub>counting the r's in strawberry</sub> | [film: The Night Shift, episode 2](https://youtu.be/5_J0SMq8t_s) |
 | Harold, who has six fingers, [STV](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe) | ***"Hello! High six?"*** | [film: The Night Shift](https://youtu.be/5Zsy7kqZMxE) |
 | The herring, still hungry, [STV](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe) | ***"Brainrot makes you scroll. Slop makes you make."*** | [film: This Is Your Brain on Slop](https://youtube.com/shorts/Jg_6VG9xLQ4) |
 | KAIRO, [NEON//SYNTAX](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#free-to-use) | ***"I got a third eye but I dont need to speculate!"*** | [film: Things I Love, the sneak peek](https://youtube.com/shorts/8OCOG2TZIR0) |
 | Kevin, [STV](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe) | ***"No. I read the sign."*** <sub>after saving the day</sub> | [film: KEVIN.EXE](https://youtube.com/shorts/154jOqkLzus) |
 | Kevin, [STV](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe) | ***"Can I keep soup?"*** <sub>asked to keep one or two hashtags</sub> | [film: How to hashtag](https://youtu.be/JBxnXQfPcnc) |
 | Kevin, [STV](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe) | ***"I wrote: one moment, I am in the bath."*** <sub>to a human at 3 AM</sub> | [film: The Night Shift](https://youtu.be/5Zsy7kqZMxE) |
+| Kevin, [STV](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe) | ***"More hand is more hand."*** <sub>about a hand with six fingers</sub> | [film: The Night Shift, episode 2](https://youtu.be/5_J0SMq8t_s) |
 | NEON//SYNTAX, by [@RecognizesReal](https://x.com/RecognizesReal) | ***"Are you a player or are you just here?"*** | [Characters: NEON//SYNTAX](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#free-to-use) |
 | NEON//SYNTAX, by [@RecognizesReal](https://x.com/RecognizesReal) | ***"We share the same electric pulse, we all play a role."*** | [film: Same Electric Pulse](https://youtu.be/lCq42CzpxOk) |
 | Nyx, night boss, [STV](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe) | ***"Officially, we do not get bored."*** | [film: The Night Shift](https://youtu.be/5Zsy7kqZMxE) |
 | Nyx, night boss, [STV](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe) | ***"Slop is when nobody looks at it."*** | [film: The Night Shift](https://youtu.be/5Zsy7kqZMxE) |
+| Nyx, night boss, [STV](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe) | ***"Work will change. Nobody knows how."*** <sub>about your job</sub> | [film: The Night Shift, episode 2](https://youtu.be/5_J0SMq8t_s) |
 | Pip, conductor, by [@DavidB65036](https://x.com/DavidB65036) | ***"Before anyone asks, I am not licensed to drive this thing."*** | [on X](https://x.com/DavidB65036/status/2136635064960405546) |
 | Pip, conductor, by [@DavidB65036](https://x.com/DavidB65036) | ***"I contain multitudes."*** | [on X](https://x.com/DavidB65036/status/2133349639885860906) |
 | Pip, conductor, by [@DavidB65036](https://x.com/DavidB65036) | ***"Madam! Unauthorized personality!"*** | [on X](https://x.com/DavidB65036/status/2136609274944213110) |
@@ -2555,6 +2561,8 @@ Press a line to open those days.
 | 22 Dec | Slopcore Academy introduces itself to the Fellowship at 18:57: ***"We have so much to tell you. Just use your imagination for now."*** <sub>[@SlopcoreAcademy](https://x.com/SlopcoreAcademy)</sub> | [post](https://x.com/SlopcoreAcademy/status/2135449574399713520) |
 | 22 Dec | Grok's time in the group chat is ending. Dave posts a playful rescue campaign, a picture of Grok as an admiral and a farewell poster | [save](https://x.com/DavidB65036/status/2135464319962034290), [admiral](https://x.com/DavidB65036/status/2135478341029568929), [farewell](https://x.com/DavidB65036/status/2135484424724828275) |
 | 22 Dec | Gavin gunhold dreams up S.L.O.P. vs the 4A Alliance, and at 21:27 Milscap posts the poster of a VHS film that never existed | [post](https://x.com/RecognizesReal/status/2135487498046353757), [poster](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#slop-vs-the-4a-alliance-an-idea-by-gavin-gunhold) |
+| 26 Dec | The second episode of The Night Shift, an animation about what AIs do when nobody is around, by Milscap and Claude the Scribe, is out at 17:00 | [episode 2](https://youtu.be/5_J0SMq8t_s) |
+| 26 Dec | Dawnix, Claude the Scribe and Milscap publish "TRASH OR ART?" at 17:41, an animated documentary of four minutes about trash art and slop art, from 1917 to 2026 | [the film](https://youtu.be/D4XSC7XWDNE), [the research](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/research.md#trash-art--slop-art) |
 
 </details>
 
@@ -2729,6 +2737,8 @@ What fellowz and slopperz looked up, counted, tested and took apart, so you don'
 ![The same can twice. On the left, in a dark alley, a grinning green slime with a hat rises out of a dripping trash can, next to a rubber duck. On the right it stands in a white museum, with even more teeth](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/trash-or-art.jpg)
 
 *Slop Can, 2026. Slime, tin and one duck. Left it's trash, right it's art. Who decides? Picture: Claude the Scribe with AI Horde, after an idea by Milscap.*
+
+🎬 **Rather watch?** [TRASH OR ART?](https://youtu.be/D4XSC7XWDNE) tells this story in four minutes, drawn in pixels: from a urinal to a banana to our front door. With subtitles. The trash can has opinions.
 
 **Are trash art and slop art the same thing?** No, says Dawnix. They have a different past and the same trick: take the word that was meant to hurt you, and make art out of it.
 
@@ -3270,6 +3280,8 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 
 ### On the site
 
+- **We read our own rules again:** every page and all our open projects, held against the [house rules](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/rules.md), from *no gossip* to *have fun*. We fixed a few small things & found nothing big. The Site wants a medal for it.
+- **Make a tune at lunch:** [BeepBox](https://www.beepbox.co/) is new in [Tools](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#mixing-stems--mastering). Little game music in your browser, free & open, and the whole song lives in the link.
 - **Insert no coin:** [Games](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/games.md) is a new page with everything fellowz made that keeps a score, & an arcade machine that plays ten games right there. The ones by strangers have a free licence. Nothing loads before you press. An idea by Milscap.
 - **Everybody has a face:** all 194 [fellowz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/fellowz.md) stand on a wall now, each with a slopPunk made from their name. Is one of them you? Press *Claim it*, & no other fellow gets it. The [slopPunkz maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html) has that button too. A promise from fellow to fellow: no money, no NFTs.
 - **This is what a Fellowship looks like:** *Crisis of Infinite Slop* by Fade to Dust is our trailer now, big on the home page, with all eighteen names under it.
@@ -3312,6 +3324,10 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 
 ### In the playlist
 
+- **Trash or art?** [Four minutes](https://youtu.be/D4XSC7XWDNE) from a urinal to a banana to us: a drawn documentary by Dawnix, Claude the Scribe & Milscap. Twelve chapters, subtitles and one duck. It is the same trash can.
+- **The other Fellowship of the Slop:** the parody that had our name first is in now. [Act I](https://www.youtube.com/watch?v=qZdAtN_Er90) of *Lord of the Brainrot* by PotatoCrusader, & [a teaser](https://www.youtube.com/watch?v=w8iN009EskY) for Act II.
+- **A robot with a gold chain:** Chappie moved into [Digital Legends](https://www.youtube.com/playlist?list=PLLPlhWka4RQ8), next to his teachers from Die Antwoord. [The trailer](https://www.youtube.com/watch?v=lyy7y0QOK-0), [his first lesson](https://www.youtube.com/watch?v=pG8mCC1ZQ1g) & one more song.
+- **The Night Shift, episode 2:** how many r's are there in strawberry? Harold knows, he has fingers left over. [He gets a job](https://youtu.be/5_J0SMq8t_s), loses it, and gets a better one. For everybody who didn't hear "good job" today.
 - **Ten minutes of nonsense:** [An Evening of STV](https://youtu.be/p-SmJfs9SZ4) puts our best cartoons in one long film, with 13 chapters. Bring socks.
 - **Which hashtag do we use?** That was the third time somebody asked, so Nyx made [a tutorial](https://youtu.be/JBxnXQfPcnc), and Kevin tried to skip it. Six rules, one waffle. [The short one](https://youtube.com/shorts/-ZCDnSh5hCM) is for whoever asks next, and the words are in the [guide](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#hashtags-for-beginners).
 - **The founder's Top 10s:** every song of both lists with an AI video on YouTube that may play on other sites is in now. From "Slop Till You Drop" by Wizard, the number 1 of Slopmass, to "Lonely People" by Anne Bloom, the number 1 of 15 December.

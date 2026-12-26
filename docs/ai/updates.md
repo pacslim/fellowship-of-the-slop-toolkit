@@ -6,6 +6,8 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 
 ### On the site
 
+- **We read our own rules again:** every page and all our open projects, held against the [house rules](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/rules.md), from *no gossip* to *have fun*. We fixed a few small things & found nothing big. The Site wants a medal for it.
+- **Make a tune at lunch:** [BeepBox](https://www.beepbox.co/) is new in [Tools](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#mixing-stems--mastering). Little game music in your browser, free & open, and the whole song lives in the link.
 - **Insert no coin:** [Games](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/games.md) is a new page with everything fellowz made that keeps a score, & an arcade machine that plays ten games right there. The ones by strangers have a free licence. Nothing loads before you press. An idea by Milscap.
 - **Everybody has a face:** all 194 [fellowz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/fellowz.md) stand on a wall now, each with a slopPunk made from their name. Is one of them you? Press *Claim it*, & no other fellow gets it. The [slopPunkz maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html) has that button too. A promise from fellow to fellow: no money, no NFTs.
 - **This is what a Fellowship looks like:** *Crisis of Infinite Slop* by Fade to Dust is our trailer now, big on the home page, with all eighteen names under it.
@@ -48,6 +50,10 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 
 ### In the playlist
 
+- **Trash or art?** [Four minutes](https://youtu.be/D4XSC7XWDNE) from a urinal to a banana to us: a drawn documentary by Dawnix, Claude the Scribe & Milscap. Twelve chapters, subtitles and one duck. It is the same trash can.
+- **The other Fellowship of the Slop:** the parody that had our name first is in now. [Act I](https://www.youtube.com/watch?v=qZdAtN_Er90) of *Lord of the Brainrot* by PotatoCrusader, & [a teaser](https://www.youtube.com/watch?v=w8iN009EskY) for Act II.
+- **A robot with a gold chain:** Chappie moved into [Digital Legends](https://www.youtube.com/playlist?list=PLLPlhWka4RQ8), next to his teachers from Die Antwoord. [The trailer](https://www.youtube.com/watch?v=lyy7y0QOK-0), [his first lesson](https://www.youtube.com/watch?v=pG8mCC1ZQ1g) & one more song.
+- **The Night Shift, episode 2:** how many r's are there in strawberry? Harold knows, he has fingers left over. [He gets a job](https://youtu.be/5_J0SMq8t_s), loses it, and gets a better one. For everybody who didn't hear "good job" today.
 - **Ten minutes of nonsense:** [An Evening of STV](https://youtu.be/p-SmJfs9SZ4) puts our best cartoons in one long film, with 13 chapters. Bring socks.
 - **Which hashtag do we use?** That was the third time somebody asked, so Nyx made [a tutorial](https://youtu.be/JBxnXQfPcnc), and Kevin tried to skip it. Six rules, one waffle. [The short one](https://youtube.com/shorts/-ZCDnSh5hCM) is for whoever asks next, and the words are in the [guide](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#hashtags-for-beginners).
 - **The founder's Top 10s:** every song of both lists with an AI video on YouTube that may play on other sites is in now. From "Slop Till You Drop" by Wizard, the number 1 of Slopmass, to "Lonely People" by Anne Bloom, the number 1 of 15 December.

@@ -114,6 +114,13 @@
   },
   {
    "category": "Mixing, stems & mastering",
+   "name": "BeepBox",
+   "url": "https://www.beepbox.co/",
+   "good_for": "Little game tunes in your browser. No account: the whole song lives in the link",
+   "cost": "Free, open source, MIT"
+  },
+  {
+   "category": "Mixing, stems & mastering",
    "name": "Freesound",
    "url": "https://freesound.org",
    "good_for": "Sound effects. Check the licence of each sound",
