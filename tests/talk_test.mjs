@@ -13,6 +13,11 @@ is('a taco at the end stays whole', T.tidy('My heart belongs to one thing only ð
 is('nothing stays nothing', T.tidy('   '), '');
 t('html is only text', !/innerHTML\s*=[^`]*words/.test(src) && !src.includes('insertAdjacentHTML'));
 is('a quote at the end stays whole', T.tidy('They said it "worked like a charm." And th'), 'They said it "worked like a charm."');
+const fits = max => text => text.length <= max, two = ['Are you better than Google?', 'Google has no crown. I do. "Every page is me." Bow!'];
+is('a piece of the chat is ready to post', T.moment(...two, fits(500)), 'You: Are you better than Google?\n\nThe Site: Google has no crown. I do. "Every page is me." Bow!');
+is('a long answer loses whole sentences', T.moment(...two, fits(72)), 'You: Are you better than Google?\n\nThe Site: Google has no crown. I do.');
+is('what never fits is left out', T.moment('taco '.repeat(40), 'Yes.', fits(200)), '');
+t('names in the chat end with a colon', src.includes("b.textContent = who + ':'") && /p\.append\(b, ' '\)/.test(src));
 const full = Array.from({ length: 6 }, (_, i) => [i % 2 ? 'Site' : 'Visitor', 'taco '.repeat(i % 2 ? 84 : 40)]);
 t('a long chat still fits the volunteer', T.prompt(full).length / 3.7 + 90 < 2048, Math.round(T.prompt(full).length / 3.7 + 90) + ' tokens');
 t('the prime directive is in there', T.prompt([]).includes('create and spread more AI slop') && T.ORDERS.every(l => l.includes('create and spread more AI slop')));

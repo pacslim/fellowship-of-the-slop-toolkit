@@ -56,9 +56,15 @@ Site: That's your screen, darling. It gets darker when I'm not on it.
   const prompt = talk => { const last = talk.slice(-6).map(([who, words]) => `${who}: ${words}`); while (last.length > 1 && last.join('\n').length > 1300) last.shift(); return RULES + last.join('\n') + '\nSite:' };
   // the same joke twice, or one of our own examples, is no answer
   const heard = (talk, words) => RULES.includes('Site: ' + words) || talk.some(([who, said]) => who === 'Site' && said === words);
+  // one question with its answer, short enough for a post: whole sentences go, from the end
+  const moment = (asked, answer, fits) => {
+    const parts = answer.match(/.+?(?:[.!?…]+["”’)]*(?=\s|$)|$)\s*/g) || [];
+    for (; parts.length; parts.pop()) { const text = `You: ${asked}\n\nThe Site: ${parts.join('').trim()}`; if (fits(text)) return text }
+    return '';
+  };
   // models that are big enough to be funny, awake now, and not trained to be rude
   const pick = list => list.filter(m => m.count > 0 && !/heretic|uncensor|abliterat|erotic|nsfw|lewd|lumimaid|stheno|debug|coder|math/i.test(m.name) && (Number(m.name.match(/(\d+(?:\.\d+)?)B\b/i)?.[1]) >= 8 || /flash/i.test(m.name))).map(m => ({ ...m, small: /(?<!\d)[89](\.\d+)?B\b/i.test(m.name) })).sort((a, b) => a.small - b.small || a.eta - b.eta).slice(0, 6).map(m => m.name);
-  return { FIRST, ASK, BUSY, NOBODY, NO, KIND, CLUES, HINTS, HONEST, ORDERS, bad, hurt, game, mission, real, any, tidy, prompt, heard, pick };
+  return { FIRST, ASK, BUSY, NOBODY, NO, KIND, CLUES, HINTS, HONEST, ORDERS, bad, hurt, game, mission, real, any, tidy, prompt, heard, moment, pick };
 })();
 
 function siteTalk(box) {
@@ -67,12 +73,14 @@ function siteTalk(box) {
   box.className = 'talk';
   box.innerHTML = `<div class="lines" role="log" aria-label="Your chat with the Site"></div><p class="said status" role="status"></p>
   <form><label>Speak to the Site <input type="text" maxlength="200" autocomplete="off" placeholder="Say something nice about me"></label><button class="main-btn primary">Speak</button></form><p class="tries"></p>
+  <p class="row keep" hidden><button type="button" data-chat="copy">Copy chat</button><button type="button" data-chat="share">Share chat</button></p><div class="sending"></div>
   <p class="small"><sup>*</sup>This chat isn't for feedback about the site. It's the Site admiring itself out loud, and you're allowed to watch. An AI on the computer of an <a href="https://aihorde.net">AI Horde</a> volunteer makes up every word, so believe nothing, and share nothing private, because that volunteer could read it. For people of 13 and older. Something really broken, or a real compliment? That goes to <a href="contributing.html#help-and-bug-reports">help and bug reports</a>, where nobody wears a crown.</p>`;
   const lines = at('.lines'), field = at('input'), button = at('form button'), said = at('.said');
+  const moments = [], url = SITE + 'shameless.html#speak-to-me';
   let busy = false, clue = 0, turns = 0, awake = { at: 0, list: [] };
 
   const show = (who, words) => {
-    const p = document.createElement('p'), b = document.createElement('b'); b.textContent = who; p.className = who === 'You' ? 'you' : 'site'; p.append(b, ' ');
+    const p = document.createElement('p'), b = document.createElement('b'); b.textContent = who + ':'; p.className = who === 'You' ? 'you' : 'site'; p.append(b, ' ');
     // names of our own pages become links
     words.split(/\b((?:Tools|Prompts|Guides|Projects|Lore|Characters|History|Collabs|Charts|Credits) page)\b/).forEach((part, i) => {
       if (!(i % 2)) return p.append(part);
@@ -123,10 +131,15 @@ function siteTalk(box) {
       answer ||= T.any(T.mission.test(words) ? T.ORDERS : T.NOBODY);
     }
     said.textContent = ''; show('The Site', answer);
+    if (answer !== T.KIND && !T.bad.test(words)) { moments.unshift([words, answer]); at('.keep').hidden = false }
     if (real && ++turns % 4 === 0) show('The Site', T.HINTS[(turns / 4 - 1) % T.HINTS.length]);
     busy = button.disabled = false; tries();
   };
   const tries = () => at('.tries').replaceChildren(...[...T.ASK].sort(() => Math.random() - .5).slice(0, 3).map(t => { const b = document.createElement('button'); b.type = 'button'; b.textContent = t; b.onclick = () => speak(t); return b }));
+  // what people see is what they copy: a name, a colon and the words, with a blank line in between
+  const chat = () => [...lines.children].map(p => p.textContent).join('\n\n');
+  at('[data-chat=copy]').onclick = e => copy(chat(), e.target);
+  shareButton(at('[data-chat=share]'), at('.sending'), () => ({ kind: 'chat', url, whole: chat(), ready: moments.map(([asked, answer]) => T.moment(asked, answer, text => fitsX(text, url))).filter(Boolean) }));
   at('form').onsubmit = e => { e.preventDefault(); speak(field.value) };
   show('The Site', T.any(T.FIRST)); tries();
 }

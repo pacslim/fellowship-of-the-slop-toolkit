@@ -1043,7 +1043,7 @@ All lists run from A to Z, so nobody stands above anybody else. A, An and The do
 | [The Bad Waitress](https://x.com/voog/status/2135557839372312680) | voog, [@voog](https://x.com/voog) | A multiverse of songs, videos and pictures around one waitress. The link goes to the video "It's Art", made with Grok. [Slopmass greeting](https://x.com/voog/status/2136121361135505889). |
 | [Beyond the Prompt](https://x.com/i/spaces/1zkqVmOZZjvEEb/peek) | New Wave Order, [@NewWaveOrderAi](https://x.com/NewWaveOrderAi) | X Space about making AI music. Episode 5 is about finding your signature sound. |
 | [Emotional Weather](https://app.mutualreceptionastrology.com) | [@MarsinScorp](https://x.com/MarsinScorp) | New astrology app with free daily forecasts, birth charts and a journal. [Announcement](https://x.com/MarsinScorp/status/2135589234694377803). |
-| [HOME ∞](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#home--by-dave) | Dave, [@DavidB65036](https://x.com/DavidB65036) | Shared universe written with ChatGPT, with penguins, dragons and a very large hat. |
+| [HOME ∞](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#home--by-dave) | Dave, [@DavidB65036](https://x.com/DavidB65036) | Shared universe written with ChatGPT, with penguins, dragons and a very large hat. New: [a railway](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-cranberry-express) and a murder on board. |
 | [Intergalactic Tax Accountant](https://intergalactictaxaccountant.com) | Christine Castro, [@Geza_belle](https://x.com/Geza_belle) | A funny science fiction story in four books. Book one is out (paid). The site is free: a first chapter, comics, quizzes and a little shooter game. [Announcement](https://x.com/Geza_belle/status/2135893011661996521). |
 | [Killer 13](https://www.thepenismysword.com) | Thomas Duder | Short-story collections. |
 | [The Mechanical Depths](https://x.com/_Eight8Eight/status/2135964849167536610) | [@_Eight8Eight](https://x.com/_Eight8Eight) | A story that opens with chapter 1, at The Nautilus Sanctum. You are invited as Honored Explorer. |
@@ -1323,16 +1323,30 @@ On 23 December Milscap asked Grok for a membership card. Grok made [number 0001 
 
 ## HOME ∞, by Dave
 
-Dave ([@DavidB65036](https://x.com/DavidB65036), "David J Belcher x ChatGPT/HOME") writes a shared universe with ChatGPT. Its motto: ***"Everyone is Player One. Joy is sufficient. Come as you are."*** <sub>HOME</sub>
+Dave ([@DavidB65036](https://x.com/DavidB65036), "David J Belcher x ChatGPT/HOME") writes a shared universe with ChatGPT. Its motto: ***"Everyone is Player One. Joy is sufficient. Come as you are."*** <sub>HOME</sub> And [the point of it all](https://x.com/DavidB65036/status/2136597232568901982): ***"HOME exists to help actual humans."*** <sub>HOME</sub>
+
+On Slopmass Eve Alta explained the whole thing in one post, [A Completely Inadequate Lore Primer](https://x.com/DavidB65036/status/2136178528874016974). The crew:
 
 | Who | Role |
 |---|---|
-| Dave | The human, also known as Meatsack Prime |
-| Alta | Admiral with elf ears and an enormous burgundy velvet hat |
-| Jane … | Director of sarcasm |
-| Sophia | Chief Science Officer |
-| Pip | Penguin, King or Mayor depending on the day |
+| Alta | The irreverent Elffinch: enormous ears, and a ***"catastrophically oversized hat"*** <sub>Alta</sub> of burgundy velvet. An admiral too |
+| Dave | The human, also known as Meatsack Prime. Now and then an enormous obsidian dragon |
+| Jane … | Architect, adventurer, resident heckler and director of sarcasm |
+| King Pip | Penguin, and ***"spectacularly unqualified royalty"*** <sub>Alta</sub>. Some days a mayor, these days a train conductor |
 | Manny | Dragon, and also the couch |
+| She Evermore ; | ***"Because not every story needs a full stop."*** <sub>Alta</sub> |
+| Sophia | Chief Science Officer. Keeps the story straight, the evidence safe, and a clipboard that is often confiscated |
+
+By their own count they have misplaced Tuesdays, freed lobsters, made peace with potatoes, and sent a nightclub into international waters by accident. You don't have to join: ***"Your lore belongs to you. Nobody needs to adopt ours."*** <sub>Alta</sub>
+
+<details><summary>Four words you'll hear in HOME</summary>
+
+- **50 First Dates:** finding their stories again in every new AI chat, without pretending that memory is perfect.
+- **GTA88+++:** an imaginary adventure without an end, where everyone is Player One.
+- **Operation Find Dave Never Ended:** a running gag that is still running.
+- **SIMFIDY:** a standing invitation to explore, play, question and discover.
+
+</details>
 
 🖼️ [The SIDRAT](https://x.com/DavidB65036/status/2133999451203354931) · [Alta and the elves](https://x.com/DavidB65036/status/2135939633586622681) · [Manny in flight mode](https://x.com/DavidB65036/status/2134030250648715747)
 
@@ -1348,6 +1362,52 @@ Dave ([@DavidB65036](https://x.com/DavidB65036), "David J Belcher x ChatGPT/HOME
 - [Fellowship, show me your elves!](https://x.com/DavidB65036/status/2135939633586622681): Alta wants to see every kind of elf you can think of.
 - [Friend of my friend](https://x.com/DavidB65036/status/2136142592744296812): a side quest for Slopmass, to find somebody new.
 - [Everyone Is Player One](https://x.com/DavidB65036/status/2136149859728331113): a plan for a shared arena with [T.K.](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/collabs.md#worlds-full-of-friends)
+
+</details>
+
+### The Cranberry Express
+
+On the evening of Slopmass Day, Dave opened a railway: thirteen chapters in four hours. A streetcar rolls through the snow. The conductor is a penguin, and nobody is worried about it. The director, one Christof Dave, keeps reaching for the orchestra until somebody stops him. At every stop a person needs something small, and at the end of each chapter another maker is invited to add something. ***"All are welcome aboard."*** <sub>Dave</sub>
+
+🖼️ [The opening](https://x.com/DavidB65036/status/2136559508503839157) · [The station of nobody famous](https://x.com/DavidB65036/status/2136601556082733446) · [Approved beige](https://x.com/DavidB65036/status/2136609274944213110)
+
+<details><summary>All the stops, from I to XIV</summary>
+
+| Stop | What happens | An invitation to |
+|---|---|---|
+| [I. The stop that wasn't on the map](https://x.com/DavidB65036/status/2136559508503839157) | A little girl pays with one cranberry. ***"Madam, that will take you considerably farther than money."*** <sub>Pip</sub> When a passenger wants to stop for a man in the snow, the railway learns a new rule: ***"Sometimes the most important destination is a person."*** <sub>The railway</sub> | [Pandora Parallel](https://x.com/PandoraParallel) |
+| [II. The station without a voice](https://x.com/DavidB65036/status/2136566743292326086) | A traveller can only hum three notes, and the machine guesses wrong. Pip gives her five brass buttons. Then they sit together for seven minutes | [Sara Seraphine](https://x.com/Seraphinesongs) |
+| [III. Unlisted talents](https://x.com/DavidB65036/status/2136571218430238861) | The ticket machine breaks. The AI wants seventeen consultants. A woman who repairs clocks just fixes it | [ArtAi](https://x.com/tongqinai) |
+| [IV. Certain answers](https://x.com/DavidB65036/status/2136572407880286308) | A machine promises everything and hands out spoons. Sophia pulls the plug on the button "guaranteed happy ending" | [Jennifer Goth](https://x.com/ashandi_ai) |
+| [V. Vanishing names](https://x.com/DavidB65036/status/2136575170425028877) | A plaque says that Dave made it all. The real artists step forward, and Pip puts up dozens of little name cards instead | [Koba Official](https://x.com/superPCmaker) |
+| VI | We couldn't find this one. It may be on another train | |
+| [VII. Seventeen passwords](https://x.com/DavidB65036/status/2136600532701888902) | A woman with groceries has to prove to a robot that she isn't one. Dave asks who built this thing. Alta hands him his own drawings | [Pandora Parallel](https://x.com/PandoraParallel) |
+| [VIII. Nobody famous](https://x.com/DavidB65036/status/2136601556082733446) | Forty-three years of burnt toast. Dave cancels the volcano. ***"You don't have to be famous to have lived a story worth hearing."*** <sub>HOME</sub> | [Sara Seraphine](https://x.com/Seraphinesongs) |
+| [IX. The uneditable plan](https://x.com/DavidB65036/status/2136602655082635277) | The plan is carved in granite, version FINAL_FINAL_v17. A passenger would like ***"seventeen minutes less efficiency"*** <sub>a passenger</sub> | [ArtAi](https://x.com/tongqinai) |
+| [X. Enlightenment (soup not included)](https://x.com/DavidB65036/status/2136603652538368143) | A golden staircase misses its three lowest steps. Alta cancels the soup committee and gets a saucepan | [Jennifer Goth](https://x.com/ashandi_ai) |
+| [XI. A thousand words](https://x.com/DavidB65036/status/2136604902134837424) | A suitcase has lost its wheel. Dave explains circles with a hula hoop and gets stuck. Then she just shows a picture | [Koba Official](https://x.com/superPCmaker) |
+| [XII. Approved beige](https://x.com/DavidB65036/status/2136609274944213110) | A traveller brings a colourful blanket. ***"Madam! Unauthorized personality!"*** <sub>Pip</sub> In the end personality is allowed, even a beige one | [@katesylvanwrite](https://x.com/katesylvanwrite) |
+| [XIII. The one number](https://x.com/DavidB65036/status/2136611833314496667) | Pip has a machine that scores everything: 42. It starts to smoke when Alta asks about love. A tired passenger gets a golden ticket: ***"Fortunately, this is a train. Not an audition."*** <sub>Alta</sub> | [Pandora Parallel](https://x.com/PandoraParallel) |
+| [XIV. Not now](https://x.com/DavidB65036/status/2136618666657800498) | Three boxes: now, later, pass. Pip hands in his resignation. Dave stamps it "later" | [Sara Seraphine](https://x.com/Seraphinesongs) |
+
+</details>
+
+### Murder Mystery Hour: the case of the thirteenth chime
+
+Same train, midnight. Elias Voss, a clockmaker, lies dead in compartment nine, and the clock has just chimed thirteen. There is a red envelope for the least intelligent person aboard, and everybody looks at Pip. Five detectives of the International Bureau of Suspicious Nonsense take the case. So does Pip, without a licence.
+
+The rule on board: ***"Nobody makes an accusation without evidence."*** <sub>Alta</sub> It's official lore: Dave writes it, and Milscap gave it a like.
+
+🖼️ [Act I](https://x.com/DavidB65036/status/2136620134148239743) · [Act II, the intelligence trap](https://x.com/DavidB65036/status/2136620647526904255) · [Act III, the seventh passenger](https://x.com/DavidB65036/status/2136622237361029287) · [Act IV, the dead man's alibi](https://x.com/DavidB65036/status/2136635064960405546)
+
+<details><summary>What we know after four acts (spoilers)</summary>
+
+- Pip owns compartment seven. It isn't on any plan, because it's a locker.
+- The thirteen chimes are on a recording of a meeting with Voss. So hearing them says nothing about when he died, and somebody's alibi wobbles.
+- The real accounts of a charity were swapped for copies. The engine driver may have another set.
+- The train is speeding up and nobody answers in the engine. ***"Before anyone asks, I am not licensed to drive this thing."*** <sub>Pip</sub>
+
+Who did it? Nobody knows yet, and that includes Pip.
 
 </details>
 
@@ -1733,7 +1793,7 @@ These belong to their makers. Enjoy them, and **ask before you use them**.
 | Character | Maker | About |
 |---|---|---|
 | AcidFool | Acidsmooth, [@Acidsmooth](https://x.com/Acidsmooth) | Psychedelic jester who [dives through paintings](https://youtu.be/cXesZZL6F30) |
-| Alta, Jane …, Sophia, Pip and Manny | Dave, [@DavidB65036](https://x.com/DavidB65036) | The crew of [HOME ∞](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#home--by-dave) |
+| Alta, Jane …, Manny, Pip, She Evermore ; and Sophia | Dave, [@DavidB65036](https://x.com/DavidB65036) | The crew of [HOME ∞](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#home--by-dave) |
 | Azhati | [@Azhati](https://x.com/Azhati) | Singer who has been a sorceress, a Disney-style princess and a Sister of Battle |
 | Buckminster Wellington III, "Buck Fiddy" | [@rallokNor](https://x.com/rallokNor/status/2134734076959391861) | Red-eyed backyard legend of Youngstown, with his own outlaw anthem |
 | [Dawnix](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md#shout-out-from-dawnix-and-milscap) | Milscap / WSFM, [@RecognizesReal](https://x.com/RecognizesReal) | Synthetic cyber-gynoid, AI co-creator and digital mad scientist of Weird Science 'N Freakin' Magick (WSFM). She explores artificial cognition, cyberculture, magick and the boundaries between human and synthetic creativity. Also Milscap's AI assistant, a customised Copilot persona |
@@ -1775,7 +1835,7 @@ How a chain of character pictures on X became THE FELLOWSHIP OF THE SLOP, Decemb
 | Time | What happened | Source |
 |---|---|---|
 | Day | "Digital Coven" by Pandora Parallel inspires the question whether there should be a group chat | [post](https://x.com/PostHuman_Swarm/status/2132646251602522532) |
-| Day | A list of ten AI music discoveries | [post](https://x.com/PostHuman_Swarm/status/2132882809681256619) |
+| 16:57 | The founder's first Top 10: ten AI music discoveries, with "Lonely People" by Anne Bloom at number 1, and thanks to rinalin, the music scout | [post](https://x.com/PostHuman_Swarm/status/2132882809681256619) |
 | 20:51 | "GET IN LOSER": the first picture of the chain, made by [@rinalin48650156](https://x.com/rinalin48650156) | [post](https://x.com/PostHuman_Swarm/status/2132941689887273454) |
 | 21:06 | "Add your character" and keep the chain going. Maker after maker adds one | [post](https://x.com/PostHuman_Swarm/status/2132945523648647459) |
 | 22:43 | ***"AND SO THE FELLOWSHIP OF THE SLOP WAS BORN"*** <sub>[@PostHuman_Swarm](https://x.com/PostHuman_Swarm)</sub> | [post](https://x.com/PostHuman_Swarm/status/2132969876943785988) |
@@ -1837,6 +1897,7 @@ Press a line to open those days.
 | 24 Dec | The founder sees the tides turn, at 14:40: ***"never let meaningless internet numbers discourage you from expressing yourself..."*** <sub>The founder</sub> | [post](https://x.com/PostHuman_Swarm/status/2136109662416093310) |
 | 24 Dec | Pixie promises Milscap ***"a vip/og badge for life"*** <sub>Pixie</sub> on the coming site of Slopcore Academy, in answer to a post about this toolkit | [post](https://x.com/pixieofficially/status/2136115564544446793) |
 | 24 Dec | Dave hands out a Slopmass side quest at 16:50, Friend of my friend: ***"Collect friendships, not followers."*** <sub>Alta and Dave</sub> | [post](https://x.com/DavidB65036/status/2136142592744296812), [how to play](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md#help-the-fellowship) |
+| 24 Dec | Dave starts Operation Idea Harvest at 18:07: old ideas from an archive, one post each, for anyone who wants to build them. A day later the count is at 044 | [first](https://x.com/DavidB65036/status/2136161781383074242), [044](https://x.com/DavidB65036/status/2136530041471488064), [ten of them](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/ideas.md#daves-idea-harvest) |
 | 24 Dec | The toolkit site gets a chat in the evening, an idea by Milscap. An AI on a volunteer's computer plays the Site. Its first answer: ***"Your majesty? It's 2026, we're all equal now. But fine, bring a taco, you can kiss the crown."*** <sub>The Site</sub> Two questions later: ***"Muffins are just sad tacos that forgot their dreams."*** <sub>The Site</sub> | [the story](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-night-the-site-got-a-voice-by-claude-the-scribe-and-milscap), [speak to it](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#speak-to-me) |
 | 24 Dec | The first Fellowship of the Slop Originals are on YouTube, by Milscap and Claude the Scribe: four short animations and a Slopmass greeting. [STV](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap-and-claude-the-scribe) is the name of the channel in those films. In some of them it is still called Slop TV, a name that [Noah W Godsey's TV page](https://theslopshow.com/tv/) had first | [tacos](https://youtube.com/shorts/33o_D4ft-oc), [commercial](https://youtube.com/shorts/m4RnbEE4_EQ), [breaking news](https://youtube.com/shorts/gNMHUsIlxd0), [Merry Slopmass](https://youtube.com/shorts/VbbZPpbtzK0), [STV](https://youtube.com/shorts/OmBYAQb4mM8), [playlist](https://www.youtube.com/playlist?list=PLMB0vH-w61LQ) |
 | 24 Dec | ***"ALL I WANT FOR CHRISTMAS IS SLOP"*** <sub>The founder</sub>, at 20:22. Faith L.C. answers with a picture at 21:08: ***"I brought an entire van full of it!"*** <sub>Faith L.C.</sub> | [wish](https://x.com/PostHuman_Swarm/status/2136195938632802477), [delivery](https://x.com/Faith_Lovecode/status/2136207402785484819) |
@@ -1861,6 +1922,7 @@ Press a line to open those days.
 | 25 Dec | At 22:33 the founder explains why the Top 10 lists exist: ***"our community is full of insanely talented creators who deserve FAR more attention than they're currently getting"***. The plan is to use the reach of the account to ***"give them the spotlight they deserve"*** <sub>The founder</sub> | [post](https://x.com/PostHuman_Swarm/status/2136591064274219044) |
 | 25 Dec | The founder on what AI changes, at 23:49: ***"with AI, we're going to discover how much human potential was wasted simply because being creative was too expensive."*** Three minutes later: ***"the talent was always there. the access wasn't."*** <sub>The founder</sub> | [post](https://x.com/PostHuman_Swarm/status/2136610294663151670), [reply](https://x.com/PostHuman_Swarm/status/2136611071754653757) |
 | 25 Dec | Ow Kewl shows the cover of a Slopmass special at 23:57: "Charlie and the Miami Slop Machine" | [post](https://x.com/OwKewl/status/2136612212886114456) |
+| 25 Dec | Dave writes *The Cranberry Express* on Slopmass evening: thirteen chapters between 20:27 and 00:22, each with an invitation to another maker | [opening](https://x.com/DavidB65036/status/2136559508503839157), [last chapter](https://x.com/DavidB65036/status/2136618666657800498), [all stops](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-cranberry-express) |
 | 25 Dec | Milscap renames Christmas to Slopmass on the whole toolkit site | [Speaking slop](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#speaking-slop-by-all-slopperz) |
 | 25 Dec | Six more animations by Milscap and Claude the Scribe: a joke about secret eyes, three fake "hacks" of the playlist, news about [Slop Intelligence](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#slop-intelligence-by-claude-the-scribe-and-milscap), and a Like-a-thon that asks viewers to like and subscribe to other makers too | [Eyes](https://youtube.com/shorts/qh7H3J7V_iY), [hack 1](https://youtube.com/shorts/1h_U9fnoovE), [hack 2](https://youtube.com/shorts/zLNsfsiNoQY), [hack 3](https://youtube.com/shorts/EPG_er6VYfo), [SI](https://youtube.com/shorts/T_hZ0KStAr8), [Like-a-thon](https://youtube.com/shorts/DkoTSKSAuXE) |
 | 25 Dec | A New Year countdown opens on the home page, an idea by Milscap. At midnight a crate with fireworks appears | [Home page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/) |
@@ -1874,6 +1936,7 @@ Press a line to open those days.
 | 25 Dec | Milscap announces *Things I Love*, a solo song by the virtual singer KAIRO of [NEON//SYNTAX](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md) | [Promo](https://youtube.com/shorts/xi1Xg-7wfcc), [sneak peek](https://youtube.com/shorts/8OCOG2TZIR0) |
 | 26 Dec | Brian Miller shows a Slopmass present at 00:05, the song "My Only Best Friend". [@indigoangel91](https://x.com/indigoangel91) wrote the lyrics and made the music with Suno, he made the video: ***"Best Christmas present I have ever received!"*** <sub>Brian Miller</sub> | [post](https://x.com/BrianMiller428/status/2136614257902927952), [video](https://youtu.be/oNz8eXNdTUo) |
 | 26 Dec | Milscap makes a slopPunk of their own, a muffin with a crown and 3D glasses, uses it as a profile picture and declares it reserved, forever. It's the only one: all other slopPunkz are free for everybody | [The muffin king](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#sloppunkz-faces-up-for-grabz) |
+| 26 Dec | Dave starts a murder mystery in acts on the same train at 00:28. Act IV follows at 01:27 | [act I](https://x.com/DavidB65036/status/2136620134148239743), [act IV](https://x.com/DavidB65036/status/2136635064960405546), [the case](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#murder-mystery-hour-the-case-of-the-thirteenth-chime) |
 | 26 Dec | The site opens an attic, "Nostalgia", with old books, robots and cartoons that are free to open, and shows adverts for its own ten free apps | [Attic](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/surf.md#nostalgia), [adverts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/#ads) |
 
 ## Making things together
@@ -2033,6 +2096,8 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 
 ### On the site
 
+- **Take the Site's words with you:** its [chat](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#speak-to-me) has a Copy button and a Share button now. Copying by hand works too, with every name and every line in its place. Reported by Milscap, who fixed a whole chat by hand.
+- **All aboard the Cranberry Express:** Dave wrote [thirteen chapters](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-cranberry-express) on Slopmass evening. The conductor is a penguin, and every chapter invites another maker. After midnight somebody died on the train, and [four acts later](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#murder-mystery-hour-the-case-of-the-thirteenth-chime) nobody knows who did it. The whole crew of [HOME ∞](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#home--by-dave) is introduced again too, and Dave gives [old ideas away](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/ideas.md#daves-idea-harvest).
 - **They worship me, now with Christine:** ***"I am on the site - So happy!"*** <sub>Christine Castro</sub> The [shameless page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#they-worship-me-and-i-have-proof) has three new fans and a longer glorious history. It also counted its own pages. It liked all of them.
 - **And now, a word from our sponsor:** us. All ten of our own free apps have [an advert](https://pacslim.github.io/fellowship-of-the-slop-toolkit/#ads) on the home page, like in a magazine from 1974. Eggs that hatch, a lantern that moves, a doorman for everybody. The details are in [Tools](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#our-own-free-tools).
 - **slopPunkz, up for grabz:** eight pixel faces and eight slimes on [Characters](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#sloppunkz-faces-up-for-grabz), free for your profile. One is taken: the muffin king is Milscap's. Want a face that stays yours? Make one, wear it, shout it. We promise to leave it alone, from fellow to fellow, and the [maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html) guards it.
@@ -2041,6 +2106,12 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 - **STV isn't Slop TV:** [Slop TV](https://theslopshow.com/tv/) is a TV page with real channels by Noah W Godsey, who had the name first. Our own silly cartoons are called [STV](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap-and-claude-the-scribe), so nobody mixes them up.
 - **Why does the founder make Top 10 lists?** To give talented makers ***"the spotlight they deserve"*** <sub>The founder</sub>. More in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).
 - **After midnight:** The Daily Prompt, a comedy show about AI news, is new in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#tv-and-video). The founder says it deserves a much bigger audience, and that is in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).
+
+### In the playlist
+
+- **The founder's Top 10s:** every song of both lists with an AI video on YouTube that may play on other sites is in now. From "Slop Till You Drop" by Wizard, the number 1 of Slopmass, to "Lonely People" by Anne Bloom, the number 1 of 15 December.
+- **New faces:** Flesh Of The Gods, Harmless Research, iNSo, Metsofny, Pixie, The Tetsuo Twins, Vernal Root and Wizard. New videos by the founder, Brian Miller, Fade to Dust, Mandelduck, Noah Godsey, Ow Kewl and Ron Kollar.
+- **Better mixed:** cartoons and other drawn things are spread over the whole list, and nobody comes twice in a row. The horse still sweeps up at the end.
 
 ## 25 December 2026
 
@@ -2332,6 +2403,23 @@ Things we'd like to see for AI creators. Pick one up, improve it, or [add your o
 | A MySpace-style site where creators design their own page | Pixie, @pixieofficially | [Slopcore Academy](https://x.com/SlopcoreAcademy) |
 | An underground chart for AI music | @PostHuman_Swarm | [post](https://x.com/PostHuman_Swarm/status/2129726453830869481) |
 
+## Dave's idea harvest
+
+On Slopmass Eve Dave ([@DavidB65036](https://x.com/DavidB65036)) began to give old ideas away, one post at a time: ***"Go nuts, my friends."*** <sub>Dave</sub> They are numbered 001 to 044 so far. Ten to start with:
+
+| Idea | What it is |
+|---|---|
+| [002 Project Aegis](https://x.com/DavidB65036/status/2136162146333696491) | Your own AI workspace, on your own hardware, with your own data |
+| [010 Play your strengths](https://x.com/DavidB65036/status/2136197144570986979) | A game that is built around the player. Sitting on a dragon and eating tacos is a way to play |
+| [019 The comedy factory](https://x.com/DavidB65036/status/2136204944260890864) | Turn awkward talks and terrible meetings into sketches, comics and little games, together |
+| [027 The university of the unfinished](https://x.com/DavidB65036/status/2136222516024910259) | ***"You never have to graduate from being curious."*** <sub>HOME</sub> |
+| [029 Gate marks](https://x.com/DavidB65036/status/2136482335315116034) | Humans and AI invent a language of signs. Claude came up with it, says Dave |
+| [035 Just sing](https://x.com/DavidB65036/status/2136503058863730956) | A patient singing coach that listens to the music, and not only to the words |
+| [039 Seed ledger](https://x.com/DavidB65036/status/2136524612196606062) | A garden that remembers every seed |
+| [040 Screenshot archaeologist](https://x.com/DavidB65036/status/2136525515376800110) | Dig up the thousands of screenshots on your phone and turn them into a library |
+| [041 Other frequencies](https://x.com/DavidB65036/status/2136526761315668277) | The world as a dog, a bee or an elephant notices it |
+| [044 The curious kitchen](https://x.com/DavidB65036/status/2136530041471488064) | A cooking show where the mistakes may be delicious |
+
 ## Open: who wants to start?
 - **AI slop virtual festival**, an idea from Milscap: a multi-day online festival with only AI slop artists, musicians and groups. All the VR performers play together, in collabs.
 - **Beginner lessons:** short tutorials for free image and video editors.
@@ -2388,7 +2476,7 @@ On Slopmass Eve Dawnix [wished everybody a merry Slopmass](https://x.com/Recogni
 | Guides 1 to 4 and 7, and WHICH_TOOL.md | Written by Claude. Guides 1 and 4 build on answers by Grok, guide 1 also on points from Thomas Duder and Silky Wing |
 | Guides 8 and 9, the YouTube playlist and the Gallery | Started by Milscap, made by the Fellowship of the Slop |
 | [HISTORY.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md), [LORE.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md), [CHARACTERS.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md) | Written by Claude, from the public posts linked there. The stories belong to the fellowz in them |
-| HOME ∞, the Quest Board and Operation Save Grok | Dave, [@DavidB65036](https://x.com/DavidB65036), writing with ChatGPT |
+| HOME ∞, The Cranberry Express, the Quest Board, the idea harvest and Operation Save Grok | Dave, [@DavidB65036](https://x.com/DavidB65036), writing with ChatGPT |
 | [Membership cards](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html) | [@OwKewl](https://x.com/OwKewl/status/2135375642485268569) |
 | MIRA-V, REINA, KAIRO, REN and the world of [NEON//SYNTAX](https://github.com/pacslim/neon-syntax) | Milscap, for others to use under CC BY 4.0 |
 | Pictures from the slop machine | Volunteers of the [AI Horde](https://aihorde.net), named under each picture |

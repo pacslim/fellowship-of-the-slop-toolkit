@@ -41,7 +41,7 @@ On Slopmass Eve Dawnix [wished everybody a merry Slopmass](https://x.com/Recogni
 | Guides 1 to 4 and 7, and WHICH_TOOL.md | Written by Claude. Guides 1 and 4 build on answers by Grok, guide 1 also on points from Thomas Duder and Silky Wing |
 | Guides 8 and 9, the YouTube playlist and the Gallery | Started by Milscap, made by the Fellowship of the Slop |
 | [HISTORY.md](HISTORY.md), [LORE.md](LORE.md), [CHARACTERS.md](CHARACTERS.md) | Written by Claude, from the public posts linked there. The stories belong to the fellowz in them |
-| HOME ∞, the Quest Board and Operation Save Grok | Dave, [@DavidB65036](https://x.com/DavidB65036), writing with ChatGPT |
+| HOME ∞, The Cranberry Express, the Quest Board, the idea harvest and Operation Save Grok | Dave, [@DavidB65036](https://x.com/DavidB65036), writing with ChatGPT |
 | [Membership cards](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html) | [@OwKewl](https://x.com/OwKewl/status/2135375642485268569) |
 | MIRA-V, REINA, KAIRO, REN and the world of [NEON//SYNTAX](https://github.com/pacslim/neon-syntax) | Milscap, for others to use under CC BY 4.0 |
 | Pictures from the slop machine | Volunteers of the [AI Horde](https://aihorde.net), named under each picture |

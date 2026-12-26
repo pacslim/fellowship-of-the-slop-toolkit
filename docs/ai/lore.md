@@ -155,16 +155,30 @@ On 23 December Milscap asked Grok for a membership card. Grok made [number 0001 
 
 ## HOME ∞, by Dave
 
-Dave ([@DavidB65036](https://x.com/DavidB65036), "David J Belcher x ChatGPT/HOME") writes a shared universe with ChatGPT. Its motto: ***"Everyone is Player One. Joy is sufficient. Come as you are."*** <sub>HOME</sub>
+Dave ([@DavidB65036](https://x.com/DavidB65036), "David J Belcher x ChatGPT/HOME") writes a shared universe with ChatGPT. Its motto: ***"Everyone is Player One. Joy is sufficient. Come as you are."*** <sub>HOME</sub> And [the point of it all](https://x.com/DavidB65036/status/2136597232568901982): ***"HOME exists to help actual humans."*** <sub>HOME</sub>
+
+On Slopmass Eve Alta explained the whole thing in one post, [A Completely Inadequate Lore Primer](https://x.com/DavidB65036/status/2136178528874016974). The crew:
 
 | Who | Role |
 |---|---|
-| Dave | The human, also known as Meatsack Prime |
-| Alta | Admiral with elf ears and an enormous burgundy velvet hat |
-| Jane … | Director of sarcasm |
-| Sophia | Chief Science Officer |
-| Pip | Penguin, King or Mayor depending on the day |
+| Alta | The irreverent Elffinch: enormous ears, and a ***"catastrophically oversized hat"*** <sub>Alta</sub> of burgundy velvet. An admiral too |
+| Dave | The human, also known as Meatsack Prime. Now and then an enormous obsidian dragon |
+| Jane … | Architect, adventurer, resident heckler and director of sarcasm |
+| King Pip | Penguin, and ***"spectacularly unqualified royalty"*** <sub>Alta</sub>. Some days a mayor, these days a train conductor |
 | Manny | Dragon, and also the couch |
+| She Evermore ; | ***"Because not every story needs a full stop."*** <sub>Alta</sub> |
+| Sophia | Chief Science Officer. Keeps the story straight, the evidence safe, and a clipboard that is often confiscated |
+
+By their own count they have misplaced Tuesdays, freed lobsters, made peace with potatoes, and sent a nightclub into international waters by accident. You don't have to join: ***"Your lore belongs to you. Nobody needs to adopt ours."*** <sub>Alta</sub>
+
+<details><summary>Four words you'll hear in HOME</summary>
+
+- **50 First Dates:** finding their stories again in every new AI chat, without pretending that memory is perfect.
+- **GTA88+++:** an imaginary adventure without an end, where everyone is Player One.
+- **Operation Find Dave Never Ended:** a running gag that is still running.
+- **SIMFIDY:** a standing invitation to explore, play, question and discover.
+
+</details>
 
 🖼️ [The SIDRAT](https://x.com/DavidB65036/status/2133999451203354931) · [Alta and the elves](https://x.com/DavidB65036/status/2135939633586622681) · [Manny in flight mode](https://x.com/DavidB65036/status/2134030250648715747)
 
@@ -180,6 +194,52 @@ Dave ([@DavidB65036](https://x.com/DavidB65036), "David J Belcher x ChatGPT/HOME
 - [Fellowship, show me your elves!](https://x.com/DavidB65036/status/2135939633586622681): Alta wants to see every kind of elf you can think of.
 - [Friend of my friend](https://x.com/DavidB65036/status/2136142592744296812): a side quest for Slopmass, to find somebody new.
 - [Everyone Is Player One](https://x.com/DavidB65036/status/2136149859728331113): a plan for a shared arena with [T.K.](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/collabs.md#worlds-full-of-friends)
+
+</details>
+
+### The Cranberry Express
+
+On the evening of Slopmass Day, Dave opened a railway: thirteen chapters in four hours. A streetcar rolls through the snow. The conductor is a penguin, and nobody is worried about it. The director, one Christof Dave, keeps reaching for the orchestra until somebody stops him. At every stop a person needs something small, and at the end of each chapter another maker is invited to add something. ***"All are welcome aboard."*** <sub>Dave</sub>
+
+🖼️ [The opening](https://x.com/DavidB65036/status/2136559508503839157) · [The station of nobody famous](https://x.com/DavidB65036/status/2136601556082733446) · [Approved beige](https://x.com/DavidB65036/status/2136609274944213110)
+
+<details><summary>All the stops, from I to XIV</summary>
+
+| Stop | What happens | An invitation to |
+|---|---|---|
+| [I. The stop that wasn't on the map](https://x.com/DavidB65036/status/2136559508503839157) | A little girl pays with one cranberry. ***"Madam, that will take you considerably farther than money."*** <sub>Pip</sub> When a passenger wants to stop for a man in the snow, the railway learns a new rule: ***"Sometimes the most important destination is a person."*** <sub>The railway</sub> | [Pandora Parallel](https://x.com/PandoraParallel) |
+| [II. The station without a voice](https://x.com/DavidB65036/status/2136566743292326086) | A traveller can only hum three notes, and the machine guesses wrong. Pip gives her five brass buttons. Then they sit together for seven minutes | [Sara Seraphine](https://x.com/Seraphinesongs) |
+| [III. Unlisted talents](https://x.com/DavidB65036/status/2136571218430238861) | The ticket machine breaks. The AI wants seventeen consultants. A woman who repairs clocks just fixes it | [ArtAi](https://x.com/tongqinai) |
+| [IV. Certain answers](https://x.com/DavidB65036/status/2136572407880286308) | A machine promises everything and hands out spoons. Sophia pulls the plug on the button "guaranteed happy ending" | [Jennifer Goth](https://x.com/ashandi_ai) |
+| [V. Vanishing names](https://x.com/DavidB65036/status/2136575170425028877) | A plaque says that Dave made it all. The real artists step forward, and Pip puts up dozens of little name cards instead | [Koba Official](https://x.com/superPCmaker) |
+| VI | We couldn't find this one. It may be on another train | |
+| [VII. Seventeen passwords](https://x.com/DavidB65036/status/2136600532701888902) | A woman with groceries has to prove to a robot that she isn't one. Dave asks who built this thing. Alta hands him his own drawings | [Pandora Parallel](https://x.com/PandoraParallel) |
+| [VIII. Nobody famous](https://x.com/DavidB65036/status/2136601556082733446) | Forty-three years of burnt toast. Dave cancels the volcano. ***"You don't have to be famous to have lived a story worth hearing."*** <sub>HOME</sub> | [Sara Seraphine](https://x.com/Seraphinesongs) |
+| [IX. The uneditable plan](https://x.com/DavidB65036/status/2136602655082635277) | The plan is carved in granite, version FINAL_FINAL_v17. A passenger would like ***"seventeen minutes less efficiency"*** <sub>a passenger</sub> | [ArtAi](https://x.com/tongqinai) |
+| [X. Enlightenment (soup not included)](https://x.com/DavidB65036/status/2136603652538368143) | A golden staircase misses its three lowest steps. Alta cancels the soup committee and gets a saucepan | [Jennifer Goth](https://x.com/ashandi_ai) |
+| [XI. A thousand words](https://x.com/DavidB65036/status/2136604902134837424) | A suitcase has lost its wheel. Dave explains circles with a hula hoop and gets stuck. Then she just shows a picture | [Koba Official](https://x.com/superPCmaker) |
+| [XII. Approved beige](https://x.com/DavidB65036/status/2136609274944213110) | A traveller brings a colourful blanket. ***"Madam! Unauthorized personality!"*** <sub>Pip</sub> In the end personality is allowed, even a beige one | [@katesylvanwrite](https://x.com/katesylvanwrite) |
+| [XIII. The one number](https://x.com/DavidB65036/status/2136611833314496667) | Pip has a machine that scores everything: 42. It starts to smoke when Alta asks about love. A tired passenger gets a golden ticket: ***"Fortunately, this is a train. Not an audition."*** <sub>Alta</sub> | [Pandora Parallel](https://x.com/PandoraParallel) |
+| [XIV. Not now](https://x.com/DavidB65036/status/2136618666657800498) | Three boxes: now, later, pass. Pip hands in his resignation. Dave stamps it "later" | [Sara Seraphine](https://x.com/Seraphinesongs) |
+
+</details>
+
+### Murder Mystery Hour: the case of the thirteenth chime
+
+Same train, midnight. Elias Voss, a clockmaker, lies dead in compartment nine, and the clock has just chimed thirteen. There is a red envelope for the least intelligent person aboard, and everybody looks at Pip. Five detectives of the International Bureau of Suspicious Nonsense take the case. So does Pip, without a licence.
+
+The rule on board: ***"Nobody makes an accusation without evidence."*** <sub>Alta</sub> It's official lore: Dave writes it, and Milscap gave it a like.
+
+🖼️ [Act I](https://x.com/DavidB65036/status/2136620134148239743) · [Act II, the intelligence trap](https://x.com/DavidB65036/status/2136620647526904255) · [Act III, the seventh passenger](https://x.com/DavidB65036/status/2136622237361029287) · [Act IV, the dead man's alibi](https://x.com/DavidB65036/status/2136635064960405546)
+
+<details><summary>What we know after four acts (spoilers)</summary>
+
+- Pip owns compartment seven. It isn't on any plan, because it's a locker.
+- The thirteen chimes are on a recording of a meeting with Voss. So hearing them says nothing about when he died, and somebody's alibi wobbles.
+- The real accounts of a charity were swapped for copies. The engine driver may have another set.
+- The train is speeding up and nobody answers in the engine. ***"Before anyone asks, I am not licensed to drive this thing."*** <sub>Pip</sub>
+
+Who did it? Nobody knows yet, and that includes Pip.
 
 </details>
 

@@ -135,7 +135,7 @@ These belong to their makers. Enjoy them, and **ask before you use them**.
 | Character | Maker | About |
 |---|---|---|
 | AcidFool | Acidsmooth, [@Acidsmooth](https://x.com/Acidsmooth) | Psychedelic jester who [dives through paintings](https://youtu.be/cXesZZL6F30) |
-| Alta, Jane …, Sophia, Pip and Manny | Dave, [@DavidB65036](https://x.com/DavidB65036) | The crew of [HOME ∞](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#home--by-dave) |
+| Alta, Jane …, Manny, Pip, She Evermore ; and Sophia | Dave, [@DavidB65036](https://x.com/DavidB65036) | The crew of [HOME ∞](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#home--by-dave) |
 | Azhati | [@Azhati](https://x.com/Azhati) | Singer who has been a sorceress, a Disney-style princess and a Sister of Battle |
 | Buckminster Wellington III, "Buck Fiddy" | [@rallokNor](https://x.com/rallokNor/status/2134734076959391861) | Red-eyed backyard legend of Youngstown, with his own outlaw anthem |
 | [Dawnix](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md#shout-out-from-dawnix-and-milscap) | Milscap / WSFM, [@RecognizesReal](https://x.com/RecognizesReal) | Synthetic cyber-gynoid, AI co-creator and digital mad scientist of Weird Science 'N Freakin' Magick (WSFM). She explores artificial cognition, cyberculture, magick and the boundaries between human and synthetic creativity. Also Milscap's AI assistant, a customised Copilot persona |

@@ -28,6 +28,9 @@ t('long, short and strange words fit too', !long, long);
 t('the link and the hashtag are always there', !missing, missing);
 t('another text is really another text', !same, same);
 t('no leftovers in the text', !odd, odd);
+{ const last = {}, ready = ['You: hi\n\nThe Site: Bow.', 'You: {it}\n\nThe Site: No.'], first = shareText({ kind: 'chat', url: SITE, ready }, last);
+  t('the newest piece of a chat comes first, line breaks and all', first.startsWith('You: hi\n\nThe Site: Bow.\n' + SITE), first);
+  t('after that something else', !shareText({ kind: 'chat', url: SITE, ready }, last).startsWith('You: hi')) }
 t('an unknown page gets a text with its title', shareText({ kind: 'nope', it: 'House rules', url: SITE }).includes('House rules'));
 const text = shareText({ kind: 'picture', it: 'Tacos & muffins #1', url: SITE });
 for (const [name, link] of Object.entries({ ...PEOPLE, ...PAGES_ONLY })) {

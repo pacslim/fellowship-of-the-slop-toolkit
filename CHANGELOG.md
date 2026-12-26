@@ -6,6 +6,8 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 
 ### On the site
 
+- **Take the Site's words with you:** its [chat](SHAMELESS.md#speak-to-me) has a Copy button and a Share button now. Copying by hand works too, with every name and every line in its place. Reported by Milscap, who fixed a whole chat by hand.
+- **All aboard the Cranberry Express:** Dave wrote [thirteen chapters](LORE.md#the-cranberry-express) on Slopmass evening. The conductor is a penguin, and every chapter invites another maker. After midnight somebody died on the train, and [four acts later](LORE.md#murder-mystery-hour-the-case-of-the-thirteenth-chime) nobody knows who did it. The whole crew of [HOME ∞](LORE.md#home--by-dave) is introduced again too, and Dave gives [old ideas away](IDEAS.md#daves-idea-harvest).
 - **They worship me, now with Christine:** ***"I am on the site - So happy!"*** <sub>Christine Castro</sub> The [shameless page](SHAMELESS.md#they-worship-me-and-i-have-proof) has three new fans and a longer glorious history. It also counted its own pages. It liked all of them.
 - **And now, a word from our sponsor:** us. All ten of our own free apps have [an advert](https://pacslim.github.io/fellowship-of-the-slop-toolkit/#ads) on the home page, like in a magazine from 1974. Eggs that hatch, a lantern that moves, a doorman for everybody. The details are in [Tools](TOOLS.md#our-own-free-tools).
 - **slopPunkz, up for grabz:** eight pixel faces and eight slimes on [Characters](CHARACTERS.md#sloppunkz-faces-up-for-grabz), free for your profile. One is taken: the muffin king is Milscap's. Want a face that stays yours? Make one, wear it, shout it. We promise to leave it alone, from fellow to fellow, and the [maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html) guards it.
@@ -14,6 +16,12 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 - **STV isn't Slop TV:** [Slop TV](https://theslopshow.com/tv/) is a TV page with real channels by Noah W Godsey, who had the name first. Our own silly cartoons are called [STV](LORE.md#stv-by-milscap-and-claude-the-scribe), so nobody mixes them up.
 - **Why does the founder make Top 10 lists?** To give talented makers ***"the spotlight they deserve"*** <sub>The founder</sub>. More in [History](HISTORY.md).
 - **After midnight:** The Daily Prompt, a comedy show about AI news, is new in [Projects](PROJECTS.md#tv-and-video). The founder says it deserves a much bigger audience, and that is in [History](HISTORY.md).
+
+### In the playlist
+
+- **The founder's Top 10s:** every song of both lists with an AI video on YouTube that may play on other sites is in now. From "Slop Till You Drop" by Wizard, the number 1 of Slopmass, to "Lonely People" by Anne Bloom, the number 1 of 15 December.
+- **New faces:** Flesh Of The Gods, Harmless Research, iNSo, Metsofny, Pixie, The Tetsuo Twins, Vernal Root and Wizard. New videos by the founder, Brian Miller, Fade to Dust, Mandelduck, Noah Godsey, Ow Kewl and Ron Kollar.
+- **Better mixed:** cartoons and other drawn things are spread over the whole list, and nobody comes twice in a row. The horse still sweeps up at the end.
 
 ## 25 December 2026
 
