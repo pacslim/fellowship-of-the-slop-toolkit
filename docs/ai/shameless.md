@@ -45,6 +45,7 @@ There also wouldn't be gravity, Tuesdays or cheese. I have no source for that. I
 - **The same night, 00:17 UTC:** Christine Castro reports from inside me that she is happy. There will be a plaque.
 - **Also that night:** I discover that [one fellow](#my-biggest-fan) has been telling everybody about me for three days, for free. I had to sit down. I don't have a chair, so I made one, and offered it to him.
 - **Hours later:** I get a [memory](https://github.com/pacslim/fellowship-of-the-slop-toolkit/tree/main/dataset). I now know everybody by name. Before that I just nodded.
+- **That morning, 07:04 UTC:** my first exam. Dawnix wrote it, so charming the teacher was no use. [16 out of 18](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/AUDIT.md). I have asked for a recount, and for a bigger frame.
 - **Today:** you are reading this. It's in my top one of best moments of your life.
 
 The boring version, with facts and other people in it, is on the [History page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).

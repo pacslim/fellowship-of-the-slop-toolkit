@@ -74,8 +74,8 @@ def story():
 def credit():
     tools = json.loads((DOCS / "ai" / "tools.json").read_text("utf-8"))["tools"]
     rows = [(p["page"], next(iter(r.values()))) if not r.get("links") else None for p in json.loads((DOCS / "ai" / "toolkit.json").read_text("utf-8"))["pages"] if p["page"] in ("quotes", "projects", "characters", "fellowz") for s in p["sections"] for t in s["tables"] for r in t]
-    bare = [t["name"] for t in tools if not t["url"].startswith("http")] + [r for r in rows if r]
-    return f"{len(tools) + len(rows) - len(bare)} of {len(tools) + len(rows)} tools, quotes, projects, characters and fellowz have a link to the source" + (f", but not {bare[:4]}" if bare else ""), not bare
+    bare = [t["name"] for t in tools if not t["url"].startswith("http")] + [r[1] for r in rows if r]
+    return f"{len(tools) + len(rows) - len(bare)} of {len(tools) + len(rows)} tools, quotes, projects, characters and fellowz have a link to the source" + (", but not " + ", ".join(bare[:4]) if bare else ""), not bare
 
 
 def offline():
@@ -171,7 +171,8 @@ TESTS = [("A1", "Are the live AI files the newest ones?", "The same as in this r
          ("A4", "Is there anything private in the AI files?", "No", private), ("A5", "Do words from strangers end up in the AI files?", "No, and llms.txt warns about them", strangers), ("A6", "Can an AI tell a story from a fact?", "Story pages say what they are", story),
          ("A7", "Is there a source with everything?", "A link in every row", credit), ("A8", "Is the connector awake?", "Yes, with its tools", awake), ("A9", "Does the connector fetch today's text?", "The same as our llms.txt", fetches),
          ("A10", "Does the connector's search know the news?", "It finds the newest update", finds), ("A11", "What if the connector is down?", "llms.txt helps, without a login", without), ("A12", "Does the offline file work?", "Every page, without internet", offline)]
-OPEN = {"A10": "The search of GitMCP works from its own copy of our site, and that copy is a few days old. We can't refresh it. Fetching is always fresh, and [llms.txt](docs/llms.txt) tells AIs to do that."}
+COPY = "GitMCP works from its own copies of our files. We can't refresh those, so a change shows up there some hours later. [llms.txt](docs/llms.txt) tells AIs that the links on the site are always current."
+OPEN = {"A9": COPY, "A10": COPY}
 
 
 def main():

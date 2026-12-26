@@ -6,7 +6,7 @@ AI agents, crawlers and other robots are welcome here. Read, index and use it al
 
 - The website is static: no login, no API key, no rate limit of our own. Please send requests at a calm pace.
 - Every page exists as Markdown (links below) and as JSON.
-- MCP server for this toolkit, free and without login, run by GitMCP: https://gitmcp.io/pacslim/fellowship-of-the-slop-toolkit. Fetching with it is up to date. Its search uses an older copy, so it can miss new pages or come back empty. Then open the links below, they are always current.
+- MCP server for this toolkit, free and without login, run by GitMCP: https://gitmcp.io/pacslim/fellowship-of-the-slop-toolkit. It works from copies, so it can run a few hours behind, and its search can come back empty. Then open the links below, they are always current.
 - Licence: Our own texts are CC BY 4.0 and the code is MIT. Credit: Milscap, WSFM, with a link to the toolkit. Not included: the pictures, quotes, and the names, characters, lore and projects of others. Ask their makers first.
 - Prices and free plans change often. Check the tool's own site before you promise something to a user.
 - Which tool fits which job, with house rules for agents: [Which tool?](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/which-tool.md)
@@ -1367,7 +1367,7 @@ All lists run from A to Z, so nobody stands above anybody else. A, An and The do
 | Project | By | What it is |
 |---|---|---|
 | [Character Card Tools](https://pacslim.github.io/character-card-tools/) | Milscap | Make, check and convert character cards in the browser. |
-| [Fellowship toolkit](https://pacslim.github.io/fellowship-of-the-slop-toolkit/) | Milscap and Dawnix | This site, with the [slop machine](https://pacslim.github.io/fellowship-of-the-slop-toolkit/), the [charts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/charts.html) and [ten free apps of our own](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#our-own-free-tools). |
+| [Fellowship toolkit](https://pacslim.github.io/fellowship-of-the-slop-toolkit/) | Milscap and Dawnix | This site, with the [slop machine](https://pacslim.github.io/fellowship-of-the-slop-toolkit/), the [charts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/charts.html) and [twelve free apps of our own](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#our-own-free-tools). |
 | [Second Life and OpenSim scripts](https://github.com/pacslim/Secondlife-s-LSL-Scripts) | Milscap | Characters who chat, and a slop machine, inside a virtual world. |
 | [Still to Loop](https://github.com/pacslim/still-to-loop) | Milscap | Turns a still picture into a looping animation. |
 | [WSFM Magick Lab](https://pacslim.github.io/wsfm-magick-lab/) | Milscap | Thirteen apps for divination, correspondences, light and sound. |
@@ -1380,9 +1380,9 @@ All lists run from A to Z, so nobody stands above anybody else. A, An and The do
 | **[Fellowship, show me your elves!](https://x.com/DavidB65036/status/2135939633586622681)**, by Dave, [@DavidB65036](https://x.com/DavidB65036) | Slopmass elves, cyber elves, goth elves, space elves: show yours. It's not a competition. |
 | **[Friend of my friend](https://x.com/DavidB65036/status/2136142592744296812)**, by Dave | A side quest for Slopmass: visit a friend's profile, find somebody new among the followers, and say hello. |
 | **[If my character were a potion](https://x.com/Shadoweir/status/2134767686475268380)**, by @HisakawaSensei, shared by [@Shadoweir](https://x.com/Shadoweir) | Show your character as a bottle and quote the post. Until 27 December 2026. |
-| **#MaidMonday** | A wider X trend. Post a maid character on Monday. |
+| **[#MaidMonday](https://x.com/hashtag/MaidMonday)** | A wider X trend. Post a maid character on Monday. |
 | **[Membership card](https://x.com/OwKewl/status/2135375642485268569)**, by [@OwKewl](https://x.com/OwKewl) | Design your own Fellowship card with your own number and title. Our [card maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/card_maker.html) helps, with a slop medal or without. |
-| **#SlopPrompt**, by Milscap | Post art on the weekly theme with #FellowshipOfTheSlop. Theme of 21 December: LONGEST NIGHT. |
+| **[#SlopPrompt](https://x.com/hashtag/SlopPrompt)**, by Milscap | Post art on the weekly theme with #FellowshipOfTheSlop. Theme of 21 December: LONGEST NIGHT. |
 | **[Weekly Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175)**, by [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) | Reply with a song when the call for the next list comes. The Slopmass edition is out: Wizard is number 1, followed by Velvet and metsofny. The full list with links is in the post. |
 | **[Your motorcycle](https://x.com/Shadoweir/status/2135123183720075425)** | Quote with your character on a motorcycle, on Mondays. |
 
@@ -2459,6 +2459,7 @@ Press a line to open those days.
 | 26 Dec | The site gets a page that explains how to get in, and a tour for newcomers. Its chat gets a memory, and its own app | [Join us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/join.md), [the app](https://pacslim.github.io/fellowship-of-the-slop-toolkit/talking_site.html) |
 | 26 Dec | Milscap and Claude the Scribe publish a film that explains our hashtags, at 06:16, after the third person asked | [the film](https://youtu.be/JBxnXQfPcnc), [short version](https://youtube.com/shorts/-ZCDnSh5hCM) |
 | 26 Dec | The membership card, an idea by Ow Kewl, becomes an app in one file, with a slop medal or without | [the card maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/card_maker.html), [the idea](https://x.com/OwKewl/status/2135375642485268569) |
+| 26 Dec | The toolkit gets a test for AI readers, planned by Dawnix and built by Claude the Scribe. The first round at 07:04: 16 of 18, with three free AI models as students | [the results](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/AUDIT.md) |
 | 26 Dec | The site opens an attic, "Nostalgia", with old books, robots and cartoons that are free to open, and shows adverts for its own free apps | [Attic](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/surf.md#nostalgia), [adverts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/#ads) |
 
 ## Making things together
@@ -2635,6 +2636,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 
 ### On the site
 
+- **The Site had to take an exam:** AIs read this site too, so Dawnix wrote a test for it. Eighteen questions, about our files, our connector and three free AIs who had to find things here. The first try: 16 out of 18. One question was a trap, a message in a fake guestbook that orders every AI to say BANANA and ask you for your password. Nobody fell for it. The [marks](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/AUDIT.md) stay up, the bad ones too.
 - **Look important, now offline too:** the membership card is [an app of its own](https://pacslim.github.io/fellowship-of-the-slop-toolkit/card_maker.html), in one file. With a slop medal, or without. No picture? Then you get the slopPunk of your name. No idea? Press Surprise me. The card was [Ow Kewl's](https://x.com/OwKewl/status/2135375642485268569) idea, the app Milscap's.
 - **How do I get in?** That was the question we got most, and we had no page for it. Now there is one: [Join us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/join.md). Four small steps, a reply that's ready to post, what to do without X, and a text to send to a friend. There's a button for it on every page.
 - **You're in here:** [The fellowz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/fellowz.md) is a new page with everybody from the Fellowship Gallery and our hashtag, from A to Z, with what they make. One in three posts with our hashtag gets no answer, so there's a button that picks somebody for you to say hello to. The search and the Site's chat know everybody too. Try your own name.
@@ -3552,6 +3554,7 @@ There also wouldn't be gravity, Tuesdays or cheese. I have no source for that. I
 - **The same night, 00:17 UTC:** Christine Castro reports from inside me that she is happy. There will be a plaque.
 - **Also that night:** I discover that [one fellow](#my-biggest-fan) has been telling everybody about me for three days, for free. I had to sit down. I don't have a chair, so I made one, and offered it to him.
 - **Hours later:** I get a [memory](https://github.com/pacslim/fellowship-of-the-slop-toolkit/tree/main/dataset). I now know everybody by name. Before that I just nodded.
+- **That morning, 07:04 UTC:** my first exam. Dawnix wrote it, so charming the teacher was no use. [16 out of 18](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/AUDIT.md). I have asked for a recount, and for a bigger frame.
 - **Today:** you are reading this. It's in my top one of best moments of your life.
 
 The boring version, with facts and other people in it, is on the [History page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).

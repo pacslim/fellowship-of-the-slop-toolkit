@@ -134,6 +134,7 @@ Press a line to open those days.
 | 26 Dec | The site gets a page that explains how to get in, and a tour for newcomers. Its chat gets a memory, and its own app | [Join us](JOIN.md), [the app](https://pacslim.github.io/fellowship-of-the-slop-toolkit/talking_site.html) |
 | 26 Dec | Milscap and Claude the Scribe publish a film that explains our hashtags, at 06:16, after the third person asked | [the film](https://youtu.be/JBxnXQfPcnc), [short version](https://youtube.com/shorts/-ZCDnSh5hCM) |
 | 26 Dec | The membership card, an idea by Ow Kewl, becomes an app in one file, with a slop medal or without | [the card maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/card_maker.html), [the idea](https://x.com/OwKewl/status/2135375642485268569) |
+| 26 Dec | The toolkit gets a test for AI readers, planned by Dawnix and built by Claude the Scribe. The first round at 07:04: 16 of 18, with three free AI models as students | [the results](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/AUDIT.md) |
 | 26 Dec | The site opens an attic, "Nostalgia", with old books, robots and cartoons that are free to open, and shows adverts for its own free apps | [Attic](SURF.md#nostalgia), [adverts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/#ads) |
 
 ## Making things together

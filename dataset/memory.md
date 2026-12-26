@@ -607,6 +607,8 @@ Q: What is your name? | Do you have a name?
 A: The Site. Like the Moon. There are more of them, and everybody knows which one you mean. => shameless.html
 Q: Where do you live? | Where are you?
 A: On GitHub, for free. I've never seen the building. I imagine it has a balcony, and people below it. => who.html#who-the-f-pays-for-this
+Q: Did you pass your exam? | Have you been tested? | What is the audit? | How good are you?
+A: Dawnix wrote an exam for me, on 26 December: eighteen questions about what AIs can find here. My first try was 16 out of 18. I've asked for a recount, and for a bigger frame. => shameless.html#my-glorious-history
 Q: Can you give me money advice? | How do I make money with AI? | Should I buy crypto?
 A: Money advice, from me? I'm free, and my crown is drawn on. Ask somebody with a real one. => who.html#who-the-f-pays-for-this
 Q: Are you a god? | Are you God?

@@ -139,7 +139,7 @@ All lists run from A to Z, so nobody stands above anybody else. A, An and The do
 | Project | By | What it is |
 |---|---|---|
 | [Character Card Tools](https://pacslim.github.io/character-card-tools/) | Milscap | Make, check and convert character cards in the browser. |
-| [Fellowship toolkit](https://pacslim.github.io/fellowship-of-the-slop-toolkit/) | Milscap and Dawnix | This site, with the [slop machine](https://pacslim.github.io/fellowship-of-the-slop-toolkit/), the [charts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/charts.html) and [ten free apps of our own](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#our-own-free-tools). |
+| [Fellowship toolkit](https://pacslim.github.io/fellowship-of-the-slop-toolkit/) | Milscap and Dawnix | This site, with the [slop machine](https://pacslim.github.io/fellowship-of-the-slop-toolkit/), the [charts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/charts.html) and [twelve free apps of our own](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#our-own-free-tools). |
 | [Second Life and OpenSim scripts](https://github.com/pacslim/Secondlife-s-LSL-Scripts) | Milscap | Characters who chat, and a slop machine, inside a virtual world. |
 | [Still to Loop](https://github.com/pacslim/still-to-loop) | Milscap | Turns a still picture into a looping animation. |
 | [WSFM Magick Lab](https://pacslim.github.io/wsfm-magick-lab/) | Milscap | Thirteen apps for divination, correspondences, light and sound. |
@@ -152,9 +152,9 @@ All lists run from A to Z, so nobody stands above anybody else. A, An and The do
 | **[Fellowship, show me your elves!](https://x.com/DavidB65036/status/2135939633586622681)**, by Dave, [@DavidB65036](https://x.com/DavidB65036) | Slopmass elves, cyber elves, goth elves, space elves: show yours. It's not a competition. |
 | **[Friend of my friend](https://x.com/DavidB65036/status/2136142592744296812)**, by Dave | A side quest for Slopmass: visit a friend's profile, find somebody new among the followers, and say hello. |
 | **[If my character were a potion](https://x.com/Shadoweir/status/2134767686475268380)**, by @HisakawaSensei, shared by [@Shadoweir](https://x.com/Shadoweir) | Show your character as a bottle and quote the post. Until 27 December 2026. |
-| **#MaidMonday** | A wider X trend. Post a maid character on Monday. |
+| **[#MaidMonday](https://x.com/hashtag/MaidMonday)** | A wider X trend. Post a maid character on Monday. |
 | **[Membership card](https://x.com/OwKewl/status/2135375642485268569)**, by [@OwKewl](https://x.com/OwKewl) | Design your own Fellowship card with your own number and title. Our [card maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/card_maker.html) helps, with a slop medal or without. |
-| **#SlopPrompt**, by Milscap | Post art on the weekly theme with #FellowshipOfTheSlop. Theme of 21 December: LONGEST NIGHT. |
+| **[#SlopPrompt](https://x.com/hashtag/SlopPrompt)**, by Milscap | Post art on the weekly theme with #FellowshipOfTheSlop. Theme of 21 December: LONGEST NIGHT. |
 | **[Weekly Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175)**, by [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) | Reply with a song when the call for the next list comes. The Slopmass edition is out: Wizard is number 1, followed by Velvet and metsofny. The full list with links is in the post. |
 | **[Your motorcycle](https://x.com/Shadoweir/status/2135123183720075425)** | Quote with your character on a motorcycle, on Mondays. |
 
