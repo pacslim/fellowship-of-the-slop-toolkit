@@ -75,7 +75,7 @@ On the website everybody has a face, a [slopPunk](CHARACTERS.md#sloppunkz-faces-
 | **Half Human**, [@BioBotGirl](https://x.com/BioBotGirl) | Was a bot before bots were kewl |
 | **Harbinger**, [@HarbingerSuffer](https://x.com/HarbingerSuffer) | Metal, as [Flesh Of The Gods](COLLABS.md#made-together) |
 | **Haunting Fright**, [@Haunting_Fright](https://x.com/Haunting_Fright) | Horror, games & movies |
-| **Hermi**, [@HermiLives](https://x.com/HermiLives) | Says it with pictures |
+| **Hermi**, [@HermiLives](https://x.com/HermiLives) | Says it with pictures, & with [a Latin choir](PROJECTS.md#music) |
 | **Hexriven**, [@hexriven](https://x.com/hexriven) | Dark cyber-industrial music, one half of a duo |
 | **HiaiUrei**, [@HiaiUrei](https://x.com/HiaiUrei) | Pictures, & the [No One Cares Podcast](PROJECTS.md#shows-notes--writing) |
 | **HIGH NRGY Cheetah**, [@Celtic_Dragon_](https://x.com/Celtic_Dragon_) | On fire, & ready to go |
