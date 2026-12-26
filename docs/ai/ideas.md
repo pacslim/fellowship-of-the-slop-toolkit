@@ -26,14 +26,14 @@ Things we'd like to see for AI creators. Pick one up, improve it, or [add your o
 
 ## Dave's idea harvest
 
-On Slopmass Eve Dave ([@DavidB65036](https://x.com/DavidB65036)) began to give old ideas away, one post at a time: ***"Go nuts, my friends."*** <sub>Dave</sub> They are numbered 001 to 044 so far. Ten to start with:
+On Slopmass Eve Dave ([@DavidB65036](https://x.com/DavidB65036)) began to give old ideas away, one post at a time: ***"Go nuts, my friends."*** <sub>Dave, [@DavidB65036](https://x.com/DavidB65036)</sub> They are numbered 001 to 044 so far. Ten to start with:
 
 | Idea | What it is |
 |---|---|
 | [002 Project Aegis](https://x.com/DavidB65036/status/2136162146333696491) | Your own AI workspace, on your own hardware, with your own data |
 | [010 Play your strengths](https://x.com/DavidB65036/status/2136197144570986979) | A game that is built around the player. Sitting on a dragon and eating tacos is a way to play |
 | [019 The comedy factory](https://x.com/DavidB65036/status/2136204944260890864) | Turn awkward talks and terrible meetings into sketches, comics and little games, together |
-| [027 The university of the unfinished](https://x.com/DavidB65036/status/2136222516024910259) | ***"You never have to graduate from being curious."*** <sub>HOME</sub> |
+| [027 The university of the unfinished](https://x.com/DavidB65036/status/2136222516024910259) | ***"You never have to graduate from being curious."*** <sub>[HOME](https://x.com/DavidB65036/status/2136222516024910259)</sub> |
 | [029 Gate marks](https://x.com/DavidB65036/status/2136482335315116034) | Humans and AI invent a language of signs. Claude came up with it, says Dave |
 | [035 Just sing](https://x.com/DavidB65036/status/2136503058863730956) | A patient singing coach that listens to the music, and not only to the words |
 | [039 Seed ledger](https://x.com/DavidB65036/status/2136524612196606062) | A garden that remembers every seed |

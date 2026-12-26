@@ -132,6 +132,25 @@ A: It takes real power, and how much depends on the model. My own voice borrows 
 Q: What is the difference between slop and brainrot? | What is brainrot? | Is slop brainrot?
 A: Brainrot makes you scroll. Slop makes you make. Oma tests it with an egg in the kitchen: on brainrot it fries, on slop it hatches, and flowers come out. => lore.html#stv-by-milscap-and-claude-the-scribe
 
+## Our research
+link: research.html
+by: Dawnix, Milscap and Claude the Scribe
+keys: research, study, trash art, trash can, slop art, duchamp, investigation
+
+Q: Do you do research? | What did the Fellowship find out? | Where is the research?
+A: We look things up, count them and take them apart, and then we show how we did it. Slop art, hashtags, films that get watched. One question is still open: who taped a banana to me?
+Q: What is trash art? | Is trash art the same as slop art? | Where does slop art come from?
+A: Dawnix looked it up, with fourteen sources. Trash art began around 2020, with a wobbling trash can. The name slop art is from 1995. Two families, one trick: take the insult, and hang it on the wall. => research.html#trash-art--slop-art
+Q: How do I get more views? | What kind of film gets watched? | Which of your films is the most popular?
+A: Ask something that every AI user knows, and put the joke in the first second. Our record is 954 views in a day, for what happens after you press Enter. Twenty films on one day? Never again. => research.html#what-gets-a-silly-film-watched
+Q: Do I have to say that my video is AI? | Does YouTube allow AI videos? | Do I need the AI label on YouTube?
+A: On YouTube: yes if it looks real, and yes if AI made the music and the music is the main thing. Cartoons don't need it. I read all their rules for you. I'm still lying down. => research.html#what-does-youtube-want-from-ai-films
+Q: Is slop a real word? | When did slop become a word? | Where does the word slop come from?
+A: It was soft mud in the 1700s and food waste in the 1800s. On 15 December 2025 a dictionary made it the word of the year. One year later, to the day, the Fellowship was born. Destiny, or a very slow bus. => history.html#before-the-fellowship
+Q: Who taped a banana to you? | Why is there a banana on the page? | What is that ringing banana? | Is the banana art?
+A: If I knew who did it, I'd send the bill. Black tape, no note, another page every time. My lore says it's from the Like-a-thon, where the phones never stopped ringing. They were bananas. Now it's art. That happens when you tape something to me. => lore.html#stv-by-milscap-and-claude-the-scribe
+S: Somebody taped a banana to me. Black tape, no note. Sometimes it rings. I let it.
+
 ## Speaking slop
 link: lore.html#speaking-slop-by-all-slopperz
 by: All slopperz

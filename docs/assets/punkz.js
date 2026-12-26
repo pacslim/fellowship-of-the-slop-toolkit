@@ -133,8 +133,8 @@ const SITE_FACE = (() => {
 })();
 // a picture address for an <img>, sharp at any size
 const pfp = px => 'data:image/svg+xml,' + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${N} ${N}" shape-rendering="crispEdges">${svgOf(px)}</svg>`);
-// a face nobody has claimed, as pixels or as a picture address. Give it a word, or it makes one up
-const freeFace = (seed = 'face ' + Math.random()) => { for (let i = 0; ; i++) { const s = i ? seed + i : seed, f = punk(s, {}); if (!TAKEN[faceprint(s, f)]) return pixels(s, f) } }, anyFace = seed => pfp(freeFace(seed));
+// a face nobody has claimed, as pixels or as a picture address. Give it a word, or it makes one up. picks: the parts you choose yourself
+const freeFace = (seed = 'face ' + Math.random(), picks = {}) => { for (let i = 0; ; i++) { const s = i ? seed + i : seed, f = punk(s, picks); if (!TAKEN[faceprint(s, f)]) return pixels(s, f) } }, anyFace = seed => pfp(freeFace(seed));
 return { TAU, clamp, fnv1a, RNG, N, CREW, EYES, INKS, VIBE, PARTS, TAKEN, SITE_FACE, nameOf, punk, pixels, svgOf, faceprint, pfp, freeFace, anyFace };
 })();
 if (typeof module !== 'undefined') module.exports = PUNKZ;

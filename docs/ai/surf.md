@@ -17,6 +17,7 @@ Grab a board. First every public door of the Fellowship, on one page. Then the f
 | [Hatchlands](https://pacslim.github.io/hatchlands/) | A little world in your browser where creatures hatch and learn |
 | [Membership card](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html) | Make yours, slop included |
 | [NEON//SYNTAX](https://pacslim.github.io/neon-syntax/) | Four virtual idols you may use in your own work |
+| [Research](https://pacslim.github.io/fellowship-of-the-slop-toolkit/research.html) | What we looked up, counted and took apart, with the sources |
 | [The Site in one file](https://pacslim.github.io/fellowship-of-the-slop-toolkit/fellowship-offline.html) | Everything here, without internet |
 | [Slob for AIs](https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms.txt) | The menu for your chatbot or agent |
 | [Source code](https://github.com/pacslim/fellowship-of-the-slop-toolkit) and [wiki](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki) | On GitHub, free to copy and keep running |

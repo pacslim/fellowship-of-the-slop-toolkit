@@ -22,7 +22,7 @@ def ratio(a, b):
     return (a + .05) / (b + .05)
 
 
-PAIRS = [(t, b) for t in ("ink", "soft", "slime", "link") for b in ("bg", "panel", "code")] + [("on-slime", "slime"), ("goo", "night"), ("chalk", "night"), ("ok", "panel"), ("warn", "panel")]
+PAIRS = [(t, b) for t in ("ink", "soft", "slime", "link") for b in ("bg", "panel", "code")] + [("on-slime", "slime"), ("goo", "night"), ("chalk", "night"), ("ok", "panel"), ("warn", "panel"), ("ink", "mark"), ("link", "mark")]
 bad, seen = [], 0
 for color, day, strong in itertools.product(themes, ("", "light"), ("", "strong")):
     on, look = {f"color={color}", f"theme={day}", strong}, {}

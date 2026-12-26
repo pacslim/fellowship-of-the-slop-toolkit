@@ -69,6 +69,7 @@ Our own apps, all free, made in the house. Press one.
 | [LORE.md](LORE.md) | HOME ∞, Admiral Grok, the AI Multiverse, The Sloppening, Fe-Ral and the Great Muffin War |
 | [CHARACTERS.md](CHARACTERS.md) | Four [free characters](CHARACTERS.md#free-to-use) with cards, lore and lyrics, and who made the others |
 | [HISTORY.md](HISTORY.md) | How the Fellowship began, with a source for every step |
+| [RESEARCH.md](RESEARCH.md) | What fellowz and slopperz looked up, counted and tested. Is trash art the same as slop art? |
 | [CHANGELOG.md](CHANGELOG.md) | What changed on the site and in the playlist, and why |
 | [VOLUNTEER.md](VOLUNTEER.md) | How to help: let your computer make pictures for others, or give a minute of your time |
 | [IDEAS.md](IDEAS.md) | What we would like to build next |

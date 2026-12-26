@@ -42,7 +42,7 @@ const twice = mind(), a1 = own('who is Dave', twice); twice.said.push(a1.answer)
 
 // people
 t('knows the makers', M.people.length > 90 && own('Do you know Mila Skye?').answer.includes('Mila Skye') && own('who is @HiaiUrei').answer.includes('No One Cares Podcast'));
-t('and shows where they are', own('do you know SMUD').links[0][1] === 'quotes.html#fellowz');
+t('and shows where they are', own('do you know SMUD').links[0][1] === 'quotes.html#by-smud');
 t('knows you by your name', own("I'm Mila Skye").answer.includes('Mila Skye') && own('hi, my name is gavin').answer.includes('Gavin gunhold'));
 const name = own('am i in here?'); t('asks for your name', name.name === true && own('OwKewl', mind({ name: true })).answer.includes('Ow Kewl'));
 t('makes room for new people', own('Zorgblatt Quux', mind({ name: true })).links[0][1] === 'submit.html' && own('who is Zorgblatt Quux').links[0][1] === 'submit.html');

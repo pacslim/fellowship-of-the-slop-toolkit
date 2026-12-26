@@ -89,7 +89,9 @@ The short explanations that appear when you point at a button are in `site/asset
 
 - The slogan at the bottom, the orders of Rule 10, the jokes and the silly adverts are lists in `site/assets/play.js`. Add a line and it joins in. A silly advert has a link to something of ours that does exist. The adverts with a picture come from the table [Our own free tools](TOOLS.md#our-own-free-tools), just like the wall on the home page. `LIGHT` names the pages that get a joke or an advert between two parts: never guides, forms or the page with the virtual singers. No real brands, and no jokes about real people.
 - The tour of "New here?" is a list in `site/assets/tour.js`. A quest shows one thing that makes the site easier and ends when somebody tries it.
-- Quotes stand in [QUOTES.md](QUOTES.md), and the home page picks one from there at every visit. Only public words, word for word, with a link to the place. The founder is quoted most.
+- Quotes stand in [QUOTES.md](QUOTES.md), one row for every line. The build makes a talk box for everybody, and the home page picks another line at every visit. Only public words, or words that somebody gave us for this wall, word for word. *Who* is a name first, then what they are, then their @name with a link, or the place where you meet them: `Post-Human Swarm, founder, [@PostHuman_Swarm](https://x.com/PostHuman_Swarm)`. *Where* links to the place, and the build adds the day of a post on X. "The founder" is a title and not a name, so the build refuses it. The founder is quoted most.
+- The faces beside the quotes are slopPunkz, made from the names. A picture called `images/face-name.png` wins from that. Real people only get creatures (`CREATURES` in `play.js`), never a face that could be somebody's.
+- The banana is `tape()` in `play.js`. It hangs on another spot every time: always until somebody finds the first one, and in half of the visits after that. Never on a form, next to the singers or on the page of the vault (`BARE`).
 - Calm switches the jokes and the adverts off. Keep it that way: this page must stay pleasant for everybody.
 
 ## The Join page

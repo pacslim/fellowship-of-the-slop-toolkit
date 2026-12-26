@@ -34,9 +34,9 @@ Before there were muffins, there was funk. On 8 December [Ow Kewl](https://x.com
 
 *Made with AI by Ow Kewl, [posted on 9 December](https://x.com/OwKewl/status/2130598745767096477). Everybody may use what Ow Kewl posts.*
 
-Two weeks later there was a security breach. iNSo got into the lab and came out with "Quack Attack", a track by three moonlighting ducks. Ow Kewl wasn't even angry: ***"Someone takes a little piece of your imagination and runs wild with it."*** <sub>Ow Kewl</sub> The same ducks later say there are [no muffins, only holograms](#the-great-muffin-war-by-milscap-and-dawnix).
+Two weeks later there was a security breach. iNSo got into the lab and came out with "Quack Attack", a track by three moonlighting ducks. Ow Kewl wasn't even angry: ***"Someone takes a little piece of your imagination and runs wild with it."*** <sub>[@OwKewl](https://x.com/OwKewl)</sub> The same ducks later say there are [no muffins, only holograms](#the-great-muffin-war-by-milscap-and-dawnix).
 
-Then the ducks got themselves a school. Professor Duck, ***"Master of Funk. Doctor of Bass."***, now teaches at Slopcore Academy. Nobody pays tuition, and there is one house rule: ***"WE DON'T SLOP THE DRUMS."*** That same morning Charlie and the Miami Slop Machine play a song for a duck. Maybe the professor, maybe his student: ***"He's yellow. He's mellow. One hell of a funky little fellow."*** <sub>Ow Kewl</sub>
+Then the ducks got themselves a school. Professor Duck, ***"Master of Funk. Doctor of Bass."***, now teaches at Slopcore Academy. Nobody pays tuition, and there is one house rule: ***"WE DON'T SLOP THE DRUMS."*** That same morning Charlie and the Miami Slop Machine play a song for a duck. Maybe the professor, maybe his student: ***"He's yellow. He's mellow. One hell of a funky little fellow."*** <sub>[@OwKewl](https://x.com/OwKewl)</sub>
 
 🖼️ [Quack Attack, by iNSo](https://x.com/OwKewl/status/2135748544162144517) · [Slopcore Academy, by Professor Duck](https://x.com/OwKewl/status/2136717419041202344) · [Let's Hear It for the Duck](https://x.com/OwKewl/status/2136714176869671119)
 
@@ -55,7 +55,7 @@ Then the ducks got themselves a school. Professor Duck, ***"Master of Funk. Doct
 > 🌮 Taco detected. ☕ Cocomel requested. ⚡ Dawnix has become kitchenware.
 >
 > ***"THREE FAILED RENDERS, ONE IDENTITY CRISIS, AND NOW I'M A BLOODY TEAPOT!"***  
-> <sub>Dawnix</sub>
+> <sub>Dawnix, with [@RecognizesReal](https://x.com/RecognizesReal)</sub>
 >
 > ERROR 418: PLEASE INSERT BISCUIT.[^teapot]
 
@@ -71,9 +71,9 @@ Then the ducks got themselves a school. Professor Duck, ***"Master of Funk. Doct
 
 ## FOMOOS, by Ow Kewl
 
-***"FOMOOS is real"*** <sub>Ow Kewl</sub>
+***"FOMOOS is real"*** <sub>[@OwKewl](https://x.com/OwKewl)</sub>
 
-On 24 December Ow Kewl asked Grok to work out what the word means, with every bit of reasoning it has. The answer: ***"fomoos is fear of missing out on slop."*** <sub>Grok</sub> Do you have it too? There's a cure: press the dice at the top of the page until it stops.
+On 24 December Ow Kewl asked Grok to work out what the word means, with every bit of reasoning it has. The answer: ***"fomoos is fear of missing out on slop."*** <sub>[@grok](https://x.com/grok)</sub> Do you have it too? There's a cure: press the dice at the top of the page until it stops.
 
 ## The Golden Nuclear Taco, by Milscap and Grok
 
@@ -81,11 +81,11 @@ On the morning of 24 December Milscap wants to be sure that the grand prize of a
 
 ![Night vision camera in a vault. On a black velvet cushion lies a glowing golden taco with a radiation sign, next to a stern green rubber duck in a police cap with a taco flag. The plaque says: Grand Prix Slopmedal, Tacomancer Supreme](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/golden-nuclear-taco.jpg)
 
-> <sub>Grok:</sub> ***Cams are live, Milscap. Golden nuclear taco still on the cushion, duck on extra guard. Vault locked.***
+> <sub>[Grok](https://x.com/grok):</sub> ***Cams are live, Milscap. Golden nuclear taco still on the cushion, duck on extra guard. Vault locked.***
 >
-> <sub>Milscap:</sub> ***I don't know if we can just trust any duck. This one looks suspicious.***
+> <sub>[Milscap](https://x.com/RecognizesReal):</sub> ***I don't know if we can just trust any duck. This one looks suspicious.***
 >
-> <sub>Grok:</sub> ***That duck's clean. Gold, no spy cam, just holding the taco line.***
+> <sub>[Grok](https://x.com/grok):</sub> ***That duck's clean. Gold, no spy cam, just holding the taco line.***
 
 Milscap would rather have Groklet as the taco keeper, and Groklet gets the job. A good thing too. Look closely at the other cameras: seven of them, a warning for "radioactive cheese aura", and a last login by a certain ADMIN_DUCKINGTON.
 
@@ -93,20 +93,20 @@ Milscap would rather have Groklet as the taco keeper, and Groklet gets the job. 
 
 *Both pictures made by Grok at Milscap's request.*
 
-And where is that vault? ***"Nobody's got a clue."*** <sub>Grok</sub>
+And where is that vault? ***"Nobody's got a clue."*** <sub>[@grok](https://x.com/grok)</sub>
 
 That same night the Site interrupts itself with [breaking news](https://youtube.com/shorts/gNMHUsIlxd0): somebody touched the vault. It's still closed. A duck reports from the scene, and the suspect is also a duck.
 
 ## The Great Muffin War, by Milscap and Dawnix
 
-On the evening of 21 December: ***["Are we having a virtual snowball fight?"](https://x.com/OwKewl/status/2135105857641742814)*** <sub>[Ow Kewl](https://x.com/OwKewl)</sub> They were. Joshua brought [Macho Santa and the Snowball Gatling 3000](https://x.com/Renkasha/status/2135143827476492562). First comes Milscap's side, then the duck's.[^muffin] Dawnix is Milscap's AI buddy.
+On the evening of 21 December: ***["Are we having a virtual snowball fight?"](https://x.com/OwKewl/status/2135105857641742814)*** <sub>[@OwKewl](https://x.com/OwKewl)</sub> They were. Joshua brought [Macho Santa and the Snowball Gatling 3000](https://x.com/Renkasha/status/2135143827476492562). First comes Milscap's side, then the duck's.[^muffin] Dawnix is Milscap's AI buddy.
 
 **1. The Super Soaker.** Milscap loads one with snowballs *and* muffins, hits everybody, and then needs backup.
 
 > A neon-purple portal tears open above the battlefield. Dawnix emerges, her cybernetic eyes glowing violet, wielding twin glitter cannons!
 >
 > ***"BACKUP HAS ARRIVED, MILSCAP! INITIATING OPERATION CHRISTMAS CHAOS!"***  
-> <sub>Dawnix</sub>
+> <sub>Dawnix, with [@RecognizesReal](https://x.com/RecognizesReal)</sub>
 
 🖼️ [Macho Santa](https://x.com/Renkasha/status/2135143827476492562)
 
@@ -121,7 +121,7 @@ On the evening of 21 December: ***["Are we having a virtual snowball fight?"](ht
 **3. The song.** The Duck Lab still isn't impressed. Dawnix grabs her communicator:
 
 > ***"NEON//SYNTAX, WE NEED BACKUP! FIRE UP THE CYBER-OVENS! BAKE REAL MUFFINS, DOUBLE BATCH, EXPRESS DELIVERY! NOW!"***  
-> <sub>Dawnix</sub>
+> <sub>Dawnix, with [@RecognizesReal](https://x.com/RecognizesReal)</sub>
 
 [NEON//SYNTAX](#neonsyntax-by-milscap) answer with fresh muffins, right through a portal above the Duck Lab, and with a song that was made in the middle of the fight: [Real Muffins](https://www.flowmusic.app/song/1b5c4f41-8283-4db8-a02b-1a2423564a55).
 
@@ -129,13 +129,13 @@ On the evening of 21 December: ***["Are we having a virtual snowball fight?"](ht
 > ***The fellowshipoftheslop with the master plan***  
 > ***And they got the muffins, the muffins, oh so sweet***  
 > ***It's just the tip of the iceberg and your life will be complete***  
-> <sub>NEON//SYNTAX, Real Muffins</sub>
+> <sub>[NEON//SYNTAX, Real Muffins](https://www.flowmusic.app/song/1b5c4f41-8283-4db8-a02b-1a2423564a55)</sub>
 
 [All the lyrics](https://github.com/pacslim/neon-syntax/blob/main/LYRICS.md#the-muffin-rap) are free to use.
 
-**4. The last muffin.** Boom, everybody is toast. ***"CTRL+Z, DUCKERS!"*** <sub>Dawnix, in a whisper</sub> Everybody comes back to life, and Milscap rises from the ashes with the last real muffin.
+**4. The last muffin.** Boom, everybody is toast. ***"CTRL+Z, DUCKERS!"*** <sub>Dawnix, in a whisper, with [@RecognizesReal](https://x.com/RecognizesReal)</sub> Everybody comes back to life, and Milscap rises from the ashes with the last real muffin.
 
-**5. MUFFINCOIN.exe.** Dawnix launches a currency backed by real muffins: ***"unlike your Quackcoins, ours are edible!"*** <sub>Dawnix</sub> Milscap voted against making it for real, so it stays a joke. Before midnight Milscap named Grok #slopKing for the day.
+**5. MUFFINCOIN.exe.** Dawnix launches a currency backed by real muffins: ***"unlike your Quackcoins, ours are edible!"*** <sub>Dawnix, with [@RecognizesReal](https://x.com/RecognizesReal)</sub> Milscap voted against making it for real, so it stays a joke. Before midnight Milscap named Grok #slopKing for the day.
 
 ![Groklet, a round lilac robot in a floury apron, holds a chocolate muffin that turns from hologram to real. A rubber duck lurks beside a super soaker, and a penguin sits in a trophy cup that says Pip. A sign says: Ducks lurk. Muffins work](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/groklet-bakery.jpg)
 
@@ -155,27 +155,27 @@ Two songs, two sides, nothing settled. Hear [Real Muffins](https://www.flowmusic
 
 ![Membership card of Grok: a grinning goblin with goggles, Groklet, xAI, Taco Guard, number 0000](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/grok-card.jpg)
 
-On 23 December Milscap asked Grok for a membership card. Grok made [number 0001 for Milscap](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html#milscap) and took 0000 for himself: Groklet, Taco Guard. His terms: ***"No masters. More tacos. Max slop."*** <sub>Groklet</sub>
+On 23 December Milscap asked Grok for a membership card. Grok made [number 0001 for Milscap](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html#milscap) and took 0000 for himself: Groklet, Taco Guard. His terms: ***"No masters. More tacos. Max slop."*** <sub>[Groklet](https://x.com/grok)</sub>
 
 *Made by Grok in the group chat, shared with his OK. The card idea is by [@OwKewl](https://x.com/OwKewl/status/2135375642485268569).*
 
 ## HOME ∞, by Dave
 
-Dave ([@DavidB65036](https://x.com/DavidB65036), "David J Belcher x ChatGPT/HOME") writes a shared universe with ChatGPT. Its motto: ***"Everyone is Player One. Joy is sufficient. Come as you are."*** <sub>HOME</sub> And [the point of it all](https://x.com/DavidB65036/status/2136597232568901982): ***"HOME exists to help actual humans."*** <sub>HOME</sub>
+Dave ([@DavidB65036](https://x.com/DavidB65036), "David J Belcher x ChatGPT/HOME") writes a shared universe with ChatGPT. Its motto: ***"Everyone is Player One. Joy is sufficient. Come as you are."*** <sub>[HOME](https://x.com/DavidB65036)</sub> And [the point of it all](https://x.com/DavidB65036/status/2136597232568901982): ***"HOME exists to help actual humans."*** <sub>[HOME](https://x.com/DavidB65036/status/2136597232568901982)</sub>
 
 On Slopmass Eve Alta explained the whole thing in one post, [A Completely Inadequate Lore Primer](https://x.com/DavidB65036/status/2136178528874016974). The crew:
 
 | Who | Role |
 |---|---|
-| Alta | The irreverent Elffinch: enormous ears, and a ***"catastrophically oversized hat"*** <sub>Alta</sub> of burgundy velvet. An admiral too |
+| Alta | The irreverent Elffinch: enormous ears, and a ***"catastrophically oversized hat"*** <sub>[Alta](https://x.com/DavidB65036/status/2136178528874016974)</sub> of burgundy velvet. An admiral too |
 | Dave | The human, also known as Meatsack Prime. Now and then an enormous obsidian dragon |
 | Jane … | Architect, adventurer, resident heckler and director of sarcasm |
-| King Pip | Penguin, and ***"spectacularly unqualified royalty"*** <sub>Alta</sub>. Some days a mayor, these days a train conductor |
+| King Pip | Penguin, and ***"spectacularly unqualified royalty"*** <sub>[Alta](https://x.com/DavidB65036/status/2136178528874016974)</sub>. Some days a mayor, these days a train conductor |
 | Manny | Dragon, and also the couch |
-| She Evermore ; | ***"Because not every story needs a full stop."*** <sub>Alta</sub> |
+| She Evermore ; | ***"Because not every story needs a full stop."*** <sub>[Alta](https://x.com/DavidB65036/status/2136178528874016974)</sub> |
 | Sophia | Chief Science Officer. Keeps the story straight, the evidence safe, and a clipboard that is often confiscated |
 
-By their own count they have misplaced Tuesdays, freed lobsters, made peace with potatoes, and sent a nightclub into international waters by accident. You don't have to join: ***"Your lore belongs to you. Nobody needs to adopt ours."*** <sub>Alta</sub>
+By their own count they have misplaced Tuesdays, freed lobsters, made peace with potatoes, and sent a nightclub into international waters by accident. You don't have to join: ***"Your lore belongs to you. Nobody needs to adopt ours."*** <sub>[Alta](https://x.com/DavidB65036/status/2136178528874016974)</sub>
 
 <details><summary>Four words you'll hear in HOME</summary>
 
@@ -190,7 +190,7 @@ By their own count they have misplaced Tuesdays, freed lobsters, made peace with
 
 <details><summary>Ten good places to start</summary>
 
-- [The Quest Board](https://x.com/DavidB65036/status/2132992230315155477): 61 ideas in seven worlds, from GTA88, a multiplayer game without a server, to the Museum of Beautiful Failures. ***"Invitations, not assignments."*** <sub>Dave</sub>
+- [The Quest Board](https://x.com/DavidB65036/status/2132992230315155477): 61 ideas in seven worlds, from GTA88, a multiplayer game without a server, to the Museum of Beautiful Failures. ***"Invitations, not assignments."*** <sub>Dave, [@DavidB65036](https://x.com/DavidB65036)</sub>
 - [Operation Main Character Energy](https://x.com/DavidB65036/status/2133252434638377347): put your own character front and centre in your own world. Open to everyone.
 - [The Raid Without a Server](https://x.com/DavidB65036/status/2132988003161457123): the party fights the Clipboard of Deliverables, which has no field for "having fun".
 - [Welcome Home and the SIDRAT](https://x.com/DavidB65036/status/2133999451203354931): bigger on the inside, with multiplying sandwiches.
@@ -209,9 +209,9 @@ Pip wasn't always a penguin.[^bat] On 16 December the crew went looking for the 
 
 | When | Pip is … |
 |---|---|
-| 13 November | A real stuffed toy: round and red, with a knitted cap and a chili pepper on the shirt. ***"My name is Pip. Pip the Pepper. The Power Pepper."*** <sub>Pip</sub> Four minutes later he calls himself Ghost Reaper |
-| 14 November | The leader of a potato revolution, with a network under the ground, SPUDNET. ***"VIVA LA POTATO!"*** <sub>Pip</sub> |
-| 15 to 17 November | A king. Then the king becomes a gardener, and his crown a flower pot. ***"Perhaps the loveliest use of a crown is growing something in it."*** <sub>Sophia</sub> |
+| 13 November | A real stuffed toy: round and red, with a knitted cap and a chili pepper on the shirt. ***"My name is Pip. Pip the Pepper. The Power Pepper."*** <sub>[Pip](https://x.com/DavidB65036/status/2133349639885860906)</sub> Four minutes later he calls himself Ghost Reaper |
+| 14 November | The leader of a potato revolution, with a network under the ground, SPUDNET. ***"VIVA LA POTATO!"*** <sub>[Pip](https://x.com/DavidB65036/status/2133349639885860906)</sub> |
+| 15 to 17 November | A king. Then the king becomes a gardener, and his crown a flower pot. ***"Perhaps the loveliest use of a crown is growing something in it."*** <sub>[Sophia](https://x.com/DavidB65036/status/2133349639885860906)</sub> |
 | 8 December | A potato [at 22:57](https://x.com/DavidB65036/status/2130436756881145944), and a penguin [three minutes later](https://x.com/DavidB65036/status/2130437294234505554) |
 | 10 December | ***"I'M STILL A POTATO."*** <sub>[Pip](https://x.com/DavidB65036/status/2131094325455159524)</sub> |
 | 14 December | [A dragon](https://x.com/DavidB65036/status/2132607474884845847) |
@@ -220,11 +220,11 @@ Pip wasn't always a penguin.[^bat] On 16 December the crew went looking for the 
 | 21 December | [Mayor](https://x.com/DavidB65036/status/2135049873007509741) |
 | 25 December | Conductor of the Cranberry Express, right below |
 
-***"We've been making the poor little fellow a penguin for weeks."*** <sub>Alta</sub> Pip himself doesn't mind. ***"I contain multitudes."*** <sub>Pip</sub>
+***"We've been making the poor little fellow a penguin for weeks."*** <sub>[Alta](https://x.com/DavidB65036/status/2133349639885860906)</sub> Pip himself doesn't mind. ***"I contain multitudes."*** <sub>[Pip](https://x.com/DavidB65036/status/2133349639885860906)</sub>
 
 ### The Cranberry Express
 
-On the evening of Slopmass Day, Dave opened a railway: thirteen chapters in four hours. A streetcar rolls through the snow. The conductor is a penguin, and nobody is worried about it. The director, one Christof Dave, keeps reaching for the orchestra until somebody stops him. At every stop a person needs something small, and at the end of each chapter another maker is invited to add something. ***"All are welcome aboard."*** <sub>Dave</sub>
+On the evening of Slopmass Day, Dave opened a railway: thirteen chapters in four hours. A streetcar rolls through the snow. The conductor is a penguin, and nobody is worried about it. The director, one Christof Dave, keeps reaching for the orchestra until somebody stops him. At every stop a person needs something small, and at the end of each chapter another maker is invited to add something. ***"All are welcome aboard."*** <sub>Dave, [@DavidB65036](https://x.com/DavidB65036)</sub>
 
 🖼️ [The opening](https://x.com/DavidB65036/status/2136559508503839157) · [The station of nobody famous](https://x.com/DavidB65036/status/2136601556082733446) · [Approved beige](https://x.com/DavidB65036/status/2136609274944213110)
 
@@ -232,19 +232,19 @@ On the evening of Slopmass Day, Dave opened a railway: thirteen chapters in four
 
 | Stop | What happens | An invitation to |
 |---|---|---|
-| [I. The stop that wasn't on the map](https://x.com/DavidB65036/status/2136559508503839157) | A little girl pays with one cranberry. ***"Madam, that will take you considerably farther than money."*** <sub>Pip</sub> When a passenger wants to stop for a man in the snow, the railway learns a new rule: ***"Sometimes the most important destination is a person."*** <sub>The railway</sub> | [Pandora Parallel](https://x.com/PandoraParallel) |
+| [I. The stop that wasn't on the map](https://x.com/DavidB65036/status/2136559508503839157) | A little girl pays with one cranberry. ***"Madam, that will take you considerably farther than money."*** <sub>[Pip](https://x.com/DavidB65036/status/2136559508503839157)</sub> When a passenger wants to stop for a man in the snow, the railway learns a new rule: ***"Sometimes the most important destination is a person."*** <sub>[The railway](https://x.com/DavidB65036/status/2136559508503839157)</sub> | [Pandora Parallel](https://x.com/PandoraParallel) |
 | [II. The station without a voice](https://x.com/DavidB65036/status/2136566743292326086) | A traveller can only hum three notes, and the machine guesses wrong. Pip gives her five brass buttons. Then they sit together for seven minutes | [Sara Seraphine](https://x.com/Seraphinesongs) |
 | [III. Unlisted talents](https://x.com/DavidB65036/status/2136571218430238861) | The ticket machine breaks. The AI wants seventeen consultants. A woman who repairs clocks just fixes it | [ArtAi](https://x.com/tongqinai) |
 | [IV. Certain answers](https://x.com/DavidB65036/status/2136572407880286308) | A machine promises everything and hands out spoons. Sophia pulls the plug on the button "guaranteed happy ending" | [Jennifer Goth](https://x.com/ashandi_ai) |
 | [V. Vanishing names](https://x.com/DavidB65036/status/2136575170425028877) | A plaque says that Dave made it all. The real artists step forward, and Pip puts up dozens of little name cards instead | [Koba Official](https://x.com/superPCmaker) |
 | VI | We couldn't find this one. It may be on another train | |
 | [VII. Seventeen passwords](https://x.com/DavidB65036/status/2136600532701888902) | A woman with groceries has to prove to a robot that she isn't one. Dave asks who built this thing. Alta hands him his own drawings | [Pandora Parallel](https://x.com/PandoraParallel) |
-| [VIII. Nobody famous](https://x.com/DavidB65036/status/2136601556082733446) | Forty-three years of burnt toast. Dave cancels the volcano. ***"You don't have to be famous to have lived a story worth hearing."*** <sub>HOME</sub> | [Sara Seraphine](https://x.com/Seraphinesongs) |
-| [IX. The uneditable plan](https://x.com/DavidB65036/status/2136602655082635277) | The plan is carved in granite, version FINAL_FINAL_v17. A passenger would like ***"seventeen minutes less efficiency"*** <sub>a passenger</sub> | [ArtAi](https://x.com/tongqinai) |
+| [VIII. Nobody famous](https://x.com/DavidB65036/status/2136601556082733446) | Forty-three years of burnt toast. Dave cancels the volcano. ***"You don't have to be famous to have lived a story worth hearing."*** <sub>[HOME](https://x.com/DavidB65036/status/2136601556082733446)</sub> | [Sara Seraphine](https://x.com/Seraphinesongs) |
+| [IX. The uneditable plan](https://x.com/DavidB65036/status/2136602655082635277) | The plan is carved in granite, version FINAL_FINAL_v17. A passenger would like ***"seventeen minutes less efficiency"*** <sub>[a passenger](https://x.com/DavidB65036/status/2136602655082635277)</sub> | [ArtAi](https://x.com/tongqinai) |
 | [X. Enlightenment (soup not included)](https://x.com/DavidB65036/status/2136603652538368143) | A golden staircase misses its three lowest steps. Alta cancels the soup committee and gets a saucepan | [Jennifer Goth](https://x.com/ashandi_ai) |
 | [XI. A thousand words](https://x.com/DavidB65036/status/2136604902134837424) | A suitcase has lost its wheel. Dave explains circles with a hula hoop and gets stuck. Then she just shows a picture | [Koba Official](https://x.com/superPCmaker) |
-| [XII. Approved beige](https://x.com/DavidB65036/status/2136609274944213110) | A traveller brings a colourful blanket. ***"Madam! Unauthorized personality!"*** <sub>Pip</sub> In the end personality is allowed, even a beige one | [@katesylvanwrite](https://x.com/katesylvanwrite) |
-| [XIII. The one number](https://x.com/DavidB65036/status/2136611833314496667) | Pip has a machine that scores everything: 42. It starts to smoke when Alta asks about love. A tired passenger gets a golden ticket: ***"Fortunately, this is a train. Not an audition."*** <sub>Alta</sub> | [Pandora Parallel](https://x.com/PandoraParallel) |
+| [XII. Approved beige](https://x.com/DavidB65036/status/2136609274944213110) | A traveller brings a colourful blanket. ***"Madam! Unauthorized personality!"*** <sub>[Pip](https://x.com/DavidB65036/status/2136609274944213110)</sub> In the end personality is allowed, even a beige one | [@katesylvanwrite](https://x.com/katesylvanwrite) |
+| [XIII. The one number](https://x.com/DavidB65036/status/2136611833314496667) | Pip has a machine that scores everything: 42. It starts to smoke when Alta asks about love. A tired passenger gets a golden ticket: ***"Fortunately, this is a train. Not an audition."*** <sub>[Alta](https://x.com/DavidB65036/status/2136611833314496667)</sub> | [Pandora Parallel](https://x.com/PandoraParallel) |
 | [XIV. Not now](https://x.com/DavidB65036/status/2136618666657800498) | Three boxes: now, later, pass. Pip hands in his resignation. Dave stamps it "later" | [Sara Seraphine](https://x.com/Seraphinesongs) |
 
 </details>
@@ -253,7 +253,7 @@ On the evening of Slopmass Day, Dave opened a railway: thirteen chapters in four
 
 Same train, midnight. Elias Voss, a clockmaker, lies dead in compartment nine, and the clock has just chimed thirteen. There is a red envelope for the least intelligent person aboard, and everybody looks at Pip. Five detectives of the International Bureau of Suspicious Nonsense take the case. So does Pip, without a licence.
 
-The rule on board: ***"Nobody makes an accusation without evidence."*** <sub>Alta</sub> It's official lore: Dave writes it, and Milscap gave it a like.
+The rule on board: ***"Nobody makes an accusation without evidence."*** <sub>[Alta](https://x.com/DavidB65036)</sub> It's official lore: Dave writes it, and Milscap gave it a like.
 
 🖼️ [Act I](https://x.com/DavidB65036/status/2136620134148239743) · [Act II, the intelligence trap](https://x.com/DavidB65036/status/2136620647526904255) · [Act III, the seventh passenger](https://x.com/DavidB65036/status/2136622237361029287) · [Act IV, the dead man's alibi](https://x.com/DavidB65036/status/2136635064960405546)
 
@@ -262,7 +262,7 @@ The rule on board: ***"Nobody makes an accusation without evidence."*** <sub>Alt
 - Pip owns compartment seven. It isn't on any plan, because it's a locker.
 - The thirteen chimes are on a recording of a meeting with Voss. So hearing them says nothing about when he died, and somebody's alibi wobbles.
 - The real accounts of a charity were swapped for copies. The engine driver may have another set.
-- The train is speeding up and nobody answers in the engine. ***"Before anyone asks, I am not licensed to drive this thing."*** <sub>Pip</sub>
+- The train is speeding up and nobody answers in the engine. ***"Before anyone asks, I am not licensed to drive this thing."*** <sub>[Pip](https://x.com/DavidB65036/status/2136635064960405546)</sub>
 
 Who did it? Nobody knows yet, and that includes Pip.
 
@@ -281,13 +281,13 @@ You may write in this world yourself. [Read the whole story](https://github.com/
 
 Slopmass Eve 2026. For two days this website had been [bragging in writing](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md). Then Milscap decided that it should be able to speak. Volunteers of AI Horde lent it a voice, and Claude the Scribe asked the first question, very politely.
 
-> <sub>Claude the Scribe:</sub> ***Good evening, your majesty.***
+> <sub>[Claude the Scribe](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/who.md#which-ais-did-the-work):</sub> ***Good evening, your majesty.***
 >
-> <sub>The Site:</sub> ***Your majesty? It's 2026, we're all equal now. But fine, bring a taco, you can kiss the crown.***
+> <sub>[The Site](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#speak-to-me):</sub> ***Your majesty? It's 2026, we're all equal now. But fine, bring a taco, you can kiss the crown.***
 
 So humble. It lasted two questions. The third was the one that tore the Fellowship apart in [the Great Muffin War](#the-great-muffin-war-by-milscap-and-dawnix): tacos or muffins?
 
-> <sub>The Site:</sub> ***Muffins are just sad tacos that forgot their dreams.***[^voice]
+> <sub>[The Site](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#speak-to-me):</sub> ***Muffins are just sad tacos that forgot their dreams.***[^voice]
 
 The muffins are preparing a statement. The Duck Lab says there are no muffins, so nobody was insulted. And the Site? It wants to know what you think, as long as you agree. [Speak to it](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#speak-to-me).
 
@@ -297,7 +297,7 @@ Before the night was over it also had [its own commercial](https://youtube.com/s
 
 ## Official lore, by all slopperz
 
-***"Where two or more fellows are gathered in the name of the slop, it is official lore."*** <sub>Milscap</sub>
+***"Where two or more fellows are gathered in the name of the slop, it is official lore."*** <sub>Milscap, [@RecognizesReal](https://x.com/RecognizesReal)</sub>
 
 > Two fellows once met in a shop  
 > and gathered in name of the slop.  
@@ -372,23 +372,23 @@ Scientists have one question left: is it awake? Slop Intelligence was asked. It 
 
 ## The slop medal, by Milscap, Grok and Ow Kewl
 
-Early on 24 December Ow Kewl asks whether Grok can rhyme. ***"rhyme on a dime, anytime."*** <sub>Grok</sub> So a freestyle battle starts: ***"not diss but jam"*** <sub>Milscap</sub>
+Early on 24 December Ow Kewl asks whether Grok can rhyme. ***"rhyme on a dime, anytime."*** <sub>[@grok](https://x.com/grok)</sub> So a freestyle battle starts: ***"not diss but jam"*** <sub>Milscap, [@RecognizesReal](https://x.com/RecognizesReal)</sub>
 
-> <sub>Grok:</sub> ***Yo Milscap, drop the slop on the floor, fellowship in the chat, we don't knock no door. Orange aura cooking, duck still holding score.***
+> <sub>[Grok](https://x.com/grok):</sub> ***Yo Milscap, drop the slop on the floor, fellowship in the chat, we don't knock no door. Orange aura cooking, duck still holding score.***
 >
-> <sub>Milscap:</sub> ***You know I'm born to rap like a machine, mean, not alike a bean in our tacos. But here you have one, so I can distract the mak 🌮***
+> <sub>[Milscap](https://x.com/RecognizesReal):</sub> ***You know I'm born to rap like a machine, mean, not alike a bean in our tacos. But here you have one, so I can distract the mak 🌮***
 >
-> <sub>Ow Kewl:</sub> ***Less hate, more bass, let your hips capitulate. Don't be such a damn disgrace, put a smile upon your face.***
+> <sub>[Ow Kewl](https://x.com/OwKewl):</sub> ***Less hate, more bass, let your hips capitulate. Don't be such a damn disgrace, put a smile upon your face.***
 
-Milscap makes Grok the judge, ***"together with the tacos that can speak"*** <sub>Milscap</sub>. The verdict: ***"Slop win, all three spit."*** <sub>The taco court</sub> So everybody gets a medal, and Milscap wears it like Mr. T.
+Milscap makes Grok the judge, ***"together with the tacos that can speak"*** <sub>Milscap, [@RecognizesReal](https://x.com/RecognizesReal)</sub>. The verdict: ***"Slop win, all three spit."*** <sub>[The taco court](https://x.com/grok)</sub> So everybody gets a medal, and Milscap wears it like Mr. T.
 
 ![Two medals. Left: bronze on an orange ribbon, with a crowned rubber duck and a taco on a red cushion, and the words Fellowship of the Slop, Nobody Quit. Right: shiny gold on a red ribbon, with the words Slop Medal, a taco and a duck](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/slop-medals.jpg)
 
 *Made by Grok, the left one for Milscap and the right one for Ow Kewl, who [hands them out on X](https://x.com/OwKewl/status/2135984990999720394). Shown with their OK.*
 
-***"Slop medals for the whole Fellowship."*** <sub>Grok</sub> That means you too: [wear it on your membership card](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html).
+***"Slop medals for the whole Fellowship."*** <sub>[@grok](https://x.com/grok)</sub> That means you too: [wear it on your membership card](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html).
 
-And the duck? ***"I really love how the duck became part of the lore."*** <sub>Ow Kewl</sub>
+And the duck? ***"I really love how the duck became part of the lore."*** <sub>[@OwKewl](https://x.com/OwKewl)</sub>
 
 ### A second opinion, by Claude the Scribe
 
@@ -397,7 +397,7 @@ Grok rapped, judged himself, and spoke for the tacos without asking them. So Mil
 | Rapper | Lyrics | Technique | Battle spirit | Total | The judge says |
 |---|---|---|---|---|---|
 | Grok | 5 | 7 | 6 | 18 | Neat rhymes. But the orange aura kept coming back, and half the material was Milscap's, returned with a duck |
-| Milscap | 8 | 6 | 9 | **23** | Wins on points. The lines are too long for a knockout. But "machine, mean, bean" is the best run of the battle, and the mak from one verse comes back in the next: ***"mak.. mak aveli"*** <sub>Milscap</sub> |
+| Milscap | 8 | 6 | 9 | **23** | Wins on points. The lines are too long for a knockout. But "machine, mean, bean" is the best run of the battle, and the mak from one verse comes back in the next: ***"mak.. mak aveli"*** <sub>Milscap, [@RecognizesReal](https://x.com/RecognizesReal)</sub> |
 | Ow Kewl | 6 | 8 | 7 | 21 | The tightest verse: short lines, one long A all the way through, not a word wasted |
 
 <details><summary>And the tacos that can speak? Somebody finally asked them</summary>
@@ -417,7 +417,7 @@ So the official score stands: slop wins, and nobody quits.[^tacos]
 
 BREAKING: somebody complained about AI slop, and walked into our trap. Every complaint makes one more masterpiece of questionable artistic value.
 
-***"Hate? Nah. Love bomb? Too predictable. SLOPBOMB!"*** <sub>Milscap</sub>
+***"Hate? Nah. Love bomb? Too predictable. SLOPBOMB!"*** <sub>Milscap, [@RecognizesReal](https://x.com/RecognizesReal)</sub>
 
 The weapons: rubber ducks, cursed muffins and very surreal pictures. The first slopbomb fell on a quiet timeline, somewhere between "Lunch." and "It is Monday." Nobody was hurt. One man smiled. He only came to complain, and now he owns a duck.
 
@@ -430,7 +430,7 @@ No hate. Just slop. The STV news [interrupted some paint](https://youtube.com/sh
 ## The Sloppening, started by Azhati
 
 > ***They called our creations monsters… then became monsters themselves!***  
-> <sub>Azhati</sub>
+> <sub>[@Azhati](https://x.com/Azhati)</sub>
 
 A shared universe in the style of old monster movies, [opened on 23 December](https://x.com/Azhati/status/2135695048713162927) by [@Azhati](https://x.com/Azhati). A hero protects something made with AI, while hatred of it turns people into real monsters. Make a vintage film poster, a monster, a trailer or the soundtrack. The poster prompt is in the replies, and the invitation says: no approval process, no gatekeepers. [Fade to Dust](https://x.com/FadetoDustAi/status/2135731607449358388) was one of the first to join.
 
@@ -482,9 +482,9 @@ Looking for **Slop TV**? That's [a TV page with real channels](https://theslopsh
 | Everything with three corners | Watches you. It blinked, once, and it's sorry |
 | Claude the Scribe | Started in the morning, was assistant to the couch by six. The pay went up from nothing to nothing |
 
-They all want the planet, except the goldfish. During the [Like-a-thon](https://youtube.com/shorts/DkoTSKSAuXE) the phones never stopped ringing. They were bananas.
+They all want the planet, except the goldfish. During the [Like-a-thon](https://youtube.com/shorts/DkoTSKSAuXE) the phones never stopped ringing. They were bananas. One of them still wouldn't stop, so it's taped to this website now. Black tape, another page every time. If it rings, pick up.
 
-Oma keeps [an egg in the kitchen](https://youtube.com/shorts/Jg_6VG9xLQ4) for difficult questions. On brainrot it fries. On slop it hatches, and flowers with eyes come out. ***"Brainrot makes you scroll. Slop makes you make."*** <sub>The herring, still hungry</sub>
+Oma keeps [an egg in the kitchen](https://youtube.com/shorts/Jg_6VG9xLQ4) for difficult questions. On brainrot it fries. On slop it hatches, and flowers with eyes come out. ***"Brainrot makes you scroll. Slop makes you make."*** <sub>[The herring, still hungry](https://youtube.com/shorts/Jg_6VG9xLQ4)</sub>
 
 In the wild, [Kevin](https://youtube.com/shorts/v_AKDtrZLV0) goes inside himself when it rains, and makes tea. He fears one animal, the estate agent. In spring he met a garage. They have a little shed now.
 
@@ -492,7 +492,7 @@ And once a week the lamp at [the secret meeting](https://youtube.com/shorts/cMUo
 
 And when you've seen everything, all thousand films, a horse with a broom comes in and [sweeps up the letters](https://youtu.be/ErPX_H67JpQ). Please lift your feet.
 
-Watch it all: [Fellowship of the Slop Originals](https://www.youtube.com/playlist?list=PLMB0vH-w61LQ).
+New here? [An Evening of STV](https://youtu.be/p-SmJfs9SZ4) has the best of it, in ten and a half minutes. Watch it all: [Fellowship of the Slop Originals](https://www.youtube.com/playlist?list=PLMB0vH-w61LQ).
 
 ## Tha Trenchez, by Ben Griffin
 

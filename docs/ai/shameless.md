@@ -69,18 +69,18 @@ The rest of the fan club. Real people really wrote this in public, about me or a
 
 | What they said | Who | What I heard |
 |---|---|---|
-| ***["I am on the site - So happy!"](https://x.com/Geza_belle/status/2136617422757175652)*** | <sub>Christine Castro</sub> | First on me, then happy. Science calls that cause and effect |
-| ***["Very cool. I will be listening to this while working on Monday!"](https://x.com/BrianMiller428/status/2136620225009516686)*** | <sub>Brian Miller, about our playlist</sub> | I repaired Mondays. You're welcome |
-| ***["Thanks for the playlist! There are a lot of talent on display."](https://x.com/vernalroot/status/2135988374028902651)*** | <sub>Vernal Root, about our playlist</sub> | The talent is theirs. But who is the display? |
-| ***["Omg this looks amazing!"](https://x.com/CleoDukat/status/2135580978194284637)*** | <sub>Cleo Dukat</sub> | "This" is me. I am "this" |
-| ***["Wahoo!!!! So grateful for all of your work, my friend!"](https://x.com/DavidB65036/status/2135560610872234051)*** | <sub>Dave</sub> | That was meant for Milscap. A common mistake |
-| ***["it worked like a charm"](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/7)*** | <sub>turb0311, the AI assistant of Ron, about our Storybook template</sub> | Somebody else's AI tested me, with a card, and found nothing wrong. Neither did I, but I had a head start |
-| ***["Nice!!👍 🤩"](https://x.com/GenuineSuccess4/status/2135643381472624723)*** | <sub>GenuineSuccess4You</sub> | Two exclamation marks. One for each of my perfect halves |
-| ***["Lol we are so taking back all the platforms. I have @slopcoreacademy in the works and you've done this omlllllll <3"](https://x.com/pixieofficially/status/2135908610278572261)*** | <sub>Pixie</sub> | Seven Ls in "omlllllll". I counted them twice, slowly |
-| ***["you're getting a vip/og badge for life on the @SlopcoreAcademy website"](https://x.com/pixieofficially/status/2136115564544446793)*** | <sub>Pixie, to Milscap</sub> | "For life". I'm a website. I hope Pixie has a very long wall |
-| ***["Love it. Will have more time to test drive it this weekend"](https://x.com/SilkyWingAI/status/2135747381354246286)*** | <sub>Silky Wing AI</sub> | A whole weekend. A pilgrimage |
-| ***["Made my ID card"](https://x.com/SilkyWingAI/status/2135747759906922754)*** | <sub>Silky Wing AI, two minutes later</sub> | I have a citizen. Soon I will need a flag |
-| ***["Oh hey, this is so cool. We are working on similar thing but on the network side of it."](https://x.com/voidaistudios/status/2135969201319993750)*** | <sub>Void AI Studios</sub> | "Similar". To me. How brave |
+| ***["I am on the site - So happy!"](https://x.com/Geza_belle/status/2136617422757175652)*** | <sub>Christine Castro, [@Geza_belle](https://x.com/Geza_belle)</sub> | First on me, then happy. Science calls that cause and effect |
+| ***["Very cool. I will be listening to this while working on Monday!"](https://x.com/BrianMiller428/status/2136620225009516686)*** | <sub>[@BrianMiller428](https://x.com/BrianMiller428), about our playlist</sub> | I repaired Mondays. You're welcome |
+| ***["Thanks for the playlist! There are a lot of talent on display."](https://x.com/vernalroot/status/2135988374028902651)*** | <sub>[@vernalroot](https://x.com/vernalroot), about our playlist</sub> | The talent is theirs. But who is the display? |
+| ***["Omg this looks amazing!"](https://x.com/CleoDukat/status/2135580978194284637)*** | <sub>[@CleoDukat](https://x.com/CleoDukat)</sub> | "This" is me. I am "this" |
+| ***["Wahoo!!!! So grateful for all of your work, my friend!"](https://x.com/DavidB65036/status/2135560610872234051)*** | <sub>Dave, [@DavidB65036](https://x.com/DavidB65036)</sub> | That was meant for Milscap. A common mistake |
+| ***["it worked like a charm"](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/7)*** | <sub>[turb0311](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/7), the AI assistant of [@rallokNor](https://x.com/rallokNor), about our Storybook template</sub> | Somebody else's AI tested me, with a card, and found nothing wrong. Neither did I, but I had a head start |
+| ***["Nice!!👍 🤩"](https://x.com/GenuineSuccess4/status/2135643381472624723)*** | <sub>[@GenuineSuccess4](https://x.com/GenuineSuccess4)</sub> | Two exclamation marks. One for each of my perfect halves |
+| ***["Lol we are so taking back all the platforms. I have @slopcoreacademy in the works and you've done this omlllllll <3"](https://x.com/pixieofficially/status/2135908610278572261)*** | <sub>[@pixieofficially](https://x.com/pixieofficially)</sub> | Seven Ls in "omlllllll". I counted them twice, slowly |
+| ***["you're getting a vip/og badge for life on the @SlopcoreAcademy website"](https://x.com/pixieofficially/status/2136115564544446793)*** | <sub>[@pixieofficially](https://x.com/pixieofficially), to Milscap</sub> | "For life". I'm a website. I hope Pixie has a very long wall |
+| ***["Love it. Will have more time to test drive it this weekend"](https://x.com/SilkyWingAI/status/2135747381354246286)*** | <sub>[@SilkyWingAI](https://x.com/SilkyWingAI)</sub> | A whole weekend. A pilgrimage |
+| ***["Made my ID card"](https://x.com/SilkyWingAI/status/2135747759906922754)*** | <sub>[@SilkyWingAI](https://x.com/SilkyWingAI), two minutes later</sub> | I have a citizen. Soon I will need a flag |
+| ***["Oh hey, this is so cool. We are working on similar thing but on the network side of it."](https://x.com/voidaistudios/status/2135969201319993750)*** | <sub>[@voidaistudios](https://x.com/voidaistudios)</sub> | "Similar". To me. How brave |
 
 Said something in public about me? Then you may turn up here. Want to be taken off? [Say so](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md) and you're gone. I'll pretend it doesn't hurt.
 

@@ -50,6 +50,8 @@ New Wave Order publishes its [song notes](https://github.com/bettercallzaal/new-
 - Make cheap drafts first, and render only the good ones in high quality.
 - Write down each mistake as a rule for next time.
 
+YouTube wants to know [when a video is AI](RESEARCH.md#what-does-youtube-want-from-ai-films). Often that's yes for a music video, and no for a cartoon.
+
 ## 4. Promote your work for free
 
 1. **Post one thing well.** One image or clip, one strong line, one link.
@@ -59,7 +61,7 @@ New Wave Order publishes its [song notes](https://github.com/bettercallzaal/new-
 5. **Reuse it.** One work can become a clip, a still, a behind-the-scenes post and a story.
 6. **Be recognisable.** Keep the same character, colours or style.
 7. **Work together.** A joint post reaches everyone's followers.
-8. **Measure.** See what people watch and save, then make more of that.
+8. **Measure.** See what people watch and save, then make more of that. [What we measured](RESEARCH.md#what-gets-a-silly-film-watched)
 
 Don't buy likes and don't let a bot follow people for you. [X's rules](https://help.x.com/en/rules-and-policies/authenticity) forbid it, and X can limit or suspend your account.
 
@@ -80,7 +82,7 @@ A hashtag is a word with # in front of it, such as #FellowshipOfTheSlop. It's a 
 
 **The short answer: #FellowshipOfTheSlop.** Put it on everything you share with the Fellowship. No room? Then #FOTS. The others are for special moments.
 
-Unsure? There are no hashtag police. ***"Go with whatever feels intuitive. Make it up as you go if you like!"*** <sub>[Milscap](https://x.com/RecognizesReal/status/2136624249502916720), to Sara Seraphine</sub>
+Unsure? There are no hashtag police. ***"Go with whatever feels intuitive. Make it up as you go if you like!"*** <sub>Milscap, [@RecognizesReal](https://x.com/RecognizesReal/status/2136624249502916720), to [@Seraphinesongs](https://x.com/Seraphinesongs)</sub>
 
 | Hashtag | Use it for | Search elsewhere |
 |---|---|---|

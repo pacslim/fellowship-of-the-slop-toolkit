@@ -48,7 +48,7 @@ const JOKES = ['How many AIs does it take to change a light bulb? Great question
 
 // long pages get a silly break here and there. Never in the middle of a guide, on forms, or next to pictures that may not stand beside adverts
 const ORDER = [['ours', 'joke', 'fake'], ['fake', 'ours', 'joke'], ['joke', 'ours', 'fake'], ['ours', 'joke', 'ours']];   // one of our own is always among the first two
-const LIGHT = ['tools', 'projects', 'collabs', 'lore', 'history', 'updates', 'ideas', 'credits', 'surf', 'who', 'quotes'];
+const LIGHT = ['tools', 'projects', 'collabs', 'lore', 'history', 'updates', 'ideas', 'credits', 'surf', 'who', 'quotes', 'research'];
 
 const one = (list, not) => pickOther(list, not);
 const counted = text => text.replace(/\{(\w+)\}/g, (_, k) => window.MANY?.[k] ?? 'many');
@@ -75,16 +75,36 @@ if (typeof document !== 'undefined') {
   });
 }
 
+// whoever came for one spot on the page, does not see it jump: only what comes after that spot may get something new
+const free = h => { const to = location.hash && document.getElementById(location.hash.split('/').pop().slice(location.hash.includes('/') ? 0 : 1)); return !to || !!(to.compareDocumentPosition(h) & 4) };
+
+// faces beside the quotes: a slopPunk made from the name. Only creatures nobody can take for a real face, because real people are quoted here
+const CREATURES = ['slop', 'robot', 'tv', 'duck', 'cat'];
+const paint = (canvas, name, kind) => {
+  const g = canvas.getContext('2d'), N = PUNKZ.N, crew = { slopper: 'robot', character: 'tv' }[kind] || CREATURES[PUNKZ.fnv1a(name) % CREATURES.length];
+  (name === 'The Site' ? PUNKZ.SITE_FACE : PUNKZ.freeFace(name, { crew })).forEach((colour, i) => { g.fillStyle = colour; g.fillRect(i % N, Math.floor(i / N), 1, 1) });
+};
+function quote() {
+  const spot = $('[data-quote]'), near = new IntersectionObserver(seen => seen.forEach(({ isIntersecting, target: c }) => { if (isIntersecting) { near.unobserve(c); paint(c, c.dataset.face, c.parentNode.classList[1]) } }), { rootMargin: '400px' });
+  $$('.wall canvas').forEach(c => near.observe(c));
+  if (!spot || !window.QUOTES) return;
+  const all = window.QUOTES.flatMap(p => p.lines.map(line => [p, ...line])), box = $('.say', spot), more = $('[data-quote-more]', spot), a = (href, text) => Object.assign(document.createElement('a'), { href, textContent: text }); let typing;
+  const show = not => {
+    const said = one(all, not), [p, words, about, place, url] = said, small = document.createElement('small'), face = document.createElement(p.face ? 'img' : 'canvas');
+    box.className = 'say ' + p.kind; face.className = 'mug';
+    if (p.face) { face.alt = ''; face.src = p.face } else { face.width = face.height = PUNKZ.N; face.setAttribute('aria-hidden', true); paint(face, p.name, p.kind) }
+    $('.mug', box).replaceWith(face); small.append(p.what, a(p.to, p.tag)); $('.who', box).replaceChildren(p.name + ' ', small); $('cite', box).replaceChildren(about && about + ', ', a(url, place));
+    // the words come letter by letter, like in an old game. The rest is there already but not visible yet, so the box keeps its size
+    const q = $('q', box), letters = [...words], rest = document.createElement('span'); let n = not && !calm() ? 0 : letters.length; clearInterval(typing); rest.className = 'later';
+    const type = () => { rest.textContent = letters.slice(n).join(''); q.replaceChildren(letters.slice(0, n).join(''), rest); if ((n += 2) > letters.length + 1) clearInterval(typing) };
+    typing = setInterval(type, 25); type(); if (not) $('#heard').textContent = `${p.name}: ${words}`; more.hidden = false; more.onclick = () => show(said);
+  };
+  show();
+}
+
 // runs for every page; app.js says when there is a new one
 function lighten() {
-  const page = document.body.dataset.page, box = $('[data-quote]');
-  if (box && window.QUOTES) {
-    const show = not => {
-      const said = one(window.QUOTES, not), [who, words, url] = said, a = document.createElement('a'); a.href = url; a.textContent = 'Where?';
-      $('q', box).textContent = words; $('cite', box).replaceChildren(who + ' ', a); const more = $('[data-quote-more]', box); more.hidden = false; more.onclick = () => show(said);
-    };
-    show();
-  }
+  const page = document.body.dataset.page;
   if (!LIGHT.includes(page)) return;
   const apps = window.OFFLINE ? [...$('template[data-page=index]').content.querySelectorAll('.ads li')].map(li => li.innerHTML) : window.ADS || [], had = {};
   const make = {
@@ -98,10 +118,42 @@ function lighten() {
       b.onclick = () => fill(b.getAttribute('aria-pressed') !== 'true'); fill(false); return 'Fake advert';
     }
   };
-  const heads = $$('.doc > h2'), to = location.hash && document.getElementById(location.hash.split('/').pop().slice(location.hash.includes('/') ? 0 : 1)), kinds = one(ORDER);
+  const heads = $$('.doc > h2'), kinds = one(ORDER);
   breakSpots(heads.length).forEach((spot, i) => {
-    const h = heads[spot], e = document.createElement('aside'); if (to && !(to.compareDocumentPosition(h) & 4)) return;   // whoever came for one spot on the page, does not see it jump
+    const h = heads[spot], e = document.createElement('aside'); if (!free(h)) return;
     e.className = 'light ' + kinds[i]; e.setAttribute('aria-label', make[kinds[i]](e)); h.before(e);
   });
 }
-if (typeof document !== 'undefined') { lighten(); addEventListener('newpage', lighten) }
+// The bananas of the Like-a-thon kept ringing, so one is taped down. Another page, another spot. An idea by Milscap
+const BANANA = '<svg viewBox="0 0 120 104" aria-hidden="true"><path class="cord" d="M17 57c-9 3-9 9 0 9s9 7 0 8-9 8 0 9 9 7 0 8-7 7 1 9" fill="none" stroke="#ff8fdb" stroke-width="3" stroke-linecap="round"/><g class="fruit" stroke="#3b2a08" stroke-width="2" stroke-linejoin="round"><path d="M98 9c1 21-13 37-41 40-17 1-31-3-41-8-5 1-6 7-2 11 15 16 39 24 61 17 24-9 34-32 32-61z" fill="#ffd93b"/><path d="M16 51c15 14 37 21 57 14 22-8 32-29 31-56l3-1c2 29-8 52-32 61-22 7-46-1-61-17z" fill="#dd9f1c" stroke="none"/><path d="M101 13c-2 25-18 41-46 43-14 0-24-3-34-8" fill="none" stroke="#b97f10" stroke-width="1.6"/><path d="M97 2l11-1-1 9-9 1z" fill="#7a5a1d"/><path d="M16 41c-5 1-6 7-2 11l4-2 1-8z" fill="#4a3512"/></g><g class="fruit" fill="#8a5f14"><ellipse cx="88" cy="42" rx="3" ry="2" transform="rotate(-50 88 42)"/><ellipse cx="82" cy="52" rx="2" ry="1.300"/><ellipse cx="35" cy="54" rx="2.500" ry="1.500" transform="rotate(15 35 54)"/><circle cx="94" cy="30" r="1.300"/></g><g transform="translate(61 53) rotate(-58)"><path d="M-46-10H45l-3 4 4 4-4 4 4 4-2 5h-90l3-5-4-3 4-4-3-4z" fill="#19191d" stroke="#6d6d78" stroke-width="1.200"/><path d="M-40-6H40M-40 6.500H40" stroke="#3a3a42" stroke-width="1"/><path d="M-26-9.400l9 20M8-9.400l9 20M13-9.400l9 20" stroke="#fff" stroke-opacity=".16" stroke-width="3"/></g></svg>';
+const BARE = ['submit', 'sloppad', 'membership-card', 'characters', 'vault', '404'];   // no art near forms, the singers or the vault
+const ring = () => {
+  const A = new AudioContext(), t = A.currentTime, bell = A.createOscillator(), shake = A.createOscillator(), wide = A.createGain(), loud = A.createGain();
+  bell.type = 'triangle'; bell.frequency.value = 950; shake.type = 'square'; shake.frequency.value = 22; wide.gain.value = 180; loud.gain.value = 0;
+  shake.connect(wide).connect(bell.frequency); bell.connect(loud).connect(A.destination);
+  [0, .5].forEach(s => { loud.gain.setTargetAtTime(.06, t + s, .01); loud.gain.setTargetAtTime(0, t + s + .34, .03) });
+  bell.start(); shake.start(); bell.stop(t + 1.2); bell.onended = () => A.close();
+};
+function tape() {
+  const found = +stored('bananas') || 0, heads = $$('.doc > h2, section[class=wide] > h2').slice(1).filter(h => free(h) && !h.previousElementSibling?.matches('.light'));
+  if (BARE.includes(document.body.dataset.page) || !heads.length || found && Math.random() < .5) return;
+  const e = document.createElement('aside'); e.className = 'taped'; e.setAttribute('aria-label', 'Art');
+  e.style.setProperty('--x', Math.random() * 75 + '%'); e.style.setProperty('--tilt', Math.random() * 26 - 15 + 'deg');
+  e.innerHTML = `<button type="button" aria-expanded="false" aria-label="A banana, stuck to the page with black tape. It rings">${BANANA}</button>
+    <div hidden><p><b>The Last Call</b>, 2026<br>Banana, black duct tape, one website</p>
+    <p class="about">The bananas kept ringing, so we taped one down. It still rings. In 2024 a banana with grey tape was sold for 6.2 million dollars, and the buyer ate it. Ours is free. <a href="research.html#everything-else-we-found-out">But is it art?</a></p>
+    <p class="row"><button type="button">Let it ring</button><button type="button">Eat it</button></p><p class="small"></p></div>`;
+  const [fruit, bell, eat] = $$('button', e), shake = () => { fruit.classList.remove('rings'); fruit.offsetWidth; fruit.classList.add('rings') };
+  fruit.onclick = () => {
+    const card = $('div', e), first = !$('.small', e).textContent; card.hidden = !card.hidden; fruit.setAttribute('aria-expanded', !card.hidden);
+    if (first) { store('bananas', found + 1); $('.small', e).textContent = found ? `That was banana number ${found + 1}. You have an eye for art.` : 'Your first one. There are more, on other pages.' }
+  };
+  bell.onclick = () => { shake(); try { ring() } catch {} };
+  eat.onclick = () => {
+    e.classList.add('eaten'); $('.row', e).hidden = true; $('.about', e).textContent = 'You ate the art. It happens to the famous one too. We\'ll tape up a new one somewhere else.';
+    fruit.setAttribute('aria-label', 'A strip of black tape. The banana is gone'); fruit.focus(); $('#heard').textContent = 'Crunch.';
+  };
+  one(heads).before(e);
+  new IntersectionObserver((seen, eye) => { if (seen.some(s => s.isIntersecting)) { shake(); eye.disconnect() } }, { threshold: 1 }).observe(fruit);
+}
+if (typeof document !== 'undefined') { const play = () => { quote(); lighten(); tape() }; play(); addEventListener('newpage', play) }

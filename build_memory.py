@@ -9,7 +9,7 @@ dataset/README.md                 what is in there. dataset/dataset-metadata.jso
 build_site.py runs this file, because the memory also knows who is on which page and what is new.
 """
 import json, re
-from build_site import OUT, PAGES, ROOT, SITE, cells, js_json, link, plain, rows, save
+from build_site import OUT, PAGES, ROOT, SITE, cells, js_json, link, plain, quotes, save
 
 DATA = ROOT / "dataset"
 CREDIT = re.compile(r"\[@(\w+)\]\(https://x\.com/[^)]*\)")
@@ -95,12 +95,11 @@ def people():
                     names[handle.lower()][n] = names[handle.lower()].get(n, 0) + 1
                 add(handle, title if title.lower() not in {n.lower() for n in names[handle.lower()]} else "", to)
             loose.append((CREDIT.sub("", who), title, to))
-    for who, _, where in rows("QUOTES.md"):
-        if (m := re.search(r"x\.com/(\w+)/status", where)) and (m[1].lower() in names or m[1] not in ("RecognizesReal", "DavidB65036", "PostHuman_Swarm", "PandoraParallel")):
-            called = plain(who).split(",")[0]
-            if m[1].lower() not in ("recognizesreal", "davidb65036", "posthuman_swarm") and not called.startswith(("Nixed", "The herring")):
-                names.setdefault(m[1].lower(), {m[1]: 0})[called] = names.get(m[1].lower(), {}).get(called, 0) + 1
-                add(m[1], "a line on the wall with quotes", "quotes.html#fellowz")
+    for p in quotes():
+        if p["kind"] == "fellow":
+            mine = names.setdefault(p["tag"][1:].lower(), {p["tag"][1:]: 0})
+            mine[p["name"]] = mine.get(p["name"], 0) + 1
+            add(p["tag"][1:], "a line on the wall with quotes", "quotes.html#" + p["id"])
     # a name without an address belongs to the one who has it elsewhere
     known = {n.lower(): h for h, all_names in names.items() for n in all_names if len(n) > 3}
     for words, title, to in loose:

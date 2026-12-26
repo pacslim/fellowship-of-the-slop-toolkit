@@ -12,13 +12,13 @@
 @font-face{font-family:Atkinson;src:url(assets/atkinson-700.woff2) format("woff2");font-weight:700;font-display:swap}
 @font-face{font-family:OpenDyslexic;src:url(assets/opendyslexic-400.woff2) format("woff2");font-display:swap}
 @font-face{font-family:OpenDyslexic;src:url(assets/opendyslexic-700.woff2) format("woff2");font-weight:700;font-display:swap}
-/* goo is the colour of the slop, pop the lamps, night and edge the dark machines. They stay the same in light */
-:root{color-scheme:dark;--bg:#17101f;--panel:#221730;--line:#443055;--ink:#f4eefb;--soft:#c3b4d3;--slime:#b8f53d;--on-slime:#17101f;--link:#ff8fdb;--code:#120c19;--goo:#b8f53d;--goo2:#93c926;--pop:#ff8fdb;--pop2:#a0156f;--night:#120c19;--edge:#443055;--chalk:#c3b4d3;--ok:#6fcf93;--warn:#ff8a65;--text:Atkinson,system-ui,sans-serif;--head:Wet,Atkinson,sans-serif}
-:root[data-theme=light]{color-scheme:light;--bg:#f8f4fc;--panel:#fff;--line:#d9cce6;--ink:#1d1328;--soft:#5b4c6b;--slime:#4a7300;--on-slime:#fff;--link:#a0156f;--code:#efe7f6;--ok:#2f7a4a;--warn:#b2401f}
-:root[data-color=gold]{--bg:#0b0a08;--panel:#17140d;--line:#4d3f1e;--ink:#fbf5e6;--soft:#cdbf9c;--slime:#f5c542;--on-slime:#14100a;--link:#ffe3a1;--code:#050403;--goo:#f5c542;--goo2:#c4921a;--pop:#fff3cf;--pop2:#8f6400;--night:#0b0a08;--edge:#5a4a1f;--chalk:#cdbf9c}
-:root[data-color=gold][data-theme=light]{--bg:#fbf7ec;--panel:#fff;--line:#e0d3ae;--ink:#1a1508;--soft:#5c5135;--slime:#755300;--on-slime:#fff;--link:#8a3c00;--code:#f3ead2}
-:root[data-color=neon]{--bg:#12061f;--panel:#1f0d33;--line:#4f2a78;--ink:#fdf0ff;--soft:#cfb6e4;--slime:#ff6fd8;--on-slime:#1c0628;--link:#a9b8ff;--code:#0b0314;--goo:#ff5fd2;--goo2:#cf36a4;--pop:#8fe9ff;--pop2:#2f6fb8;--night:#12061f;--edge:#5a2f86;--chalk:#cfb6e4}
-:root[data-color=neon][data-theme=light]{--bg:#fdf3fc;--panel:#fff;--line:#ecc9e8;--ink:#260d33;--soft:#66456f;--slime:#a3127f;--on-slime:#fff;--link:#5b2bb5;--code:#f8e3f5}
+/* goo is the colour of the slop, pop the lamps, night and edge the dark machines. They stay the same in light. mark is the marker stripe behind a quote */
+:root{color-scheme:dark;--mark:#3a4226;--bg:#17101f;--panel:#221730;--line:#443055;--ink:#f4eefb;--soft:#c3b4d3;--slime:#b8f53d;--on-slime:#17101f;--link:#ff8fdb;--code:#120c19;--goo:#b8f53d;--goo2:#93c926;--pop:#ff8fdb;--pop2:#a0156f;--night:#120c19;--edge:#443055;--chalk:#c3b4d3;--ok:#6fcf93;--warn:#ff8a65;--text:Atkinson,system-ui,sans-serif;--head:Wet,Atkinson,sans-serif}
+:root[data-theme=light]{color-scheme:light;--mark:#dff5a3;--bg:#f8f4fc;--panel:#fff;--line:#d9cce6;--ink:#1d1328;--soft:#5b4c6b;--slime:#4a7300;--on-slime:#fff;--link:#a0156f;--code:#efe7f6;--ok:#2f7a4a;--warn:#b2401f}
+:root[data-color=gold]{--mark:#3f3315;--bg:#0b0a08;--panel:#17140d;--line:#4d3f1e;--ink:#fbf5e6;--soft:#cdbf9c;--slime:#f5c542;--on-slime:#14100a;--link:#ffe3a1;--code:#050403;--goo:#f5c542;--goo2:#c4921a;--pop:#fff3cf;--pop2:#8f6400;--night:#0b0a08;--edge:#5a4a1f;--chalk:#cdbf9c}
+:root[data-color=gold][data-theme=light]{--mark:#fbe6a2;--bg:#fbf7ec;--panel:#fff;--line:#e0d3ae;--ink:#1a1508;--soft:#5c5135;--slime:#755300;--on-slime:#fff;--link:#8a3c00;--code:#f3ead2}
+:root[data-color=neon]{--mark:#461d48;--bg:#12061f;--panel:#1f0d33;--line:#4f2a78;--ink:#fdf0ff;--soft:#cfb6e4;--slime:#ff6fd8;--on-slime:#1c0628;--link:#a9b8ff;--code:#0b0314;--goo:#ff5fd2;--goo2:#cf36a4;--pop:#8fe9ff;--pop2:#2f6fb8;--night:#12061f;--edge:#5a2f86;--chalk:#cfb6e4}
+:root[data-color=neon][data-theme=light]{--mark:#ffd3f1;--bg:#fdf3fc;--panel:#fff;--line:#ecc9e8;--ink:#260d33;--soft:#66456f;--slime:#a3127f;--on-slime:#fff;--link:#5b2bb5;--code:#f8e3f5}
 /* what a visitor picks under Easy access. Rules for one page part are in style.css */
 [data-calm]{--head:var(--text);scroll-behavior:auto}[data-calm] h1{font-weight:700}
 [data-calm] :is(*,::before,::after){transition:none!important;animation:none!important}

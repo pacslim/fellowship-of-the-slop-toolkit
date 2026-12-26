@@ -40,6 +40,7 @@ addEventListener('click', e => {
   if (h.startsWith('#') && h !== '#main') { e.preventDefault(); const to = '#' + current + '/' + h.slice(1); location.hash === to ? go() : location.hash = to }
   else if (m && m[1] !== 'fellowship-offline') { e.preventDefault(); const to = '#' + m[1] + (m[2] ? '/' + m[2] : ''); location.hash === to ? go() : location.hash = to }
 });
+$$('[data-pic]').forEach(i => i.src = pics[i.dataset.pic]); // what stands on every page
 addEventListener('hashchange', go); go();
 addEventListener('load', () => { if (!location.hash.includes('/')) setTimeout(() => scrollTo(0, 0), 60) });
 """
@@ -62,18 +63,18 @@ def main():
             body = re.sub(r'<a href="fellowship-offline\.html" download>.*?</a>\. ', "You are using it now. ", body).replace("Open it in any browser: the", "The")
         store.append(f'<template data-page="{f.stem}" data-title="{re.search(r"<title>(.*?)</title>", t)[1]}">{body}</template>')
     count, store = len(store), "\n".join(store)
-    # a picture that stands on two pages goes into the file once
-    pics = [u for u, n in collections.Counter(re.findall(r'src="(data:[^"]{9999,})"', store)).items() if n > 1]
-    for i, u in enumerate(pics):
-        store = store.replace(f'src="{u}"', f'data-pic="{i}"')
     out = re.sub(r'(?s)(<main id="main">).*?(</main>)', r"\1\2", frame)
     out = re.sub(r'<link rel="(?:preload|stylesheet|canonical)"[^>]*>\n', "", out)
     out = re.sub(r'<meta (?:property="og:|name="twitter:)[^>]*>\n', "", out)
     out = out.replace('href="assets/icon.svg"', f'href="data:image/svg+xml;base64,{b64("assets/icon.svg")}"')
     out = re.sub(r'<script src="assets/[^>]*></script>\n', "", out)
     out = pack(out)
+    # a picture or film that stands in two places goes into the file once
+    pics = [u for u, n in collections.Counter(re.findall(r'src="(data:[^"]{9999,})"', store + out)).items() if n > 1]
+    for i, u in enumerate(pics):
+        store, out = (s.replace(f'src="{u}"', f'data-pic="{i}"') for s in (store, out))
     data = json.dumps(apps, ensure_ascii=False).replace("<", "\\u003c")
-    scripts = "".join(f"<script>{safe(s)}</script>\n" for s in ("window.OFFLINE=true;" + text("assets/search.js"), text("assets/makers.js"), text("assets/quotes.js"), text("assets/share.js"), text("assets/horde.js"), text("assets/punkz.js"), text("assets/memory.js"), text("assets/talk.js"), text("assets/slop.js"), text("assets/card.js"), text("assets/doom.js"), text("assets/app.js") + ROUTER, text("assets/fun.js"), text("assets/easy.js"), text("assets/play.js"), text("assets/tour.js"), text("assets/tips.js")))
+    scripts = "".join(f"<script>{safe(s)}</script>\n" for s in ("window.OFFLINE=true;" + text("assets/search.js"), text("assets/makers.js"), re.sub(r'"(images/face-[^"]+)"', lambda m: f'"data:image/png;base64,{b64(m[1])}"', text("assets/quotes.js")), text("assets/share.js"), text("assets/horde.js"), text("assets/punkz.js"), text("assets/memory.js"), text("assets/talk.js"), text("assets/slop.js"), text("assets/card.js"), text("assets/doom.js"), text("assets/app.js") + ROUTER, text("assets/fun.js"), text("assets/easy.js"), text("assets/play.js"), text("assets/tour.js"), text("assets/tips.js")))
     out = out.replace("</head>", f"<style>{css}</style>\n</head>").replace("</body>", store + f'\n<script type="application/json" id="apps">{data}</script>\n<script type="application/json" id="pics">{json.dumps(pics)}</script>\n{scripts}</body>')
     left = set(re.findall(r'(?:src|href|poster)="((?:assets|images)/[^"]+)"', out))
     assert not left, f"not packed: {left}"

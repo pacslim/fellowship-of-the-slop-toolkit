@@ -141,7 +141,7 @@ function siteTalk(box) {
   const T = SITE_TALK, API = 'https://aihorde.net/api/v2/', HEAD = { apikey: '0000000000', 'Content-Type': 'application/json', 'Client-Agent': 'fellowship-of-the-slop-toolkit:1:https://github.com/pacslim/fellowship-of-the-slop-toolkit' };
   const at = s => box.querySelector(s), nap = s => new Promise(r => setTimeout(r, s * 1000)), talk = [], mind = { said: [], clue: 0, name: false };
   // on the site a link goes to the page next door, in the app to the website
-  const PAGE = Object.fromEntries(['Tools', 'Prompts', 'Guides', 'Projects', 'Lore', 'Characters', 'History', 'Collabs', 'Charts', 'Credits', 'Quotes'].map(n => [n, n.toLowerCase() + '.html'])), NAMED = new RegExp(`\\b((?:${Object.keys(PAGE).join('|')}) page)\\b`);
+  const PAGE = Object.fromEntries(['Tools', 'Prompts', 'Guides', 'Projects', 'Lore', 'Characters', 'History', 'Research', 'Collabs', 'Charts', 'Credits', 'Quotes'].map(n => [n, n.toLowerCase() + '.html'])), NAMED = new RegExp(`\\b((?:${Object.keys(PAGE).join('|')}) page)\\b`);
   const app = !document.body.dataset.page, open = (to, words) => { const a = document.createElement('a'); a.href = (app ? SITE : '') + to; if (app) { a.target = '_blank'; a.rel = 'noopener' } a.textContent = words; return a };
   box.className = 'talk';
   box.innerHTML = `<div class="me"><button type="button" class="face" aria-label="Give the Site another face"><img alt="" width="64" height="64"></button><p><strong>The Site</strong><span class="said status" role="status"></span></p></div>

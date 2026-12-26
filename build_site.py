@@ -1,5 +1,5 @@
 """Builds the website in docs/ from the Markdown files. Run: python build_site.py"""
-import base64, hashlib, html, json, pathlib, re, shutil, time
+import base64, datetime, hashlib, html, json, pathlib, re, shutil, time
 
 import sort_lists
 
@@ -22,6 +22,7 @@ PAGES = [
     ("CHARACTERS.md", "characters", "Characters", "Characters you may use, and who made the others."),
     ("QUOTES.md", "quotes", "Quotes", "What fellowz, slopperz and characters said in public, each with its source."),
     ("HISTORY.md", "history", "History", "How the Fellowship of the Slop began, with a source for every step."),
+    ("RESEARCH.md", "research", "Research", "What fellowz and slopperz looked up, counted and tested, with sources."),
     ("WHO.md", "who", "Who the F made this?", "The people and the AIs behind this site, what else they made, and how to reach them."),
     ("CHANGELOG.md", "updates", "Updates", "What changed on the site and in the playlist, and why."),
     ("IDEAS.md", "ideas", "Ideas", "What makers would like to build next."),
@@ -53,6 +54,7 @@ DECKS = {
     "characters": ("deck-characters.jpg", "Small robots and creatures side by side on a worn leather couch"),
     "quotes": ("deck-quotes.jpg", "A street full of green and purple duck creatures, all talking at once"),
     "history": ("deck-history.jpg", "An old film projector throwing green light over piles of photo albums, watched by a small green creature"),
+    "research": ("deck-research.jpg", "A museum with white walls. A toothy green slime with a white hat rises out of a white trash can, between paintings of slop with big eyes"),
     "who": ("deck-who.jpg", "Police line-up: seven slimy duck-like suspects in a row against a tiled wall, all with sunglasses, most with a police cap. One is orange, one is purple, nobody saw anything"),
     "updates": ("deck-updates.jpg", "A yellow rubber duck in a paint bucket, next to a purple ladder. Fresh green and pink paint runs down the walls"),
     "ideas": ("deck-ideas.jpg", "A glowing light bulb in a glass jar on a messy electronics workbench"),
@@ -79,6 +81,7 @@ ICONS = {
     "lore": "M12 2c1 5 6 6 6 12a6 6 0 0 1-12 0c0-3 2-4 2-7 2 1 3 2 3 4 1-2 2-5 1-9z",
     "characters": "M5 7h14v12H5zM12 7V3M9 11v2M15 11v2M9 16h6M2 11v4M22 11v4",
     "history": "M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 7v5l4 2",
+    "research": "M9 3h6M10 3v6l-6 9a2 2 0 0 0 2 3h12a2 2 0 0 0 2-3l-6-9V3M7.500 14h9M11 17.500v.01",
     "quotes": "M3 4h18v12H12l-5 5v-5H3zM9 8v3M14 8v3",
     "tour": "M6 21V4h12l-3 4 3 4H6",
     "updates": "M20 12a8 8 0 1 1-3-6M20 3v5h-5M12 8v4l3 2",
@@ -105,7 +108,7 @@ ICONS = {
 }
 PLAYLIST = "https://www.youtube.com/playlist?list=PLZc0aQXOYoTE"
 LIGHT = re.findall(r"'([\w-]+)'", re.search(r"const LIGHT = \[(.*?)\]", (ROOT / "site/assets/play.js").read_text("utf-8"))[1])  # pages with a joke or an advert in between
-OWN_SCRIPT = {"shameless": ["punkz.js", "memory.js", "talk.js"], "index": ["quotes.js"], "membership-card": ["punkz.js", "slop.js", "card.js"]} | {page: ["ads.js"] for page in LIGHT}  # what not every page needs
+OWN_SCRIPT = {page: ["ads.js"] for page in LIGHT} | {"shameless": ["punkz.js", "memory.js", "talk.js"], "index": ["punkz.js", "quotes.js"], "quotes": ["punkz.js", "ads.js"], "membership-card": ["punkz.js", "slop.js", "card.js"]}  # what not every page needs
 
 # the line at the bottom of every page; {} is where the link starts
 SLOP = ("This page is experimental. We are not responsible for runaway muffins, sudden taco cravings, self-aware AI slop, penguins licking your trophies, "
@@ -237,17 +240,48 @@ def rows(name):
     return [cells(l) for i, l in enumerate(lines) if l.startswith("|") and not rule[i] and not rule[i + 1]]
 
 
+def posted(url):
+    """The day of a post on X: it is hidden in the number of the post."""
+    m = re.search(r"x\.com/\w+/status/(\d+)", url)
+    day = m and datetime.datetime.fromtimestamp(((int(m[1]) >> 22) + 1288834974657) / 1000, datetime.timezone.utc)
+    return f", {day.day} {day:%b %Y}" if m else ""
+
+
 def quotes():
-    """The quotes page as a list for the home page: who, what, where."""
-    out = [(plain(who), re.fullmatch(r'\*\*\*"(.+)"\*\*\*', said)[1], link(re.fullmatch(r"\[\w+\]\((.+)\)", where)[1])) for who, said, where in rows("QUOTES.md")]
-    assert len(set(out)) == len(out), "a quote is in there twice"
-    return out
+    """The wall with quotes: everybody once, with all their lines. A name comes first, then what they are, then the @name or the place where you meet them."""
+    wall = {}
+    for part in re.split(r"(?m)^## ", (ROOT / "QUOTES.md").read_text("utf-8"))[1:]:
+        kind = {"Fellowz": "fellow", "Slopperz": "slopper", "Characters": "character"}[part.split("\n")[0]]
+        for who, said, where in map(cells, re.findall(r"^\|.+", part, re.M)[2:]):
+            try:
+                name, what, tag, to = re.fullmatch(r"(.+?), (.*)\[(.+)\]\((.+)\)", who).groups()
+                words, about = re.fullmatch(r'\*\*\*"(.+)"\*\*\*(?: <sub>(.+)</sub>)?', said).groups()
+                place, url = re.fullmatch(r"\[(.+)\]\((.+)\)", where).groups()
+            except AttributeError:
+                raise SystemExit(f"QUOTES.md: this row needs a name with an @name or a place, the words, and where they were said:\n{who} | {said} | {where}")
+            assert name.lower() != "the founder", "QUOTES.md: founder is a title, not a name"
+            face = f"images/face-{slug(name)}.png"
+            one = wall.setdefault(name, {"id": "by-" + slug(name), "kind": kind, "name": name, "what": what, "tag": tag, "to": link(to), "face": face if (ROOT / face).exists() else "", "lines": []})
+            line = [words, about or "", place + posted(url), link(url)]
+            assert one["kind"] == kind and one["to"] == link(to) and line not in one["lines"], f"QUOTES.md: {name} has two addresses, or says the same thing twice"
+            one["lines"].append(line)
+    assert len({p["id"] for p in wall.values()}) == len(wall), "QUOTES.md: two names get the same address"
+    return list(wall.values())
+
+
+def box(p, head="h3"):
+    """Somebody who says something, as in an old game: a face, a name and the words. play.js paints a slopPunk for whoever has no picture."""
+    e = html.escape
+    face = f'<img class="mug" src="{attr(p["face"])}" width="72" height="72" alt="" loading="lazy">' if p["face"] else f'<canvas class="mug" width="32" height="32" data-face="{attr(p["name"])}" aria-hidden="true"></canvas>'
+    spot = f' id="{p["id"]}"' if head == "h3" else ""
+    lines = "".join(f'<p><q>{e(words)}</q> <cite>{e(about + ", " if about else "")}<a href="{attr(url)}">{e(place)}</a></cite></p>' for words, about, place, url in p["lines"])
+    return f'<div class="say {p["kind"]}{" many" if len(p["lines"]) > 3 else ""}">{face}<{head} class="who"{spot}>{e(p["name"])} <small>{e(p["what"])}<a href="{attr(p["to"])}">{e(p["tag"])}</a></small></{head}><div>{lines}</div></div>'
 
 
 def numbers():
     """How much there is, for the slogans in play.js and for the Site itself."""
     own = {f.stem[5:] for f in (ROOT / "site").glob("page-*.html")} - {"vault", "404"}
-    return {"tools": len(rows("TOOLS.md")), "prompts": (ROOT / "PROMPTS.md").read_text("utf-8").count("\n```") // 2, "quotes": len(quotes()), "pages": len(PAGES) + len(own) + len(list((ROOT / "tools").glob("*.html")))}
+    return {"tools": len(rows("TOOLS.md")), "prompts": (ROOT / "PROMPTS.md").read_text("utf-8").count("\n```") // 2, "quotes": sum(len(p["lines"]) for p in quotes()), "pages": len(PAGES) + len(own) + len(list((ROOT / "tools").glob("*.html")))}
 
 
 def ads():
@@ -303,6 +337,12 @@ def render(md, page, index):
         elif s.startswith(("<img ", '<a href="')) and (faces := FACE.findall(s)):  # a row of small pictures, written as HTML so GitHub keeps them small too
             out.append('<p class="faces">' + "".join((f'<a href="{attr(to)}">' if to else "") + f'<img src="{attr(pic)}" width="96" height="96" alt="{attr(alt)}" loading="lazy">' + ("</a>" if to else "") for to, pic, alt in faces) + "</p>")
             i += 1
+        elif s.startswith("|") and page == "quotes":  # a table on GitHub, a wall of talk boxes here
+            people = [p for p in quotes() if here[0].lower().startswith(p["kind"])]
+            out.append('<div class="wall">' + "".join(map(box, people)) + "</div>")
+            index += [[page, p["id"], p["name"], f'{p["tag"]}: {words}'] for p in people for words, *_ in p["lines"]]
+            while i < len(lines) and lines[i].startswith("|"):
+                i += 1
         elif s.startswith("|"):
             j = i
             while j < len(lines) and lines[j].startswith("|"):
@@ -445,12 +485,13 @@ def main():
         body = render((ROOT / md).read_text("utf-8"), page, index)
         edit = f'<p class="edit"><a href="{REPO}/blob/main/{md}">See this page on GitHub</a></p>'
         frame(page, name + " · Fellowship of the Slop", desc, f'<article class="doc">{body}{edit}</article>')
+    born = next({**p, "lines": p["lines"][:1]} for p in quotes() if p["what"].startswith("founder"))  # the box on the home page, before play.js takes another one
     for f in sorted((ROOT / "site").glob("page-*.html"), key=lambda f: f.name):
         page = f.stem[5:]
         first, body = f.read_text("utf-8").split("\n", 1)
         title, desc = first.strip("<!-> ").split(" | ")
         body = body.replace("{{FIRST}}", html.escape(WINNER.get("name", ""))).replace("{{FIRST_TEXT}}", f'First opened by {html.escape(WINNER["name"])} on {html.escape(WINNER["date"])}. <a href="lore.html#{slug(VAULT_LORE)}">Read all about it</a>.' if WINNER else "Nobody has opened it yet. The first one gets into our Lore, our History and the news.")
-        body = body.replace("{{VAULT}}", (ROOT / "site" / "vault.json").read_text("utf-8").strip()).replace("{{PLAYLIST}}", PLAYLIST).replace("{{REPO}}", REPO).replace("{{ADS}}", "\n    ".join(f"<li>{ad(*a)}</li>" for a in ads()))
+        body = body.replace("{{VAULT}}", (ROOT / "site" / "vault.json").read_text("utf-8").strip()).replace("{{PLAYLIST}}", PLAYLIST).replace("{{REPO}}", REPO).replace("{{QUOTE}}", box(born, "p")).replace("{{ADS}}", "\n    ".join(f"<li>{ad(*a)}</li>" for a in ads()))
         if page not in ("vault", "404"):
             index.append([page, "", title.split(" · ")[0], desc])
         frame(page, title, desc, body)

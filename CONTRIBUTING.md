@@ -8,6 +8,7 @@ Looking for the group chat? That's [Join us](JOIN.md). Want to help in another w
 - **Project, contest or challenge:** the name, a public link and how to join.
 - **Character or lore:** only your own. Say whether others may use it.
 - **Quote:** a public line, yours or somebody else's, with the link. It joins [the others](QUOTES.md).
+- **Research:** something you looked up, counted or tested, with your sources. It joins [the rest](RESEARCH.md#do-your-own-research).
 - **Correction or credit:** tell us what's wrong, or which idea was yours.
 - **Removal:** just ask. You don't need to give a reason.
 

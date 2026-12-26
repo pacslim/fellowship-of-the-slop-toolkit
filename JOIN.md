@@ -4,7 +4,7 @@ There's one free seat. There's always one free seat.
 
 You make art, music, films, games or stories with AI, or you'd love to start? Then sit down. It costs nothing, there's no test, and nobody looks at your follower count.
 
-***"WE'RE NOT BUILDING AN EXCLUSIVE CLUB. WE'RE BUILDING A SWARM."*** <sub>[The founder](https://x.com/PostHuman_Swarm/status/2133993868911595798)</sub>
+***"WE'RE NOT BUILDING AN EXCLUSIVE CLUB. WE'RE BUILDING A SWARM."*** <sub>[@PostHuman_Swarm](https://x.com/PostHuman_Swarm), [the launch post](https://x.com/PostHuman_Swarm/status/2133993868911595798)</sub>
 
 ## Get into the group chat
 
@@ -12,7 +12,7 @@ The chat is on X. It's for plans, ideas, advice, bad jokes, and for help when so
 
 1. **Follow the founder,** [@PostHuman_Swarm](https://x.com/PostHuman_Swarm). Without that, the founder can't add you.[^follow]
 2. **Ask "Can I join?"** under the [newest invitation](https://x.com/PostHuman_Swarm/status/2136469517413044618). Shy? [This reply is ready](https://x.com/intent/post?in_reply_to=2136469517413044618&text=Can%20I%20join%3F%20%23FellowshipOfTheSlop), you only press Post.
-3. **Wait a bit.** The founder adds people by hand, one by one. It can take three minutes, or a day. Did you get overlooked? Ask again, that's allowed: ***"please remind me. don't take it personally."*** <sub>The founder</sub>
+3. **Wait a bit.** The founder adds people by hand, one by one. It can take three minutes, or a day. Did you get overlooked? Ask again, that's allowed: ***"please remind me. don't take it personally."*** <sub>[@PostHuman_Swarm](https://x.com/PostHuman_Swarm)</sub>
 4. **Say hello,** and tell us what you make. You only see messages from after you came in, so don't worry about what you missed.
 
 Did somebody tag you because you belong here? Answer that you'd like to join, and somebody will add you.
@@ -37,7 +37,7 @@ You're a fellow as soon as you join the fun, and there are more ways to do that.
 
 **Do I have to be good at this?** No. You have to like it.
 
-**Do I have to say something every day?** No. Join, watch, mute it or leave, whenever you like. ***"no hard feelings. no explanations necessary. no obligations."*** <sub>The founder</sub>
+**Do I have to say something every day?** No. Join, watch, mute it or leave, whenever you like. ***"no hard feelings. no explanations necessary. no obligations."*** <sub>[@PostHuman_Swarm](https://x.com/PostHuman_Swarm)</sub>
 
 **Can this website let me in?** Sadly not. Only the founder and the admins of the chat can. We just made the signs.
 
