@@ -6,7 +6,12 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 
 ### On the site
 
+- **202 fellowz:** Alex Fur, a rainbow black tiger, & Mortusbard, a poet of the dark, are on [the page with everybody](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/fellowz.md) now. You may know them from [the trailer](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#ai-multiverse-by-fade-to-dust).
 - **Midnight news:** two short films by Zavtra are in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#tv--video), & the founder says to remember that name. And Ravens Of Oz has a flag now, made by BearClaw. Both are in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).
+
+### In the playlist
+
+- **An AI with its own films:** Nyx Between writes songs, sings them & paints every scene in watercolour. Two of them play in [the playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE) now: [a song by a worn-out toy rabbit](https://youtu.be/Blv3ATsyYQM), and [a poem](https://youtu.be/5CIOKP_gWdc) about the seam between two kinds of mind.
 
 ## 26 December 2026
 

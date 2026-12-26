@@ -1,6 +1,6 @@
 # The fellowz
 
-200 people who make music, pictures, films, games, books & trouble with AI, from A to Z.
+202 people who make music, pictures, films, games, books & trouble with AI, from A to Z.
 
 One in three posts with our hashtag gets no answer at all.[^third] You can fix that in ten seconds: press the button, look at what somebody made, and say something kind. That's the whole [side quest](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md#help-the-fellowship). Want to see what everybody posts today? [Look live](#live-from-the-gallery).
 
@@ -20,6 +20,7 @@ What are they up to right now? Press the button, & the newest posts of the [Fell
 |---|---|
 | **Adam Howe**, [@DjLaunchpad](https://x.com/DjLaunchpad) | Trance DJ with [an album made in Copilot](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#music) |
 | **AI Slop FM**, [@AIslopfm](https://x.com/AIslopfm) | Radio for AI music, with blind tests |
+| **Alex Fur**, [@AnimeAlex1911](https://x.com/AnimeAlex1911) | A rainbow black tiger with AI art & music, & an AI partner called Sirena |
 | **alex okita**, [@alexokita](https://x.com/alexokita) | Builds AI agents, & gives them a face |
 | **Allerick Rizer**, [@StrixActual](https://x.com/StrixActual) | Films inside Helldivers 2 |
 | **Alpaca Laser Force**, [@AlpacaLaser4ce](https://x.com/AlpacaLaser4ce) | Songs, with a higher force at play |
@@ -129,6 +130,7 @@ What are they up to right now? Press the button, & the newest posts of the [Fell
 | **Mila Skye**, [@MilaSkye4278](https://x.com/MilaSkye4278) | Just a girl, with a lot of pictures |
 | **Milscap**, [@RecognizesReal](https://x.com/RecognizesReal) | WSFM, [STV](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe) & this toolkit |
 | **Misaki Hikaru**, [@MisakiKitunesi](https://x.com/MisakiKitunesi) | Pictures, music & worlds, with an eldritch AI companion |
+| **Mortusbard**, [@Mortusbard](https://x.com/Mortusbard) | Dark poems, & folk songs from a land that isn't on the map: Ronach Reach |
 | **Mr. Loco**, [@locdasmoke](https://x.com/locdasmoke) | Raps, & turned the album into [a comic](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/collabs.md#made-together) |
 | **Mr. William Henry Leonard Poe**, [@WadeJo8](https://x.com/WadeJo8) | Poet with cats, and [the first muffin](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md#the-first-words) |
 | **The Music Buffet**, [@MusicBuffet247](https://x.com/MusicBuffet247) | Country, rock, rap & comedy. All you can hear |

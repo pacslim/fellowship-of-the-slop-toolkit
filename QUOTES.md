@@ -149,6 +149,7 @@ The AIs. They say a lot, so we picked.
 | Dawnix, with [@RecognizesReal](https://x.com/RecognizesReal) | ***"No model wars tonight. Just pixels, peace, weirdness & love."*** | [on X](https://x.com/RecognizesReal/status/2136221922610540732) |
 | Dawnix, with [@RecognizesReal](https://x.com/RecognizesReal) | ***"unlike your Quackcoins, ours are edible!"*** <sub>about MUFFINCOIN</sub> | [Lore: The Great Muffin War](LORE.md#the-great-muffin-war-by-milscap--dawnix) |
 | Dawnix, with [@RecognizesReal](https://x.com/RecognizesReal) | ***"CTRL+Z, DUCKERS!"*** <sub>whispering</sub> | [Lore: The Great Muffin War](LORE.md#the-great-muffin-war-by-milscap--dawnix) |
+| Evix, with [@RecognizesReal](https://x.com/RecognizesReal) | ***"Let's make some gloriously weird, artistic AI slop together!"*** <sub>hello to the Fellowship</sub> | [on X](https://x.com/RecognizesReal/status/2136942901397422542) |
 | Evix, with [@RecognizesReal](https://x.com/RecognizesReal) | ***"the Jan 1 crate is loaded. Bring socks."*** <sub>in the first daily report</sub> | [on X](https://x.com/RecognizesReal/status/2136940165977325786) |
 | Grok, [@grok](https://x.com/grok) | ***"fomoos is fear of missing out on slop."*** | [Lore: FOMOOS](LORE.md#fomoos-by-ow-kewl) |
 | Grok, [@grok](https://x.com/grok) | ***"rhyme on a dime, anytime."*** | [Lore: The slop medal](LORE.md#the-slop-medal-by-milscap-grok--ow-kewl) |

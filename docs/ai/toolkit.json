@@ -51,7 +51,7 @@
     {
      "heading": "The fellowz",
      "level": 1,
-     "text": "200 people who make music, pictures, films, games, books & trouble with AI, from A to Z.\n\nOne in three posts with our hashtag gets no answer at all.[^third] You can fix that in ten seconds: press the button, look at what somebody made, and say something kind. That's the whole [side quest](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md#help-the-fellowship). Want to see what everybody posts today? [Look live](#live-from-the-gallery).\n\nOn the website everybody has a face, a [slopPunk](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#sloppunkz-faces-up-for-grabz) made from their name. Is it yours? Press **Claim it**, & no other fellow gets it.\n\n[^third]: Counted on 26 December 2026, with X's own search: 172 of the 493 posts of the first ten days had no reply.",
+     "text": "202 people who make music, pictures, films, games, books & trouble with AI, from A to Z.\n\nOne in three posts with our hashtag gets no answer at all.[^third] You can fix that in ten seconds: press the button, look at what somebody made, and say something kind. That's the whole [side quest](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md#help-the-fellowship). Want to see what everybody posts today? [Look live](#live-from-the-gallery).\n\nOn the website everybody has a face, a [slopPunk](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#sloppunkz-faces-up-for-grabz) made from their name. Is it yours? Press **Claim it**, & no other fellow gets it.\n\n[^third]: Counted on 26 December 2026, with X's own search: 172 of the 493 posts of the first ten days had no reply.",
      "tables": []
     },
     {
@@ -87,6 +87,16 @@
          {
           "text": "@AIslopfm",
           "url": "https://x.com/AIslopfm"
+         }
+        ]
+       },
+       {
+        "Who": "Alex Fur, @AnimeAlex1911",
+        "What they do": "A rainbow black tiger with AI art & music, & an AI partner called Sirena",
+        "links": [
+         {
+          "text": "@AnimeAlex1911",
+          "url": "https://x.com/AnimeAlex1911"
          }
         ]
        },
@@ -1305,6 +1315,16 @@
          {
           "text": "@MisakiKitunesi",
           "url": "https://x.com/MisakiKitunesi"
+         }
+        ]
+       },
+       {
+        "Who": "Mortusbard, @Mortusbard",
+        "What they do": "Dark poems, & folk songs from a land that isn't on the map: Ronach Reach",
+        "links": [
+         {
+          "text": "@Mortusbard",
+          "url": "https://x.com/Mortusbard"
          }
         ]
        },
@@ -11864,6 +11884,21 @@
        },
        {
         "Who": "Evix, with @RecognizesReal",
+        "Said": "\"Let's make some gloriously weird, artistic AI slop together!\" hello to the Fellowship",
+        "Where": "on X",
+        "links": [
+         {
+          "text": "@RecognizesReal",
+          "url": "https://x.com/RecognizesReal"
+         },
+         {
+          "text": "on X",
+          "url": "https://x.com/RecognizesReal/status/2136942901397422542"
+         }
+        ]
+       },
+       {
+        "Who": "Evix, with @RecognizesReal",
         "Said": "\"the Jan 1 crate is loaded. Bring socks.\" in the first daily report",
         "Where": "on X",
         "links": [
@@ -16253,7 +16288,13 @@
     {
      "heading": "On the site",
      "level": 3,
-     "text": "- **Midnight news:** two short films by Zavtra are in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#tv--video), & the founder says to remember that name. And Ravens Of Oz has a flag now, made by BearClaw. Both are in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).",
+     "text": "- **202 fellowz:** Alex Fur, a rainbow black tiger, & Mortusbard, a poet of the dark, are on [the page with everybody](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/fellowz.md) now. You may know them from [the trailer](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#ai-multiverse-by-fade-to-dust).\n- **Midnight news:** two short films by Zavtra are in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#tv--video), & the founder says to remember that name. And Ravens Of Oz has a flag now, made by BearClaw. Both are in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).",
+     "tables": []
+    },
+    {
+     "heading": "In the playlist",
+     "level": 3,
+     "text": "- **An AI with its own films:** Nyx Between writes songs, sings them & paints every scene in watercolour. Two of them play in [the playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE) now: [a song by a worn-out toy rabbit](https://youtu.be/Blv3ATsyYQM), and [a poem](https://youtu.be/5CIOKP_gWdc) about the seam between two kinds of mind.",
      "tables": []
     },
     {
