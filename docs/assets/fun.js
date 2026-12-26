@@ -5,21 +5,6 @@ const nextPage = (pages, had, here, random = Math.random) => {
   const others = pages.filter(p => p !== here), fresh = others.filter(p => !had.includes(p)), from = fresh.length ? fresh : others;
   return { page: from[Math.floor(random() * from.length)], again: !fresh.length };
 };
-// The words in the list closest to a mistyped one, or nothing when none is close
-const closest = (word, list) => {
-  const far = (a, b) => {
-    let row = [...Array(b.length + 1).keys()];
-    for (let i = 1; i <= a.length; i++) {
-      const next = [i];
-      for (let j = 1; j <= b.length; j++) next[j] = Math.min(next[j - 1] + 1, row[j] + 1, row[j - 1] + (a[i - 1] !== b[j - 1]));
-      row = next;
-    }
-    return row[b.length];
-  };
-  const max = word.length < 4 ? 0 : word.length < 7 ? 1 : 2;
-  return list.filter(w => Math.abs(w.length - word.length) <= max).map(w => [far(word, w), w]).filter(([n]) => n && n <= max).sort((a, b) => a[0] - b[0]).slice(0, 3).map(([, w]) => w);
-};
-
 if (typeof document !== 'undefined') {
   // kept for this tab only
   const recall = k => { try { return sessionStorage[k] || '' } catch { return '' } }, keep = (k, v) => { try { sessionStorage[k] = v } catch {} };

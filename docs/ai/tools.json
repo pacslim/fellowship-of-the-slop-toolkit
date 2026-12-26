@@ -998,7 +998,7 @@
    "category": "Our own free tools",
    "name": " slopPunkz",
    "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/ad-punkz.jpg",
-   "the_ad": "Type a word, get a face. Not an NFT, worth nothing, all yours.",
+   "the_ad": "Type a word, get a face. Your own pfp: a sloppy profile picture.",
    "good_for": "Pixel punks and anime faces for your profile. PNG or SVG, one page, works offline",
    "cost": "Free"
   },
@@ -1008,6 +1008,14 @@
    "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/ad-still-to-loop.jpg",
    "the_ad": "Your picture, but the candle moves. Only the candle. We promise.",
    "good_for": "Turning a still picture into a looping animation, on your own computer",
+   "cost": "Free"
+  },
+  {
+   "category": "Our own free tools",
+   "name": " The talking Site",
+   "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/ad-talking-site.jpg",
+   "the_ad": "Lonely? Talk to a website. It has a crown, a memory and no off switch.",
+   "good_for": "Asking about our lore, our makers and yourself. The memory is inside the file and works offline. Its character card works in SillyTavern and similar apps",
    "cost": "Free"
   },
   {

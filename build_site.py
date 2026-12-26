@@ -99,7 +99,7 @@ ICONS = {
 }
 PLAYLIST = "https://www.youtube.com/playlist?list=PLZc0aQXOYoTE"
 LIGHT = re.findall(r"'([\w-]+)'", re.search(r"const LIGHT = \[(.*?)\]", (ROOT / "site/assets/play.js").read_text("utf-8"))[1])  # pages with a joke or an advert in between
-OWN_SCRIPT = {"shameless": "talk.js", "index": "quotes.js"} | {page: "ads.js" for page in LIGHT}  # what not every page needs
+OWN_SCRIPT = {"shameless": ["punkz.js", "memory.js", "talk.js"], "index": ["quotes.js"]} | {page: ["ads.js"] for page in LIGHT}  # what not every page needs
 
 # the line at the bottom of every page; {} is where the link starts
 SLOP = ("This page is experimental. We are not responsible for runaway muffins, sudden taco cravings, self-aware AI slop, penguins licking your trophies, "
@@ -227,6 +227,12 @@ def quotes():
     out = [(plain(who), re.fullmatch(r'\*\*\*"(.+)"\*\*\*', said)[1], link(re.fullmatch(r"\[\w+\]\((.+)\)", where)[1])) for who, said, where in rows("QUOTES.md")]
     assert len(set(out)) == len(out), "a quote is in there twice"
     return out
+
+
+def numbers():
+    """How much there is, for the slogans in play.js and for the Site itself."""
+    own = {f.stem[5:] for f in (ROOT / "site").glob("page-*.html")} - {"vault", "404"}
+    return {"tools": len(rows("TOOLS.md")), "prompts": (ROOT / "PROMPTS.md").read_text("utf-8").count("\n```") // 2, "quotes": len(quotes()), "pages": len(PAGES) + len(own) + len(list((ROOT / "tools").glob("*.html")))}
 
 
 def ads():
@@ -382,21 +388,20 @@ def frame(page, title, desc, body, extra=""):
              "isPartOf": {"@type": "WebSite", "name": "Fellowship of the Slop: open toolkit", "url": SITE},
              "publisher": {"@type": "Organization", "name": "Weird Science 'N Freakin' Magick (WSFM)", "url": "https://github.com/pacslim"}}
     extra += f'<script type="application/ld+json">{js_json(about)}</script>\n'
-    if page in OWN_SCRIPT:
-        extra += f'<script src="assets/{OWN_SCRIPT[page]}" defer></script>\n'
     if page in NAMES_BY_PAGE:
         extra += f'<link rel="alternate" type="text/markdown" href="{SITE}ai/{page}.md" title="This page as Markdown">\n'
     t = (ROOT / "site" / "frame.html").read_text("utf-8")
     if WINNER and page != "404":
         news = f'<aside class="breaking" data-id="vault" aria-label="Breaking news"><p><b>BREAKING NEWS</b> The vault has been broken! <a href="lore.html#{slug(VAULT_LORE)}">{html.escape(WINNER["name"])} got in first</a>.</p><button>Close</button></aside>\n'
         t = t.replace('<main id="main">', news + '<main id="main">')
-    for k, v in dict(TITLE=html.escape(title), DESC=html.escape(desc), URL=url, SITE=SITE, MENU=menu, FOOT=foot, REPO=REPO, PAGE=page, SLOP=SLOP.format(""), ISEARCH=icon("search"), IDICE=icon("dice"), ITOUR=icon("tour"), IDROP=icon("drop"), IEASY=icon("easy"), ISHARE=icon("share"), ISUN=icon("sun"), EXTRA=extra, BODY=body).items():
+    for k, v in dict(TITLE=html.escape(title), DESC=html.escape(desc), URL=url, SITE=SITE, MENU=menu, FOOT=foot, REPO=REPO, PAGE=page, SLOP=SLOP.format(""), ISEARCH=icon("search"), IDICE=icon("dice"), ITOUR=icon("tour"), IDROP=icon("drop"), IEASY=icon("easy"), ISHARE=icon("share"), ISUN=icon("sun"), EXTRA=extra, OWN="".join(f'<script src="assets/{f}" defer></script>\n' for f in OWN_SCRIPT.get(page, [])), BODY=body).items():
         t = t.replace("{{" + k + "}}", v)
     save(OUT / f"{page}.html", with_csp(t))
 
 
 def main():
-    sort_lists.run()
+    import build_memory  # here, because it uses this file too
+    sort_lists.run(save)
     index = []
     OUT.mkdir(exist_ok=True)
     for d in ("assets", "images"):
@@ -404,8 +409,8 @@ def main():
     for f in (ROOT / "site" / "assets").iterdir():
         if f.suffix != ".css":
             save(OUT / "assets" / f.name, f.read_bytes())
-    looks, style = ((ROOT / "site" / "assets" / f).read_text("utf-8") for f in ("looks.css", "style.css"))
-    save(OUT / "assets" / "style.css", looks + style)
+    css = {f.name: f.read_text("utf-8") for f in (ROOT / "site" / "assets").glob("*.css")}
+    save(OUT / "assets" / "style.css", css["looks.css"] + css["style.css"] + css["talk.css"])
     picked = re.search(r"<script>for.*?</script>", (ROOT / "site" / "frame.html").read_text("utf-8"))[0]
     shutil.copytree(ROOT / "images", OUT / "images", dirs_exist_ok=True, copy_function=lambda a, b: save(pathlib.Path(b), pathlib.Path(a).read_bytes()))
     for md, page, name, desc in PAGES:
@@ -421,17 +426,18 @@ def main():
         if page not in ("vault", "404"):
             index.append([page, "", title.split(" · ")[0], desc])
         frame(page, title, desc, body)
+    count = numbers()
+    build_memory.main(count, index)
     for f in sorted((ROOT / "tools").glob("*.html"), key=lambda f: f.name):
-        # shared scripts go inside, so every tool stays one file
-        page = re.sub(r'<script src="\.\./site/assets/([\w.-]+)"></script>', lambda m: "<script>\n" + (ROOT / "site" / "assets" / m[1]).read_text("utf-8") + "</script>", f.read_text("utf-8"))
-        page = page.replace('<link rel="stylesheet" href="../site/assets/looks.css">', "<style>\n" + re.sub(r"url\((?=[\w-]+\.woff2)", "url(assets/", looks) + "</style>\n" + picked)
+        # shared scripts and styles go inside, so every tool stays one file
+        page = re.sub(r'<script src="\.\./site/assets/([\w.-]+)"></script>', lambda m: "<script>\n" + (OUT / "assets" / m[1]).read_text("utf-8") + "</script>", f.read_text("utf-8"))
+        page = re.sub(r'<link rel="stylesheet" href="\.\./site/assets/([\w.-]+)">', lambda m: "<style>\n" + re.sub(r"url\((?=[\w-]+\.woff2)", "url(assets/", css[m[1]]) + "</style>\n" + (picked if m[1] == "looks.css" else ""), page)
         page = page.replace("</body>", f'<footer style="max-width:60rem;margin:2rem auto;padding:0 1rem;font-size:.9rem;color:var(--soft)">{SLOP.format(SITE).replace("<a ", '<a style="color:inherit" ')}</footer>\n</body>')
         save(OUT / f.name, with_csp(page))
         index.append([f.stem, "", re.search(r"<title>(.*?)</title>", f.read_text("utf-8"))[1], "Free tool that runs in your browser."])
     save(OUT / "assets" / "search.js", "window.INDEX=" + js_json(index))
     makers = json.loads((ROOT / "charts" / "makers.json").read_text("utf-8"))
-    many = {"tools": len(rows("TOOLS.md")), "prompts": (ROOT / "PROMPTS.md").read_text("utf-8").count("\n```") // 2, "quotes": len(quotes()), "pages": len({r[0] for r in index})}  # for the slogans in play.js
-    save(OUT / "assets" / "makers.js", "window.MAKERS=" + js_json(makers) + ";window.MANY=" + js_json(many))
+    save(OUT / "assets" / "makers.js", "window.MAKERS=" + js_json(makers) + ";window.MANY=" + js_json(count))
     save(OUT / "assets" / "ads.js", "window.ADS=" + js_json([re.sub(r"<img [^>]*>", lambda m: light(m[0]), a) for a in ads()]))
     save(OUT / "assets" / "quotes.js", "window.QUOTES=" + js_json(quotes()))
     save(OUT / ".nojekyll", "")

@@ -42,13 +42,13 @@ def order(name, text):
     return text
 
 
-def run():
+def run(save=Path.write_bytes):
     for name in {*TABLES, *BULLETS, *SECTIONS}:
         raw = (ROOT / name).read_bytes().decode("utf-8")
         end = "\r\n" if "\r\n" in raw else "\n"
         new = order(name, raw.replace("\r\n", "\n")).replace("\n", end)
         if new != raw:
-            (ROOT / name).write_bytes(new.encode("utf-8"))
+            save(ROOT / name, new.encode("utf-8"))
             print("sorted", name)
 
 

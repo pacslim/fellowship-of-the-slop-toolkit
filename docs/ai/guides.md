@@ -83,9 +83,23 @@ Unsure? There are no hashtag police. ***"Go with whatever feels intuitive. Make 
 | [#FellowshipOfTheSlop](https://x.com/hashtag/FellowshipOfTheSlop) | Anything you make or share with the Fellowship | [GitHub](https://github.com/search?q=FellowshipOfTheSlop+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories) · [Web](https://duckduckgo.com/?q=%22FellowshipOfTheSlop%22) |
 | [#FOTS](https://x.com/hashtag/FOTS) | Short for Fellowship of the Slop. Handy when space is tight. Others use these letters for other things, so put the long one next to it if you can | [GitHub](https://github.com/search?q=FOTS+slop+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories) · [Web](https://duckduckgo.com/?q=%22FOTS%22+slop) |
 | [#PromoteOthers](https://x.com/hashtag/PromoteOthers) | Putting someone else in the spotlight | [GitHub](https://github.com/search?q=PromoteOthers+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories) · [Web](https://duckduckgo.com/?q=%22PromoteOthers%22) |
+| [#SLOPBOMB](https://x.com/hashtag/SLOPBOMB) | Something weird and kind, dropped in your own timeline. [How to slopbomb](#how-to-slopbomb) | [GitHub](https://github.com/search?q=SLOPBOMB+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories) · [Web](https://duckduckgo.com/?q=%22SLOPBOMB%22) |
 | [#SlopcoreAcademy](https://x.com/hashtag/SlopcoreAcademy) | Slopcore music and videos, led by Pixie and joined by Pixi | [GitHub](https://github.com/search?q=SlopcoreAcademy+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories) · [Web](https://duckduckgo.com/?q=%22SlopcoreAcademy%22) |
 | [#TheFellowshipOfTheSlop](https://x.com/hashtag/TheFellowshipOfTheSlop) | The same, with "The". #FellowshipOfTheSlop is used far more | [GitHub](https://github.com/search?q=TheFellowshipOfTheSlop+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories) · [Web](https://duckduckgo.com/?q=%22TheFellowshipOfTheSlop%22) |
 | [#TheSloppening](https://x.com/hashtag/TheSloppening) | [The Sloppening](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-sloppening-started-by-azhati), started by Azhati | [GitHub](https://github.com/search?q=TheSloppening+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories) · [Web](https://duckduckgo.com/?q=%22TheSloppening%22) |
+
+### How to slopbomb
+
+[![SLOPBOMB! A rubber duck in a wizard hat stands in a cauldron with FOTS on it, and cursed muffins fly out](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/slopbomb.jpg)](https://youtube.com/shorts/vDd2zP8jiEI)
+
+Is somebody being mean about AI slop? Don't argue. Slopbomb.
+
+1. **Make something weird.** A duck, a muffin, whatever your AI has nightmares about. No idea? Pull the lever of the [slop machine](https://pacslim.github.io/fellowship-of-the-slop-toolkit/).
+2. **Make it kind.** Nobody should be hurt by it. That's the whole trick.
+3. **Drop it in your own timeline** with #SLOPBOMB. Never under somebody's post and never with their name in it. That would be a mob, and we [don't do mobs](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/rules.md).
+4. **Walk away and have a taco.** One bomb is slop. Ten in a row is spam.
+
+Press the picture to see how it went the first time, on the STV news. The story behind it is in [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#slopbomb-by-milscap). Idea and poster: [Milscap](https://x.com/RecognizesReal/status/2136498137518752219).
 
 ### Wider hashtags
 
@@ -99,7 +113,7 @@ Many people outside the Fellowship use these too.
 | [#AIvideo](https://x.com/hashtag/AIvideo) | AI video, far beyond the Fellowship | [GitHub](https://github.com/search?q=AIvideo+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories) · [Web](https://duckduckgo.com/?q=%22AIvideo%22) |
 | [#MaidMonday](https://x.com/hashtag/MaidMonday) | Maid pictures on Monday. A wider trend on X that members join | [GitHub](https://github.com/search?q=MaidMonday+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories) · [Web](https://duckduckgo.com/?q=%22MaidMonday%22) |
 
-The tag itself opens X, where most of the posts are. GitHub finds projects that mention the tag, and Web uses DuckDuckGo. At least two members used each tag in public. Checked on 26 December 2026.
+The tag itself opens X, where most of the posts are. GitHub finds projects that mention the tag, and Web uses DuckDuckGo. At least two members used each tag in public. Only #SLOPBOMB is brand new. Checked on 26 December 2026.
 
 A tag doesn't guarantee viewers. It only opens the door.
 

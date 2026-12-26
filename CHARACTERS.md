@@ -55,13 +55,21 @@ KAIRO steps up to the microphone alone. Rain on the window, tape on the reels, o
 
 ### slopPunkz: faces up for grabz
 
-Small faces for your profile, your story or your game. Milscap and Claude threw them up for grabz: free for everything, no credit needed. Press one to open it in the [slopPunkz maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html), or type your own word there and get a new one. Not an NFT, no coin, worth nothing.[^punks]
+Type a word, get a face: your own pfp, or as we say, a sloppy profile picture, rendered with the [slopPunkz maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html). Milscap and Claude threw these up for grabz: free for everything, no credit needed. Press one to open it in the maker, or type your own word there and get a new one.
 
 <img src="images/punk-king.png" width="96" alt="The muffin king: a muffin with a crown and 3D glasses. Reserved for its maker, Milscap"> <a href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html#seed=slop+6&crew=slop"><img src="images/punk-slop.png" width="96" alt="Green slime with blue spikes and a pink visor"></a> <a href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html#seed=robot+6&crew=robot"><img src="images/punk-robot.png" width="96" alt="Robot with a traffic cone on its head"></a> <a href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html#seed=tv+7&crew=tv"><img src="images/punk-tv.png" width="96" alt="Television with an eyepatch and its tongue out"></a> <a href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html#seed=duck+7&crew=duck"><img src="images/punk-duck.png" width="96" alt="Yellow duck in love, with headphones"></a> <a href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html#seed=cat+3&crew=cat"><img src="images/punk-cat.png" width="96" alt="Orange cat with an eyepatch and headphones"></a> <a href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html#seed=skull+3&crew=skull"><img src="images/punk-skeleton.png" width="96" alt="Skeleton in a top hat and green glasses"></a> <a href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html#seed=horse+5&crew=horse"><img src="images/punk-horse.png" width="96" alt="House horse with an orange mohawk"></a> <a href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html#seed=eye+3&crew=eye"><img src="images/punk-eye.png" width="96" alt="Suspicious triangle with a visor and a halo"></a>
 
-**The first one is taken: the muffin king.** Milscap made him, wears him [on X](https://x.com/RecognizesReal) and declared him theirs, forever, on 26 December 2026. He is reserved for his maker, and still not worth a cent. That's pure sentiment. The other eight are waiting for you.
+**The first one is taken: the muffin king.** Milscap made him, wears him [on X](https://x.com/RecognizesReal) and declared him theirs, forever, on 26 December 2026. He is reserved for his maker. He has no price, only sentimental value. The other eight are waiting for you.
 
 **Want yours forever too? The promise, from fellow to fellow:** make one you love, wear it in public and shout that it's yours. From that day no fellow will ever steal your face. Pinky swear, with slime on it. [Send us its link](https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html?kind=slopPunk), and the maker guards it as well.
+
+**What's a pfp?** Short for *profile picture*: the little image next to your name. Ours are sloppy ones. People put #pfp under a post to show off theirs. What you can do with one:
+
+- wear it on X, YouTube or Discord
+- give your AI buddy a face, or a character in your story or game
+- make a sticker, an emoji or a banner out of it
+
+**Where do slopPunkz come from?** From two older families of small faces. The [CryptoPunks](https://www.cryptopunks.app) by Larva Labs came first, in 2017: 10,000 of them, all drawn by code.[^punks] [Bitmap Punks](https://github.com/bitmappunks-com/bmp-generator) took it further, with an open source maker that turns any word into a punk. Ours do that too, with more slime, more ducks and a television. We took the idea, not the pictures: every pixel is our own.
 
 Rather be a slime? This one tried two hundred years of fashion. All eight are free too, and so are [the prompts](PROMPTS.md#9-nostalgic-prompts).
 

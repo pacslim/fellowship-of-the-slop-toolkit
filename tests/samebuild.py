@@ -1,11 +1,11 @@
-# Runs the build a second time and compares every file in docs. Waits for files that are briefly locked. Run from the main folder.
+# Runs the build a second time and compares every file in docs and dataset. Waits for files that are briefly locked. Run from the main folder.
 import hashlib, pathlib, subprocess, sys, time
 def read(p):
     for _ in range(60):
         try: return p.read_bytes()
         except PermissionError: waits.append(p); time.sleep(1)
     raise SystemExit(f"FAIL: {p} stayed locked")
-def snap(): return {str(p): hashlib.sha256(read(p)).hexdigest() for p in sorted(pathlib.Path("docs").rglob("*")) if p.is_file()}
+def snap(): return {str(p): hashlib.sha256(read(p)).hexdigest() for d in ("docs", "dataset") for p in sorted(pathlib.Path(d).rglob("*")) if p.is_file()}
 waits = []
 a = snap()
 for s in ("build_site.py", "build_ai.py", "build_offline.py"):

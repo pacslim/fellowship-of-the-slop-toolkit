@@ -1,6 +1,6 @@
 # Handover for AI agents
 
-For the next agent, whichever AI you are, and for people who take over. Last checked: 24 December 2026.
+For the next agent, whichever AI you are, and for people who take over. Last checked: 26 December 2026.
 
 This file is public, so it holds only public things. Private plans, keys and chats are not here: ask the owner.
 
@@ -47,6 +47,8 @@ Continue only after `ALL PASS`. Commit the sources and `docs` together, push, wa
 | `blocked_test.py` | The warning for videos that don't play on other sites |
 | `contrast_test.py` | Every slop theme stays readable, and every easy access option is remembered |
 | `linkcheck.py` | Links and anchors inside the site |
+| `memory_test.py` | The Site's memory: links that work, short answers, a valid dataset and card |
+| `talk_test.mjs` | The chat finds the right answer, knows the makers, and tells the AI nothing about the puzzle |
 | `pad_test.mjs` | Tha SlopPad shows text only, and hides links and spam |
 | `padwait_test.mjs` | A new message shows up by itself, also when GitHub is a minute late |
 | `play_test.mjs` | Jokes, slogans, quotes and quests are complete, and the breaks land in good places |
@@ -63,6 +65,7 @@ Continue only after `ALL PASS`. Commit the sources and `docs` together, push, wa
 | Sharing | `site/assets/share.js` | Ready texts and the share panel. Add a text or a platform to the lists at the top |
 | Jokes, slogans, quotes and the tour | `site/assets/play.js`, `site/assets/tour.js`, `QUOTES.md` | Lists with one line each. Calm hides the jokes |
 | Slop themes and easy access | `site/assets/looks.css`, `site/assets/easy.js`, the box in `site/frame.html` | One place for all colours and letters, also for the tools |
+| The talking Site | `dataset/memory.md`, `build_memory.py`, `site/assets/talk.js`, `tools/talking_site.html` | Answers from its memory first, and asks AI Horde only when it has to make something up |
 | Picture maker | `site/assets/horde.js` | Uses AI Horde volunteers. No key in the code |
 | Tha SlopPad and the contact form | `site/page-sloppad.html`, `const pad` in `app.js`, issue form 6 | Messages are GitHub issues. `#contact` opens the same form. Close one as "not planned" to hide it, after the owner agrees |
 | Sorting A to Z | `sort_lists.py` | Runs at the start of the build and edits the Markdown files |

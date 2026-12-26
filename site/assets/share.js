@@ -3,13 +3,30 @@
 // kind: a list in LINES. it: what was made. url: where to make your own. file: the picture, optional
 const SITE = 'https://pacslim.github.io/fellowship-of-the-slop-toolkit/', TAG = '#FellowshipOfTheSlop';
 
+// two helpers for words, for the search and the talking Site. Without accents:
+const norm = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+// The words in the list closest to a mistyped one, or nothing when none is close
+const closest = (word, list) => {
+  const far = (a, b) => {
+    let row = [...Array(b.length + 1).keys()];
+    for (let i = 1; i <= a.length; i++) {
+      const next = [i];
+      for (let j = 1; j <= b.length; j++) next[j] = Math.min(next[j - 1] + 1, row[j] + 1, row[j - 1] + (a[i - 1] !== b[j - 1]));
+      row = next;
+    }
+    return row[b.length];
+  };
+  const max = word.length < 4 ? 0 : word.length < 7 ? 1 : 2;
+  return list.filter(w => Math.abs(w.length - word.length) <= max).map(w => [far(word, w), w]).filter(([n]) => n && n <= max).sort((a, b) => a[0] - b[0]).slice(0, 3).map(([, w]) => w);
+};
+
 // To add a text, add a line. {it} becomes the picture idea, the card or the page title
 const LINES = {
   picture: ['I asked for "{it}". A volunteer\'s graphics card said: sure.', 'Nobody ordered this. Here it is anyway: {it}.', 'Fresh from the slop machine: {it}.', 'My contribution to art history: {it}.', 'Made with AI, and with a straight face: {it}.', 'Today\'s picture: {it}. No further questions.', 'Somewhere a volunteer\'s computer had to draw this: {it}.'],
   idea: ['The slop machine gave me this idea: {it}. Who makes it?', 'Free idea, slightly used: {it}.', 'I dare you to make this: {it}.', 'I pulled the lever and got: {it}.', 'Somebody has to make this: {it}.'],
   member: ['It\'s official. Well, unofficially official: {it} of the Fellowship of the Slop.', 'New card, who dis? {it}, at your service.', 'I have a membership card now: {it}. It opens no doors at all.', 'Please update your records: {it}.', 'Card-carrying member of the Fellowship of the Slop: {it}.'],
   character: ['Meet {it}. I just made the character card.', 'New character, ready to chat: {it}.', '{it} has entered the chat.', 'Say hello to {it}, freshly packed inside a picture.'],
-  punk: ['Meet {it}. Worth nothing, and mine.', 'My new face: {it}. No coin, no hype, just drip.', '{it} would like a word with you.', 'I typed one word and got {it}.', 'Not an NFT. Just {it}.'],
+  punk: ['Meet {it}. My new pfp, as in: sloppy profile picture.', 'My new face: {it}. No coin, no hype, just drip.', '{it} would like a word with you.', 'I typed one word and got {it}.', 'New #pfp. Say hello to {it}.'],
   chat: ['I spoke to a website today. It mostly wanted to talk about itself.', 'This website talks back, and it wears a crown.', 'I asked a website a question. It admired its reflection in it.'],
   page: ['Worth a look: {it}, in the free toolkit of the Fellowship of the Slop.', 'Found this in the Fellowship of the Slop toolkit: {it}.', 'If you make things with AI, have a look at this: {it}.'],
   index: ['Free tools, prompts, guides and lore for people who make weird things with AI.', 'Stuck? This site has a slop machine that hands out picture ideas.', 'A free toolkit for AI makers, with a slop problem.'],

@@ -27,6 +27,8 @@ Free tools, prompts, guides, projects and lore for people who make art, music, v
 | [Slop machine for Second Life and OpenSim](https://github.com/pacslim/Secondlife-s-LSL-Scripts/tree/main/slop-machine) | The same ideas from an object in-world |
 | [NEON//SYNTAX](https://pacslim.github.io/neon-syntax/) | Four virtual idols you may use: character cards, sheets, lore, lyrics and prompts, and [a song with video to remix](CHARACTERS.md#free-to-remix-same-electric-pulse) |
 | [Membership card maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html) | Your own number, title and picture. After an idea by [@OwKewl](https://x.com/OwKewl/status/2135375642485268569) |
+| [slopPunkz maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html) | Type a word, get a face: your own pfp, a sloppy profile picture |
+| [The talking Site](https://pacslim.github.io/fellowship-of-the-slop-toolkit/talking_site.html) | A chat with this website. It knows the lore and the makers, and itself best of all |
 | [Character card maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/tavern_card_maker.html) | Puts a character inside a picture for SillyTavern and similar apps |
 | [Card converter](https://pacslim.github.io/fellowship-of-the-slop-toolkit/platform_converter.html) | Splits a card into fields, ready to paste |
 

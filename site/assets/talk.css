@@ -1,0 +1,12 @@
+/* the Site talks back. For its page and for its app (tools/talking_site.html) */
+.talk{max-width:44rem;border:2px solid var(--line);border-radius:16px;background:var(--panel);padding:1rem;margin:1rem 0}
+.talk .me{display:flex;gap:.9rem;align-items:center;margin:0 0 1rem}.talk .me p{margin:0;min-width:0}.talk .me strong{display:block;color:var(--slime)}
+.talk .face{flex:none;padding:0;margin:0;width:4rem;height:4rem;border:3px solid var(--slime);border-radius:12px;overflow:hidden;background:var(--bg);cursor:pointer}.talk .face img{display:block;width:100%;height:100%;image-rendering:pixelated;border-radius:0}
+.talk .face:hover{transform:rotate(-4deg)}.talk .status{min-height:1.6em;margin:0;font-style:italic;color:var(--soft)}
+/* the margin, and not a gap: browsers copy it as a blank line */
+.talk .lines{max-height:26rem;overflow-y:auto;display:flex;flex-direction:column;align-items:flex-start}.talk .lines p{margin:0 0 .7rem;padding:.6rem .9rem;border-radius:14px;max-width:88%;overflow-wrap:anywhere}
+.talk .site{background:var(--bg);border-left:3px solid var(--slime)}.talk .you{align-self:flex-end;border:1px solid var(--line)}.talk .lines b{color:var(--slime)}.talk .you b{color:var(--soft)}
+.talk .lines .source{padding:0 .9rem;margin-top:-.35rem;font-size:.92rem}.talk .source a+a{margin-left:.9rem}
+.talk form{display:flex;flex-wrap:wrap;gap:.6rem;align-items:flex-end}.talk label{flex:1 1 16rem;display:grid;gap:.3rem}
+.book summary{cursor:pointer;font-weight:600}.book .tries{max-height:14rem;overflow-y:auto}
+.tries{display:flex;flex-wrap:wrap;gap:.5rem;margin:.8rem 0}.tries button{font-weight:400;padding:.3rem .8rem}.talk .small{margin-bottom:0}

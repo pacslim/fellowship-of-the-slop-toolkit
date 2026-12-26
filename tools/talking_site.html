@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The talking Site</title>
+<meta name="description" content="Chat with a website that wears a crown. It knows the lore, the makers and itself by heart. One file, free, and its memory works offline.">
+<link rel="stylesheet" href="../site/assets/looks.css">
+<link rel="stylesheet" href="../site/assets/talk.css">
+<style>
+* { box-sizing: border-box; } [hidden] { display:none !important; }
+body { margin:0; background:var(--bg); color:var(--ink); font:1rem/1.55 var(--text); }
+header, main { max-width:46rem; margin:auto; padding:20px 16px 0; }
+main { padding-top:0; }
+h1 { margin:0 0 6px; font:400 clamp(1.8rem,6vw,2.6rem)/1.1 var(--head); color:var(--slime); }
+header p { margin:0; color:var(--soft); }
+a { color:var(--link); }
+label { font-weight:600; font-size:.92rem; }
+input[type=text] { width:100%; padding:10px 12px; border:1px solid var(--line); border-radius:10px; background:var(--bg); color:var(--ink); font:inherit; font-weight:400; }
+button, .btn { padding:9px 14px; border-radius:10px; border:1px solid var(--line); background:var(--panel); color:var(--ink); font:inherit; font-weight:600; cursor:pointer; text-decoration:none; }
+.primary { background:var(--slime); color:var(--on-slime); border-color:var(--slime); }
+button:disabled { opacity:.5; cursor:not-allowed; }
+.row { display:flex; flex-wrap:wrap; gap:8px; margin:12px 0; }
+.small { font-size:.875rem; color:var(--soft); }
+.talk { max-width:none; }
+.talk .lines { min-height:9rem; max-height:max(16rem,54vh); }
+.sharing p { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin:8px 0; }
+@media (pointer:coarse) { input, button, .btn { font-size:max(1rem,16px) !important; min-height:44px; } }
+:focus-visible { outline:3px solid var(--slime); outline-offset:3px; }
+</style>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+</head>
+<body>
+<header>
+  <h1>Speak to the Site</h1>
+  <p>A website with a crown, a memory, and a very high opinion of itself. It knows our lore and our makers by heart. Ask about them, or about you.</p>
+</header>
+<main>
+  <div id="room"><p>The Site needs JavaScript to speak. Without it, it just stands there and is beautiful.</p></div>
+  <p class="small">Keep this file and the memory works offline too. Would you like the Site in SillyTavern or another chat app? Take its <a href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/the-site.json" download>character card</a>, with the lorebook inside. The whole memory is <a href="https://github.com/pacslim/fellowship-of-the-slop-toolkit/tree/main/dataset">on GitHub</a>, for humans, robots and everybody in between.</p>
+</main>
+<script src="../site/assets/share.js"></script>
+<script src="../site/assets/punkz.js"></script>
+<script src="../site/assets/memory.js"></script>
+<script src="../site/assets/talk.js"></script>
+<script>
+siteTalk(document.getElementById('room'));
+</script>
+</body>
+</html>

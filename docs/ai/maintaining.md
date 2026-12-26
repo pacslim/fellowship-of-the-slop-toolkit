@@ -92,9 +92,16 @@ The short explanations that appear when you point at a button are in `site/asset
 - Quotes stand in [QUOTES.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/quotes.md), and the home page picks one from there at every visit. Only public words, word for word, with a link to the place. The founder is quoted most.
 - Calm switches the jokes and the adverts off. Keep it that way: this page must stay pleasant for everybody.
 
+## The Site's memory, card and dataset
+
+Everything the talking Site knows is in [dataset/memory.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/dataset/memory.md), with the format explained at the top. New lore on the Lore page? Add a question and an answer there. The build makes the chat, the [character card](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/the-site.json) and the dataset. It finds the makers itself, in Projects, Collabs, Characters and Quotes, and the news in Updates.
+
+- Only public facts, in our own words, with the name of whose lore it is. Nothing that visitors type, and nothing about the way into the vault.
+- The dataset is ready for Kaggle. Put your Kaggle name in `id` in `dataset/dataset-metadata.json`, check the text, and run `kaggle datasets create -p dataset`. Tell the makers first: it's their lore.
+
 ## A slopPunk that belongs to somebody
 
-A fellow sends the link of their punk and wants it guarded? Run `node tests/punk_test.mjs docs/slop_punkz.html "the link"`. It prints a number. Put that number with the maker's name in `TAKEN` in `tools/slop_punkz.html`, and the maker won't save that face for anybody else. If they want, add the face to [Characters](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#sloppunkz-faces-up-for-grabz) too.
+A fellow sends the link of their punk and wants it guarded? Run `node tests/punk_test.mjs docs/slop_punkz.html "the link"`. It prints a number. Put that number with the maker's name in `TAKEN` in `site/assets/punkz.js`, and the maker won't save that face for anybody else. If they want, add the face to [Characters](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#sloppunkz-faces-up-for-grabz) too.
 
 ## The visitor counter
 

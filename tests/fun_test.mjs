@@ -1,6 +1,6 @@
-// The random page and the typo helper of fun.js. Usage: node fun_test.mjs <path to fun.js>
+// The random page of fun.js and the typo helper of share.js. Usage: node fun_test.mjs <path to fun.js>
 import fs from 'fs';
-const { nextPage, closest } = new Function(fs.readFileSync(process.argv[2], 'utf8') + '\nreturn { nextPage, closest }')();
+const { nextPage, closest } = new Function(fs.readFileSync(process.argv[2].replace('fun.js', 'share.js'), 'utf8') + fs.readFileSync(process.argv[2], 'utf8') + '\nreturn { nextPage, closest }')();
 let failed = 0;
 const check = (name, got, want) => { const ok = JSON.stringify(got) === JSON.stringify(want); if (!ok) failed++; console.log((ok ? 'PASS ' : 'FAIL ') + name + (ok ? '' : ` got ${JSON.stringify(got)}, want ${JSON.stringify(want)}`)) };
 const pages = ['a', 'b', 'c', 'd'], had = ['a']; let here = 'a';

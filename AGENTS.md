@@ -15,6 +15,7 @@ Taking over the work? Read [HANDOVER.md](HANDOVER.md) after this file, and updat
 | `images/` | Pictures. `deck-*.jpg` are the strips above the pages |
 | `tools/` | Tools that run in the browser, one HTML file each |
 | `charts/makers.json` | The makers in the charts |
+| `dataset/` | `memory.md` is everything the talking Site knows. `build_memory.py` makes the chat, the character card and the dataset from it |
 | `tests/` | The checks. `python tests/run.py` builds the site and runs them all |
 | `docs/` | The finished website. **Never edit this by hand**, it is built |
 

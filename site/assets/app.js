@@ -7,7 +7,6 @@ burger.onclick = () => burger.setAttribute('aria-expanded', menu.classList.toggl
 
 // search
 const box = $('#search'), q = $('#q'), hits = $('#hits');
-const norm = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 const names = { index: 'Home', 'which-tool': 'Which tool?', contributing: 'Join in' };
 // no words yet: three random finds. A typo: the words it could have been
 function ideas(typos) {

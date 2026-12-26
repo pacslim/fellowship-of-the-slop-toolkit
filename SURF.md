@@ -80,7 +80,9 @@ Not ours, just loved. All free to open. Some show ads or sell extras.
 
 | Surf to | Why |
 |---|---|
+| [Bitmap Punks](https://github.com/bitmappunks-com/bmp-generator) | Open code that turns any word into a small punk of 24 by 24 pixels. An uncle of our [slopPunkz](CHARACTERS.md#sloppunkz-faces-up-for-grabz) |
 | [Cat Bounce](https://cat-bounce.com) | Cats. They bounce. That's it |
+| [CryptoPunks](https://www.cryptopunks.app) | The 10,000 small faces that started the craze in 2017. Looking is free, so just look. [Why that's art](CHARACTERS.md#sloppunkz-faces-up-for-grabz), and so is our slop |
 | [illuminati.am](https://illuminati.am) | The website with the eye, and [our answer to it](https://youtube.com/shorts/qh7H3J7V_iY). For fun only: anybody who asks you for money to join is a scammer |
 | [Infinite Craft](https://neal.fun/infinite-craft/) | Start with water, fire, wind and earth. An AI invents the rest. Somebody will make a taco |
 | [neal.fun](https://neal.fun) | A whole box of silly, clever little games |

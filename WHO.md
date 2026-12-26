@@ -32,7 +32,7 @@ People who make things with AI and are kind about it. [@PostHuman_Swarm](https:/
 
 ## Who the F pays for this?
 
-No ads, no shop, no membership fee. The site runs on free services, the computers of kind strangers on the internet, and stubbornness. Links marked **affiliate** or **referral** may give Milscap a small reward. You pay nothing extra. No brand on this page paid to be here.
+No paid ads, no shop, no membership fee. The site runs on free services, the computers of kind strangers on the internet, and stubbornness. Links marked **affiliate** or **referral** may give Milscap a small reward. You pay nothing extra. No brand on this page paid to be here.
 
 ## What else did they make?
 

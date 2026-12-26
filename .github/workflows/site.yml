@@ -3,7 +3,7 @@ name: Build the site
 on:
   push:
     branches: [main]
-    paths: ["*.md", "*.py", "site/**", "tools/**", "images/**", "charts/**", ".github/workflows/site.yml"]
+    paths: ["*.md", "*.py", "site/**", "tools/**", "images/**", "charts/**", "dataset/**", ".github/workflows/site.yml"]
   workflow_dispatch:
 permissions:
   contents: write
@@ -21,7 +21,7 @@ jobs:
       - run: python3 build_site.py && python3 build_ai.py && python3 build_offline.py
       - name: Save the new site
         run: |
-          git add docs
+          git add docs dataset
           if git diff --cached --quiet; then echo "The site was already up to date."; exit 0; fi
           git $BOT commit -qm "Rebuild the site"
           git push

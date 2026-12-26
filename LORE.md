@@ -397,11 +397,7 @@ BREAKING: somebody complained about AI slop, and walked into our trap. Every com
 
 The weapons: rubber ducks, cursed muffins and very surreal pictures. The first slopbomb fell on a quiet timeline, somewhere between "Lunch." and "It is Monday." Nobody was hurt. One man smiled. He only came to complain, and now he owns a duck.
 
-How to slopbomb:
-
-1. Make something weird.
-2. Make it kind.
-3. Drop it in your own timeline, with #SLOPBOMB. Never at people.
+Make something weird, make it kind, and drop it in your own timeline. Never at people. [How to slopbomb](GUIDES.md#how-to-slopbomb), in four steps.
 
 No hate. Just slop. The STV news [interrupted some paint](https://youtube.com/shorts/vDd2zP8jiEI) for it.
 

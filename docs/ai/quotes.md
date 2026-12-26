@@ -57,6 +57,7 @@ Are you in the Fellowship and not in here yet? [Send us your best line](https://
 | The founder | ***"the talent was always there. the access wasn't."*** | [post](https://x.com/PostHuman_Swarm/status/2136611071754653757) |
 | The founder | ***"the most beautiful irony of the pro-AI community is how incredibly HUMAN it is."*** | [post](https://x.com/PostHuman_Swarm/status/2136631077636632873) |
 | The founder | ***"we celebrate each other's achievements."*** | [post](https://x.com/PostHuman_Swarm/status/2136631077636632873) |
+| Gavin gunhold | ***"Ahoy! We good libertines and scoff-lols of the fellowship bring to you an assortment of tools for your ai journey"*** | [post](https://x.com/Gavingunholder/status/2135952416302321978) |
 | Gavin gunhold | ***"these scamps of the fellowship put together hundreds of tools to use"*** | [post](https://x.com/Gavingunholder/status/2135954541312966894) |
 | GenuineSuccess4You | ***"Nice!!👍 🤩"*** | [post](https://x.com/GenuineSuccess4/status/2135643381472624723) |
 | Ginger Unleashed | ***"Pond fam you know what to do!"*** | [post](https://x.com/Unhinginger/status/2136633217901818316) |

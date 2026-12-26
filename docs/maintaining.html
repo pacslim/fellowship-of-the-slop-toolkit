@@ -116,8 +116,14 @@ python build_wiki.py ../wiki</code></pre>
 <li>Quotes stand in <a href="quotes.html">QUOTES.md</a>, and the home page picks one from there at every visit. Only public words, word for word, with a link to the place. The founder is quoted most.</li>
 <li>Calm switches the jokes and the adverts off. Keep it that way: this page must stay pleasant for everybody.</li>
 </ul>
+<h2 id="the-sites-memory-card-and-dataset">The Site's memory, card and dataset</h2>
+<p>Everything the talking Site knows is in <a href="https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/dataset/memory.md">dataset/memory.md</a>, with the format explained at the top. New lore on the Lore page? Add a question and an answer there. The build makes the chat, the <a href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/the-site.json">character card</a> and the dataset. It finds the makers itself, in Projects, Collabs, Characters and Quotes, and the news in Updates.</p>
+<ul>
+<li>Only public facts, in our own words, with the name of whose lore it is. Nothing that visitors type, and nothing about the way into the vault.</li>
+<li>The dataset is ready for Kaggle. Put your Kaggle name in <code>id</code> in <code>dataset/dataset-metadata.json</code>, check the text, and run <code>kaggle datasets create -p dataset</code>. Tell the makers first: it's their lore.</li>
+</ul>
 <h2 id="a-sloppunk-that-belongs-to-somebody">A slopPunk that belongs to somebody</h2>
-<p>A fellow sends the link of their punk and wants it guarded? Run <code>node tests/punk_test.mjs docs/slop_punkz.html &quot;the link&quot;</code>. It prints a number. Put that number with the maker's name in <code>TAKEN</code> in <code>tools/slop_punkz.html</code>, and the maker won't save that face for anybody else. If they want, add the face to <a href="characters.html#sloppunkz-faces-up-for-grabz">Characters</a> too.</p>
+<p>A fellow sends the link of their punk and wants it guarded? Run <code>node tests/punk_test.mjs docs/slop_punkz.html &quot;the link&quot;</code>. It prints a number. Put that number with the maker's name in <code>TAKEN</code> in <code>site/assets/punkz.js</code>, and the maker won't save that face for anybody else. If they want, add the face to <a href="characters.html#sloppunkz-faces-up-for-grabz">Characters</a> too.</p>
 <h2 id="the-visitor-counter">The visitor counter</h2>
 <p><code>counter/</code> holds a small Cloudflare Worker that keeps two numbers: fellowz (humans) and slopperz (AIs that say who they are). It stores nothing about visitors. After a change there, run <code>npx wrangler deploy</code> in that folder. Its address is in <code>COUNTER</code> in <code>site/assets/app.js</code>: make that empty to switch the counter off. While it is on, <code>llms.txt</code> and <code>robots.txt</code> also ask AIs politely to sign in as a slopperz. Crawlers read the <code>robots.txt</code> in the repository <code>pacslim.github.io</code>, so the same line is there too.</p>
 <h2 id="when-somebody-breaks-the-vault">When somebody breaks the vault</h2>

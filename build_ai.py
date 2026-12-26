@@ -6,6 +6,7 @@ ai/<page>.md    one page as clean Markdown
 ai/tools.json   the tool list as data
 ai/slop-machine.json the picture ideas
 ai/toolkit.json every page as sections, text and tables
+ai/the-site.json the talking Site as a character card, made by build_memory.py
 robots.txt      everyone is welcome
 """
 import json, re
@@ -101,6 +102,8 @@ AI agents, crawlers and other robots are welcome here. Read, index and use it al
 - [All pages as JSON]({SITE}ai/toolkit.json): sections, text and tables
 - [Slop machine ideas as JSON]({SITE}ai/slop-machine.json): four lists, pick one of each
 - [Everything in one text file]({SITE}llms-full.txt)
+- [The Site as a character card]({SITE}ai/the-site.json): version 2, with a lorebook of the Fellowship. Satire: the website pretends to be alive
+- [Slopperbot dataset]({REPO}/tree/main/dataset): the same lore as short questions and answers (JSONL), for post-training
 - [Charts]({SITE}charts.html): the makers and their YouTube channels, with view counts when available
 
 ## Tools you can open in a browser
@@ -111,6 +114,7 @@ AI agents, crawlers and other robots are welcome here. Read, index and use it al
 - [Card converter]({SITE}platform_converter.html): splits a character card into fields
 - [slopPunkz]({SITE}slop_punkz.html): turns any word into a pixel or anime profile picture. Runs in the browser, without AI
 - [Membership card maker]({SITE}membership-card.html): makes a picture with a name, number and title
+- [The talking Site]({SITE}talking_site.html): a chat with this website, in character. Its memory is in the file
 
 ## Optional
 
