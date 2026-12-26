@@ -2,7 +2,7 @@
 
 Games by fellowz, a few kewl ones by strangers, & one arcade machine 2 play them in. Press **Play here** & the game starts on this page. Press nothing & nothing loads.
 
-**Go to:** [Made by fellowz](#made-by-fellowz) · [In the making](#in-the-making) · [Free games by others](#free-games-by-others) · [Hiding on this site](#hiding-on-this-site)
+**Go to:** [Made by fellowz](#made-by-fellowz) · [In the making](#in-the-making) · [Free games by others](#free-games-by-others) · [Make your own](#make-your-own-block-by-block) · [Old machines](#old-machines-the-legal-way) · [Hiding on this site](#hiding-on-this-site)
 
 ## Made by fellowz
 
@@ -43,8 +43,34 @@ These makers aren't fellowz. They gave their game a free licence, so anybody may
 | A Dark Room | Michael Townsend, doublespeak games | The fire is dead. The room is freezing. We won't say more. Free code: [MPL 2.0](https://github.com/doublespeakgames/adarkroom). | [Play here](https://adarkroom.doublespeakgames.com/) |
 | Elevator Saga | Magnus Wolffelt | Don't play it, program it: write the code that gets everybody 2 the right floor. Free code: [MIT](https://github.com/magwo/elevatorsaga). | [Play here](https://play.elevatorsaga.com/) |
 | Particle Clicker | Students at CERN | Smash particles, hire people, become a famous lab. Free code: [MIT](https://github.com/particle-clicker/particle-clicker). | [Play here](https://particle-clicker.web.cern.ch/) |
+| Pong Starter | Scratch Team | A ball, a paddle & a red line. It's made of coloured blocks, & it has been remixed more than 50,000 times. Free 2 remix: [CC BY-SA](https://creativecommons.org/licenses/by-sa/2.0/). | [Play here](https://turbowarp.org/10128515/embed) · [Look inside](https://scratch.mit.edu/projects/10128515/editor/) |
 | Radius Raid | Jack Rugile | Shoot everything that comes near you. The first version had 2 fit in 13 kilobytes. Free code: [MIT](https://github.com/jackrugile/radius-raid-js13k). | [Play here](https://jackrugile.com/radius-raid-js13k/) |
+| Tobu Tobu Girl | Tangram Games | Your cat floats into the sky & only you can jump that high. A Game Boy game from 2017, so 28 years late. Free code: [MIT](https://github.com/SimonLarsen/tobutobugirl). | [Play here](https://hh.gbdev.io/game/tobutobugirl) |
 | Tower Game | iamkun | Drop one floor on top of the other. Don't sneeze. Free code: [MIT](https://github.com/iamkun/tower_game). | [Play here](https://iamkun.github.io/tower_game/) |
+| uCity | AntonioND | Be the mayor of a city that fits in your pocket. Made for the Game Boy Color, long after the last one was sold. Free code: [GPL 3.0](https://codeberg.org/SkyLyrac/ucity). | [Play here](https://hh.gbdev.io/game/ucity) |
+
+## Make your own, block by block
+
+Never typed a line of code? Here you snap coloured blocks together, like toy bricks, & a game comes out. Everything on this list is free.
+
+- **An honourable mention for [Scratch](https://scratch.mit.edu/):** this is where everybody starts. [Free for everyone](https://www.scratchfoundation.org/), made by a nonprofit, & full of games that you may open, look into & change.
+- **Faster:** [TurboWarp](https://turbowarp.org/) plays the same projects, only much quicker. Its [packager](https://packager.turbowarp.org/) turns yours into one web page or a real app. Open source, by other people than Scratch.
+- **With AI inside:** in [Machine Learning for Kids](https://machinelearningforkids.co.uk/) you teach a computer with your own examples, & then it joins your game. [RAISE Playground](https://playground.raise.mit.edu/) by MIT has blocks for AI, music & robots.
+- **In Second Life & OpenSim:** [Scratch for Second Life](https://web.archive.org/web/20210517193417/https://web.mit.edu/~eric_r/Public/S4SL/) came out in 2008, & made scripts for your objects out of blocks. Its page is gone, but the Wayback Machine kept it, download & all. [PrimBlocks](https://github.com/TheOmnom/primblocks), by one maker, is new & has the same idea. Or borrow [our own scripts](https://github.com/pacslim/Secondlife-s-LSL-Scripts), for both worlds.
+- **Bigger plans?** [Twine & Ren'Py](TOOLS.md#really-free-software-for-makers) are for stories, & [Godot](TOOLS.md#characters--games) is for everything else.
+
+## Old machines, the legal way
+
+An emulator is a program that pretends 2 be an old computer. That's allowed. The games are the tricky part, because most of them still belong 2 somebody. At these places that's sorted out:
+
+- **Arcade:** [MAME](https://www.mamedev.org/) brings the old machines back. Its makers also have [28 real games](https://www.mamedev.org/roms/), from 1977 on, that the owners gave away. Free 2 play, but not 2 sell, & not for your own site.
+- **Adventures:** [ScummVM](https://www.scummvm.org/) runs the classics where you point & click. [Eleven are free](https://www.scummvm.org/games/), like *Beneath a Steel Sky*.
+- **Game Boy & NES:** [Homebrew Hub](https://hh.gbdev.io/) has more than 1,600 new games for old machines, made by fans. They play in your browser, & two of them in the arcade machine up here.
+- **Flash:** [Ruffle](https://ruffle.rs/) makes old web games & cartoons move again.
+- **DOS:** [DOSBox Staging](https://www.dosbox-staging.org/) is for the discs in your attic.
+- **The museum:** the [Internet Arcade](https://archive.org/details/internetarcade) & the [Console Living Room](https://archive.org/details/consolelivingroom) belong 2 the Internet Archive, the people of the Wayback Machine. The games start right in your browser. We can't say for each of them who gave permission, so play there & leave the copies there.
+
+Somebody offers you ten thousand famous games in one zip? Then somebody forgot 2 ask.
 
 ## Hiding on this site
 

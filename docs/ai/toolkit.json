@@ -3650,6 +3650,21 @@
         ]
        },
        {
+        "Tool": "Scratch",
+        "Good for": "Making games out of coloured blocks, without typing. More like it",
+        "Cost": "Free, open source, AGPL-3.0",
+        "links": [
+         {
+          "text": "Scratch",
+          "url": "https://scratch.mit.edu"
+         },
+         {
+          "text": "More like it",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/games.md#make-your-own-block-by-block"
+         }
+        ]
+       },
+       {
         "Tool": "SillyTavern",
         "Good for": "Character chats with your own model",
         "Cost": "Open source, AGPL-3.0",
@@ -7210,7 +7225,7 @@
     {
      "heading": "Games",
      "level": 1,
-     "text": "Games by fellowz, a few kewl ones by strangers, & one arcade machine 2 play them in. Press **Play here** & the game starts on this page. Press nothing & nothing loads.\n\n**Go to:** [Made by fellowz](#made-by-fellowz) · [In the making](#in-the-making) · [Free games by others](#free-games-by-others) · [Hiding on this site](#hiding-on-this-site)",
+     "text": "Games by fellowz, a few kewl ones by strangers, & one arcade machine 2 play them in. Press **Play here** & the game starts on this page. Press nothing & nothing loads.\n\n**Go to:** [Made by fellowz](#made-by-fellowz) · [In the making](#in-the-making) · [Free games by others](#free-games-by-others) · [Make your own](#make-your-own-block-by-block) · [Old machines](#old-machines-the-legal-way) · [Hiding on this site](#hiding-on-this-site)",
      "tables": []
     },
     {
@@ -7582,6 +7597,26 @@
         ]
        },
        {
+        "Game": "Pong Starter",
+        "By": "Scratch Team",
+        "What it is": "A ball, a paddle & a red line. It's made of coloured blocks, & it has been remixed more than 50,000 times. Free 2 remix: CC BY-SA.",
+        "Play": "Play here · Look inside",
+        "links": [
+         {
+          "text": "CC BY-SA",
+          "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+         },
+         {
+          "text": "Play here",
+          "url": "https://turbowarp.org/10128515/embed"
+         },
+         {
+          "text": "Look inside",
+          "url": "https://scratch.mit.edu/projects/10128515/editor/"
+         }
+        ]
+       },
+       {
         "Game": "Radius Raid",
         "By": "Jack Rugile",
         "What it is": "Shoot everything that comes near you. The first version had 2 fit in 13 kilobytes. Free code: MIT.",
@@ -7594,6 +7629,22 @@
          {
           "text": "Play here",
           "url": "https://jackrugile.com/radius-raid-js13k/"
+         }
+        ]
+       },
+       {
+        "Game": "Tobu Tobu Girl",
+        "By": "Tangram Games",
+        "What it is": "Your cat floats into the sky & only you can jump that high. A Game Boy game from 2017, so 28 years late. Free code: MIT.",
+        "Play": "Play here",
+        "links": [
+         {
+          "text": "MIT",
+          "url": "https://github.com/SimonLarsen/tobutobugirl"
+         },
+         {
+          "text": "Play here",
+          "url": "https://hh.gbdev.io/game/tobutobugirl"
          }
         ]
        },
@@ -7612,9 +7663,37 @@
           "url": "https://iamkun.github.io/tower_game/"
          }
         ]
+       },
+       {
+        "Game": "uCity",
+        "By": "AntonioND",
+        "What it is": "Be the mayor of a city that fits in your pocket. Made for the Game Boy Color, long after the last one was sold. Free code: GPL 3.0.",
+        "Play": "Play here",
+        "links": [
+         {
+          "text": "GPL 3.0",
+          "url": "https://codeberg.org/SkyLyrac/ucity"
+         },
+         {
+          "text": "Play here",
+          "url": "https://hh.gbdev.io/game/ucity"
+         }
+        ]
        }
       ]
      ]
+    },
+    {
+     "heading": "Make your own, block by block",
+     "level": 2,
+     "text": "Never typed a line of code? Here you snap coloured blocks together, like toy bricks, & a game comes out. Everything on this list is free.\n\n- **An honourable mention for [Scratch](https://scratch.mit.edu/):** this is where everybody starts. [Free for everyone](https://www.scratchfoundation.org/), made by a nonprofit, & full of games that you may open, look into & change.\n- **Faster:** [TurboWarp](https://turbowarp.org/) plays the same projects, only much quicker. Its [packager](https://packager.turbowarp.org/) turns yours into one web page or a real app. Open source, by other people than Scratch.\n- **With AI inside:** in [Machine Learning for Kids](https://machinelearningforkids.co.uk/) you teach a computer with your own examples, & then it joins your game. [RAISE Playground](https://playground.raise.mit.edu/) by MIT has blocks for AI, music & robots.\n- **In Second Life & OpenSim:** [Scratch for Second Life](https://web.archive.org/web/20210517193417/https://web.mit.edu/~eric_r/Public/S4SL/) came out in 2008, & made scripts for your objects out of blocks. Its page is gone, but the Wayback Machine kept it, download & all. [PrimBlocks](https://github.com/TheOmnom/primblocks), by one maker, is new & has the same idea. Or borrow [our own scripts](https://github.com/pacslim/Secondlife-s-LSL-Scripts), for both worlds.\n- **Bigger plans?** [Twine & Ren'Py](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#really-free-software-for-makers) are for stories, & [Godot](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#characters--games) is for everything else.",
+     "tables": []
+    },
+    {
+     "heading": "Old machines, the legal way",
+     "level": 2,
+     "text": "An emulator is a program that pretends 2 be an old computer. That's allowed. The games are the tricky part, because most of them still belong 2 somebody. At these places that's sorted out:\n\n- **Arcade:** [MAME](https://www.mamedev.org/) brings the old machines back. Its makers also have [28 real games](https://www.mamedev.org/roms/), from 1977 on, that the owners gave away. Free 2 play, but not 2 sell, & not for your own site.\n- **Adventures:** [ScummVM](https://www.scummvm.org/) runs the classics where you point & click. [Eleven are free](https://www.scummvm.org/games/), like *Beneath a Steel Sky*.\n- **Game Boy & NES:** [Homebrew Hub](https://hh.gbdev.io/) has more than 1,600 new games for old machines, made by fans. They play in your browser, & two of them in the arcade machine up here.\n- **Flash:** [Ruffle](https://ruffle.rs/) makes old web games & cartoons move again.\n- **DOS:** [DOSBox Staging](https://www.dosbox-staging.org/) is for the discs in your attic.\n- **The museum:** the [Internet Arcade](https://archive.org/details/internetarcade) & the [Console Living Room](https://archive.org/details/consolelivingroom) belong 2 the Internet Archive, the people of the Wayback Machine. The games start right in your browser. We can't say for each of them who gave permission, so play there & leave the copies there.\n\nSomebody offers you ten thousand famous games in one zip? Then somebody forgot 2 ask.",
+     "tables": []
     },
     {
      "heading": "Hiding on this site",
@@ -16288,7 +16367,7 @@
     {
      "heading": "On the site",
      "level": 3,
-     "text": "- **202 fellowz:** Alex Fur, a rainbow black tiger, & Mortusbard, a poet of the dark, are on [the page with everybody](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/fellowz.md) now. You may know them from [the trailer](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#ai-multiverse-by-fade-to-dust).\n- **Midnight news:** two short films by Zavtra are in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#tv--video), & the founder says to remember that name. And Ravens Of Oz has a flag now, made by BearClaw. Both are in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).",
+     "text": "- **Block by block:** [Scratch](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/games.md#make-your-own-block-by-block) gets an honourable mention on Games, with its faster cousin, two versions with AI inside, & one from 2008 for Second Life that we found in the Wayback Machine. Asked for by Milscap.\n- **Old machines, the legal way:** where 2 find [emulators & old games](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/games.md#old-machines-the-legal-way) whose owners said yes. Three new ones play in the arcade machine: Pong, a flying cat, & a city for your pocket.\n- **202 fellowz:** Alex Fur, a rainbow black tiger, & Mortusbard, a poet of the dark, are on [the page with everybody](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/fellowz.md) now. You may know them from [the trailer](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#ai-multiverse-by-fade-to-dust).\n- **Midnight news:** two short films by Zavtra are in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#tv--video), & the founder says to remember that name. And Ravens Of Oz has a flag now, made by BearClaw. Both are in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).",
      "tables": []
     },
     {

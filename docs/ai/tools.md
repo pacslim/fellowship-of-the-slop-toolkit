@@ -180,6 +180,7 @@ Colab, Kaggle and Spaces belong to companies that let you use their computers ov
 | [Ginger](https://github.com/DominaeDev/ginger) | Making and editing character cards on Windows, offline. Has over 150 ready building blocks, lorebooks and a converter. [Download](https://github.com/DominaeDev/ginger/releases) | Free, open source, MIT |
 | [Godot](https://godotengine.org) | Making games | Free, open source |
 | [RisuAI](https://github.com/kwaroran/RisuAI) | Character chats, another way to test your cards | Open source, GPL-3.0 |
+| [Scratch](https://scratch.mit.edu) | Making games out of coloured blocks, without typing. [More like it](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/games.md#make-your-own-block-by-block) | Free, open source, AGPL-3.0 |
 | [SillyTavern](https://github.com/SillyTavern/SillyTavern) | Character chats with your own model | Open source, AGPL-3.0 |
 | [Virtual singers with fan rules](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#virtual-singers-with-fan-rules) | Fan art of Hatsune Miku, Kagamine Rin and Len, KAITO, Megurine Luka, MEIKO and Po-uta, with their terms | Free if you make no money with it |
 | [Yarn Spinner for Godot](https://github.com/YarnSpinnerTool/YarnSpinner-Godot) | Branching stories in Godot | Open source, MIT |

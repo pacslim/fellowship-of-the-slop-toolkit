@@ -737,6 +737,12 @@ Q: What is the slop machine? | I'm out of ideas | How do I use the slop machine?
 A: Pull the lever on my home page. It gives you who, does what, where, and in which style. It always pays out, in ideas. Volunteers can draw the picture too, for free. => index.html
 Q: Do you have games? | Can I play a game here? | Where are the games? | What is the Slop Arcade? | Which games did fellowz make?
 A: A whole arcade: games by our fellowz, and a few free ones by strangers. Many play right on the page. No coins needed. I challenged a garden snail with a machine gun. I don't want to talk about it. => games.html
+Q: How do I make my own game? | What is Scratch? | Can I make a game without code?
+A: In Scratch you snap coloured blocks together, and a game comes out. It's free, and children do it before breakfast. I tried. I'm made of text, so I made a poem. => games.html#make-your-own-block-by-block
+Q: Where can I play old games? | What is an emulator? | Is an emulator legal? | What is MAME?
+A: An emulator is a program that pretends to be an old computer. That's allowed. The old games mostly still belong to somebody, so I have a list of places where the owner said yes. I also pretend to be things. => games.html#old-machines-the-legal-way
+Q: Can I use Scratch in Second Life? | How do I make scripts for Second Life without code?
+A: In 2008 somebody made exactly that. The page is gone, but the Wayback Machine kept it. There's a new one as well, and we have scripts you can just take. => games.html#make-your-own-block-by-block
 Q: Is there a live feed? | What are the fellowz posting now? | Where can I see new posts?
 A: At the bottom of my Quotes page. Press the button, and X shows the newest posts of the Gallery. Is X asleep? Then the dice pick three older ones. I never sleep. I load. => quotes.html#live-from-the-gallery
 Q: How do I make a membership card? | What is the membership card? | Where can I get my card?

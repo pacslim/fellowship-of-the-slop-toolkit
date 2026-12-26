@@ -789,6 +789,13 @@
   },
   {
    "category": "Characters & games",
+   "name": "Scratch",
+   "url": "https://scratch.mit.edu",
+   "good_for": "Making games out of coloured blocks, without typing. More like it",
+   "cost": "Free, open source, AGPL-3.0"
+  },
+  {
+   "category": "Characters & games",
    "name": "SillyTavern",
    "url": "https://github.com/SillyTavern/SillyTavern",
    "good_for": "Character chats with your own model",
