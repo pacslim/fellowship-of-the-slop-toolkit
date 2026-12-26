@@ -29,6 +29,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 
 ### In the playlist
 
+- **Which hashtag do we use?** That was the third time somebody asked, so Nyx made [a tutorial](https://youtu.be/JBxnXQfPcnc), and Kevin tried to skip it. Six rules, one waffle. [The short one](https://youtube.com/shorts/-ZCDnSh5hCM) is for whoever asks next, and the words are in the [guide](GUIDES.md#hashtags-for-beginners).
 - **The founder's Top 10s:** every song of both lists with an AI video on YouTube that may play on other sites is in now. From "Slop Till You Drop" by Wizard, the number 1 of Slopmass, to "Lonely People" by Anne Bloom, the number 1 of 15 December.
 - **New faces:** Flesh Of The Gods, Harmless Research, iNSo, Metsofny, Pixie, The Tetsuo Twins, Vernal Root and Wizard. New videos by the founder, Brian Miller, Fade to Dust, Mandelduck, Noah Godsey, Ow Kewl and Ron Kollar.
 - **Better mixed:** cartoons and other drawn things are spread over the whole list, and nobody comes twice in a row. The horse still sweeps up at the end.

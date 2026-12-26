@@ -467,7 +467,7 @@ Looking for **Slop TV**? That's [a TV page with real channels](https://theslopsh
 |---|---|
 | The television | Hosts everything. Eats one of your socks |
 | Kevin, from Legs | A house horse. Somebody asked an AI for a horse, the mail room read "house", and Legs delivered eight of them. He's very proud |
-| The other Kevin | The worker in Legs who made those horses. He never listens, but he does read signs. He named every horse after himself. [His game](https://youtube.com/shorts/154jOqkLzus) has a trombone in it |
+| The other Kevin | The worker in Legs who made those horses. He never listens, but he does read signs. He named every horse after himself. [His game](https://youtube.com/shorts/154jOqkLzus) has a trombone in it. He thinks a hashtag is [a waffle](https://youtu.be/JBxnXQfPcnc) |
 | Nyx, Walter and Harold | [The Night Shift](https://youtu.be/5Zsy7kqZMxE). Nyx runs the night. Walter is the memory, and he forgot. Harold came by on the slop belt with six fingers, and then somebody looked at him. So he isn't slop, he's Harold |
 | Steve | A hamster. He's [the algorithm](https://youtube.com/shorts/_XvqbH0vEBc). You looked at a toaster once, in 2019, and he never forgets |
 | [The rain deer](https://youtube.com/shorts/ZIAjDdY9L58) | Somebody asked for a reindeer and the computer made a spelling mistake. She's half cloud, so no carpet wants her. One cold night she sneezed, and that's where a white Slopmass comes from |

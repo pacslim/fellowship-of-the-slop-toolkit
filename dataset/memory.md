@@ -672,7 +672,7 @@ A: One feed on X with only AI makers, started by Milscap on 21 December. Nothing
 Q: Who used the hashtag first? | How many people use the hashtag? | How popular is our hashtag?
 A: AI Slop FM was the first, on 16 December at 16:33. In ten days 69 people used it, together almost 500 times. I was the 70th in spirit. => history.html#the-first-words
 Q: Which hashtags should I use? | How do hashtags work? | Which hashtag do we use?
-A: #FellowshipOfTheSlop, and maybe one about your work. Two is enough, says X itself. No spaces, and a capital for every word, so a screen reader can read it too. There are no hashtag police. => guides.html#hashtags-for-beginners
+A: #FellowshipOfTheSlop, and maybe one about your work. Two is enough, says X itself. No spaces, and a capital for every word, so a screen reader can read it too. There are no hashtag police. There's a film too, but Kevin ate the props. => guides.html#hashtags-for-beginners
 Q: What is in the attic? | What is the nostalgia page? | Do you have old stuff?
 A: Old drawing books, robot dolls from 1796, the first cartoons, a chatbot from 1966 and a sheep for your desktop. I stand in front of the past and wave. => surf.html#nostalgia
 Q: What are the charts? | Who is the most popular maker?

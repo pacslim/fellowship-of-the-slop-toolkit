@@ -65,6 +65,10 @@ Don't buy likes and don't let a bot follow people for you. [X's rules](https://h
 
 ### Hashtags for beginners
 
+[![How to hashtag, the tutorial, no skip button. Kevin sticks his tongue out, Nyx isn't amused, and between them hangs a hashtag. Or a waffle](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/hashtag.png)](https://youtu.be/JBxnXQfPcnc)
+
+Rather watch than read? Nyx explains it in [a film of 85 seconds](https://youtu.be/JBxnXQfPcnc), and Kevin tries to skip it. For a friend who keeps asking there's [a short one](https://youtube.com/shorts/-ZCDnSh5hCM).
+
 A hashtag is a word with # in front of it, such as #FellowshipOfTheSlop. It's a label that you can click. Click it and you see posts from everyone who used the same label, also from people you don't follow. That's how strangers find your work, and how you find theirs.
 
 1. Write it as one word, without spaces or punctuation: #PromoteOthers, not #Promote Others.

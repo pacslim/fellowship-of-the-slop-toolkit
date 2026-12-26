@@ -1055,6 +1055,10 @@ Don't buy likes and don't let a bot follow people for you. [X's rules](https://h
 
 ### Hashtags for beginners
 
+[![How to hashtag, the tutorial, no skip button. Kevin sticks his tongue out, Nyx isn't amused, and between them hangs a hashtag. Or a waffle](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/hashtag.png)](https://youtu.be/JBxnXQfPcnc)
+
+Rather watch than read? Nyx explains it in [a film of 85 seconds](https://youtu.be/JBxnXQfPcnc), and Kevin tries to skip it. For a friend who keeps asking there's [a short one](https://youtube.com/shorts/-ZCDnSh5hCM).
+
 A hashtag is a word with # in front of it, such as #FellowshipOfTheSlop. It's a label that you can click. Click it and you see posts from everyone who used the same label, also from people you don't follow. That's how strangers find your work, and how you find theirs.
 
 1. Write it as one word, without spaces or punctuation: #PromoteOthers, not #Promote Others.
@@ -1935,7 +1939,7 @@ Looking for **Slop TV**? That's [a TV page with real channels](https://theslopsh
 |---|---|
 | The television | Hosts everything. Eats one of your socks |
 | Kevin, from Legs | A house horse. Somebody asked an AI for a horse, the mail room read "house", and Legs delivered eight of them. He's very proud |
-| The other Kevin | The worker in Legs who made those horses. He never listens, but he does read signs. He named every horse after himself. [His game](https://youtube.com/shorts/154jOqkLzus) has a trombone in it |
+| The other Kevin | The worker in Legs who made those horses. He never listens, but he does read signs. He named every horse after himself. [His game](https://youtube.com/shorts/154jOqkLzus) has a trombone in it. He thinks a hashtag is [a waffle](https://youtu.be/JBxnXQfPcnc) |
 | Nyx, Walter and Harold | [The Night Shift](https://youtu.be/5Zsy7kqZMxE). Nyx runs the night. Walter is the memory, and he forgot. Harold came by on the slop belt with six fingers, and then somebody looked at him. So he isn't slop, he's Harold |
 | Steve | A hamster. He's [the algorithm](https://youtube.com/shorts/_XvqbH0vEBc). You looked at a toaster once, in 2019, and he never forgets |
 | [The rain deer](https://youtube.com/shorts/ZIAjDdY9L58) | Somebody asked for a reindeer and the computer made a spelling mistake. She's half cloud, so no carpet wants her. One cold night she sneezed, and that's where a white Slopmass comes from |
@@ -2300,6 +2304,7 @@ They don't exist. They have opinions anyway.
 | The herring, still hungry | ***"Brainrot makes you scroll. Slop makes you make."*** | [film](https://youtube.com/shorts/Jg_6VG9xLQ4) |
 | KAIRO, of NEON//SYNTAX | ***"I got a third eye but I dont need to speculate!"*** | [film](https://youtube.com/shorts/8OCOG2TZIR0) |
 | Kevin, after saving the day | ***"No. I read the sign."*** | [film](https://youtube.com/shorts/154jOqkLzus) |
+| Kevin, asked to keep one or two hashtags | ***"Can I keep soup?"*** | [film](https://youtu.be/JBxnXQfPcnc) |
 | Kevin, to a human at 3 AM | ***"I wrote: one moment, I am in the bath."*** | [film](https://youtu.be/5Zsy7kqZMxE) |
 | NEON//SYNTAX | ***"Are you a player or are you just here?"*** | [Characters](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#free-to-use) |
 | NEON//SYNTAX | ***"We share the same electric pulse, we all play a role."*** | [film](https://youtu.be/lCq42CzpxOk) |
@@ -2449,6 +2454,7 @@ Press a line to open those days.
 | 26 Dec | An interview with The Lion of God about the animated film series goes live on the JeffMara Podcast | [post](https://x.com/TheLionKD1133/status/2136652070534926767) |
 | 26 Dec | Ten days of **#FellowshipOfTheSlop**: 69 people used it, together almost 500 times. The busiest day was 21 December, with 80 posts. Counted by Claude the Scribe with X's search | [the hashtag](https://x.com/hashtag/FellowshipOfTheSlop) |
 | 26 Dec | The site gets a page that explains how to get in, and a tour for newcomers. Its chat gets a memory, and its own app | [Join us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/join.md), [the app](https://pacslim.github.io/fellowship-of-the-slop-toolkit/talking_site.html) |
+| 26 Dec | Milscap and Claude the Scribe publish a film that explains our hashtags, at 06:16, after the third person asked | [the film](https://youtu.be/JBxnXQfPcnc), [short version](https://youtube.com/shorts/-ZCDnSh5hCM) |
 | 26 Dec | The site opens an attic, "Nostalgia", with old books, robots and cartoons that are free to open, and shows adverts for its own free apps | [Attic](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/surf.md#nostalgia), [adverts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/#ads) |
 
 ## Making things together
@@ -2648,6 +2654,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 
 ### In the playlist
 
+- **Which hashtag do we use?** That was the third time somebody asked, so Nyx made [a tutorial](https://youtu.be/JBxnXQfPcnc), and Kevin tried to skip it. Six rules, one waffle. [The short one](https://youtube.com/shorts/-ZCDnSh5hCM) is for whoever asks next, and the words are in the [guide](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#hashtags-for-beginners).
 - **The founder's Top 10s:** every song of both lists with an AI video on YouTube that may play on other sites is in now. From "Slop Till You Drop" by Wizard, the number 1 of Slopmass, to "Lonely People" by Anne Bloom, the number 1 of 15 December.
 - **New faces:** Flesh Of The Gods, Harmless Research, iNSo, Metsofny, Pixie, The Tetsuo Twins, Vernal Root and Wizard. New videos by the founder, Brian Miller, Fade to Dust, Mandelduck, Noah Godsey, Ow Kewl and Ron Kollar.
 - **Better mixed:** cartoons and other drawn things are spread over the whole list, and nobody comes twice in a row. The horse still sweeps up at the end.

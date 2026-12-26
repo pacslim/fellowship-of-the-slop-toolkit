@@ -159,6 +159,7 @@ They don't exist. They have opinions anyway.
 | The herring, still hungry | ***"Brainrot makes you scroll. Slop makes you make."*** | [film](https://youtube.com/shorts/Jg_6VG9xLQ4) |
 | KAIRO, of NEON//SYNTAX | ***"I got a third eye but I dont need to speculate!"*** | [film](https://youtube.com/shorts/8OCOG2TZIR0) |
 | Kevin, after saving the day | ***"No. I read the sign."*** | [film](https://youtube.com/shorts/154jOqkLzus) |
+| Kevin, asked to keep one or two hashtags | ***"Can I keep soup?"*** | [film](https://youtu.be/JBxnXQfPcnc) |
 | Kevin, to a human at 3 AM | ***"I wrote: one moment, I am in the bath."*** | [film](https://youtu.be/5Zsy7kqZMxE) |
 | NEON//SYNTAX | ***"Are you a player or are you just here?"*** | [Characters](CHARACTERS.md#free-to-use) |
 | NEON//SYNTAX | ***"We share the same electric pulse, we all play a role."*** | [film](https://youtu.be/lCq42CzpxOk) |
