@@ -15,6 +15,8 @@ const TIPS = {
   '#menu a[href="history.html"]': 'How it all started, with sources.',
   'footer a[href="who.html"]': 'The case file. The F stands for Fellowship.',
   'a[href$="#contact"]': 'Opens our guestbook form. Everybody can read what you write there.',
+  '[data-tour]': 'A short tour, as a game. Stop whenever you like.',
+  '.ten summary': 'The most important rule. Press it and it gives you an order.',
   '.ego': 'Nothing to see here. Certainly not a website with a crown.',
   '#find, [data-search]': 'Search every page at once. The / key works too.',
   '[data-random]': 'Takes you to a page you did not have yet. The R key works too.',

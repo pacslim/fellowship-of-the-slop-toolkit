@@ -7,6 +7,7 @@ Want to help in another way, for example by letting your computer make pictures 
 - **Tool or repo:** the name, the official link and what it's good for.
 - **Project, contest or challenge:** the name, a public link and how to join.
 - **Character or lore:** only your own. Say whether others may use it.
+- **Quote:** a public line, yours or somebody else's, with the link. It joins [the others](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/quotes.md).
 - **Correction or credit:** tell us what's wrong, or which idea was yours.
 - **Removal:** just ask. You don't need to give a reason.
 
@@ -25,7 +26,7 @@ Do you hang out somewhere else? [Tell us](#help-and-bug-reports), and we add it.
 Everybody must be able to use this site. Press the little person at the top of any page and pick what helps you:
 
 - **Read this page to me:** your own device reads the page out loud.
-- **Calm:** no drips, no movement, nothing crooked.
+- **Calm:** no drips, no movement, nothing crooked, and no jokes or fake adverts between the texts.
 - **Easy letters:** OpenDyslexic, made for people with dyslexia.
 - **More space** and **bigger text**.
 - **Strong contrast:** black, white, and every link underlined.

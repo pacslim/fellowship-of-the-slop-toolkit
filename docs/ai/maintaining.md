@@ -85,6 +85,13 @@ Everybody must be able to use what you add:
 
 The short explanations that appear when you point at a button are in `site/assets/tips.js`, one line each. Phones have no hover, so nothing important may be in a tip only.
 
+## Jokes, slogans, quotes and the tour
+
+- The slogan at the bottom, the orders of Rule 10, the jokes and the silly adverts are lists in `site/assets/play.js`. Add a line and it joins in. A silly advert has a link to something of ours that does exist. The adverts with a picture come from the table [Our own free tools](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#our-own-free-tools), just like the wall on the home page. `LIGHT` names the pages that get a joke or an advert between two parts: never guides, forms or the page with the virtual singers. No real brands, and no jokes about real people.
+- The tour of "New here?" is a list in `site/assets/tour.js`. A quest shows one thing that makes the site easier and ends when somebody tries it.
+- Quotes stand in [QUOTES.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/quotes.md), and the home page picks one from there at every visit. Only public words, word for word, with a link to the place. The founder is quoted most.
+- Calm switches the jokes and the adverts off. Keep it that way: this page must stay pleasant for everybody.
+
 ## A slopPunk that belongs to somebody
 
 A fellow sends the link of their punk and wants it guarded? Run `node tests/punk_test.mjs docs/slop_punkz.html "the link"`. It prints a number. Put that number with the maker's name in `TAKEN` in `tools/slop_punkz.html`, and the maker won't save that face for anybody else. If they want, add the face to [Characters](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#sloppunkz-faces-up-for-grabz) too.

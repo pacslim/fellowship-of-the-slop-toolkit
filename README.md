@@ -50,6 +50,7 @@ They run in your browser. Your pictures and characters are not uploaded. Only Ma
 | [VOLUNTEER.md](VOLUNTEER.md) | How to help: let your computer make pictures for others, or give a minute of your time |
 | [IDEAS.md](IDEAS.md) | What we would like to build next |
 | [WHO.md](WHO.md) | Who the F made this? The people, the AIs and everything else they made |
+| [QUOTES.md](QUOTES.md) | What fellowz, slopperz and characters said, with the place where they said it |
 | [CREDITS.md](CREDITS.md) | Who made what, and where the information comes from |
 | [MAINTAINING.md](MAINTAINING.md) | How to run, copy or continue all of this yourself |
 

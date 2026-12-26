@@ -60,7 +60,7 @@ const share = () => {
 const pageText = () => {
   const show = n => {
     if (n.nodeType === 3) return n.data.replace(/\s+/g, ' ');
-    if (n.nodeType !== 1 || n.hidden || n.matches('button, .here, .filter, .edit, svg, form, canvas')) return '';
+    if (n.nodeType !== 1 || n.hidden || n.matches('button, .here, .filter, .edit, .light, svg, form, canvas')) return '';
     if (n.tagName === 'PRE') return `\n\n${n.querySelector('code').textContent}\n\n`;
     const t = [...n.childNodes].map(show).join('');
     if (n.tagName === 'A') return `${t} (${new URL(n.getAttribute('href'), SITE)})`;
@@ -563,6 +563,7 @@ function initPage() {
     };
     const before = stored('keeper'); if (before) open(before).catch(() => {});
   }
+  dispatchEvent(new Event('newpage')); // for play.js and tour.js
 }
 if (!window.OFFLINE) initPage();
 

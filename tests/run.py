@@ -8,8 +8,8 @@ STEPS = [[PY, "build_site.py"], [PY, "build_ai.py"], [PY, "build_offline.py"], [
          [PY, "tests/linkcheck.py"], [PY, "tests/xss_test.py"], [PY, "tests/blocked_test.py"], [PY, "tests/contrast_test.py"], [PY, "tests/vault_test.py"],
          ["node", "tests/sitecount_test.mjs", APP], ["node", "tests/pad_test.mjs", APP],
          ["node", "tests/padwait_test.mjs", APP], ["node", "tests/share_test.mjs", "docs/assets/share.js"],
-         ["node", "tests/fun_test.mjs", "docs/assets/fun.js"], ["node", "tests/doom_test.mjs", "docs/assets/doom.js"], ["node", "tests/talk_test.mjs", "docs/assets/talk.js"],
-         ["node", "tests/punk_test.mjs", "docs/slop_punkz.html"]]
+         ["node", "tests/fun_test.mjs", "docs/assets/fun.js"], ["node", "tests/doom_test.mjs", "docs/assets/doom.js"], ["node", "tests/talk_test.mjs", "docs/assets/talk.js"], ["node", "tests/play_test.mjs", "docs/assets"],
+         ["node", "tests/punk_test.mjs", "docs/slop_punkz.html"], ["node", "tests/browser_test.mjs"]]
 
 
 def run(step):
@@ -19,7 +19,7 @@ def run(step):
         ok, out = r.returncode == 0, r.stdout + r.stderr
     except FileNotFoundError:
         ok, out = False, f"{step[0]} is not installed"
-    print(("PASS " if ok else "FAIL ") + step[1] + ("" if ok else "\n" + out[-3000:]), flush=True)
+    print(("SKIP " if ok and "SKIP" in out else "PASS " if ok else "FAIL ") + step[1] + ("" if ok else "\n" + out[-3000:]), flush=True)
     return ok
 
 

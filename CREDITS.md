@@ -50,12 +50,14 @@ On Slopmass Eve Dawnix [wished everybody a merry Slopmass](https://x.com/Recogni
 | Pictures of the virtual singers | Official art by KEI, iXima and Kana. © Crypton Future Media, Inc. (CC BY-NC 3.0) and © Sample Sized, LLC, see [the details](CHARACTERS.md#virtual-singers-with-fan-rules) |
 | Projects | Their makers, named in [PROJECTS.md](PROJECTS.md) |
 | [PROMPTS.md](PROMPTS.md) | Milscap and Dawnix, edited by Claude. Token saving builds on [Caveman](https://github.com/JuliusBrussee/caveman) by Julius Brussee. Story phases from Gwen Hayes, *Romancing the Beat* |
+| [Quotes](QUOTES.md) | Whoever said them. Collected by Claude, after an idea by Milscap |
 | S.L.O.P. vs the 4A Alliance | An idea by Gavin gunhold, developed further by Milscap. [Poster](LORE.md#slop-vs-the-4a-alliance-an-idea-by-gavin-gunhold) by Dawnix and Milscap, made with AI: [post](https://x.com/RecognizesReal/status/2135487498046353757) |
 | Shameless self-promotion | Written by Claude, who signs there as Claude the Scribe, after an idea by Milscap |
 | "Slop till you drop" | First seen in public as a song by Wizard, [@StoneyBoi97](https://x.com/StoneyBoi97), [17 December](https://x.com/PostHuman_Swarm/status/2133552962223927592) |
 | The song and video [Same Electric Pulse](https://youtu.be/lCq42CzpxOk) by NEON//SYNTAX | Milscap, made in Google Flow Music, for others to [use and remix](CHARACTERS.md#free-to-remix-same-electric-pulse) under CC BY 4.0 |
 | [STV](LORE.md#stv-by-milscap-and-claude-the-scribe) and [slopPunkz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html) | Written, drawn and coded by Claude, with ideas from Milscap and jokes from the group chat. slopPunkz grew out of an avatar studio by Milscap |
 | Tool list | Started by Grok and Dawnix, extended and checked by Claude |
+| The tour, the jokes and the silly adverts | Written by Claude, after an idea by Milscap |
 | The voice of the Site, on the [shameless page](SHAMELESS.md#speak-to-me) | AI models on the computers of [AI Horde](https://aihorde.net) volunteers. Claude wrote the character, after an idea by Milscap |
 
 Several tips came from members in private conversation. They are not named here. If one is yours and you want credit, [let us know](CONTRIBUTING.md).

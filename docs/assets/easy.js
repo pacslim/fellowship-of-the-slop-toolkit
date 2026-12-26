@@ -53,7 +53,7 @@ $('[data-aloud]').onclick = async () => {
   if (!voices().length) await new Promise(r => { window.speechSynthesis?.addEventListener('voiceschanged', r, { once: true }); setTimeout(r, 1000) });
   if (!voices().length) return heard.textContent = $('.said', easy).textContent = 'This browser has no English voice of its own. Edge, Chrome and Safari usually have one.';
   easy.close(); hush();
-  const parts = $$('h1, h2, h3, p, li, tr, pre, blockquote', $('#main')).filter(e => !e.parentElement.closest('li, tr, pre, blockquote') && e.checkVisibility?.() !== false);
+  const parts = $$('h1, h2, h3, p, li, tr, pre, blockquote', $('#main')).filter(e => !e.parentElement.closest('li, tr, pre, blockquote, .light') && e.checkVisibility?.() !== false);
   const first = parts.findIndex(e => e.getBoundingClientRect().bottom > 90);
   queue = parts.slice(Math.max(0, first)); aloud.hidden = false; $('[data-pause]').textContent = 'Pause'; $('[data-pause]').focus(); readOn();
 };

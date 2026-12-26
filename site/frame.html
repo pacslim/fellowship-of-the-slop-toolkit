@@ -30,6 +30,18 @@
   <nav id="menu" aria-label="Main menu">{{MENU}}<a class="ego" href="shameless.html" aria-label="Shameless self-promotion, a joke page">👑</a></nav>
   <div class="acts"><button data-random aria-label="Random page">{{IDICE}}<span>Random</span></button><button id="find" aria-label="Search">{{ISEARCH}}<span>Search</span></button><button id="share-open" aria-label="Share">{{ISHARE}}<span>Share</span></button><button id="shuffle" aria-label="Shuffle the slop theme">{{IDROP}}<span>Slop</span></button><button id="easy-open" aria-label="Easy access">{{IEASY}}<span>Easy</span></button><button id="theme" aria-label="Light colours">{{ISUN}}<span>Light</span></button></div>
 </header>
+<div class="hey">
+  <button data-tour aria-expanded="false" aria-controls="tour">{{ITOUR}}<span>New here?</span></button>
+  <details class="ten"><summary>Rule 10: <b>have fun</b></summary><div><p>Whatever you make, enjoy making it.</p><a href="rules.html">The other nine rules</a></div></details>
+</div>
+<aside id="tour" aria-label="A tour for new people" hidden>
+  <p class="bar"><b data-tour-count></b><span class="dots" aria-hidden="true"></span><button data-tour-stop>Stop</button></p>
+  <p class="praise" data-tour-praise></p>
+  <img src="images/slop-medal.webp" width="338" height="400" loading="lazy" alt="Slop medal with a taco and a duck" hidden>
+  <h2 tabindex="-1">New here?</h2>
+  <p data-tour-text></p>
+  <p class="row"><a class="btn main-btn" data-tour-go href="#">Show me where</a><button data-tour-skip>Skip this one</button></p>
+</aside>
 <main id="main">
 {{BODY}}
 </main>
@@ -37,7 +49,7 @@
   <div class="foot">
     <div>
       <a class="brand" href="index.html">Fellowship <span>of the</span> Slop</a>
-      <p>Free tools, guides and stories, by and for fellowz who make things with AI.</p>
+      <p data-slogan>Free tools, prompts, guides, apps, games, charts and lore, made by and for fellowz who make things with AI.</p>
       <p class="row"><a class="btn main-btn" href="sloppad.html#contact">Contact</a><button data-slop-up>Make it sloppier</button></p>
       <div class="board" data-board aria-hidden="true" hidden></div>
       <p class="unseen" data-count hidden></p>
@@ -55,6 +67,7 @@
     </details>
     <p>© <span data-years>2026</span> Milscap / WSFM. Made and maintained since 2026.</p>
   </div>
+  <i class="sub" aria-hidden="true">have fun</i>
 </footer>
 <dialog id="search" aria-label="Search">
   <form method="dialog"><input type="search" id="q" placeholder="Search tools, prompts, guides and lore" autocomplete="off" aria-label="Search"><button>Close</button></form>
@@ -76,7 +89,7 @@
   <p class="row"><button class="main-btn" data-aloud>Read this page to me</button><button data-easy-off>Back to normal</button></p>
   <p class="said" role="status"></p>
   <div class="picks">
-    <label><input type="checkbox" data-easy="calm"><span><b>Calm</b> No drips, no movement, nothing crooked</span></label>
+    <label><input type="checkbox" data-easy="calm"><span><b>Calm</b> No drips, no movement, no jokes in between</span></label>
     <label><input type="checkbox" data-easy="letters"><span><b>Easy letters</b> OpenDyslexic, made for people with dyslexia</span></label>
     <label><input type="checkbox" data-easy="space"><span><b>More space</b> Between letters, words and lines</span></label>
     <label><input type="checkbox" data-easy="strong"><span><b>Strong contrast</b> Black, white, and every link underlined</span></label>
@@ -109,6 +122,8 @@
 <script src="assets/app.js" defer></script>
 <script src="assets/fun.js" defer></script>
 <script src="assets/easy.js" defer></script>
+<script src="assets/play.js" defer></script>
+<script src="assets/tour.js" defer></script>
 <script src="assets/tips.js" defer></script>
 </body>
 </html>

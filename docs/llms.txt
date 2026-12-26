@@ -41,6 +41,7 @@ AI agents, crawlers and other robots are welcome here. Read, index and use it al
 
 - [Collabs](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/collabs.md): What members make together, and who is open for a collab.
 - [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md): The stories the Fellowship tells in public.
+- [Quotes](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/quotes.md): What fellowz, slopperz and characters said in public, each with its source.
 - [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md): How the Fellowship of the Slop began, with a source for every step.
 - [Who the F made this?](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/who.md): The people and the AIs behind this site, what else they made, and how to reach them.
 - [Updates](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/updates.md): What changed on the site and in the playlist, and why.

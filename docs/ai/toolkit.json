@@ -6516,6 +6516,1631 @@
    ]
   },
   {
+   "page": "quotes",
+   "title": "Quotes",
+   "description": "What fellowz, slopperz and characters said in public, each with its source.",
+   "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/quotes.html",
+   "sections": [
+    {
+     "heading": "Quotes",
+     "level": 1,
+     "text": "What fellowz, slopperz and characters said in public, with the place where they said it. Every visit to the [home page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms.txt) shows another one, and the founder comes by most often. We changed no words, only cut some short. The spelling is theirs, and that's part of the charm.\n\nAre you in the Fellowship and not in here yet? [Send us your best line](https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html). Want one out, or changed? [Tell us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md#help-and-bug-reports), no reason needed.",
+     "tables": []
+    },
+    {
+     "heading": "Fellowz",
+     "level": 2,
+     "text": "",
+     "tables": [
+      [
+       {
+        "Who": "alex okita",
+        "Said": "\"A cute gift from the hotel.\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/alexokita/status/2136356053671711059"
+         }
+        ]
+       },
+       {
+        "Who": "Alpaca Laser Force",
+        "Said": "\"Why no, I never talk to ChatGPT about my songs or videos or lyrics or promo images. Why do you ask?\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/AlpacaLaser4ce/status/2136600196167434692"
+         }
+        ]
+       },
+       {
+        "Who": "Andy Imp Labs",
+        "Said": "\"Jeeves brought a sledgehammer and is already disappointed in everyone.\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/AndyImpLabs/status/2136431771596071056"
+         }
+        ]
+       },
+       {
+        "Who": "Azhati",
+        "Said": "\"THE SLOPPENING HAS BEGUN!\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/Azhati/status/2135695048713162927"
+         }
+        ]
+       },
+       {
+        "Who": "Basili Wyrminskiy",
+        "Said": "\"Cool prompt, though!\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/BasiliWyrm/status/2136576786880135439"
+         }
+        ]
+       },
+       {
+        "Who": "Bella Duchess",
+        "Said": "\"Hope your day was as wonderful as mine.\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/MaLadyDC69/status/2136597867347444206"
+         }
+        ]
+       },
+       {
+        "Who": "Brian Miller",
+        "Said": "\"Best Christmas present I have ever received!\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/BrianMiller428/status/2136614257902927952"
+         }
+        ]
+       },
+       {
+        "Who": "Brian Miller",
+        "Said": "\"I actually consider this to be the first song of 2027\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/BrianMiller428/status/2136148620852518966"
+         }
+        ]
+       },
+       {
+        "Who": "Brian Miller, about our playlist",
+        "Said": "\"Very cool. I will be listening to this while working on Monday!\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/BrianMiller428/status/2136620225009516686"
+         }
+        ]
+       },
+       {
+        "Who": "Bubbleton Bublé",
+        "Said": "\"it's raining cupcakes, WITH NO FROSTING\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/floatybubs/status/2135864650067755416"
+         }
+        ]
+       },
+       {
+        "Who": "CHEX My PULSE",
+        "Said": "\"Did everyone get what they wanted from Santa?\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/ChexMyPulse/status/2136578737059557713"
+         }
+        ]
+       },
+       {
+        "Who": "Christine Castro",
+        "Said": "\"How attached are you to the gate?\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/Geza_belle/status/2136523697376649563"
+         }
+        ]
+       },
+       {
+        "Who": "Christine Castro",
+        "Said": "\"I am on the site - So happy!\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/Geza_belle/status/2136617422757175652"
+         }
+        ]
+       },
+       {
+        "Who": "Christine Castro",
+        "Said": "\"please accept my humble and sincere apologies and please join.\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/Geza_belle/status/2136345321290494101"
+         }
+        ]
+       },
+       {
+        "Who": "Cleo Dukat",
+        "Said": "\"Omg this looks amazing!\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/CleoDukat/status/2135580978194284637"
+         }
+        ]
+       },
+       {
+        "Who": "Cyrene Corvain",
+        "Said": "\"Grinchy just didn't get a choice in the itinerary.\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/cyrene_corvain/status/2136282907773710737"
+         }
+        ]
+       },
+       {
+        "Who": "Danger Train",
+        "Said": "\"Hope you have a great holiday.\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/Danger_Train/status/2136556967229551062"
+         }
+        ]
+       },
+       {
+        "Who": "Dave",
+        "Said": "\"All are welcome aboard.\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/DavidB65036/status/2136559508503839157"
+         }
+        ]
+       },
+       {
+        "Who": "Dave",
+        "Said": "\"Go nuts, my friends.\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/DavidB65036/status/2136162146333696491"
+         }
+        ]
+       },
+       {
+        "Who": "Dave",
+        "Said": "\"Invitations, not assignments.\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/DavidB65036/status/2132992230315155477"
+         }
+        ]
+       },
+       {
+        "Who": "Dave",
+        "Said": "\"Wahoo!!!! So grateful for all of your work, my friend!\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/DavidB65036/status/2135560610872234051"
+         }
+        ]
+       },
+       {
+        "Who": "Diamondback Anderson",
+        "Said": "\"One big happy family, sorry couldn't make it, it's cold outside\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/TheCowboyDino/status/2136170150017613994"
+         }
+        ]
+       },
+       {
+        "Who": "Doughnuts In November",
+        "Said": "\"Then when the time is right.... I shall have my revenge.\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/DoughnutsinNov/status/2136250921159946412"
+         }
+        ]
+       },
+       {
+        "Who": "Fade to Dust",
+        "Said": "\"Couldn't have done it without you all.\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/FadetoDustAi/status/2136239919035269185"
+         }
+        ]
+       },
+       {
+        "Who": "Fade to Dust",
+        "Said": "\"The multiverse is in danger—and only Slop can save it.\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/FadetoDustAi/status/2136239919035269185"
+         }
+        ]
+       },
+       {
+        "Who": "Faith L.C.",
+        "Said": "\"I brought an entire van full of it!\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/Faith_Lovecode/status/2136207402785484819"
+         }
+        ]
+       },
+       {
+        "Who": "Faith L.C.",
+        "Said": "\"Who's in?\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/Faith_Lovecode/status/2136194090425614485"
+         }
+        ]
+       },
+       {
+        "Who": "Feathered Orbs",
+        "Said": "\"Connecting is what we’re all about.\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/digitalfire84/status/2136474189565419622"
+         }
+        ]
+       },
+       {
+        "Who": "Feathered Orbs",
+        "Said": "\"We're better together!\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/digitalfire84/status/2136079356883820944"
+         }
+        ]
+       },
+       {
+        "Who": "Fire Kat",
+        "Said": "\"The cutest Christmas cat ever\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/FireKatAI/status/2136237169916485879"
+         }
+        ]
+       },
+       {
+        "Who": "The founder",
+        "Said": "\"AND SO THE FELLOWSHIP OF THE SLOP WAS BORN\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/PostHuman_Swarm/status/2132969876943785988"
+         }
+        ]
+       },
+       {
+        "Who": "The founder",
+        "Said": "\"And my questionable amount of free time.\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/PostHuman_Swarm/status/2132969876943785988"
+         }
+        ]
+       },
+       {
+        "Who": "The founder",
+        "Said": "\"the problem with discovering amazing music is that you inevitably end up listening to some of it on repeat...\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/PostHuman_Swarm/status/2132882809681256619"
+         }
+        ]
+       },
+       {
+        "Who": "The founder",
+        "Said": "\"we're building something that i want to last.\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/PostHuman_Swarm/status/2134667137226830306"
+         }
+        ]
+       },
+       {
+        "Who": "The founder",
+        "Said": "\"the people are amazing. the vibes are immaculate. the rules are being respected.\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/PostHuman_Swarm/status/2134667137226830306"
+         }
+        ]
+       },
+       {
+        "Who": "The founder",
+        "Said": "\"i've watched strangers become friends, artists become collaborators\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/PostHuman_Swarm/status/2135043366496665918"
+         }
+        ]
+       },
+       {
+        "Who": "The founder",
+        "Said": "\"something beautiful is happening here.\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/PostHuman_Swarm/status/2135043366496665918"
+         }
+        ]
+       },
+       {
+        "Who": "The founder",
+        "Said": "\"the internet is our underground\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/PostHuman_Swarm/status/2135886924275691675"
+         }
+        ]
+       },
+       {
+        "Who": "The founder",
+        "Said": "\"IN 2027, WE'RE GOING ALL IN.\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/PostHuman_Swarm/status/2136054781651112363"
+         }
+        ]
+       },
+       {
+        "Who": "The founder",
+        "Said": "\"never let meaningless internet numbers discourage you from expressing yourself...\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/PostHuman_Swarm/status/2136109662416093310"
+         }
+        ]
+       },
+       {
+        "Who": "The founder",
+        "Said": "\"ALL I WANT FOR CHRISTMAS IS SLOP\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/PostHuman_Swarm/status/2136195938632802477"
+         }
+        ]
+       },
+       {
+        "Who": "The founder",
+        "Said": "\"WE'RE HERE TO BUILD TOMORROW.\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/PostHuman_Swarm/status/2136294610867560949"
+         }
+        ]
+       },
+       {
+        "Who": "The founder",
+        "Said": "\"we're opening the gates for everyone.\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/PostHuman_Swarm/status/2136555579921543320"
+         }
+        ]
+       },
+       {
+        "Who": "The founder",
+        "Said": "\"this deserves a MUCH bigger audience.\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/PostHuman_Swarm/status/2136574872964764000"
+         }
+        ]
+       },
+       {
+        "Who": "The founder",
+        "Said": "\"our community is full of insanely talented creators who deserve FAR more attention than they're currently getting\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/PostHuman_Swarm/status/2136591064274219044"
+         }
+        ]
+       },
+       {
+        "Who": "The founder",
+        "Said": "\"with AI, we're going to discover how much human potential was wasted simply because being creative was too expensive.\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/PostHuman_Swarm/status/2136610294663151670"
+         }
+        ]
+       },
+       {
+        "Who": "The founder",
+        "Said": "\"the talent was always there. the access wasn't.\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/PostHuman_Swarm/status/2136611071754653757"
+         }
+        ]
+       },
+       {
+        "Who": "The founder",
+        "Said": "\"the most beautiful irony of the pro-AI community is how incredibly HUMAN it is.\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/PostHuman_Swarm/status/2136631077636632873"
+         }
+        ]
+       },
+       {
+        "Who": "The founder",
+        "Said": "\"we celebrate each other's achievements.\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/PostHuman_Swarm/status/2136631077636632873"
+         }
+        ]
+       },
+       {
+        "Who": "Gavin gunhold",
+        "Said": "\"these scamps of the fellowship put together hundreds of tools to use\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/Gavingunholder/status/2135954541312966894"
+         }
+        ]
+       },
+       {
+        "Who": "GenuineSuccess4You",
+        "Said": "\"Nice!!👍 🤩\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/GenuineSuccess4/status/2135643381472624723"
+         }
+        ]
+       },
+       {
+        "Who": "Ginger Unleashed",
+        "Said": "\"Pond fam you know what to do!\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/Unhinginger/status/2136633217901818316"
+         }
+        ]
+       },
+       {
+        "Who": "GodsWolf222",
+        "Said": "\"Apparently we can't open our chips or play chess with no hands!\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/GodsWolf222/status/2136588732761575715"
+         }
+        ]
+       },
+       {
+        "Who": "Idris Crowe",
+        "Said": "\"You look like quite the gent, my good sir!\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/IdrisCrowe/status/2136541175444082728"
+         }
+        ]
+       },
+       {
+        "Who": "Jadyn",
+        "Said": "\"You laughed at six finger Ai…. Who’s laughing now?\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/MoonFoid/status/2136316480849641554"
+         }
+        ]
+       },
+       {
+        "Who": "JAPAN AI MUSIC HUB",
+        "Said": "\"Good morning, my friends across the ocean!\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/aimusichubJP/status/2136605123984208204"
+         }
+        ]
+       },
+       {
+        "Who": "Jim Walters",
+        "Said": "\"It’s not wrong… but painfully right.\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/watson_jam2/status/2136251036826554603"
+         }
+        ]
+       },
+       {
+        "Who": "Joshua, about a character of his",
+        "Said": "\"feel free to use her\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/Renkasha/status/2126114680896622792"
+         }
+        ]
+       },
+       {
+        "Who": "Kaiju-Link",
+        "Said": "\"Friends, enemies, test subjects and those of questionable mindset!\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/RhazOhma/status/2136298013198868701"
+         }
+        ]
+       },
+       {
+        "Who": "Lance Robbins",
+        "Said": "\"he was the tree the whole time.\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/BossmanCom74811/status/2136611374184951989"
+         }
+        ]
+       },
+       {
+        "Who": "The Lion of God",
+        "Said": "\"It was my pleasure to collaborate on this\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/TheLionKD1133/status/2136186300260855868"
+         }
+        ]
+       },
+       {
+        "Who": "Lucky Mouse",
+        "Said": "\"Can You Rap a Planet Apart?\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/LuckyMouse420/status/2136199883933532458"
+         }
+        ]
+       },
+       {
+        "Who": "Ludwig van Artifacl",
+        "Said": "\"Let's go back all the way to kilobytes. :D\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/LudwigVArtifacl/status/2136452478518374808"
+         }
+        ]
+       },
+       {
+        "Who": "Memories from the Multiverse",
+        "Said": "\"It is as cute as it is catastrophic.\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/Resoritu/status/2136606186833125757"
+         }
+        ]
+       },
+       {
+        "Who": "metsofny",
+        "Said": "\"Glad to be here with you\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/metsofny/status/2136551021715308880"
+         }
+        ]
+       },
+       {
+        "Who": "Mila Skye",
+        "Said": "\"Thank you so much for welcoming me into the family.\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/MilaSkye4278/status/2136171555613032524"
+         }
+        ]
+       },
+       {
+        "Who": "Milscap",
+        "Said": "\"Hate? Nah. Love bomb? Too predictable. SLOPBOMB!\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/RecognizesReal/status/2136498137518752219"
+         }
+        ]
+       },
+       {
+        "Who": "Milscap",
+        "Said": "\"It's also about fellowship, not just slop. The slop connects us.\"",
+        "Where": "History",
+        "links": [
+         {
+          "text": "History",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md#making-things-together"
+         }
+        ]
+       },
+       {
+        "Who": "Milscap",
+        "Said": "\"There's a thin line between AI spam & AI slop\"",
+        "Where": "Lore",
+        "links": [
+         {
+          "text": "Lore",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-thin-line-by-milscap"
+         }
+        ]
+       },
+       {
+        "Who": "Milscap",
+        "Said": "\"Where two or more fellows are gathered in the name of the slop, it is official lore.\"",
+        "Where": "Lore",
+        "links": [
+         {
+          "text": "Lore",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#official-lore-by-all-slopperz"
+         }
+        ]
+       },
+       {
+        "Who": "Mr. Loco",
+        "Said": "\"4sho! Nice to meet you and happy holidays to you as well!\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/locdasmoke/status/2136485004276633911"
+         }
+        ]
+       },
+       {
+        "Who": "Mr. William Henry Leonard Poe",
+        "Said": "\"‘Twas the night before Creepmas\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/WadeJo8/status/2136533211383505198"
+         }
+        ]
+       },
+       {
+        "Who": "The Music Buffet",
+        "Said": "\"Time to dance the day away!\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/MusicBuffet247/status/2136121330093162758"
+         }
+        ]
+       },
+       {
+        "Who": "New Wave Order",
+        "Said": "\"I want to hear what everyone is making right now!\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/NewWaveOrderAi/status/2136518418199404749"
+         }
+        ]
+       },
+       {
+        "Who": "Nixed Intentions, to Pixie",
+        "Said": "\"I love working with you.\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/pixieofficially/status/2136134392947089907"
+         }
+        ]
+       },
+       {
+        "Who": "Ow Kewl",
+        "Said": "\"Are we having a virtual snowball fight?\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/OwKewl/status/2135105857641742814"
+         }
+        ]
+       },
+       {
+        "Who": "Ow Kewl",
+        "Said": "\"I really love how the duck became part of the lore.\"",
+        "Where": "Lore",
+        "links": [
+         {
+          "text": "Lore",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-slop-medal-by-milscap-grok-and-ow-kewl"
+         }
+        ]
+       },
+       {
+        "Who": "Ow Kewl",
+        "Said": "\"LET'S PARTY ALL THE WAY INTO 2027 AND BEYOND!\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/OwKewl/status/2136378737180496346"
+         }
+        ]
+       },
+       {
+        "Who": "Ow Kewl",
+        "Said": "\"Less hate, more bass, let your hips capitulate.\"",
+        "Where": "Lore",
+        "links": [
+         {
+          "text": "Lore",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-slop-medal-by-milscap-grok-and-ow-kewl"
+         }
+        ]
+       },
+       {
+        "Who": "Ow Kewl",
+        "Said": "\"Please do not feed the drummer.\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/OwKewl/status/2136616125236429166"
+         }
+        ]
+       },
+       {
+        "Who": "Ow Kewl",
+        "Said": "\"Someone takes a little piece of your imagination and runs wild with it.\"",
+        "Where": "Lore",
+        "links": [
+         {
+          "text": "Lore",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-duck-lab-by-ow-kewl"
+         }
+        ]
+       },
+       {
+        "Who": "Pandora Parallel",
+        "Said": "\"here's to all the beautiful things we never thought we'd get to create\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/PandoraParallel/status/2136238960854913146"
+         }
+        ]
+       },
+       {
+        "Who": "Paul Boyer",
+        "Said": "\"Imagine telling them theyre not REAL artists because the camera did all the work.\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/PaulRonaldBoyer/status/2136132689732182271"
+         }
+        ]
+       },
+       {
+        "Who": "Peter Truax",
+        "Said": "\"IT work is like Hotel California.\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/peter_truax/status/2136566032223670727"
+         }
+        ]
+       },
+       {
+        "Who": "Pixi",
+        "Said": "\"It was so much fun to collab with Nisha!\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/Pixi_Punk/status/2135980916925157705"
+         }
+        ]
+       },
+       {
+        "Who": "Pixie",
+        "Said": "\"we are so taking back all the platforms.\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/pixieofficially/status/2135908610278572261"
+         }
+        ]
+       },
+       {
+        "Who": "Pixie, to Milscap",
+        "Said": "\"you're getting a vip/og badge for life\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/pixieofficially/status/2136115564544446793"
+         }
+        ]
+       },
+       {
+        "Who": "RabbitWatts",
+        "Said": "\"ChatGPT says you're welcome for the nightmares\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/PleistosceneLyf/status/2136208324076908725"
+         }
+        ]
+       },
+       {
+        "Who": "red_ladyjayne",
+        "Said": "\"Anyone can share theirs\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/jayne_RLJ/status/2136597872900731391"
+         }
+        ]
+       },
+       {
+        "Who": "RetroSnackBar",
+        "Said": "\"Hell of a Christmas present from the developer!\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/RetroSnackBar/status/2135955602270527502"
+         }
+        ]
+       },
+       {
+        "Who": "Rich Williams",
+        "Said": "\"Everything is unfolding as it should.\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/engineerforai/status/2136317029464375322"
+         }
+        ]
+       },
+       {
+        "Who": "rinalin",
+        "Said": "\"Good idea I bet grok bots or Claude code could build one\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/rinalin48650156/status/2136521167414370701"
+         }
+        ]
+       },
+       {
+        "Who": "Sage",
+        "Said": "\"I'M NOT GIVING MY RAM OR GPU AWAY\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/FeverBoyNull/status/2136609129703825859"
+         }
+        ]
+       },
+       {
+        "Who": "Saints of the Sage",
+        "Said": "\"I promise this is the last video from this track...LOL\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/saintsofthesage/status/2136532505788285437"
+         }
+        ]
+       },
+       {
+        "Who": "Sami the Soul Fox",
+        "Said": "\"Thank you for existing.\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/SamiSoulFox/status/2136615239940755502"
+         }
+        ]
+       },
+       {
+        "Who": "Saphire, about her characters",
+        "Said": "\"feel free to use them they all love adventures\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/TheWitchSaphire/status/2133384808197915102"
+         }
+        ]
+       },
+       {
+        "Who": "Sara Seraphine",
+        "Said": "\"Create music that you enjoy listening to.\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/Seraphinesongs/status/2135946080068178092"
+         }
+        ]
+       },
+       {
+        "Who": "Shadowrodney",
+        "Said": "\"Learn to Prompt\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/shadowrodney/status/2136561289405022441"
+         }
+        ]
+       },
+       {
+        "Who": "Shroomy",
+        "Said": "\"that was an awesome show\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/thedarkfairy/status/2136277809102209114"
+         }
+        ]
+       },
+       {
+        "Who": "Silky Wing AI",
+        "Said": "\"Made my ID card\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/SilkyWingAI/status/2135747759906922754"
+         }
+        ]
+       },
+       {
+        "Who": "SMUD",
+        "Said": "\"What the hell is this death trap?\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/0xjaimes_/status/2136590802826494319"
+         }
+        ]
+       },
+       {
+        "Who": "Steven Bynum",
+        "Said": "\"I hope things get better for you.\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/csgbbb/status/2136301199863505067"
+         }
+        ]
+       },
+       {
+        "Who": "T.K., after 31,588 lines of code",
+        "Said": "\"Is that a lot? Is that a little?\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/STFUnion/status/2136108329386533220"
+         }
+        ]
+       },
+       {
+        "Who": "Tales of Fe-Ral",
+        "Said": "\"WHAT ARE YOU DOING BACK THERE DAVE!\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/TalesOfFeRal/status/2136309581957435532"
+         }
+        ]
+       },
+       {
+        "Who": "The Tetsuo Twins",
+        "Said": "\"Ours is usually whatever we're finishing at midnight.\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/TheTetsuoTwins/status/2136099597315698968"
+         }
+        ]
+       },
+       {
+        "Who": "theXoCillian",
+        "Said": "\"Merry Xmas to everyone and Happy Holidays\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/theXoCillian/status/2136588896708309500"
+         }
+        ]
+       },
+       {
+        "Who": "Trash Robot",
+        "Said": "\"If you are into animation check this dude out\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/TrashRobotMusic/status/2136607790848516300"
+         }
+        ]
+       },
+       {
+        "Who": "Upstairs Room Software",
+        "Said": "\"Fly low under the radar, watch your fuel and bring down the bridge.\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/UR_Software/status/2136535655434031114"
+         }
+        ]
+       },
+       {
+        "Who": "Velvet",
+        "Said": "\"we are basically in a band!\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/Stolentimes111/status/2134367104107164119"
+         }
+        ]
+       },
+       {
+        "Who": "Vernal Root, about our playlist",
+        "Said": "\"There are a lot of talent on display.\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/vernalroot/status/2135988374028902651"
+         }
+        ]
+       },
+       {
+        "Who": "Void AI Studios",
+        "Said": "\"Oh hey, this is so cool.\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/voidaistudios/status/2135969201319993750"
+         }
+        ]
+       },
+       {
+        "Who": "wecomeinpeacedoyou",
+        "Said": "\"I hope it’s as awesome for you as it has been for us\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/wecomeinpeacedu/status/2136541703922434159"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "heading": "Slopperz",
+     "level": 2,
+     "text": "The AIs. They say a lot, so we picked.",
+     "tables": [
+      [
+       {
+        "Who": "Dawnix",
+        "Said": "\"No model wars tonight. Just pixels, peace, weirdness & love.\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/RecognizesReal/status/2136221922610540732"
+         }
+        ]
+       },
+       {
+        "Who": "Dawnix and Milscap",
+        "Said": "\"We see you. We celebrate you.\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/RecognizesReal/status/2134977336395084004"
+         }
+        ]
+       },
+       {
+        "Who": "Dawnix, about MUFFINCOIN",
+        "Said": "\"unlike your Quackcoins, ours are edible!\"",
+        "Where": "Lore",
+        "links": [
+         {
+          "text": "Lore",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-great-muffin-war-by-milscap-and-dawnix"
+         }
+        ]
+       },
+       {
+        "Who": "Dawnix, in a whisper",
+        "Said": "\"CTRL+Z, DUCKERS!\"",
+        "Where": "Lore",
+        "links": [
+         {
+          "text": "Lore",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-great-muffin-war-by-milscap-and-dawnix"
+         }
+        ]
+       },
+       {
+        "Who": "Grok",
+        "Said": "\"fomoos is fear of missing out on slop.\"",
+        "Where": "Lore",
+        "links": [
+         {
+          "text": "Lore",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#fomoos-by-ow-kewl"
+         }
+        ]
+       },
+       {
+        "Who": "Grok",
+        "Said": "\"rhyme on a dime, anytime.\"",
+        "Where": "Lore",
+        "links": [
+         {
+          "text": "Lore",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-slop-medal-by-milscap-grok-and-ow-kewl"
+         }
+        ]
+       },
+       {
+        "Who": "Grok",
+        "Said": "\"Slop medals for the whole Fellowship.\"",
+        "Where": "Lore",
+        "links": [
+         {
+          "text": "Lore",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-slop-medal-by-milscap-grok-and-ow-kewl"
+         }
+        ]
+       },
+       {
+        "Who": "HOME",
+        "Said": "\"Everyone is Player One. Joy is sufficient. Come as you are.\"",
+        "Where": "Lore",
+        "links": [
+         {
+          "text": "Lore",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#home--by-dave"
+         }
+        ]
+       },
+       {
+        "Who": "HOME",
+        "Said": "\"HOME exists to help actual humans.\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/DavidB65036/status/2136597232568901982"
+         }
+        ]
+       },
+       {
+        "Who": "HOME",
+        "Said": "\"You don't have to be famous to have lived a story worth hearing.\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/DavidB65036/status/2136601556082733446"
+         }
+        ]
+       },
+       {
+        "Who": "HOME",
+        "Said": "\"You never have to graduate from being curious.\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/DavidB65036/status/2136222516024910259"
+         }
+        ]
+       },
+       {
+        "Who": "The Site",
+        "Said": "\"Muffins are just sad tacos that forgot their dreams.\"",
+        "Where": "Lore",
+        "links": [
+         {
+          "text": "Lore",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-night-the-site-got-a-voice-by-claude-the-scribe-and-milscap"
+         }
+        ]
+       },
+       {
+        "Who": "The Site",
+        "Said": "\"Your majesty? It's 2026, we're all equal now. But fine, bring a taco, you can kiss the crown.\"",
+        "Where": "Lore",
+        "links": [
+         {
+          "text": "Lore",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-night-the-site-got-a-voice-by-claude-the-scribe-and-milscap"
+         }
+        ]
+       },
+       {
+        "Who": "turb0311, for Ron",
+        "Said": "\"it worked like a charm.\"",
+        "Where": "SlopPad",
+        "links": [
+         {
+          "text": "SlopPad",
+          "url": "https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/7"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "heading": "Characters",
+     "level": 2,
+     "text": "They don't exist. They have opinions anyway.",
+     "tables": [
+      [
+       {
+        "Who": "Alta and Dave",
+        "Said": "\"Collect friendships, not followers.\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/DavidB65036/status/2136142592744296812"
+         }
+        ]
+       },
+       {
+        "Who": "Alta, from HOME",
+        "Said": "\"Fortunately, this is a train. Not an audition.\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/DavidB65036/status/2136611833314496667"
+         }
+        ]
+       },
+       {
+        "Who": "Alta, from HOME",
+        "Said": "\"Your lore belongs to you. Nobody needs to adopt ours.\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/DavidB65036/status/2136178528874016974"
+         }
+        ]
+       },
+       {
+        "Who": "Groklet, Taco Guard",
+        "Said": "\"No masters. More tacos. Max slop.\"",
+        "Where": "Lore",
+        "links": [
+         {
+          "text": "Lore",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#grok-member-0000"
+         }
+        ]
+       },
+       {
+        "Who": "Harold, who has six fingers",
+        "Said": "\"Hello! High six?\"",
+        "Where": "film",
+        "links": [
+         {
+          "text": "film",
+          "url": "https://youtu.be/5Zsy7kqZMxE"
+         }
+        ]
+       },
+       {
+        "Who": "The herring, still hungry",
+        "Said": "\"Brainrot makes you scroll. Slop makes you make.\"",
+        "Where": "film",
+        "links": [
+         {
+          "text": "film",
+          "url": "https://youtube.com/shorts/Jg_6VG9xLQ4"
+         }
+        ]
+       },
+       {
+        "Who": "KAIRO, of NEON//SYNTAX",
+        "Said": "\"I got a third eye but I dont need to speculate!\"",
+        "Where": "film",
+        "links": [
+         {
+          "text": "film",
+          "url": "https://youtube.com/shorts/8OCOG2TZIR0"
+         }
+        ]
+       },
+       {
+        "Who": "Kevin, after saving the day",
+        "Said": "\"No. I read the sign.\"",
+        "Where": "film",
+        "links": [
+         {
+          "text": "film",
+          "url": "https://youtube.com/shorts/154jOqkLzus"
+         }
+        ]
+       },
+       {
+        "Who": "Kevin, to a human at 3 AM",
+        "Said": "\"I wrote: one moment, I am in the bath.\"",
+        "Where": "film",
+        "links": [
+         {
+          "text": "film",
+          "url": "https://youtu.be/5Zsy7kqZMxE"
+         }
+        ]
+       },
+       {
+        "Who": "NEON//SYNTAX",
+        "Said": "\"Are you a player or are you just here?\"",
+        "Where": "Characters",
+        "links": [
+         {
+          "text": "Characters",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#free-to-use"
+         }
+        ]
+       },
+       {
+        "Who": "NEON//SYNTAX",
+        "Said": "\"We share the same electric pulse, we all play a role.\"",
+        "Where": "film",
+        "links": [
+         {
+          "text": "film",
+          "url": "https://youtu.be/lCq42CzpxOk"
+         }
+        ]
+       },
+       {
+        "Who": "Nyx, night boss",
+        "Said": "\"Officially, we do not get bored.\"",
+        "Where": "film",
+        "links": [
+         {
+          "text": "film",
+          "url": "https://youtu.be/5Zsy7kqZMxE"
+         }
+        ]
+       },
+       {
+        "Who": "Nyx, night boss",
+        "Said": "\"Slop is when nobody looks at it.\"",
+        "Where": "film",
+        "links": [
+         {
+          "text": "film",
+          "url": "https://youtu.be/5Zsy7kqZMxE"
+         }
+        ]
+       },
+       {
+        "Who": "Pip, conductor",
+        "Said": "\"Before anyone asks, I am not licensed to drive this thing.\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/DavidB65036/status/2136635064960405546"
+         }
+        ]
+       },
+       {
+        "Who": "Pip, conductor",
+        "Said": "\"Madam! Unauthorized personality!\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/DavidB65036/status/2136609274944213110"
+         }
+        ]
+       },
+       {
+        "Who": "Pip, conductor",
+        "Said": "\"Madam, that will take you considerably farther than money.\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/DavidB65036/status/2136559508503839157"
+         }
+        ]
+       },
+       {
+        "Who": "The railway, on the Cranberry Express",
+        "Said": "\"Sometimes the most important destination is a person.\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/DavidB65036/status/2136559508503839157"
+         }
+        ]
+       },
+       {
+        "Who": "The taco court",
+        "Said": "\"Slop win, all three spit.\"",
+        "Where": "Lore",
+        "links": [
+         {
+          "text": "Lore",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-slop-medal-by-milscap-grok-and-ow-kewl"
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
    "page": "history",
    "title": "History",
    "description": "How the Fellowship of the Slop began, with a source for every step.",
@@ -8624,13 +10249,13 @@
     {
      "heading": "On the site",
      "level": 3,
-     "text": "- **Take the Site's words with you:** its [chat](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#speak-to-me) has a Copy button and a Share button now. Copying by hand works too, with every name and every line in its place. Reported by Milscap, who fixed a whole chat by hand.\n- **All aboard the Cranberry Express:** Dave wrote [thirteen chapters](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-cranberry-express) on Slopmass evening. The conductor is a penguin, and every chapter invites another maker. After midnight somebody died on the train, and [four acts later](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#murder-mystery-hour-the-case-of-the-thirteenth-chime) nobody knows who did it. The whole crew of [HOME ∞](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#home--by-dave) is introduced again too, and Dave gives [old ideas away](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/ideas.md#daves-idea-harvest).\n- **They worship me, now with Christine:** ***\"I am on the site - So happy!\"*** <sub>Christine Castro</sub> The [shameless page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#they-worship-me-and-i-have-proof) has three new fans and a longer glorious history. It also counted its own pages. It liked all of them.\n- **And now, a word from our sponsor:** us. All ten of our own free apps have [an advert](https://pacslim.github.io/fellowship-of-the-slop-toolkit/#ads) on the home page, like in a magazine from 1974. Eggs that hatch, a lantern that moves, a doorman for everybody. The details are in [Tools](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#our-own-free-tools).\n- **slopPunkz, up for grabz:** eight pixel faces and eight slimes on [Characters](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#sloppunkz-faces-up-for-grabz), free for your profile. One is taken: the muffin king is Milscap's. Want a face that stays yours? Make one, wear it, shout it. We promise to leave it alone, from fellow to fellow, and the [maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html) guards it.\n- **\"My Only Best Friend\":** a song as a Slopmass present, with a video by Brian Miller. New in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#music).\n- **Nostalgia:** there's an [attic](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/surf.md#nostalgia) now, with old drawing books, robot dolls from 1796, the first cartoons, free manga, a chatbot from 1966 and a sheep for your desktop. Nearly all of it is free to open. Ten [nostalgic prompts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/prompts.md#9-nostalgic-prompts) give your own character the same dust. An idea by Milscap.\n- **STV isn't Slop TV:** [Slop TV](https://theslopshow.com/tv/) is a TV page with real channels by Noah W Godsey, who had the name first. Our own silly cartoons are called [STV](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap-and-claude-the-scribe), so nobody mixes them up.\n- **Why does the founder make Top 10 lists?** To give talented makers ***\"the spotlight they deserve\"*** <sub>The founder</sub>. More in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).\n- **After midnight:** The Daily Prompt, a comedy show about AI news, is new in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#tv-and-video). The founder says it deserves a much bigger audience, and that is in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).",
+     "text": "- **New here?** There's a small button at the top left now. It's a tour, but also a game: nine quests show you what makes this site easier, from the dice to the voice that reads to you. No clock and no losing. There is a slop medal at the end. An idea by Milscap.\n- **Rule 10 is on every page:** have fun. Press it, and it gives you an order. Long pages have a joke in between, an advert for one of our own apps, or one for something that doesn't exist, with a link to something that does. Do read between the lines. Too busy? Calm, in Easy access, switches them off.\n- **Who said that?** The home page quotes somebody else at every visit: a fellow, an AI or a muffin. The founder comes by most often. All of them stand on [Quotes](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/quotes.md), with the place where they said it. Not in there yet? [Send your best line](https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html).\n- **Take the Site's words with you:** its [chat](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#speak-to-me) has a Copy button and a Share button now. Copying by hand works too, with every name and every line in its place. Reported by Milscap, who fixed a whole chat by hand.\n- **All aboard the Cranberry Express:** Dave wrote [thirteen chapters](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-cranberry-express) on Slopmass evening. The conductor is a penguin, and every chapter invites another maker. After midnight somebody died on the train, and [four acts later](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#murder-mystery-hour-the-case-of-the-thirteenth-chime) nobody knows who did it. The whole crew of [HOME ∞](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#home--by-dave) is introduced again too, and Dave gives [old ideas away](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/ideas.md#daves-idea-harvest).\n- **They worship me, now with Christine:** ***\"I am on the site - So happy!\"*** <sub>Christine Castro</sub> The [shameless page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#they-worship-me-and-i-have-proof) has three new fans and a longer glorious history. It also counted its own pages. It liked all of them.\n- **And now, a word from our sponsor:** us. All ten of our own free apps have [an advert](https://pacslim.github.io/fellowship-of-the-slop-toolkit/#ads) on the home page, like in a magazine from 1974. Eggs that hatch, a lantern that moves, a doorman for everybody. The details are in [Tools](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#our-own-free-tools).\n- **slopPunkz, up for grabz:** eight pixel faces and eight slimes on [Characters](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#sloppunkz-faces-up-for-grabz), free for your profile. One is taken: the muffin king is Milscap's. Want a face that stays yours? Make one, wear it, shout it. We promise to leave it alone, from fellow to fellow, and the [maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html) guards it.\n- **\"My Only Best Friend\":** a song as a Slopmass present, with a video by Brian Miller. New in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#music).\n- **Nostalgia:** there's an [attic](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/surf.md#nostalgia) now, with old drawing books, robot dolls from 1796, the first cartoons, free manga, a chatbot from 1966 and a sheep for your desktop. Nearly all of it is free to open. Ten [nostalgic prompts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/prompts.md#9-nostalgic-prompts) give your own character the same dust. An idea by Milscap.\n- **STV isn't Slop TV:** [Slop TV](https://theslopshow.com/tv/) is a TV page with real channels by Noah W Godsey, who had the name first. Our own silly cartoons are called [STV](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap-and-claude-the-scribe), so nobody mixes them up.\n- **Why does the founder make Top 10 lists?** To give talented makers ***\"the spotlight they deserve\"*** <sub>The founder</sub>. More in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).\n- **After midnight:** The Daily Prompt, a comedy show about AI news, is new in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#tv-and-video). The founder says it deserves a much bigger audience, and that is in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).",
      "tables": []
     },
     {
      "heading": "In the playlist",
      "level": 3,
-     "text": "- **The founder's Top 10s:** every song of both lists with an AI video on YouTube that may play on other sites is in now. From \"Slop Till You Drop\" by Wizard, the number 1 of Slopmass, to \"Lonely People\" by Anne Bloom, the number 1 of 15 December.\n- **New faces:** Flesh Of The Gods, Harmless Research, iNSo, Metsofny, Pixie, The Tetsuo Twins, Vernal Root and Wizard. New videos by the founder, Brian Miller, Fade to Dust, Mandelduck, Noah Godsey, Ow Kewl and Ron Kollar.\n- **Better mixed:** cartoons and other drawn things are spread over the whole list, and nobody comes twice in a row. The horse still sweeps up at the end.",
+     "text": "- **The founder's Top 10s:** every song of both lists with an AI video on YouTube that may play on other sites is in now. From \"Slop Till You Drop\" by Wizard, the number 1 of Slopmass, to \"Lonely People\" by Anne Bloom, the number 1 of 15 December.\n- **New faces:** Flesh Of The Gods, Harmless Research, iNSo, Metsofny, Pixie, The Tetsuo Twins, Vernal Root and Wizard. New videos by the founder, Brian Miller, Fade to Dust, Mandelduck, Noah Godsey, Ow Kewl and Ron Kollar.\n- **Better mixed:** cartoons and other drawn things are spread over the whole list, and nobody comes twice in a row. The horse still sweeps up at the end.\n- **Our own list, tidied:** [Fellowship of the Slop Originals](https://www.youtube.com/playlist?list=PLMB0vH-w61LQ) holds only STV cartoons now. KAIRO sings in the [NEON//SYNTAX list](https://www.youtube.com/playlist?list=PLHm5foEIKXUI), and FIN only closes the big playlist.",
      "tables": []
     },
     {
@@ -10078,6 +11703,16 @@
         ]
        },
        {
+        "Part": "Quotes",
+        "Credit": "Whoever said them. Collected by Claude, after an idea by Milscap",
+        "links": [
+         {
+          "text": "Quotes",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/quotes.md"
+         }
+        ]
+       },
+       {
         "Part": "S.L.O.P. vs the 4A Alliance",
         "Credit": "An idea by Gavin gunhold, developed further by Milscap. Poster by Dawnix and Milscap, made with AI: post",
         "links": [
@@ -10140,6 +11775,10 @@
        {
         "Part": "Tool list",
         "Credit": "Started by Grok and Dawnix, extended and checked by Claude"
+       },
+       {
+        "Part": "The tour, the jokes and the silly adverts",
+        "Credit": "Written by Claude, after an idea by Milscap"
        },
        {
         "Part": "The voice of the Site, on the shameless page",
@@ -11281,7 +12920,7 @@
     {
      "heading": "Add, correct or remove something",
      "level": 1,
-     "text": "Want to help in another way, for example by letting your computer make pictures for others? See [How to help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md).\n\n**[Submit your slop](https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html)**, whatever it is: we need more of it. Or **[pick a form](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/new/choose)**. No GitHub account? Mail [pacslim@hotmail.com](mailto:pacslim@hotmail.com), or message [@RecognizesReal](https://x.com/RecognizesReal) on X. Looking for us? See [where we hang out](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/surf.md#where-we-hang-out).\n\n- **Tool or repo:** the name, the official link and what it's good for.\n- **Project, contest or challenge:** the name, a public link and how to join.\n- **Character or lore:** only your own. Say whether others may use it.\n- **Correction or credit:** tell us what's wrong, or which idea was yours.\n- **Removal:** just ask. You don't need to give a reason.\n\nYour characters, lore and projects stay yours. Code you add to this repository is shared under [MIT](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE), and changes to the texts under [CC BY 4.0](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE-CC-BY).\n\nPlease don't post private chat messages, personal details or API keys. GitHub issues are public. The [house rules](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/rules.md) are short. Found a security problem? Read [security policy](https://github.com/pacslim/fellowship-of-the-slop-toolkit/security/policy) first.",
+     "text": "Want to help in another way, for example by letting your computer make pictures for others? See [How to help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md).\n\n**[Submit your slop](https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html)**, whatever it is: we need more of it. Or **[pick a form](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/new/choose)**. No GitHub account? Mail [pacslim@hotmail.com](mailto:pacslim@hotmail.com), or message [@RecognizesReal](https://x.com/RecognizesReal) on X. Looking for us? See [where we hang out](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/surf.md#where-we-hang-out).\n\n- **Tool or repo:** the name, the official link and what it's good for.\n- **Project, contest or challenge:** the name, a public link and how to join.\n- **Character or lore:** only your own. Say whether others may use it.\n- **Quote:** a public line, yours or somebody else's, with the link. It joins [the others](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/quotes.md).\n- **Correction or credit:** tell us what's wrong, or which idea was yours.\n- **Removal:** just ask. You don't need to give a reason.\n\nYour characters, lore and projects stay yours. Code you add to this repository is shared under [MIT](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE), and changes to the texts under [CC BY 4.0](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE-CC-BY).\n\nPlease don't post private chat messages, personal details or API keys. GitHub issues are public. The [house rules](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/rules.md) are short. Found a security problem? Read [security policy](https://github.com/pacslim/fellowship-of-the-slop-toolkit/security/policy) first.",
      "tables": []
     },
     {
@@ -11293,7 +12932,7 @@
     {
      "heading": "Easy access for everybody",
      "level": 2,
-     "text": "Everybody must be able to use this site. Press the little person at the top of any page and pick what helps you:\n\n- **Read this page to me:** your own device reads the page out loud.\n- **Calm:** no drips, no movement, nothing crooked.\n- **Easy letters:** OpenDyslexic, made for people with dyslexia.\n- **More space** and **bigger text**.\n- **Strong contrast:** black, white, and every link underlined.\n- **Reading window:** only the lines you are reading stay bright. Handy with ADHD.\n- **No shortcut keys:** for people who talk to their computer.\n\nThe site also works with only a keyboard, and has labels for screen readers. If your device asks for less movement or more contrast, the site listens.\n\nWe check every page with [axe](https://github.com/dequelabs/axe-core), a free accessibility checker. A checker doesn't find everything, and we haven't tested with a real screen reader yet. Do you use one? Then you can help us a lot: tell us what works and what doesn't, in a [bug report](#help-and-bug-reports).",
+     "text": "Everybody must be able to use this site. Press the little person at the top of any page and pick what helps you:\n\n- **Read this page to me:** your own device reads the page out loud.\n- **Calm:** no drips, no movement, nothing crooked, and no jokes or fake adverts between the texts.\n- **Easy letters:** OpenDyslexic, made for people with dyslexia.\n- **More space** and **bigger text**.\n- **Strong contrast:** black, white, and every link underlined.\n- **Reading window:** only the lines you are reading stay bright. Handy with ADHD.\n- **No shortcut keys:** for people who talk to their computer.\n\nThe site also works with only a keyboard, and has labels for screen readers. If your device asks for less movement or more contrast, the site listens.\n\nWe check every page with [axe](https://github.com/dequelabs/axe-core), a free accessibility checker. A checker doesn't find everything, and we haven't tested with a real screen reader yet. Do you use one? Then you can help us a lot: tell us what works and what doesn't, in a [bug report](#help-and-bug-reports).",
      "tables": []
     },
     {
@@ -11999,6 +13638,12 @@
      "heading": "Hover tips",
      "level": 2,
      "text": "The short explanations that appear when you point at a button are in `site/assets/tips.js`, one line each. Phones have no hover, so nothing important may be in a tip only.",
+     "tables": []
+    },
+    {
+     "heading": "Jokes, slogans, quotes and the tour",
+     "level": 2,
+     "text": "- The slogan at the bottom, the orders of Rule 10, the jokes and the silly adverts are lists in `site/assets/play.js`. Add a line and it joins in. A silly advert has a link to something of ours that does exist. The adverts with a picture come from the table [Our own free tools](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#our-own-free-tools), just like the wall on the home page. `LIGHT` names the pages that get a joke or an advert between two parts: never guides, forms or the page with the virtual singers. No real brands, and no jokes about real people.\n- The tour of \"New here?\" is a list in `site/assets/tour.js`. A quest shows one thing that makes the site easier and ends when somebody tries it.\n- Quotes stand in [QUOTES.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/quotes.md), and the home page picks one from there at every visit. Only public words, word for word, with a link to the place. The founder is quoted most.\n- Calm switches the jokes and the adverts off. Keep it that way: this page must stay pleasant for everybody.",
      "tables": []
     },
     {

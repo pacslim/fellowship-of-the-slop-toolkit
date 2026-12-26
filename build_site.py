@@ -18,6 +18,7 @@ PAGES = [
     ("COLLABS.md", "collabs", "Collabs", "What members make together, and who is open for a collab."),
     ("LORE.md", "lore", "Lore", "The stories the Fellowship tells in public."),
     ("CHARACTERS.md", "characters", "Characters", "Characters you may use, and who made the others."),
+    ("QUOTES.md", "quotes", "Quotes", "What fellowz, slopperz and characters said in public, each with its source."),
     ("HISTORY.md", "history", "History", "How the Fellowship of the Slop began, with a source for every step."),
     ("WHO.md", "who", "Who the F made this?", "The people and the AIs behind this site, what else they made, and how to reach them."),
     ("CHANGELOG.md", "updates", "Updates", "What changed on the site and in the playlist, and why."),
@@ -46,6 +47,7 @@ DECKS = {
     "which-tool": ("deck-which-tool.jpg", "A wall of switches and sockets with a glowing green cable looking for the right plug"),
     "collabs": ("deck-collabs.jpg", "Five friends on an old leather couch: a one-eyed green creature, a small robot, a purple furry one with a visor and two penguins"),
     "characters": ("deck-characters.jpg", "Small robots and creatures side by side on a worn leather couch"),
+    "quotes": ("deck-quotes.jpg", "A street full of green and purple duck creatures, all talking at once"),
     "history": ("deck-history.jpg", "An old film projector throwing green light over piles of photo albums, watched by a small green creature"),
     "who": ("deck-who.jpg", "Police line-up: seven slimy duck-like suspects in a row against a tiled wall, all with sunglasses, most with a police cap. One is orange, one is purple, nobody saw anything"),
     "updates": ("deck-updates.jpg", "A yellow rubber duck in a paint bucket, next to a purple ladder. Fresh green and pink paint runs down the walls"),
@@ -71,6 +73,8 @@ ICONS = {
     "lore": "M12 2c1 5 6 6 6 12a6 6 0 0 1-12 0c0-3 2-4 2-7 2 1 3 2 3 4 1-2 2-5 1-9z",
     "characters": "M5 7h14v12H5zM12 7V3M9 11v2M15 11v2M9 16h6M2 11v4M22 11v4",
     "history": "M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 7v5l4 2",
+    "quotes": "M3 4h18v12H12l-5 5v-5H3zM9 8v3M14 8v3",
+    "tour": "M6 21V4h12l-3 4 3 4H6",
     "updates": "M20 12a8 8 0 1 1-3-6M20 3v5h-5M12 8v4l3 2",
     "ideas": "M9 18h6M10 21h4M8 15c-2-2-3-3-3-6a7 7 0 0 1 14 0c0 3-1 4-3 6z",
     "who": "M10 3a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM15 15l6 6M8 8.5a2 2 0 1 1 2 2.500M10 13.500v.01",
@@ -94,6 +98,8 @@ ICONS = {
     "convert": "M4 8h15l-4-4M20 16H5l4 4",
 }
 PLAYLIST = "https://www.youtube.com/playlist?list=PLZc0aQXOYoTE"
+LIGHT = re.findall(r"'([\w-]+)'", re.search(r"const LIGHT = \[(.*?)\]", (ROOT / "site/assets/play.js").read_text("utf-8"))[1])  # pages with a joke or an advert in between
+OWN_SCRIPT = {"shameless": "talk.js", "index": "quotes.js"} | {page: "ads.js" for page in LIGHT}  # what not every page needs
 
 # the line at the bottom of every page; {} is where the link starts
 SLOP = ("This page is experimental. We are not responsible for runaway muffins, sudden taco cravings, self-aware AI slop, penguins licking your trophies, "
@@ -209,15 +215,29 @@ def cells(line):
 FACE = re.compile(r'(?:<a href="(https://[^"<>\s]+)">)?<img src="(images/[\w-]+\.(?:png|jpg))" width="96" alt="([^"<>]*)">(?:</a>)?')
 
 
+def rows(name):
+    """All rows of all tables in a page, without the headers."""
+    lines = (ROOT / name).read_text("utf-8").split("\n")
+    rule = [re.match(r"\|[ :|-]+\|\s*$", l) for l in lines + [""]]
+    return [cells(l) for i, l in enumerate(lines) if l.startswith("|") and not rule[i] and not rule[i + 1]]
+
+
+def quotes():
+    """The quotes page as a list for the home page: who, what, where."""
+    out = [(plain(who), re.fullmatch(r'\*\*\*"(.+)"\*\*\*', said)[1], link(re.fullmatch(r"\[\w+\]\((.+)\)", where)[1])) for who, said, where in rows("QUOTES.md")]
+    assert len(set(out)) == len(out), "a quote is in there twice"
+    return out
+
+
 def ads():
-    """The commercial break on the home page: the table with our own tools in TOOLS.md, as a wall of adverts."""
+    """Adverts for our own apps, from the table with our own tools in TOOLS.md. The home page shows them all, long pages one or two."""
     rows = re.search(r"## Our own free tools\n.*?\n\|[ :|-]+\|\n(.*?)\n\n", (ROOT / "TOOLS.md").read_text("utf-8"), re.S)[1].split("\n")
     out = []
     for row in rows:
         app, words = cells(row)[:2]
         alt, pic, name, url = re.fullmatch(r"!\[(.*?)\]\((.*?)\) \[(.*?)\]\((.*?)\)", app).groups()
-        out.append(f'<li><a href="{attr(url.replace(SITE, "") or "index.html")}"><img src="{attr(pic)}" alt="{attr(alt)}" loading="lazy"><b>{html.escape(name)}</b><span>{html.escape(words)}</span></a></li>')
-    return "\n    ".join(out)
+        out.append(f'<a href="{attr(url.replace(SITE, "") or "index.html")}"><img src="{attr(pic)}" alt="{attr(alt)}" loading="lazy"><b>{html.escape(name)}</b><span>{html.escape(words)}</span></a>')
+    return out
 
 
 def render(md, page, index):
@@ -362,15 +382,15 @@ def frame(page, title, desc, body, extra=""):
              "isPartOf": {"@type": "WebSite", "name": "Fellowship of the Slop: open toolkit", "url": SITE},
              "publisher": {"@type": "Organization", "name": "Weird Science 'N Freakin' Magick (WSFM)", "url": "https://github.com/pacslim"}}
     extra += f'<script type="application/ld+json">{js_json(about)}</script>\n'
-    if page == "shameless":
-        extra += '<script src="assets/talk.js" defer></script>\n'
+    if page in OWN_SCRIPT:
+        extra += f'<script src="assets/{OWN_SCRIPT[page]}" defer></script>\n'
     if page in NAMES_BY_PAGE:
         extra += f'<link rel="alternate" type="text/markdown" href="{SITE}ai/{page}.md" title="This page as Markdown">\n'
     t = (ROOT / "site" / "frame.html").read_text("utf-8")
     if WINNER and page != "404":
         news = f'<aside class="breaking" data-id="vault" aria-label="Breaking news"><p><b>BREAKING NEWS</b> The vault has been broken! <a href="lore.html#{slug(VAULT_LORE)}">{html.escape(WINNER["name"])} got in first</a>.</p><button>Close</button></aside>\n'
         t = t.replace('<main id="main">', news + '<main id="main">')
-    for k, v in dict(TITLE=html.escape(title), DESC=html.escape(desc), URL=url, SITE=SITE, MENU=menu, FOOT=foot, REPO=REPO, PAGE=page, SLOP=SLOP.format(""), ISEARCH=icon("search"), IDICE=icon("dice"), IDROP=icon("drop"), IEASY=icon("easy"), ISHARE=icon("share"), ISUN=icon("sun"), EXTRA=extra, BODY=body).items():
+    for k, v in dict(TITLE=html.escape(title), DESC=html.escape(desc), URL=url, SITE=SITE, MENU=menu, FOOT=foot, REPO=REPO, PAGE=page, SLOP=SLOP.format(""), ISEARCH=icon("search"), IDICE=icon("dice"), ITOUR=icon("tour"), IDROP=icon("drop"), IEASY=icon("easy"), ISHARE=icon("share"), ISUN=icon("sun"), EXTRA=extra, BODY=body).items():
         t = t.replace("{{" + k + "}}", v)
     save(OUT / f"{page}.html", with_csp(t))
 
@@ -397,7 +417,7 @@ def main():
         first, body = f.read_text("utf-8").split("\n", 1)
         title, desc = first.strip("<!-> ").split(" | ")
         body = body.replace("{{FIRST}}", html.escape(WINNER.get("name", ""))).replace("{{FIRST_TEXT}}", f'First opened by {html.escape(WINNER["name"])} on {html.escape(WINNER["date"])}. <a href="lore.html#{slug(VAULT_LORE)}">Read all about it</a>.' if WINNER else "Nobody has opened it yet. The first one gets into our Lore, our History and the news.")
-        body = body.replace("{{VAULT}}", (ROOT / "site" / "vault.json").read_text("utf-8").strip()).replace("{{PLAYLIST}}", PLAYLIST).replace("{{REPO}}", REPO).replace("{{ADS}}", ads())
+        body = body.replace("{{VAULT}}", (ROOT / "site" / "vault.json").read_text("utf-8").strip()).replace("{{PLAYLIST}}", PLAYLIST).replace("{{REPO}}", REPO).replace("{{ADS}}", "\n    ".join(f"<li>{a}</li>" for a in ads()))
         if page not in ("vault", "404"):
             index.append([page, "", title.split(" · ")[0], desc])
         frame(page, title, desc, body)
@@ -410,7 +430,10 @@ def main():
         index.append([f.stem, "", re.search(r"<title>(.*?)</title>", f.read_text("utf-8"))[1], "Free tool that runs in your browser."])
     save(OUT / "assets" / "search.js", "window.INDEX=" + js_json(index))
     makers = json.loads((ROOT / "charts" / "makers.json").read_text("utf-8"))
-    save(OUT / "assets" / "makers.js", "window.MAKERS=" + js_json(makers))
+    many = {"tools": len(rows("TOOLS.md")), "prompts": (ROOT / "PROMPTS.md").read_text("utf-8").count("\n```") // 2, "quotes": len(quotes()), "pages": len({r[0] for r in index})}  # for the slogans in play.js
+    save(OUT / "assets" / "makers.js", "window.MAKERS=" + js_json(makers) + ";window.MANY=" + js_json(many))
+    save(OUT / "assets" / "ads.js", "window.ADS=" + js_json([re.sub(r"<img [^>]*>", lambda m: light(m[0]), a) for a in ads()]))
+    save(OUT / "assets" / "quotes.js", "window.QUOTES=" + js_json(quotes()))
     save(OUT / ".nojekyll", "")
     urls = sorted(p.name for p in OUT.glob("*.html") if p.name not in ("404.html", "vault.html", "fellowship-offline.html"))
     save(OUT / "sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<url><loc>{SITE}{'' if u == 'index.html' else u}</loc></url>" for u in urls) + "</urlset>\n")

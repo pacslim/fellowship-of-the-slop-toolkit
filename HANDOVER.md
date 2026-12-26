@@ -49,6 +49,8 @@ Continue only after `ALL PASS`. Commit the sources and `docs` together, push, wa
 | `linkcheck.py` | Links and anchors inside the site |
 | `pad_test.mjs` | Tha SlopPad shows text only, and hides links and spam |
 | `padwait_test.mjs` | A new message shows up by itself, also when GitHub is a minute late |
+| `play_test.mjs` | Jokes, slogans, quotes and quests are complete, and the breaks land in good places |
+| `browser_test.mjs` | A real browser opens every page on a phone, plays the tour, and reads the offline file without internet. Skipped without Chrome or Edge |
 | `samebuild.py` | A second build changes nothing |
 | `sitecount_test.mjs` | The visitor counter counts once per visit |
 | `xss_test.py` | Text in Markdown can't become code on the site |
@@ -59,6 +61,7 @@ Continue only after `ALL PASS`. Commit the sources and `docs` together, push, wa
 |---|---|---|
 | Charts | `update_charts.py`, `charts/makers.json` | Numbers live on the `data` branch, which always has one commit |
 | Sharing | `site/assets/share.js` | Ready texts and the share panel. Add a text or a platform to the lists at the top |
+| Jokes, slogans, quotes and the tour | `site/assets/play.js`, `site/assets/tour.js`, `QUOTES.md` | Lists with one line each. Calm hides the jokes |
 | Slop themes and easy access | `site/assets/looks.css`, `site/assets/easy.js`, the box in `site/frame.html` | One place for all colours and letters, also for the tools |
 | Picture maker | `site/assets/horde.js` | Uses AI Horde volunteers. No key in the code |
 | Tha SlopPad and the contact form | `site/page-sloppad.html`, `const pad` in `app.js`, issue form 6 | Messages are GitHub issues. `#contact` opens the same form. Close one as "not planned" to hide it, after the owner agrees |
