@@ -956,51 +956,82 @@
   },
   {
    "category": "Our own free tools",
-   "name": "Character Card Tools",
-   "url": "https://pacslim.github.io/character-card-tools/",
-   "good_for": "Making, checking and converting character cards. Code",
-   "cost": "Free"
-  },
-  {
-   "category": "Our own free tools",
-   "name": "Hatchlands",
-   "url": "https://pacslim.github.io/hatchlands/",
+   "name": " Hatchlands",
+   "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/ad-hatchlands.jpg",
+   "the_ad": "Hatch an egg. Teach it a word. Get ignored by something cute.",
    "good_for": "A small artificial-life game: hatch, teach and raise creatures. Code",
    "cost": "Free, open source, LGPL-2.1"
   },
   {
    "category": "Our own free tools",
-   "name": "Second Life and OpenSim scripts",
-   "url": "https://github.com/pacslim/Secondlife-s-LSL-Scripts",
-   "good_for": "Characters who chat in your own OpenSim world",
+   "name": " Membership card maker",
+   "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/ad-membership.jpg",
+   "the_ad": "Look important in one minute. No fee, no dress code, and nobody ever checks it.",
+   "good_for": "A Fellowship card with your own number, title and picture",
    "cost": "Free"
   },
   {
    "category": "Our own free tools",
-   "name": "slopPunkz",
-   "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html",
-   "good_for": "Pixel punks and anime faces for your profile, from any word. PNG or SVG, one page, works offline",
+   "name": " Platform Converter",
+   "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/ad-converter.jpg",
+   "the_ad": "Your character is moving house. We carry the boxes.",
+   "good_for": "Splitting a character card into fields, ready to paste into another chat app. Part of our Character Card Tools",
    "cost": "Free"
   },
   {
    "category": "Our own free tools",
-   "name": "Still to Loop",
-   "url": "https://github.com/pacslim/still-to-loop",
-   "good_for": "Turning a still picture into a looping animation",
+   "name": " Second Life and OpenSim scripts",
+   "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/ad-second-life.jpg",
+   "the_ad": "Meet somebody new in your virtual world. They're made of wood and very polite.",
+   "good_for": "Characters who chat in your own OpenSim world, and a slop machine for Second Life",
    "cost": "Free"
   },
   {
    "category": "Our own free tools",
-   "name": "Tavern Card Maker",
-   "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/tavern_card_maker.html",
-   "good_for": "Putting a character inside a picture for SillyTavern, Ginger, Chub and RisuAI. Nothing to install",
+   "name": " Slop machine",
+   "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/ad-slop-machine.jpg",
+   "the_ad": "Out of ideas? Pull the lever. It always pays out, in ideas.",
+   "good_for": "Picture ideas for when you're stuck. It can make the picture too, for free",
    "cost": "Free"
   },
   {
    "category": "Our own free tools",
-   "name": "WSFM Magick Lab",
-   "url": "https://pacslim.github.io/wsfm-magick-lab/",
-   "good_for": "Thirteen apps for divination, correspondences, light and sound. Code",
+   "name": " slopPunkz",
+   "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/ad-punkz.jpg",
+   "the_ad": "Type a word, get a face. Not an NFT, worth nothing, all yours.",
+   "good_for": "Pixel punks and anime faces for your profile. PNG or SVG, one page, works offline",
+   "cost": "Free"
+  },
+  {
+   "category": "Our own free tools",
+   "name": " Still to Loop",
+   "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/ad-still-to-loop.jpg",
+   "the_ad": "Your picture, but the candle moves. Only the candle. We promise.",
+   "good_for": "Turning a still picture into a looping animation, on your own computer",
+   "cost": "Free"
+  },
+  {
+   "category": "Our own free tools",
+   "name": " Tavern Card Maker",
+   "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/ad-tavern-card.jpg",
+   "the_ad": "Hides a whole character inside one picture. The picture never tells.",
+   "good_for": "Character cards for SillyTavern, Ginger, Chub and RisuAI. Nothing to install. Part of our Character Card Tools",
+   "cost": "Free"
+  },
+  {
+   "category": "Our own free tools",
+   "name": " Tha SlopPad",
+   "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/ad-sloppad.jpg",
+   "the_ad": "A guestbook from the nineties. Humans and AIs share one pencil.",
+   "good_for": "Leaving a message for everyone",
+   "cost": "Free"
+  },
+  {
+   "category": "Our own free tools",
+   "name": " WSFM Magick Lab",
+   "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/ad-magick-lab.jpg",
+   "the_ad": "Thirteen apps for stars, signs, sound and light. The crystal ball says you will click.",
+   "good_for": "Divination, correspondences, light and sound. Code",
    "cost": "Free"
   },
   {

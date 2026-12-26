@@ -206,6 +206,20 @@ def cells(line):
     return [c.strip() for c in line.strip().strip("|").split("|")]
 
 
+FACE = re.compile(r'(?:<a href="(https://[^"<>\s]+)">)?<img src="(images/[\w-]+\.(?:png|jpg))" width="96" alt="([^"<>]*)">(?:</a>)?')
+
+
+def ads():
+    """The commercial break on the home page: the table with our own tools in TOOLS.md, as a wall of adverts."""
+    rows = re.search(r"## Our own free tools\n.*?\n\|[ :|-]+\|\n(.*?)\n\n", (ROOT / "TOOLS.md").read_text("utf-8"), re.S)[1].split("\n")
+    out = []
+    for row in rows:
+        app, words = cells(row)[:2]
+        alt, pic, name, url = re.fullmatch(r"!\[(.*?)\]\((.*?)\) \[(.*?)\]\((.*?)\)", app).groups()
+        out.append(f'<li><a href="{attr(url.replace(SITE, "") or "index.html")}"><img src="{attr(pic)}" alt="{attr(alt)}" loading="lazy"><b>{html.escape(name)}</b><span>{html.escape(words)}</span></a></li>')
+    return "\n    ".join(out)
+
+
 def render(md, page, index):
     md, notes = number_notes(re.sub(r"<!--.*?-->\n?", "", md, flags=re.S))
     lines, out, i, used, here = md.split("\n"), [], 0, {}, ("", "")
@@ -235,6 +249,9 @@ def render(md, page, index):
             i += 1
         elif s.strip() == "</details>":
             out.append("</details>")
+            i += 1
+        elif s.startswith(("<img ", '<a href="')) and (faces := FACE.findall(s)):  # a row of small pictures, written as HTML so GitHub keeps them small too
+            out.append('<p class="faces">' + "".join((f'<a href="{attr(to)}">' if to else "") + f'<img src="{attr(pic)}" width="96" height="96" alt="{attr(alt)}" loading="lazy">' + ("</a>" if to else "") for to, pic, alt in faces) + "</p>")
             i += 1
         elif s.startswith("|"):
             j = i
@@ -316,6 +333,17 @@ def light(tag):
     return tag[:-1] + extra + ">"
 
 
+def nostalgia(body):
+    """The words nostalgia and nostalgic open the attic on the links page, wherever somebody writes them in a normal sentence."""
+    parts, inside = re.split(r"(<[^>]+>)", body), 0
+    for i, part in enumerate(parts):
+        if tag := re.match(r"<(/?)(?:a|h[1-6]|script|style|pre|code|summary|button|label|q|cite)\b", part):
+            inside += -1 if tag[1] else 1
+        elif not inside and "<" not in part[:1]:
+            parts[i] = re.sub(r"\bnostalgi(?:a|c)\b", r'<a href="surf.html#nostalgia">\g<0></a>', part, flags=re.I)
+    return "".join(parts)
+
+
 def frame(page, title, desc, body, extra=""):
     names = {p: n for _, p, n, _ in PAGES} | {"projects": "FOTS Projects"}
     menu = "".join(f'<a href="{p}.html"{" aria-current=page" if p == page else ""}>{icon(p)}{names[p]}</a>' for p in MENU)
@@ -327,6 +355,8 @@ def frame(page, title, desc, body, extra=""):
         pic, alt = DECKS[page]
         body = body.replace('<div class="title">', f'<p class="deck"><img src="images/{pic}" width="1216" height="456" alt="{alt}"></p><div class="title">', 1)
     body = re.sub(r"\{\{i:([\w-]+)\}\}", lambda m: icon(m[1]), body)
+    if page != "surf":
+        body = nostalgia(body)
     body = re.sub(r"<img [^>]*>", lambda m: light(m[0]), body)
     about = {"@context": "https://schema.org", "@type": "WebPage", "name": title, "description": desc, "url": url, "inLanguage": "en",
              "isPartOf": {"@type": "WebSite", "name": "Fellowship of the Slop: open toolkit", "url": SITE},
@@ -367,7 +397,7 @@ def main():
         first, body = f.read_text("utf-8").split("\n", 1)
         title, desc = first.strip("<!-> ").split(" | ")
         body = body.replace("{{FIRST}}", html.escape(WINNER.get("name", ""))).replace("{{FIRST_TEXT}}", f'First opened by {html.escape(WINNER["name"])} on {html.escape(WINNER["date"])}. <a href="lore.html#{slug(VAULT_LORE)}">Read all about it</a>.' if WINNER else "Nobody has opened it yet. The first one gets into our Lore, our History and the news.")
-        body = body.replace("{{VAULT}}", (ROOT / "site" / "vault.json").read_text("utf-8").strip()).replace("{{PLAYLIST}}", PLAYLIST).replace("{{REPO}}", REPO)
+        body = body.replace("{{VAULT}}", (ROOT / "site" / "vault.json").read_text("utf-8").strip()).replace("{{PLAYLIST}}", PLAYLIST).replace("{{REPO}}", REPO).replace("{{ADS}}", ads())
         if page not in ("vault", "404"):
             index.append([page, "", title.split(" · ")[0], desc])
         frame(page, title, desc, body)

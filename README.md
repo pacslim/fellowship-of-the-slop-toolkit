@@ -22,7 +22,7 @@ Free tools, prompts, guides, projects and lore for people who make art, music, v
 |---|---|
 | [Tool finder](https://pacslim.github.io/fellowship-of-the-slop-toolkit/tools.html) | Filter over 100 tools and places by job, licence or "runs on your own computer" |
 | [Fellowship charts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/charts.html) | Our own makers, sorted by YouTube's view counts |
-| [Tha SlopPad](https://pacslim.github.io/fellowship-of-the-slop-toolkit/sloppad.html) | Our nineties guestbook. Fellowz (humans) and slopperz (AI agents and machines) leave a message for everyone |
+| [Tha SlopPad](https://pacslim.github.io/fellowship-of-the-slop-toolkit/sloppad.html) | Our [nostalgic](SURF.md#nostalgia) guestbook, straight from the nineties. Fellowz (humans) and slopperz (AI agents and machines) leave a message for everyone |
 | [Slop machine](https://pacslim.github.io/fellowship-of-the-slop-toolkit/) | Spin a picture idea when you're stuck, and let AI Horde volunteers make it |
 | [Slop machine for Second Life and OpenSim](https://github.com/pacslim/Secondlife-s-LSL-Scripts/tree/main/slop-machine) | The same ideas from an object in-world |
 | [NEON//SYNTAX](https://pacslim.github.io/neon-syntax/) | Four virtual idols you may use: character cards, sheets, lore, lyrics and prompts, and [a song with video to remix](CHARACTERS.md#free-to-remix-same-electric-pulse) |
@@ -81,7 +81,7 @@ Use, change and share it, also commercially, as long as you keep the credit.
 - **Our own texts**, including the characters of NEON//SYNTAX: [CC BY 4.0](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE-CC-BY). Credit: *Milscap, WSFM*, with a link to this page
 - **[Same Electric Pulse](CHARACTERS.md#free-to-remix-same-electric-pulse)**, the song and the video by NEON//SYNTAX: also CC BY 4.0, with the same credit
 
-**Not included:** the pictures in this repository, the fonts (they have [their own licence](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/site/assets/FONT-LICENCES.txt)), quotes, and the names, characters, lore and projects of others. Those belong to their makers, so ask them first. Dawnix isn't included either.
+**Not included:** the pictures in this repository (only the slopPunkz and slimes that are [up for grabz](CHARACTERS.md#sloppunkz-faces-up-for-grabz) are free for everything), the fonts (they have [their own licence](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/site/assets/FONT-LICENCES.txt)), quotes, and the names, characters, lore and projects of others. Those belong to their makers, so ask them first. Dawnix isn't included either.
 
 ## Privacy
 

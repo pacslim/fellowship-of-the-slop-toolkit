@@ -26,7 +26,7 @@ def clean(md):
     pages = {name: SITE + "ai/" + page + ".md" for name, page, *_ in PAGES} | {"README.md": SITE + "llms.txt"}
     md = re.sub(r"\]\(([A-Z_]+\.md)", lambda m: "](" + pages[m[1]], md)
     md = md.replace("](images)", f"]({REPO}/tree/main/images)")
-    return re.sub(r"\]\(images/", f"]({SITE}images/", md).strip() + "\n"
+    return re.sub(r'(\]\(|src=")images/', lambda m: m[1] + SITE + "images/", md).strip() + "\n"
 
 
 def sections(md):

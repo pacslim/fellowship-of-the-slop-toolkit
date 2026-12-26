@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-GT45l5Ihfh8YHbMihYK+vz+KY08NXp1itgUzokXGsCY=' 'sha256-GtY9wZYBNjYkm5qxvs3tc+9jsB4UmGpnJrdkO0s4a6k=' 'sha256-ytHMygZG/mDeDPEQDHh58r32x1xipgNQLwseUalFbNc='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; media-src 'self' data: blob:; connect-src 'self' https://aihorde.net https://a223539ccf6caa2d76459c9727d276e6.r2.cloudflarestorage.com https://raw.githubusercontent.com https://api.github.com https://slop-counter.pacslim.workers.dev; frame-src 'self' https://www.youtube-nocookie.com https://platform.twitter.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-GT45l5Ihfh8YHbMihYK+vz+KY08NXp1itgUzokXGsCY=' 'sha256-GtY9wZYBNjYkm5qxvs3tc+9jsB4UmGpnJrdkO0s4a6k=' 'sha256-cXVto8yqIrVh3XVXesYfbJMrIfiV2ypvOkSLf9BESGc='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; media-src 'self' data: blob:; connect-src 'self' https://aihorde.net https://a223539ccf6caa2d76459c9727d276e6.r2.cloudflarestorage.com https://raw.githubusercontent.com https://api.github.com https://slop-counter.pacslim.workers.dev; frame-src 'self' https://www.youtube-nocookie.com https://platform.twitter.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>slopPunkz maker</title>
@@ -61,6 +61,7 @@ canvas { display:block; width:100%; height:auto; border-radius:10px; }
 .sheet button { margin:0; padding:0; overflow:hidden; border-width:2px; }
 .sheet button:hover { border-color:var(--slime); }
 .small { font-size:.875rem; color:var(--soft); }
+.taken { border:2px solid var(--slime); border-radius:10px; padding:10px 12px; font-weight:600; }
 .status { min-height:1.5em; margin:10px 0 0; font-size:.875rem; }
 .sharing p { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin:8px 0; } .sharing button { margin:0; } .sharing .btn { padding:9px 14px; border:1px solid var(--line); border-radius:8px; }
 @media (pointer:coarse) { input, select, button { font-size:max(1rem,16px) !important; min-height:44px; } }
@@ -80,6 +81,7 @@ canvas { display:block; width:100%; height:auto; border-radius:10px; }
     <p class="job" id="job"></p>
     <ul class="tags" id="tags"></ul>
     <p class="small" id="hook"></p>
+    <p class="taken" id="taken" role="status" hidden></p>
   </section>
   <section class="panel">
     <h2>Make it yours</h2>
@@ -110,6 +112,9 @@ canvas { display:block; width:100%; height:auto; border-radius:10px; }
   <section class="panel wide">
     <h2>What may I do with it?</h2>
     <p>Anything nice: a profile picture, a character for your story, a game, a sticker, an animation. Free, also for things you sell. A mention of the Fellowship of the Slop is welcome, but not required. Please don't sell them as an "official" collection. There isn't one.</p>
+    <h2 id="forever">Make it yours, forever</h2>
+    <p>A promise from fellow to fellow: make one you love, wear it in public and shout that it's yours. From that day no fellow will ever steal your face. Pinky swear, with slime on it. <a href="submit.html?kind=slopPunk">Send us its link</a>, and this maker guards it too.</p>
+    <p>Milscap went first. The <a href="characters.html#sloppunkz-faces-up-for-grabz">muffin king</a> is taken, and still not worth a cent. It's not a legal thing, just good manners.</p>
     <p class="small">Started by Milscap (WSFM) as an avatar studio, made sloppier by Claude the Scribe. All shapes are our own and drawn by code. Any likeness to a very expensive pixel face is a coincidence with a crown on. Want to use it without internet? Save this page.</p>
   </section>
 </main>
@@ -374,6 +379,9 @@ function pixels(seed, f, alpha) {
 }
 const svgOf = px => { let s = ''; for (let y = 0; y < N; y++) for (let x = 0; x < N;) { const c = px[y * N + x]; let w = 1; while (x + w < N && px[y * N + x + w] === c) w++; if (c) s += `<rect x="${x}" y="${y}" width="${w}" height="1" fill="${c}"/>`; x += w } return s };
 
+// Faces that somebody wears in public. The number is the print of a face without its background: node tests/punk_test.mjs docs/slop_punkz.html "link of the punk"
+const TAKEN = { 1088457644: 'Milscap' }, faceprint = (seed, f) => fnv1a(pixels(seed, f, true).join());
+
 /* ---------- the anime faces, from Milscap's Deterministic Avatar Studio ---------- */
 /* PALETTES */
 const SKIN_N = [[28,58,90],[27,55,82],[26,52,73],[25,50,63],[24,47,52],[22,44,40],[20,42,30]];
@@ -591,7 +599,9 @@ function paint(cv, seed, o, size) {
 let now, cousins = 0;
 function draw() {
   const o = read(), who = person(o.seed), f = paint($('main'), o.seed, o, o.size); now = { o, who, f };
-  $('punkparts').hidden = o.style === 'anime'; $('animeparts').hidden = o.style !== 'anime'; $('svg').disabled = o.style === 'anime';
+  $('punkparts').hidden = o.style === 'anime'; $('animeparts').hidden = o.style !== 'anime'; 
+  const owner = o.style !== 'anime' && TAKEN[faceprint(o.seed, f)]; ['png', 'svg', 'link', 'share'].forEach(i => { $(i).disabled = !!owner || i === 'svg' && o.style === 'anime' });
+  $('taken').hidden = !owner; $('taken').textContent = owner ? `Taken! ${owner} wears this face in public, and fellowz don't steal faces. Try another word.` : '';
   $('name').textContent = who.name; $('job').textContent = who.job + '.'; $('hook').textContent = who.hook;
   const tags = o.style === 'anime' ? [f.avatarType === 'Alien' || f.avatarType === 'Ape' || f.avatarType === 'Zombie' ? '*' + f.avatarType : 'Anime', ...f.acc] : [(CREW[f.crew].rare ? '*' : '') + CREW[f.crew].n, ...['head', 'eyes', 'mouth', 'wear'].filter(k => !(CREW[f.crew].one && (k === 'mouth' && f.mouth !== 'mask' || k === 'eyes' && !EYES[f.eyes][2].all)) && f[k] !== 'none').map(k => PARTS[k][1][f[k]][0]), VIBE[f.vibe] + ' colours'];
   $('tags').replaceChildren(...tags.map(t => { const l = document.createElement('li'); if (t[0] === '*') l.className = 'rare'; l.textContent = t[0] === '*' ? t.slice(1) + ', rare' : t; return l }));

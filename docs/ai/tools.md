@@ -243,17 +243,20 @@ Expect a fraction of a cent, not an income. On 25 December 2026 a video on Crypt
 
 ## Our own free tools
 
-Made by Milscap (WSFM). They run in your browser or on your own computer.
+And now a word from our sponsor: us. Made by Milscap (WSFM) together with the AIs around the house. They run in your browser or on your own computer.
 
-| Tool | Good for | Cost |
-|---|---|---|
-| [Character Card Tools](https://pacslim.github.io/character-card-tools/) | Making, checking and converting character cards. [Code](https://github.com/pacslim/character-card-tools) | Free |
-| [Hatchlands](https://pacslim.github.io/hatchlands/) | A small artificial-life game: hatch, teach and raise creatures. [Code](https://github.com/pacslim/hatchlands) | Free, open source, LGPL-2.1 |
-| [Second Life and OpenSim scripts](https://github.com/pacslim/Secondlife-s-LSL-Scripts) | Characters who chat in your own OpenSim world | Free |
-| [slopPunkz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html) | Pixel punks and anime faces for your profile, from any word. PNG or SVG, one page, works offline | Free |
-| [Still to Loop](https://github.com/pacslim/still-to-loop) | Turning a still picture into a looping animation | Free |
-| [Tavern Card Maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/tavern_card_maker.html) | Putting a character inside a picture for SillyTavern, Ginger, Chub and RisuAI. Nothing to install | Free |
-| [WSFM Magick Lab](https://pacslim.github.io/wsfm-magick-lab/) | Thirteen apps for divination, correspondences, light and sound. [Code](https://github.com/pacslim/wsfm-magick-lab) | Free |
+| App | The ad | Good for | Cost |
+|---|---|---|---|
+| ![Hatchlands: four eggs with big eyes and wide grins in the grass](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/ad-hatchlands.jpg) [Hatchlands](https://pacslim.github.io/hatchlands/) | Hatch an egg. Teach it a word. Get ignored by something cute. | A small artificial-life game: hatch, teach and raise creatures. [Code](https://github.com/pacslim/hatchlands) | Free, open source, LGPL-2.1 |
+| ![Membership card maker: a slime in a top hat and a spotted jacket holds the door open](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/ad-membership.jpg) [Membership card maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html) | Look important in one minute. No fee, no dress code, and nobody ever checks it. | A Fellowship card with your own number, title and picture | Free |
+| ![Platform Converter: a mechanic presses a button on a big green machine that smiles back](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/ad-converter.jpg) [Platform Converter](https://pacslim.github.io/fellowship-of-the-slop-toolkit/platform_converter.html) | Your character is moving house. We carry the boxes. | Splitting a character card into fields, ready to paste into another chat app. Part of our [Character Card Tools](https://github.com/pacslim/character-card-tools) | Free |
+| ![Second Life and OpenSim scripts: a slime and a little robot in front of a wooden beach house](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/ad-second-life.jpg) [Second Life and OpenSim scripts](https://github.com/pacslim/Secondlife-s-LSL-Scripts) | Meet somebody new in your virtual world. They're made of wood and very polite. | Characters who chat in your own OpenSim world, and a slop machine for Second Life | Free |
+| ![Slop machine: a slime with two party hats beside a slot machine and a pile of coins](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/ad-slop-machine.jpg) [Slop machine](https://pacslim.github.io/fellowship-of-the-slop-toolkit/) | Out of ideas? Pull the lever. It always pays out, in ideas. | Picture ideas for when you're stuck. It can make the picture too, for free | Free |
+| ![slopPunkz: six pixel faces, from a robot with a traffic cone to a duck in love](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/ad-punkz.jpg) [slopPunkz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html) | Type a word, get a face. Not an NFT, worth nothing, all yours. | [Pixel punks](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#sloppunkz-faces-up-for-grabz) and anime faces for your profile. PNG or SVG, one page, works offline | Free |
+| ![Still to Loop: a framed picture of a grinning slime, beside a lantern with a tall green flame](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/ad-still-to-loop.jpg) [Still to Loop](https://github.com/pacslim/still-to-loop) | Your picture, but the candle moves. Only the candle. We promise. | Turning a still picture into a looping animation, on your own computer | Free |
+| ![Tavern Card Maker: a slime innkeeper with a candle in his mug, and a big playing card with a knight](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/ad-tavern-card.jpg) [Tavern Card Maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/tavern_card_maker.html) | Hides a whole character inside one picture. The picture never tells. | Character cards for SillyTavern, Ginger, Chub and RisuAI. Nothing to install. Part of our [Character Card Tools](https://github.com/pacslim/character-card-tools) | Free |
+| ![Tha SlopPad: a hairy slime waves behind a typewriter, paper and a cup of coffee](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/ad-sloppad.jpg) [Tha SlopPad](https://pacslim.github.io/fellowship-of-the-slop-toolkit/sloppad.html) | A guestbook from the nineties. Humans and AIs share one pencil. | Leaving a message for everyone | Free |
+| ![WSFM Magick Lab: a slime in a lab coat with candles, a potion and a glowing globe](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/ad-magick-lab.jpg) [WSFM Magick Lab](https://pacslim.github.io/wsfm-magick-lab/) | Thirteen apps for stars, signs, sound and light. The crystal ball says you will click. | Divination, correspondences, light and sound. [Code](https://github.com/pacslim/wsfm-magick-lab) | Free |
 
 ## Bonus: repos for characters and prompts
 

@@ -43,8 +43,8 @@ All lists run from A to Z, so nobody stands above anybody else. A, An and The do
 | [Galactic Kitten Force](https://x.com/Geza_belle/status/2134451791672848816) | [@Geza_belle](https://x.com/Geza_belle) | Space kittens in short animated episodes. |
 | [NPC: is this a simulation?](https://x.com/pixieofficially/status/2135018976623329418) | Pixie, [@pixieofficially](https://x.com/pixieofficially) | Music video made with Grok and HeyGen. |
 | [Slop Park](https://www.youtube.com/watch?v=5Pe3hMB7E_0) | Mandelduck Studios, [@MandelDuck](https://x.com/MandelDuck) | Short AI comedy episodes that poke fun at tech and Hollywood. |
-| [The Slop Show](https://theslopshow.com) | Slopcable Productions | Full-screen player where you vote AI clips up or down. |
-| [Slop TV](https://theslopshow.com/tv/) | Slopcable Productions | TV-style channels with AI video. Paste a link to submit, and a moderator approves it. |
+| [The Slop Show](https://theslopshow.com) | Noah W Godsey, [@NoahWGodsey](https://x.com/NoahWGodsey), as Slopcable Productions | Full-screen player where you vote AI clips up or down. |
+| [Slop TV](https://theslopshow.com/tv/) | Noah W Godsey, [@NoahWGodsey](https://x.com/NoahWGodsey), as Slopcable Productions | TV-style channels with AI video. Paste a link to submit, and a moderator approves it. |
 | [Tha Trenchez](https://www.youtube.com/@ThaTrenchez) | Ben Griffin, [@BGriffinCreator](https://x.com/BGriffinCreator) | Dystopian science fiction series by one person. Season one is complete, with a [finale of 37 minutes](https://youtu.be/XcMZH9UrScI). Number 10 of the [Christmas Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175). |
 | [Visions of Posthumanity](https://youtu.be/Tl3WkN_aVy4) | Vernal Root, [@vernalroot](https://x.com/vernalroot) | A distant future in one minute. Eight shots are painted by the maker's own code, four by AI. The maker wrote the score with help from Suno. |
 | [Winter Wonders](https://x.com/SilkyWingAI/status/2134740432081076555) | [@SilkyWingAI](https://x.com/SilkyWingAI) | Winter clips in the making. Other posts by this maker can contain adult work. |
@@ -93,6 +93,7 @@ All lists run from A to Z, so nobody stands above anybody else. A, An and The do
 | [Japan AI Music Hub](https://x.com/aimusichubJP) | [@aimusichubJP](https://x.com/aimusichubJP) | J-pop, city pop and chill R&B made with Suno. |
 | [A Kaiju for Christmas](https://x.com/Azhati/status/2134437149604999579) | [@Azhati](https://x.com/Azhati) | Slopmass song, picked as a [song of the day](https://x.com/Azhati/status/2134641593575764248). |
 | [Last One?](https://x.com/rallokNor/status/2135781553619812841) | Ron Kollar, [@rallokNor](https://x.com/rallokNor) | Emo rock in the style of the mid-2000s, lyrics written by hand in Youngstown. New on 25 December: the [music video](https://x.com/rallokNor/status/2136528035931357576). |
+| [My Only Best Friend](https://youtu.be/oNz8eXNdTUo) | Brian Miller, [@BrianMiller428](https://x.com/BrianMiller428), and [@indigoangel91](https://x.com/indigoangel91) | A Slopmass present that became a music video. She wrote the lyrics and made the song with Suno, he made the video with OpenArt. |
 | [NEON//SYNTAX](https://www.flowmusic.app/song/3d2f6351-658f-4a47-9557-7405017c0117) | Milscap, [@RecognizesReal](https://x.com/RecognizesReal) | Dark industrial techno that opens with ***"Fellowship of the Slop, rising up"*** <sub>NEON//SYNTAX</sub>. [Sent in](https://x.com/RecognizesReal/status/2135385096534315228) for the Christmas Top 10. |
 | [Old Acquaintance](https://x.com/metsofny/status/2132264303621197993) | [@metsofny](https://x.com/metsofny) | Quirky music with clay and toy-brick characters. Number 3 of the [Christmas Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175). |
 | [PIXIE (Deluxe EP)](https://x.com/pixieofficially/status/2133354197026484365) | Pixie, also known as pixel.exe, [@pixieofficially](https://x.com/pixieofficially) | Debut on [Spotify](https://open.spotify.com/artist/4eXn8BTmpBaTW9c6SSJUSZ), 23 tracks. New on 24 December: the cinematic music video of [Exhale](https://youtu.be/ISb3dtkLLEU). |
@@ -137,7 +138,7 @@ All lists run from A to Z, so nobody stands above anybody else. A, An and The do
 | Project | By | What it is |
 |---|---|---|
 | [Character Card Tools](https://pacslim.github.io/character-card-tools/) | Milscap | Make, check and convert character cards in the browser. |
-| [Fellowship toolkit](https://pacslim.github.io/fellowship-of-the-slop-toolkit/) | Milscap and Dawnix | This site, with the slop machine, the charts and the membership cards. |
+| [Fellowship toolkit](https://pacslim.github.io/fellowship-of-the-slop-toolkit/) | Milscap and Dawnix | This site, with the [slop machine](https://pacslim.github.io/fellowship-of-the-slop-toolkit/), the [charts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/charts.html) and [ten free apps of our own](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#our-own-free-tools). |
 | [Second Life and OpenSim scripts](https://github.com/pacslim/Secondlife-s-LSL-Scripts) | Milscap | Characters who chat, and a slop machine, inside a virtual world. |
 | [Still to Loop](https://github.com/pacslim/still-to-loop) | Milscap | Turns a still picture into a looping animation. |
 | [WSFM Magick Lab](https://pacslim.github.io/wsfm-magick-lab/) | Milscap | Thirteen apps for divination, correspondences, light and sound. |
@@ -151,7 +152,7 @@ All lists run from A to Z, so nobody stands above anybody else. A, An and The do
 | **[Friend of my friend](https://x.com/DavidB65036/status/2136142592744296812)**, by Dave | A side quest for Slopmass: visit a friend's profile, find somebody new among the followers, and say hello. |
 | **[If my character were a potion](https://x.com/Shadoweir/status/2134767686475268380)**, by @HisakawaSensei, shared by [@Shadoweir](https://x.com/Shadoweir) | Show your character as a bottle and quote the post. Until 27 December 2026. |
 | **#MaidMonday** | A wider X trend. Post a maid character on Monday. |
-| **[Membership card](https://x.com/OwKewl/status/2135375642485268569)**, by [@OwKewl](https://x.com/OwKewl) | Design your own Fellowship card with your own number and title. |
+| **[Membership card](https://x.com/OwKewl/status/2135375642485268569)**, by [@OwKewl](https://x.com/OwKewl) | Design your own Fellowship card with your own number and title. Our [card maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html) helps. |
 | **#SlopPrompt**, by Milscap | Post art on the weekly theme with #FellowshipOfTheSlop. Theme of 21 December: LONGEST NIGHT. |
 | **[Weekly Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175)**, by [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) | Reply with a song when the call for the next list comes. The Slopmass edition is out: Wizard is number 1, followed by Velvet and metsofny. The full list with links is in the post. |
 | **[Your motorcycle](https://x.com/Shadoweir/status/2135123183720075425)** | Quote with your character on a motorcycle, on Mondays. |

@@ -1,5 +1,5 @@
 """Puts the whole website in one file: docs/fellowship-offline.html. Run build_site.py first, then: python build_offline.py"""
-import base64, hashlib, json, pathlib, re
+import base64, collections, hashlib, json, pathlib, re
 from build_site import save, with_csp
 
 DOCS = pathlib.Path(__file__).parent / "docs"
@@ -7,7 +7,7 @@ SITE = "https://pacslim.github.io/fellowship-of-the-slop-toolkit/"
 NAME = "fellowship-offline.html"
 b64 = lambda f: base64.b64encode((DOCS / f).read_bytes()).decode()
 text = lambda f: (DOCS / f).read_text("utf-8")
-mime = lambda f: "video/mp4" if f.endswith(".mp4") else "image/gif" if f.endswith(".gif") else "image/webp" if f.endswith(".webp") else "image/jpeg"
+mime = lambda f: "video/mp4" if f.endswith(".mp4") else "image/gif" if f.endswith(".gif") else "image/webp" if f.endswith(".webp") else "image/png" if f.endswith(".png") else "image/jpeg"
 pack = lambda t: re.sub(r'(src|poster)="(images/[^"]+)"', lambda m: f'{m[1]}="data:{mime(light(m[2]))};base64,{b64(light(m[2]))}"', t)
 safe = lambda js: re.sub(r"</(script)", r"<\\/\1", js, flags=re.I).replace("<!--", "<\\!--")
 
@@ -19,7 +19,7 @@ def light(f):
 
 
 ROUTER = r"""
-const pages = [...document.querySelectorAll('template[data-page]')].map(t => t.dataset.page), apps = JSON.parse(document.getElementById('apps').textContent);
+const pages = [...document.querySelectorAll('template[data-page]')].map(t => t.dataset.page), apps = JSON.parse(document.getElementById('apps').textContent), pics = JSON.parse(document.getElementById('pics').textContent);
 let current;
 function go() {
   let [page, ...rest] = decodeURIComponent(location.hash.slice(1) || 'index').split('/'), spot = rest.join('/');
@@ -28,7 +28,7 @@ function go() {
   if (page !== current) {
     const main = $('#main'); current = page; document.body.dataset.page = page;
     if (apps[page]) { const f = document.createElement('iframe'); f.className = 'app'; f.title = page.replace(/_/g, ' '); f.srcdoc = apps[page]; main.replaceChildren(f) }
-    else { const t = document.querySelector(`template[data-page="${page}"]`); main.replaceChildren(t.content.cloneNode(true)); document.title = t.dataset.title; initPage() }
+    else { const t = document.querySelector(`template[data-page="${page}"]`); main.replaceChildren(t.content.cloneNode(true)); $$('[data-pic]', main).forEach(i => i.src = pics[i.dataset.pic]); document.title = t.dataset.title; initPage() }
     $$('#menu a').forEach(a => a.getAttribute('href') === page + '.html' ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
     menu.classList.remove('open'); burger.setAttribute('aria-expanded', false);
   }
@@ -61,6 +61,11 @@ def main():
         if f.stem == "index":
             body = re.sub(r'<a href="fellowship-offline\.html" download>.*?</a>\. ', "You are using it now. ", body).replace("Open it in any browser: the", "The")
         store.append(f'<template data-page="{f.stem}" data-title="{re.search(r"<title>(.*?)</title>", t)[1]}">{body}</template>')
+    count, store = len(store), "\n".join(store)
+    # a picture that stands on two pages goes into the file once
+    pics = [u for u, n in collections.Counter(re.findall(r'src="(data:[^"]{9999,})"', store)).items() if n > 1]
+    for i, u in enumerate(pics):
+        store = store.replace(f'src="{u}"', f'data-pic="{i}"')
     out = re.sub(r'(?s)(<main id="main">).*?(</main>)', r"\1\2", frame)
     out = re.sub(r'<link rel="(?:preload|stylesheet|canonical)"[^>]*>\n', "", out)
     out = re.sub(r'<meta (?:property="og:|name="twitter:)[^>]*>\n', "", out)
@@ -69,12 +74,12 @@ def main():
     out = pack(out)
     data = json.dumps(apps, ensure_ascii=False).replace("<", "\\u003c")
     scripts = "".join(f"<script>{safe(s)}</script>\n" for s in ("window.OFFLINE=true;" + text("assets/search.js"), text("assets/makers.js"), text("assets/share.js"), text("assets/horde.js"), text("assets/talk.js"), text("assets/slop.js"), text("assets/doom.js"), text("assets/app.js") + ROUTER, text("assets/fun.js"), text("assets/easy.js"), text("assets/tips.js")))
-    out = out.replace("</head>", f"<style>{css}</style>\n</head>").replace("</body>", "\n".join(store) + f'\n<script type="application/json" id="apps">{data}</script>\n{scripts}</body>')
+    out = out.replace("</head>", f"<style>{css}</style>\n</head>").replace("</body>", store + f'\n<script type="application/json" id="apps">{data}</script>\n<script type="application/json" id="pics">{json.dumps(pics)}</script>\n{scripts}</body>')
     left = set(re.findall(r'(?:src|href|poster)="((?:assets|images)/[^"]+)"', out))
     assert not left, f"not packed: {left}"
     out = with_csp(out, [s for app in apps.values() for s in re.findall(r"<script>(.*?)</script>", app, re.S)])
     save(DOCS / NAME, out)
-    print(len(store), "pages and", len(apps), "apps in one file,", round(len(out.encode()) / 1e6, 1), "MB")
+    print(count, "pages and", len(apps), "apps in one file,", round(len(out.encode()) / 1e6, 1), "MB")
 
 
 if __name__ == "__main__":

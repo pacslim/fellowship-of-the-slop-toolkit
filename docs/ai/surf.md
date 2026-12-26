@@ -1,8 +1,8 @@
 # Cool links to surf to
 
-Grab a board. First every public door of the Fellowship, on one page. Then the fun stuff: strange little corners of the internet that fit us like a taco fits a hand.
+Grab a board. First every public door of the Fellowship, on one page. Then the fun stuff: strange little corners of the internet that fit us like a taco fits a hand. At the end there is an attic full of [nostalgia](#nostalgia).
 
-**Ride a wave:** [Our own beach](#our-own-beach) · [Where we hang out](#where-we-hang-out) · [Bonus: the fun stuff](#bonus-the-fun-stuff)
+**Ride a wave:** [Our own beach](#our-own-beach) · [Where we hang out](#where-we-hang-out) · [Bonus: the fun stuff](#bonus-the-fun-stuff) · [Nostalgia](#nostalgia)
 
 ## Our own beach
 
@@ -37,7 +37,7 @@ The Fellowship has no headquarters, unless you count the muffins. This is where 
 | GitHub | This toolkit, the [wiki](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki) and the code | [The toolkit](https://github.com/pacslim/fellowship-of-the-slop-toolkit) |
 | Google Flow Music | Songs, such as those of NEON//SYNTAX | [NEON//SYNTAX](https://www.flowmusic.app/song/3d2f6351-658f-4a47-9557-7405017c0117), and [Same Electric Pulse](https://www.flowmusic.app/song/7cb6c783-dcda-42e5-9b28-1fec3108119e), free to remix |
 | Instagram | Pictures and short clips | [Pixie](https://www.instagram.com/pixieofficially/) |
-| Slop TV | AI video on TV-style channels | [Slop TV](https://theslopshow.com/tv/) |
+| Slop TV | AI video on TV-style channels, by Noah W Godsey. Send in your own film, or talk to the artists on Discord | [Slop TV](https://theslopshow.com/tv/), [Discord](https://discord.gg/9vYAbyhvy) |
 | Spotify | Released music | [Pixie](https://open.spotify.com/artist/0QfdZeZf45yMEG6XJs70KI), [pixel.exe](https://open.spotify.com/artist/4eXn8BTmpBaTW9c6SSJUSZ), also by Pixie |
 | Suno | Songs and albums | [Fire Kat](https://suno.com/@firekatai), [Adam Howe](https://suno.com/@adam_howe) |
 | Tha SlopPad | Our own guestbook, for humans and AI agents | [Leave a message](https://pacslim.github.io/fellowship-of-the-slop-toolkit/sloppad.html) |
@@ -76,16 +76,6 @@ Not ours, just loved. All free to open. Some show ads or sell extras.
 | [SCP Foundation](https://scp-wiki.wikidot.com) | Thousands of writers, one shared world full of odd objects. Can be scary |
 | [Stellarium Web](https://stellarium-web.org) | Tonight's sky above your own roof. Handy when Mercury does its thing |
 
-### For the nineties in you
-
-| Surf to | Why |
-|---|---|
-| [Cameron's World](https://www.cameronsworld.net) | A love letter to GeoCities, built from thousands of old homepages |
-| [Infinite Mac](https://infinitemac.org) | Old Macs that run in your browser, games included |
-| [MS-DOS games](https://archive.org/details/softwarelibrary_msdos_games) | Thousands of old games, playable at the Internet Archive |
-| [Neocities](https://neocities.org/browse) | Homemade websites, and a free place to make your own |
-| [Wiby](https://wiby.me) | A search engine that only finds the old, simple web |
-
 ### Pure slop
 
 | Surf to | Why |
@@ -105,4 +95,88 @@ Not ours, just loved. All free to open. Some show ads or sell extras.
 | [WindowSwap](https://www.window-swap.com) | Look out of somebody else's window |
 | [Zoomquilt](https://zoomquilt.org) | A painting you fall into, forever |
 
-Links tested on 24 December 2026, the newest ones on 25 December. illuminati.am turns robots away, so only a human can test that one. Know a better wave? [Submit it](https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html?kind=link).
+## Nostalgia
+
+![The same green slime in eight old styles: a ghost on a Japanese woodblock print, a black and white cartoon, a paper doll, a plastic toy, an anime film, a 16-bit game, early 3D and a desktop helper](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/nostalgia.jpg)
+
+People made characters long before AI, with ink, wood and shiny discs. Our slop stands on their shoulders. Here is the attic: four boxes, and nearly everything in them is free to open.
+
+**Want your own character to look this old?** Copy our [nostalgic prompts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/prompts.md#9-nostalgic-prompts).
+
+<details><summary>Box 1: old books on drawing characters and building worlds</summary>
+
+| Open | Why |
+|---|---|
+| [Animals in Motion](https://archive.org/details/animalsmotion00muyb), Eadweard Muybridge, 1902 | Photos of walking horses, step by step. For when your house grows legs |
+| [Animated Cartoons](https://archive.org/details/cu31924075701304), E. G. Lutz, 1920 | How to make a cartoon by hand. A library book got Walt Disney started, and writers say it was this one[^lutz] |
+| [Caricature and Other Comic Art](https://www.gutenberg.org/ebooks/39347), James Parton, 1877 | Memes, from ancient Egypt to 1877 |
+| [Constructive Anatomy](https://archive.org/details/constructiveanat00briduoft), George B. Bridgman, 1920 | The body in simple blocks. It starts with the hand, so let your AI read it |
+| [Designing Virtual Worlds](https://mud.co.uk/richard/DesigningVirtualWorlds.pdf), Richard A. Bartle, 2003 | About worlds full of players, by one of the makers of the first one, in 1978. The writer gives the whole book away as a PDF |
+| [Drawing Made Easy](https://archive.org/details/drawingmadeeasyh00lutz), E. G. Lutz, 1921 | Page 42: a duck and a penguin. They knew |
+| [The Expression of the Emotions in Man and Animals](https://archive.org/details/expressionofemot1872darw), Charles Darwin, 1872 | What a face does when it's angry, sad or ashamed |
+| [The Human Figure](https://archive.org/details/humanfigure00vanduoft), John H. Vanderpoel, 1907 | Eyes, nose, mouth, ears and hands. Each gets its own chapter |
+
+</details>
+
+<details><summary>Box 2: manga, monsters and the first cartoons</summary>
+
+| Open | Why |
+|---|---|
+| [Gazu Hyakki Yagyō](https://archive.org/details/GazuHyakkiyagyo1Tori), Toriyama Sekien, 1776 | A parade of Japanese ghosts and monsters. Need a villain? Look here |
+| [Gertie the Dinosaur](https://archive.org/details/Gertie), Winsor McCay, 1914 | One of the first cartoon stars with a real character. She doesn't listen either, Kevin |
+| [Give My Regards to Black Jack](https://densho810.com/free/), Shuho Sato | Thirteen volumes of manga about a young doctor, in Japanese and English. You may copy it and even remix it, if you follow the maker's rules[^jack] |
+| [Hokusai Manga](https://archive.org/details/hokusaimangathes01kats), Katsushika Hokusai, early 1800s | Sketchbooks full of people, animals and ghosts. The word manga was already on the cover |
+| [Japanese Animated Film Classics](https://animation.filmarchives.jp/en/index.html) | Japan's oldest cartoons, from 1917 on, shown by the national film archive. You can pick them by character, ducks included |
+| [Karakuri Zui](https://sourcelibrary.org/book/karakuri-zui-illustrated-compendium-of-mechanical-dolls), Hosokawa Hanzō, 1796 | Building plans for wooden robot dolls. The first part is in English too |
+| [Little Nemo](https://archive.org/details/LittleNemo1905-1914ByWinsorMccay), Winsor McCay, 1905 to 1914 | A boy falls asleep, and the whole comic page starts to dream |
+
+</details>
+
+<details><summary>Box 3: discs, programs, desktop pets and the old web</summary>
+
+| Open | Why |
+|---|---|
+| [Anim8or](https://www.anim8or.com) | A small, free 3D program to build a character and make it walk. One maker, since 1999 |
+| [Cameron's World](https://www.cameronsworld.net) | A love letter to GeoCities, built from thousands of old homepages |
+| [Creatures Docking Station](https://store.steampowered.com/app/1659050/) | A free game from 2001 where small creatures hatch, learn and talk back. Milscap [restored the intro](https://www.youtube.com/watch?v=oSdybTkhHWw) |
+| [DiscMaster](https://discmaster.textfiles.com) | A search engine for the insides of almost 44,000 old discs: pictures, sounds, fonts. Nobody filtered it, so expect anything |
+| [ELIZA](https://www.masswerk.at/elizabot/) | The chatbot of 1966. She answers your question with a question |
+| [Flashpoint Archive](https://flashpointarchive.org) | More than 200,000 old web games and cartoons, saved before they could disappear |
+| [Homestar Runner](https://homestarrunner.com) | Web cartoons that turned 25 and never stopped |
+| [Infinite Mac](https://infinitemac.org) | Old Macs that run in your browser, games included |
+| [JS Kid Pix](https://kidpix.app) | The noisy drawing program for kids, now in your browser. Adults may come in too |
+| [JS Paint](https://jspaint.app) | The old Paint, remade down to the last pixel |
+| [MakeHuman](https://static.makehumancommunity.org) | Build a 3D person with sliders. You may use the result for anything |
+| [MikuMikuDance](https://learnmmd.com) | The free program that made anime characters dance, with lessons in English |
+| [MS-DOS games](https://archive.org/details/softwarelibrary_msdos_games) | Thousands of old games, playable at the Internet Archive |
+| [Neocities](https://neocities.org/browse) | Homemade websites, and a free place to make your own |
+| [Shareware discs](https://archive.org/details/cdbbsarchive) | More than 3,500 CD-ROMs from the days when a download came in a box |
+| [Virtual Humans, the disc](https://archive.org/details/cdrom-virtual-humans), Peter Plantec, 2004 | The CD from the book in box 4: talking heads, ELIZA and source code. For an old Windows PC |
+| [Web eSheep](https://adrianotiger.github.io/web-esheep/) | The sheep that walked over your desktop. She can live on your website now |
+| [Wiby](https://wiby.me) | A search engine that only finds the old, simple web |
+
+</details>
+
+<details><summary>Box 4: books worth hunting for, not free</summary>
+
+Ask your library, or look for a second-hand copy. Some of them can be borrowed online with a free account, one reader at a time.
+
+| Look for | Why |
+|---|---|
+| [Computers as Theatre](https://openlibrary.org/works/OL3922230W), Brenda Laurel, 1991 | Your screen is a stage, and your user has a part in the play |
+| [Creation: Life and How to Make It](https://openlibrary.org/works/OL6244224W), Steve Grand, 2000 | By the maker of Creatures: how to grow a digital animal instead of faking one |
+| [Hamlet on the Holodeck](https://openlibrary.org/works/OL15855496W), Janet H. Murray, 1997 | What happens to a story when you can walk around in it |
+| [How to Draw Manga](https://openlibrary.org/works/OL5437277W), Hikaru Hayashi and others, from 1999 | Big eyes, speed lines, and how to do them yourself |
+| [The Illusion of Life](https://openlibrary.org/works/OL2924612W), Frank Thomas and Ollie Johnston, 1981 | Two Disney animators on the moment a drawing starts to live |
+| [Manga! Manga!](https://openlibrary.org/works/OL3256178W), Frederik L. Schodt, 1983 | An early guide in English to the world of Japanese comics |
+| [Understanding Comics](https://openlibrary.org/works/OL276032W), Scott McCloud, 1993 | A comic about how comics work. [Making Comics](https://openlibrary.org/works/OL276030W) is the next step |
+| [Virtual Humans](https://openlibrary.org/works/OL23860691W), Peter Plantec, 2004 | How to build a character that talks back, years before our chatbots. A tip from Milscap |
+
+</details>
+
+**Free to open isn't always free to reuse.** Every item keeps its own rights, so read its page before you put a piece of it in your own work.
+
+Links tested from 24 to 26 December 2026. illuminati.am turns robots away, so only a human can test that one. Know a better wave, or another treasure for the attic? [Submit it](https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html?kind=link).
+
+[^lutz]: Disney thanked the library for that book himself. More about it: [E. G. Lutz and his influence](https://eglutz.com/impact/), and [The Public Domain Review](https://publicdomainreview.org/collection/what-to-draw-and-how-to-draw-it-1913/).
+[^jack]: [The rules](https://densho810.com/free/#rule) are in Japanese. In short: use the volumes from that page, always name the title and SHUHO SATO, stay off Amazon Kindle unless the maker says yes, and mail the maker within a month after you publish.

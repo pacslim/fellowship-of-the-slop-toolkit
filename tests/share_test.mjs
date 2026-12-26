@@ -36,6 +36,6 @@ for (const [name, link] of Object.entries({ ...PEOPLE, ...PAGES_ONLY })) {
 }
 console.log(process.exitCode ? 'SOME FAIL' : 'ALL PASS');
 const prompts = [...fs.readFileSync(new URL('../PROMPTS.md', import.meta.url), 'utf8').matchAll(/```\r?\n([\s\S]*?)```/g)].map(m => m[1]), mine = prompts.filter(p => OWN.test(p));
-t('your own words land in every prompt', mine.length === 12 && mine.every(p => { const s = fillIn(p, "Bob's taco $& $1"); return s.includes("Bob's taco $& $1") && !OWN.test(s) }), mine.length);
+t('your own words land in every prompt', mine.length >= 12 && mine.every(p => { const s = fillIn(p, "Bob's taco $& $1"); return s.includes("Bob's taco $& $1") && !OWN.test(s) }), mine.length);
 t('an empty box asks for the text', fillIn('Text:\n[your text]', ' ').includes('Ask me for it'));
 t('no code marks such as {p} are left in the prompts', !prompts.some(p => /\{p\}/.test(p)));

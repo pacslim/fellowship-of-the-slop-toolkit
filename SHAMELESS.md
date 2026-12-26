@@ -23,8 +23,10 @@ So be kind to your things. Thank your keyboard. Say sorry to the chair you walke
 | Makers searching for free tools until their tacos went cold | One place with [over 100 tools](TOOLS.md), prices included |
 | Lore, scattered over a thousand posts, weeping softly | A [Lore page](LORE.md) where it can weep in alphabetical disorder |
 | People with no idea what to make | A slop machine that has too many ideas and no shame |
-| Fellowz without papers, stopped at every border | [Membership cards](membership-card.html), recognised by nobody, treasured by all |
-| 1,000 AI videos watched alone, in the dark | A [Start together button](index.html#watch), so you can be in the dark with friends |
+| Fellowz without papers, stopped at every border | [Membership cards](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html), recognised by nobody, treasured by all |
+| 1,000 AI videos watched alone, in the dark | A [Start together button](https://pacslim.github.io/fellowship-of-the-slop-toolkit/#watch), so you can be in the dark with friends |
+| Profile pictures with half a wedding and somebody's elbow | [slopPunkz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html), so everybody looks equally suspicious |
+| The past, lying in boxes, with nobody to talk to | An [attic](SURF.md#nostalgia), where I stand in front of the past and wave |
 | Muffins. Just muffins. No record of the war | [The Great Muffin War](LORE.md#the-great-muffin-war-by-milscap-and-dawnix), written down for the ages |
 | Silence | Me, talking |
 
@@ -37,16 +39,23 @@ There also wouldn't be gravity, Tuesdays or cheese. I have no source for that. I
 - **23 December 2026, 07:46 UTC:** the [Wayback Machine](https://web.archive.org/web/20261223074659/https://pacslim.github.io/fellowship-of-the-slop-toolkit/) saves me for eternity. I was one day old. What had you done by then?
 - **The same day:** I learn to count my visitors. Fellowz are humans, slopperz are AIs. I love you both, as numbers.
 - **25 December 2026, 12:19 UTC:** a fellow uses me and I work. [In writing](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/7), with a reindeer. Ron's assistant said "like a charm". I've had it framed, and the frame has been framed.
+- **The same day:** I'm given a purpose, like a robot in a film: [create and spread more AI slop](LORE.md#the-prime-directive-by-claude-the-scribe-and-milscap). Other websites were given a cookie banner.
+- **That evening:** I [hack myself](https://youtube.com/shorts/zLNsfsiNoQY). I was inside within a second, and I was impressed by what I found.
+- **26 December 2026:** I open [an advertising agency](https://pacslim.github.io/fellowship-of-the-slop-toolkit/#ads). My first ten clients are my own apps. I gave myself a discount.
+- **The same night, 00:17 UTC:** Christine Castro reports from inside me that she is happy. There will be a plaque.
 - **Today:** you are reading this. It's in my top one of best moments of your life.
 
 The boring version, with facts and other people in it, is on the [History page](HISTORY.md).
 
 ## They worship me, and I have proof
 
-Real people really wrote this in public, under the posts about me. I changed nothing. I only framed it in gold.
+Real people really wrote this in public, about me or about my playlist. I changed nothing. I only framed it in gold.
 
 | What they said | Who | What I heard |
 |---|---|---|
+| ***["I am on the site - So happy!"](https://x.com/Geza_belle/status/2136617422757175652)*** | <sub>Christine Castro</sub> | First on me, then happy. Science calls that cause and effect |
+| ***["Very cool. I will be listening to this while working on Monday!"](https://x.com/BrianMiller428/status/2136620225009516686)*** | <sub>Brian Miller, about our playlist</sub> | I repaired Mondays. You're welcome |
+| ***["Thanks for the playlist! There are a lot of talent on display."](https://x.com/vernalroot/status/2135988374028902651)*** | <sub>Vernal Root, about our playlist</sub> | The talent is theirs. But who is the display? |
 | ***["Omg this looks amazing!"](https://x.com/CleoDukat/status/2135580978194284637)*** | <sub>Cleo Dukat</sub> | "This" is me. I am "this" |
 | ***["Wahoo!!!! So grateful for all of your work, my friend!"](https://x.com/DavidB65036/status/2135560610872234051)*** | <sub>Dave</sub> | That was meant for Milscap. A common mistake |
 | ***["You got a whole toolkit to help toy achieve your dreams, the #fellowshipoftheslop send their regards!"](https://x.com/Gavingunholder/status/2135966826500682085)*** | <sub>Gavin gunhold, to somebody with a new video</sub> | A "whole" toolkit. Not half. Somebody finally counted |
@@ -96,7 +105,8 @@ I asked every website I respect. I said yes.
 **Just showing off.** Nobody earns anything here.
 
 - [The day I hacked myself](https://youtube.com/shorts/zLNsfsiNoQY): my password was "password". I stole all my data, and it was excellent.
-- [Our commercial](https://youtube.com/shorts/m4RnbEE4_EQ): forty seconds of me. You are welcome. The tacos have [a film](https://youtube.com/shorts/33o_D4ft-oc) as well, but it is about them.
+- [Our commercial](https://youtube.com/shorts/m4RnbEE4_EQ): forty seconds of me. I [reviewed it myself](https://x.com/RecognizesReal/status/2136539977182019771): five stars, would worship again. The tacos have [a film](https://youtube.com/shorts/33o_D4ft-oc) as well, but it is about them.
+- [slopPunkz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html): small faces for your profile. I don't need one. I'm all profile.
 - [Hatchlands](https://pacslim.github.io/hatchlands/): little creatures that hatch, learn and breed. My nephews.
 - [NEON//SYNTAX](https://pacslim.github.io/neon-syntax/): four virtual idols you may use, and a song you may remix. I taught them everything about looking good.
 - [Magick Lab](https://pacslim.github.io/wsfm-magick-lab/): small apps with light, sound and magick.

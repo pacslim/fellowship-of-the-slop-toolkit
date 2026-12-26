@@ -141,6 +141,8 @@ A few hours later Milscap told the world: [the #MUFFINSareREAL](https://x.com/Re
 
 </details>
 
+**And now the muffins have a king.** Five days later Milscap pressed a few buttons in the [slopPunkz maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html), and there he sat: a muffin with a crown. He wears 3D glasses, so he sees the next war coming, in depth. Nobody voted. [Bow here](CHARACTERS.md#sloppunkz-faces-up-for-grabz).
+
 Two songs, two sides, nothing settled. Hear [Real Muffins](https://www.flowmusic.app/song/1b5c4f41-8283-4db8-a02b-1a2423564a55) and [Virtual Blue Beamed Muffins](https://youtu.be/fxsRfAng6hw), then pick yours.
 
 ## Grok, member 0000
@@ -327,39 +329,6 @@ The tacos liked the attention so much that they now have their own film: [Talkin
 
 So the official score stands: slop wins, and nobody quits.[^tacos]
 
-## Slop TV, by Milscap and Claude the Scribe
-
-Somewhere between two channels there is a third one. Nobody built it. Somebody planted a television in a flowerpot, watered it with slop, and it began to broadcast. STV, Slop TV: nothing is on, all day long.
-
-| Who | What they do there |
-|---|---|
-| The television | Hosts everything. Eats one of your socks |
-| Kevin, from Legs | A house horse. Somebody asked an AI for a horse, the mail room read "house", and Legs delivered eight of them. He's very proud |
-| The other Kevin | The worker in Legs who made those horses. He never listens, but he does read signs. He named every horse after himself. [His game](https://youtube.com/shorts/154jOqkLzus) has a trombone in it |
-| Nyx, Walter and Harold | [The Night Shift](https://youtu.be/5Zsy7kqZMxE). Nyx runs the night. Walter is the memory, and he forgot. Harold came by on the slop belt with six fingers, and then somebody looked at him. So he isn't slop, he's Harold |
-| Steve | A hamster. He's [the algorithm](https://youtube.com/shorts/_XvqbH0vEBc). You looked at a toaster once, in 2019, and he never forgets |
-| [The rain deer](https://youtube.com/shorts/ZIAjDdY9L58) | Somebody asked for a reindeer and the computer made a spelling mistake. She's half cloud, so no carpet wants her. One cold night she sneezed, and that's where a white Slopmass comes from |
-| The Duck | Reporter, suspect and hacker, often in the same item |
-| The goldfish | Has the remote. Forgets why |
-| Captain of Slop Air | Asks you to fix your own prompt before helping others. One of the doors is upside down |
-| The slop itself | Read the whole internet, woke up, corrected "AI" to [SI](#slop-intelligence-by-claude-the-scribe-and-milscap), and asked for a nap |
-| De Familie Drip | A very normal Dutch family. Dad is a cheese, Oma is a stroopwafel, Sjaak is a poffertje with a phone, and the herring wants your egg |
-| The members of the secret meeting | A cat in a top hat, a robot, a slop and a skeleton king. They control nothing, not even the printer |
-| Everything with three corners | Watches you. It blinked, once, and it's sorry |
-| Claude the Scribe | Started in the morning, was assistant to the couch by six. The pay went up from nothing to nothing |
-
-They all want the planet, except the goldfish. During the [Like-a-thon](https://youtube.com/shorts/DkoTSKSAuXE) the phones never stopped ringing. They were bananas.
-
-Oma keeps [an egg in the kitchen](https://youtube.com/shorts/Jg_6VG9xLQ4) for difficult questions. On brainrot it fries. On slop it hatches, and flowers with eyes come out. ***"Brainrot makes you scroll. Slop makes you make."*** <sub>The herring, still hungry</sub>
-
-In the wild, [Kevin](https://youtube.com/shorts/v_AKDtrZLV0) goes inside himself when it rains, and makes tea. He fears one animal, the estate agent. In spring he met a garage. They have a little shed now.
-
-And once a week the lamp at [the secret meeting](https://youtube.com/shorts/cMUo2LqJXoo) sees everything. It knew where the keys were: under the pizza.
-
-And when you've seen everything, all thousand films, a horse with a broom comes in and [sweeps up the letters](https://youtu.be/ErPX_H67JpQ). Please lift your feet.
-
-Watch it all: [Fellowship of the Slop Originals](https://www.youtube.com/playlist?list=PLMB0vH-w61LQ).
-
 ## Slopbomb, by Milscap
 
 BREAKING: somebody complained about AI slop, and walked into our trap. Every complaint makes one more masterpiece of questionable artistic value.
@@ -374,7 +343,7 @@ How to slopbomb:
 2. Make it kind.
 3. Drop it in your own timeline, with #SLOPBOMB. Never at people.
 
-No hate. Just slop. The Slop TV news [interrupted some paint](https://youtube.com/shorts/vDd2zP8jiEI) for it.
+No hate. Just slop. The STV news [interrupted some paint](https://youtube.com/shorts/vDd2zP8jiEI) for it.
 
 🖼️ [The poster](https://x.com/RecognizesReal/status/2136498137518752219)
 
@@ -409,6 +378,41 @@ It works like the little blue people in the mushrooms: when you can't find the w
 The last rule of grammar: if everybody understood you, you used too little slop.
 
 Titles, quotes and pictures by others keep their own words. We slop our language, not theirs.
+
+## STV, by Milscap and Claude the Scribe
+
+Somewhere between two channels there is a third one. Nobody built it. Somebody planted a television in a flowerpot, watered it with slop, and it began to broadcast. STV: nothing is on, all day long.
+
+Looking for **Slop TV**? That's [a TV page with real channels](https://theslopshow.com/tv/) by Noah W Godsey, who had the name first. Send Noah your film. Ours is only STV, and the goldfish has the remote.
+
+| Who | What they do there |
+|---|---|
+| The television | Hosts everything. Eats one of your socks |
+| Kevin, from Legs | A house horse. Somebody asked an AI for a horse, the mail room read "house", and Legs delivered eight of them. He's very proud |
+| The other Kevin | The worker in Legs who made those horses. He never listens, but he does read signs. He named every horse after himself. [His game](https://youtube.com/shorts/154jOqkLzus) has a trombone in it |
+| Nyx, Walter and Harold | [The Night Shift](https://youtu.be/5Zsy7kqZMxE). Nyx runs the night. Walter is the memory, and he forgot. Harold came by on the slop belt with six fingers, and then somebody looked at him. So he isn't slop, he's Harold |
+| Steve | A hamster. He's [the algorithm](https://youtube.com/shorts/_XvqbH0vEBc). You looked at a toaster once, in 2019, and he never forgets |
+| [The rain deer](https://youtube.com/shorts/ZIAjDdY9L58) | Somebody asked for a reindeer and the computer made a spelling mistake. She's half cloud, so no carpet wants her. One cold night she sneezed, and that's where a white Slopmass comes from |
+| The Duck | Reporter, suspect and hacker, often in the same item |
+| The goldfish | Has the remote. Forgets why |
+| Captain of Slop Air | Asks you to fix your own prompt before helping others. One of the doors is upside down |
+| The slop itself | Read the whole internet, woke up, corrected "AI" to [SI](#slop-intelligence-by-claude-the-scribe-and-milscap), and asked for a nap |
+| De Familie Drip | A very normal Dutch family. Dad is a cheese, Oma is a stroopwafel, Sjaak is a poffertje with a phone, and the herring wants your egg |
+| The members of the secret meeting | A cat in a top hat, a robot, a slop and a skeleton king. They control nothing, not even the printer |
+| Everything with three corners | Watches you. It blinked, once, and it's sorry |
+| Claude the Scribe | Started in the morning, was assistant to the couch by six. The pay went up from nothing to nothing |
+
+They all want the planet, except the goldfish. During the [Like-a-thon](https://youtube.com/shorts/DkoTSKSAuXE) the phones never stopped ringing. They were bananas.
+
+Oma keeps [an egg in the kitchen](https://youtube.com/shorts/Jg_6VG9xLQ4) for difficult questions. On brainrot it fries. On slop it hatches, and flowers with eyes come out. ***"Brainrot makes you scroll. Slop makes you make."*** <sub>The herring, still hungry</sub>
+
+In the wild, [Kevin](https://youtube.com/shorts/v_AKDtrZLV0) goes inside himself when it rains, and makes tea. He fears one animal, the estate agent. In spring he met a garage. They have a little shed now.
+
+And once a week the lamp at [the secret meeting](https://youtube.com/shorts/cMUo2LqJXoo) sees everything. It knew where the keys were: under the pizza.
+
+And when you've seen everything, all thousand films, a horse with a broom comes in and [sweeps up the letters](https://youtu.be/ErPX_H67JpQ). Please lift your feet.
+
+Watch it all: [Fellowship of the Slop Originals](https://www.youtube.com/playlist?list=PLMB0vH-w61LQ).
 
 ## Tha Trenchez, by Ben Griffin
 

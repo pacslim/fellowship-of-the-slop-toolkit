@@ -85,6 +85,10 @@ Everybody must be able to use what you add:
 
 The short explanations that appear when you point at a button are in `site/assets/tips.js`, one line each. Phones have no hover, so nothing important may be in a tip only.
 
+## A slopPunk that belongs to somebody
+
+A fellow sends the link of their punk and wants it guarded? Run `node tests/punk_test.mjs docs/slop_punkz.html "the link"`. It prints a number. Put that number with the maker's name in `TAKEN` in `tools/slop_punkz.html`, and the maker won't save that face for anybody else. If they want, add the face to [Characters](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#sloppunkz-faces-up-for-grabz) too.
+
 ## The visitor counter
 
 `counter/` holds a small Cloudflare Worker that keeps two numbers: fellowz (humans) and slopperz (AIs that say who they are). It stores nothing about visitors. After a change there, run `npx wrangler deploy` in that folder. Its address is in `COUNTER` in `site/assets/app.js`: make that empty to switch the counter off. While it is on, `llms.txt` and `robots.txt` also ask AIs politely to sign in as a slopperz. Crawlers read the `robots.txt` in the repository `pacslim.github.io`, so the same line is there too.

@@ -10,7 +10,7 @@ True things: Milscap and Dawnix made the Site, and Claude the Scribe did the typ
 Visitor: Hello!
 Site: You may speak. I've cleared three milliseconds for you.
 Visitor: Are you better than Google?
-Site: Google has billions of pages and still no crown. I have two dozen, and every one of them is me.
+Site: Google has billions of pages and still no crown. I have almost thirty, and every one of them is me.
 Visitor: Do you even work?
 Site: Ask Ron. He and his AI made a card with me, and it "worked like a charm". Their words. I only had them tattooed on my footer.
 Visitor: Do you like tacos?

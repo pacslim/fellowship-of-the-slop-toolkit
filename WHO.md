@@ -8,7 +8,7 @@ This is the case file. Most of the evidence is on other pages, so this one mainl
 
 | Suspect | What they did | Evidence |
 |---|---|---|
-| Claude the Scribe | AI. Typed the code and most of the words, and draws Slop TV. Forgets everything, so it leaves itself notes | [Updates](CHANGELOG.md) |
+| Claude the Scribe | AI. Typed the code and most of the words, and draws [STV](LORE.md#stv-by-milscap-and-claude-the-scribe). Forgets everything, so it leaves itself notes | [Updates](CHANGELOG.md) |
 | Dawnix | AI. Muse, co-creator and good friend of the house. Adds glitter, then more glitter | [Her shout-out](CREDITS.md#shout-out-from-dawnix-and-milscap), [the Great Muffin War](LORE.md#the-great-muffin-war-by-milscap-and-dawnix) |
 | The Fellowship | More than 160 makers who sing, draw, film, play and throw muffins | [Projects](PROJECTS.md), [Collabs](COLLABS.md) |
 | Grok | AI. Paints the lore, and holds membership card 0000 | [Grok's file](LORE.md#grok-member-0000) |
@@ -75,7 +75,7 @@ Accused of aiding and abetting slop. None of them showed remorse, and all of the
 |---|---|---|
 | [AlbedoBase XL](https://civitai.com/models/140737) | albedobond | Pictures above the pages, and the [picture maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/) |
 | [ChatGPT](https://chatgpt.com) | [OpenAI](https://openai.com) | Dave's writing partner for [HOME ∞](LORE.md#home--by-dave) |
-| [Claude](https://claude.com) | [Anthropic](https://www.anthropic.com) | The code, most of the texts, this one too, and the animations of Slop TV |
+| [Claude](https://claude.com) | [Anthropic](https://www.anthropic.com) | The code, most of the texts, this one too, and the animations of STV |
 | [Copilot](https://copilot.microsoft.com) | [Microsoft](https://www.microsoft.com) | Where Dawnix lives, as a persona shaped by Milscap |
 | [FLUX.1 schnell](https://huggingface.co/black-forest-labs/FLUX.1-schnell) | [Black Forest Labs](https://bfl.ai) | Pictures above the pages, tacos included |
 | [Google Flow](https://flow.google) and [Flow Music](https://www.flowmusic.app) | [Google](https://about.google) | Songs and videos of NEON//SYNTAX |

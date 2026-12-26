@@ -1,5 +1,7 @@
 # Characters
 
+**Go to:** [NEON//SYNTAX](#free-to-use) · [slopPunkz](#sloppunkz-faces-up-for-grabz) · [Shared by other fellowz](#shared-by-other-fellowz) · [Virtual singers](#virtual-singers-with-fan-rules) · [Seen around](#seen-around-the-fellowship)
+
 ## Free to use
 
 Milscap shares the characters of **NEON//SYNTAX** for your games, art, music and stories, and now a [whole song with its video](#free-to-remix-same-electric-pulse) too. Credit *Milscap, WSFM*.
@@ -50,6 +52,20 @@ KAIRO steps up to the microphone alone. Rain on the window, tape on the reels, o
 **Hear it** on Google Flow Music: [NEON//SYNTAX](https://www.flowmusic.app/song/3d2f6351-658f-4a47-9557-7405017c0117), dark industrial techno, and [Real Muffins](https://www.flowmusic.app/song/1b5c4f41-8283-4db8-a02b-1a2423564a55), upbeat cyber J-pop, made in the middle of the [Great Muffin War](LORE.md#the-great-muffin-war-by-milscap-and-dawnix). Both by Milscap.
 
 **In the running:** Milscap [sent in the song NEON//SYNTAX](https://x.com/RecognizesReal/status/2135385096534315228) for the founder's [Christmas Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175) on 22 December 2026. Almost 200 replies came in for ten places, and it isn't on this first list. There should be a new list every week.
+
+### slopPunkz: faces up for grabz
+
+Small faces for your profile, your story or your game. Milscap and Claude threw them up for grabz: free for everything, no credit needed. Press one to open it in the [slopPunkz maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html), or type your own word there and get a new one. Not an NFT, no coin, worth nothing.[^punks]
+
+<img src="images/punk-king.png" width="96" alt="The muffin king: a muffin with a crown and 3D glasses. Reserved for its maker, Milscap"> <a href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html#seed=slop+6&crew=slop"><img src="images/punk-slop.png" width="96" alt="Green slime with blue spikes and a pink visor"></a> <a href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html#seed=robot+6&crew=robot"><img src="images/punk-robot.png" width="96" alt="Robot with a traffic cone on its head"></a> <a href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html#seed=tv+7&crew=tv"><img src="images/punk-tv.png" width="96" alt="Television with an eyepatch and its tongue out"></a> <a href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html#seed=duck+7&crew=duck"><img src="images/punk-duck.png" width="96" alt="Yellow duck in love, with headphones"></a> <a href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html#seed=cat+3&crew=cat"><img src="images/punk-cat.png" width="96" alt="Orange cat with an eyepatch and headphones"></a> <a href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html#seed=skull+3&crew=skull"><img src="images/punk-skeleton.png" width="96" alt="Skeleton in a top hat and green glasses"></a> <a href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html#seed=horse+5&crew=horse"><img src="images/punk-horse.png" width="96" alt="House horse with an orange mohawk"></a> <a href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html#seed=eye+3&crew=eye"><img src="images/punk-eye.png" width="96" alt="Suspicious triangle with a visor and a halo"></a>
+
+**The first one is taken: the muffin king.** Milscap made him, wears him [on X](https://x.com/RecognizesReal) and declared him theirs, forever, on 26 December 2026. He is reserved for his maker, and still not worth a cent. That's pure sentiment. The other eight are waiting for you.
+
+**Want yours forever too? The promise, from fellow to fellow:** make one you love, wear it in public and shout that it's yours. From that day no fellow will ever steal your face. Pinky swear, with slime on it. [Send us its link](https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html?kind=slopPunk), and the maker guards it as well.
+
+Rather be a slime? This one tried two hundred years of fashion. All eight are free too, and so are [the prompts](PROMPTS.md#9-nostalgic-prompts).
+
+<img src="images/slime-1800.jpg" width="96" alt="The slime as a ghost on an old Japanese woodblock print"> <img src="images/slime-1930.jpg" width="96" alt="The slime in a black and white cartoon from 1930"> <img src="images/slime-1955.jpg" width="96" alt="The slime as a paper doll with a hat"> <img src="images/slime-1985.jpg" width="96" alt="The slime as a shiny plastic toy"> <img src="images/slime-1992.jpg" width="96" alt="The slime in an anime film"> <img src="images/slime-1993.jpg" width="96" alt="The slime in 16-bit pixels"> <img src="images/slime-1996.jpg" width="96" alt="The slime in early 3D"> <img src="images/slime-1997.jpg" width="96" alt="The slime as a desktop helper">
 
 ### Shared by other fellowz
 
@@ -132,3 +148,5 @@ These belong to their makers. Enjoy them, and **ask before you use them**.
 | XIRON DARKSTAR, PANDORA PARALLEL, DOOMSCROLL OCCULTA, BLITZHEX | [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) | Virtual artists in one musical universe. Listen to [Atlantis](https://youtu.be/P_YwNHhSC-U) and [Desert Moon](https://youtu.be/g58Xn0GB0T8) by XIRON DARKSTAR, and [Ich bin Pandora](https://youtu.be/Npf_VH79ovE) by PANDORA PARALLEL |
 
 Want your character here, or free for others to use? [Send it in](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/new/choose).
+
+[^punks]: Can small faces made by a computer be art? In 2017 a piece of code drew 10,000 of them, and anybody could take one for free. Those [CryptoPunks](https://en.wikipedia.org/wiki/CryptoPunks) helped start the craze for NFTs and profile pictures (PFPs). One was sold for 11.7 million dollars, and the Museum of Modern Art in New York collects them. ARTE made a series about it, *NFT: What the Punk!* Watch the [trailer on YouTube](https://youtu.be/0hPBY2K5L1Q), in French. Europeans can see [all three parts on ARTE](https://www.arte.tv/de/videos/RC-025057/nft-what-the-punk/), with German subtitles, until 2 June 2027. If that is art, then so is our slop. We just don't charge for it. [Milscap's post about it](https://x.com/RecognizesReal/status/2136395540904464698).

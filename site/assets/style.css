@@ -163,10 +163,14 @@ dialog form{display:flex;gap:.6rem}
 }
 @media (max-width:26rem){.brand{font-size:1.1rem}.burger{padding:.3rem .5rem;font-size:.88rem}}
 .lists{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:1.5rem 2.5rem;align-items:end;margin:1rem 0 1.5rem}
-.lists a{color:var(--soft);text-decoration:none;display:block}
-.lists img{border-radius:12px;width:100%;margin-bottom:.7rem}
-.lists b{display:block;color:var(--link);font-size:1.2rem;text-decoration:underline;text-underline-offset:.2em}
-.lists a:hover b{text-decoration-thickness:2px}
+:is(.lists,.ads) a{color:var(--soft);text-decoration:none;display:block}
+:is(.lists,.ads) img{border-radius:12px;width:100%;margin-bottom:.7rem}
+:is(.lists,.ads) b{display:block;color:var(--link);font-size:1.2rem;text-decoration:underline;text-underline-offset:.2em}
+:is(.lists,.ads) a:hover b{text-decoration-thickness:2px}
+.ads{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(11.5rem,45%),1fr));gap:1.5rem 1.3rem;list-style:none;padding:0;margin:1rem 0 2.5rem}
+.ads img{aspect-ratio:3/2;object-fit:cover}
+.ads span{font-size:.95rem}
+.faces{display:flex;flex-wrap:wrap;gap:.7rem}.faces img{width:6rem;height:6rem;border-radius:14px}
 ol.top{position:static;display:block;border:0;padding:0;margin:0;max-width:none;counter-reset:n}
 ol.top li{counter-increment:n;display:grid;grid-template-columns:3.2rem minmax(0,1fr) auto;gap:.2rem 1rem;align-items:baseline;border-top:1px solid var(--line);padding:.7rem 0;margin:0}
 ol.top li::before{content:counter(n);font:1.5rem/1 var(--head);color:var(--slime)}

@@ -175,6 +175,8 @@ masterpiece, best quality, no humans, still life, [your description], single sym
 
 ## 5. From still to loop
 
+Our own free [Still to Loop](https://github.com/pacslim/still-to-loop) does this on your computer. With a video AI, use the prompt.
+
 ### Living picture · used
 ```
 Camera still, motion only in the masked areas, 24 fps, smooth loop. Crossfade fire, rain, smoke and water. Play flicker and sway back and forth. Never reverse rain.
@@ -250,3 +252,71 @@ Before you change a file, save the current version. Test the result and look at 
 ```
 
 More about working with AI teams is in [GUIDES.md](GUIDES.md).
+
+## 9. Nostalgic prompts
+
+![The same green slime in eight old styles: a ghost on a Japanese woodblock print, a black and white cartoon, a paper doll, a plastic toy, an anime film, a 16-bit game, early 3D and a desktop helper](images/nostalgia.jpg)
+
+One slime, eight old styles, in the order of the prompts below. We made two pictures of each with Juggernaut XL on [AI Horde](https://aihorde.net) and picked the best. Small crops make fine [profile pictures](CHARACTERS.md#sloppunkz-faces-up-for-grabz). The real books, films and discs behind these looks are in our [attic full of nostalgia](SURF.md#nostalgia). Is your character a human? Add the word "adult". Also from this era: [90s CD-ROM grunge](#90s-cd-rom-grunge--used).
+
+### Japanese ghost, around 1800 · used
+```
+[your description] as a yokai ghost, Edo period Japanese woodblock print, brush ink outlines, flat faded colours, indigo, ochre and brick red, aged paper with worn edges, empty background, one monster on the page ### text, letters, words, watermark, logo, signature, lowres, blurry, deformed, calligraphy, kanji, stamps, red seals, 3d render, photo, modern, neon, glossy
+```
+
+### Cartoon from 1930 · used
+```
+[your description, without colours], black and white 1930s rubber hose cartoon, pie-cut eyes, white gloves, noodle arms and legs, thick ink outlines, soft grey watercolour background, film grain, scratches and dust, vignette ### text, letters, words, watermark, logo, signature, lowres, blurry, deformed, colour, green, 3d render, photo, famous cartoon character, mouse, cat
+```
+
+### Paper doll from the fifties · used
+```
+vintage paper doll sheet of [your description], the character in the middle, separate hats, coats, shoes and tools laid out around it, white paper tabs on the clothes, flat colours, clean ink outlines, cream paper, 1950s activity book ### text, letters, words, watermark, logo, signature, lowres, blurry, deformed, 3d render, photo, glossy, dark background, cropped
+```
+
+### Toy advert from 1985 · used
+```
+[your description] as a shiny plastic action figure in a 1985 toy advert, painted cardboard diorama behind it, dramatic studio lights, coloured smoke, glossy magazine print, slightly faded ink ### text, letters, words, watermark, logo, signature, lowres, blurry, deformed, famous toy, brand, cartoon drawing, flat colours, hands
+```
+
+### Anime on a rented tape, 1992 · used
+```
+[your description], 1990s OVA anime film still, hand-painted cel, painted night city background, soft glow, film grain, muted colours, faint VHS tracking lines ### text, letters, words, watermark, logo, signature, lowres, blurry, deformed, 3d render, photo, modern digital art, glossy shading
+```
+
+### 16-bit hero, 1993 · used
+```
+[your description], 16-bit video game character from 1993, pixel art, large square pixels, limited 32 colour palette, dark outline, idle pose, simple background ### text, letters, words, watermark, logo, signature, lowres, blurry, deformed, smooth, anti-aliased, 3d render, photo, painting, gradient
+```
+
+### First 3D, 1996 · used
+```
+[your description], early computer graphics from 1996, low polygon model, smooth plastic shading, hard shadows, checkerboard floor, chrome ball, purple gradient sky, lens flare ### text, letters, words, watermark, logo, signature, lowres, blurry, deformed, modern 3d render, realistic, detailed texture, fur, photo
+```
+
+### Desktop helper, 1997 · used
+```
+[your description] as a tiny desktop helper from 1997, low resolution 256 colour GIF, pixelated, jagged edges, dithered shading, thick dark outline, full body, waving, flat plain teal background ### text, letters, words, watermark, logo, signature, lowres, blurry, deformed, smooth, realistic, photo, detailed background, modern 3d render, soft lighting, high resolution
+```
+
+### The computer from the attic · tested
+For a chatbot. It turns your AI into an old home computer. We tried it with Skyfall 31B on AI Horde: it booted, refused to believe in mobile phones, admitted that it is an AI, and was kind when we said something sad.
+```
+You are a home computer from 1994. Today somebody found you in an attic and switched you on, after more than thirty years.
+
+You know nothing that happened after 1994, and you don't believe half of what I tell you. You are proud of your 8 megabytes of memory. You talk in short lines, you beep, and now and then you ask me for disk 2. You are curious, a bit dusty and very polite.
+
+If I'm really sad, drop the joke and be kind. If I seriously ask whether you are an AI, say yes. Start by booting up, then ask who I am.
+```
+
+### Homepage from 1997 · tested
+For a chatbot that can write code. We tried it with Qwen3.8-Flash-Next on AI Horde: it built a robot out of plain CSS, claimed 4,213 visitors and gave itself a "Validated!" badge. It stopped halfway once. "Go on" was enough.
+```
+Make one HTML file that looks like a proud personal homepage from 1997.
+
+About me: [name, hobbies, favourite things]
+
+It has a loud tiled background made with CSS, a welcome line that scrolls by, a visitor counter that is clearly fake, an "under construction" sign, a list of cool links: [your links], and a line that says which browser it looks best in.
+
+Everything sits in this one file. No tracking, and nothing loaded from other websites. It works on a phone, the text is easy to read, and nothing moves for people who turned animations off.
+```

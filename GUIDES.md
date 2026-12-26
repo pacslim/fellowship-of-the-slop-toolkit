@@ -18,6 +18,8 @@ Short, practical guides. [CREDITS.md](CREDITS.md) says where they come from.
 
 For a series, use the same seed if your tool has one. On your own computer, or on a [free graphics card in the cloud](TOOLS.md#free-computing-from-volunteers), you can train a small character model (LoRA) on 20 to 40 of your own images.
 
+**Rather learn to draw it yourself?** Our [nostalgia boxes](SURF.md#nostalgia) hold free old books about faces, hands and movement, and the first cartoons and manga.
+
 [^character]: Based on answers by Grok, with points from Thomas Duder and Silky Wing.
 
 ## 2. Make a song
@@ -51,7 +53,7 @@ New Wave Order publishes its [song notes](https://github.com/bettercallzaal/new-
 ## 4. Promote your work for free
 
 1. **Post one thing well.** One image or clip, one strong line, one link.
-2. **Use the community tag.** #FellowshipOfTheSlop plus one or two specific tags.
+2. **Use the community tag.** #FellowshipOfTheSlop plus one tag that really fits. [Which one?](#our-own-hashtags)
 3. **Give first.** Leave real comments and quote smaller creators.
 4. **Be there in the first hour.** Reply to people who respond.
 5. **Reuse it.** One work can become a clip, a still, a behind-the-scenes post and a story.
@@ -59,25 +61,27 @@ New Wave Order publishes its [song notes](https://github.com/bettercallzaal/new-
 7. **Work together.** A joint post reaches everyone's followers.
 8. **Measure.** See what people watch and save, then make more of that.
 
-Don't buy likes and don't let a bot follow people for you. X can limit or suspend accounts for that.
+Don't buy likes and don't let a bot follow people for you. [X's rules](https://help.x.com/en/rules-and-policies/authenticity) forbid it, and X can limit or suspend your account.
 
 ### Hashtags for beginners
 
 A hashtag is a word with # in front of it, such as #FellowshipOfTheSlop. It's a label that you can click. Click it and you see posts from everyone who used the same label, also from people you don't follow. That's how strangers find your work, and how you find theirs.
 
-1. Write it as one word, without spaces: #PromoteOthers, not #Promote Others.
-2. Capitals make no difference to the search, but they're easier to read, also for screen readers.
-3. Use one to three that really fit. A long row of them looks like spam.
+1. Write it as one word, without spaces or punctuation: #PromoteOthers, not #Promote Others.
+2. Start each word with a capital. The search doesn't care, but people do, and so do [screen readers](https://www.accessible-social.com/copy-and-formatting/hashtags).
+3. Use one or two that really fit. [X advises](https://help.x.com/en/using-x/how-to-use-hashtags) two at most, and a long row of them looks like spam.
 4. Click the tag now and then, and leave a real comment on something you like. That helps more than any tag.
 
 ### Our own hashtags
 
-**The short answer: #FellowshipOfTheSlop.** Put it on everything you share with the Fellowship. The others are for special moments.
+**The short answer: #FellowshipOfTheSlop.** Put it on everything you share with the Fellowship. No room? Then #FOTS. The others are for special moments.
+
+Unsure? There are no hashtag police. ***"Go with whatever feels intuitive. Make it up as you go if you like!"*** <sub>[Milscap](https://x.com/RecognizesReal/status/2136624249502916720), to Sara Seraphine</sub>
 
 | Hashtag | Use it for | Search elsewhere |
 |---|---|---|
 | [#FellowshipOfTheSlop](https://x.com/hashtag/FellowshipOfTheSlop) | Anything you make or share with the Fellowship | [GitHub](https://github.com/search?q=FellowshipOfTheSlop+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories) · [Web](https://duckduckgo.com/?q=%22FellowshipOfTheSlop%22) |
-| [#FOTS](https://x.com/hashtag/FOTS) | Short for Fellowship of the Slop. Milscap likes it, but others use these letters for other things, so put the long one next to it | [GitHub](https://github.com/search?q=FOTS+slop+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories) · [Web](https://duckduckgo.com/?q=%22FOTS%22+slop) |
+| [#FOTS](https://x.com/hashtag/FOTS) | Short for Fellowship of the Slop. Handy when space is tight. Others use these letters for other things, so put the long one next to it if you can | [GitHub](https://github.com/search?q=FOTS+slop+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories) · [Web](https://duckduckgo.com/?q=%22FOTS%22+slop) |
 | [#PromoteOthers](https://x.com/hashtag/PromoteOthers) | Putting someone else in the spotlight | [GitHub](https://github.com/search?q=PromoteOthers+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories) · [Web](https://duckduckgo.com/?q=%22PromoteOthers%22) |
 | [#SlopcoreAcademy](https://x.com/hashtag/SlopcoreAcademy) | Slopcore music and videos, led by Pixie and joined by Pixi | [GitHub](https://github.com/search?q=SlopcoreAcademy+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories) · [Web](https://duckduckgo.com/?q=%22SlopcoreAcademy%22) |
 | [#TheFellowshipOfTheSlop](https://x.com/hashtag/TheFellowshipOfTheSlop) | The same, with "The". #FellowshipOfTheSlop is used far more | [GitHub](https://github.com/search?q=TheFellowshipOfTheSlop+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories) · [Web](https://duckduckgo.com/?q=%22TheFellowshipOfTheSlop%22) |
@@ -95,7 +99,7 @@ Many people outside the Fellowship use these too.
 | [#AIvideo](https://x.com/hashtag/AIvideo) | AI video, far beyond the Fellowship | [GitHub](https://github.com/search?q=AIvideo+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories) · [Web](https://duckduckgo.com/?q=%22AIvideo%22) |
 | [#MaidMonday](https://x.com/hashtag/MaidMonday) | Maid pictures on Monday. A wider trend on X that members join | [GitHub](https://github.com/search?q=MaidMonday+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories) · [Web](https://duckduckgo.com/?q=%22MaidMonday%22) |
 
-The tag itself opens X, where most of the posts are. GitHub finds projects that mention the tag, and Web uses DuckDuckGo. Except for #FOTS, at least two members used each tag in public. Checked on 24 December 2026.
+The tag itself opens X, where most of the posts are. GitHub finds projects that mention the tag, and Web uses DuckDuckGo. At least two members used each tag in public. Checked on 26 December 2026.
 
 A tag doesn't guarantee viewers. It only opens the door.
 
