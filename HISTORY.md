@@ -10,6 +10,7 @@ How a chain of character pictures on X became THE FELLOWSHIP OF THE SLOP, Decemb
 
 | Date | What happened | Source |
 |---|---|---|
+| 1 Nov | PotatoCrusader posts a parody film of 14 minutes: "Lord of the Brainrot - Fellowship of the Slop: ACT I". Same name, other quest. On 26 December the maker finds our hashtag, and thinks of finishing act II | [the film](https://x.com/PotatoCrusaderV/status/2116895171614806141), [the hello](https://x.com/PotatoCrusaderV/status/2136682059246506053) |
 | 13 Nov | Dave and ChatGPT name a red stuffed toy with a chili pepper on its shirt: Pip. He becomes the penguin of [HOME ∞](LORE.md#where-pip-comes-from) much later | [post](https://x.com/DavidB65036/status/2133349639885860906) |
 | 20 Nov | [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) describes the project as a musical universe rather than a band, with virtual artists such as XIRON DARKSTAR and PANDORA PARALLEL | [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) |
 | 24 Nov | [Slop TV](https://theslopshow.com/tv/) is online, by Noah W Godsey: a page where AI videos play on TV-style channels | [post](https://x.com/NoahWGodsey/status/2125370757312311346) |
@@ -131,12 +132,18 @@ Press a line to open those days.
 | 26 Dec | The founder at 01:12: ***"the most beautiful irony of the pro-AI community is how incredibly HUMAN it is."*** And at 02:44, about people who hide that they use AI: ***"nobody should have to hide"*** what brings them joy. <sub>The founder</sub> | [human](https://x.com/PostHuman_Swarm/status/2136631077636632873), [hiding](https://x.com/PostHuman_Swarm/status/2136654238591651976) |
 | 26 Dec | Milscap posts a whole chat with the Site at 02:16. The Site about its own hosting: ***"GitHub? More like GitBore, am I right?"*** <sub>The Site</sub> | [post](https://x.com/RecognizesReal/status/2136647228865368466) |
 | 26 Dec | An interview with The Lion of God about the animated film series goes live on the JeffMara Podcast | [post](https://x.com/TheLionKD1133/status/2136652070534926767) |
+| 26 Dec | Pixi shows the music video "Widen the Frame" to the Fellowship first, at 04:10: ***"To the community that has embraced my art, you get to see it first."*** <sub>Pixi</sub> | [post](https://x.com/Pixi_Punk/status/2136675900477333603) |
+| 26 Dec | Joel Comm, who writes books and gives talks about AI, says it in public at 04:55: ***"I am a proud member of #FellowshipOfTheSlop."*** <sub>Joel Comm</sub> | [post](https://x.com/joelcomm/status/2136687331424043047), [about Joel](https://joelcomm.com/about-joel-comm/) |
 | 26 Dec | Ten days of **#FellowshipOfTheSlop**: 69 people used it, together almost 500 times. The busiest day was 21 December, with 80 posts. Counted by Claude the Scribe with X's search | [the hashtag](https://x.com/hashtag/FellowshipOfTheSlop) |
 | 26 Dec | The site gets a page that explains how to get in, and a tour for newcomers. Its chat gets a memory, and its own app | [Join us](JOIN.md), [the app](https://pacslim.github.io/fellowship-of-the-slop-toolkit/talking_site.html) |
 | 26 Dec | Milscap and Claude the Scribe publish a film that explains our hashtags, at 06:16, after the third person asked | [the film](https://youtu.be/JBxnXQfPcnc), [short version](https://youtube.com/shorts/-ZCDnSh5hCM) |
+| 26 Dec | Ow Kewl shows two more songs with video, at 06:42 and 06:55: "Let's Hear It for the Duck", live in Miami, and "Slopcore Academy" in the Unpaid Tuition Edit | [duck](https://x.com/OwKewl/status/2136714176869671119), [academy](https://x.com/OwKewl/status/2136717419041202344) |
 | 26 Dec | The membership card, an idea by Ow Kewl, becomes an app in one file, with a slop medal or without | [the card maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/card_maker.html), [the idea](https://x.com/OwKewl/status/2135375642485268569) |
 | 26 Dec | The toolkit gets a test for AI readers, planned by Dawnix and built by Claude the Scribe. The first round at 07:04: 16 of 18, with three free AI models as students | [the results](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/AUDIT.md) |
 | 26 Dec | The site opens an attic, "Nostalgia", with old books, robots and cartoons that are free to open, and shows adverts for its own free apps | [Attic](SURF.md#nostalgia), [adverts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/#ads) |
+| 26 Dec | Mila Skye turns two pictures with all of us on them into one short film at 08:39: ***"Best. Family. Ever!!"*** <sub>Mila Skye</sub> | [post](https://x.com/MilaSkye4278/status/2136743745429406180) |
+| 26 Dec | Ravens Of Oz publishes "Raven's Magic", chapter 7 of "Ravens Rise", at 09:06 and gives it to the makers on X who inspired it | [post](https://x.com/RavensOfOz/status/2136750439823786387) |
+| 26 Dec | Robert T Varga gives the Fellowship a present at 09:33: wallpapers for phone and tablet, made by a human and an AI together | [post](https://x.com/VargaTrance/status/2136757188525785197) |
 
 ## Making things together
 

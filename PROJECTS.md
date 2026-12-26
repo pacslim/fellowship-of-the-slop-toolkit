@@ -42,9 +42,11 @@ All lists run from A to Z, so nobody stands above anybody else. A, An and The do
 | [Doughnuts in November](https://x.com/DoughnutsinNov) | [@DoughnutsinNov](https://x.com/DoughnutsinNov) | Series about El Diablo. Season one is on YouTube, with a 36-minute Slopmass special. |
 | [Galactic Kitten Force](https://x.com/Geza_belle/status/2134451791672848816) | [@Geza_belle](https://x.com/Geza_belle) | Space kittens in short animated episodes. |
 | [NPC: is this a simulation?](https://x.com/pixieofficially/status/2135018976623329418) | Pixie, [@pixieofficially](https://x.com/pixieofficially) | Music video made with Grok and HeyGen. |
+| [Ravens Rise](https://x.com/RavensOfOz/status/2136750439823786387) | Ravens Of Oz, [@RavensOfOz](https://x.com/RavensOfOz) | A story in chapters, on video. Chapter 7, "Raven's Magic", is for the makers on X who inspired it. |
 | [Slop Park](https://www.youtube.com/watch?v=5Pe3hMB7E_0) | Mandelduck Studios, [@MandelDuck](https://x.com/MandelDuck) | Short AI comedy episodes that poke fun at tech and Hollywood. |
 | [The Slop Show](https://theslopshow.com) | Noah W Godsey, [@NoahWGodsey](https://x.com/NoahWGodsey), as Slopcable Productions | Full-screen player where you vote AI clips up or down. |
 | [Slop TV](https://theslopshow.com/tv/) | Noah W Godsey, [@NoahWGodsey](https://x.com/NoahWGodsey), as Slopcable Productions | TV-style channels with AI video. Paste a link to submit, and a moderator approves it. |
+| [TEMPEST](https://youtu.be/yERpy6xrzgQ) | Epic Fantasy Creator, [@EFGamemaster](https://x.com/EFGamemaster) | Animated series for grown-ups: Frankenstein's Monster washes up on a lost island. The first episode is 39 minutes long. |
 | [Tha Trenchez](https://www.youtube.com/@ThaTrenchez) | Ben Griffin, [@BGriffinCreator](https://x.com/BGriffinCreator) | Dystopian science fiction series by one person. Season one is complete, with a [finale of 37 minutes](https://youtu.be/XcMZH9UrScI). Number 10 of the [Christmas Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175). |
 | [Visions of Posthumanity](https://youtu.be/Tl3WkN_aVy4) | Vernal Root, [@vernalroot](https://x.com/vernalroot) | A distant future in one minute. Eight shots are painted by the maker's own code, four by AI. The maker wrote the score with help from Suno. |
 | [Winter Wonders](https://x.com/SilkyWingAI/status/2134740432081076555) | [@SilkyWingAI](https://x.com/SilkyWingAI) | Winter clips in the making. Other posts by this maker can contain adult work. |
@@ -56,6 +58,7 @@ All lists run from A to Z, so nobody stands above anybody else. A, An and The do
 | [AI artists collab playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE) | Milscap | More than 1,000 videos: AI music, music videos and short films. [How to join](GUIDES.md#8-listen-to-and-join-the-youtube-playlist). |
 | [Digital Legends](https://www.youtube.com/playlist?list=PLLPlhWka4RQ8) | Milscap | Stars who live in screens, holograms and code: Gorillaz, Hatsune Miku, the 2Pac and Michael Jackson holograms, K/DA, PLAVE and more. Most of it is not made with AI: they came first. |
 | [Fellowship Gallery](https://x.com/i/lists/2135037124755730730) | Milscap, [@RecognizesReal](https://x.com/RecognizesReal) | An X feed with only AI makers. |
+| [Wallpapers for the Fellowship](https://x.com/VargaTrance/status/2136757188525785197) | Robert T Varga, [@VargaTrance](https://x.com/VargaTrance) | A rooftop garden and a golden door for your phone, a purple mountain for your tablet. A present, free to grab. |
 | [Weird Science 'N Freakin' Magick](https://www.youtube.com/@pacslim) | Milscap | YouTube channel with AI music videos, original characters and story worlds, including NEON//SYNTAX. |
 
 ## Games
@@ -81,7 +84,7 @@ All lists run from A to Z, so nobody stands above anybody else. A, An and The do
 | [Ballad of a Faded Party Favor](https://suno.com/song/06f619f7-dab5-482e-a02e-3b7550ada19b) | Velvet, [@Stolentimes111](https://x.com/Stolentimes111) | Seven minutes of quiet, haunting folktronica. Number 2 of the [Christmas Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175). |
 | [Buckminster Wellington III](https://x.com/rallokNor/status/2134734076959391861) | [@rallokNor](https://x.com/rallokNor) | Southern rock outlaw anthem, lyrics written by hand in Youngstown. |
 | [Burn It Down](https://aethrmusik.com/track/burn-it-down-5) | [@Faith_Lovecode](https://x.com/Faith_Lovecode), with Flesh Of The Gods | Metal, at [number 14](https://x.com/Faith_Lovecode/status/2135657455765905556) of the AethrMusik metal chart on 23 December. |
-| [Charlie and the Miami Slop Machine](https://youtu.be/LtTh0RX_cpQ) | [@OwKewl](https://x.com/OwKewl) | "Slopcore Is Gonna Get You (Live in Miami)", a Slopmass special on YouTube. |
+| [Charlie and the Miami Slop Machine](https://youtu.be/LtTh0RX_cpQ) | [@OwKewl](https://x.com/OwKewl) | "Slopcore Is Gonna Get You (Live in Miami)", a Slopmass special on YouTube. Their next song is [for the duck](https://x.com/OwKewl/status/2136714176869671119). |
 | [Christmas Biscuit](https://x.com/TheTetsuoTwins/status/2136504095091433916) | The Tetsuo Twins, [@TheTetsuoTwins](https://x.com/TheTetsuoTwins) | Pop funk meets gospel, as a music video. Santa gets a biscuit. |
 | [Christmas Karen](https://www.youtube.com/watch?v=HiSoL6X_pcI) | Purple Wisdom, [@Purple_Wisdom_X](https://x.com/Purple_Wisdom_X) | Slopmass video by Masokist, the music duo from [Agents of Masokist](LORE.md#agents-of-masokist-by-purple-wisdom). Number 7 of the [Christmas Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175). |
 | [Corvain Records](https://x.com/cyrene_corvain) | Cyrene Corvain, [@cyrene_corvain](https://x.com/cyrene_corvain) | Dark carnival music. |
@@ -114,6 +117,7 @@ All lists run from A to Z, so nobody stands above anybody else. A, An and The do
 | [Where the Road Becomes the Sky](https://suno.com/album/caa06040-0880-43b1-a774-6ce83fdb9a7b) | Adam Howe, [@DjLaunchpad](https://x.com/DjLaunchpad) | Album of psychedelic blues and prog rock. [Announcement](https://x.com/DjLaunchpad/status/2135495195521421707). |
 | [Who Is Looking? (The Observer Effect)](https://x.com/Unhinginger/status/2135633577400230316) | Caps NL, [@CAPS_NL](https://x.com/CAPS_NL), and [@OwKewl](https://x.com/OwKewl) | Music video. Mastering and visuals by Ginger Unleashed, [@Unhinginger](https://x.com/Unhinginger). |
 | [Wicked Phonk Ritual](https://youtu.be/cXesZZL6F30) | Acidsmooth, [@Acidsmooth](https://x.com/Acidsmooth) | Psychedelic horrorcore phonk with AcidFool the jester. Number 9 of the [Christmas Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175). |
+| [Widen the Frame](https://x.com/Pixi_Punk/status/2136675900477333603) | Pixi, [@Pixi_Punk](https://x.com/Pixi_Punk) | Music video about looking through somebody else's eyes. The Fellowship saw it first. |
 | [Zeal Without Apology](https://x.com/RabbiS37558/status/2134436336295653798) | Rabbi Shank, [@RabbiS37558](https://x.com/RabbiS37558) | Death metal funk inspired by the Torah. Number 8 of the [Christmas Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175). |
 
 ## Shows, notes and writing

@@ -1,6 +1,6 @@
 # The fellowz
 
-191 people who make music, pictures, films, games, books and trouble with AI, from A to Z.
+194 people who make music, pictures, films, games, books and trouble with AI, from A to Z.
 
 One in three posts with our hashtag gets no answer at all.[^third] You can fix that in ten seconds: press the button, look at what somebody made, and say something kind. That's the whole [side quest](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md#help-the-fellowship).
 
@@ -57,7 +57,7 @@ One in three posts with our hashtag gets no answer at all.[^third] You can fix t
 | **Emberly**, [@DorisKluin](https://x.com/DorisKluin) | Lyrics and art, for friends of the cucumber |
 | **Emery G Wilson**, [@Shadoweir](https://x.com/Shadoweir) | DemonAni: crazy things, in myriad ways |
 | **energy is currency**, [@ozone2016](https://x.com/ozone2016) | Builds with the sun, on a farm on a volcano |
-| **Epic Fantasy Creator**, [@EFGamemaster](https://x.com/EFGamemaster) | Epic fantasy, what else |
+| **Epic Fantasy Creator**, [@EFGamemaster](https://x.com/EFGamemaster) | Epic fantasy, what else? [TEMPEST](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#tv-and-video) |
 | **Fade to Dust**, [@FadetoDustAi](https://x.com/FadetoDustAi) | Rock with human lyrics, and the [AI Multiverse](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#ai-multiverse-by-fade-to-dust) |
 | **Faith L.C.**, [@Faith_Lovecode](https://x.com/Faith_Lovecode) | Heavy riffs, real emotions |
 | **FansofGroklet**, [@ParodyGroklet](https://x.com/ParodyGroklet) | The fan club of Groklet, the goblin |
@@ -90,6 +90,7 @@ One in three posts with our hashtag gets no answer at all.[^third] You can fix t
 | **jeffmcgee**, [@jeffmcgee](https://x.com/jeffmcgee) | Builds things with AI |
 | **Jenni James**, [@Snailtrail_girl](https://x.com/Snailtrail_girl) | Poetry and side-eyes. 18+ |
 | **Jim Walters**, [@watson_jam2](https://x.com/watson_jam2) | Tired, but here |
+| **Joel Comm**, [@joelcomm](https://x.com/joelcomm) | Writes books and gives talks about AI. "Welcome to my world" |
 | **Joshua aka J.A.H**, [@Renkasha](https://x.com/Renkasha) | Songs, and [Macho Santa](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-great-muffin-war-by-milscap-and-dawnix) with the snowball gun |
 | **K Dobb**, [@KDobb_Music](https://x.com/KDobb_Music) | AI music with real lyrics |
 | **Kaiju-Link**, [@RhazOhma](https://x.com/RhazOhma) | Reads from the cursed Book of Karen |
@@ -104,9 +105,11 @@ One in three posts with our hashtag gets no answer at all.[^third] You can fix t
 | **Lucky Mouse**, [@LuckyMouse420](https://x.com/LuckyMouse420) | Characters, prompts, songs and fun little experiments |
 | **Ludwig van Artifacl**, [@LudwigVArtifacl](https://x.com/LudwigVArtifacl) | Hymns to Eros, with a machine as the choir |
 | **Luna Valentina**, [@CodeOfLuna](https://x.com/CodeOfLuna) | Builds worlds with an AI, and was second with [our hashtag](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md#the-first-words) |
+| **Lyrical Absinthe**, [@LyricalAbsinthe](https://x.com/LyricalAbsinthe) | Songs with Suno. "Take nothing seriously, especially not yourself" |
 | **MachineDead**, [@Machin3D3AD](https://x.com/Machin3D3AD) | "asdfhjkl", says the profile. We agree |
 | **Master Pounce**, [@MasterPounce](https://x.com/MasterPounce) | Doesn't need your dating site, thank you |
 | **MEGATRONA**, [@megatronagaming](https://x.com/megatronagaming) | Games are cinema, and here is the proof |
+| **Meloni**, [@Meloni_music](https://x.com/Meloni_music) | Proud supporter, and one half of [Crushing Pressure](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/collabs.md#made-together) |
 | **Memories from the Multiverse**, [@Resoritu](https://x.com/Resoritu) | All mysterious and stuff |
 | **metsofny**, [@metsofny](https://x.com/metsofny) | Oddball songs and clay films |
 | **Midnight Chill**, [@midnightchill17](https://x.com/midnightchill17) | EDM. Unity through music |
@@ -132,7 +135,7 @@ One in three posts with our hashtag gets no answer at all.[^third] You can fix t
 | **Paul Boyer**, [@PaulRonaldBoyer](https://x.com/PaulRonaldBoyer) | Shameless generative artist |
 | **Pearly from Asongfor**, [@asongforcom](https://x.com/asongforcom) | Songs as a present, with your name in them |
 | **Peter Truax**, [@peter_truax](https://x.com/peter_truax) | Writes books in a crazy world |
-| **Pixi**, [@Pixi_Punk](https://x.com/Pixi_Punk) | "Hi. I'm new here." Makes music too |
+| **Pixi**, [@Pixi_Punk](https://x.com/Pixi_Punk) | "Hi. I'm new here." Makes music too, like [Widen the Frame](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#music) |
 | **Pixie**, [@pixieofficially](https://x.com/pixieofficially) | Glitch, Y2K and metal, and Slopcore Academy |
 | **Post-Human Swarm**, [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) | The founder. Music, mythology and [all of this](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md#15-december-the-birth) |
 | **PreacherTobe**, [@MolonNukei](https://x.com/MolonNukei) | Made a website, because you can just do things |
@@ -142,14 +145,14 @@ One in three posts with our hashtag gets no answer at all.[^third] You can fix t
 | **Pros & Cons The Game**, [@prosandcons_gg](https://x.com/prosandcons_gg) | A game with an AI as apprentice. His name is Jerry |
 | **PurpleDraGoth**, [@PurpleDraGoth](https://x.com/PurpleDraGoth) | Plays games, and lets an AI help with the drawing |
 | **RabbitWatts**, [@PleistosceneLyf](https://x.com/PleistosceneLyf) | Music, kooky games and apps |
-| **Ravens Of Oz**, [@RavensOfOz](https://x.com/RavensOfOz) | Learns, and helps whoever comes next |
+| **Ravens Of Oz**, [@RavensOfOz](https://x.com/RavensOfOz) | Learns, and helps whoever comes next. Tells [Ravens Rise](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#tv-and-video) in chapters |
 | **red_ladyjayne**, [@jayne_RLJ](https://x.com/jayne_RLJ) | AI art, and music with Suno |
 | **Reila Circus**, [@ReilaCircus](https://x.com/ReilaCircus) | A circus full of songs |
 | **RetroSnackBar**, [@RetroSnackBar](https://x.com/RetroSnackBar) | Keeps it a mystery, and possibly snacks |
 | **Rich Williams**, [@engineerforai](https://x.com/engineerforai) | Hacker since the bulletin boards of the eighties |
 | **Rin Tanahata**, [@Rin0888](https://x.com/Rin0888) | Songs, games and three cats |
 | **rinalin**, [@rinalin48650156](https://x.com/rinalin48650156) | Music scout. Made the first picture, ["GET IN LOSER"](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md#15-december-the-birth) |
-| **Robert T Varga**, [@VargaTrance](https://x.com/VargaTrance) | Trance, and a map of the troll caves of Ignoria |
+| **Robert T Varga**, [@VargaTrance](https://x.com/VargaTrance) | Trance, a map of the troll caves of Ignoria, and [wallpapers](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#playlists-and-galleries) as a present |
 | **Ron Kollar**, [@rallokNor](https://x.com/rallokNor) | Writes every lyric. [Last One?](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#music) is one of them |
 | **The Rose Codex**, [@rosegothicart](https://x.com/rosegothicart) | Poems and songs with a gothic heart |
 | **Ryan Molina**, [@ThatRyanMolina](https://x.com/ThatRyanMolina) | Silly indie games. Totally insane, by their own account |

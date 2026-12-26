@@ -36,7 +36,9 @@ Before there were muffins, there was funk. On 8 December [Ow Kewl](https://x.com
 
 Two weeks later there was a security breach. iNSo got into the lab and came out with "Quack Attack", a track by three moonlighting ducks. Ow Kewl wasn't even angry: ***"Someone takes a little piece of your imagination and runs wild with it."*** <sub>Ow Kewl</sub> The same ducks later say there are [no muffins, only holograms](#the-great-muffin-war-by-milscap-and-dawnix).
 
-🖼️ [Quack Attack, by iNSo](https://x.com/OwKewl/status/2135748544162144517)
+Then the ducks got themselves a school. Professor Duck, ***"Master of Funk. Doctor of Bass."***, now teaches at Slopcore Academy. Nobody pays tuition, and there is one house rule: ***"WE DON'T SLOP THE DRUMS."*** That same morning Charlie and the Miami Slop Machine play a song for a duck. Maybe the professor, maybe his student: ***"He's yellow. He's mellow. One hell of a funky little fellow."*** <sub>Ow Kewl</sub>
+
+🖼️ [Quack Attack, by iNSo](https://x.com/OwKewl/status/2135748544162144517) · [Slopcore Academy, by Professor Duck](https://x.com/OwKewl/status/2136717419041202344) · [Let's Hear It for the Duck](https://x.com/OwKewl/status/2136714176869671119)
 
 [^duck]: The oldest duck we know of, a week older than the Fellowship. All the firsts, with sources: [The first words](HISTORY.md#the-first-words).
 [^taco]: Before this one came many others. The oldest public taco is from 15 December, a Taco Tuesday, not four hours before the Fellowship was born. See [The first words](HISTORY.md#the-first-words).

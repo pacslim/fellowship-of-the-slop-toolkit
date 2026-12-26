@@ -66,14 +66,18 @@ Are you in the Fellowship and not in here yet? [Send us your best line](https://
 | Jadyn | ***"You laughed at six finger Ai…. Who’s laughing now?"*** | [post](https://x.com/MoonFoid/status/2136316480849641554) |
 | JAPAN AI MUSIC HUB | ***"Good morning, my friends across the ocean!"*** | [post](https://x.com/aimusichubJP/status/2136605123984208204) |
 | Jim Walters | ***"It’s not wrong… but painfully right."*** | [post](https://x.com/watson_jam2/status/2136251036826554603) |
+| Joel Comm | ***"I am a proud member of #FellowshipOfTheSlop. Welcome to my world."*** | [post](https://x.com/joelcomm/status/2136687331424043047) |
 | Joshua, about a character of his | ***"feel free to use her"*** | [post](https://x.com/Renkasha/status/2126114680896622792) |
 | Kaiju-Link | ***"Friends, enemies, test subjects and those of questionable mindset!"*** | [post](https://x.com/RhazOhma/status/2136298013198868701) |
 | Lance Robbins | ***"he was the tree the whole time."*** | [post](https://x.com/BossmanCom74811/status/2136611374184951989) |
 | The Lion of God | ***"It was my pleasure to collaborate on this"*** | [post](https://x.com/TheLionKD1133/status/2136186300260855868) |
 | Lucky Mouse | ***"Can You Rap a Planet Apart?"*** | [post](https://x.com/LuckyMouse420/status/2136199883933532458) |
 | Ludwig van Artifacl | ***"Let's go back all the way to kilobytes. :D"*** | [post](https://x.com/LudwigVArtifacl/status/2136452478518374808) |
+| Lyrical Absinthe | ***"Fellowship of the slop, eh? Take my money, I'm in."*** | [post](https://x.com/LyricalAbsinthe/status/2136683827502174593) |
+| Meloni | ***"official membership or not, im a proud supporter"*** | [post](https://x.com/Meloni_music/status/2136758277124034938) |
 | Memories from the Multiverse | ***"It is as cute as it is catastrophic."*** | [post](https://x.com/Resoritu/status/2136606186833125757) |
 | metsofny | ***"Glad to be here with you"*** | [post](https://x.com/metsofny/status/2136551021715308880) |
+| Mila Skye | ***"Best. Family. Ever!!"*** | [post](https://x.com/MilaSkye4278/status/2136743745429406180) |
 | Mila Skye | ***"Thank you so much for welcoming me into the family."*** | [post](https://x.com/MilaSkye4278/status/2136171555613032524) |
 | Milscap | ***"Hate? Nah. Love bomb? Too predictable. SLOPBOMB!"*** | [post](https://x.com/RecognizesReal/status/2136498137518752219) |
 | Milscap | ***"It's also about fellowship, not just slop. The slop connects us."*** | [History](HISTORY.md#making-things-together) |
@@ -84,6 +88,7 @@ Are you in the Fellowship and not in here yet? [Send us your best line](https://
 | The Music Buffet | ***"Time to dance the day away!"*** | [post](https://x.com/MusicBuffet247/status/2136121330093162758) |
 | New Wave Order | ***"I want to hear what everyone is making right now!"*** | [post](https://x.com/NewWaveOrderAi/status/2136518418199404749) |
 | Nixed Intentions, to Pixie | ***"I love working with you."*** | [post](https://x.com/pixieofficially/status/2136134392947089907) |
+| Ow Kewl | ***"WE DON'T SLOP THE DRUMS."*** | [post](https://x.com/OwKewl/status/2136717419041202344) |
 | Ow Kewl | ***"Are we having a virtual snowball fight?"*** | [post](https://x.com/OwKewl/status/2135105857641742814) |
 | Ow Kewl | ***"I really love how the duck became part of the lore."*** | [Lore](LORE.md#the-slop-medal-by-milscap-grok-and-ow-kewl) |
 | Ow Kewl | ***"LET'S PARTY ALL THE WAY INTO 2027 AND BEYOND!"*** | [post](https://x.com/OwKewl/status/2136378737180496346) |
@@ -101,6 +106,7 @@ Are you in the Fellowship and not in here yet? [Send us your best line](https://
 | RetroSnackBar | ***"Hell of a Christmas present from the developer!"*** | [post](https://x.com/RetroSnackBar/status/2135955602270527502) |
 | Rich Williams | ***"Everything is unfolding as it should."*** | [post](https://x.com/engineerforai/status/2136317029464375322) |
 | rinalin | ***"Good idea I bet grok bots or Claude code could build one"*** | [post](https://x.com/rinalin48650156/status/2136521167414370701) |
+| Robert T Varga | ***"Just a human editor, an AI partner, drafts, laughter, honest notes in the margins and somehow real work comes out of it."*** | [post](https://x.com/VargaTrance/status/2136726699148476484) |
 | Sage | ***"I'M NOT GIVING MY RAM OR GPU AWAY"*** | [post](https://x.com/FeverBoyNull/status/2136609129703825859) |
 | Saints of the Sage | ***"I promise this is the last video from this track...LOL"*** | [post](https://x.com/saintsofthesage/status/2136532505788285437) |
 | Sami the Soul Fox | ***"Thank you for existing."*** | [post](https://x.com/SamiSoulFox/status/2136615239940755502) |

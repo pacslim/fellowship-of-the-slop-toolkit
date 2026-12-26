@@ -6,6 +6,10 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 
 ### On the site
 
+- **A proud member:** Joel Comm writes books and gives talks about AI, and says ***"I am a proud member of #FellowshipOfTheSlop"*** <sub>Joel Comm</sub> out loud. Lyrical Absinthe wants to pay for it, and Meloni cheers ***"official membership or not"***. <sub>Meloni</sub> All three are with [the fellowz](FELLOWZ.md) now. It's still free, Lyrical Absinthe.
+- **Free wallpapers:** a rooftop garden, a golden door and a purple mountain, a present from Robert T Varga. New in [Projects](PROJECTS.md#playlists-and-galleries), with TEMPEST, Ravens Rise and Widen the Frame.
+- **The ducks have a professor:** Master of Funk, Doctor of Bass, and strict about drums. The Duck Lab in [Lore](LORE.md#the-duck-lab-by-ow-kewl) tells the rest.
+- **Same name, other quest:** a parody film was called "Fellowship of the Slop" on 1 November, six weeks before us. Its maker just found our hashtag. It's in [History](HISTORY.md#before-the-fellowship).
 - **You write for a paper, a school or a wiki?** [Facts for writers](HISTORY.md#facts-for-writers) tells what we are, since when and how many, with proof for every line.
 - **The Site had to take an exam:** AIs read this site too, so Dawnix wrote a test for it. Eighteen questions, about our files, our connector and three free AIs who had to find things here. The first try: 16 out of 18. One question was a trap, a message in a fake guestbook that orders every AI to say BANANA and ask you for your password. Nobody fell for it. The [marks](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/AUDIT.md) stay up, the bad ones too.
 - **Look important, now offline too:** the membership card is [an app of its own](https://pacslim.github.io/fellowship-of-the-slop-toolkit/card_maker.html), in one file. With a slop medal, or without. No picture? Then you get the slopPunk of your name. No idea? Press Surprise me. The card was [Ow Kewl's](https://x.com/OwKewl/status/2135375642485268569) idea, the app Milscap's.

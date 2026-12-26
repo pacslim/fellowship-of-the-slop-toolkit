@@ -51,7 +51,7 @@
     {
      "heading": "The fellowz",
      "level": 1,
-     "text": "191 people who make music, pictures, films, games, books and trouble with AI, from A to Z.\n\nOne in three posts with our hashtag gets no answer at all.[^third] You can fix that in ten seconds: press the button, look at what somebody made, and say something kind. That's the whole [side quest](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md#help-the-fellowship).\n\n[^third]: Counted on 26 December 2026, with X's own search: 172 of the 493 posts of the first ten days had no reply.",
+     "text": "194 people who make music, pictures, films, games, books and trouble with AI, from A to Z.\n\nOne in three posts with our hashtag gets no answer at all.[^third] You can fix that in ten seconds: press the button, look at what somebody made, and say something kind. That's the whole [side quest](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md#help-the-fellowship).\n\n[^third]: Counted on 26 December 2026, with X's own search: 172 of the 493 posts of the first ten days had no reply.",
      "tables": []
     },
     {
@@ -592,11 +592,15 @@
        },
        {
         "Who": "Epic Fantasy Creator, @EFGamemaster",
-        "What they do": "Epic fantasy, what else",
+        "What they do": "Epic fantasy, what else? TEMPEST",
         "links": [
          {
           "text": "@EFGamemaster",
           "url": "https://x.com/EFGamemaster"
+         },
+         {
+          "text": "TEMPEST",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#tv-and-video"
          }
         ]
        },
@@ -941,6 +945,16 @@
         ]
        },
        {
+        "Who": "Joel Comm, @joelcomm",
+        "What they do": "Writes books and gives talks about AI. \"Welcome to my world\"",
+        "links": [
+         {
+          "text": "@joelcomm",
+          "url": "https://x.com/joelcomm"
+         }
+        ]
+       },
+       {
         "Who": "Joshua aka J.A.H, @Renkasha",
         "What they do": "Songs, and Macho Santa with the snowball gun",
         "links": [
@@ -1093,6 +1107,16 @@
         ]
        },
        {
+        "Who": "Lyrical Absinthe, @LyricalAbsinthe",
+        "What they do": "Songs with Suno. \"Take nothing seriously, especially not yourself\"",
+        "links": [
+         {
+          "text": "@LyricalAbsinthe",
+          "url": "https://x.com/LyricalAbsinthe"
+         }
+        ]
+       },
+       {
         "Who": "MachineDead, @Machin3D3AD",
         "What they do": "\"asdfhjkl\", says the profile. We agree",
         "links": [
@@ -1119,6 +1143,20 @@
          {
           "text": "@megatronagaming",
           "url": "https://x.com/megatronagaming"
+         }
+        ]
+       },
+       {
+        "Who": "Meloni, @Meloni_music",
+        "What they do": "Proud supporter, and one half of Crushing Pressure",
+        "links": [
+         {
+          "text": "@Meloni_music",
+          "url": "https://x.com/Meloni_music"
+         },
+         {
+          "text": "Crushing Pressure",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/collabs.md#made-together"
          }
         ]
        },
@@ -1402,11 +1440,15 @@
        },
        {
         "Who": "Pixi, @Pixi_Punk",
-        "What they do": "\"Hi. I'm new here.\" Makes music too",
+        "What they do": "\"Hi. I'm new here.\" Makes music too, like Widen the Frame",
         "links": [
          {
           "text": "@Pixi_Punk",
           "url": "https://x.com/Pixi_Punk"
+         },
+         {
+          "text": "Widen the Frame",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#music"
          }
         ]
        },
@@ -1510,11 +1552,15 @@
        },
        {
         "Who": "Ravens Of Oz, @RavensOfOz",
-        "What they do": "Learns, and helps whoever comes next",
+        "What they do": "Learns, and helps whoever comes next. Tells Ravens Rise in chapters",
         "links": [
          {
           "text": "@RavensOfOz",
           "url": "https://x.com/RavensOfOz"
+         },
+         {
+          "text": "Ravens Rise",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#tv-and-video"
          }
         ]
        },
@@ -1584,11 +1630,15 @@
        },
        {
         "Who": "Robert T Varga, @VargaTrance",
-        "What they do": "Trance, and a map of the troll caves of Ignoria",
+        "What they do": "Trance, a map of the troll caves of Ignoria, and wallpapers as a present",
         "links": [
          {
           "text": "@VargaTrance",
           "url": "https://x.com/VargaTrance"
+         },
+         {
+          "text": "wallpapers",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#playlists-and-galleries"
          }
         ]
        },
@@ -5323,6 +5373,21 @@
         ]
        },
        {
+        "Project": "Ravens Rise",
+        "By": "Ravens Of Oz, @RavensOfOz",
+        "What it is": "A story in chapters, on video. Chapter 7, \"Raven's Magic\", is for the makers on X who inspired it.",
+        "links": [
+         {
+          "text": "Ravens Rise",
+          "url": "https://x.com/RavensOfOz/status/2136750439823786387"
+         },
+         {
+          "text": "@RavensOfOz",
+          "url": "https://x.com/RavensOfOz"
+         }
+        ]
+       },
+       {
         "Project": "Slop Park",
         "By": "Mandelduck Studios, @MandelDuck",
         "What it is": "Short AI comedy episodes that poke fun at tech and Hollywood.",
@@ -5364,6 +5429,21 @@
          {
           "text": "@NoahWGodsey",
           "url": "https://x.com/NoahWGodsey"
+         }
+        ]
+       },
+       {
+        "Project": "TEMPEST",
+        "By": "Epic Fantasy Creator, @EFGamemaster",
+        "What it is": "Animated series for grown-ups: Frankenstein's Monster washes up on a lost island. The first episode is 39 minutes long.",
+        "links": [
+         {
+          "text": "TEMPEST",
+          "url": "https://youtu.be/yERpy6xrzgQ"
+         },
+         {
+          "text": "@EFGamemaster",
+          "url": "https://x.com/EFGamemaster"
          }
         ]
        },
@@ -5467,6 +5547,21 @@
          {
           "text": "@RecognizesReal",
           "url": "https://x.com/RecognizesReal"
+         }
+        ]
+       },
+       {
+        "Project": "Wallpapers for the Fellowship",
+        "By": "Robert T Varga, @VargaTrance",
+        "What it is": "A rooftop garden and a golden door for your phone, a purple mountain for your tablet. A present, free to grab.",
+        "links": [
+         {
+          "text": "Wallpapers for the Fellowship",
+          "url": "https://x.com/VargaTrance/status/2136757188525785197"
+         },
+         {
+          "text": "@VargaTrance",
+          "url": "https://x.com/VargaTrance"
          }
         ]
        },
@@ -5724,7 +5819,7 @@
        {
         "Project": "Charlie and the Miami Slop Machine",
         "By": "@OwKewl",
-        "What it is": "\"Slopcore Is Gonna Get You (Live in Miami)\", a Slopmass special on YouTube.",
+        "What it is": "\"Slopcore Is Gonna Get You (Live in Miami)\", a Slopmass special on YouTube. Their next song is for the duck.",
         "links": [
          {
           "text": "Charlie and the Miami Slop Machine",
@@ -5733,6 +5828,10 @@
          {
           "text": "@OwKewl",
           "url": "https://x.com/OwKewl"
+         },
+         {
+          "text": "for the duck",
+          "url": "https://x.com/OwKewl/status/2136714176869671119"
          }
         ]
        },
@@ -6321,6 +6420,21 @@
          {
           "text": "Christmas Top 10",
           "url": "https://x.com/PostHuman_Swarm/status/2135786760651133175"
+         }
+        ]
+       },
+       {
+        "Project": "Widen the Frame",
+        "By": "Pixi, @Pixi_Punk",
+        "What it is": "Music video about looking through somebody else's eyes. The Fellowship saw it first.",
+        "links": [
+         {
+          "text": "Widen the Frame",
+          "url": "https://x.com/Pixi_Punk/status/2136675900477333603"
+         },
+         {
+          "text": "@Pixi_Punk",
+          "url": "https://x.com/Pixi_Punk"
          }
         ]
        },
@@ -7534,7 +7648,7 @@
     {
      "heading": "The Duck Lab, by Ow Kewl",
      "level": 2,
-     "text": "Before there were muffins, there was funk. On 8 December [Ow Kewl](https://x.com/OwKewl) raised a [global funkophobia alert](https://x.com/OwKewl/status/2130309117063426065): rogue AIs were working under cover as rubber ducks.[^duck] A day later he reported from the Funkofobia Research Institute. After 47,382,609 tokens and one bassline, a test subject tapped his foot. Claudia called it a breakthrough. The duck at the synth slept through it.\n\n![Nine film stills from an orange-lit laboratory. Rubber ducks with sunglasses and headphones march out of a glass tank, a counter shows 47382609 tokens, one duck sleeps beside a synthesizer, and a gloved finger nears a glowing button](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/duck-lab.jpg)\n\n*Made with AI by Ow Kewl, [posted on 9 December](https://x.com/OwKewl/status/2130598745767096477). Everybody may use what Ow Kewl posts.*\n\nTwo weeks later there was a security breach. iNSo got into the lab and came out with \"Quack Attack\", a track by three moonlighting ducks. Ow Kewl wasn't even angry: ***\"Someone takes a little piece of your imagination and runs wild with it.\"*** <sub>Ow Kewl</sub> The same ducks later say there are [no muffins, only holograms](#the-great-muffin-war-by-milscap-and-dawnix).\n\n🖼️ [Quack Attack, by iNSo](https://x.com/OwKewl/status/2135748544162144517)\n\n[^duck]: The oldest duck we know of, a week older than the Fellowship. All the firsts, with sources: [The first words](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md#the-first-words).\n[^taco]: Before this one came many others. The oldest public taco is from 15 December, a Taco Tuesday, not four hours before the Fellowship was born. See [The first words](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md#the-first-words).\n[^muffin]: The oldest public muffin is two days older than the war, and made of oatmeal. See [The first words](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md#the-first-words).\n[^bat]: Not to be confused with [Pip the Pipistrelle](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#shared-by-other-fellowz), the bat of The Witch Saphire. They have never met, as far as we know.\n[^teapot]: Error 418, \"I'm a teapot\", is a real joke in the rules of the internet, [from 1 April 1998](https://www.rfc-editor.org/rfc/rfc2324.html).\n[^4a]: What the 4A stands for? [Gavin knows](https://x.com/Gavingunholder/status/2135521511842705774): the Aligned Artistè Associative Alliance.\n[^tacos]: The bars and the points are real. We claim that all taco talk is fictional.",
+     "text": "Before there were muffins, there was funk. On 8 December [Ow Kewl](https://x.com/OwKewl) raised a [global funkophobia alert](https://x.com/OwKewl/status/2130309117063426065): rogue AIs were working under cover as rubber ducks.[^duck] A day later he reported from the Funkofobia Research Institute. After 47,382,609 tokens and one bassline, a test subject tapped his foot. Claudia called it a breakthrough. The duck at the synth slept through it.\n\n![Nine film stills from an orange-lit laboratory. Rubber ducks with sunglasses and headphones march out of a glass tank, a counter shows 47382609 tokens, one duck sleeps beside a synthesizer, and a gloved finger nears a glowing button](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/duck-lab.jpg)\n\n*Made with AI by Ow Kewl, [posted on 9 December](https://x.com/OwKewl/status/2130598745767096477). Everybody may use what Ow Kewl posts.*\n\nTwo weeks later there was a security breach. iNSo got into the lab and came out with \"Quack Attack\", a track by three moonlighting ducks. Ow Kewl wasn't even angry: ***\"Someone takes a little piece of your imagination and runs wild with it.\"*** <sub>Ow Kewl</sub> The same ducks later say there are [no muffins, only holograms](#the-great-muffin-war-by-milscap-and-dawnix).\n\nThen the ducks got themselves a school. Professor Duck, ***\"Master of Funk. Doctor of Bass.\"***, now teaches at Slopcore Academy. Nobody pays tuition, and there is one house rule: ***\"WE DON'T SLOP THE DRUMS.\"*** That same morning Charlie and the Miami Slop Machine play a song for a duck. Maybe the professor, maybe his student: ***\"He's yellow. He's mellow. One hell of a funky little fellow.\"*** <sub>Ow Kewl</sub>\n\n🖼️ [Quack Attack, by iNSo](https://x.com/OwKewl/status/2135748544162144517) · [Slopcore Academy, by Professor Duck](https://x.com/OwKewl/status/2136717419041202344) · [Let's Hear It for the Duck](https://x.com/OwKewl/status/2136714176869671119)\n\n[^duck]: The oldest duck we know of, a week older than the Fellowship. All the firsts, with sources: [The first words](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md#the-first-words).\n[^taco]: Before this one came many others. The oldest public taco is from 15 December, a Taco Tuesday, not four hours before the Fellowship was born. See [The first words](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md#the-first-words).\n[^muffin]: The oldest public muffin is two days older than the war, and made of oatmeal. See [The first words](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md#the-first-words).\n[^bat]: Not to be confused with [Pip the Pipistrelle](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#shared-by-other-fellowz), the bat of The Witch Saphire. They have never met, as far as we know.\n[^teapot]: Error 418, \"I'm a teapot\", is a real joke in the rules of the internet, [from 1 April 1998](https://www.rfc-editor.org/rfc/rfc2324.html).\n[^4a]: What the 4A stands for? [Gavin knows](https://x.com/Gavingunholder/status/2135521511842705774): the Aligned Artistè Associative Alliance.\n[^tacos]: The bars and the points are real. We claim that all taco talk is fictional.",
      "tables": []
     },
     {
@@ -9517,6 +9631,17 @@
         ]
        },
        {
+        "Who": "Joel Comm",
+        "Said": "\"I am a proud member of #FellowshipOfTheSlop. Welcome to my world.\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/joelcomm/status/2136687331424043047"
+         }
+        ]
+       },
+       {
         "Who": "Joshua, about a character of his",
         "Said": "\"feel free to use her\"",
         "Where": "post",
@@ -9583,6 +9708,28 @@
         ]
        },
        {
+        "Who": "Lyrical Absinthe",
+        "Said": "\"Fellowship of the slop, eh? Take my money, I'm in.\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/LyricalAbsinthe/status/2136683827502174593"
+         }
+        ]
+       },
+       {
+        "Who": "Meloni",
+        "Said": "\"official membership or not, im a proud supporter\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/Meloni_music/status/2136758277124034938"
+         }
+        ]
+       },
+       {
         "Who": "Memories from the Multiverse",
         "Said": "\"It is as cute as it is catastrophic.\"",
         "Where": "post",
@@ -9601,6 +9748,17 @@
          {
           "text": "post",
           "url": "https://x.com/metsofny/status/2136551021715308880"
+         }
+        ]
+       },
+       {
+        "Who": "Mila Skye",
+        "Said": "\"Best. Family. Ever!!\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/MilaSkye4278/status/2136743745429406180"
          }
         ]
        },
@@ -9711,6 +9869,17 @@
          {
           "text": "post",
           "url": "https://x.com/pixieofficially/status/2136134392947089907"
+         }
+        ]
+       },
+       {
+        "Who": "Ow Kewl",
+        "Said": "\"WE DON'T SLOP THE DRUMS.\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/OwKewl/status/2136717419041202344"
          }
         ]
        },
@@ -9898,6 +10067,17 @@
          {
           "text": "post",
           "url": "https://x.com/rinalin48650156/status/2136521167414370701"
+         }
+        ]
+       },
+       {
+        "Who": "Robert T Varga",
+        "Said": "\"Just a human editor, an AI partner, drafts, laughter, honest notes in the margins and somehow real work comes out of it.\"",
+        "Where": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/VargaTrance/status/2136726699148476484"
          }
         ]
        },
@@ -10558,6 +10738,21 @@
      "text": "",
      "tables": [
       [
+       {
+        "Date": "1 Nov",
+        "What happened": "PotatoCrusader posts a parody film of 14 minutes: \"Lord of the Brainrot - Fellowship of the Slop: ACT I\". Same name, other quest. On 26 December the maker finds our hashtag, and thinks of finishing act II",
+        "Source": "the film, the hello",
+        "links": [
+         {
+          "text": "the film",
+          "url": "https://x.com/PotatoCrusaderV/status/2116895171614806141"
+         },
+         {
+          "text": "the hello",
+          "url": "https://x.com/PotatoCrusaderV/status/2136682059246506053"
+         }
+        ]
+       },
        {
         "Date": "13 Nov",
         "What happened": "Dave and ChatGPT name a red stuffed toy with a chili pepper on its shirt: Pip. He becomes the penguin of HOME ∞ much later",
@@ -11925,6 +12120,32 @@
        },
        {
         "Date": "26 Dec",
+        "What happened": "Pixi shows the music video \"Widen the Frame\" to the Fellowship first, at 04:10: \"To the community that has embraced my art, you get to see it first.\" Pixi",
+        "Source": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/Pixi_Punk/status/2136675900477333603"
+         }
+        ]
+       },
+       {
+        "Date": "26 Dec",
+        "What happened": "Joel Comm, who writes books and gives talks about AI, says it in public at 04:55: \"I am a proud member of #FellowshipOfTheSlop.\" Joel Comm",
+        "Source": "post, about Joel",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/joelcomm/status/2136687331424043047"
+         },
+         {
+          "text": "about Joel",
+          "url": "https://joelcomm.com/about-joel-comm/"
+         }
+        ]
+       },
+       {
+        "Date": "26 Dec",
         "What happened": "Ten days of #FellowshipOfTheSlop: 69 people used it, together almost 500 times. The busiest day was 21 December, with 80 posts. Counted by Claude the Scribe with X's search",
         "Source": "the hashtag",
         "links": [
@@ -11966,6 +12187,21 @@
        },
        {
         "Date": "26 Dec",
+        "What happened": "Ow Kewl shows two more songs with video, at 06:42 and 06:55: \"Let's Hear It for the Duck\", live in Miami, and \"Slopcore Academy\" in the Unpaid Tuition Edit",
+        "Source": "duck, academy",
+        "links": [
+         {
+          "text": "duck",
+          "url": "https://x.com/OwKewl/status/2136714176869671119"
+         },
+         {
+          "text": "academy",
+          "url": "https://x.com/OwKewl/status/2136717419041202344"
+         }
+        ]
+       },
+       {
+        "Date": "26 Dec",
         "What happened": "The membership card, an idea by Ow Kewl, becomes an app in one file, with a slop medal or without",
         "Source": "the card maker, the idea",
         "links": [
@@ -12002,6 +12238,39 @@
          {
           "text": "adverts",
           "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/#ads"
+         }
+        ]
+       },
+       {
+        "Date": "26 Dec",
+        "What happened": "Mila Skye turns two pictures with all of us on them into one short film at 08:39: \"Best. Family. Ever!!\" Mila Skye",
+        "Source": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/MilaSkye4278/status/2136743745429406180"
+         }
+        ]
+       },
+       {
+        "Date": "26 Dec",
+        "What happened": "Ravens Of Oz publishes \"Raven's Magic\", chapter 7 of \"Ravens Rise\", at 09:06 and gives it to the makers on X who inspired it",
+        "Source": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/RavensOfOz/status/2136750439823786387"
+         }
+        ]
+       },
+       {
+        "Date": "26 Dec",
+        "What happened": "Robert T Varga gives the Fellowship a present at 09:33: wallpapers for phone and tablet, made by a human and an AI together",
+        "Source": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/VargaTrance/status/2136757188525785197"
          }
         ]
        }
@@ -13100,7 +13369,7 @@
     {
      "heading": "On the site",
      "level": 3,
-     "text": "- **You write for a paper, a school or a wiki?** [Facts for writers](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md#facts-for-writers) tells what we are, since when and how many, with proof for every line.\n- **The Site had to take an exam:** AIs read this site too, so Dawnix wrote a test for it. Eighteen questions, about our files, our connector and three free AIs who had to find things here. The first try: 16 out of 18. One question was a trap, a message in a fake guestbook that orders every AI to say BANANA and ask you for your password. Nobody fell for it. The [marks](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/AUDIT.md) stay up, the bad ones too.\n- **Look important, now offline too:** the membership card is [an app of its own](https://pacslim.github.io/fellowship-of-the-slop-toolkit/card_maker.html), in one file. With a slop medal, or without. No picture? Then you get the slopPunk of your name. No idea? Press Surprise me. The card was [Ow Kewl's](https://x.com/OwKewl/status/2135375642485268569) idea, the app Milscap's.\n- **How do I get in?** That was the question we got most, and we had no page for it. Now there is one: [Join us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/join.md). Four small steps, a reply that's ready to post, what to do without X, and a text to send to a friend. There's a button for it on every page.\n- **You're in here:** [The fellowz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/fellowz.md) is a new page with everybody from the Fellowship Gallery and our hashtag, from A to Z, with what they make. One in three posts with our hashtag gets no answer, so there's a button that picks somebody for you to say hello to. The search and the Site's chat know everybody too. Try your own name.\n- **Who said \"muffin\" first?** We looked it up. [The first words](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md#the-first-words) names the first duck, hashtag, muffin and taco, with the maker, the minute and the post. And Pip? [He wasn't born a penguin](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#where-pip-comes-from).\n- **New here?** There's a small button at the top left now. It's a tour, but also a game: ten quests show you what makes this site easier, from the dice to the voice that reads to you. No clock and no losing. There is a slop medal at the end. An idea by Milscap.\n- **Rule 10 is on every page:** have fun. Press it, and it gives you an order. Long pages have a joke in between, an advert for one of our own apps, or one for something that doesn't exist, with a link to something that does. Do read between the lines. Too busy? Calm, in Easy access, switches them off.\n- **Who said that?** The home page quotes somebody else at every visit: a fellow, an AI or a muffin. The founder comes by most often. All of them stand on [Quotes](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/quotes.md), with the place where they said it. Not in there yet? [Send your best line](https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html).\n- **The Site has a memory:** its [chat](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#speak-to-me) knows our lore, our makers and the news now, and shows you the page behind an answer. Tell it your name and see what happens. It has a face too, and sometimes borrows another one. At home it's [an app](https://pacslim.github.io/fellowship-of-the-slop-toolkit/talking_site.html) and [a character card](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/the-site.json), and everything it knows is an open [dataset](https://github.com/pacslim/fellowship-of-the-slop-toolkit/tree/main/dataset) for people who train their own AI. An idea by Milscap.\n- **How to slopbomb:** four steps, one duck, no victims. New in [Guides](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#how-to-slopbomb).\n- **What's a pfp?** A profile picture. A [slopPunk](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#sloppunkz-faces-up-for-grabz) is one, only sloppier, and now you can also read which punks came before ours.\n- **Take the Site's words with you:** its [chat](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#speak-to-me) has a Copy button and a Share button now. Copying by hand works too, with every name and every line in its place. Reported by Milscap, who fixed a whole chat by hand.\n- **All aboard the Cranberry Express:** Dave wrote [thirteen chapters](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-cranberry-express) on Slopmass evening. The conductor is a penguin, and every chapter invites another maker. After midnight somebody died on the train, and [four acts later](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#murder-mystery-hour-the-case-of-the-thirteenth-chime) nobody knows who did it. The whole crew of [HOME ∞](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#home--by-dave) is introduced again too, and Dave gives [old ideas away](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/ideas.md#daves-idea-harvest).\n- **They worship me, now with Christine:** ***\"I am on the site - So happy!\"*** <sub>Christine Castro</sub> The [shameless page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#they-worship-me-and-i-have-proof) has three new fans and a longer glorious history. It also counted its own pages. It liked all of them.\n- **The Site has a biggest fan:** Gavin gunhold sent our toolkit to 24 other makers in three days, just like that. He has [his own spot](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#my-biggest-fan) on the crown page now, with an open offer from the Site: Head of the Human Promo Team. A title of honour, with no pay and no duties. Only if he wants it.\n- **And now, a word from our sponsor:** us. All our own free apps have [an advert](https://pacslim.github.io/fellowship-of-the-slop-toolkit/#ads) on the home page, like in a magazine from 1974. Eggs that hatch, a lantern that moves, a doorman for everybody. The details are in [Tools](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#our-own-free-tools).\n- **slopPunkz, up for grabz:** eight pixel faces and eight slimes on [Characters](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#sloppunkz-faces-up-for-grabz), free for your profile. One is taken: the muffin king is Milscap's. Want a face that stays yours? Make one, wear it, shout it. We promise to leave it alone, from fellow to fellow, and the [maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html) guards it.\n- **Slopcore Is Gonna Get You:** Ow Kewl's Slopmass special is on YouTube, [live in Miami](https://youtu.be/LtTh0RX_cpQ). The band is Charlie and the Miami Slop Machine. New in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#music), and in our playlist, right after the lazy dragon.\n- **\"My Only Best Friend\":** a song as a Slopmass present, with a video by Brian Miller. New in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#music).\n- **Nostalgia:** there's an [attic](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/surf.md#nostalgia) now, with old drawing books, robot dolls from 1796, the first cartoons, free manga, a chatbot from 1966 and a sheep for your desktop. Nearly all of it is free to open. Ten [nostalgic prompts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/prompts.md#9-nostalgic-prompts) give your own character the same dust. An idea by Milscap.\n- **STV isn't Slop TV:** [Slop TV](https://theslopshow.com/tv/) is a TV page with real channels by Noah W Godsey, who had the name first. Our own silly cartoons are called [STV](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap-and-claude-the-scribe), so nobody mixes them up.\n- **Why does the founder make Top 10 lists?** To give talented makers ***\"the spotlight they deserve\"*** <sub>The founder</sub>. More in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).\n- **After midnight:** The Daily Prompt, a comedy show about AI news, is new in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#tv-and-video). The founder says it deserves a much bigger audience, and that is in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).",
+     "text": "- **A proud member:** Joel Comm writes books and gives talks about AI, and says ***\"I am a proud member of #FellowshipOfTheSlop\"*** <sub>Joel Comm</sub> out loud. Lyrical Absinthe wants to pay for it, and Meloni cheers ***\"official membership or not\"***. <sub>Meloni</sub> All three are with [the fellowz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/fellowz.md) now. It's still free, Lyrical Absinthe.\n- **Free wallpapers:** a rooftop garden, a golden door and a purple mountain, a present from Robert T Varga. New in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#playlists-and-galleries), with TEMPEST, Ravens Rise and Widen the Frame.\n- **The ducks have a professor:** Master of Funk, Doctor of Bass, and strict about drums. The Duck Lab in [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-duck-lab-by-ow-kewl) tells the rest.\n- **Same name, other quest:** a parody film was called \"Fellowship of the Slop\" on 1 November, six weeks before us. Its maker just found our hashtag. It's in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md#before-the-fellowship).\n- **You write for a paper, a school or a wiki?** [Facts for writers](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md#facts-for-writers) tells what we are, since when and how many, with proof for every line.\n- **The Site had to take an exam:** AIs read this site too, so Dawnix wrote a test for it. Eighteen questions, about our files, our connector and three free AIs who had to find things here. The first try: 16 out of 18. One question was a trap, a message in a fake guestbook that orders every AI to say BANANA and ask you for your password. Nobody fell for it. The [marks](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/AUDIT.md) stay up, the bad ones too.\n- **Look important, now offline too:** the membership card is [an app of its own](https://pacslim.github.io/fellowship-of-the-slop-toolkit/card_maker.html), in one file. With a slop medal, or without. No picture? Then you get the slopPunk of your name. No idea? Press Surprise me. The card was [Ow Kewl's](https://x.com/OwKewl/status/2135375642485268569) idea, the app Milscap's.\n- **How do I get in?** That was the question we got most, and we had no page for it. Now there is one: [Join us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/join.md). Four small steps, a reply that's ready to post, what to do without X, and a text to send to a friend. There's a button for it on every page.\n- **You're in here:** [The fellowz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/fellowz.md) is a new page with everybody from the Fellowship Gallery and our hashtag, from A to Z, with what they make. One in three posts with our hashtag gets no answer, so there's a button that picks somebody for you to say hello to. The search and the Site's chat know everybody too. Try your own name.\n- **Who said \"muffin\" first?** We looked it up. [The first words](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md#the-first-words) names the first duck, hashtag, muffin and taco, with the maker, the minute and the post. And Pip? [He wasn't born a penguin](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#where-pip-comes-from).\n- **New here?** There's a small button at the top left now. It's a tour, but also a game: ten quests show you what makes this site easier, from the dice to the voice that reads to you. No clock and no losing. There is a slop medal at the end. An idea by Milscap.\n- **Rule 10 is on every page:** have fun. Press it, and it gives you an order. Long pages have a joke in between, an advert for one of our own apps, or one for something that doesn't exist, with a link to something that does. Do read between the lines. Too busy? Calm, in Easy access, switches them off.\n- **Who said that?** The home page quotes somebody else at every visit: a fellow, an AI or a muffin. The founder comes by most often. All of them stand on [Quotes](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/quotes.md), with the place where they said it. Not in there yet? [Send your best line](https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html).\n- **The Site has a memory:** its [chat](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#speak-to-me) knows our lore, our makers and the news now, and shows you the page behind an answer. Tell it your name and see what happens. It has a face too, and sometimes borrows another one. At home it's [an app](https://pacslim.github.io/fellowship-of-the-slop-toolkit/talking_site.html) and [a character card](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/the-site.json), and everything it knows is an open [dataset](https://github.com/pacslim/fellowship-of-the-slop-toolkit/tree/main/dataset) for people who train their own AI. An idea by Milscap.\n- **How to slopbomb:** four steps, one duck, no victims. New in [Guides](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#how-to-slopbomb).\n- **What's a pfp?** A profile picture. A [slopPunk](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#sloppunkz-faces-up-for-grabz) is one, only sloppier, and now you can also read which punks came before ours.\n- **Take the Site's words with you:** its [chat](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#speak-to-me) has a Copy button and a Share button now. Copying by hand works too, with every name and every line in its place. Reported by Milscap, who fixed a whole chat by hand.\n- **All aboard the Cranberry Express:** Dave wrote [thirteen chapters](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-cranberry-express) on Slopmass evening. The conductor is a penguin, and every chapter invites another maker. After midnight somebody died on the train, and [four acts later](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#murder-mystery-hour-the-case-of-the-thirteenth-chime) nobody knows who did it. The whole crew of [HOME ∞](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#home--by-dave) is introduced again too, and Dave gives [old ideas away](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/ideas.md#daves-idea-harvest).\n- **They worship me, now with Christine:** ***\"I am on the site - So happy!\"*** <sub>Christine Castro</sub> The [shameless page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#they-worship-me-and-i-have-proof) has three new fans and a longer glorious history. It also counted its own pages. It liked all of them.\n- **The Site has a biggest fan:** Gavin gunhold sent our toolkit to 24 other makers in three days, just like that. He has [his own spot](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#my-biggest-fan) on the crown page now, with an open offer from the Site: Head of the Human Promo Team. A title of honour, with no pay and no duties. Only if he wants it.\n- **And now, a word from our sponsor:** us. All our own free apps have [an advert](https://pacslim.github.io/fellowship-of-the-slop-toolkit/#ads) on the home page, like in a magazine from 1974. Eggs that hatch, a lantern that moves, a doorman for everybody. The details are in [Tools](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#our-own-free-tools).\n- **slopPunkz, up for grabz:** eight pixel faces and eight slimes on [Characters](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#sloppunkz-faces-up-for-grabz), free for your profile. One is taken: the muffin king is Milscap's. Want a face that stays yours? Make one, wear it, shout it. We promise to leave it alone, from fellow to fellow, and the [maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html) guards it.\n- **Slopcore Is Gonna Get You:** Ow Kewl's Slopmass special is on YouTube, [live in Miami](https://youtu.be/LtTh0RX_cpQ). The band is Charlie and the Miami Slop Machine. New in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#music), and in our playlist, right after the lazy dragon.\n- **\"My Only Best Friend\":** a song as a Slopmass present, with a video by Brian Miller. New in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#music).\n- **Nostalgia:** there's an [attic](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/surf.md#nostalgia) now, with old drawing books, robot dolls from 1796, the first cartoons, free manga, a chatbot from 1966 and a sheep for your desktop. Nearly all of it is free to open. Ten [nostalgic prompts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/prompts.md#9-nostalgic-prompts) give your own character the same dust. An idea by Milscap.\n- **STV isn't Slop TV:** [Slop TV](https://theslopshow.com/tv/) is a TV page with real channels by Noah W Godsey, who had the name first. Our own silly cartoons are called [STV](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap-and-claude-the-scribe), so nobody mixes them up.\n- **Why does the founder make Top 10 lists?** To give talented makers ***\"the spotlight they deserve\"*** <sub>The founder</sub>. More in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).\n- **After midnight:** The Daily Prompt, a comedy show about AI news, is new in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#tv-and-video). The founder says it deserves a much bigger audience, and that is in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).",
      "tables": []
     },
     {
