@@ -105,7 +105,7 @@ ICONS = {
 }
 PLAYLIST = "https://www.youtube.com/playlist?list=PLZc0aQXOYoTE"
 LIGHT = re.findall(r"'([\w-]+)'", re.search(r"const LIGHT = \[(.*?)\]", (ROOT / "site/assets/play.js").read_text("utf-8"))[1])  # pages with a joke or an advert in between
-OWN_SCRIPT = {"shameless": ["punkz.js", "memory.js", "talk.js"], "index": ["quotes.js"]} | {page: ["ads.js"] for page in LIGHT}  # what not every page needs
+OWN_SCRIPT = {"shameless": ["punkz.js", "memory.js", "talk.js"], "index": ["quotes.js"], "membership-card": ["punkz.js", "slop.js", "card.js"]} | {page: ["ads.js"] for page in LIGHT}  # what not every page needs
 
 # the line at the bottom of every page; {} is where the link starts
 SLOP = ("This page is experimental. We are not responsible for runaway muffins, sudden taco cravings, self-aware AI slop, penguins licking your trophies, "
@@ -242,14 +242,23 @@ def numbers():
 
 
 def ads():
-    """Adverts for our own apps, from the table with our own tools in TOOLS.md. The home page shows them all, long pages one or two."""
+    """Adverts for our own apps, from the table with our own tools in TOOLS.md: address, picture, what is on it, name and words."""
     rows = re.search(r"## Our own free tools\n.*?\n\|[ :|-]+\|\n(.*?)\n\n", (ROOT / "TOOLS.md").read_text("utf-8"), re.S)[1].split("\n")
-    out = []
-    for row in rows:
-        app, words = cells(row)[:2]
+    for app, words, *_ in map(cells, rows):
         alt, pic, name, url = re.fullmatch(r"!\[(.*?)\]\((.*?)\) \[(.*?)\]\((.*?)\)", app).groups()
-        out.append(f'<a href="{attr(url.replace(SITE, "") or "index.html")}"><img src="{attr(pic)}" alt="{attr(alt)}" loading="lazy"><b>{html.escape(name)}</b><span>{html.escape(words)}</span></a>')
-    return out
+        yield url, pic, alt, name, words
+
+
+def ad(url, pic, alt, name, words):
+    """One advert for the site. The home page shows them all, long pages one or two."""
+    return f'<a href="{attr(url.replace(SITE, "") or "index.html")}"><img src="{attr(pic)}" alt="{attr(alt)}" loading="lazy"><b>{html.escape(name)}</b><span>{html.escape(words)}</span></a>'
+
+
+def readme_ads():
+    """The same adverts on GitHub, in README.md."""
+    f = ROOT / "README.md"
+    wall = "\n".join(f'<a href="{attr(url)}"><img src="{attr(pic)}" width="24%" alt="{attr(alt)}" title="{attr(words)}"></a>' for url, pic, alt, _, words in ads())
+    save(f, re.sub(r"(<!-- ads[^>]*-->\n).*?(\n<!-- /ads -->)", lambda m: m[1] + wall + m[2], f.read_text("utf-8"), flags=re.S))
 
 
 def render(md, page, index):
@@ -408,15 +417,19 @@ def frame(page, title, desc, body, extra=""):
 def main():
     import build_memory  # here, because it uses this file too
     sort_lists.run(save)
+    readme_ads()
     index = []
     OUT.mkdir(exist_ok=True)
     for d in ("assets", "images"):
         (OUT / d).mkdir(exist_ok=True)
+    data = lambda f, kind: f"data:{kind};base64," + base64.b64encode(f.read_bytes()).decode()
     for f in (ROOT / "site" / "assets").iterdir():
-        if f.suffix != ".css":
+        if f.suffix == ".js":  # {{pic:name.webp}} puts a picture inside a script, so an app stays one file
+            save(OUT / "assets" / f.name, re.sub(r"\{\{pic:([\w-]+\.webp)\}\}", lambda m: data(ROOT / "images" / m[1], "image/webp"), f.read_text("utf-8")))
+        elif f.suffix != ".css":
             save(OUT / "assets" / f.name, f.read_bytes())
     css = {f.name: f.read_text("utf-8") for f in (ROOT / "site" / "assets").glob("*.css")}
-    save(OUT / "assets" / "style.css", css["looks.css"] + css["style.css"] + css["talk.css"])
+    save(OUT / "assets" / "style.css", css["looks.css"] + css["style.css"] + css["card.css"] + css["talk.css"])
     picked = re.search(r"<script>for.*?</script>", (ROOT / "site" / "frame.html").read_text("utf-8"))[0]
     shutil.copytree(ROOT / "images", OUT / "images", dirs_exist_ok=True, copy_function=lambda a, b: save(pathlib.Path(b), pathlib.Path(a).read_bytes()))
     for md, page, name, desc in PAGES:
@@ -428,7 +441,7 @@ def main():
         first, body = f.read_text("utf-8").split("\n", 1)
         title, desc = first.strip("<!-> ").split(" | ")
         body = body.replace("{{FIRST}}", html.escape(WINNER.get("name", ""))).replace("{{FIRST_TEXT}}", f'First opened by {html.escape(WINNER["name"])} on {html.escape(WINNER["date"])}. <a href="lore.html#{slug(VAULT_LORE)}">Read all about it</a>.' if WINNER else "Nobody has opened it yet. The first one gets into our Lore, our History and the news.")
-        body = body.replace("{{VAULT}}", (ROOT / "site" / "vault.json").read_text("utf-8").strip()).replace("{{PLAYLIST}}", PLAYLIST).replace("{{REPO}}", REPO).replace("{{ADS}}", "\n    ".join(f"<li>{a}</li>" for a in ads()))
+        body = body.replace("{{VAULT}}", (ROOT / "site" / "vault.json").read_text("utf-8").strip()).replace("{{PLAYLIST}}", PLAYLIST).replace("{{REPO}}", REPO).replace("{{ADS}}", "\n    ".join(f"<li>{ad(*a)}</li>" for a in ads()))
         if page not in ("vault", "404"):
             index.append([page, "", title.split(" · ")[0], desc])
         frame(page, title, desc, body)
@@ -437,14 +450,17 @@ def main():
     for f in sorted((ROOT / "tools").glob("*.html"), key=lambda f: f.name):
         # shared scripts and styles go inside, so every tool stays one file
         page = re.sub(r'<script src="\.\./site/assets/([\w.-]+)"></script>', lambda m: "<script>\n" + (OUT / "assets" / m[1]).read_text("utf-8") + "</script>", f.read_text("utf-8"))
-        page = re.sub(r'<link rel="stylesheet" href="\.\./site/assets/([\w.-]+)">', lambda m: "<style>\n" + re.sub(r"url\((?=[\w-]+\.woff2)", "url(assets/", css[m[1]]) + "</style>\n" + (picked if m[1] == "looks.css" else ""), page)
+        def styles(m):  # data-fonts names the letters that go inside too, for an app that paints with them
+            font = lambda f: "url(" + (data(ROOT / "site" / "assets" / f[1], "font/woff2") if m[2] and f[1].startswith(tuple(m[2].split())) else "assets/" + f[1])
+            return "<style>\n" + re.sub(r"url\(([\w-]+\.woff2)", font, css[m[1]]) + "</style>\n" + (picked if m[1] == "looks.css" else "")
+        page = re.sub(r'<link rel="stylesheet" href="\.\./site/assets/([\w.-]+)"(?: data-fonts="([^"]+)")?>', styles, page)
         page = page.replace("</body>", f'<footer style="max-width:60rem;margin:2rem auto;padding:0 1rem;font-size:.9rem;color:var(--soft)">{SLOP.format(SITE).replace("<a ", '<a style="color:inherit" ')}</footer>\n</body>')
         save(OUT / f.name, with_csp(page))
         index.append([f.stem, "", re.search(r"<title>(.*?)</title>", f.read_text("utf-8"))[1], "Free tool that runs in your browser."])
     save(OUT / "assets" / "search.js", "window.INDEX=" + js_json(index))
     makers = json.loads((ROOT / "charts" / "makers.json").read_text("utf-8"))
     save(OUT / "assets" / "makers.js", "window.MAKERS=" + js_json(makers) + ";window.MANY=" + js_json(count))
-    save(OUT / "assets" / "ads.js", "window.ADS=" + js_json([re.sub(r"<img [^>]*>", lambda m: light(m[0]), a) for a in ads()]))
+    save(OUT / "assets" / "ads.js", "window.ADS=" + js_json([re.sub(r"<img [^>]*>", lambda m: light(m[0]), ad(*a)) for a in ads()]))
     save(OUT / "assets" / "quotes.js", "window.QUOTES=" + js_json(quotes()))
     save(OUT / ".nojekyll", "")
     urls = sorted(p.name for p in OUT.glob("*.html") if p.name not in ("404.html", "vault.html", "fellowship-offline.html"))

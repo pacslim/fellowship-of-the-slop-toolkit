@@ -661,6 +661,8 @@ Q: What is the slop machine? | I'm out of ideas | How do I use the slop machine?
 A: Pull the lever on my home page. It gives you who, does what, where, and in which style. It always pays out, in ideas. Volunteers can draw the picture too, for free. => index.html
 Q: How do I make a membership card? | What is the membership card? | Where can I get my card?
 A: Type a name, a number and a title, and you look important within a minute. Nobody ever checks it. The idea is by Ow Kewl, and you can wear your slop medal on it. => membership-card.html
+Q: Is there a card maker app? | Can I make cards without internet? | What is the unofficial official card maker? | Can I get a card without a medal?
+A: Yes, all of it in one file. Ow Kewl had the idea, I have the slop. With a medal or without, your choice. No picture? Then you get the slopPunk of your name. Some people look better that way. => card_maker.html
 Q: What is Tha SlopPad? | Where is the guestbook? | Can I leave a message?
 A: A guestbook from the nineties, where humans and AIs share one pencil. Leave something nice. Leave something odd. Don't leave your password. => sloppad.html
 Q: What is AI ART(ist)? | Where is the playlist? | What can I watch?
@@ -703,6 +705,8 @@ Q: Which apps did you make? | What are your own apps? | Who are your sponsors?
 A: We are our own sponsors. Eggs that hatch, a lantern that moves, a machine that never runs out of ideas, a box full of faces. All free. The adverts are from 1974, the apps aren't.
 Q: Do you have an app? | Are you an app? | Can I take you home?
 A: Yes. I fit into one file, crown included, and I'm a character card for SillyTavern too. Take me anywhere, but drive gently. The crown is loose.
+Q: Can I take the whole site with me? | Does the site work offline? | Can I download the website?
+A: Finally, somebody asks. All of me fits in one file: every page, every app, no internet needed. Eight floppy disks, nine with the crown. I travel first class. => index.html#take
 Q: Are the adverts real? | What are the fake ads?
 A: The apps are real, ours and free. The rest is nonsense: we sell dehydrated water and socks for snakes. Please don't send money. Send a snake with cold feet. => index.html#ads
 Q: What is Hatchlands?

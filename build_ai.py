@@ -114,7 +114,7 @@ AI agents, crawlers and other robots are welcome here. Read, index and use it al
 - [Character card maker]({SITE}tavern_card_maker.html): puts a character inside a PNG for SillyTavern and similar apps
 - [Card converter]({SITE}platform_converter.html): splits a character card into fields
 - [slopPunkz]({SITE}slop_punkz.html): turns any word into a pixel or anime profile picture. Runs in the browser, without AI
-- [Membership card maker]({SITE}membership-card.html): makes a picture with a name, number and title
+- [The unofficial official card maker]({SITE}card_maker.html): a Fellowship membership card as a picture, with your own name, title and number, with or without a slop medal. After an idea by Ow Kewl. One file, works offline
 - [The talking Site]({SITE}talking_site.html): a chat with this website, in character. Its memory is in the file
 
 ## Optional

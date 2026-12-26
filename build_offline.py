@@ -73,7 +73,7 @@ def main():
     out = re.sub(r'<script src="assets/[^>]*></script>\n', "", out)
     out = pack(out)
     data = json.dumps(apps, ensure_ascii=False).replace("<", "\\u003c")
-    scripts = "".join(f"<script>{safe(s)}</script>\n" for s in ("window.OFFLINE=true;" + text("assets/search.js"), text("assets/makers.js"), text("assets/quotes.js"), text("assets/share.js"), text("assets/horde.js"), text("assets/punkz.js"), text("assets/memory.js"), text("assets/talk.js"), text("assets/slop.js"), text("assets/doom.js"), text("assets/app.js") + ROUTER, text("assets/fun.js"), text("assets/easy.js"), text("assets/play.js"), text("assets/tour.js"), text("assets/tips.js")))
+    scripts = "".join(f"<script>{safe(s)}</script>\n" for s in ("window.OFFLINE=true;" + text("assets/search.js"), text("assets/makers.js"), text("assets/quotes.js"), text("assets/share.js"), text("assets/horde.js"), text("assets/punkz.js"), text("assets/memory.js"), text("assets/talk.js"), text("assets/slop.js"), text("assets/card.js"), text("assets/doom.js"), text("assets/app.js") + ROUTER, text("assets/fun.js"), text("assets/easy.js"), text("assets/play.js"), text("assets/tour.js"), text("assets/tips.js")))
     out = out.replace("</head>", f"<style>{css}</style>\n</head>").replace("</body>", store + f'\n<script type="application/json" id="apps">{data}</script>\n<script type="application/json" id="pics">{json.dumps(pics)}</script>\n{scripts}</body>')
     left = set(re.findall(r'(?:src|href|poster)="((?:assets|images)/[^"]+)"', out))
     assert not left, f"not packed: {left}"

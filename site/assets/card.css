@@ -1,0 +1,8 @@
+/* the membership card. For its page and for its app (tools/card_maker.html) */
+.cardmaker{display:grid;grid-template-columns:minmax(0,20rem) minmax(0,1fr);gap:2rem;align-items:start}
+.cardmaker form{display:grid;gap:.9rem}.cardmaker form p{margin:0}
+.cardmaker form>div{display:grid;grid-template-columns:1fr 1fr;gap:.9rem}
+.tick{display:flex;align-items:center;gap:.5rem}.tick input{width:1.3rem;height:1.3rem;margin:0}.tick img{width:auto;height:2.6rem;margin-left:auto}
+.cardmaker canvas{width:100%;height:auto;border-radius:20px;display:block;box-shadow:0 0 0 1px var(--line)}
+.cardmaker [hidden]{display:none!important}
+@media (max-width:48rem){.cardmaker{grid-template-columns:minmax(0,1fr)}.cardmaker canvas{order:-1}}

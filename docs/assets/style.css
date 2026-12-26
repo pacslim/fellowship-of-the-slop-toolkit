@@ -136,11 +136,6 @@ button:disabled{opacity:.6;cursor:default}
 .ways li{border-top:1px solid var(--line);padding:1rem 0}
 .ways a{font-size:1.2rem;font-weight:700}
 .ways p{margin:.2rem 0 0;color:var(--soft)}
-.cardmaker{display:grid;grid-template-columns:minmax(0,20rem) minmax(0,1fr);gap:2rem;align-items:start}
-.cardmaker form{display:grid;gap:.9rem}
-.cardmaker form>div{display:grid;grid-template-columns:1fr 1fr;gap:.9rem}
-.tick{display:flex;align-items:center;gap:.5rem}.tick input{width:1.3rem;height:1.3rem;margin:0}.tick img{width:auto;height:2.6rem;margin-left:auto}
-.cardmaker canvas{width:100%;height:auto;border-radius:20px;display:block}
 
 footer{border-top:1px solid var(--line);background:var(--panel);padding:2.5rem clamp(1rem,4vw,3rem)}
 .foot,.fine{max-width:84rem;margin:auto}
@@ -172,7 +167,7 @@ dialog form{display:flex;gap:.6rem}
 @media (max-width:56rem){.reels{grid-template-columns:1fr 1fr}}
 @media (max-width:48rem){
   .foot{grid-template-columns:minmax(0,1fr)}
-  .hero,.cardmaker{grid-template-columns:minmax(0,1fr)}
+  .hero{grid-template-columns:minmax(0,1fr)}
   .hero figure{order:-1}
   .slot{grid-template-columns:minmax(0,1fr) 2.2rem}.drops{right:2.8rem}
   .reels{gap:.35rem;padding:.4rem}.reel{padding:.35rem .2rem;--cell:5.4rem}.reel b{padding:0 .3rem}.reel .strip{font-size:min(1rem,4.1vw);line-height:1.2}
@@ -388,6 +383,14 @@ footer{position:relative}.sub{position:absolute;z-index:1;right:13%;bottom:3px;f
 [data-page=fellowz] main :is(td,td:first-child){display:block;border:0;padding:0;min-width:0;background:none;overflow-wrap:anywhere;font-size:1rem}
 [data-page=fellowz] main td:first-child{font-size:0}[data-page=fellowz] td strong{display:block;font-size:1.15rem;line-height:1.25}[data-page=fellowz] td:first-child a{font-size:.88rem;line-height:1.6}
 [data-page=fellowz] main td[data-label]:not(:first-child):not(:empty)::before{content:none}[data-page=fellowz] main .picked{border-color:var(--slime);box-shadow:0 0 0 2px var(--slime)}
+/* the membership card. For its page and for its app (tools/card_maker.html) */
+.cardmaker{display:grid;grid-template-columns:minmax(0,20rem) minmax(0,1fr);gap:2rem;align-items:start}
+.cardmaker form{display:grid;gap:.9rem}.cardmaker form p{margin:0}
+.cardmaker form>div{display:grid;grid-template-columns:1fr 1fr;gap:.9rem}
+.tick{display:flex;align-items:center;gap:.5rem}.tick input{width:1.3rem;height:1.3rem;margin:0}.tick img{width:auto;height:2.6rem;margin-left:auto}
+.cardmaker canvas{width:100%;height:auto;border-radius:20px;display:block;box-shadow:0 0 0 1px var(--line)}
+.cardmaker [hidden]{display:none!important}
+@media (max-width:48rem){.cardmaker{grid-template-columns:minmax(0,1fr)}.cardmaker canvas{order:-1}}
 /* the Site talks back. For its page and for its app (tools/talking_site.html) */
 .talk{max-width:44rem;border:2px solid var(--line);border-radius:16px;background:var(--panel);padding:1rem;margin:1rem 0}
 .talk .me{display:flex;gap:.9rem;align-items:center;margin:0 0 1rem}.talk .me p{margin:0;min-width:0}.talk .me strong{display:block;color:var(--slime)}

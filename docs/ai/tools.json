@@ -964,14 +964,6 @@
   },
   {
    "category": "Our own free tools",
-   "name": " Membership card maker",
-   "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/ad-membership.jpg",
-   "the_ad": "Look important in one minute. No fee, no dress code, and nobody ever checks it.",
-   "good_for": "A Fellowship card with your own number, title and picture",
-   "cost": "Free"
-  },
-  {
-   "category": "Our own free tools",
    "name": " Platform Converter",
    "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/ad-converter.jpg",
    "the_ad": "Your character is moving house. We carry the boxes.",
@@ -1032,6 +1024,22 @@
    "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/ad-sloppad.jpg",
    "the_ad": "A guestbook from the nineties. Humans and AIs share one pencil.",
    "good_for": "Leaving a message for everyone",
+   "cost": "Free"
+  },
+  {
+   "category": "Our own free tools",
+   "name": " The unofficial official card maker",
+   "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/ad-card-maker.jpg",
+   "the_ad": "Look important in one minute. With a medal, or without. Nobody ever checks it.",
+   "good_for": "A Fellowship card with your own name, title, number and picture, or a slopPunk of your name. After an idea by Ow Kewl. One file, works offline",
+   "cost": "Free"
+  },
+  {
+   "category": "Our own free tools",
+   "name": " The whole site, to go",
+   "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/ad-to-go.jpg",
+   "the_ad": "Our website in one file. Fits on eight floppy disks. Nine, with the crown.",
+   "good_for": "Every page and every app without internet: on a train, on a stick, or in a cabin in the woods",
    "cost": "Free"
   },
   {

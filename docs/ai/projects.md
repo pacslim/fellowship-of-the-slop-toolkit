@@ -153,7 +153,7 @@ All lists run from A to Z, so nobody stands above anybody else. A, An and The do
 | **[Friend of my friend](https://x.com/DavidB65036/status/2136142592744296812)**, by Dave | A side quest for Slopmass: visit a friend's profile, find somebody new among the followers, and say hello. |
 | **[If my character were a potion](https://x.com/Shadoweir/status/2134767686475268380)**, by @HisakawaSensei, shared by [@Shadoweir](https://x.com/Shadoweir) | Show your character as a bottle and quote the post. Until 27 December 2026. |
 | **#MaidMonday** | A wider X trend. Post a maid character on Monday. |
-| **[Membership card](https://x.com/OwKewl/status/2135375642485268569)**, by [@OwKewl](https://x.com/OwKewl) | Design your own Fellowship card with your own number and title. Our [card maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html) helps. |
+| **[Membership card](https://x.com/OwKewl/status/2135375642485268569)**, by [@OwKewl](https://x.com/OwKewl) | Design your own Fellowship card with your own number and title. Our [card maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/card_maker.html) helps, with a slop medal or without. |
 | **#SlopPrompt**, by Milscap | Post art on the weekly theme with #FellowshipOfTheSlop. Theme of 21 December: LONGEST NIGHT. |
 | **[Weekly Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175)**, by [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) | Reply with a song when the call for the next list comes. The Slopmass edition is out: Wizard is number 1, followed by Velvet and metsofny. The full list with links is in the post. |
 | **[Your motorcycle](https://x.com/Shadoweir/status/2135123183720075425)** | Quote with your character on a motorcycle, on Mondays. |

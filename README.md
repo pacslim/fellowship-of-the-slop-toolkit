@@ -26,13 +26,32 @@ Free tools, prompts, guides, projects and lore for people who make art, music, v
 | [Slop machine](https://pacslim.github.io/fellowship-of-the-slop-toolkit/) | Spin a picture idea when you're stuck, and let AI Horde volunteers make it |
 | [Slop machine for Second Life and OpenSim](https://github.com/pacslim/Secondlife-s-LSL-Scripts/tree/main/slop-machine) | The same ideas from an object in-world |
 | [NEON//SYNTAX](https://pacslim.github.io/neon-syntax/) | Four virtual idols you may use: character cards, sheets, lore, lyrics and prompts, and [a song with video to remix](CHARACTERS.md#free-to-remix-same-electric-pulse) |
-| [Membership card maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html) | Your own number, title and picture. After an idea by [@OwKewl](https://x.com/OwKewl/status/2135375642485268569) |
+| [The unofficial official card maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/card_maker.html) | A membership card with your own name, title, number and picture, with a slop medal or without. After an idea by [@OwKewl](https://x.com/OwKewl/status/2135375642485268569) |
 | [slopPunkz maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html) | Type a word, get a face: your own pfp, a sloppy profile picture |
 | [The talking Site](https://pacslim.github.io/fellowship-of-the-slop-toolkit/talking_site.html) | A chat with this website. It knows the lore and the makers, and itself best of all |
 | [Character card maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/tavern_card_maker.html) | Puts a character inside a picture for SillyTavern and similar apps |
 | [Card converter](https://pacslim.github.io/fellowship-of-the-slop-toolkit/platform_converter.html) | Splits a card into fields, ready to paste |
 
 They run in your browser. Your pictures and characters are not uploaded. Only Make the picture sends your prompt, to the volunteers of [AI Horde](https://aihorde.net). The whole site also fits in [one file](https://github.com/pacslim/fellowship-of-the-slop-toolkit/raw/main/docs/fellowship-offline.html) that works without internet: press the download button on that page and open the file in your browser.
+
+## And now, a word from our sponsor: us
+
+Our own apps, all free, made in the house. Press one.
+
+<!-- ads: build_site.py makes these from the table in TOOLS.md -->
+<a href="https://pacslim.github.io/hatchlands/"><img src="images/ad-hatchlands.jpg" width="24%" alt="Hatchlands: four eggs with big eyes and wide grins in the grass" title="Hatch an egg. Teach it a word. Get ignored by something cute."></a>
+<a href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/platform_converter.html"><img src="images/ad-converter.jpg" width="24%" alt="Platform Converter: a mechanic presses a button on a big green machine that smiles back" title="Your character is moving house. We carry the boxes."></a>
+<a href="https://github.com/pacslim/Secondlife-s-LSL-Scripts"><img src="images/ad-second-life.jpg" width="24%" alt="Second Life and OpenSim scripts: a slime and a little robot in front of a wooden beach house" title="Meet somebody new in your virtual world. They&#x27;re made of wood and very polite."></a>
+<a href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/"><img src="images/ad-slop-machine.jpg" width="24%" alt="Slop machine: a slime with two party hats beside a slot machine and a pile of coins" title="Out of ideas? Pull the lever. It always pays out, in ideas."></a>
+<a href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html"><img src="images/ad-punkz.jpg" width="24%" alt="slopPunkz: six pixel faces, from a robot with a traffic cone to a duck in love" title="Type a word, get a face. Your own pfp: a sloppy profile picture."></a>
+<a href="https://github.com/pacslim/still-to-loop"><img src="images/ad-still-to-loop.jpg" width="24%" alt="Still to Loop: a framed picture of a grinning slime, beside a lantern with a tall green flame" title="Your picture, but the candle moves. Only the candle. We promise."></a>
+<a href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/talking_site.html"><img src="images/ad-talking-site.jpg" width="24%" alt="The talking Site: an old computer with a big grin and a golden crown, on a red velvet chair" title="Lonely? Talk to a website. It has a crown, a memory and no off switch."></a>
+<a href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/tavern_card_maker.html"><img src="images/ad-tavern-card.jpg" width="24%" alt="Tavern Card Maker: a slime innkeeper with a candle in his mug, and a big playing card with a knight" title="Hides a whole character inside one picture. The picture never tells."></a>
+<a href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/sloppad.html"><img src="images/ad-sloppad.jpg" width="24%" alt="Tha SlopPad: a hairy slime waves behind a typewriter, paper and a cup of coffee" title="A guestbook from the nineties. Humans and AIs share one pencil."></a>
+<a href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/card_maker.html"><img src="images/ad-card-maker.jpg" width="24%" alt="The unofficial official card maker: a slime clerk with glasses grins behind two cards, one without and one with a gold slop medal" title="Look important in one minute. With a medal, or without. Nobody ever checks it."></a>
+<a href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/index.html#take"><img src="images/ad-to-go.jpg" width="24%" alt="The whole site, to go: a slime with a golden crown sits on a full orange suitcase, on the railway tracks" title="Our website in one file. Fits on eight floppy disks. Nine, with the crown."></a>
+<a href="https://pacslim.github.io/wsfm-magick-lab/"><img src="images/ad-magick-lab.jpg" width="24%" alt="WSFM Magick Lab: a slime in a lab coat with candles, a potion and a glowing globe" title="Thirteen apps for stars, signs, sound and light. The crystal ball says you will click."></a>
+<!-- /ads -->
 
 ## Read
 

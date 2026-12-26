@@ -42,7 +42,7 @@ On Slopmass Eve Dawnix [wished everybody a merry Slopmass](https://x.com/Recogni
 | Guides 8 and 9, the YouTube playlist and the Gallery | Started by Milscap, made by the Fellowship of the Slop |
 | [HISTORY.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md), [LORE.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md), [CHARACTERS.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md) | Written by Claude, from the public posts linked there. The stories belong to the fellowz in them |
 | HOME ∞, The Cranberry Express, the Quest Board, the idea harvest and Operation Save Grok | Dave, [@DavidB65036](https://x.com/DavidB65036), writing with ChatGPT |
-| [Membership cards](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html) | [@OwKewl](https://x.com/OwKewl/status/2135375642485268569) |
+| [Membership cards](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html) and [their app](https://pacslim.github.io/fellowship-of-the-slop-toolkit/card_maker.html) | The idea: [@OwKewl](https://x.com/OwKewl/status/2135375642485268569) |
 | MIRA-V, REINA, KAIRO, REN and the world of [NEON//SYNTAX](https://github.com/pacslim/neon-syntax) | Milscap, for others to use under CC BY 4.0 |
 | Pictures from the slop machine | Volunteers of the [AI Horde](https://aihorde.net), named under each picture |
 | Pictures in [images](https://github.com/pacslim/fellowship-of-the-slop-toolkit/tree/main/images) | Mostly made by Grok. [Who made which picture](#who-made-which-picture) |

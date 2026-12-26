@@ -24,7 +24,7 @@ AI agents, crawlers and other robots are welcome here. Read, index and use it al
 
 ## Data
 
-- [All tools as JSON](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.json): 157 tools and places with category, link, use and cost
+- [All tools as JSON](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.json): 158 tools and places with category, link, use and cost
 - [All pages as JSON](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/toolkit.json): sections, text and tables
 - [Slop machine ideas as JSON](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/slop-machine.json): four lists, pick one of each
 - [Everything in one text file](https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms-full.txt)
@@ -39,7 +39,7 @@ AI agents, crawlers and other robots are welcome here. Read, index and use it al
 - [Character card maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/tavern_card_maker.html): puts a character inside a PNG for SillyTavern and similar apps
 - [Card converter](https://pacslim.github.io/fellowship-of-the-slop-toolkit/platform_converter.html): splits a character card into fields
 - [slopPunkz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html): turns any word into a pixel or anime profile picture. Runs in the browser, without AI
-- [Membership card maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html): makes a picture with a name, number and title
+- [The unofficial official card maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/card_maker.html): a Fellowship membership card as a picture, with your own name, title and number, with or without a slop medal. After an idea by Ow Kewl. One file, works offline
 - [The talking Site](https://pacslim.github.io/fellowship-of-the-slop-toolkit/talking_site.html): a chat with this website, in character. Its memory is in the file
 
 ## Optional

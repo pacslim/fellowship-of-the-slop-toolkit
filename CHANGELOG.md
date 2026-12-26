@@ -6,6 +6,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 
 ### On the site
 
+- **Look important, now offline too:** the membership card is [an app of its own](https://pacslim.github.io/fellowship-of-the-slop-toolkit/card_maker.html), in one file. With a slop medal, or without. No picture? Then you get the slopPunk of your name. No idea? Press Surprise me. The card was [Ow Kewl's](https://x.com/OwKewl/status/2135375642485268569) idea, the app Milscap's.
 - **How do I get in?** That was the question we got most, and we had no page for it. Now there is one: [Join us](JOIN.md). Four small steps, a reply that's ready to post, what to do without X, and a text to send to a friend. There's a button for it on every page.
 - **You're in here:** [The fellowz](FELLOWZ.md) is a new page with everybody from the Fellowship Gallery and our hashtag, from A to Z, with what they make. One in three posts with our hashtag gets no answer, so there's a button that picks somebody for you to say hello to. The search and the Site's chat know everybody too. Try your own name.
 - **Who said "muffin" first?** We looked it up. [The first words](HISTORY.md#the-first-words) names the first duck, hashtag, muffin and taco, with the maker, the minute and the post. And Pip? [He wasn't born a penguin](LORE.md#where-pip-comes-from).

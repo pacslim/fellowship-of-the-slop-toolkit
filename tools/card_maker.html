@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The unofficial official card maker</title>
+<meta name="description" content="Make your own Fellowship of the Slop membership card: any name, any title, any number, with or without a slop medal. One file, free, works offline.">
+<link rel="stylesheet" href="../site/assets/looks.css" data-fonts="wetpaint atkinson">
+<link rel="stylesheet" href="../site/assets/card.css">
+<style>
+* { box-sizing: border-box; } [hidden] { display:none !important; }
+body { margin:0; background:var(--bg); color:var(--ink); font:1rem/1.55 var(--text); }
+header, main { max-width:70rem; margin:auto; padding:20px 16px 0; }
+h1 { margin:0 0 6px; font:400 clamp(1.8rem,6vw,2.8rem)/1.1 var(--head); font-variant-ligatures:none; color:var(--slime); }
+h2 { margin:28px 0 8px; font-size:1.25rem; }
+header p { margin:0; color:var(--soft); max-width:46rem; }
+a { color:var(--link); }
+label { display:grid; gap:4px; font-weight:600; font-size:.95rem; }
+input:not([type=checkbox]), select { width:100%; padding:9px 11px; border:1px solid var(--line); border-radius:10px; background:var(--bg); color:var(--ink); font:inherit; font-weight:400; }
+input[type=color] { padding:3px; height:2.7rem; }
+button, .btn { padding:9px 14px; border-radius:10px; border:1px solid var(--line); background:var(--panel); color:var(--ink); font:inherit; font-weight:600; cursor:pointer; text-decoration:none; }
+.primary { background:var(--slime); color:var(--on-slime); border-color:var(--slime); }
+button:disabled { opacity:.5; cursor:not-allowed; }
+.small { font-size:.9rem; color:var(--soft); } .said { min-height:1.5em; }
+.horde { max-width:44rem; } .horde figure { margin:16px 0; max-width:34rem; } .horde img { width:100%; height:auto; border-radius:12px; display:block; } .horde > button, .horde figure .btn, .horde figure button { margin-top:12px; } .horde summary { cursor:pointer; padding:6px 0; }
+.sharing p { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin:8px 0; }
+@media (pointer:coarse) { input, select, button, .btn { font-size:max(1rem,16px) !important; min-height:44px; } }
+:focus-visible { outline:3px solid var(--slime); outline-offset:3px; }
+</style>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+</head>
+<body>
+<header>
+  <h1>The unofficial official card maker</h1>
+  <p>Your own Fellowship of the Slop card: any name, any title, any number, with a slop medal or without. After an idea by <a href="https://x.com/OwKewl/status/2135375642485268569">Ow Kewl</a>. It gets you in nowhere, and it looks great.</p>
+</header>
+<main>
+  <div id="room"><p>The card maker needs JavaScript. Without it, this is a very empty card.</p></div>
+  <p class="small">Your card is drawn in your own browser, and your picture stays there. Only Make the picture asks the volunteers of AI Horde for help. <a href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/card_maker.html" download>Keep this app</a> and it works without internet too: it's one file, medal included.</p>
+</main>
+<script src="../site/assets/share.js"></script>
+<script src="../site/assets/horde.js"></script>
+<script src="../site/assets/punkz.js"></script>
+<script src="../site/assets/slop.js"></script>
+<script src="../site/assets/card.js"></script>
+<script>
+cardMaker(document.getElementById('room'));
+</script>
+</body>
+</html>

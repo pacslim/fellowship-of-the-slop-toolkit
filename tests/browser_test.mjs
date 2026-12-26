@@ -1,5 +1,5 @@
-// Opens the finished site in a real browser: every page on a phone, the tour, Calm, and the offline file without internet. Needs Chrome or Edge.
-import fs from 'fs'; import { pathToFileURL } from 'url'; import { DOCS, launch, possible } from './browser.mjs';
+// Opens the finished site in a real browser: every page on a phone, the tour, Calm, the card maker as one file, and the offline file without internet. Needs Chrome or Edge.
+import fs from 'fs'; import os from 'os'; import path from 'path'; import { pathToFileURL } from 'url'; import { DOCS, launch, possible } from './browser.mjs';
 if (!possible) { console.log('SKIP no Chrome or Edge here'); process.exit(0) }
 let failed = 0;
 const check = (name, ok, got = '') => { if (!ok) failed++; console.log((ok ? 'PASS ' : 'FAIL ') + name + (ok ? '' : ' ' + got)) };
@@ -37,6 +37,19 @@ async function tour() {
   await p.js(click('#easy-open')); await p.js(click('[data-easy=calm]'));
   check('without Calm they are back', await p.js("[...document.querySelectorAll('.light')].every(e => getComputedStyle(e).display !== 'none')"));
 }
+// the card maker, alone in an empty folder: letters, medal and faces have to be inside
+async function card() {
+  const p = await B.page(), dir = fs.mkdtempSync(path.join(os.tmpdir(), 'fots-card-')), file = path.join(dir, 'my card.html');
+  fs.copyFileSync(`${DOCS}/card_maker.html`, file); await p.go(pathToFileURL(file).href);
+  const paint = (x, y, w, h) => p.js(`(d => { let n = 7; for (const v of d) n = n * 31 + v >>> 0; return n })(document.querySelector('#card').getContext('2d').getImageData(${[x, y, w, h]}).data)`), medal = () => paint(960, 500, 130, 150), face = () => paint(120, 300, 250, 250);
+  await p.until("document.fonts.check('60px Wet')"); const worn = await p.until("document.querySelector('#card').getContext('2d').getImageData(1026, 610, 1, 1).data[0] > 90"), before = [await medal(), await face()];
+  await p.js(click('[name=medal]')); await p.js(type('[name=name]', 'Sir Drips'));
+  const after = [await medal(), await face()], label = await p.js("document.querySelector('#card').getAttribute('aria-label')");
+  check('the card maker works as one file', worn && await p.js("[...document.fonts].some(f => f.family === 'Wet' && f.status === 'loaded')"), 'medal ' + worn);
+  check('a card can do without a medal, and every name has a face', before[0] !== after[0] && before[1] !== after[1] && /Sir Drips.*without a slop medal/.test(label), label);
+  check('and it asks nothing from the internet', !p.asked.some(u => /^https?:/.test(u)) && !p.log.length, [...p.asked.filter(u => /^https?:/.test(u)), ...p.log].slice(0, 5).join(' | '));
+  fs.rmSync(dir, { recursive: true, force: true });
+}
 async function offline() {
   const p = await B.page(), bad = [], low = [];
   await p.go(pathToFileURL(`${DOCS}/fellowship-offline.html`).href);
@@ -45,6 +58,7 @@ async function offline() {
     if (!await p.until(`document.body.dataset.page === '${page}' && document.querySelector('#main h1')`, 3000)) bad.push(page);
     if (await p.js('new Promise(r => setTimeout(() => r(scrollY), 60))') > 0) low.push(page);
   }
+  await p.js("location.hash = '#membership-card'"); check('it makes cards too', await p.until("document.querySelector('#main #card')?.getAttribute('aria-label')"));
   const broken = await p.js("[...document.querySelectorAll('#main img, header img')].filter(i => !i.src.startsWith('data:')).length");
   check('the offline file shows every page', !bad.length, bad);
   check('every page there starts at the top', !low.length, low);
@@ -52,5 +66,5 @@ async function offline() {
   const out = [...new Set(p.asked.filter(u => /^https?:/.test(u) && !/\/data\/charts\.json$|\/issues\?state=all/.test(u)))];   // the numbers of the charts and the messages of the SlopPad are live
   check('it asks nothing else from the internet', !out.length && !broken, out.slice(0, 5));
 }
-try { await Promise.all([onPhone(), tour(), offline()]) } catch (e) { check('the browser test itself', false, e.stack) } finally { await B.close() }
+try { await Promise.all([onPhone(), tour(), card(), offline()]) } catch (e) { check('the browser test itself', false, e.stack) } finally { await B.close() }
 process.exit(failed ? 1 : 0);

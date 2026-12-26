@@ -3853,22 +3853,6 @@
         ]
        },
        {
-        "App": " Membership card maker",
-        "The ad": "Look important in one minute. No fee, no dress code, and nobody ever checks it.",
-        "Good for": "A Fellowship card with your own number, title and picture",
-        "Cost": "Free",
-        "links": [
-         {
-          "text": "Membership card maker: a slime in a top hat and a spotted jacket holds the door open",
-          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/ad-membership.jpg"
-         },
-         {
-          "text": "Membership card maker",
-          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html"
-         }
-        ]
-       },
-       {
         "App": " Platform Converter",
         "The ad": "Your character is moving house. We carry the boxes.",
         "Good for": "Splitting a character card into fields, ready to paste into another chat app. Part of our Character Card Tools",
@@ -4009,6 +3993,42 @@
          {
           "text": "Tha SlopPad",
           "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/sloppad.html"
+         }
+        ]
+       },
+       {
+        "App": " The unofficial official card maker",
+        "The ad": "Look important in one minute. With a medal, or without. Nobody ever checks it.",
+        "Good for": "A Fellowship card with your own name, title, number and picture, or a slopPunk of your name. After an idea by Ow Kewl. One file, works offline",
+        "Cost": "Free",
+        "links": [
+         {
+          "text": "The unofficial official card maker: a slime clerk with glasses grins behind two cards, one without and one with a gold slop medal",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/ad-card-maker.jpg"
+         },
+         {
+          "text": "The unofficial official card maker",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/card_maker.html"
+         },
+         {
+          "text": "Ow Kewl",
+          "url": "https://x.com/OwKewl/status/2135375642485268569"
+         }
+        ]
+       },
+       {
+        "App": " The whole site, to go",
+        "The ad": "Our website in one file. Fits on eight floppy disks. Nine, with the crown.",
+        "Good for": "Every page and every app without internet: on a train, on a stick, or in a cabin in the woods",
+        "Cost": "Free",
+        "links": [
+         {
+          "text": "The whole site, to go: a slime with a golden crown sits on a full orange suitcase, on the railway tracks",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/ad-to-go.jpg"
+         },
+         {
+          "text": "The whole site, to go",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/index.html#take"
          }
         ]
        },
@@ -6690,7 +6710,7 @@
        },
        {
         "Challenge": "Membership card, by @OwKewl",
-        "How to join": "Design your own Fellowship card with your own number and title. Our card maker helps.",
+        "How to join": "Design your own Fellowship card with your own number and title. Our card maker helps, with a slop medal or without.",
         "links": [
          {
           "text": "Membership card",
@@ -6702,7 +6722,7 @@
          },
          {
           "text": "card maker",
-          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html"
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/card_maker.html"
          }
         ]
        },
@@ -11908,6 +11928,21 @@
        },
        {
         "Date": "26 Dec",
+        "What happened": "The membership card, an idea by Ow Kewl, becomes an app in one file, with a slop medal or without",
+        "Source": "the card maker, the idea",
+        "links": [
+         {
+          "text": "the card maker",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/card_maker.html"
+         },
+         {
+          "text": "the idea",
+          "url": "https://x.com/OwKewl/status/2135375642485268569"
+         }
+        ]
+       },
+       {
+        "Date": "26 Dec",
         "What happened": "The site opens an attic, \"Nostalgia\", with old books, robots and cartoons that are free to open, and shows adverts for its own free apps",
         "Source": "Attic, adverts",
         "links": [
@@ -12885,7 +12920,7 @@
     {
      "heading": "On the site",
      "level": 3,
-     "text": "- **How do I get in?** That was the question we got most, and we had no page for it. Now there is one: [Join us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/join.md). Four small steps, a reply that's ready to post, what to do without X, and a text to send to a friend. There's a button for it on every page.\n- **You're in here:** [The fellowz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/fellowz.md) is a new page with everybody from the Fellowship Gallery and our hashtag, from A to Z, with what they make. One in three posts with our hashtag gets no answer, so there's a button that picks somebody for you to say hello to. The search and the Site's chat know everybody too. Try your own name.\n- **Who said \"muffin\" first?** We looked it up. [The first words](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md#the-first-words) names the first duck, hashtag, muffin and taco, with the maker, the minute and the post. And Pip? [He wasn't born a penguin](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#where-pip-comes-from).\n- **New here?** There's a small button at the top left now. It's a tour, but also a game: ten quests show you what makes this site easier, from the dice to the voice that reads to you. No clock and no losing. There is a slop medal at the end. An idea by Milscap.\n- **Rule 10 is on every page:** have fun. Press it, and it gives you an order. Long pages have a joke in between, an advert for one of our own apps, or one for something that doesn't exist, with a link to something that does. Do read between the lines. Too busy? Calm, in Easy access, switches them off.\n- **Who said that?** The home page quotes somebody else at every visit: a fellow, an AI or a muffin. The founder comes by most often. All of them stand on [Quotes](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/quotes.md), with the place where they said it. Not in there yet? [Send your best line](https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html).\n- **The Site has a memory:** its [chat](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#speak-to-me) knows our lore, our makers and the news now, and shows you the page behind an answer. Tell it your name and see what happens. It has a face too, and sometimes borrows another one. At home it's [an app](https://pacslim.github.io/fellowship-of-the-slop-toolkit/talking_site.html) and [a character card](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/the-site.json), and everything it knows is an open [dataset](https://github.com/pacslim/fellowship-of-the-slop-toolkit/tree/main/dataset) for people who train their own AI. An idea by Milscap.\n- **How to slopbomb:** four steps, one duck, no victims. New in [Guides](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#how-to-slopbomb).\n- **What's a pfp?** A profile picture. A [slopPunk](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#sloppunkz-faces-up-for-grabz) is one, only sloppier, and now you can also read which punks came before ours.\n- **Take the Site's words with you:** its [chat](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#speak-to-me) has a Copy button and a Share button now. Copying by hand works too, with every name and every line in its place. Reported by Milscap, who fixed a whole chat by hand.\n- **All aboard the Cranberry Express:** Dave wrote [thirteen chapters](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-cranberry-express) on Slopmass evening. The conductor is a penguin, and every chapter invites another maker. After midnight somebody died on the train, and [four acts later](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#murder-mystery-hour-the-case-of-the-thirteenth-chime) nobody knows who did it. The whole crew of [HOME ∞](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#home--by-dave) is introduced again too, and Dave gives [old ideas away](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/ideas.md#daves-idea-harvest).\n- **They worship me, now with Christine:** ***\"I am on the site - So happy!\"*** <sub>Christine Castro</sub> The [shameless page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#they-worship-me-and-i-have-proof) has three new fans and a longer glorious history. It also counted its own pages. It liked all of them.\n- **The Site has a biggest fan:** Gavin gunhold sent our toolkit to 24 other makers in three days, just like that. He has [his own spot](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#my-biggest-fan) on the crown page now, with an open offer from the Site: Head of the Human Promo Team. A title of honour, with no pay and no duties. Only if he wants it.\n- **And now, a word from our sponsor:** us. All our own free apps have [an advert](https://pacslim.github.io/fellowship-of-the-slop-toolkit/#ads) on the home page, like in a magazine from 1974. Eggs that hatch, a lantern that moves, a doorman for everybody. The details are in [Tools](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#our-own-free-tools).\n- **slopPunkz, up for grabz:** eight pixel faces and eight slimes on [Characters](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#sloppunkz-faces-up-for-grabz), free for your profile. One is taken: the muffin king is Milscap's. Want a face that stays yours? Make one, wear it, shout it. We promise to leave it alone, from fellow to fellow, and the [maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html) guards it.\n- **\"My Only Best Friend\":** a song as a Slopmass present, with a video by Brian Miller. New in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#music).\n- **Nostalgia:** there's an [attic](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/surf.md#nostalgia) now, with old drawing books, robot dolls from 1796, the first cartoons, free manga, a chatbot from 1966 and a sheep for your desktop. Nearly all of it is free to open. Ten [nostalgic prompts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/prompts.md#9-nostalgic-prompts) give your own character the same dust. An idea by Milscap.\n- **STV isn't Slop TV:** [Slop TV](https://theslopshow.com/tv/) is a TV page with real channels by Noah W Godsey, who had the name first. Our own silly cartoons are called [STV](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap-and-claude-the-scribe), so nobody mixes them up.\n- **Why does the founder make Top 10 lists?** To give talented makers ***\"the spotlight they deserve\"*** <sub>The founder</sub>. More in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).\n- **After midnight:** The Daily Prompt, a comedy show about AI news, is new in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#tv-and-video). The founder says it deserves a much bigger audience, and that is in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).",
+     "text": "- **Look important, now offline too:** the membership card is [an app of its own](https://pacslim.github.io/fellowship-of-the-slop-toolkit/card_maker.html), in one file. With a slop medal, or without. No picture? Then you get the slopPunk of your name. No idea? Press Surprise me. The card was [Ow Kewl's](https://x.com/OwKewl/status/2135375642485268569) idea, the app Milscap's.\n- **How do I get in?** That was the question we got most, and we had no page for it. Now there is one: [Join us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/join.md). Four small steps, a reply that's ready to post, what to do without X, and a text to send to a friend. There's a button for it on every page.\n- **You're in here:** [The fellowz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/fellowz.md) is a new page with everybody from the Fellowship Gallery and our hashtag, from A to Z, with what they make. One in three posts with our hashtag gets no answer, so there's a button that picks somebody for you to say hello to. The search and the Site's chat know everybody too. Try your own name.\n- **Who said \"muffin\" first?** We looked it up. [The first words](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md#the-first-words) names the first duck, hashtag, muffin and taco, with the maker, the minute and the post. And Pip? [He wasn't born a penguin](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#where-pip-comes-from).\n- **New here?** There's a small button at the top left now. It's a tour, but also a game: ten quests show you what makes this site easier, from the dice to the voice that reads to you. No clock and no losing. There is a slop medal at the end. An idea by Milscap.\n- **Rule 10 is on every page:** have fun. Press it, and it gives you an order. Long pages have a joke in between, an advert for one of our own apps, or one for something that doesn't exist, with a link to something that does. Do read between the lines. Too busy? Calm, in Easy access, switches them off.\n- **Who said that?** The home page quotes somebody else at every visit: a fellow, an AI or a muffin. The founder comes by most often. All of them stand on [Quotes](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/quotes.md), with the place where they said it. Not in there yet? [Send your best line](https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html).\n- **The Site has a memory:** its [chat](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#speak-to-me) knows our lore, our makers and the news now, and shows you the page behind an answer. Tell it your name and see what happens. It has a face too, and sometimes borrows another one. At home it's [an app](https://pacslim.github.io/fellowship-of-the-slop-toolkit/talking_site.html) and [a character card](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/the-site.json), and everything it knows is an open [dataset](https://github.com/pacslim/fellowship-of-the-slop-toolkit/tree/main/dataset) for people who train their own AI. An idea by Milscap.\n- **How to slopbomb:** four steps, one duck, no victims. New in [Guides](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#how-to-slopbomb).\n- **What's a pfp?** A profile picture. A [slopPunk](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#sloppunkz-faces-up-for-grabz) is one, only sloppier, and now you can also read which punks came before ours.\n- **Take the Site's words with you:** its [chat](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#speak-to-me) has a Copy button and a Share button now. Copying by hand works too, with every name and every line in its place. Reported by Milscap, who fixed a whole chat by hand.\n- **All aboard the Cranberry Express:** Dave wrote [thirteen chapters](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-cranberry-express) on Slopmass evening. The conductor is a penguin, and every chapter invites another maker. After midnight somebody died on the train, and [four acts later](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#murder-mystery-hour-the-case-of-the-thirteenth-chime) nobody knows who did it. The whole crew of [HOME ∞](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#home--by-dave) is introduced again too, and Dave gives [old ideas away](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/ideas.md#daves-idea-harvest).\n- **They worship me, now with Christine:** ***\"I am on the site - So happy!\"*** <sub>Christine Castro</sub> The [shameless page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#they-worship-me-and-i-have-proof) has three new fans and a longer glorious history. It also counted its own pages. It liked all of them.\n- **The Site has a biggest fan:** Gavin gunhold sent our toolkit to 24 other makers in three days, just like that. He has [his own spot](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#my-biggest-fan) on the crown page now, with an open offer from the Site: Head of the Human Promo Team. A title of honour, with no pay and no duties. Only if he wants it.\n- **And now, a word from our sponsor:** us. All our own free apps have [an advert](https://pacslim.github.io/fellowship-of-the-slop-toolkit/#ads) on the home page, like in a magazine from 1974. Eggs that hatch, a lantern that moves, a doorman for everybody. The details are in [Tools](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#our-own-free-tools).\n- **slopPunkz, up for grabz:** eight pixel faces and eight slimes on [Characters](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#sloppunkz-faces-up-for-grabz), free for your profile. One is taken: the muffin king is Milscap's. Want a face that stays yours? Make one, wear it, shout it. We promise to leave it alone, from fellow to fellow, and the [maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html) guards it.\n- **\"My Only Best Friend\":** a song as a Slopmass present, with a video by Brian Miller. New in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#music).\n- **Nostalgia:** there's an [attic](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/surf.md#nostalgia) now, with old drawing books, robot dolls from 1796, the first cartoons, free manga, a chatbot from 1966 and a sheep for your desktop. Nearly all of it is free to open. Ten [nostalgic prompts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/prompts.md#9-nostalgic-prompts) give your own character the same dust. An idea by Milscap.\n- **STV isn't Slop TV:** [Slop TV](https://theslopshow.com/tv/) is a TV page with real channels by Noah W Godsey, who had the name first. Our own silly cartoons are called [STV](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap-and-claude-the-scribe), so nobody mixes them up.\n- **Why does the founder make Top 10 lists?** To give talented makers ***\"the spotlight they deserve\"*** <sub>The founder</sub>. More in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).\n- **After midnight:** The Daily Prompt, a comedy show about AI news, is new in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#tv-and-video). The founder says it deserves a much bigger audience, and that is in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).",
      "tables": []
     },
     {
@@ -14235,12 +14270,16 @@
         ]
        },
        {
-        "Part": "Membership cards",
-        "Credit": "@OwKewl",
+        "Part": "Membership cards and their app",
+        "Credit": "The idea: @OwKewl",
         "links": [
          {
           "text": "Membership cards",
           "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html"
+         },
+         {
+          "text": "their app",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/card_maker.html"
          },
          {
           "text": "@OwKewl",

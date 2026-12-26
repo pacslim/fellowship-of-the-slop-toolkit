@@ -1,4 +1,4 @@
-// slopPunkz: a word goes in, a pixel face comes out. Used by the maker (tools/slop_punkz.html) and by the talking Site (talk.js).
+// slopPunkz: a word goes in, a pixel face comes out. Used by the maker (tools/slop_punkz.html), the talking Site (talk.js) and the membership card (card.js).
 const PUNKZ = (() => {
 const TAU = Math.PI * 2, clamp = (v, a, b) => Math.min(b, Math.max(a, v));
 function fnv1a(s) { let h = 2166136261; for (let i = 0; i < s.length; i++) h = Math.imul(h ^ s.charCodeAt(i), 16777619); return h >>> 0 }
@@ -133,8 +133,8 @@ const SITE_FACE = (() => {
 })();
 // a picture address for an <img>, sharp at any size
 const pfp = px => 'data:image/svg+xml,' + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${N} ${N}" shape-rendering="crispEdges">${svgOf(px)}</svg>`);
-// a face nobody has claimed. Give it a word, or it makes one up
-const anyFace = (seed = 'face ' + Math.random()) => { for (let i = 0; ; i++) { const s = i ? seed + i : seed, f = punk(s, {}); if (!TAKEN[faceprint(s, f)]) return pfp(pixels(s, f)) } };
-return { TAU, clamp, fnv1a, RNG, N, CREW, EYES, INKS, VIBE, PARTS, TAKEN, SITE_FACE, nameOf, punk, pixels, svgOf, faceprint, pfp, anyFace };
+// a face nobody has claimed, as pixels or as a picture address. Give it a word, or it makes one up
+const freeFace = (seed = 'face ' + Math.random()) => { for (let i = 0; ; i++) { const s = i ? seed + i : seed, f = punk(s, {}); if (!TAKEN[faceprint(s, f)]) return pixels(s, f) } }, anyFace = seed => pfp(freeFace(seed));
+return { TAU, clamp, fnv1a, RNG, N, CREW, EYES, INKS, VIBE, PARTS, TAKEN, SITE_FACE, nameOf, punk, pixels, svgOf, faceprint, pfp, freeFace, anyFace };
 })();
 if (typeof module !== 'undefined') module.exports = PUNKZ;
