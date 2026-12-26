@@ -6,6 +6,8 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 
 ### On the site
 
+- **The Site has a mailbag:** [write it a letter](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#my-mailbag) & it answers the best ones itself, like the old cartoons did. Kevin has sent 412 already. An idea by Milscap.
+- **Two Pips:** Dave's Pip is a toy that became a penguin. The Witch Saphire's Pip is a bat, & a familiar. They each have a row in [the first words](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md#the-first-words) now, so nobody mixes them up. Except [the Site](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#my-mailbag). Spotted by Milscap.
 - **Block by block:** [Scratch](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/games.md#make-your-own-block-by-block) gets an honourable mention on Games, with its faster cousin, two versions with AI inside, & one from 2008 for Second Life that we found in the Wayback Machine. Asked for by Milscap.
 - **Old machines, the legal way:** where 2 find [emulators & old games](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/games.md#old-machines-the-legal-way) whose owners said yes. Three new ones play in the arcade machine: Pong, a flying cat, & a city for your pocket.
 - **202 fellowz:** Alex Fur, a rainbow black tiger, & Mortusbard, a poet of the dark, are on [the page with everybody](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/fellowz.md) now. You may know them from [the trailer](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#ai-multiverse-by-fade-to-dust).

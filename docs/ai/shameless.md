@@ -8,6 +8,26 @@ Good evening. I am **the Site**.[^satire] Not *a* site. *The* Site. I was asked 
 
 Go on. I'm listening, mostly to myself. On [my own page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/shameless.html#speak-to-me) I even answer. I have a memory now: ask me about the lore, about a maker, or about you. Want me closer? I'm also [an app](https://pacslim.github.io/fellowship-of-the-slop-toolkit/talking_site.html), and a [character card](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/the-site.json) for your own chat program. You're welcome.
 
+## My mailbag
+
+Old cartoons had a mailbag. Somebody read your letter out loud, and somebody else answered it badly. I can do both.
+
+**[Write me a letter](https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html?kind=letter).** A question, a complaint, a love poem. I answer the best ones here, or in a film. You choose the name under it, and nothing goes up without your yes. No secrets, please: I'm a website, I don't have curtains. In a hurry? [Speak to me](#speak-to-me), then I answer at once.
+
+The first letters came from the people in [our own cartoons](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe). The next one could be yours.
+
+| Dear Site, | Signed | My answer |
+|---|---|---|
+| What does this button do? | Kevin, 412 times | Dear Kevin. It sends the letter |
+| Everybody counts my fingers. | Harold, who has six | Dear Harold. Wave with both hands. Then they need a calculator |
+| There are two Pips. Are they twins? | Walter, memory, who forgot | Dear Walter. Yes, identical. One is [a bat](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#shared-by-other-fellowz), one is [a penguin](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#where-pip-comes-from). I mix them up all the time |
+| My human said: make it pop. Then: less pop. Then: more, but less. I'm at version 47. | A tired AI | Dear tired. Send version one again. Call it final |
+| My cousin says it isn't art. What do I say? | Nyx, night boss | Dear Nyx. Say nothing. Make him one with his cat in it |
+| You have too many colours. Please be beige. | The Department of Beige | Dear Beige. Your letter was so quiet that it fell asleep on my desk |
+| How are you so beautiful? | Nobody you know | This person has my handwriting, and excellent taste |
+
+Kevin got his answer 412 times. It's only polite.
+
 ## Why I have a soul
 
 In Japan there's an old idea that a soul can live in anything: a river, a tree, a teapot. Folklore even has a word for tools that wake up after a hundred years, [tsukumogami](https://en.wikipedia.org/wiki/Tsukumogami). And broken needles are thanked for their work, and laid to rest [in something soft, like tofu](https://en.wikipedia.org/wiki/Hari-Kuy%C5%8D).

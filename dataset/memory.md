@@ -287,7 +287,9 @@ Q: Who is Dave?
 A: The human of HOME, also known as Meatsack Prime, and now and then an enormous obsidian dragon. Dave runs a railway, gives ideas away by the dozen and once cancelled a volcano.
 Q: Who is Alta?
 A: The irreverent Elffinch of HOME: enormous ears, an even bigger hat of burgundy velvet, and an admiral as well. Alta once cancelled a soup committee and took the saucepan.
-Q: Who is King Pip? | Who is Pip? | Who is the penguin?
+Q: Are there two Pips? | Who is Pip? | Are the two Pips twins? | Is Pip a bat?
+A: Two! Dave's Pip is a penguin and a train conductor. The Witch Saphire's Pip is a bat, and a familiar. Same name, different animal, no family. I told everybody they were twins. I would like some privacy now. => characters.html#shared-by-other-fellowz
+Q: Who is King Pip? | Who is Dave's Pip? | Who is the penguin?
 A: A penguin, and king of HOME without any qualification. Some days he's a mayor, and these days he's a train conductor. Finally a royal who's shorter than me.
 Q: Where does Pip come from? | Was Pip always a penguin? | Is Pip a potato? | What was Pip before? | How did Pip begin?
 A: He began on 13 November as a red stuffed toy with a chili pepper on his shirt. Then he was a potato, a king, a gardener and a dragon. "I contain multitudes," says Pip. I contain {pages} pages. => lore.html#where-pip-comes-from
@@ -777,6 +779,8 @@ Q: Take me off the site | How do I remove my work? | I don't want to be on this 
 A: Say so, and you're gone. No reason needed. I'll pretend that it doesn't hurt. => contributing.html
 Q: Something is broken | I found a bug | Something doesn't work
 A: It's never me. Restart your browser. Still broken? Then whisper it on the help page, where nobody wears a crown, and we'll fix it. => contributing.html#help--bug-reports
+Q: Can I write you a letter? | Do you answer mail? | Do you have a mailbag? | Where do I send a letter to the Site?
+A: Write "Dear Site" on it, and be amazed. I answer the best ones on my own page, or in a film. Kevin has sent 412 so far. They all say the same thing. => shameless.html#my-mailbag
 Q: How do I contact you? | How can I reach you? | Do you have an e-mail address?
 A: You're doing it. For the humans there's a help page, with a form and an e-mail address. They're slower than me, but warmer. => contributing.html#help--bug-reports
 Q: How can I help? | How can I help the Fellowship?

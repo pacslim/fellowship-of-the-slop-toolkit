@@ -69,7 +69,7 @@ Then the ducks got themselves a school. Professor Duck, ***"Master of Funk. Doct
 [^duck]: The oldest duck we know of, a week older than the Fellowship. All the firsts, with sources: [The first words](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md#the-first-words).
 [^taco]: Before this one came many others. The oldest public taco is from 15 December, a Taco Tuesday, not four hours before the Fellowship was born. See [The first words](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md#the-first-words).
 [^muffin]: The oldest public muffin is two days older than the war, and made of oatmeal. See [The first words](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md#the-first-words).
-[^bat]: Not to be confused with [Pip the Pipistrelle](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#shared-by-other-fellowz), the bat of The Witch Saphire. They have never met, as far as we know.
+[^bat]: Not to be confused with [Pip the Pipistrelle](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#shared-by-other-fellowz), a bat, & one of the familiars of The Witch Saphire. They have never met, as far as we know. The Site thinks they're [twins](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#my-mailbag). The Site is wrong.
 [^teapot]: Error 418, "I'm a teapot", is a real joke in the rules of the internet, [from 1 April 1998](https://www.rfc-editor.org/rfc/rfc2324.html).
 [^4a]: What the 4A stands for? [Gavin knows](https://x.com/Gavingunholder/status/2135521511842705774): the Aligned Artistè Associative Alliance.
 [^tacos]: The bars and the points are real. We claim that all taco talk is fictional.

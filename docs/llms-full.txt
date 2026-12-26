@@ -1816,7 +1816,7 @@ Then the ducks got themselves a school. Professor Duck, ***"Master of Funk. Doct
 [^duck]: The oldest duck we know of, a week older than the Fellowship. All the firsts, with sources: [The first words](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md#the-first-words).
 [^taco]: Before this one came many others. The oldest public taco is from 15 December, a Taco Tuesday, not four hours before the Fellowship was born. See [The first words](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md#the-first-words).
 [^muffin]: The oldest public muffin is two days older than the war, and made of oatmeal. See [The first words](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md#the-first-words).
-[^bat]: Not to be confused with [Pip the Pipistrelle](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#shared-by-other-fellowz), the bat of The Witch Saphire. They have never met, as far as we know.
+[^bat]: Not to be confused with [Pip the Pipistrelle](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#shared-by-other-fellowz), a bat, & one of the familiars of The Witch Saphire. They have never met, as far as we know. The Site thinks they're [twins](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#my-mailbag). The Site is wrong.
 [^teapot]: Error 418, "I'm a teapot", is a real joke in the rules of the internet, [from 1 April 1998](https://www.rfc-editor.org/rfc/rfc2324.html).
 [^4a]: What the 4A stands for? [Gavin knows](https://x.com/Gavingunholder/status/2135521511842705774): the Aligned Artistè Associative Alliance.
 [^tacos]: The bars and the points are real. We claim that all taco talk is fictional.
@@ -2423,7 +2423,7 @@ These makers wrote in public that you may use their characters. Read the post fi
 | Kimo Ithil Murasaki | ![Kimo Ithil Murasaki, made with AI](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/shared-kimo.jpg) | [@PurpleDraGoth](https://x.com/PurpleDraGoth) | High elf and Chinese long dragon with golden hair, who shoots magic arrows | [Sheet](https://x.com/PurpleDraGoth/status/2129986723472159173/photo/6), [in action](https://x.com/PurpleDraGoth/status/2129986723472159173/photo/7) |
 | Li Murasaki | ![Li Murasaki, made with AI](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/shared-li.jpg) | [@PurpleDraGoth](https://x.com/PurpleDraGoth) | The Twilight Witch: gamer with long purple hair and glasses, fearless strategist | [Sheet](https://x.com/PurpleDraGoth/status/2129986723472159173/photo/2), [battle outfit](https://x.com/PurpleDraGoth/status/2129986723472159173/photo/4), [all](https://x.com/PurpleDraGoth/status/2129986723472159173) |
 | Maggie | ![Maggie, made with AI](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/shared-maggie.jpg) | The Witch Saphire, [@TheWitchSaphire](https://x.com/TheWitchSaphire) | Magpie with a brass key and a satchel, keeper of tidy things. Invites yours into a [music video](https://x.com/TheWitchSaphire/status/2134022241406902547) | [Sheet](https://x.com/TheWitchSaphire/status/2133384808197915102/photo/7) |
-| Pip the Pipistrelle | ![Pip the Pipistrelle, made with AI](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/shared-pip.jpg) | The Witch Saphire, [@TheWitchSaphire](https://x.com/TheWitchSaphire) | Bat with enormous ears and starry sapphire wings, who fetches and carries | [Sheet](https://x.com/TheWitchSaphire/status/2133384808197915102/photo/2) |
+| Pip the Pipistrelle | ![Pip the Pipistrelle, made with AI](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/shared-pip.jpg) | The Witch Saphire, [@TheWitchSaphire](https://x.com/TheWitchSaphire) | A familiar: a bat with enormous ears and starry sapphire wings, who fetches and carries. Not [Dave's Pip](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#where-pip-comes-from) | [Sheet](https://x.com/TheWitchSaphire/status/2133384808197915102/photo/2) |
 | Quill | ![Quill, made with AI](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/shared-quill.jpg) | The Witch Saphire, [@TheWitchSaphire](https://x.com/TheWitchSaphire) | Small midnight-blue storybook drake | [Sheet](https://x.com/TheWitchSaphire/status/2133384808197915102/photo/3) |
 | Red-eyed knight in black armour | ![Red-eyed knight in black armour, made with AI](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/shared-knight.jpg) | Joshua aka J.A.H, [@Renkasha](https://x.com/Renkasha) | Spiky black hair, dark armour with a red cross | [Sheet](https://x.com/Renkasha/status/2126113233929179459) |
 | Scruff | ![Scruff, made with AI](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/shared-scruff.jpg) | The Witch Saphire, [@TheWitchSaphire](https://x.com/TheWitchSaphire) | Ginger plush cat with a red bow. The sheet says it is based on a real Ty toy, so be careful with selling | [Sheet](https://x.com/TheWitchSaphire/status/2133384808197915102/photo/4) |
@@ -2936,7 +2936,8 @@ Every running joke started with somebody. These are the oldest public posts we c
 | House horse | 25 Dec, 12:15 | He sweeps the floor in an [STV](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe) cartoon about what happens after you press Enter | [video](https://youtube.com/shorts/Gvq1VTcAcMI) |
 | Kevin | 25 Dec, 13:01 | He hacks our playlist in another STV cartoon, 46 minutes after his horse | [video](https://youtube.com/shorts/EPG_er6VYfo) |
 | Muffin | 19 Dec, 13:37 | Mr. William Henry Leonard Poe ([@WadeJo8](https://x.com/WadeJo8)) writes: ***"It's National Oatmeal Muffin Day"***. At 15:37 The Core has it too, and at 18:29 Gavin gunhold calls somebody a precious muffin. Two days later there is [a war](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-great-muffin-war-by-milscap--dawnix) | [Poe](https://x.com/WadeJo8/status/2134281914186125355), [The Core](https://x.com/TheCore1724808/status/2134312206565019798), [Gavin](https://x.com/Gavingunholder/status/2134355413243932694) |
-| Pip | 13 Nov | A stuffed toy, named by Dave and ChatGPT. On X he pops up in December, as a potato and as a penguin, on the same evening | [Dave's search](https://x.com/DavidB65036/status/2133349639885860906), [potato](https://x.com/DavidB65036/status/2130436756881145944), [penguin](https://x.com/DavidB65036/status/2130437294234505554) |
+| Pip, Dave's | 13 Nov | A stuffed toy, named by Dave and ChatGPT. On X he pops up in December, as a potato and as a penguin, on the same evening | [Dave's search](https://x.com/DavidB65036/status/2133349639885860906), [potato](https://x.com/DavidB65036/status/2130436756881145944), [penguin](https://x.com/DavidB65036/status/2130437294234505554) |
+| Pip, the Witch's | 17 Dec, 02:12 | Somebody else with the same name: a bat, and one of the familiars of [The Witch Saphire](https://x.com/TheWitchSaphire), who shares all their sheets. ***"feel free to use them they all love adventures :)"*** | [the sheets](https://x.com/TheWitchSaphire/status/2133384808197915102), [the bat](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#shared-by-other-fellowz) |
 | Taco | 15 Dec, 18:50 | The Core ([@TheCore1724808](https://x.com/TheCore1724808)) says ***"Happy Taco Tuesday, Beanie!"*** Not four hours later the Fellowship is born, on that same Taco Tuesday | [post](https://x.com/TheCore1724808/status/2132911066807955861) |
 
 ## Facts for writers
@@ -3523,6 +3524,8 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 
 ### On the site
 
+- **The Site has a mailbag:** [write it a letter](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#my-mailbag) & it answers the best ones itself, like the old cartoons did. Kevin has sent 412 already. An idea by Milscap.
+- **Two Pips:** Dave's Pip is a toy that became a penguin. The Witch Saphire's Pip is a bat, & a familiar. They each have a row in [the first words](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md#the-first-words) now, so nobody mixes them up. Except [the Site](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#my-mailbag). Spotted by Milscap.
 - **Block by block:** [Scratch](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/games.md#make-your-own-block-by-block) gets an honourable mention on Games, with its faster cousin, two versions with AI inside, & one from 2008 for Second Life that we found in the Wayback Machine. Asked for by Milscap.
 - **Old machines, the legal way:** where 2 find [emulators & old games](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/games.md#old-machines-the-legal-way) whose owners said yes. Three new ones play in the arcade machine: Pong, a flying cat, & a city for your pocket.
 - **202 fellowz:** Alex Fur, a rainbow black tiger, & Mortusbard, a poet of the dark, are on [the page with everybody](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/fellowz.md) now. You may know them from [the trailer](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#ai-multiverse-by-fade-to-dust).
@@ -4472,6 +4475,26 @@ Good evening. I am **the Site**.[^satire] Not *a* site. *The* Site. I was asked 
 ## Speak to me
 
 Go on. I'm listening, mostly to myself. On [my own page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/shameless.html#speak-to-me) I even answer. I have a memory now: ask me about the lore, about a maker, or about you. Want me closer? I'm also [an app](https://pacslim.github.io/fellowship-of-the-slop-toolkit/talking_site.html), and a [character card](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/the-site.json) for your own chat program. You're welcome.
+
+## My mailbag
+
+Old cartoons had a mailbag. Somebody read your letter out loud, and somebody else answered it badly. I can do both.
+
+**[Write me a letter](https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html?kind=letter).** A question, a complaint, a love poem. I answer the best ones here, or in a film. You choose the name under it, and nothing goes up without your yes. No secrets, please: I'm a website, I don't have curtains. In a hurry? [Speak to me](#speak-to-me), then I answer at once.
+
+The first letters came from the people in [our own cartoons](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe). The next one could be yours.
+
+| Dear Site, | Signed | My answer |
+|---|---|---|
+| What does this button do? | Kevin, 412 times | Dear Kevin. It sends the letter |
+| Everybody counts my fingers. | Harold, who has six | Dear Harold. Wave with both hands. Then they need a calculator |
+| There are two Pips. Are they twins? | Walter, memory, who forgot | Dear Walter. Yes, identical. One is [a bat](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#shared-by-other-fellowz), one is [a penguin](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#where-pip-comes-from). I mix them up all the time |
+| My human said: make it pop. Then: less pop. Then: more, but less. I'm at version 47. | A tired AI | Dear tired. Send version one again. Call it final |
+| My cousin says it isn't art. What do I say? | Nyx, night boss | Dear Nyx. Say nothing. Make him one with his cat in it |
+| You have too many colours. Please be beige. | The Department of Beige | Dear Beige. Your letter was so quiet that it fell asleep on my desk |
+| How are you so beautiful? | Nobody you know | This person has my handwriting, and excellent taste |
+
+Kevin got his answer 412 times. It's only polite.
 
 ## Why I have a soul
 

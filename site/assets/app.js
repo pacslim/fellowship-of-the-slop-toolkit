@@ -351,6 +351,9 @@ function initPage() {
       field('what').value ||= 'This slopPunk is mine. I wear it here: ';
     }
     pic.className = 'mug'; pic.alt = ''; face.prepend(pic); kind.addEventListener('change', look); field('link').addEventListener('input', look); look();
+    // a letter to the Site: the same form, other words
+    const ask = $('[data-ask]', feed), sign = $('[data-sign]', feed), what = field('what'), plain = [ask.textContent, what.placeholder, sign.textContent], post = () => { const l = /letter/.test(kind.value); $('[data-letter]', feed).hidden = !l; [ask.textContent, what.placeholder, sign.textContent] = l ? ['Dear Site,', 'What does this button do?', 'Signed'] : plain };
+    kind.addEventListener('change', post); post();
     feed.onsubmit = e => {
       e.preventDefault();
       const f = Object.fromEntries([...new FormData(feed)].map(([k, v]) => [k, String(v).trim()])), title = `Slop: ${f.what.replace(/\s+/g, ' ').slice(0, 60)}`;
