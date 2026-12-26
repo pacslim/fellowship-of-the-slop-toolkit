@@ -7,7 +7,7 @@ burger.onclick = () => burger.setAttribute('aria-expanded', menu.classList.toggl
 
 // search
 const box = $('#search'), q = $('#q'), hits = $('#hits');
-const names = { index: 'Home', 'which-tool': 'Which tool?', contributing: 'Join in' };
+const names = { index: 'Home', 'which-tool': 'Which tool?', contributing: 'Add or fix' };
 // no words yet: three random finds. A typo: the words it could have been
 function ideas(typos) {
   const titles = [...new Set(window.INDEX.map(r => r[2]))], all = typos && [...new Set(titles.flatMap(t => norm(t).split(/[^a-z0-9]+/)))];
@@ -200,16 +200,17 @@ function initPage() {
 
   $$('[data-search]').forEach(b => b.onclick = openSearch);
 
-  // filter on the tools page
-  if (document.body.dataset.page === 'tools') {
+  // filter on the tools page and on the page with all fellowz
+  const people = document.body.dataset.page === 'fellowz';
+  if (people || document.body.dataset.page === 'tools') {
     const rows = $$('.doc tbody tr'), bar = document.createElement('div'); bar.className = 'filter';
-    bar.innerHTML = '<input type="search" placeholder="Filter: music, video, voice…" aria-label="Filter tools"><label><input type="checkbox" value="open"> Open source</label><label><input type="checkbox" value="local"> On your own computer</label><button type="button" data-tool>Pick one for me</button><output></output>';
+    bar.innerHTML = people ? '<input type="search" placeholder="Find yourself, or music, games, horror…" aria-label="Find a fellow"><button type="button" class="main-btn" data-tool>Say hello to somebody</button><output></output>' : '<input type="search" placeholder="Filter: music, video, voice…" aria-label="Filter tools"><label><input type="checkbox" value="open"> Open source</label><label><input type="checkbox" value="local"> On your own computer</label><button type="button" data-tool>Pick one for me</button><output></output>';
     $('.doc h2').before(bar);
     const input = $('input', bar), out = $('output', bar);
     const heading = r => { let e = r.closest('.table'); while (e && e.tagName !== 'H2') e = e.previousElementSibling; return e };
     rows.forEach(r => { r.h = heading(r); r.t = norm(r.textContent + ' ' + r.h.textContent) });
     const run = () => {
-      const words = norm(input.value).split(/\s+/).filter(Boolean), on = v => $(`[value=${v}]`, bar).checked;
+      const words = norm(input.value).split(/\s+/).filter(Boolean), on = v => $(`[value=${v}]`, bar)?.checked;
       const active = words.length || on('open') || on('local'); let n = 0;
       rows.forEach(r => {
         const ok = words.every(w => r.t.includes(w)) && (!on('open') || /open source|agpl|gpl-|apache-2|\bmit\b/.test(r.t)) && (!on('local') || /own computer|without internet|local model|cards on windows/.test(r.t));
@@ -221,14 +222,16 @@ function initPage() {
         else if (e.tagName === 'H2') e.hidden = active && !rows.some(r => r.h === e && !r.hidden);
         else e.hidden = !!active;
       });
-      out.textContent = n === 1 ? '1 tool' : n + ' tools';
+      out.textContent = `${n} ${people ? 'fellow' : 'tool'}${n === 1 ? '' : people ? 'z' : 's'}`;
     };
     bar.oninput = run; run();
     let had;
     $('[data-tool]', bar).onclick = () => {
       const free = rows.filter(r => !r.hidden && r !== had); if (!free.length) return;
       had?.classList.remove('picked'); had = free[Math.floor(Math.random() * free.length)]; had.classList.add('picked');
-      had.scrollIntoView({ block: 'center' }); out.textContent = 'Try ' + $('td', had).textContent;
+      had.scrollIntoView({ block: 'center' });
+      const go = $('td a', had), who = $('b, strong', had)?.textContent; if (!people) return out.textContent = 'Try ' + $('td', had).textContent;
+      const to = document.createElement('a'); to.href = go.href; to.textContent = `This is ${who}. Say hello on X`; out.replaceChildren(to);
     };
   }
 

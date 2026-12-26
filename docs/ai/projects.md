@@ -68,6 +68,7 @@ All lists run from A to Z, so nobody stands above anybody else. A, An and The do
 | [Hatchlands](https://pacslim.github.io/hatchlands/) | Milscap | Artificial-life terrarium in the browser: hatch, teach and raise small creatures. Free alpha, [open source](https://github.com/pacslim/hatchlands). |
 | [The Hollow King](https://x.com/UR_Software/status/2135773233395663150) | Upstairs Room Software | Norse role-playing game in the style of the C64 classics. In the making. |
 | [Killer Clicker](https://www.thepenismysword.com) | Thomas Duder | Clicker RPG based on the Killer 13 books. The public playtest has ended. |
+| [Rage Rooms](https://x.com/AndyImpLabs/status/2136477063536054635) | Andy Imp Labs, [@AndyImpLabs](https://x.com/AndyImpLabs) | Game made with AI, on the game platform Spawn. It has already earned 81 cents. |
 | [Snail Force](https://x.com/AndyImpLabs) | Andy Imp Labs, [@AndyImpLabs](https://x.com/AndyImpLabs) | Game made with AI by someone without a coding background. A free demo is out. |
 
 ## Music

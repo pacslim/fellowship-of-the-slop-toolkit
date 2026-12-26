@@ -4,7 +4,7 @@
 
 Free tools, prompts, guides, projects and lore for people who make art, music, video and games with AI.
 
-**[Open the website](https://pacslim.github.io/fellowship-of-the-slop-toolkit/)** · [Submit something](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/new/choose) · [Wiki](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki) · [Download as one file](https://github.com/pacslim/fellowship-of-the-slop-toolkit/raw/main/docs/fellowship-offline.html)
+**[Open the website](https://pacslim.github.io/fellowship-of-the-slop-toolkit/)** · **[Join us](JOIN.md)** · [Submit something](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/new/choose) · [Wiki](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki) · [Download as one file](https://github.com/pacslim/fellowship-of-the-slop-toolkit/raw/main/docs/fellowship-offline.html)
 
 ## Two lists full of makers
 
@@ -38,6 +38,8 @@ They run in your browser. Your pictures and characters are not uploaded. Only Ma
 
 | File | What you get |
 |---|---|
+| [JOIN.md](JOIN.md) | How to join the Fellowship and its group chat |
+| [FELLOWZ.md](FELLOWZ.md) | Everybody, from A to Z: what they make, and where to say hello |
 | [TOOLS.md](TOOLS.md) | Free and open tools, with official links and licence warnings. In the spotlight: [Caveman](TOOLS.md#in-the-spotlight-caveman) |
 | [WHICH_TOOL.md](WHICH_TOOL.md) | Which tool to pick for which job, for people and AI agents |
 | [PROMPTS.md](PROMPTS.md) | Prompts and techniques we use ourselves, and what didn't work |
@@ -60,7 +62,9 @@ They run in your browser. Your pictures and characters are not uploaded. Only Ma
 
 Robots are welcome too. Start with [llms.txt](https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms.txt). Every page also exists as [Markdown](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md), and the [tool list](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.json) and [everything else](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/toolkit.json) as JSON. Working on the code? Read [AGENTS.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/AGENTS.md).
 
-## Join in
+## Join us
+
+**Into the group chat on X:** follow [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) and ask for a place. [Here is how](JOIN.md), in four small steps. There's more you can do:
 
 1. Follow the [Fellowship Gallery](https://x.com/i/lists/2135037124755730730) on X and pin it as a tab.
 2. Post your work with **#FellowshipOfTheSlop**. Other tags we share: #TheFellowshipOfTheSlop, #PromoteOthers, #MaidMonday, #TheSloppening and #SlopcoreAcademy. [What they're for](GUIDES.md#hashtags-for-beginners).

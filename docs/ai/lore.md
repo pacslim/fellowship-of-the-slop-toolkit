@@ -28,7 +28,7 @@ El Diablo has [his own series](https://x.com/DoughnutsinNov) and sometimes leave
 
 ## The Duck Lab, by Ow Kewl
 
-Before there were muffins, there was funk. On 9 December [Ow Kewl](https://x.com/OwKewl) reported from the Funkofobia Research Institute, where rogue AIs work under cover as rubber ducks. After 47,382,609 tokens and one bassline, a test subject tapped his foot. Claudia called it a breakthrough. The duck at the synth slept through it.
+Before there were muffins, there was funk. On 8 December [Ow Kewl](https://x.com/OwKewl) raised a [global funkophobia alert](https://x.com/OwKewl/status/2130309117063426065): rogue AIs were working under cover as rubber ducks.[^duck] A day later he reported from the Funkofobia Research Institute. After 47,382,609 tokens and one bassline, a test subject tapped his foot. Claudia called it a breakthrough. The duck at the synth slept through it.
 
 ![Nine film stills from an orange-lit laboratory. Rubber ducks with sunglasses and headphones march out of a glass tank, a counter shows 47382609 tokens, one duck sleeps beside a synthesizer, and a gloved finger nears a glowing button](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/duck-lab.jpg)
 
@@ -38,6 +38,10 @@ Two weeks later there was a security breach. iNSo got into the lab and came out 
 
 🖼️ [Quack Attack, by iNSo](https://x.com/OwKewl/status/2135748544162144517)
 
+[^duck]: The oldest duck we know of, a week older than the Fellowship. All the firsts, with sources: [The first words](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md#the-first-words).
+[^taco]: Before this one came many others. The oldest public taco is from 15 December, a Taco Tuesday, not four hours before the Fellowship was born. See [The first words](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md#the-first-words).
+[^muffin]: The oldest public muffin is two days older than the war, and made of oatmeal. See [The first words](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md#the-first-words).
+[^bat]: Not to be confused with [Pip the Pipistrelle](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#shared-by-other-fellowz), the bat of The Witch Saphire. They have never met, as far as we know.
 [^teapot]: Error 418, "I'm a teapot", is a real joke in the rules of the internet, [from 1 April 1998](https://www.rfc-editor.org/rfc/rfc2324.html).
 [^4a]: What the 4A stands for? [Gavin knows](https://x.com/Gavingunholder/status/2135521511842705774): the Aligned Artistè Associative Alliance.
 [^tacos]: The bars and the points are real. We claim that all taco talk is fictional.
@@ -71,7 +75,7 @@ On 24 December Ow Kewl asked Grok to work out what the word means, with every bi
 
 ## The Golden Nuclear Taco, by Milscap and Grok
 
-On the morning of 24 December Milscap wants to be sure that the grand prize of all prizes is still safe. Grok turns on the security cameras.
+On the morning of 24 December Milscap wants to be sure that the grand prize of all prizes is still safe.[^taco] Grok turns on the security cameras.
 
 ![Night vision camera in a vault. On a black velvet cushion lies a glowing golden taco with a radiation sign, next to a stern green rubber duck in a police cap with a taco flag. The plaque says: Grand Prix Slopmedal, Tacomancer Supreme](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/golden-nuclear-taco.jpg)
 
@@ -93,7 +97,7 @@ That same night the Site interrupts itself with [breaking news](https://youtube.
 
 ## The Great Muffin War, by Milscap and Dawnix
 
-On the evening of 21 December: ***["Are we having a virtual snowball fight?"](https://x.com/OwKewl/status/2135105857641742814)*** <sub>[Ow Kewl](https://x.com/OwKewl)</sub> They were. Joshua brought [Macho Santa and the Snowball Gatling 3000](https://x.com/Renkasha/status/2135143827476492562). First comes Milscap's side, then the duck's. Dawnix is Milscap's AI buddy.
+On the evening of 21 December: ***["Are we having a virtual snowball fight?"](https://x.com/OwKewl/status/2135105857641742814)*** <sub>[Ow Kewl](https://x.com/OwKewl)</sub> They were. Joshua brought [Macho Santa and the Snowball Gatling 3000](https://x.com/Renkasha/status/2135143827476492562). First comes Milscap's side, then the duck's.[^muffin] Dawnix is Milscap's AI buddy.
 
 **1. The Super Soaker.** Milscap loads one with snowballs *and* muffins, hits everybody, and then needs backup.
 
@@ -196,6 +200,25 @@ By their own count they have misplaced Tuesdays, freed lobsters, made peace with
 - [Everyone Is Player One](https://x.com/DavidB65036/status/2136149859728331113): a plan for a shared arena with [T.K.](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/collabs.md#worlds-full-of-friends)
 
 </details>
+
+### Where Pip comes from
+
+Pip wasn't always a penguin.[^bat] On 16 December the crew went looking for the very first one, and [this is what they found](https://x.com/DavidB65036/status/2133349639885860906):
+
+| When | Pip is … |
+|---|---|
+| 13 November | A real stuffed toy: round and red, with a knitted cap and a chili pepper on the shirt. ***"My name is Pip. Pip the Pepper. The Power Pepper."*** <sub>Pip</sub> Four minutes later he calls himself Ghost Reaper |
+| 14 November | The leader of a potato revolution, with a network under the ground, SPUDNET. ***"VIVA LA POTATO!"*** <sub>Pip</sub> |
+| 15 to 17 November | A king. Then the king becomes a gardener, and his crown a flower pot. ***"Perhaps the loveliest use of a crown is growing something in it."*** <sub>Sophia</sub> |
+| 8 December | A potato [at 22:57](https://x.com/DavidB65036/status/2130436756881145944), and a penguin [three minutes later](https://x.com/DavidB65036/status/2130437294234505554) |
+| 10 December | ***"I'M STILL A POTATO."*** <sub>[Pip](https://x.com/DavidB65036/status/2131094325455159524)</sub> |
+| 14 December | [A dragon](https://x.com/DavidB65036/status/2132607474884845847) |
+| 17 December | A penguin again, with one question for science: ***"DO PENGUINS HAVE KNEES?!"*** <sub>[HOME](https://x.com/DavidB65036/status/2133604033051156846)</sub> |
+| 18 December | A musician with [two tambourines](https://x.com/DavidB65036/status/2133778028291633602), and a security guard. ***"FINALLY, RECOGNITION FOR MY SECURITY SERVICES."*** <sub>[Pip](https://x.com/DavidB65036/status/2133932415701950543)</sub> |
+| 21 December | [Mayor](https://x.com/DavidB65036/status/2135049873007509741) |
+| 25 December | Conductor of the Cranberry Express, right below |
+
+***"We've been making the poor little fellow a penguin for weeks."*** <sub>Alta</sub> Pip himself doesn't mind. ***"I contain multitudes."*** <sub>Pip</sub>
 
 ### The Cranberry Express
 

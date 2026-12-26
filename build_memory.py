@@ -69,7 +69,7 @@ def makers(cell):
 
 
 def people():
-    """Everybody whose work is on the site, with the place where it stands: [name, other names, [[title, link], …]]."""
+    """Everybody whose work is on the site, with the place where it stands: [name, other names, [[title, link], …], what they do]."""
     names, works, loose = {}, {}, []
 
     def add(handle, title, to):
@@ -107,12 +107,18 @@ def people():
         for n, h in known.items():
             if re.search(rf"(?<!\w){re.escape(n)}(?!\w)", plain(words).lower()):
                 add(h, title, to)
+    makes = {}  # what everybody does, from the page with all fellowz. The name there is the best one
+    for _, row in tables("FELLOWZ.md"):
+        for called, handle in makers(row["Who"]):
+            makes[handle.lower()] = plain(row["What they do"])
+            for n in called:
+                names.setdefault(handle.lower(), {handle: 0})[n] = 99 - called.index(n)
     out = []
     for h, all_names in names.items():
-        if h in ("recognizesreal", "posthuman_swarm") or not works.get(h):
+        if h in ("recognizesreal", "posthuman_swarm") or not (works.get(h) or h in makes):
             continue  # Milscap and the founder have topics of their own
         best, *others = sorted(all_names, key=lambda n: (-all_names[n], n))
-        out.append([best, others, works[h]])
+        out.append([best, others, works.get(h, []), makes.get(h, "")])
     return sorted(out, key=lambda p: re.sub(r"^the ", "", p[0].lower()))
 
 

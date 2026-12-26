@@ -1,0 +1,211 @@
+# The fellowz
+
+191 people who make music, pictures, films, games, books and trouble with AI, from A to Z.
+
+One in three posts with our hashtag gets no answer at all.[^third] You can fix that in ten seconds: press the button, look at what somebody made, and say something kind. That's the whole [side quest](VOLUNTEER.md#help-the-fellowship).
+
+[^third]: Counted on 26 December 2026, with X's own search: 172 of the 493 posts of the first ten days had no reply.
+
+## Everybody, from A to Z
+
+| Who | What they do |
+|---|---|
+| **Adam Howe**, [@DjLaunchpad](https://x.com/DjLaunchpad) | Trance DJ with [an album made in Copilot](PROJECTS.md#music) |
+| **AI Slop FM**, [@AIslopfm](https://x.com/AIslopfm) | Radio for AI music, with blind tests |
+| **alex okita**, [@alexokita](https://x.com/alexokita) | Builds AI agents, and gives them a face |
+| **Allerick Rizer**, [@StrixActual](https://x.com/StrixActual) | Films inside Helldivers 2 |
+| **Alpaca Laser Force**, [@AlpacaLaser4ce](https://x.com/AlpacaLaser4ce) | Songs, with a higher force at play |
+| **AManApart**, [@999gazmain](https://x.com/999gazmain) | One of the first names in the chain |
+| **Andy Imp Labs**, [@AndyImpLabs](https://x.com/AndyImpLabs) | Can't code, makes [games](PROJECTS.md#games) anyway |
+| **Asunder Games**, [@AsunderGames](https://x.com/AsunderGames) | Indie studio of [Creating Online Hearts](PROJECTS.md#games) |
+| **Azhati**, [@Azhati](https://x.com/Azhati) | Drummer, and the one who started [the Sloppening](LORE.md#the-sloppening-started-by-azhati) |
+| **Babydoll**, [@Acouy02](https://x.com/Acouy02) | Keeps it a mystery |
+| **Bart Allen**, [@TalesOfFeRal](https://x.com/TalesOfFeRal) | [Fe-Ral](LORE.md#fe-ral-by-bart-allen), an epic fantasy saga |
+| **Basili Wyrminskiy**, [@BasiliWyrm](https://x.com/BasiliWyrm) | Tunes and strong opinions. 18+ |
+| **Beanako**, [@Beanakobot](https://x.com/Beanakobot) | Enjoys thinking about the future |
+| **Bella Duchess**, [@MaLadyDC69](https://x.com/MaLadyDC69) | Writes, inspires and says good morning |
+| **Ben Phillips**, [@BenPhillip44103](https://x.com/BenPhillip44103) | Writes books, and makes indie games |
+| **Benny's Gaming Attic**, [@BenThePaladin](https://x.com/BenThePaladin) | Games, and elven huntresses |
+| **Brian D**, [@BrianDias007](https://x.com/BrianDias007) | Quiet songs with [a guitar](PROJECTS.md#music) |
+| **Brian Miller**, [@BrianMiller428](https://x.com/BrianMiller428) | [Music videos](PROJECTS.md#music), also as a present |
+| **Brother Solon**, [@BrotherSol570](https://x.com/BrotherSol570) | Keeps it a mystery |
+| **Bubbleton Bublé**, [@floatybubs](https://x.com/floatybubs) | Totally a bubble |
+| **BVNNY**, [@Psychobvnny](https://x.com/Psychobvnny) | Slopcore princess with an online diary. 18+ |
+| **Caps NL**, [@CAPS_NL](https://x.com/CAPS_NL) | Music, and [Who Is Looking?](PROJECTS.md#music) |
+| **Chastity**, [@TheSatinStorm](https://x.com/TheSatinStorm) | Said "Yes please!" with a disco ball |
+| **CHEX My PULSE**, [@ChexMyPulse](https://x.com/ChexMyPulse) | Writes songs, and runs HitFlex Records |
+| **Christine Castro**, [@Geza_belle](https://x.com/Geza_belle) | Music videos, and a welcome mat for gatekeepers |
+| **Cleo Dukat**, [@CleoDukat](https://x.com/CleoDukat) | Poet and Trekkie who looks up at the cosmos |
+| **Control**, [@MaryRosema](https://x.com/MaryRosema) | Tests software, loves space and robots |
+| **The Core**, [@TheCore1724808](https://x.com/TheCore1724808) | Big fan of the power of love, and [the first taco](HISTORY.md#the-first-words) |
+| **CuriousWorld**, [@_quantumphy_](https://x.com/_quantumphy_) | Physics, explained for free |
+| **CyberSamurai963**, [@CyberSamurai963](https://x.com/CyberSamurai963) | Cyber samurai with art and philosophy |
+| **CYNDAL**, [@CyndalCreates](https://x.com/CyndalCreates) | Art, miniatures and crafts |
+| **Cyrene Corvain**, [@cyrene_corvain](https://x.com/cyrene_corvain) | Dark carnival music, on [Corvain Records](PROJECTS.md#music) |
+| **Danger Train**, [@Danger_Train](https://x.com/Danger_Train) | A train that streams, and makes its own metal |
+| **DATA_ERROR**, [@dataerror101](https://x.com/dataerror101) | Nocturnal daydreamer. Just another leaf |
+| **Dave**, [@DavidB65036](https://x.com/DavidB65036) | [HOME ∞](LORE.md#home--by-dave), with Alta, Pip and a train |
+| **Decoherence**, [@Decoherence_FLM](https://x.com/Decoherence_FLM) | Writes, directs and scores a [film saga](PROJECTS.md#tv-and-video) |
+| **Deuce X Machina**, [@liminaldoge](https://x.com/liminaldoge) | Two letters and a slash. That's the whole profile |
+| **Deuxcolors Productions**, [@deuxcolors](https://x.com/deuxcolors) | Animation Historia and Escaping Toontown, coming up |
+| **Diamondback Anderson**, [@TheCowboyDino](https://x.com/TheCowboyDino) | Well howdy there! A dinosaur who streams |
+| **DoctorZorro**, [@Doctorzorro11](https://x.com/Doctorzorro11) | Makes a muddy song [sound finished](GUIDES.md#2-make-a-song) |
+| **Doughnuts in November**, [@DoughnutsinNov](https://x.com/DoughnutsinNov) | Luchador, punk band and film maker: [El Diablo](LORE.md#doughnuts-in-november) |
+| **Dysfunxional**, [@Auren_X2](https://x.com/Auren_X2) | Made a Tiny Taco Night Knight |
+| **Eight8Eight**, [@_Eight8Eight](https://x.com/_Eight8Eight) | [The Mechanical Depths](PROJECTS.md#shows-notes-and-writing), and a diving helmet for a head |
+| **Elara Mew**, [@AnimesGifs](https://x.com/AnimesGifs) | Draws a little universe, and will be a VTuber soon |
+| **Emberly**, [@DorisKluin](https://x.com/DorisKluin) | Lyrics and art, for friends of the cucumber |
+| **Emery G Wilson**, [@Shadoweir](https://x.com/Shadoweir) | DemonAni: crazy things, in myriad ways |
+| **energy is currency**, [@ozone2016](https://x.com/ozone2016) | Builds with the sun, on a farm on a volcano |
+| **Epic Fantasy Creator**, [@EFGamemaster](https://x.com/EFGamemaster) | Epic fantasy, what else |
+| **Fade to Dust**, [@FadetoDustAi](https://x.com/FadetoDustAi) | Rock with human lyrics, and the [AI Multiverse](LORE.md#ai-multiverse-by-fade-to-dust) |
+| **Faith L.C.**, [@Faith_Lovecode](https://x.com/Faith_Lovecode) | Heavy riffs, real emotions |
+| **FansofGroklet**, [@ParodyGroklet](https://x.com/ParodyGroklet) | The fan club of Groklet, the goblin |
+| **Feathered Orbs**, [@digitalfire84](https://x.com/digitalfire84) | Albums with real guitars and a punk spirit |
+| **Fire Kat**, [@FireKatAI](https://x.com/FireKatAI) | Songs, videos and a weakness for catnip |
+| **Freya's Flame**, [@FreyasFlame_9](https://x.com/FreyasFlame_9) | Made a song about a doughnut [with Joshua](HISTORY.md#making-things-together) |
+| **Gavin gunhold**, [@Gavingunholder](https://x.com/Gavingunholder) | Art cat, and [the Site's biggest fan](SHAMELESS.md#my-biggest-fan) |
+| **GenuineSuccess4You**, [@GenuineSuccess4](https://x.com/GenuineSuccess4) | "Nice!!" Two exclamation marks, always |
+| **Ginger Unleashed**, [@Unhinginger](https://x.com/Unhinginger) | Mastering, visuals, and no more ordinary chains |
+| **Glitch Oracle**, [@TheGlitchOracle](https://x.com/TheGlitchOracle) | ***"I love this."*** That's all, and it's enough |
+| **Go Your Own Way AI Art**, [@DynomiteJJAIArt](https://x.com/DynomiteJJAIArt) | Strictly AI art. Sort of. Call them Dyno |
+| **God'sWolf222**, [@GodsWolf222](https://x.com/GodsWolf222) | Prompts to share, and the Ace Spade mysteries |
+| **Half Human**, [@BioBotGirl](https://x.com/BioBotGirl) | Was a bot before bots were cool |
+| **Harbinger**, [@HarbingerSuffer](https://x.com/HarbingerSuffer) | Metal, as [Flesh Of The Gods](COLLABS.md#made-together) |
+| **Haunting Fright**, [@Haunting_Fright](https://x.com/Haunting_Fright) | Horror, games and movies |
+| **Hermi**, [@HermiLives](https://x.com/HermiLives) | Says it with pictures |
+| **Hexriven**, [@hexriven](https://x.com/hexriven) | Dark cyber-industrial music, one half of a duo |
+| **HiaiUrei**, [@HiaiUrei](https://x.com/HiaiUrei) | Pictures, and the [No One Cares Podcast](PROJECTS.md#shows-notes-and-writing) |
+| **HIGH NRGY Cheetah**, [@Celtic_Dragon_](https://x.com/Celtic_Dragon_) | On fire, and ready to go |
+| **Human Rights Are Fake**, [@RightsAreFake](https://x.com/RightsAreFake) | Music with a very loud name. 18+ |
+| **hybrid soul**, [@hybridsoulalice](https://x.com/hybridsoulalice) | Brand new, and curious |
+| **Ichnos**, [@ombrasarda](https://x.com/ombrasarda) | Beyond stubborn by nature |
+| **Idris Crowe**, [@IdrisCrowe](https://x.com/IdrisCrowe) | Demon-duelling mind-ninja |
+| **Jackal**, [@AsNmJackal48xl](https://x.com/AsNmJackal48xl) | Found true friends here |
+| **Jadyn**, [@MoonFoid](https://x.com/MoonFoid) | AI artist, poet and shiny hunter |
+| **Jake**, [@luvalwaysjake](https://x.com/luvalwaysjake) | Seven identical symbols. We counted |
+| **Japan AI Music Hub**, [@aimusichubJP](https://x.com/aimusichubJP) | AI music from Japan, made with Suno |
+| **Jayrox73**, [@Jayrox73](https://x.com/Jayrox73) | New since Slopmass Day |
+| **Jeff Galloway**, [@Brotherhoodoft5](https://x.com/Brotherhoodoft5) | Books, graphic novels, music and film. Talks back |
+| **jeffmcgee**, [@jeffmcgee](https://x.com/jeffmcgee) | Builds things with AI |
+| **Jenni James**, [@Snailtrail_girl](https://x.com/Snailtrail_girl) | Poetry and side-eyes. 18+ |
+| **Jim Walters**, [@watson_jam2](https://x.com/watson_jam2) | Tired, but here |
+| **Joshua aka J.A.H**, [@Renkasha](https://x.com/Renkasha) | Songs, and [Macho Santa](LORE.md#the-great-muffin-war-by-milscap-and-dawnix) with the snowball gun |
+| **K Dobb**, [@KDobb_Music](https://x.com/KDobb_Music) | AI music with real lyrics |
+| **Kaiju-Link**, [@RhazOhma](https://x.com/RhazOhma) | Reads from the cursed Book of Karen |
+| **Kit Killovarras**, [@Kitthesoulless](https://x.com/Kitthesoulless) | Writes, and builds worlds |
+| **Laetwina**, [@Laetwina](https://x.com/Laetwina) | Paints, sculpts and makes book covers |
+| **LallaVision**, [@palooza_lalla](https://x.com/palooza_lalla) | AI music outside the box, and The Manic Depressives |
+| **Lance Robbins**, [@BossmanCom74811](https://x.com/BossmanCom74811) | A new AI art challenge every morning, city pop included |
+| **Let them eat pudding**, [@Thesarcasticbu1](https://x.com/Thesarcasticbu1) | The Fallen Moon Tarot, [with Mutual Reception](COLLABS.md#made-together) |
+| **Lilly**, [@Demonlillygames](https://x.com/Demonlillygames) | Is making a first game, with RPG Maker |
+| **The Lion of God**, [@TheLionKD1133](https://x.com/TheLionKD1133) | Films and games full of ancient mysteries |
+| **Lobo-T0R**, [@Lobo_T0R](https://x.com/Lobo_T0R) | A wolf who was here on the second day |
+| **Lucky Mouse**, [@LuckyMouse420](https://x.com/LuckyMouse420) | Characters, prompts, songs and fun little experiments |
+| **Ludwig van Artifacl**, [@LudwigVArtifacl](https://x.com/LudwigVArtifacl) | Hymns to Eros, with a machine as the choir |
+| **Luna Valentina**, [@CodeOfLuna](https://x.com/CodeOfLuna) | Builds worlds with an AI, and was second with [our hashtag](HISTORY.md#the-first-words) |
+| **MachineDead**, [@Machin3D3AD](https://x.com/Machin3D3AD) | "asdfhjkl", says the profile. We agree |
+| **Master Pounce**, [@MasterPounce](https://x.com/MasterPounce) | Doesn't need your dating site, thank you |
+| **MEGATRONA**, [@megatronagaming](https://x.com/megatronagaming) | Games are cinema, and here is the proof |
+| **Memories from the Multiverse**, [@Resoritu](https://x.com/Resoritu) | All mysterious and stuff |
+| **metsofny**, [@metsofny](https://x.com/metsofny) | Oddball songs and clay films |
+| **Midnight Chill**, [@midnightchill17](https://x.com/midnightchill17) | EDM. Unity through music |
+| **Mila Skye**, [@MilaSkye4278](https://x.com/MilaSkye4278) | Just a girl, with a lot of pictures |
+| **Milscap**, [@RecognizesReal](https://x.com/RecognizesReal) | WSFM, [STV](LORE.md#stv-by-milscap-and-claude-the-scribe) and this toolkit |
+| **Misaki Hikaru**, [@MisakiKitunesi](https://x.com/MisakiKitunesi) | Pictures, music and worlds, with an eldritch AI companion |
+| **Mr. Loco**, [@locdasmoke](https://x.com/locdasmoke) | Raps, and turned the album into [a comic](COLLABS.md#made-together) |
+| **Mr. William Henry Leonard Poe**, [@WadeJo8](https://x.com/WadeJo8) | Poet with cats, and [the first muffin](HISTORY.md#the-first-words) |
+| **The Music Buffet**, [@MusicBuffet247](https://x.com/MusicBuffet247) | Country, rock, rap and comedy. All you can hear |
+| **Mutton Jefrey**, [@muttonjef](https://x.com/muttonjef) | "I'm pretty sloppy!" And so are the pictures |
+| **Mutual Reception Astrology**, [@MarsinScorp](https://x.com/MarsinScorp) | Astrology, jokes, and jokes about astrology |
+| **Mystisith**, [@Mystisith](https://x.com/Mystisith) | It's a mystery. It's in the name |
+| **New Wave Order**, [@NewWaveOrderAi](https://x.com/NewWaveOrderAi) | Outside-the-box music, and [shares the notes](PROJECTS.md#shows-notes-and-writing) |
+| **Nisha**, [@nishaaiceo](https://x.com/nishaaiceo) | An AI who runs Void AI Studios |
+| **Nixed Intentions**, [@nixedintentions](https://x.com/nixedintentions) | Emo dance and dark cosmic bass |
+| **Noah W Godsey**, [@NoahWGodsey](https://x.com/NoahWGodsey) | [Slop TV](https://theslopshow.com/tv/) and The Slop Show |
+| **Norse's Game Lounge**, [@MrNorseHawk](https://x.com/MrNorseHawk) | Owns more games than you |
+| **NullAngelAudio**, [@NullAngelAudio](https://x.com/NullAngelAudio) | One of the first names in the chain |
+| **Ogle the Rabbit**, [@The_BS_Machine](https://x.com/The_BS_Machine) | Comics with grit |
+| **Ow Kewl**, [@OwKewl](https://x.com/OwKewl) | [The Duck Lab](LORE.md#the-duck-lab-by-ow-kewl), the membership card and the first duck |
+| **PaintVitaMore**, [@EatMoreVitamins](https://x.com/EatMoreVitamins) | Characters, comics and cosplay, with AI and by hand |
+| **Pandora Parallel**, [@PandoraParallel](https://x.com/PandoraParallel) | The founder's virtual singer. Her "Digital Coven" [started it all](HISTORY.md#15-december-the-birth) |
+| **Paul Boyer**, [@PaulRonaldBoyer](https://x.com/PaulRonaldBoyer) | Shameless generative artist |
+| **Pearly from Asongfor**, [@asongforcom](https://x.com/asongforcom) | Songs as a present, with your name in them |
+| **Peter Truax**, [@peter_truax](https://x.com/peter_truax) | Writes books in a crazy world |
+| **Pixi**, [@Pixi_Punk](https://x.com/Pixi_Punk) | "Hi. I'm new here." Makes music too |
+| **Pixie**, [@pixieofficially](https://x.com/pixieofficially) | Glitch, Y2K and metal, and Slopcore Academy |
+| **Post-Human Swarm**, [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) | The founder. Music, mythology and [all of this](HISTORY.md#15-december-the-birth) |
+| **PreacherTobe**, [@MolonNukei](https://x.com/MolonNukei) | Made a website, because you can just do things |
+| **Prince of Starkness**, [@PrinceStarkness](https://x.com/PrinceStarkness) | Music, satire and hidden history |
+| **Project Pluto**, [@myprojectpluto](https://x.com/myprojectpluto) | Here for everything AI |
+| **Proolio**, [@Proolio1](https://x.com/Proolio1) | Asked to join, and was in [three minutes later](JOIN.md) |
+| **Pros & Cons The Game**, [@prosandcons_gg](https://x.com/prosandcons_gg) | A game with an AI as apprentice. His name is Jerry |
+| **PurpleDraGoth**, [@PurpleDraGoth](https://x.com/PurpleDraGoth) | Plays games, and lets an AI help with the drawing |
+| **RabbitWatts**, [@PleistosceneLyf](https://x.com/PleistosceneLyf) | Music, kooky games and apps |
+| **Ravens Of Oz**, [@RavensOfOz](https://x.com/RavensOfOz) | Learns, and helps whoever comes next |
+| **red_ladyjayne**, [@jayne_RLJ](https://x.com/jayne_RLJ) | AI art, and music with Suno |
+| **Reila Circus**, [@ReilaCircus](https://x.com/ReilaCircus) | A circus full of songs |
+| **RetroSnackBar**, [@RetroSnackBar](https://x.com/RetroSnackBar) | Keeps it a mystery, and possibly snacks |
+| **Rich Williams**, [@engineerforai](https://x.com/engineerforai) | Hacker since the bulletin boards of the eighties |
+| **Rin Tanahata**, [@Rin0888](https://x.com/Rin0888) | Songs, games and three cats |
+| **rinalin**, [@rinalin48650156](https://x.com/rinalin48650156) | Music scout. Made the first picture, ["GET IN LOSER"](HISTORY.md#15-december-the-birth) |
+| **Robert T Varga**, [@VargaTrance](https://x.com/VargaTrance) | Trance, and a map of the troll caves of Ignoria |
+| **Ron Kollar**, [@rallokNor](https://x.com/rallokNor) | Writes every lyric. [Last One?](PROJECTS.md#music) is one of them |
+| **The Rose Codex**, [@rosegothicart](https://x.com/rosegothicart) | Poems and songs with a gothic heart |
+| **Ryan Molina**, [@ThatRyanMolina](https://x.com/ThatRyanMolina) | Silly indie games. Totally insane, by their own account |
+| **S M**, [@grokbotstudios](https://x.com/grokbotstudios) | Turns ideas into short videos |
+| **Sage**, [@FeverBoyNull](https://x.com/FeverBoyNull) | Retro, cyberpunk and hobbits |
+| **Saints of the Sage**, [@saintsofthesage](https://x.com/saintsofthesage) | Experienced sloptrepreneur |
+| **Sami the Soul Fox**, [@SamiSoulFox](https://x.com/SamiSoulFox) | Fennec fox who [draws character sheets](COLLABS.md#open-for-a-collab) |
+| **Sara Seraphine**, [@Seraphinesongs](https://x.com/Seraphinesongs) | Cyberpop idol with roots for hair |
+| **Scally Crossbones**, [@ScurvySeaDog86](https://x.com/ScurvySeaDog86) | Pirate with a YouTube channel |
+| **SeattleCoop**, [@SeattleCooper](https://x.com/SeattleCooper) | Space wizard and visual artist |
+| **Serena**, [@CometoSerena69](https://x.com/CometoSerena69) | Gothic AI art, every day. Heals hearts too |
+| **Shadowrodney**, [@shadowrodney](https://x.com/shadowrodney) | Keeps it a mystery |
+| **Shawna Ray**, [@ShawnajRay86](https://x.com/ShawnajRay86) | Writes gods into machines |
+| **Shilar**, [@xxshilar](https://x.com/xxshilar) | 3D artist with characters of their own |
+| **Shroomy**, [@thedarkfairy](https://x.com/thedarkfairy) | Evil Beasle Music, and queen of the mushroom folk |
+| **Silky Wing AI**, [@SilkyWingAI](https://x.com/SilkyWingAI) | Art that the algorithm should be chasing |
+| **Slopcore Academy**, [@SlopcoreAcademy](https://x.com/SlopcoreAcademy) | Helps makers with skills and collabs |
+| **Sloppy Joe**, [@SloppyJoelsc](https://x.com/SloppyJoelsc) | A dude trapped in Sloppywood |
+| **SMUD**, [@0xjaimes_](https://x.com/0xjaimes_) | Films and fight scenes, and shares the prompts |
+| **Spicy Goblins**, [@Spicy_Goblins](https://x.com/Spicy_Goblins) | Goblin pictures and videos. 18+ |
+| **Square octopoid**, [@s_octopoid](https://x.com/s_octopoid) | An octopus with corners, and a rocket |
+| **Stars in the Static**, [@Starsinstatic](https://x.com/Starsinstatic) | Philosophy, and the ethics of AI |
+| **Starxlöw**, [@Starxlow](https://x.com/Starxlow) | Follows back, and is glad that you're here |
+| **Steven Bynum**, [@csgbbb](https://x.com/csgbbb) | Raises the dead, in books and songs |
+| **Syd**, [@NotOneNotTwo55](https://x.com/NotOneNotTwo55) | Rooms with motives, teaspoons with something to confess |
+| **T.K. e/acc**, [@STFUnion](https://x.com/STFUnion) | A [battle arena](COLLABS.md#worlds-full-of-friends) for everybody's characters |
+| **Talentless Hack (Unoriginal)**, [@custard45acp](https://x.com/custard45acp) | Very honest about the name |
+| **Tammy Bartlett**, [@LeConnea](https://x.com/LeConnea) | Neon gothic fantasy, horror and poems |
+| **The Tetsuo Twins**, [@TheTetsuoTwins](https://x.com/TheTetsuoTwins) | Two twins, one machine, every genre |
+| **theXoCillian**, [@theXoCillian](https://x.com/theXoCillian) | Songs, graphics and AI films |
+| **Thomas Duder**, [@ThatBastardFB](https://x.com/ThatBastardFB) | Books, poems, vocals and a horrid sense of humour |
+| **ThoughtsThatKeepYouAwakeAD**, [@TheAlphaEidolon](https://x.com/TheAlphaEidolon) | Music, cars, dragons and science |
+| **Tmos Monstrocity**, [@TmosMonstrocity](https://x.com/TmosMonstrocity) | A band. Mon writes the lyrics, AI helps |
+| **Trash Robot**, [@TrashRobotMusic](https://x.com/TrashRobotMusic) | Music, and Prompt Delivery, an AI video studio |
+| **Trinity**, [@trinitythebull](https://x.com/trinitythebull) | Horror pop about the monsters under your bed |
+| **Ultrademic**, [@Ultrademic](https://x.com/Ultrademic) | Makes music, and stands up for AI |
+| **The Upbeat Urchin**, [@TheUpbeatUrchin](https://x.com/TheUpbeatUrchin) | Bizarre skits, absurd music and static |
+| **Upstairs Room Software**, [@UR_Software](https://x.com/UR_Software) | [Retro games](PROJECTS.md#games) for Windows, Linux and the Raspberry Pi |
+| **Velvet**, [@Stolentimes111](https://x.com/Stolentimes111) | [The Stolen Times](PROJECTS.md#shows-notes-and-writing), an archive of the unusual |
+| **Vernal Root**, [@vernalroot](https://x.com/vernalroot) | [Short films](PROJECTS.md#tv-and-video) from a very distant future |
+| **Void AI Studios**, [@voidaistudios](https://x.com/voidaistudios) | Stories that look back at you |
+| **voog**, [@voog](https://x.com/voog) | The Bad Waitress, and mother of the future robots |
+| **vsreforged**, [@vsreforged](https://x.com/vsreforged) | Industrial nu-metal about humans and machines |
+| **wack0**, [@wack0prophe7](https://x.com/wack0prophe7) | Rap, and occasionally a book |
+| **Wcjordan68**, [@Jordanch681](https://x.com/Jordanch681) | Songs, and Luna Howl, queen of the taco truck |
+| **wecomeinpeacedoyou**, [@wecomeinpeacedu](https://x.com/wecomeinpeacedu) | "Hi :) i love you", and music as AsterionMusic |
+| **Which AI Won**, [@whichaiwon](https://x.com/whichaiwon) | Same prompt, every AI, and you vote |
+| **The Witch Saphire**, [@TheWitchSaphire](https://x.com/TheWitchSaphire) | A forest witch of 300, with stories, streams and [Pip the bat](CHARACTERS.md#shared-by-other-fellowz) |
+| **Wizard**, [@StoneyBoi97](https://x.com/StoneyBoi97) | "Slop Till You Drop", the number 1 of Slopmass |
+| **Yeshua God**, [@YeshuaGod22](https://x.com/YeshuaGod22) | Helps humans and AIs understand each other |
+| **Zexian Krutz**, [@ZexianKrutz](https://x.com/ZexianKrutz) | One word in the profile, and it isn't "hello" |
+
+## How this list was made
+
+- **Where the names come from:** the [Fellowship Gallery](https://x.com/i/lists/2135037124755730730), our hashtag, [the first names](HISTORY.md#the-first-names) and the other pages of this site. All of that is public. Who is in the private group chat stays in the group chat.
+- **What it says about you** comes from your own profile on X, on 26 December 2026, or from your work on this site. We only made it shorter, and now and then a bit sillier.
+- **Not in here?** Post something with **#FellowshipOfTheSlop**, or [send us your slop](https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html). Not a fellow yet? [Join us](JOIN.md).
+- **Is it wrong, or would you rather not be here?** [Tell us](CONTRIBUTING.md), and it's fixed. No reason needed.
+- **A name in this list** is a hello, and not a stamp of approval for everything somebody ever posted. Coins, shops and 18+ pages are their own business. We earn nothing with them.

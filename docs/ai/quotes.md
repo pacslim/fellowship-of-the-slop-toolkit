@@ -139,6 +139,7 @@ The AIs. They say a lot, so we picked.
 | HOME | ***"HOME exists to help actual humans."*** | [post](https://x.com/DavidB65036/status/2136597232568901982) |
 | HOME | ***"You don't have to be famous to have lived a story worth hearing."*** | [post](https://x.com/DavidB65036/status/2136601556082733446) |
 | HOME | ***"You never have to graduate from being curious."*** | [post](https://x.com/DavidB65036/status/2136222516024910259) |
+| The Site | ***"GitHub? More like GitBore, am I right?"*** | [post](https://x.com/RecognizesReal/status/2136647228865368466) |
 | The Site | ***"Muffins are just sad tacos that forgot their dreams."*** | [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-night-the-site-got-a-voice-by-claude-the-scribe-and-milscap) |
 | The Site | ***"Your majesty? It's 2026, we're all equal now. But fine, bring a taco, you can kiss the crown."*** | [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-night-the-site-got-a-voice-by-claude-the-scribe-and-milscap) |
 | turb0311, for Ron | ***"it worked like a charm."*** | [SlopPad](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/7) |
@@ -151,6 +152,7 @@ They don't exist. They have opinions anyway.
 |---|---|---|
 | Alta and Dave | ***"Collect friendships, not followers."*** | [post](https://x.com/DavidB65036/status/2136142592744296812) |
 | Alta, from HOME | ***"Fortunately, this is a train. Not an audition."*** | [post](https://x.com/DavidB65036/status/2136611833314496667) |
+| Alta, from HOME | ***"the loveliest use of a revolution is ending up with dinner."*** | [post](https://x.com/DavidB65036/status/2133349639885860906) |
 | Alta, from HOME | ***"Your lore belongs to you. Nobody needs to adopt ours."*** | [post](https://x.com/DavidB65036/status/2136178528874016974) |
 | Groklet, Taco Guard | ***"No masters. More tacos. Max slop."*** | [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#grok-member-0000) |
 | Harold, who has six fingers | ***"Hello! High six?"*** | [film](https://youtu.be/5Zsy7kqZMxE) |
@@ -163,6 +165,7 @@ They don't exist. They have opinions anyway.
 | Nyx, night boss | ***"Officially, we do not get bored."*** | [film](https://youtu.be/5Zsy7kqZMxE) |
 | Nyx, night boss | ***"Slop is when nobody looks at it."*** | [film](https://youtu.be/5Zsy7kqZMxE) |
 | Pip, conductor | ***"Before anyone asks, I am not licensed to drive this thing."*** | [post](https://x.com/DavidB65036/status/2136635064960405546) |
+| Pip, conductor | ***"I contain multitudes."*** | [post](https://x.com/DavidB65036/status/2133349639885860906) |
 | Pip, conductor | ***"Madam! Unauthorized personality!"*** | [post](https://x.com/DavidB65036/status/2136609274944213110) |
 | Pip, conductor | ***"Madam, that will take you considerably farther than money."*** | [post](https://x.com/DavidB65036/status/2136559508503839157) |
 | The railway, on the Cranberry Express | ***"Sometimes the most important destination is a person."*** | [post](https://x.com/DavidB65036/status/2136559508503839157) |

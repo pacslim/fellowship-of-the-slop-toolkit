@@ -92,6 +92,10 @@ The short explanations that appear when you point at a button are in `site/asset
 - Quotes stand in [QUOTES.md](QUOTES.md), and the home page picks one from there at every visit. Only public words, word for word, with a link to the place. The founder is quoted most.
 - Calm switches the jokes and the adverts off. Keep it that way: this page must stay pleasant for everybody.
 
+## The Join page
+
+The founder posts a new invitation now and then. When that happens, change the number of the post in [JOIN.md](JOIN.md): it is in two links, "newest invitation" and "This reply is ready". The group chat has its own invite link on X. It belongs to the founder, so it only goes on the page with the founder's OK.
+
 ## The Site's memory, card and dataset
 
 Everything the talking Site knows is in [dataset/memory.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/dataset/memory.md), with the format explained at the top. New lore on the Lore page? Add a question and an answer there. The build makes the chat, the [character card](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/the-site.json) and the dataset. It finds the makers itself, in Projects, Collabs, Characters and Quotes, and the news in Updates.

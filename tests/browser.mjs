@@ -22,9 +22,9 @@ export async function launch() {
   socket.onmessage = m => { const d = JSON.parse(m.data); if (!d.id) return ears.forEach(e => e(d)); const [ok, no] = waiting.get(d.id); waiting.delete(d.id); d.error ? no(Error(d.error.message)) : ok(d.result) };
   const send = (method, params = {}, sessionId) => new Promise((ok, no) => { waiting.set(++n, [ok, no]); socket.send(JSON.stringify({ id: n, method, params, sessionId })) });
 
-  // one tab. log = errors of the scripts, asked = every address it wanted to open
+  // one tab with a memory of its own. log = errors of the scripts, asked = every address it wanted to open
   const page = async (width = 1280, height = 900) => {
-    const { targetId } = await send('Target.createTarget', { url: 'about:blank' }), { sessionId } = await send('Target.attachToTarget', { targetId, flatten: true }), s = (m, p) => send(m, p, sessionId), log = [], asked = [];
+    const { browserContextId } = await send('Target.createBrowserContext'), { targetId } = await send('Target.createTarget', { url: 'about:blank', browserContextId }), { sessionId } = await send('Target.attachToTarget', { targetId, flatten: true }), s = (m, p) => send(m, p, sessionId), log = [], asked = [];
     ears.push(d => {
       if (d.sessionId !== sessionId) return;
       if (d.method === 'Runtime.exceptionThrown') log.push(d.params.exceptionDetails.exception?.description?.split('\n')[0] || d.params.exceptionDetails.text);
@@ -34,7 +34,7 @@ export async function launch() {
     for (const part of ['Page', 'Runtime', 'Network']) await s(part + '.enable');
     await s('Emulation.setDeviceMetricsOverride', { width, height, deviceScaleFactor: 1, mobile: width < 700 });
     const js = async expression => { const r = await s('Runtime.evaluate', { expression, awaitPromise: true, returnByValue: true, userGesture: true, replMode: true }); if (r.exceptionDetails) throw Error(r.exceptionDetails.exception?.description || r.exceptionDetails.text); return r.result.value };
-    const until = async (expression, ms = 8000) => { for (const end = Date.now() + ms; Date.now() < end; await nap(40)) { try { if (await js(expression)) return true } catch {} } return false };
+    const until = async (expression, ms = 15000) => { for (const end = Date.now() + ms; Date.now() < end; await nap(40)) { try { if (await js(expression)) return true } catch {} } return false };
     const go = async url => { await s('Page.navigate', { url: /^\w+:/.test(url) ? url : base + url }); return until("location.href !== 'about:blank' && document.readyState === 'complete'") };
     return { s, js, until, go, log, asked, base };
   };

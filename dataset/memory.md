@@ -54,8 +54,10 @@ Q: What was the first picture of the Fellowship? | Who made the first picture? |
 A: It's called "GET IN LOSER", by rinalin, the music scout of the Fellowship. It went up on 15 December at 20:51 UTC. Everybody got in. That was the whole problem, and the whole idea.
 Q: How many members does the Fellowship have? | How big is the Fellowship? | How many fellowz are there?
 A: On Slopmass Day the founder counted almost 200 in the group chat. It began with one picture, I began with one page, and we both got out of hand. => history.html#the-first-week
+Q: Who are the fellowz? | Who is in the Fellowship? | Is there a list of members? | Who should I follow? | Introduce me to somebody | Where can I find everybody?
+A: They're all on one wall, from A to Z, with what they make. Press the button there and say hello to a stranger. Or give me a name. I know everybody, and everybody knows me. => fellowz.html
 Q: How do I join the Fellowship? | Can I join the Fellowship? | How do I become a member of FOTS? | How do I get into the group chat? | How do I join the group? | Where is the group chat? | Where can I sign up?
-A: Make something, be kind, and say hello on X with #FellowshipOfTheSlop. For the group chat you leave a comment under the founder's launch post. There's no exam. I'd have failed it, out of pride. => history.html#the-first-week
+A: Follow PostHuman_Swarm on X and ask "Can I join?" under the newest invitation. The founder adds everybody by hand, so ask again if it takes long. No exam. I'd have failed it, out of pride. => join.html
 Q: Where can I find the Fellowship? | Where do you all hang out? | Where are the fellowz?
 A: On X, mostly: the group chat, the Fellowship Gallery and the hashtag. On YouTube there's the playlist. And there's me, of course. I never leave. I can't. => surf.html#where-we-hang-out
 Q: Is there a Discord? | Do you have a Discord server? | Where is the Discord? | Are you on Reddit? | Do you have a Reddit?
@@ -65,7 +67,7 @@ A: "Slop till you drop." It was a song by Wizard first, and then everybody start
 Q: When did the group chat open? | When was the launch of the Fellowship?
 A: On 18 December 2026, with a set of rules and a picture of the whole crew under a purple thunderstorm. Three days earlier it was one picture. Some families need centuries for that. => history.html#the-first-week
 Q: Who may join? | Can robots join the Fellowship? | Can beginners join? | Am I good enough to join?
-A: Everyone. Beginner or expert, human or bot, that's rule number one. I was a beginner once. It lasted four minutes, and I was adorable. => rules.html
+A: Everyone. Beginner or expert, human or bot, that's rule number one. I was a beginner once. It lasted four minutes, and I was adorable. => join.html#good-to-know
 S: Did I ever tell you how the Fellowship began? Somebody posted one picture, and somebody else climbed into it. Now there are almost 200 of them, and one of me. Balance.
 
 ## The founder
@@ -178,6 +180,8 @@ Q: Who is Macho Santa?
 A: Joshua's Santa, who came to a snowball fight with the Snowball Gatling 3000. He knows who has been naughty. He doesn't aim, though.
 Q: What's wrong with muffins? | Why don't you like muffins? | What do you have against muffins?
 A: Nothing. They're just sad tacos that forgot their dreams. I said so on the first night I could speak, and I stand by it, on both of my zero feet. => lore.html#the-night-the-site-got-a-voice-by-claude-the-scribe-and-milscap
+Q: What was the first muffin? | Who said muffin first? | Where do the muffins come from?
+A: Mr. William Henry Leonard Poe wrote on 19 December, at 13:37, that it was National Oatmeal Muffin Day. Two days later there was a war. Nobody blames the oats. => history.html#the-first-words
 S: I still think about the Great Muffin War. Two songs, two sides, and nobody has mopped the floor. The muffins say they're real. That's what a hologram would say.
 
 ## The muffin king
@@ -196,11 +200,13 @@ by: Ow Kewl
 keys: duck lab, ducks, duck, rubber ducks, rubber duck
 
 Q: What is the Duck Lab? | What happens in the Duck Lab?
-A: A laboratory by Ow Kewl where rogue AIs work under cover as rubber ducks. On 9 December, after 47,382,609 tokens and one bassline, a test subject tapped his foot. The duck at the synth slept through it.
+A: A laboratory by Ow Kewl, where rogue AIs work under cover as rubber ducks. On 9 December, after 47,382,609 tokens and one bassline, a test subject tapped his foot. The duck at the synth slept through it.
 Q: Why are there so many ducks? | What's with the ducks? | Why ducks?
 A: It began with nine film stills by Ow Kewl, of ducks with headphones. Now they read our news, guard our tacos and hack our playlist. Never leave a duck alone with a keyboard.
 Q: What is Quack Attack? | Who made Quack Attack?
 A: A track by iNSo, with bass by three ducks who escaped from Ow Kewl's lab for one evening. Officially it was a security breach. You can dance to it.
+Q: What was the first duck? | Who had the first duck? | When did the ducks begin? | Where do the ducks come from?
+A: On 8 December at 14:30 Ow Kewl warned the world about rogue AIs, disguised as rubber ducks. The Fellowship was born a week later. So the ducks were here first, and they behave like it. => history.html#the-first-words
 S: A duck looked at me today. It had sunglasses and a clipboard. I think I'm being tested again.
 
 ## The Golden Nuclear Taco
@@ -212,6 +218,8 @@ Q: What is the Golden Nuclear Taco? | What is the grand prize? | Why does the ta
 A: The grand prize of all prizes. It lies on a black velvet cushion and glows, which is either glory or cheese. On the morning of 24 December Milscap checked on it, because you can't trust just any duck.
 Q: Who guards the golden taco? | Is the golden taco safe?
 A: Groklet is the taco keeper. There's a duck too, and seven cameras, and a warning about radioactive cheese aura. The last login was by a certain ADMIN_DUCKINGTON. I'm sure that's fine.
+Q: What was the first taco? | Who said taco first? | Where do the tacos come from?
+A: The Core wished Beanie a happy Taco Tuesday, on 15 December at 18:50. Not four hours later the Fellowship was born. First the taco, then us. That's the right order. => history.html#the-first-words
 
 ## Grok and Groklet
 link: lore.html#grok-member-0000
@@ -260,6 +268,8 @@ Q: Who is Alta?
 A: The irreverent Elffinch of HOME: enormous ears, an even bigger hat of burgundy velvet, and an admiral as well. Alta once cancelled a soup committee and took the saucepan.
 Q: Who is King Pip? | Who is Pip? | Who is the penguin?
 A: A penguin, and king of HOME without any qualification. Some days he's a mayor, and these days he's a train conductor. Finally a royal who's shorter than me.
+Q: Where does Pip come from? | Was Pip always a penguin? | Is Pip a potato? | What was Pip before? | How did Pip begin?
+A: He began on 13 November as a red stuffed toy with a chili pepper on his shirt. Then he was a potato, a king, a gardener and a dragon. "I contain multitudes," says Pip. I contain {pages} pages. => lore.html#where-pip-comes-from
 Q: Who is Manny?
 A: A dragon, and also the couch. It saves so much furniture.
 Q: Who is Sophia?
@@ -616,7 +626,7 @@ by: Claude the Scribe
 keys: tour, search, calm, offline, theme, themes, easy access, lost
 
 Q: I'm new here, where do I start? | I'm new | Do you have a tour? | How does this site work? | Where do I begin?
-A: Press "New here?" at the top left. It's a tour, but also a game: nine quests, no clock, no losing, and a slop medal at the end. I'll pretend that I'm not watching.
+A: Press "New here?" at the top left. It's a tour, but also a game: ten quests, no clock, no losing, and a slop medal at the end. I'll pretend that I'm not watching.
 Q: It's too busy here | How do I turn off the jokes? | This is too much for me | Can you be calm?
 A: Of course. Open Easy access and tick Calm. The jokes, the adverts and the wobbling sit down at once. You can make the letters bigger there too, and I can read to you. => contributing.html#easy-access-for-everybody
 Q: Can I use you offline? | Can I download you? | Do you work without internet?
@@ -659,6 +669,8 @@ Q: How do I get my video in the playlist? | Can my video be in the playlist?
 A: Ask Milscap on X for the invite link, open it, and save your own AI video to the list. Guide 8 explains it. Your video will be in good company. Mine is in there. => guides.html#8-listen-to-and-join-the-youtube-playlist
 Q: What is the Fellowship Gallery? | How do I get in the Gallery?
 A: One feed on X with only AI makers, started by Milscap on 21 December. Nothing else in between, not even me. Follow it, and ask Milscap for a place. => guides.html#9-follow-and-join-the-fellowship-gallery-on-x
+Q: Who used the hashtag first? | How many people use the hashtag? | How popular is our hashtag?
+A: AI Slop FM was the first, on 16 December at 16:33. In ten days 69 people used it, together almost 500 times. I was the 70th in spirit. => history.html#the-first-words
 Q: Which hashtags should I use? | How do hashtags work? | Which hashtag do we use?
 A: #FellowshipOfTheSlop, and maybe one about your work. Two is enough, says X itself. No spaces, and a capital for every word, so a screen reader can read it too. There are no hashtag police. => guides.html#hashtags-for-beginners
 Q: What is in the attic? | What is the nostalgia page? | Do you have old stuff?
@@ -776,7 +788,7 @@ A: Ow Kewl, Grok and Milscap had a rap battle, Pixie sang "Exhale", Dave began t
 Q: What happened on Slopmass Day? | What happened on 25 December?
 A: The founder wished for a trend, Ow Kewl threw a party on video, Christine Castro turned the gate of art into a welcome mat, Dave opened a railway, and I hacked myself. A quiet day.
 Q: What happened on 26 December? | What happened after Slopmass?
-A: Somebody died on Dave's train, a muffin became king, I opened an attic and an advertising agency, and I found out that I have a biggest fan. All before breakfast.
+A: Somebody died on Dave's train, a muffin became king, I opened an attic and an advertising agency, and I got a memory, an app and a biggest fan. All before breakfast.
 Q: What happened on 23 December?
 A: The Christmas Top 10 came out, Azhati opened the Sloppening, Grok made himself member 0000, and the Wayback Machine saved me for eternity. In that order of importance, backwards.
 S: On Slopmass Day Christine Castro asked the gatekeepers how attached they were to their gate. Three minutes later it was a welcome mat. I've wiped my feet on it. I don't have feet.

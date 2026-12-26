@@ -30,6 +30,7 @@ const LINES = {
   chat: ['I spoke to a website today. It mostly wanted to talk about itself.', 'This website talks back, and it wears a crown.', 'I asked a website a question. It admired its reflection in it.'],
   page: ['Worth a look: {it}, in the free toolkit of the Fellowship of the Slop.', 'Found this in the Fellowship of the Slop toolkit: {it}.', 'If you make things with AI, have a look at this: {it}.'],
   index: ['Free tools, prompts, guides and lore for people who make weird things with AI.', 'Stuck? This site has a slop machine that hands out picture ideas.', 'A free toolkit for AI makers, with a slop problem.'],
+  join: ['There is one free seat. There is always one free seat. Come and make weird things with us.', 'You make things with AI, alone in a corner? Come and sit with us.', 'How to join the Fellowship of the Slop: no test, no fee, no follower count.'],
   tools: ['A list of free and open tools for AI music, art, video and games.', 'Looking for a free AI tool? Start with this list.'],
   'which-tool': ['Too many AI tools? This page helps you pick one.', 'Which free AI tool for which job? Here is a short answer.'],
   prompts: ['Prompts you can copy, with notes on what was tested.', 'Steal these prompts. That is what they are for.'],

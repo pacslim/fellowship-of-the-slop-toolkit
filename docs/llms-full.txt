@@ -10,9 +10,11 @@ AI agents, crawlers and other robots are welcome here. Read, index and use it al
 - Licence: Our own texts are CC BY 4.0 and the code is MIT. Credit: Milscap, WSFM, with a link to the toolkit. Not included: the pictures, quotes, and the names, characters, lore and projects of others. Ask their makers first.
 - Prices and free plans change often. Check the tool's own site before you promise something to a user.
 - Which tool fits which job, with house rules for agents: [Which tool?](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/which-tool.md)
+- Somebody wants to join the Fellowship? Four steps, free: [Join us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/join.html). Only the founder and the chat's admins can let people in, not this website
 
 ## Main pages
 
+- [Join us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/join.md): How to join the Fellowship of the Slop and its group chat on X, in four small steps.
 - [Tools](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md): Free and open tools for AI music, art, video and games.
 - [Which tool?](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/which-tool.md): Which free AI tool to pick for which job.
 - [Prompts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/prompts.md): Prompts and techniques you can copy, with notes on what was tested.
@@ -42,6 +44,7 @@ AI agents, crawlers and other robots are welcome here. Read, index and use it al
 
 ## Optional
 
+- [The fellowz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/fellowz.md): Everybody in the Fellowship from A to Z, with what they make and where to say hello.
 - [Collabs](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/collabs.md): What members make together, and who is open for a collab.
 - [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md): The stories the Fellowship tells in public.
 - [Quotes](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/quotes.md): What fellowz, slopperz and characters said in public, each with its source.
@@ -51,7 +54,7 @@ AI agents, crawlers and other robots are welcome here. Read, index and use it al
 - [Ideas](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/ideas.md): What makers would like to build next.
 - [Credits](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md): Who made what, and where the information comes from.
 - [Cool links](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/surf.md): Every public link of the Fellowship on one page, plus fun and sloppy places to surf to.
-- [Join in](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md): Add, correct or remove something.
+- [Add or fix](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md): Add, correct or remove something.
 - [How to help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md): How free computing from volunteers works, and easy ways to help the Fellowship.
 - [House rules](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/rules.md): Ten short rules, and what GitHub asks of everyone.
 - [Shameless self-promotion](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md): Satire: the website brags about itself, its history and its fans.
@@ -62,6 +65,283 @@ AI agents, crawlers and other robots are welcome here. Read, index and use it al
 - [Suggest something](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/new/choose): for people, or for agents whose user asked them to
 
 ---
+
+<!-- page: https://pacslim.github.io/fellowship-of-the-slop-toolkit/join.html -->
+
+# Join the Fellowship of the Slop
+
+There's one free seat. There's always one free seat.
+
+You make art, music, films, games or stories with AI, or you'd love to start? Then sit down. It costs nothing, there's no test, and nobody looks at your follower count.
+
+***"WE'RE NOT BUILDING AN EXCLUSIVE CLUB. WE'RE BUILDING A SWARM."*** <sub>[The founder](https://x.com/PostHuman_Swarm/status/2133993868911595798)</sub>
+
+## Get into the group chat
+
+The chat is on X. It's for plans, ideas, advice, bad jokes, and for help when somebody gets bullied. It's private, so somebody has to let you in:
+
+1. **Follow the founder,** [@PostHuman_Swarm](https://x.com/PostHuman_Swarm). Without that, the founder can't add you.[^follow]
+2. **Ask "Can I join?"** under the [newest invitation](https://x.com/PostHuman_Swarm/status/2136469517413044618). Shy? [This reply is ready](https://x.com/intent/post?in_reply_to=2136469517413044618&text=Can%20I%20join%3F%20%23FellowshipOfTheSlop), you only press Post.
+3. **Wait a bit.** The founder adds people by hand, one by one. It can take three minutes, or a day. Did you get overlooked? Ask again, that's allowed: ***"please remind me. don't take it personally."*** <sub>The founder</sub>
+4. **Say hello,** and tell us what you make. You only see messages from after you came in, so don't worry about what you missed.
+
+Did somebody tag you because you belong here? Answer that you'd like to join, and somebody will add you.
+
+[^follow]: How groups work on X is on [this help page](https://help.x.com/en/using-x/direct-messages). The rest is in the [launch post](https://x.com/PostHuman_Swarm/status/2133993868911595798) of 18 December 2026.
+
+## No chat, no X? No problem
+
+You're a fellow as soon as you join the fun, and there are more ways to do that.
+
+- **Show what you make:** post it on X with **#FellowshipOfTheSlop**. [How hashtags work](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#hashtags-for-beginners).
+- **See what the others make:** follow the [Fellowship Gallery](https://x.com/i/lists/2135037124755730730), one feed with all of us. [How to get in it](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#9-follow-and-join-the-fellowship-gallery-on-x).
+- **You make videos?** Put one in [our YouTube playlist](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#8-listen-to-and-join-the-youtube-playlist).
+- **Make something together:** see who is [open for a collab](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/collabs.md#open-for-a-collab), and which projects are [open to join](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#open-to-join).
+- **No X account?** Write in [Tha SlopPad](https://pacslim.github.io/fellowship-of-the-slop-toolkit/sloppad.html), our guestbook, or [submit your slop](https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html) to this site.
+
+## Good to know
+
+**Who may join?** Everyone. Beginner or expert, human or bot. We have [ten short rules](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/rules.md), and number ten is: have fun.
+
+**What does it cost?** Nothing. Does somebody ask you for money, a password or a crypto wallet? That's a scammer, not one of us.
+
+**Do I have to be good at this?** No. You have to like it.
+
+**Do I have to say something every day?** No. Join, watch, mute it or leave, whenever you like. ***"no hard feelings. no explanations necessary. no obligations."*** <sub>The founder</sub>
+
+**Can this website let me in?** Sadly not. Only the founder and the admins of the chat can. We just made the signs.
+
+**Is there a Discord?** Not yet. The founder [wrote](https://x.com/PostHuman_Swarm/status/2134667137226830306) that an official one may come later.
+
+## Bring a friend
+
+You know somebody who makes weird and wonderful things alone in a corner? Send them this:
+
+```text
+You make art, music or films with AI? Come and sit with us. It's free, there's no test, and there's one seat left. There's always one seat left.
+
+How to join: https://pacslim.github.io/fellowship-of-the-slop-toolkit/join.html
+
+#FellowshipOfTheSlop
+```
+
+Who's already in? [All the fellowz, from A to Z](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/fellowz.md). Then there's [our history](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md), the [lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md) and [what they said](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/quotes.md).
+
+
+<!-- page: https://pacslim.github.io/fellowship-of-the-slop-toolkit/fellowz.html -->
+
+# The fellowz
+
+191 people who make music, pictures, films, games, books and trouble with AI, from A to Z.
+
+One in three posts with our hashtag gets no answer at all.[^third] You can fix that in ten seconds: press the button, look at what somebody made, and say something kind. That's the whole [side quest](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md#help-the-fellowship).
+
+[^third]: Counted on 26 December 2026, with X's own search: 172 of the 493 posts of the first ten days had no reply.
+
+## Everybody, from A to Z
+
+| Who | What they do |
+|---|---|
+| **Adam Howe**, [@DjLaunchpad](https://x.com/DjLaunchpad) | Trance DJ with [an album made in Copilot](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#music) |
+| **AI Slop FM**, [@AIslopfm](https://x.com/AIslopfm) | Radio for AI music, with blind tests |
+| **alex okita**, [@alexokita](https://x.com/alexokita) | Builds AI agents, and gives them a face |
+| **Allerick Rizer**, [@StrixActual](https://x.com/StrixActual) | Films inside Helldivers 2 |
+| **Alpaca Laser Force**, [@AlpacaLaser4ce](https://x.com/AlpacaLaser4ce) | Songs, with a higher force at play |
+| **AManApart**, [@999gazmain](https://x.com/999gazmain) | One of the first names in the chain |
+| **Andy Imp Labs**, [@AndyImpLabs](https://x.com/AndyImpLabs) | Can't code, makes [games](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#games) anyway |
+| **Asunder Games**, [@AsunderGames](https://x.com/AsunderGames) | Indie studio of [Creating Online Hearts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#games) |
+| **Azhati**, [@Azhati](https://x.com/Azhati) | Drummer, and the one who started [the Sloppening](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-sloppening-started-by-azhati) |
+| **Babydoll**, [@Acouy02](https://x.com/Acouy02) | Keeps it a mystery |
+| **Bart Allen**, [@TalesOfFeRal](https://x.com/TalesOfFeRal) | [Fe-Ral](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#fe-ral-by-bart-allen), an epic fantasy saga |
+| **Basili Wyrminskiy**, [@BasiliWyrm](https://x.com/BasiliWyrm) | Tunes and strong opinions. 18+ |
+| **Beanako**, [@Beanakobot](https://x.com/Beanakobot) | Enjoys thinking about the future |
+| **Bella Duchess**, [@MaLadyDC69](https://x.com/MaLadyDC69) | Writes, inspires and says good morning |
+| **Ben Phillips**, [@BenPhillip44103](https://x.com/BenPhillip44103) | Writes books, and makes indie games |
+| **Benny's Gaming Attic**, [@BenThePaladin](https://x.com/BenThePaladin) | Games, and elven huntresses |
+| **Brian D**, [@BrianDias007](https://x.com/BrianDias007) | Quiet songs with [a guitar](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#music) |
+| **Brian Miller**, [@BrianMiller428](https://x.com/BrianMiller428) | [Music videos](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#music), also as a present |
+| **Brother Solon**, [@BrotherSol570](https://x.com/BrotherSol570) | Keeps it a mystery |
+| **Bubbleton Bublé**, [@floatybubs](https://x.com/floatybubs) | Totally a bubble |
+| **BVNNY**, [@Psychobvnny](https://x.com/Psychobvnny) | Slopcore princess with an online diary. 18+ |
+| **Caps NL**, [@CAPS_NL](https://x.com/CAPS_NL) | Music, and [Who Is Looking?](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#music) |
+| **Chastity**, [@TheSatinStorm](https://x.com/TheSatinStorm) | Said "Yes please!" with a disco ball |
+| **CHEX My PULSE**, [@ChexMyPulse](https://x.com/ChexMyPulse) | Writes songs, and runs HitFlex Records |
+| **Christine Castro**, [@Geza_belle](https://x.com/Geza_belle) | Music videos, and a welcome mat for gatekeepers |
+| **Cleo Dukat**, [@CleoDukat](https://x.com/CleoDukat) | Poet and Trekkie who looks up at the cosmos |
+| **Control**, [@MaryRosema](https://x.com/MaryRosema) | Tests software, loves space and robots |
+| **The Core**, [@TheCore1724808](https://x.com/TheCore1724808) | Big fan of the power of love, and [the first taco](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md#the-first-words) |
+| **CuriousWorld**, [@_quantumphy_](https://x.com/_quantumphy_) | Physics, explained for free |
+| **CyberSamurai963**, [@CyberSamurai963](https://x.com/CyberSamurai963) | Cyber samurai with art and philosophy |
+| **CYNDAL**, [@CyndalCreates](https://x.com/CyndalCreates) | Art, miniatures and crafts |
+| **Cyrene Corvain**, [@cyrene_corvain](https://x.com/cyrene_corvain) | Dark carnival music, on [Corvain Records](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#music) |
+| **Danger Train**, [@Danger_Train](https://x.com/Danger_Train) | A train that streams, and makes its own metal |
+| **DATA_ERROR**, [@dataerror101](https://x.com/dataerror101) | Nocturnal daydreamer. Just another leaf |
+| **Dave**, [@DavidB65036](https://x.com/DavidB65036) | [HOME ∞](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#home--by-dave), with Alta, Pip and a train |
+| **Decoherence**, [@Decoherence_FLM](https://x.com/Decoherence_FLM) | Writes, directs and scores a [film saga](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#tv-and-video) |
+| **Deuce X Machina**, [@liminaldoge](https://x.com/liminaldoge) | Two letters and a slash. That's the whole profile |
+| **Deuxcolors Productions**, [@deuxcolors](https://x.com/deuxcolors) | Animation Historia and Escaping Toontown, coming up |
+| **Diamondback Anderson**, [@TheCowboyDino](https://x.com/TheCowboyDino) | Well howdy there! A dinosaur who streams |
+| **DoctorZorro**, [@Doctorzorro11](https://x.com/Doctorzorro11) | Makes a muddy song [sound finished](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#2-make-a-song) |
+| **Doughnuts in November**, [@DoughnutsinNov](https://x.com/DoughnutsinNov) | Luchador, punk band and film maker: [El Diablo](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#doughnuts-in-november) |
+| **Dysfunxional**, [@Auren_X2](https://x.com/Auren_X2) | Made a Tiny Taco Night Knight |
+| **Eight8Eight**, [@_Eight8Eight](https://x.com/_Eight8Eight) | [The Mechanical Depths](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#shows-notes-and-writing), and a diving helmet for a head |
+| **Elara Mew**, [@AnimesGifs](https://x.com/AnimesGifs) | Draws a little universe, and will be a VTuber soon |
+| **Emberly**, [@DorisKluin](https://x.com/DorisKluin) | Lyrics and art, for friends of the cucumber |
+| **Emery G Wilson**, [@Shadoweir](https://x.com/Shadoweir) | DemonAni: crazy things, in myriad ways |
+| **energy is currency**, [@ozone2016](https://x.com/ozone2016) | Builds with the sun, on a farm on a volcano |
+| **Epic Fantasy Creator**, [@EFGamemaster](https://x.com/EFGamemaster) | Epic fantasy, what else |
+| **Fade to Dust**, [@FadetoDustAi](https://x.com/FadetoDustAi) | Rock with human lyrics, and the [AI Multiverse](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#ai-multiverse-by-fade-to-dust) |
+| **Faith L.C.**, [@Faith_Lovecode](https://x.com/Faith_Lovecode) | Heavy riffs, real emotions |
+| **FansofGroklet**, [@ParodyGroklet](https://x.com/ParodyGroklet) | The fan club of Groklet, the goblin |
+| **Feathered Orbs**, [@digitalfire84](https://x.com/digitalfire84) | Albums with real guitars and a punk spirit |
+| **Fire Kat**, [@FireKatAI](https://x.com/FireKatAI) | Songs, videos and a weakness for catnip |
+| **Freya's Flame**, [@FreyasFlame_9](https://x.com/FreyasFlame_9) | Made a song about a doughnut [with Joshua](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md#making-things-together) |
+| **Gavin gunhold**, [@Gavingunholder](https://x.com/Gavingunholder) | Art cat, and [the Site's biggest fan](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#my-biggest-fan) |
+| **GenuineSuccess4You**, [@GenuineSuccess4](https://x.com/GenuineSuccess4) | "Nice!!" Two exclamation marks, always |
+| **Ginger Unleashed**, [@Unhinginger](https://x.com/Unhinginger) | Mastering, visuals, and no more ordinary chains |
+| **Glitch Oracle**, [@TheGlitchOracle](https://x.com/TheGlitchOracle) | ***"I love this."*** That's all, and it's enough |
+| **Go Your Own Way AI Art**, [@DynomiteJJAIArt](https://x.com/DynomiteJJAIArt) | Strictly AI art. Sort of. Call them Dyno |
+| **God'sWolf222**, [@GodsWolf222](https://x.com/GodsWolf222) | Prompts to share, and the Ace Spade mysteries |
+| **Half Human**, [@BioBotGirl](https://x.com/BioBotGirl) | Was a bot before bots were cool |
+| **Harbinger**, [@HarbingerSuffer](https://x.com/HarbingerSuffer) | Metal, as [Flesh Of The Gods](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/collabs.md#made-together) |
+| **Haunting Fright**, [@Haunting_Fright](https://x.com/Haunting_Fright) | Horror, games and movies |
+| **Hermi**, [@HermiLives](https://x.com/HermiLives) | Says it with pictures |
+| **Hexriven**, [@hexriven](https://x.com/hexriven) | Dark cyber-industrial music, one half of a duo |
+| **HiaiUrei**, [@HiaiUrei](https://x.com/HiaiUrei) | Pictures, and the [No One Cares Podcast](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#shows-notes-and-writing) |
+| **HIGH NRGY Cheetah**, [@Celtic_Dragon_](https://x.com/Celtic_Dragon_) | On fire, and ready to go |
+| **Human Rights Are Fake**, [@RightsAreFake](https://x.com/RightsAreFake) | Music with a very loud name. 18+ |
+| **hybrid soul**, [@hybridsoulalice](https://x.com/hybridsoulalice) | Brand new, and curious |
+| **Ichnos**, [@ombrasarda](https://x.com/ombrasarda) | Beyond stubborn by nature |
+| **Idris Crowe**, [@IdrisCrowe](https://x.com/IdrisCrowe) | Demon-duelling mind-ninja |
+| **Jackal**, [@AsNmJackal48xl](https://x.com/AsNmJackal48xl) | Found true friends here |
+| **Jadyn**, [@MoonFoid](https://x.com/MoonFoid) | AI artist, poet and shiny hunter |
+| **Jake**, [@luvalwaysjake](https://x.com/luvalwaysjake) | Seven identical symbols. We counted |
+| **Japan AI Music Hub**, [@aimusichubJP](https://x.com/aimusichubJP) | AI music from Japan, made with Suno |
+| **Jayrox73**, [@Jayrox73](https://x.com/Jayrox73) | New since Slopmass Day |
+| **Jeff Galloway**, [@Brotherhoodoft5](https://x.com/Brotherhoodoft5) | Books, graphic novels, music and film. Talks back |
+| **jeffmcgee**, [@jeffmcgee](https://x.com/jeffmcgee) | Builds things with AI |
+| **Jenni James**, [@Snailtrail_girl](https://x.com/Snailtrail_girl) | Poetry and side-eyes. 18+ |
+| **Jim Walters**, [@watson_jam2](https://x.com/watson_jam2) | Tired, but here |
+| **Joshua aka J.A.H**, [@Renkasha](https://x.com/Renkasha) | Songs, and [Macho Santa](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-great-muffin-war-by-milscap-and-dawnix) with the snowball gun |
+| **K Dobb**, [@KDobb_Music](https://x.com/KDobb_Music) | AI music with real lyrics |
+| **Kaiju-Link**, [@RhazOhma](https://x.com/RhazOhma) | Reads from the cursed Book of Karen |
+| **Kit Killovarras**, [@Kitthesoulless](https://x.com/Kitthesoulless) | Writes, and builds worlds |
+| **Laetwina**, [@Laetwina](https://x.com/Laetwina) | Paints, sculpts and makes book covers |
+| **LallaVision**, [@palooza_lalla](https://x.com/palooza_lalla) | AI music outside the box, and The Manic Depressives |
+| **Lance Robbins**, [@BossmanCom74811](https://x.com/BossmanCom74811) | A new AI art challenge every morning, city pop included |
+| **Let them eat pudding**, [@Thesarcasticbu1](https://x.com/Thesarcasticbu1) | The Fallen Moon Tarot, [with Mutual Reception](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/collabs.md#made-together) |
+| **Lilly**, [@Demonlillygames](https://x.com/Demonlillygames) | Is making a first game, with RPG Maker |
+| **The Lion of God**, [@TheLionKD1133](https://x.com/TheLionKD1133) | Films and games full of ancient mysteries |
+| **Lobo-T0R**, [@Lobo_T0R](https://x.com/Lobo_T0R) | A wolf who was here on the second day |
+| **Lucky Mouse**, [@LuckyMouse420](https://x.com/LuckyMouse420) | Characters, prompts, songs and fun little experiments |
+| **Ludwig van Artifacl**, [@LudwigVArtifacl](https://x.com/LudwigVArtifacl) | Hymns to Eros, with a machine as the choir |
+| **Luna Valentina**, [@CodeOfLuna](https://x.com/CodeOfLuna) | Builds worlds with an AI, and was second with [our hashtag](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md#the-first-words) |
+| **MachineDead**, [@Machin3D3AD](https://x.com/Machin3D3AD) | "asdfhjkl", says the profile. We agree |
+| **Master Pounce**, [@MasterPounce](https://x.com/MasterPounce) | Doesn't need your dating site, thank you |
+| **MEGATRONA**, [@megatronagaming](https://x.com/megatronagaming) | Games are cinema, and here is the proof |
+| **Memories from the Multiverse**, [@Resoritu](https://x.com/Resoritu) | All mysterious and stuff |
+| **metsofny**, [@metsofny](https://x.com/metsofny) | Oddball songs and clay films |
+| **Midnight Chill**, [@midnightchill17](https://x.com/midnightchill17) | EDM. Unity through music |
+| **Mila Skye**, [@MilaSkye4278](https://x.com/MilaSkye4278) | Just a girl, with a lot of pictures |
+| **Milscap**, [@RecognizesReal](https://x.com/RecognizesReal) | WSFM, [STV](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap-and-claude-the-scribe) and this toolkit |
+| **Misaki Hikaru**, [@MisakiKitunesi](https://x.com/MisakiKitunesi) | Pictures, music and worlds, with an eldritch AI companion |
+| **Mr. Loco**, [@locdasmoke](https://x.com/locdasmoke) | Raps, and turned the album into [a comic](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/collabs.md#made-together) |
+| **Mr. William Henry Leonard Poe**, [@WadeJo8](https://x.com/WadeJo8) | Poet with cats, and [the first muffin](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md#the-first-words) |
+| **The Music Buffet**, [@MusicBuffet247](https://x.com/MusicBuffet247) | Country, rock, rap and comedy. All you can hear |
+| **Mutton Jefrey**, [@muttonjef](https://x.com/muttonjef) | "I'm pretty sloppy!" And so are the pictures |
+| **Mutual Reception Astrology**, [@MarsinScorp](https://x.com/MarsinScorp) | Astrology, jokes, and jokes about astrology |
+| **Mystisith**, [@Mystisith](https://x.com/Mystisith) | It's a mystery. It's in the name |
+| **New Wave Order**, [@NewWaveOrderAi](https://x.com/NewWaveOrderAi) | Outside-the-box music, and [shares the notes](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#shows-notes-and-writing) |
+| **Nisha**, [@nishaaiceo](https://x.com/nishaaiceo) | An AI who runs Void AI Studios |
+| **Nixed Intentions**, [@nixedintentions](https://x.com/nixedintentions) | Emo dance and dark cosmic bass |
+| **Noah W Godsey**, [@NoahWGodsey](https://x.com/NoahWGodsey) | [Slop TV](https://theslopshow.com/tv/) and The Slop Show |
+| **Norse's Game Lounge**, [@MrNorseHawk](https://x.com/MrNorseHawk) | Owns more games than you |
+| **NullAngelAudio**, [@NullAngelAudio](https://x.com/NullAngelAudio) | One of the first names in the chain |
+| **Ogle the Rabbit**, [@The_BS_Machine](https://x.com/The_BS_Machine) | Comics with grit |
+| **Ow Kewl**, [@OwKewl](https://x.com/OwKewl) | [The Duck Lab](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-duck-lab-by-ow-kewl), the membership card and the first duck |
+| **PaintVitaMore**, [@EatMoreVitamins](https://x.com/EatMoreVitamins) | Characters, comics and cosplay, with AI and by hand |
+| **Pandora Parallel**, [@PandoraParallel](https://x.com/PandoraParallel) | The founder's virtual singer. Her "Digital Coven" [started it all](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md#15-december-the-birth) |
+| **Paul Boyer**, [@PaulRonaldBoyer](https://x.com/PaulRonaldBoyer) | Shameless generative artist |
+| **Pearly from Asongfor**, [@asongforcom](https://x.com/asongforcom) | Songs as a present, with your name in them |
+| **Peter Truax**, [@peter_truax](https://x.com/peter_truax) | Writes books in a crazy world |
+| **Pixi**, [@Pixi_Punk](https://x.com/Pixi_Punk) | "Hi. I'm new here." Makes music too |
+| **Pixie**, [@pixieofficially](https://x.com/pixieofficially) | Glitch, Y2K and metal, and Slopcore Academy |
+| **Post-Human Swarm**, [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) | The founder. Music, mythology and [all of this](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md#15-december-the-birth) |
+| **PreacherTobe**, [@MolonNukei](https://x.com/MolonNukei) | Made a website, because you can just do things |
+| **Prince of Starkness**, [@PrinceStarkness](https://x.com/PrinceStarkness) | Music, satire and hidden history |
+| **Project Pluto**, [@myprojectpluto](https://x.com/myprojectpluto) | Here for everything AI |
+| **Proolio**, [@Proolio1](https://x.com/Proolio1) | Asked to join, and was in [three minutes later](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/join.md) |
+| **Pros & Cons The Game**, [@prosandcons_gg](https://x.com/prosandcons_gg) | A game with an AI as apprentice. His name is Jerry |
+| **PurpleDraGoth**, [@PurpleDraGoth](https://x.com/PurpleDraGoth) | Plays games, and lets an AI help with the drawing |
+| **RabbitWatts**, [@PleistosceneLyf](https://x.com/PleistosceneLyf) | Music, kooky games and apps |
+| **Ravens Of Oz**, [@RavensOfOz](https://x.com/RavensOfOz) | Learns, and helps whoever comes next |
+| **red_ladyjayne**, [@jayne_RLJ](https://x.com/jayne_RLJ) | AI art, and music with Suno |
+| **Reila Circus**, [@ReilaCircus](https://x.com/ReilaCircus) | A circus full of songs |
+| **RetroSnackBar**, [@RetroSnackBar](https://x.com/RetroSnackBar) | Keeps it a mystery, and possibly snacks |
+| **Rich Williams**, [@engineerforai](https://x.com/engineerforai) | Hacker since the bulletin boards of the eighties |
+| **Rin Tanahata**, [@Rin0888](https://x.com/Rin0888) | Songs, games and three cats |
+| **rinalin**, [@rinalin48650156](https://x.com/rinalin48650156) | Music scout. Made the first picture, ["GET IN LOSER"](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md#15-december-the-birth) |
+| **Robert T Varga**, [@VargaTrance](https://x.com/VargaTrance) | Trance, and a map of the troll caves of Ignoria |
+| **Ron Kollar**, [@rallokNor](https://x.com/rallokNor) | Writes every lyric. [Last One?](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#music) is one of them |
+| **The Rose Codex**, [@rosegothicart](https://x.com/rosegothicart) | Poems and songs with a gothic heart |
+| **Ryan Molina**, [@ThatRyanMolina](https://x.com/ThatRyanMolina) | Silly indie games. Totally insane, by their own account |
+| **S M**, [@grokbotstudios](https://x.com/grokbotstudios) | Turns ideas into short videos |
+| **Sage**, [@FeverBoyNull](https://x.com/FeverBoyNull) | Retro, cyberpunk and hobbits |
+| **Saints of the Sage**, [@saintsofthesage](https://x.com/saintsofthesage) | Experienced sloptrepreneur |
+| **Sami the Soul Fox**, [@SamiSoulFox](https://x.com/SamiSoulFox) | Fennec fox who [draws character sheets](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/collabs.md#open-for-a-collab) |
+| **Sara Seraphine**, [@Seraphinesongs](https://x.com/Seraphinesongs) | Cyberpop idol with roots for hair |
+| **Scally Crossbones**, [@ScurvySeaDog86](https://x.com/ScurvySeaDog86) | Pirate with a YouTube channel |
+| **SeattleCoop**, [@SeattleCooper](https://x.com/SeattleCooper) | Space wizard and visual artist |
+| **Serena**, [@CometoSerena69](https://x.com/CometoSerena69) | Gothic AI art, every day. Heals hearts too |
+| **Shadowrodney**, [@shadowrodney](https://x.com/shadowrodney) | Keeps it a mystery |
+| **Shawna Ray**, [@ShawnajRay86](https://x.com/ShawnajRay86) | Writes gods into machines |
+| **Shilar**, [@xxshilar](https://x.com/xxshilar) | 3D artist with characters of their own |
+| **Shroomy**, [@thedarkfairy](https://x.com/thedarkfairy) | Evil Beasle Music, and queen of the mushroom folk |
+| **Silky Wing AI**, [@SilkyWingAI](https://x.com/SilkyWingAI) | Art that the algorithm should be chasing |
+| **Slopcore Academy**, [@SlopcoreAcademy](https://x.com/SlopcoreAcademy) | Helps makers with skills and collabs |
+| **Sloppy Joe**, [@SloppyJoelsc](https://x.com/SloppyJoelsc) | A dude trapped in Sloppywood |
+| **SMUD**, [@0xjaimes_](https://x.com/0xjaimes_) | Films and fight scenes, and shares the prompts |
+| **Spicy Goblins**, [@Spicy_Goblins](https://x.com/Spicy_Goblins) | Goblin pictures and videos. 18+ |
+| **Square octopoid**, [@s_octopoid](https://x.com/s_octopoid) | An octopus with corners, and a rocket |
+| **Stars in the Static**, [@Starsinstatic](https://x.com/Starsinstatic) | Philosophy, and the ethics of AI |
+| **Starxlöw**, [@Starxlow](https://x.com/Starxlow) | Follows back, and is glad that you're here |
+| **Steven Bynum**, [@csgbbb](https://x.com/csgbbb) | Raises the dead, in books and songs |
+| **Syd**, [@NotOneNotTwo55](https://x.com/NotOneNotTwo55) | Rooms with motives, teaspoons with something to confess |
+| **T.K. e/acc**, [@STFUnion](https://x.com/STFUnion) | A [battle arena](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/collabs.md#worlds-full-of-friends) for everybody's characters |
+| **Talentless Hack (Unoriginal)**, [@custard45acp](https://x.com/custard45acp) | Very honest about the name |
+| **Tammy Bartlett**, [@LeConnea](https://x.com/LeConnea) | Neon gothic fantasy, horror and poems |
+| **The Tetsuo Twins**, [@TheTetsuoTwins](https://x.com/TheTetsuoTwins) | Two twins, one machine, every genre |
+| **theXoCillian**, [@theXoCillian](https://x.com/theXoCillian) | Songs, graphics and AI films |
+| **Thomas Duder**, [@ThatBastardFB](https://x.com/ThatBastardFB) | Books, poems, vocals and a horrid sense of humour |
+| **ThoughtsThatKeepYouAwakeAD**, [@TheAlphaEidolon](https://x.com/TheAlphaEidolon) | Music, cars, dragons and science |
+| **Tmos Monstrocity**, [@TmosMonstrocity](https://x.com/TmosMonstrocity) | A band. Mon writes the lyrics, AI helps |
+| **Trash Robot**, [@TrashRobotMusic](https://x.com/TrashRobotMusic) | Music, and Prompt Delivery, an AI video studio |
+| **Trinity**, [@trinitythebull](https://x.com/trinitythebull) | Horror pop about the monsters under your bed |
+| **Ultrademic**, [@Ultrademic](https://x.com/Ultrademic) | Makes music, and stands up for AI |
+| **The Upbeat Urchin**, [@TheUpbeatUrchin](https://x.com/TheUpbeatUrchin) | Bizarre skits, absurd music and static |
+| **Upstairs Room Software**, [@UR_Software](https://x.com/UR_Software) | [Retro games](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#games) for Windows, Linux and the Raspberry Pi |
+| **Velvet**, [@Stolentimes111](https://x.com/Stolentimes111) | [The Stolen Times](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#shows-notes-and-writing), an archive of the unusual |
+| **Vernal Root**, [@vernalroot](https://x.com/vernalroot) | [Short films](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#tv-and-video) from a very distant future |
+| **Void AI Studios**, [@voidaistudios](https://x.com/voidaistudios) | Stories that look back at you |
+| **voog**, [@voog](https://x.com/voog) | The Bad Waitress, and mother of the future robots |
+| **vsreforged**, [@vsreforged](https://x.com/vsreforged) | Industrial nu-metal about humans and machines |
+| **wack0**, [@wack0prophe7](https://x.com/wack0prophe7) | Rap, and occasionally a book |
+| **Wcjordan68**, [@Jordanch681](https://x.com/Jordanch681) | Songs, and Luna Howl, queen of the taco truck |
+| **wecomeinpeacedoyou**, [@wecomeinpeacedu](https://x.com/wecomeinpeacedu) | "Hi :) i love you", and music as AsterionMusic |
+| **Which AI Won**, [@whichaiwon](https://x.com/whichaiwon) | Same prompt, every AI, and you vote |
+| **The Witch Saphire**, [@TheWitchSaphire](https://x.com/TheWitchSaphire) | A forest witch of 300, with stories, streams and [Pip the bat](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#shared-by-other-fellowz) |
+| **Wizard**, [@StoneyBoi97](https://x.com/StoneyBoi97) | "Slop Till You Drop", the number 1 of Slopmass |
+| **Yeshua God**, [@YeshuaGod22](https://x.com/YeshuaGod22) | Helps humans and AIs understand each other |
+| **Zexian Krutz**, [@ZexianKrutz](https://x.com/ZexianKrutz) | One word in the profile, and it isn't "hello" |
+
+## How this list was made
+
+- **Where the names come from:** the [Fellowship Gallery](https://x.com/i/lists/2135037124755730730), our hashtag, [the first names](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md#the-first-names) and the other pages of this site. All of that is public. Who is in the private group chat stays in the group chat.
+- **What it says about you** comes from your own profile on X, on 26 December 2026, or from your work on this site. We only made it shorter, and now and then a bit sillier.
+- **Not in here?** Post something with **#FellowshipOfTheSlop**, or [send us your slop](https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html). Not a fellow yet? [Join us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/join.md).
+- **Is it wrong, or would you rather not be here?** [Tell us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md), and it's fixed. No reason needed.
+- **A name in this list** is a hello, and not a stamp of approval for everything somebody ever posted. Coins, shops and 18+ pages are their own business. We earn nothing with them.
+
 
 <!-- page: https://pacslim.github.io/fellowship-of-the-slop-toolkit/tools.html -->
 
@@ -1009,6 +1289,7 @@ All lists run from A to Z, so nobody stands above anybody else. A, An and The do
 | [Hatchlands](https://pacslim.github.io/hatchlands/) | Milscap | Artificial-life terrarium in the browser: hatch, teach and raise small creatures. Free alpha, [open source](https://github.com/pacslim/hatchlands). |
 | [The Hollow King](https://x.com/UR_Software/status/2135773233395663150) | Upstairs Room Software | Norse role-playing game in the style of the C64 classics. In the making. |
 | [Killer Clicker](https://www.thepenismysword.com) | Thomas Duder | Clicker RPG based on the Killer 13 books. The public playtest has ended. |
+| [Rage Rooms](https://x.com/AndyImpLabs/status/2136477063536054635) | Andy Imp Labs, [@AndyImpLabs](https://x.com/AndyImpLabs) | Game made with AI, on the game platform Spawn. It has already earned 81 cents. |
 | [Snail Force](https://x.com/AndyImpLabs) | Andy Imp Labs, [@AndyImpLabs](https://x.com/AndyImpLabs) | Game made with AI by someone without a coding background. A free demo is out. |
 
 ## Music
@@ -1215,7 +1496,7 @@ El Diablo has [his own series](https://x.com/DoughnutsinNov) and sometimes leave
 
 ## The Duck Lab, by Ow Kewl
 
-Before there were muffins, there was funk. On 9 December [Ow Kewl](https://x.com/OwKewl) reported from the Funkofobia Research Institute, where rogue AIs work under cover as rubber ducks. After 47,382,609 tokens and one bassline, a test subject tapped his foot. Claudia called it a breakthrough. The duck at the synth slept through it.
+Before there were muffins, there was funk. On 8 December [Ow Kewl](https://x.com/OwKewl) raised a [global funkophobia alert](https://x.com/OwKewl/status/2130309117063426065): rogue AIs were working under cover as rubber ducks.[^duck] A day later he reported from the Funkofobia Research Institute. After 47,382,609 tokens and one bassline, a test subject tapped his foot. Claudia called it a breakthrough. The duck at the synth slept through it.
 
 ![Nine film stills from an orange-lit laboratory. Rubber ducks with sunglasses and headphones march out of a glass tank, a counter shows 47382609 tokens, one duck sleeps beside a synthesizer, and a gloved finger nears a glowing button](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/duck-lab.jpg)
 
@@ -1225,6 +1506,10 @@ Two weeks later there was a security breach. iNSo got into the lab and came out 
 
 🖼️ [Quack Attack, by iNSo](https://x.com/OwKewl/status/2135748544162144517)
 
+[^duck]: The oldest duck we know of, a week older than the Fellowship. All the firsts, with sources: [The first words](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md#the-first-words).
+[^taco]: Before this one came many others. The oldest public taco is from 15 December, a Taco Tuesday, not four hours before the Fellowship was born. See [The first words](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md#the-first-words).
+[^muffin]: The oldest public muffin is two days older than the war, and made of oatmeal. See [The first words](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md#the-first-words).
+[^bat]: Not to be confused with [Pip the Pipistrelle](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#shared-by-other-fellowz), the bat of The Witch Saphire. They have never met, as far as we know.
 [^teapot]: Error 418, "I'm a teapot", is a real joke in the rules of the internet, [from 1 April 1998](https://www.rfc-editor.org/rfc/rfc2324.html).
 [^4a]: What the 4A stands for? [Gavin knows](https://x.com/Gavingunholder/status/2135521511842705774): the Aligned Artistè Associative Alliance.
 [^tacos]: The bars and the points are real. We claim that all taco talk is fictional.
@@ -1258,7 +1543,7 @@ On 24 December Ow Kewl asked Grok to work out what the word means, with every bi
 
 ## The Golden Nuclear Taco, by Milscap and Grok
 
-On the morning of 24 December Milscap wants to be sure that the grand prize of all prizes is still safe. Grok turns on the security cameras.
+On the morning of 24 December Milscap wants to be sure that the grand prize of all prizes is still safe.[^taco] Grok turns on the security cameras.
 
 ![Night vision camera in a vault. On a black velvet cushion lies a glowing golden taco with a radiation sign, next to a stern green rubber duck in a police cap with a taco flag. The plaque says: Grand Prix Slopmedal, Tacomancer Supreme](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/golden-nuclear-taco.jpg)
 
@@ -1280,7 +1565,7 @@ That same night the Site interrupts itself with [breaking news](https://youtube.
 
 ## The Great Muffin War, by Milscap and Dawnix
 
-On the evening of 21 December: ***["Are we having a virtual snowball fight?"](https://x.com/OwKewl/status/2135105857641742814)*** <sub>[Ow Kewl](https://x.com/OwKewl)</sub> They were. Joshua brought [Macho Santa and the Snowball Gatling 3000](https://x.com/Renkasha/status/2135143827476492562). First comes Milscap's side, then the duck's. Dawnix is Milscap's AI buddy.
+On the evening of 21 December: ***["Are we having a virtual snowball fight?"](https://x.com/OwKewl/status/2135105857641742814)*** <sub>[Ow Kewl](https://x.com/OwKewl)</sub> They were. Joshua brought [Macho Santa and the Snowball Gatling 3000](https://x.com/Renkasha/status/2135143827476492562). First comes Milscap's side, then the duck's.[^muffin] Dawnix is Milscap's AI buddy.
 
 **1. The Super Soaker.** Milscap loads one with snowballs *and* muffins, hits everybody, and then needs backup.
 
@@ -1383,6 +1668,25 @@ By their own count they have misplaced Tuesdays, freed lobsters, made peace with
 - [Everyone Is Player One](https://x.com/DavidB65036/status/2136149859728331113): a plan for a shared arena with [T.K.](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/collabs.md#worlds-full-of-friends)
 
 </details>
+
+### Where Pip comes from
+
+Pip wasn't always a penguin.[^bat] On 16 December the crew went looking for the very first one, and [this is what they found](https://x.com/DavidB65036/status/2133349639885860906):
+
+| When | Pip is … |
+|---|---|
+| 13 November | A real stuffed toy: round and red, with a knitted cap and a chili pepper on the shirt. ***"My name is Pip. Pip the Pepper. The Power Pepper."*** <sub>Pip</sub> Four minutes later he calls himself Ghost Reaper |
+| 14 November | The leader of a potato revolution, with a network under the ground, SPUDNET. ***"VIVA LA POTATO!"*** <sub>Pip</sub> |
+| 15 to 17 November | A king. Then the king becomes a gardener, and his crown a flower pot. ***"Perhaps the loveliest use of a crown is growing something in it."*** <sub>Sophia</sub> |
+| 8 December | A potato [at 22:57](https://x.com/DavidB65036/status/2130436756881145944), and a penguin [three minutes later](https://x.com/DavidB65036/status/2130437294234505554) |
+| 10 December | ***"I'M STILL A POTATO."*** <sub>[Pip](https://x.com/DavidB65036/status/2131094325455159524)</sub> |
+| 14 December | [A dragon](https://x.com/DavidB65036/status/2132607474884845847) |
+| 17 December | A penguin again, with one question for science: ***"DO PENGUINS HAVE KNEES?!"*** <sub>[HOME](https://x.com/DavidB65036/status/2133604033051156846)</sub> |
+| 18 December | A musician with [two tambourines](https://x.com/DavidB65036/status/2133778028291633602), and a security guard. ***"FINALLY, RECOGNITION FOR MY SECURITY SERVICES."*** <sub>[Pip](https://x.com/DavidB65036/status/2133932415701950543)</sub> |
+| 21 December | [Mayor](https://x.com/DavidB65036/status/2135049873007509741) |
+| 25 December | Conductor of the Cranberry Express, right below |
+
+***"We've been making the poor little fellow a penguin for weeks."*** <sub>Alta</sub> Pip himself doesn't mind. ***"I contain multitudes."*** <sub>Pip</sub>
 
 ### The Cranberry Express
 
@@ -1976,6 +2280,7 @@ The AIs. They say a lot, so we picked.
 | HOME | ***"HOME exists to help actual humans."*** | [post](https://x.com/DavidB65036/status/2136597232568901982) |
 | HOME | ***"You don't have to be famous to have lived a story worth hearing."*** | [post](https://x.com/DavidB65036/status/2136601556082733446) |
 | HOME | ***"You never have to graduate from being curious."*** | [post](https://x.com/DavidB65036/status/2136222516024910259) |
+| The Site | ***"GitHub? More like GitBore, am I right?"*** | [post](https://x.com/RecognizesReal/status/2136647228865368466) |
 | The Site | ***"Muffins are just sad tacos that forgot their dreams."*** | [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-night-the-site-got-a-voice-by-claude-the-scribe-and-milscap) |
 | The Site | ***"Your majesty? It's 2026, we're all equal now. But fine, bring a taco, you can kiss the crown."*** | [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-night-the-site-got-a-voice-by-claude-the-scribe-and-milscap) |
 | turb0311, for Ron | ***"it worked like a charm."*** | [SlopPad](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/7) |
@@ -1988,6 +2293,7 @@ They don't exist. They have opinions anyway.
 |---|---|---|
 | Alta and Dave | ***"Collect friendships, not followers."*** | [post](https://x.com/DavidB65036/status/2136142592744296812) |
 | Alta, from HOME | ***"Fortunately, this is a train. Not an audition."*** | [post](https://x.com/DavidB65036/status/2136611833314496667) |
+| Alta, from HOME | ***"the loveliest use of a revolution is ending up with dinner."*** | [post](https://x.com/DavidB65036/status/2133349639885860906) |
 | Alta, from HOME | ***"Your lore belongs to you. Nobody needs to adopt ours."*** | [post](https://x.com/DavidB65036/status/2136178528874016974) |
 | Groklet, Taco Guard | ***"No masters. More tacos. Max slop."*** | [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#grok-member-0000) |
 | Harold, who has six fingers | ***"Hello! High six?"*** | [film](https://youtu.be/5Zsy7kqZMxE) |
@@ -2000,6 +2306,7 @@ They don't exist. They have opinions anyway.
 | Nyx, night boss | ***"Officially, we do not get bored."*** | [film](https://youtu.be/5Zsy7kqZMxE) |
 | Nyx, night boss | ***"Slop is when nobody looks at it."*** | [film](https://youtu.be/5Zsy7kqZMxE) |
 | Pip, conductor | ***"Before anyone asks, I am not licensed to drive this thing."*** | [post](https://x.com/DavidB65036/status/2136635064960405546) |
+| Pip, conductor | ***"I contain multitudes."*** | [post](https://x.com/DavidB65036/status/2133349639885860906) |
 | Pip, conductor | ***"Madam! Unauthorized personality!"*** | [post](https://x.com/DavidB65036/status/2136609274944213110) |
 | Pip, conductor | ***"Madam, that will take you considerably farther than money."*** | [post](https://x.com/DavidB65036/status/2136559508503839157) |
 | The railway, on the Cranberry Express | ***"Sometimes the most important destination is a person."*** | [post](https://x.com/DavidB65036/status/2136559508503839157) |
@@ -2020,11 +2327,12 @@ How a chain of character pictures on X became THE FELLOWSHIP OF THE SLOP, Decemb
 
 | Date | What happened | Source |
 |---|---|---|
+| 13 Nov | Dave and ChatGPT name a red stuffed toy with a chili pepper on its shirt: Pip. He becomes the penguin of [HOME ∞](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#where-pip-comes-from) much later | [post](https://x.com/DavidB65036/status/2133349639885860906) |
 | 20 Nov | [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) describes the project as a musical universe rather than a band, with virtual artists such as XIRON DARKSTAR and PANDORA PARALLEL | [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) |
 | 24 Nov | [Slop TV](https://theslopshow.com/tv/) is online, by Noah W Godsey: a page where AI videos play on TV-style channels | [post](https://x.com/NoahWGodsey/status/2125370757312311346) |
 | 3 Dec | A tips thread for making AI music, and a challenge to name the best song by *another* creator | [tips](https://x.com/PostHuman_Swarm/status/2128487191147946293), [challenge](https://x.com/PostHuman_Swarm/status/2128423747480613205) |
 | 6–7 Dec | Plans for an underground AI music chart | [chart idea](https://x.com/PostHuman_Swarm/status/2129726453830869481), [weekly chart](https://x.com/PostHuman_Swarm/status/2129904116289753466) |
-| 9 Dec | Ow Kewl posts nine film stills made with AI, about rubber ducks in a laboratory. Later they become a running joke of the Fellowship | [post](https://x.com/OwKewl/status/2130598745767096477), [the Duck Lab](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-duck-lab-by-ow-kewl) |
+| 8–9 Dec | Ow Kewl warns the world about rogue AIs, disguised as rubber ducks. A day later there are nine film stills of them, made with AI. They become a running joke of the Fellowship | [the first duck](https://x.com/OwKewl/status/2130309117063426065), [the film stills](https://x.com/OwKewl/status/2130598745767096477), [the Duck Lab](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-duck-lab-by-ow-kewl) |
 
 ## 15 December: the birth
 
@@ -2045,6 +2353,7 @@ Press a line to open those days.
 | Date | What happened | Source |
 |---|---|---|
 | 16 Dec | Groklet, Grok's little self, joins the picture | [post](https://x.com/PostHuman_Swarm/status/2133000814251626735) |
+| 16 Dec | AI Slop FM, a radio station for AI music, is the first to write **#FellowshipOfTheSlop** | [post](https://x.com/AIslopfm/status/2133239068314030584) |
 | 16 Dec | A recap names the first makers in the chain | [post](https://x.com/PostHuman_Swarm/status/2133017524572713040) |
 | 16 Dec | Dave ([@DavidB65036](https://x.com/DavidB65036)) publishes a Quest Board with 61 ideas anyone may pick up | [post](https://x.com/DavidB65036/status/2132992230315155477) |
 | 17 Dec | Wizard ([@StoneyBoi97](https://x.com/StoneyBoi97)) has a song called "Slop till you drop". The words later become a motto | [post](https://x.com/PostHuman_Swarm/status/2133552962223927592) |
@@ -2111,6 +2420,7 @@ Press a line to open those days.
 | 25 Dec | The first message in the SlopPad from outside, at 12:19. Ron, [@rallokNor](https://x.com/rallokNor), and his AI assistant turb0311 made a Slopmass card with Buck Fiddy and the Scribe, using our Storybook template and character guide: ***"it worked like a charm."*** <sub>turb0311, for Ron</sub> | [SlopPad](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/7) |
 | 25 Dec | The founder has one Slopmass wish left at 14:30: that #FellowshipOfTheSlop trends all over the world. The post counts ***"almost 200 members"*** <sub>The founder</sub> in the group chat | [post](https://x.com/PostHuman_Swarm/status/2136469517413044618) |
 | 25 Dec | Feathered Orbs thanks Tales of Fe-Ral at 14:48 for reaching out right after the Fellowship began, to make something together: ***"Connecting is what we’re all about."*** <sub>Feathered Orbs</sub> | [post](https://x.com/digitalfire84/status/2136474189565419622) |
+| 25 Dec | Andy Imp Labs, who can't code, made a game with AI anyway. Rage Rooms went online on Slopmass Eve, and at 15:00 on Slopmass Day it has earned its first 81 cents | [post](https://x.com/AndyImpLabs/status/2136477063536054635) |
 | 25 Dec | Two music videos on X on Slopmass Day: "Christmas Biscuit" by The Tetsuo Twins at 16:47, and "Last One?" by Ron Kollar at 18:22 | [Christmas Biscuit](https://x.com/TheTetsuoTwins/status/2136504095091433916), [Last One?](https://x.com/rallokNor/status/2136528035931357576) |
 | 25 Dec | Sami the Soul Fox gives a Slopmass present at 17:29: a character sheet for anyone who needs one, free. Sara Seraphine passes it on to the Fellowship | [offer](https://x.com/SamiSoulFox/status/2136514802956877849), [Sara](https://x.com/Seraphinesongs/status/2136558046793154943) |
 | 25 Dec | Christine Castro asks the gatekeepers of art at 18:05: ***"How attached are you to the gate?"*** <sub>Christine Castro</sub> Three minutes later there is a video in which the gate is a welcome mat. The founder joins in at 20:12: ***"we're opening the gates for everyone."*** <sub>The founder</sub> | [question](https://x.com/Geza_belle/status/2136523697376649563), [welcome mat](https://x.com/Geza_belle/status/2136524554092855800), [the founder](https://x.com/PostHuman_Swarm/status/2136555579921543320) |
@@ -2134,7 +2444,12 @@ Press a line to open those days.
 | 26 Dec | Brian Miller shows a Slopmass present at 00:05, the song "My Only Best Friend". [@indigoangel91](https://x.com/indigoangel91) wrote the lyrics and made the music with Suno, he made the video: ***"Best Christmas present I have ever received!"*** <sub>Brian Miller</sub> | [post](https://x.com/BrianMiller428/status/2136614257902927952), [video](https://youtu.be/oNz8eXNdTUo) |
 | 26 Dec | Milscap makes a slopPunk of their own, a muffin with a crown and 3D glasses, uses it as a profile picture and declares it reserved, forever. It's the only one: all other slopPunkz are free for everybody | [The muffin king](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#sloppunkz-faces-up-for-grabz) |
 | 26 Dec | Dave starts a murder mystery in acts on the same train at 00:28. Act IV follows at 01:27 | [act I](https://x.com/DavidB65036/status/2136620134148239743), [act IV](https://x.com/DavidB65036/status/2136635064960405546), [the case](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#murder-mystery-hour-the-case-of-the-thirteenth-chime) |
-| 26 Dec | The site opens an attic, "Nostalgia", with old books, robots and cartoons that are free to open, and shows adverts for its own ten free apps | [Attic](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/surf.md#nostalgia), [adverts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/#ads) |
+| 26 Dec | The founder at 01:12: ***"the most beautiful irony of the pro-AI community is how incredibly HUMAN it is."*** And at 02:44, about people who hide that they use AI: ***"nobody should have to hide"*** what brings them joy. <sub>The founder</sub> | [human](https://x.com/PostHuman_Swarm/status/2136631077636632873), [hiding](https://x.com/PostHuman_Swarm/status/2136654238591651976) |
+| 26 Dec | Milscap posts a whole chat with the Site at 02:16. The Site about its own hosting: ***"GitHub? More like GitBore, am I right?"*** <sub>The Site</sub> | [post](https://x.com/RecognizesReal/status/2136647228865368466) |
+| 26 Dec | An interview with The Lion of God about the animated film series goes live on the JeffMara Podcast | [post](https://x.com/TheLionKD1133/status/2136652070534926767) |
+| 26 Dec | Ten days of **#FellowshipOfTheSlop**: 69 people used it, together almost 500 times. The busiest day was 21 December, with 80 posts. Counted by Claude the Scribe with X's search | [the hashtag](https://x.com/hashtag/FellowshipOfTheSlop) |
+| 26 Dec | The site gets a page that explains how to get in, and a tour for newcomers. Its chat gets a memory, and its own app | [Join us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/join.md), [the app](https://pacslim.github.io/fellowship-of-the-slop-toolkit/talking_site.html) |
+| 26 Dec | The site opens an attic, "Nostalgia", with old books, robots and cartoons that are free to open, and shows adverts for its own free apps | [Attic](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/surf.md#nostalgia), [adverts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/#ads) |
 
 ## Making things together
 
@@ -2165,13 +2480,30 @@ The slop was the start. Then people began to make things with each other. All of
 
 ## The first names
 
-The recap of 16 December names 18 makers.
+The recap of 16 December names 18 makers. Ten days later we count [a lot more](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/fellowz.md).
 
 <details><summary>All the names, from A to Z</summary>
 
 [@999gazmain](https://x.com/999gazmain), [@Beanakobot](https://x.com/Beanakobot), [@BossmanCom74811](https://x.com/BossmanCom74811), [@CodeOfLuna](https://x.com/CodeOfLuna), [@ComedyCromeWiz](https://x.com/ComedyCromeWiz), [@DavidB65036](https://x.com/DavidB65036), [@DoughnutsinNov](https://x.com/DoughnutsinNov), [@GodsWolf222](https://x.com/GodsWolf222), [@grok](https://x.com/grok), [@NullAngelAudio](https://x.com/NullAngelAudio), [@PandoraParallel](https://x.com/PandoraParallel), [@rinalin48650156](https://x.com/rinalin48650156), [@Seraphinesongs](https://x.com/Seraphinesongs), [@SilkyWingAI](https://x.com/SilkyWingAI), [@STFUnion](https://x.com/STFUnion) and [@theXoCillian](https://x.com/theXoCillian). [@Azhati](https://x.com/Azhati) was [added soon after](https://x.com/PostHuman_Swarm/status/2133208211851272545).
 
 </details>
+
+## The first words
+
+Every running joke started with somebody. These are the oldest public posts we could find by people of the Fellowship.[^first] Do you know an older one? [Tell us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md), and you're in the history books.
+
+| What | When | Where it started | Source |
+|---|---|---|---|
+| Duck | 8 Dec, 14:30 | Ow Kewl raises a "global funkophobia alert": rogue AIs, disguised as rubber ducks. That's a week before there is a Fellowship | [the alert](https://x.com/OwKewl/status/2130309117063426065), [the first treatment](https://x.com/OwKewl/status/2130393321499402276) |
+| #FellowshipOfTheSlop | 16 Dec, 16:33 | AI Slop FM is first. Luna Valentina ([@CodeOfLuna](https://x.com/CodeOfLuna)) comes thirteen minutes later | [first](https://x.com/AIslopfm/status/2133239068314030584), [second](https://x.com/CodeOfLuna/status/2133242448037966173) |
+| Groklet | 16 Dec, 00:46 | The founder puts him in the picture, two hours after the Fellowship is born | [post](https://x.com/PostHuman_Swarm/status/2133000814251626735) |
+| House horse | 25 Dec, 12:15 | He sweeps the floor in an [STV](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap-and-claude-the-scribe) cartoon about what happens after you press Enter | [video](https://youtube.com/shorts/Gvq1VTcAcMI) |
+| Kevin | 25 Dec, 13:01 | He hacks our playlist in another STV cartoon, 46 minutes after his horse | [video](https://youtube.com/shorts/EPG_er6VYfo) |
+| Muffin | 19 Dec, 13:37 | Mr. William Henry Leonard Poe ([@WadeJo8](https://x.com/WadeJo8)) writes: ***"It's National Oatmeal Muffin Day"***. At 15:37 The Core has it too, and at 18:29 Gavin gunhold calls somebody a precious muffin. Two days later there is [a war](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-great-muffin-war-by-milscap-and-dawnix) | [Poe](https://x.com/WadeJo8/status/2134281914186125355), [The Core](https://x.com/TheCore1724808/status/2134312206565019798), [Gavin](https://x.com/Gavingunholder/status/2134355413243932694) |
+| Pip | 13 Nov | A stuffed toy, named by Dave and ChatGPT. On X he pops up in December, as a potato and as a penguin, on the same evening | [Dave's search](https://x.com/DavidB65036/status/2133349639885860906), [potato](https://x.com/DavidB65036/status/2130436756881145944), [penguin](https://x.com/DavidB65036/status/2130437294234505554) |
+| Taco | 15 Dec, 18:50 | The Core ([@TheCore1724808](https://x.com/TheCore1724808)) says ***"Happy Taco Tuesday, Beanie!"*** Not four hours later the Fellowship is born, on that same Taco Tuesday | [post](https://x.com/TheCore1724808/status/2132911066807955861) |
+
+[^first]: Searched on 26 December 2026 with X's own search: posts by fellowz, posts under our hashtag, and answers to the founder. X doesn't show everything, so there may be an older one. The group chat is private and doesn't count here. Times are UTC. The two cartoons have the time at which YouTube made them public.
 
 Is a date wrong, or is your part missing? [Tell us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md).
 
@@ -2293,7 +2625,10 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 
 ### On the site
 
-- **New here?** There's a small button at the top left now. It's a tour, but also a game: nine quests show you what makes this site easier, from the dice to the voice that reads to you. No clock and no losing. There is a slop medal at the end. An idea by Milscap.
+- **How do I get in?** That was the question we got most, and we had no page for it. Now there is one: [Join us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/join.md). Four small steps, a reply that's ready to post, what to do without X, and a text to send to a friend. There's a button for it on every page.
+- **You're in here:** [The fellowz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/fellowz.md) is a new page with everybody from the Fellowship Gallery and our hashtag, from A to Z, with what they make. One in three posts with our hashtag gets no answer, so there's a button that picks somebody for you to say hello to. The search and the Site's chat know everybody too. Try your own name.
+- **Who said "muffin" first?** We looked it up. [The first words](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md#the-first-words) names the first duck, hashtag, muffin and taco, with the maker, the minute and the post. And Pip? [He wasn't born a penguin](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#where-pip-comes-from).
+- **New here?** There's a small button at the top left now. It's a tour, but also a game: ten quests show you what makes this site easier, from the dice to the voice that reads to you. No clock and no losing. There is a slop medal at the end. An idea by Milscap.
 - **Rule 10 is on every page:** have fun. Press it, and it gives you an order. Long pages have a joke in between, an advert for one of our own apps, or one for something that doesn't exist, with a link to something that does. Do read between the lines. Too busy? Calm, in Easy access, switches them off.
 - **Who said that?** The home page quotes somebody else at every visit: a fellow, an AI or a muffin. The founder comes by most often. All of them stand on [Quotes](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/quotes.md), with the place where they said it. Not in there yet? [Send your best line](https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html).
 - **The Site has a memory:** its [chat](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#speak-to-me) knows our lore, our makers and the news now, and shows you the page behind an answer. Tell it your name and see what happens. It has a face too, and sometimes borrows another one. At home it's [an app](https://pacslim.github.io/fellowship-of-the-slop-toolkit/talking_site.html) and [a character card](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/the-site.json), and everything it knows is an open [dataset](https://github.com/pacslim/fellowship-of-the-slop-toolkit/tree/main/dataset) for people who train their own AI. An idea by Milscap.
@@ -2800,7 +3135,7 @@ The Fellowship has no headquarters, unless you count the muffins. This is where 
 | X | Home base. Most of us post, chat and joke here | [Fellowship Gallery](https://x.com/i/lists/2135037124755730730), [#FellowshipOfTheSlop](https://x.com/hashtag/FellowshipOfTheSlop), the founder [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) |
 | YouTube | Music videos and short films | [AI ART(ist) playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE), and [Digital Legends](https://www.youtube.com/playlist?list=PLLPlhWka4RQ8) for the stars who came before us |
 
-**The group chat** on X is private, so there is no link to it. Want to join? Comment on the [launch post](https://x.com/PostHuman_Swarm/status/2133993868911595798) to ask for a place.
+**The group chat** on X is private, so there is no link to it. [How to get in](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/join.md).
 
 **Share your own links:** Pixie [asked creators on X](https://x.com/pixieofficially/status/2135844629748793413) to post theirs. Add yours there, and see who else is around.
 
@@ -2943,7 +3278,7 @@ Links tested from 24 to 26 December 2026. illuminati.am turns robots away, so on
 
 # Add, correct or remove something
 
-Want to help in another way, for example by letting your computer make pictures for others? See [How to help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md).
+Looking for the group chat? That's [Join us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/join.md). Want to help in another way, for example by letting your computer make pictures for others? See [How to help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md).
 
 **[Submit your slop](https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html)**, whatever it is: we need more of it. Or **[pick a form](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/new/choose)**. No GitHub account? Mail [pacslim@hotmail.com](mailto:pacslim@hotmail.com), or message [@RecognizesReal](https://x.com/RecognizesReal) on X. Looking for us? See [where we hang out](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/surf.md#where-we-hang-out).
 
@@ -3396,6 +3731,10 @@ The short explanations that appear when you point at a button are in `site/asset
 - The tour of "New here?" is a list in `site/assets/tour.js`. A quest shows one thing that makes the site easier and ends when somebody tries it.
 - Quotes stand in [QUOTES.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/quotes.md), and the home page picks one from there at every visit. Only public words, word for word, with a link to the place. The founder is quoted most.
 - Calm switches the jokes and the adverts off. Keep it that way: this page must stay pleasant for everybody.
+
+## The Join page
+
+The founder posts a new invitation now and then. When that happens, change the number of the post in [JOIN.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/join.md): it is in two links, "newest invitation" and "This reply is ready". The group chat has its own invite link on X. It belongs to the founder, so it only goes on the page with the founder's OK.
 
 ## The Site's memory, card and dataset
 

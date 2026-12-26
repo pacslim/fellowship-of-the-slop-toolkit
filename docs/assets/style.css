@@ -324,9 +324,9 @@ footer{padding-bottom:0}footer::after{content:"";display:block;height:40px;clip-
 @media (forced-colors:active){.ooze,.drops,footer::after{display:none}}
 @media print{.ruler,#aloud{display:none!important}}
 /* the strip under the menu: a tour for new people, and the most important rule */
-.hey{position:relative;z-index:4;display:flex;justify-content:space-between;align-items:flex-start;gap:.6rem;padding:1.7rem clamp(1.9rem,6vw,4.6rem) 0}
-.hey button,.ten summary{font-size:.95rem;font-weight:700;line-height:1.5;padding:.25rem .85rem;border:2px solid var(--line);border-radius:99px;cursor:pointer}
-.hey button{border-color:var(--slime)}
+.hey,.hey>div{display:flex;flex-wrap:wrap;gap:.6rem}.hey{position:relative;z-index:4;justify-content:space-between;align-items:flex-start;padding:1.7rem clamp(1.9rem,6vw,4.6rem) 0}
+.hey button,.hey>div a,.ten summary{font-size:.95rem;font-weight:700;line-height:1.5;padding:.25rem .85rem;border:2px solid var(--line);border-radius:99px;cursor:pointer}
+.hey button,.hey>div a{border-color:var(--slime)}.hey>div a{background:var(--slime);color:var(--on-slime);text-decoration:none}[data-page=join] .hey>div a{display:none}
 .ten{position:relative}.ten summary{list-style:none;border:2px dashed var(--slime);color:var(--slime);transform:rotate(1.6deg)}.ten summary::-webkit-details-marker{display:none}
 .ten summary:hover{background:var(--slime);color:var(--on-slime)}.ten b{font:1.12em/1 var(--head);text-transform:uppercase;margin-left:.2em}
 .ten div{position:absolute;right:0;top:calc(100% + .55rem);width:min(19rem,82vw);padding:.8rem 1rem;background:var(--panel);border:2px solid var(--slime);border-radius:16px 4px 16px 16px;box-shadow:0 8px 30px #0009}.ten p{margin:0 0 .5rem;font-weight:700}
@@ -381,6 +381,13 @@ footer{position:relative}.sub{position:absolute;z-index:1;right:13%;bottom:3px;f
 .wood b{display:block;font:1.65rem/1.05 var(--head);transform:rotate(-2deg)}.wood em{display:block;font-size:2.9rem;font-style:normal;line-height:1;color:#a3130a}.wood i{display:block;margin:-.45rem 0 1.1rem;font:700 1rem/1 ui-monospace,Consolas,monospace}.wood small{position:absolute;left:4.2rem;right:4rem;bottom:.7rem;font-size:.72rem;font-weight:700}
 .wood svg,.wood img{position:absolute;bottom:.3rem;width:3.7rem}.wood svg{left:.2rem;transform:rotate(-7deg)}.wood img{right:.3rem;bottom:.2rem;width:2.7rem;height:auto;transform:rotate(8deg)}
 .falls{animation:falls 1.3s cubic-bezier(.5,0,.9,.6)}@keyframes falls{0%{transform:translateY(-30rem) rotate(-14deg)}62%{transform:none}76%{transform:translateY(-2.4rem) rotate(4deg)}90%{transform:none}95%{transform:translateY(-.5rem)}}
+/* the fellowz: a wall of name plates instead of a table */
+[data-page=fellowz] .table{overflow:visible}[data-page=fellowz] :is(table,tr){display:block}[data-page=fellowz] thead{display:none}
+[data-page=fellowz] tbody{display:grid;grid-template-columns:repeat(auto-fill,minmax(15rem,1fr));gap:.6rem}
+[data-page=fellowz] main tr{border:1px solid var(--line);border-radius:.7rem;padding:.7rem .9rem;background:var(--panel)}[data-page=fellowz] main tr[hidden]{display:none}
+[data-page=fellowz] main :is(td,td:first-child){display:block;border:0;padding:0;min-width:0;background:none;overflow-wrap:anywhere;font-size:1rem}
+[data-page=fellowz] main td:first-child{font-size:0}[data-page=fellowz] td strong{display:block;font-size:1.15rem;line-height:1.25}[data-page=fellowz] td:first-child a{font-size:.88rem;line-height:1.6}
+[data-page=fellowz] main td[data-label]:not(:first-child):not(:empty)::before{content:none}[data-page=fellowz] main .picked{border-color:var(--slime);box-shadow:0 0 0 2px var(--slime)}
 /* the Site talks back. For its page and for its app (tools/talking_site.html) */
 .talk{max-width:44rem;border:2px solid var(--line);border-radius:16px;background:var(--panel);padding:1rem;margin:1rem 0}
 .talk .me{display:flex;gap:.9rem;align-items:center;margin:0 0 1rem}.talk .me p{margin:0;min-width:0}.talk .me strong{display:block;color:var(--slime)}

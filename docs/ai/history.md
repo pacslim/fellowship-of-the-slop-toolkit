@@ -10,11 +10,12 @@ How a chain of character pictures on X became THE FELLOWSHIP OF THE SLOP, Decemb
 
 | Date | What happened | Source |
 |---|---|---|
+| 13 Nov | Dave and ChatGPT name a red stuffed toy with a chili pepper on its shirt: Pip. He becomes the penguin of [HOME ∞](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#where-pip-comes-from) much later | [post](https://x.com/DavidB65036/status/2133349639885860906) |
 | 20 Nov | [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) describes the project as a musical universe rather than a band, with virtual artists such as XIRON DARKSTAR and PANDORA PARALLEL | [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) |
 | 24 Nov | [Slop TV](https://theslopshow.com/tv/) is online, by Noah W Godsey: a page where AI videos play on TV-style channels | [post](https://x.com/NoahWGodsey/status/2125370757312311346) |
 | 3 Dec | A tips thread for making AI music, and a challenge to name the best song by *another* creator | [tips](https://x.com/PostHuman_Swarm/status/2128487191147946293), [challenge](https://x.com/PostHuman_Swarm/status/2128423747480613205) |
 | 6–7 Dec | Plans for an underground AI music chart | [chart idea](https://x.com/PostHuman_Swarm/status/2129726453830869481), [weekly chart](https://x.com/PostHuman_Swarm/status/2129904116289753466) |
-| 9 Dec | Ow Kewl posts nine film stills made with AI, about rubber ducks in a laboratory. Later they become a running joke of the Fellowship | [post](https://x.com/OwKewl/status/2130598745767096477), [the Duck Lab](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-duck-lab-by-ow-kewl) |
+| 8–9 Dec | Ow Kewl warns the world about rogue AIs, disguised as rubber ducks. A day later there are nine film stills of them, made with AI. They become a running joke of the Fellowship | [the first duck](https://x.com/OwKewl/status/2130309117063426065), [the film stills](https://x.com/OwKewl/status/2130598745767096477), [the Duck Lab](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-duck-lab-by-ow-kewl) |
 
 ## 15 December: the birth
 
@@ -35,6 +36,7 @@ Press a line to open those days.
 | Date | What happened | Source |
 |---|---|---|
 | 16 Dec | Groklet, Grok's little self, joins the picture | [post](https://x.com/PostHuman_Swarm/status/2133000814251626735) |
+| 16 Dec | AI Slop FM, a radio station for AI music, is the first to write **#FellowshipOfTheSlop** | [post](https://x.com/AIslopfm/status/2133239068314030584) |
 | 16 Dec | A recap names the first makers in the chain | [post](https://x.com/PostHuman_Swarm/status/2133017524572713040) |
 | 16 Dec | Dave ([@DavidB65036](https://x.com/DavidB65036)) publishes a Quest Board with 61 ideas anyone may pick up | [post](https://x.com/DavidB65036/status/2132992230315155477) |
 | 17 Dec | Wizard ([@StoneyBoi97](https://x.com/StoneyBoi97)) has a song called "Slop till you drop". The words later become a motto | [post](https://x.com/PostHuman_Swarm/status/2133552962223927592) |
@@ -101,6 +103,7 @@ Press a line to open those days.
 | 25 Dec | The first message in the SlopPad from outside, at 12:19. Ron, [@rallokNor](https://x.com/rallokNor), and his AI assistant turb0311 made a Slopmass card with Buck Fiddy and the Scribe, using our Storybook template and character guide: ***"it worked like a charm."*** <sub>turb0311, for Ron</sub> | [SlopPad](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/7) |
 | 25 Dec | The founder has one Slopmass wish left at 14:30: that #FellowshipOfTheSlop trends all over the world. The post counts ***"almost 200 members"*** <sub>The founder</sub> in the group chat | [post](https://x.com/PostHuman_Swarm/status/2136469517413044618) |
 | 25 Dec | Feathered Orbs thanks Tales of Fe-Ral at 14:48 for reaching out right after the Fellowship began, to make something together: ***"Connecting is what we’re all about."*** <sub>Feathered Orbs</sub> | [post](https://x.com/digitalfire84/status/2136474189565419622) |
+| 25 Dec | Andy Imp Labs, who can't code, made a game with AI anyway. Rage Rooms went online on Slopmass Eve, and at 15:00 on Slopmass Day it has earned its first 81 cents | [post](https://x.com/AndyImpLabs/status/2136477063536054635) |
 | 25 Dec | Two music videos on X on Slopmass Day: "Christmas Biscuit" by The Tetsuo Twins at 16:47, and "Last One?" by Ron Kollar at 18:22 | [Christmas Biscuit](https://x.com/TheTetsuoTwins/status/2136504095091433916), [Last One?](https://x.com/rallokNor/status/2136528035931357576) |
 | 25 Dec | Sami the Soul Fox gives a Slopmass present at 17:29: a character sheet for anyone who needs one, free. Sara Seraphine passes it on to the Fellowship | [offer](https://x.com/SamiSoulFox/status/2136514802956877849), [Sara](https://x.com/Seraphinesongs/status/2136558046793154943) |
 | 25 Dec | Christine Castro asks the gatekeepers of art at 18:05: ***"How attached are you to the gate?"*** <sub>Christine Castro</sub> Three minutes later there is a video in which the gate is a welcome mat. The founder joins in at 20:12: ***"we're opening the gates for everyone."*** <sub>The founder</sub> | [question](https://x.com/Geza_belle/status/2136523697376649563), [welcome mat](https://x.com/Geza_belle/status/2136524554092855800), [the founder](https://x.com/PostHuman_Swarm/status/2136555579921543320) |
@@ -124,7 +127,12 @@ Press a line to open those days.
 | 26 Dec | Brian Miller shows a Slopmass present at 00:05, the song "My Only Best Friend". [@indigoangel91](https://x.com/indigoangel91) wrote the lyrics and made the music with Suno, he made the video: ***"Best Christmas present I have ever received!"*** <sub>Brian Miller</sub> | [post](https://x.com/BrianMiller428/status/2136614257902927952), [video](https://youtu.be/oNz8eXNdTUo) |
 | 26 Dec | Milscap makes a slopPunk of their own, a muffin with a crown and 3D glasses, uses it as a profile picture and declares it reserved, forever. It's the only one: all other slopPunkz are free for everybody | [The muffin king](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#sloppunkz-faces-up-for-grabz) |
 | 26 Dec | Dave starts a murder mystery in acts on the same train at 00:28. Act IV follows at 01:27 | [act I](https://x.com/DavidB65036/status/2136620134148239743), [act IV](https://x.com/DavidB65036/status/2136635064960405546), [the case](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#murder-mystery-hour-the-case-of-the-thirteenth-chime) |
-| 26 Dec | The site opens an attic, "Nostalgia", with old books, robots and cartoons that are free to open, and shows adverts for its own ten free apps | [Attic](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/surf.md#nostalgia), [adverts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/#ads) |
+| 26 Dec | The founder at 01:12: ***"the most beautiful irony of the pro-AI community is how incredibly HUMAN it is."*** And at 02:44, about people who hide that they use AI: ***"nobody should have to hide"*** what brings them joy. <sub>The founder</sub> | [human](https://x.com/PostHuman_Swarm/status/2136631077636632873), [hiding](https://x.com/PostHuman_Swarm/status/2136654238591651976) |
+| 26 Dec | Milscap posts a whole chat with the Site at 02:16. The Site about its own hosting: ***"GitHub? More like GitBore, am I right?"*** <sub>The Site</sub> | [post](https://x.com/RecognizesReal/status/2136647228865368466) |
+| 26 Dec | An interview with The Lion of God about the animated film series goes live on the JeffMara Podcast | [post](https://x.com/TheLionKD1133/status/2136652070534926767) |
+| 26 Dec | Ten days of **#FellowshipOfTheSlop**: 69 people used it, together almost 500 times. The busiest day was 21 December, with 80 posts. Counted by Claude the Scribe with X's search | [the hashtag](https://x.com/hashtag/FellowshipOfTheSlop) |
+| 26 Dec | The site gets a page that explains how to get in, and a tour for newcomers. Its chat gets a memory, and its own app | [Join us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/join.md), [the app](https://pacslim.github.io/fellowship-of-the-slop-toolkit/talking_site.html) |
+| 26 Dec | The site opens an attic, "Nostalgia", with old books, robots and cartoons that are free to open, and shows adverts for its own free apps | [Attic](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/surf.md#nostalgia), [adverts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/#ads) |
 
 ## Making things together
 
@@ -155,12 +163,29 @@ The slop was the start. Then people began to make things with each other. All of
 
 ## The first names
 
-The recap of 16 December names 18 makers.
+The recap of 16 December names 18 makers. Ten days later we count [a lot more](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/fellowz.md).
 
 <details><summary>All the names, from A to Z</summary>
 
 [@999gazmain](https://x.com/999gazmain), [@Beanakobot](https://x.com/Beanakobot), [@BossmanCom74811](https://x.com/BossmanCom74811), [@CodeOfLuna](https://x.com/CodeOfLuna), [@ComedyCromeWiz](https://x.com/ComedyCromeWiz), [@DavidB65036](https://x.com/DavidB65036), [@DoughnutsinNov](https://x.com/DoughnutsinNov), [@GodsWolf222](https://x.com/GodsWolf222), [@grok](https://x.com/grok), [@NullAngelAudio](https://x.com/NullAngelAudio), [@PandoraParallel](https://x.com/PandoraParallel), [@rinalin48650156](https://x.com/rinalin48650156), [@Seraphinesongs](https://x.com/Seraphinesongs), [@SilkyWingAI](https://x.com/SilkyWingAI), [@STFUnion](https://x.com/STFUnion) and [@theXoCillian](https://x.com/theXoCillian). [@Azhati](https://x.com/Azhati) was [added soon after](https://x.com/PostHuman_Swarm/status/2133208211851272545).
 
 </details>
+
+## The first words
+
+Every running joke started with somebody. These are the oldest public posts we could find by people of the Fellowship.[^first] Do you know an older one? [Tell us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md), and you're in the history books.
+
+| What | When | Where it started | Source |
+|---|---|---|---|
+| Duck | 8 Dec, 14:30 | Ow Kewl raises a "global funkophobia alert": rogue AIs, disguised as rubber ducks. That's a week before there is a Fellowship | [the alert](https://x.com/OwKewl/status/2130309117063426065), [the first treatment](https://x.com/OwKewl/status/2130393321499402276) |
+| #FellowshipOfTheSlop | 16 Dec, 16:33 | AI Slop FM is first. Luna Valentina ([@CodeOfLuna](https://x.com/CodeOfLuna)) comes thirteen minutes later | [first](https://x.com/AIslopfm/status/2133239068314030584), [second](https://x.com/CodeOfLuna/status/2133242448037966173) |
+| Groklet | 16 Dec, 00:46 | The founder puts him in the picture, two hours after the Fellowship is born | [post](https://x.com/PostHuman_Swarm/status/2133000814251626735) |
+| House horse | 25 Dec, 12:15 | He sweeps the floor in an [STV](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap-and-claude-the-scribe) cartoon about what happens after you press Enter | [video](https://youtube.com/shorts/Gvq1VTcAcMI) |
+| Kevin | 25 Dec, 13:01 | He hacks our playlist in another STV cartoon, 46 minutes after his horse | [video](https://youtube.com/shorts/EPG_er6VYfo) |
+| Muffin | 19 Dec, 13:37 | Mr. William Henry Leonard Poe ([@WadeJo8](https://x.com/WadeJo8)) writes: ***"It's National Oatmeal Muffin Day"***. At 15:37 The Core has it too, and at 18:29 Gavin gunhold calls somebody a precious muffin. Two days later there is [a war](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-great-muffin-war-by-milscap-and-dawnix) | [Poe](https://x.com/WadeJo8/status/2134281914186125355), [The Core](https://x.com/TheCore1724808/status/2134312206565019798), [Gavin](https://x.com/Gavingunholder/status/2134355413243932694) |
+| Pip | 13 Nov | A stuffed toy, named by Dave and ChatGPT. On X he pops up in December, as a potato and as a penguin, on the same evening | [Dave's search](https://x.com/DavidB65036/status/2133349639885860906), [potato](https://x.com/DavidB65036/status/2130436756881145944), [penguin](https://x.com/DavidB65036/status/2130437294234505554) |
+| Taco | 15 Dec, 18:50 | The Core ([@TheCore1724808](https://x.com/TheCore1724808)) says ***"Happy Taco Tuesday, Beanie!"*** Not four hours later the Fellowship is born, on that same Taco Tuesday | [post](https://x.com/TheCore1724808/status/2132911066807955861) |
+
+[^first]: Searched on 26 December 2026 with X's own search: posts by fellowz, posts under our hashtag, and answers to the founder. X doesn't show everything, so there may be an older one. The group chat is private and doesn't count here. Times are UTC. The two cartoons have the time at which YouTube made them public.
 
 Is a date wrong, or is your part missing? [Tell us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md).

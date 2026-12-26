@@ -53,15 +53,16 @@ const SITE_TALK = (() => {
   const first = name => { const [a, b] = name.split(' '); return b && a.length > 2 && !/^(the|new|fire|fade|flesh|music|memories|trash|danger|japan|lucky|andy|mutual|asunder|saints|silky|alpaca)$/i.test(a) ? flat(a) : '' };
   const meet = text => {
     const t = ` ${flat(text)} `; let best;
-    for (const [name, others, works] of M.people) for (const n of [name, ...others].map(flat)) if (n.length > 2 && t.includes(` ${n} `) && n.length > (best?.n.length || 0)) best = { name: name.replace(/^The /, 'the '), n, works };
+    for (const [name, others, works, does] of M.people) for (const n of [name, ...others].map(flat)) if (n.length > 2 && t.includes(` ${n} `) && n.length > (best?.n.length || 0)) best = { name: name.replace(/^The /, 'the '), n, works, does };
     // only a first name? Then there has to be exactly one
-    if (!best) { const same = M.people.filter(([name]) => first(name) === t.trim()); if (same.length === 1) best = { name: same[0][0], n: t.trim(), works: same[0][2] } }
+    if (!best) { const same = M.people.filter(([name]) => first(name) === t.trim()); if (same.length === 1) best = { name: same[0][0], n: t.trim(), works: same[0][2], does: same[0][3] } }
     if (!best) return;
     const rest = bag(t.replace(best.n, ' ')).filter(w => weight(w) > 2.3 && !PLAIN.has(w));
     return { ...best, name: best.name[0].toUpperCase() + best.name.slice(1), only: !rest.length };
   };
   const quoted = t => /^an? /.test(t) ? t : `“${t}”`, list = works => { const w = works.slice(0, 4).map(([t]) => quoted(t)); return w.length > 1 ? `${w.slice(0, -1).join(', ')} and ${w.at(-1)}` : w[0] };
-  const worksOf = p => p.works.slice(0, 4).filter(([, to], i, all) => all.findIndex(w => w[1] === to) === i).map(([title, to]) => [title, to]);
+  const worksOf = p => [...p.works.slice(0, 4).filter(([, to], i, all) => all.findIndex(w => w[1] === to) === i).map(([title, to]) => [title, to]), ...(p.does ? [['The fellowz', 'fellowz.html']] : [])];
+  const does = p => p.does ? `My guest list says: ${/[.!?"”]$/.test(p.does) ? p.does : p.does + '.'}` : '';
 
   // The search list of the site: [page, place, title, text]. Every rare word has to be there
   const find = (text, index) => {
@@ -87,7 +88,7 @@ const SITE_TALK = (() => {
     }
     if (!best.live && !(me && p?.only) && sure(best, words)) return mind.said.includes(best.answer) ? { ...of(best), answer: any(AGAIN)(best.answer) } : of(best);
     if (wanted && /^(no|nope|nah|nothing|nobody|never ?mind|not telling|skip|secret|why)\b/i.test(words)) return say(any(SHY));
-    if (p?.only) return say(`${any(me || wanted ? YOU : KNOWN)(p.name)} ${me || wanted ? "You're in here with" : 'Look for'} ${list(p.works)}.`, worksOf(p));
+    if (p?.only) return say([any(me || wanted ? YOU : KNOWN)(p.name), does(p), p.works.length ? `${me || wanted ? "You're in here with" : 'Look for'} ${list(p.works)}.` : ''].filter(Boolean).join(' '), worksOf(p));
     // a name that we don't have: maybe it's on a page, and otherwise there is room for it
     const name = wanted ? (me ? me[1] : words.replace(/[.!?]+$/, '')) : (words.match(search)?.[1] || ''), looks = wanted ? !/\?$/.test(words) && name.split(' ').length < 6 : /^(?:@|[A-Z])/.test(name) && name.split(' ').length < 4;
     if (looks && index) { const hits = find(name, index); return hits.length ? say(any(FOUND), hits.map(h => [h.title, h.to])) : say(any(wanted ? MISSING : STRANGER), [['Submit your slop', 'submit.html']]) }
@@ -102,7 +103,7 @@ const SITE_TALK = (() => {
   const notes = (words, mind, index) => {
     const p = meet(words), a = spell(bag(words)), about = l => l.score > .34 || l.keys.some(k => k.length && k.every(w => a.includes(w)) && sum(k) > 3.3);
     const mine = recall(words).filter(l => !l.game && about(l)).slice(0, 3), pages = mine[0]?.live && mine[0].score > .8 ? [] : find(words, index).filter(h => !clue.test(h.title + h.body) && !vault.test(h.title + h.body));
-    const facts = [...(p ? [`${p.name} made ${list(p.works)}.`] : []), ...mine.map(l => l.answer), ...pages.map(h => `${h.title}: ${h.body}`.slice(0, 200))], out = [];
+    const facts = [...(p && (p.only || p.works.length) ? [[`${p.name}, a fellow.`, does(p), p.works.length ? `Made ${list(p.works)}.` : ''].filter(Boolean).join(' ')] : []), ...mine.map(l => l.answer), ...pages.map(h => `${h.title}: ${h.body}`.slice(0, 200))], out = [];
     for (const f of facts) if (out.join().length + f.length < 850) out.push(f);
     return { facts: out, links: mine[0]?.score > .5 && !mine[0].live ? [[M.links[mine[0].link], mine[0].link]] : p ? worksOf(p).slice(0, 2) : pages.slice(0, 2).map(h => [h.title, h.to]) };
   };

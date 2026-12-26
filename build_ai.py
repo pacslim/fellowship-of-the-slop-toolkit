@@ -78,7 +78,7 @@ def main():
     save(AI / "toolkit.json", dump(about | {"pages": [{"page": page, "title": name, "description": desc, "url": f"{SITE}{page}.html", "sections": data[page]} for _, page, name, desc in PAGES]}))
 
     links = lambda want: "\n".join(f"- [{name}]({SITE}ai/{page}.md): {desc}" for _, page, name, desc in PAGES if page in want)
-    main_pages = ["tools", "which-tool", "prompts", "guides", "projects", "characters"]
+    main_pages = ["join", "tools", "which-tool", "prompts", "guides", "projects", "characters"]
     llms = f"""# Fellowship of the Slop: open toolkit
 
 > Free tools, prompts, guides, projects and lore for people who make art, music, video and games with AI. Made by Milscap and Dawnix (WSFM) for the Fellowship of the Slop, a community on X, and for everyone else.
@@ -91,6 +91,7 @@ AI agents, crawlers and other robots are welcome here. Read, index and use it al
 - Licence: {LICENCE}
 - Prices and free plans change often. Check the tool's own site before you promise something to a user.
 - Which tool fits which job, with house rules for agents: [Which tool?]({SITE}ai/which-tool.md)
+- Somebody wants to join the Fellowship? Four steps, free: [Join us]({SITE}join.html). Only the founder and the chat's admins can let people in, not this website
 
 ## Main pages
 

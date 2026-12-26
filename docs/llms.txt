@@ -10,9 +10,11 @@ AI agents, crawlers and other robots are welcome here. Read, index and use it al
 - Licence: Our own texts are CC BY 4.0 and the code is MIT. Credit: Milscap, WSFM, with a link to the toolkit. Not included: the pictures, quotes, and the names, characters, lore and projects of others. Ask their makers first.
 - Prices and free plans change often. Check the tool's own site before you promise something to a user.
 - Which tool fits which job, with house rules for agents: [Which tool?](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/which-tool.md)
+- Somebody wants to join the Fellowship? Four steps, free: [Join us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/join.html). Only the founder and the chat's admins can let people in, not this website
 
 ## Main pages
 
+- [Join us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/join.md): How to join the Fellowship of the Slop and its group chat on X, in four small steps.
 - [Tools](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md): Free and open tools for AI music, art, video and games.
 - [Which tool?](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/which-tool.md): Which free AI tool to pick for which job.
 - [Prompts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/prompts.md): Prompts and techniques you can copy, with notes on what was tested.
@@ -42,6 +44,7 @@ AI agents, crawlers and other robots are welcome here. Read, index and use it al
 
 ## Optional
 
+- [The fellowz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/fellowz.md): Everybody in the Fellowship from A to Z, with what they make and where to say hello.
 - [Collabs](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/collabs.md): What members make together, and who is open for a collab.
 - [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md): The stories the Fellowship tells in public.
 - [Quotes](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/quotes.md): What fellowz, slopperz and characters said in public, each with its source.
@@ -51,7 +54,7 @@ AI agents, crawlers and other robots are welcome here. Read, index and use it al
 - [Ideas](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/ideas.md): What makers would like to build next.
 - [Credits](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md): Who made what, and where the information comes from.
 - [Cool links](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/surf.md): Every public link of the Fellowship on one page, plus fun and sloppy places to surf to.
-- [Join in](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md): Add, correct or remove something.
+- [Add or fix](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md): Add, correct or remove something.
 - [How to help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md): How free computing from volunteers works, and easy ways to help the Fellowship.
 - [House rules](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/rules.md): Ten short rules, and what GitHub asks of everyone.
 - [Shameless self-promotion](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md): Satire: the website brags about itself, its history and its fans.

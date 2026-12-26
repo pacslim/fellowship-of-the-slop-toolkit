@@ -10,6 +10,8 @@ SITE = "https://pacslim.github.io/fellowship-of-the-slop-toolkit/"
 
 # file, page, menu name, one-line description
 PAGES = [
+    ("JOIN.md", "join", "Join us", "How to join the Fellowship of the Slop and its group chat on X, in four small steps."),
+    ("FELLOWZ.md", "fellowz", "The fellowz", "Everybody in the Fellowship from A to Z, with what they make and where to say hello."),
     ("TOOLS.md", "tools", "Tools", "Free and open tools for AI music, art, video and games."),
     ("WHICH_TOOL.md", "which-tool", "Which tool?", "Which free AI tool to pick for which job."),
     ("PROMPTS.md", "prompts", "Prompts", "Prompts and techniques you can copy, with notes on what was tested."),
@@ -25,7 +27,7 @@ PAGES = [
     ("IDEAS.md", "ideas", "Ideas", "What makers would like to build next."),
     ("CREDITS.md", "credits", "Credits", "Who made what, and where the information comes from."),
     ("SURF.md", "surf", "Cool links", "Every public link of the Fellowship on one page, plus fun and sloppy places to surf to."),
-    ("CONTRIBUTING.md", "contributing", "Join in", "Add, correct or remove something."),
+    ("CONTRIBUTING.md", "contributing", "Add or fix", "Add, correct or remove something."),
     ("VOLUNTEER.md", "help", "How to help", "How free computing from volunteers works, and easy ways to help the Fellowship."),
     ("CODE_OF_CONDUCT.md", "rules", "House rules", "Ten short rules, and what GitHub asks of everyone."),
     ("SHAMELESS.md", "shameless", "Shameless self-promotion", "Satire: the website brags about itself, its history and its fans."),
@@ -39,6 +41,8 @@ NAMES_BY_PAGE = {page: md for md, page, *_ in PAGES}
 MENU = ["tools", "prompts", "guides", "projects", "collabs", "lore", "characters", "history"]
 # page: picture in site/../images, what it shows
 DECKS = {
+    "join": ("deck-join.jpg", "A green bus, dripping with slime, stops in a rainy neon street. The sign above the front window says: One seat free"),
+    "fellowz": ("deck-fellowz.jpg", "An old school photo: rows of grinning green slime creatures with big eyes on wooden benches, in front of a pink wall"),
     "tools": ("deck-tools.jpg", "A cluttered workbench with a green suitcase computer covered in slop, a grinning slop face on one screen and loose circuit boards"),
     "guides": ("deck-guides.jpg", "A pile of cassettes, floppy drives, blank manuals and an old green computer next to a coffee mug"),
     "lore": ("deck-lore.jpg", "A junkyard at night where a penguin stands on a glowing green television"),
@@ -62,6 +66,8 @@ DECKS = {
 }
 # simple line icons, drawn for this site
 ICONS = {
+    "join": "M4 11V8a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3v3M2 11h4v4h12v-4h4v7H2zM5 18v2M19 18v2",
+    "fellowz": "M8 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM16 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM2 20c0-4 3-6 6-6s6 2 6 6M15 14c4 0 7 2 7 6",
     "rules": "M12 2l8 3v6c0 5-3 9-8 11-5-2-8-6-8-11V5zM8 12l3 3 5-6",
     "help": "M12 21C5 16 3 12 3 8a4.5 4.5 0 0 1 9-1 4.5 4.5 0 0 1 9 1c0 4-2 8-9 13z",
     "tools": "M14 4a5 5 0 0 0-1 6L4 19l2 2 9-9a5 5 0 0 0 6-6l-3 3-3-1-1-3z",
@@ -373,7 +379,7 @@ def nostalgia(body):
 def frame(page, title, desc, body, extra=""):
     names = {p: n for _, p, n, _ in PAGES} | {"projects": "FOTS Projects"}
     menu = "".join(f'<a href="{p}.html"{" aria-current=page" if p == page else ""}>{icon(p)}{names[p]}</a>' for p in MENU)
-    foot = "".join(f'<a href="{p}.html">{icon(p)}{n}</a>' for _, p, n, _ in [("", "charts", "Charts", ""), ("", "sloppad", "Tha SlopPad", ""), ("", "submit", "Submit your slop", ""), *PAGES] if p not in MENU and p != "shameless")  # that one hides behind the crown in the menu
+    foot = "".join(f'<a href="{p}.html">{icon(p)}{n}</a>' for _, p, n, _ in [PAGES[0], ("", "charts", "Charts", ""), ("", "sloppad", "Tha SlopPad", ""), ("", "submit", "Submit your slop", ""), *PAGES[1:]] if p not in MENU and p != "shameless")  # that one hides behind the crown in the menu
     url = SITE + ("" if page == "index" else page + ".html")
     if page in ICONS:
         body = body.replace("<h1", f'<div class="title">{icon(page)}<h1', 1).replace("</h1>", "</h1></div>", 1)

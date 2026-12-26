@@ -21,8 +21,9 @@ async function onPhone() {
 async function tour() {
   const p = await B.page(), count = n => p.until(`document.querySelector('[data-tour-count]').textContent.startsWith('${n} of')`), to = async page => { await p.js(click('[data-tour-go]')); return p.until(`document.body.dataset.page === '${page}' && document.readyState === 'complete' && document.querySelector('.look')`) };
   await p.go('index.html'); await p.js(click('[data-tour]'));
+  await p.js("sessionStorage.had = [...document.querySelectorAll('#menu a, footer a')].map(a => a.getAttribute('href').split('#')[0]).filter(h => h !== 'join.html').join(' ')");   // the dice has one page left, the Join page, and that may not count as the last quest
   const steps = [['dice', '', click('[data-random]')], ['find', '', click('#find')], ['find', '', type('#q', 'song')], ['filter', 'tools', type('.filter input', 'music')], ['prompt', 'prompts', click('.doc pre button')],
-    ['spin', 'index', click('[data-spin]')], ['talk', 'shameless', click('.tries button')], ['share', '', click('#share-open')], ['color', '', click('#shuffle')], ['calm', '', click('[data-easy=calm]')]];
+    ['spin', 'index', click('[data-spin]')], ['talk', 'shameless', click('.tries button')], ['share', '', click('#share-open')], ['color', '', click('#shuffle')], ['calm', '', click('[data-easy=calm]')], ['join', '', click('.hey > div a')]];
   let done = 0, stuck = '';
   for (const [name, page, act] of steps) {
     if (page && !await to(page)) { stuck = 'on the way to ' + name; break }

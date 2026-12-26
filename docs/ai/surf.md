@@ -45,7 +45,7 @@ The Fellowship has no headquarters, unless you count the muffins. This is where 
 | X | Home base. Most of us post, chat and joke here | [Fellowship Gallery](https://x.com/i/lists/2135037124755730730), [#FellowshipOfTheSlop](https://x.com/hashtag/FellowshipOfTheSlop), the founder [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) |
 | YouTube | Music videos and short films | [AI ART(ist) playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE), and [Digital Legends](https://www.youtube.com/playlist?list=PLLPlhWka4RQ8) for the stars who came before us |
 
-**The group chat** on X is private, so there is no link to it. Want to join? Comment on the [launch post](https://x.com/PostHuman_Swarm/status/2133993868911595798) to ask for a place.
+**The group chat** on X is private, so there is no link to it. [How to get in](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/join.md).
 
 **Share your own links:** Pixie [asked creators on X](https://x.com/pixieofficially/status/2135844629748793413) to post theirs. Add yours there, and see who else is around.
 

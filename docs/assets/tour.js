@@ -10,7 +10,8 @@ const QUESTS = [
   ['talk', 'shameless', '.talk input', { submit: '.talk form', click: '.tries button' }, 'Ask the Site', 'This website talks back. Ask it where something is, or what it thinks of itself. It wears a crown, so be nice.', 'You talked to a website. It will not stop telling people.'],
   ['share', '', '#share-open', { click: '#share-open' }, 'Pass it on', 'Share sends a page to people, with a text that is ready to post. It can also feed this whole site to your own AI, so that one looks things up for you.', 'Good. Nobody can say you kept it for yourself.'],
   ['color', '', '#shuffle', { click: '#shuffle' }, 'Paint the slop', 'The drop changes the colours: green, gold or neon, dark or light. This browser remembers what you like.', 'That suits you. Press again if it does not.'],
-  ['calm', '', '#easy-open', { input: '[data-easy]' }, 'Make it yours', 'Too busy? The little person opens Easy access. Calm stops the drips, the movement and the jokes. There are bigger letters, a reading window and a voice too. Try one.', 'Now it fits you, and not the other way round.']
+  ['calm', '', '#easy-open', { input: '[data-easy]' }, 'Make it yours', 'Too busy? The little person opens Easy access. Calm stops the drips, the movement and the jokes. There are bigger letters, a reading window and a voice too. Try one.', 'Now it fits you, and not the other way round.'],
+  ['join', '', '.hey > div a', { click: '[href="join.html"]' }, 'Come and sit with us', 'Do you like it here? Next to the button of this tour is one that says Join us. It shows how you get into the group chat.', 'There is one free seat. There is always one free seat.']
 ];
 // the first quest that is not done and not skipped
 const nextQuest = (done, skipped) => QUESTS.find(([id]) => !done.includes(id) && !skipped.includes(id));
@@ -49,7 +50,7 @@ if (typeof document !== 'undefined') {
   });
   // the game listens before everything else, because the dice leaves the page
   for (const kind of ['click', 'input', 'submit']) addEventListener(kind, e => {
-    if (box.hidden) return;
+    if (box.hidden || e.target.hidden) return;   // a hidden link is the dice at work, not a person
     const done = list('tour'), quest = QUESTS.find(q => !done.includes(q[0]) && q[3][kind] && e.target.closest?.(q[3][kind]) && (kind !== 'input' || e.target.type === 'checkbox' || e.target.value)); if (!quest) return;
     store('tour', [...done, quest[0]].join(' ')); praise = quest[6]; try { sessionStorage.praise = praise } catch {}
     setTimeout(() => { show(); $('#heard').textContent = `Quest done: ${quest[4]}. ${praise}` }, 60);
