@@ -77,12 +77,12 @@ def people():
         if title and [title, to] not in mine and title not in [t for t, _ in mine]:
             mine.append([title, to])
 
-    for file in ("PROJECTS.md", "COLLABS.md", "CHARACTERS.md"):
+    for file in ("PROJECTS.md", "COLLABS.md", "CHARACTERS.md", "GAMES.md"):
         for here, row in tables(file):
             first, *rest = row
-            if here in ("Free to use", "Virtual singers with fan rules") or here.startswith("Free to remix"):
+            if here in ("Free to use", "Virtual singers with fan rules", "Free games by others") or here.startswith("Free to remix"):
                 continue  # our own characters have topics of their own, and Miku isn't a fellow
-            to = link(file) + "#" + re.sub(r"[^\w\- ]", "", here.lower()).replace(" ", "-")
+            to = link(file) + "#" + re.sub(r"[^\w\- ]", "", (plain(row[first]) if file == "GAMES.md" else here).lower()).replace(" ", "-")
             title = re.search(r"\[(.+?)\]\(", row[first].replace("**", ""))
             title = plain(title[1] if title else row[first])
             who = row.get("By") or row.get("Who") or row.get("Started by") or (row.get("Maker") if first != "Maker" else row[first]) or row[first].partition("), by ")[2].replace("**", "")

@@ -85,77 +85,77 @@
    "watch_out_for": "Needs a strong graphics card"
   },
   {
-   "category": "Mixing, stems and mastering",
+   "category": "Mixing, stems & mastering",
    "name": "Audacity",
    "url": "https://www.audacityteam.org",
    "good_for": "Recording and cleaning up audio",
    "cost": "Free, open source"
   },
   {
-   "category": "Mixing, stems and mastering",
+   "category": "Mixing, stems & mastering",
    "name": "AudioStrip",
    "url": "https://audiostrip.com",
    "good_for": "Separating vocals",
    "cost": "Free plan"
   },
   {
-   "category": "Mixing, stems and mastering",
+   "category": "Mixing, stems & mastering",
    "name": "Auphonic",
    "url": "https://auphonic.com",
    "good_for": "Even loudness and clean speech",
    "cost": "Free plan"
   },
   {
-   "category": "Mixing, stems and mastering",
+   "category": "Mixing, stems & mastering",
    "name": "BandLab",
    "url": "https://www.bandlab.com",
    "good_for": "Making and mastering music in the browser",
    "cost": "Free plan"
   },
   {
-   "category": "Mixing, stems and mastering",
+   "category": "Mixing, stems & mastering",
    "name": "Freesound",
    "url": "https://freesound.org",
    "good_for": "Sound effects. Check the licence of each sound",
    "cost": "Free"
   },
   {
-   "category": "Mixing, stems and mastering",
+   "category": "Mixing, stems & mastering",
    "name": "Magenta Studio",
    "url": "https://magenta.tensorflow.org/studio",
    "good_for": "Melody and rhythm ideas in MIDI",
    "cost": "Free, open source"
   },
   {
-   "category": "Mixing, stems and mastering",
+   "category": "Mixing, stems & mastering",
    "name": "Mixkit",
    "url": "https://mixkit.co",
    "good_for": "Music and sound effects for videos",
    "cost": "Free"
   },
   {
-   "category": "Mixing, stems and mastering",
+   "category": "Mixing, stems & mastering",
    "name": "Moises",
    "url": "https://moises.ai",
    "good_for": "Splitting a song into vocals and instruments",
    "cost": "Free plan"
   },
   {
-   "category": "Mixing, stems and mastering",
+   "category": "Mixing, stems & mastering",
    "name": "Pixabay",
    "url": "https://pixabay.com",
    "good_for": "Music, sounds, photos and video",
    "cost": "Free"
   },
   {
-   "category": "Mixing, stems and mastering",
+   "category": "Mixing, stems & mastering",
    "name": "Vocal Remover",
    "url": "https://vocalremover.org",
    "good_for": "Quick vocal removal",
    "cost": "Free plan"
   },
   {
-   "category": "Mixing, stems and mastering",
+   "category": "Mixing, stems & mastering",
    "name": "Waveform Free",
    "url": "https://www.tracktion.com/products/waveform-free",
    "good_for": "Mixing and mastering a song from its stems, on your own computer. How",
@@ -613,189 +613,189 @@
    "cost": "Free. Confirm your mobile number to unlock the graphics cards, that's free too"
   },
   {
-   "category": "Writing, research and agents",
+   "category": "Writing, research & agents",
    "name": "AI music prompts skill",
    "url": "https://github.com/0xQuan93/ai-music-prompts-skill",
    "good_for": "Better music prompts",
    "cost": "Open source, MIT"
   },
   {
-   "category": "Writing, research and agents",
+   "category": "Writing, research & agents",
    "name": "Augmentoolkit",
    "url": "https://github.com/e-p-armstrong/augmentoolkit",
    "good_for": "Making training data from your own texts",
    "cost": "Open source, MIT"
   },
   {
-   "category": "Writing, research and agents",
+   "category": "Writing, research & agents",
    "name": "Caveman",
    "url": "https://github.com/JuliusBrussee/caveman",
    "good_for": "Shorter answers from coding agents, to save tokens. More above",
    "cost": "Open source, Apache-2.0"
   },
   {
-   "category": "Writing, research and agents",
+   "category": "Writing, research & agents",
    "name": "Claude",
    "url": "https://claude.ai",
    "good_for": "Long texts, planning and code",
    "cost": "Free plan"
   },
   {
-   "category": "Writing, research and agents",
+   "category": "Writing, research & agents",
    "name": "Jina Reader",
    "url": "https://github.com/jina-ai/reader",
    "good_for": "Turning a public web page into clean text for an AI",
    "cost": "Open source, Apache-2.0"
   },
   {
-   "category": "Writing, research and agents",
+   "category": "Writing, research & agents",
    "name": "juwel.ai",
    "url": "https://juwel.ai",
    "good_for": "AI workspace in the browser, still in development",
    "cost": "Check the site"
   },
   {
-   "category": "Writing, research and agents",
+   "category": "Writing, research & agents",
    "name": "KoboldAI Lite",
    "url": "https://github.com/LostRuins/lite.koboldai.net",
    "good_for": "Story writing in the browser, also through the AI Horde",
    "cost": "Open source, AGPL-3.0"
   },
   {
-   "category": "Writing, research and agents",
+   "category": "Writing, research & agents",
    "name": "KoboldCpp",
    "url": "https://github.com/LostRuins/koboldcpp",
    "good_for": "Story writing with a local model, one file to start",
    "cost": "Open source, AGPL-3.0"
   },
   {
-   "category": "Writing, research and agents",
+   "category": "Writing, research & agents",
    "name": "LM Studio",
    "url": "https://lmstudio.ai",
    "good_for": "AI models on your own computer, with a friendly window",
    "cost": "Free"
   },
   {
-   "category": "Writing, research and agents",
+   "category": "Writing, research & agents",
    "name": "NotebookLM",
    "url": "https://notebooklm.google.com",
    "good_for": "Questions about your own documents and lore",
    "cost": "Free plan"
   },
   {
-   "category": "Writing, research and agents",
+   "category": "Writing, research & agents",
    "name": "Ollama",
    "url": "https://github.com/ollama/ollama",
    "good_for": "AI models on your own computer",
    "cost": "Open source, MIT"
   },
   {
-   "category": "Writing, research and agents",
+   "category": "Writing, research & agents",
    "name": "OpenRouter",
    "url": "https://openrouter.ai",
    "good_for": "Many AI models in one place",
    "cost": "Some free models"
   },
   {
-   "category": "Writing, research and agents",
+   "category": "Writing, research & agents",
    "name": "Overchat",
    "url": "https://overchat.ai",
    "good_for": "Several AI models in one app",
    "cost": "Check the site"
   },
   {
-   "category": "Writing, research and agents",
+   "category": "Writing, research & agents",
    "name": "Synthetic Data Kit",
    "url": "https://github.com/meta-llama/synthetic-data-kit",
    "good_for": "Making training data with a local model",
    "cost": "Open source, MIT"
   },
   {
-   "category": "Writing, research and agents",
+   "category": "Writing, research & agents",
    "name": "There's An AI For That",
    "url": "https://theresanaiforthat.com",
    "good_for": "Finding an AI tool for almost any job, when this page has none",
    "cost": "Free to search, some parts need a free account. Many listed tools are paid"
   },
   {
-   "category": "Writing, research and agents",
+   "category": "Writing, research & agents",
    "name": "Venice",
    "url": "https://venice.ai",
    "good_for": "Chat and images with a privacy focus",
    "cost": "Free plan"
   },
   {
-   "category": "Characters and games",
+   "category": "Characters & games",
    "name": "Agnaistic",
    "url": "https://github.com/agnaistic/agnai",
    "good_for": "Character chats with several people",
    "cost": "Open source, AGPL-3.0"
   },
   {
-   "category": "Characters and games",
+   "category": "Characters & games",
    "name": "Character.AI",
    "url": "https://character.ai",
    "good_for": "Quick character chats",
    "cost": "Free plan"
   },
   {
-   "category": "Characters and games",
+   "category": "Characters & games",
    "name": "Chub",
    "url": "https://chub.ai",
    "good_for": "Finding and sharing character cards. Has adult content",
    "cost": "Free plan"
   },
   {
-   "category": "Characters and games",
+   "category": "Characters & games",
    "name": "Dialogic",
    "url": "https://github.com/dialogic-godot/dialogic",
    "good_for": "Conversations and visual novels in Godot",
    "cost": "Open source, MIT"
   },
   {
-   "category": "Characters and games",
+   "category": "Characters & games",
    "name": "Dialogue Manager",
    "url": "https://github.com/nathanhoad/godot_dialogue_manager",
    "good_for": "Conversations in Godot games",
    "cost": "Open source, MIT"
   },
   {
-   "category": "Characters and games",
+   "category": "Characters & games",
    "name": "Ginger",
    "url": "https://github.com/DominaeDev/ginger",
    "good_for": "Making and editing character cards on Windows, offline. Has over 150 ready building blocks, lorebooks and a converter. Download",
    "cost": "Free, open source, MIT"
   },
   {
-   "category": "Characters and games",
+   "category": "Characters & games",
    "name": "Godot",
    "url": "https://godotengine.org",
    "good_for": "Making games",
    "cost": "Free, open source"
   },
   {
-   "category": "Characters and games",
+   "category": "Characters & games",
    "name": "RisuAI",
    "url": "https://github.com/kwaroran/RisuAI",
    "good_for": "Character chats, another way to test your cards",
    "cost": "Open source, GPL-3.0"
   },
   {
-   "category": "Characters and games",
+   "category": "Characters & games",
    "name": "SillyTavern",
    "url": "https://github.com/SillyTavern/SillyTavern",
    "good_for": "Character chats with your own model",
    "cost": "Open source, AGPL-3.0"
   },
   {
-   "category": "Characters and games",
+   "category": "Characters & games",
    "name": "Virtual singers with fan rules",
    "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#virtual-singers-with-fan-rules",
    "good_for": "Fan art of Hatsune Miku, Kagamine Rin and Len, KAITO, Megurine Luka, MEIKO and Po-uta, with their terms",
    "cost": "Free if you make no money with it"
   },
   {
-   "category": "Characters and games",
+   "category": "Characters & games",
    "name": "Yarn Spinner for Godot",
    "url": "https://github.com/YarnSpinnerTool/YarnSpinner-Godot",
    "good_for": "Branching stories in Godot",
@@ -899,21 +899,21 @@
    "cost": "Free"
   },
   {
-   "category": "VPN and privacy",
+   "category": "VPN & privacy",
    "name": "Mysterium VPN",
    "url": "https://www.mysteriumvpn.com",
    "good_for": "A VPN that runs through people's home connections in over 100 countries",
    "cost": "Paid, 30 days money back"
   },
   {
-   "category": "VPN and privacy",
+   "category": "VPN & privacy",
    "name": "Proton VPN",
    "url": "https://protonvpn.com/free-vpn",
    "good_for": "Everyday use, without ads",
    "cost": "Free plan"
   },
   {
-   "category": "VPN and privacy",
+   "category": "VPN & privacy",
    "name": "Tor Browser",
    "url": "https://www.torproject.org/download/",
    "good_for": "Private browsing through volunteers' computers. Slower",
@@ -1051,77 +1051,77 @@
    "cost": "Free"
   },
   {
-   "category": "Bonus: repos for characters and prompts",
+   "category": "Bonus: repos for characters & prompts",
    "name": "AI Horde",
    "url": "https://github.com/Haidra-Org/AI-Horde",
    "good_for": "The code behind the AI Horde",
    "licence": "AGPL-3.0"
   },
   {
-   "category": "Bonus: repos for characters and prompts",
+   "category": "Bonus: repos for characters & prompts",
    "name": "Card Maker Skill",
    "url": "https://github.com/shao24699-hue/sillytavern-card-maker-skill",
    "good_for": "More ideas for card building",
    "licence": "None given: look, don't copy"
   },
   {
-   "category": "Bonus: repos for characters and prompts",
+   "category": "Bonus: repos for characters & prompts",
    "name": "Card Spec V2",
    "url": "https://github.com/malfoyslastname/character-card-spec-v2",
    "good_for": "How character cards work inside",
    "licence": "None given"
   },
   {
-   "category": "Bonus: repos for characters and prompts",
+   "category": "Bonus: repos for characters & prompts",
    "name": "Card Spec V3",
    "url": "https://github.com/kwaroran/character-card-spec-v3",
    "good_for": "The newer card format",
    "licence": "MIT"
   },
   {
-   "category": "Bonus: repos for characters and prompts",
+   "category": "Bonus: repos for characters & prompts",
    "name": "CCEditor",
    "url": "https://github.com/lenML/CCEditor",
    "good_for": "Editing cards in the browser",
    "licence": "AGPL-3.0"
   },
   {
-   "category": "Bonus: repos for characters and prompts",
+   "category": "Bonus: repos for characters & prompts",
    "name": "Character Card Skill",
    "url": "https://github.com/Ge0408/sillytavern-character-card-skill",
    "good_for": "Teaching an AI agent to build cards",
    "licence": "MIT"
   },
   {
-   "category": "Bonus: repos for characters and prompts",
+   "category": "Bonus: repos for characters & prompts",
    "name": "Character Generator",
    "url": "https://github.com/cha1latte/sillytavern-character-generator",
    "good_for": "Generating cards in SillyTavern",
    "licence": "MIT"
   },
   {
-   "category": "Bonus: repos for characters and prompts",
+   "category": "Bonus: repos for characters & prompts",
    "name": "CharCardStudio",
    "url": "https://github.com/MMKAVERAPPA/SillyTavern-CharCardStudio",
    "good_for": "Writing cards with AI inside SillyTavern",
    "licence": "MIT"
   },
   {
-   "category": "Bonus: repos for characters and prompts",
+   "category": "Bonus: repos for characters & prompts",
    "name": "Guided Generations",
    "url": "https://github.com/Samueras/GuidedGenerations-Extension",
    "good_for": "Steering replies in SillyTavern",
    "licence": "GPL-3.0"
   },
   {
-   "category": "Bonus: repos for characters and prompts",
+   "category": "Bonus: repos for characters & prompts",
    "name": "LALib",
    "url": "https://github.com/LenAnderson/SillyTavern-LALib",
    "good_for": "Extra script commands for SillyTavern",
    "licence": "None given"
   },
   {
-   "category": "Bonus: repos for characters and prompts",
+   "category": "Bonus: repos for characters & prompts",
    "name": "prompts.chat",
    "url": "https://github.com/f/prompts.chat",
    "good_for": "A very large collection of prompts",

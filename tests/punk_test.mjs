@@ -14,6 +14,7 @@ t('no background means see-through', art('x', {}, true).filter(c => !c).length >
 t('svg has the same picture', (T.svgOf(art('x')).match(/width="(\d+)"/g) || []).reduce((s, w) => s + +w.slice(7, -1), 0) === T.N ** 2);
 t('a golden taco is rare', (n => n > 0 && n < 60)(Array.from({ length: 3000 }, (_, i) => T.punk('r' + i, all()).crew).filter(c => c === 'taco').length));
 t('a taken face is known, with any background', ['dots', 'plain', 'city'].every(back => T.TAKEN[T.faceprint('Byte 4446', T.punk('Byte 4446', all({ crew: 'muffin', head: 'crown', eyes: 'three', mouth: 'oh', wear: 'tee', vibe: 'cyber', back })))] === 'Milscap'));
+t('a claimed face follows its owner, and a name always opens its own face', T.TAKEN[T.faceprint(...T.open(T.linkOf('Milscap')))] === 'Milscap' && ['Dave', 'Pixie', 'Ow Kewl'].every(n => T.pixels(...T.open(T.linkOf(n, 'fellow'))).join() === T.faceOf(n, 'fellow').join()));
 t('the face of the Site is whole', T.SITE_FACE.length === T.N ** 2 && T.SITE_FACE.every(c => /^#[0-9a-f]{6}$/.test(c)));
 t('any face is a picture, and never a taken one', T.anyFace('x').startsWith('data:image/svg+xml,') && T.anyFace('x') === T.anyFace('x') && T.anyFace('Byte 4446').length > 500);
 t('nothing is sent anywhere', !/fetch\(|XMLHttp|sendBeacon|WebSocket/.test(src));

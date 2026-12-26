@@ -6,11 +6,11 @@ The [Fellowship of the Slop](https://pacslim.github.io/fellowship-of-the-slop-to
 
 | File | What is in it |
 |---|---|
-| `slopperbot-chat.jsonl` | 710 short chats: a system line, a question and an answer. Made for post-training (supervised fine-tuning) |
-| `slopperbot-text.jsonl` | 46 short texts, one for each topic, with the same facts. A little extra for pretraining |
+| `slopperbot-chat.jsonl` | 730 short chats: a system line, a question and an answer. Made for post-training (supervised fine-tuning) |
+| `slopperbot-text.jsonl` | 47 short texts, one for each topic, with the same facts. A little extra for pretraining |
 | `memory.md` | The source, readable for humans. The other files are made from it, and so is the chat on the website |
 
-There are 283 different answers about 46 topics, from the Great Muffin War to the house rules. Most answers can be reached by several ways of asking. The facts are from 26 December 2026.
+There are 289 different answers about 47 topics, from the Great Muffin War to the house rules. Most answers can be reached by several ways of asking. The facts are from 26 December 2026.
 
 ## One line
 
@@ -23,7 +23,7 @@ There are 283 different answers about 46 topics, from the Great Muffin War to th
   ],
   "id": "the-great-muffin-war-1",
   "topic": "The Great Muffin War",
-  "source": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/lore.html#the-great-muffin-war-by-milscap-and-dawnix",
+  "source": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/lore.html#the-great-muffin-war-by-milscap--dawnix",
   "credit": "Milscap and Dawnix, with Ow Kewl"
 }
 ```

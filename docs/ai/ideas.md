@@ -1,4 +1,4 @@
-# Ideas and proposals
+# Ideaz & proposals
 
 Things we'd like to see for AI creators. Pick one up, improve it, or [add your own](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md).
 
@@ -31,18 +31,18 @@ On Slopmass Eve Dave ([@DavidB65036](https://x.com/DavidB65036)) began to give o
 | Idea | What it is |
 |---|---|
 | [002 Project Aegis](https://x.com/DavidB65036/status/2136162146333696491) | Your own AI workspace, on your own hardware, with your own data |
-| [010 Play your strengths](https://x.com/DavidB65036/status/2136197144570986979) | A game that is built around the player. Sitting on a dragon and eating tacos is a way to play |
-| [019 The comedy factory](https://x.com/DavidB65036/status/2136204944260890864) | Turn awkward talks and terrible meetings into sketches, comics and little games, together |
+| [010 Play your strengths](https://x.com/DavidB65036/status/2136197144570986979) | A game that is built around the player. Sitting on a dragon & eating tacos is a way to play |
+| [019 The comedy factory](https://x.com/DavidB65036/status/2136204944260890864) | Turn awkward talks & terrible meetings into sketches, comics & little games, together |
 | [027 The university of the unfinished](https://x.com/DavidB65036/status/2136222516024910259) | ***"You never have to graduate from being curious."*** <sub>[HOME](https://x.com/DavidB65036/status/2136222516024910259)</sub> |
 | [029 Gate marks](https://x.com/DavidB65036/status/2136482335315116034) | Humans and AI invent a language of signs. Claude came up with it, says Dave |
-| [035 Just sing](https://x.com/DavidB65036/status/2136503058863730956) | A patient singing coach that listens to the music, and not only to the words |
+| [035 Just sing](https://x.com/DavidB65036/status/2136503058863730956) | A patient singing coach that listens to the music, & not only to the words |
 | [039 Seed ledger](https://x.com/DavidB65036/status/2136524612196606062) | A garden that remembers every seed |
-| [040 Screenshot archaeologist](https://x.com/DavidB65036/status/2136525515376800110) | Dig up the thousands of screenshots on your phone and turn them into a library |
+| [040 Screenshot archaeologist](https://x.com/DavidB65036/status/2136525515376800110) | Dig up the thousands of screenshots on your phone & turn them into a library |
 | [041 Other frequencies](https://x.com/DavidB65036/status/2136526761315668277) | The world as a dog, a bee or an elephant notices it |
 | [044 The curious kitchen](https://x.com/DavidB65036/status/2136530041471488064) | A cooking show where the mistakes may be delicious |
 
 ## Open: who wants to start?
-- **AI slop virtual festival**, an idea from Milscap: a multi-day online festival with only AI slop artists, musicians and groups. All the VR performers play together, in collabs.
+- **AI slop virtual festival**, an idea from Milscap: a multi-day online festival with only AI slop artists, musicians & groups. All the VR performers play together, in collabs.
 - **Beginner lessons:** short tutorials for free image and video editors.
 - **Feedback round:** post one work, ask one question, and get honest answers. Only for people who want critique.
 - **Promo corner:** a separate place for self-promotion, so conversations stay conversations.

@@ -36,9 +36,9 @@ function go() {
 }
 addEventListener('click', e => {
   const a = e.target.closest('a[href]'); if (!a) return;
-  const h = a.getAttribute('href'), m = h.match(/^([\w-]+)\.html(?:#(.*))?$/);
+  const h = a.getAttribute('href'), m = h.match(/^([\w-]+)\.html(\?[^#]*)?(?:#(.*))?$/);
   if (h.startsWith('#') && h !== '#main') { e.preventDefault(); const to = '#' + current + '/' + h.slice(1); location.hash === to ? go() : location.hash = to }
-  else if (m && m[1] !== 'fellowship-offline') { e.preventDefault(); const to = '#' + m[1] + (m[2] ? '/' + m[2] : ''); location.hash === to ? go() : location.hash = to }
+  else if (m && m[1] !== 'fellowship-offline') { e.preventDefault(); window.QUERY = m[2] || ''; if (m[2]) current = ''; const to = '#' + m[1] + (m[3] ? '/' + m[3] : ''); location.hash === to ? go() : location.hash = to }
 });
 $$('[data-pic]').forEach(i => i.src = pics[i.dataset.pic]); // what stands on every page
 addEventListener('hashchange', go); go();

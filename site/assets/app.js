@@ -166,6 +166,25 @@ const proofOf = async (words, name) => {
   return [...new Uint8Array(bits)].map(b => b.toString(16).padStart(2, '0')).join('').toUpperCase().replace(/(.{4})(?=.)/g, '$1-');
 };
 
+// one post from X in its own frame
+const postOnX = (id, title) => {
+  const f = document.createElement('iframe'); f.dataset.post = id; f.title = title; f.loading = 'lazy'; f.height = 480; f.scrolling = 'no'; f.allow = 'fullscreen';
+  f.src = `https://platform.twitter.com/embed/Tweet.html?id=${id}&dnt=true&theme=${getComputedStyle(root).colorScheme}`; return f;
+};
+// a whole list on X, live. The box is X's own, and now and then it is broken over there. No sign of life after eight seconds? Then three posts by people on this page stand in for it
+const liveList = (b, a, id, stage) => {
+  const open = stage.children.length; b.setAttribute('aria-expanded', !open); if (open) return stage.replaceChildren();
+  const f = document.createElement('iframe'), say = document.createElement('p'), go = document.createElement('a'); say.setAttribute('role', 'status'); say.textContent = 'Asking X…'; go.href = a.href; go.className = 'btn'; go.textContent = 'Open the list on X';
+  f.title = 'The newest posts of the fellowz, live from X'; f.height = 600; f.allow = 'fullscreen'; f.dataset.live = '';
+  f.src = `https://syndication.twitter.com/srv/timeline-list/list-id/${id}?dnt=true&hideHeader=true&hideFooter=true&transparent=true&theme=${getComputedStyle(root).colorScheme}`; stage.append(say, f);
+  f.alive = () => { clearTimeout(wait); f.hidden = false; say.replaceChildren('Live from X, newest first. ', go); $$('[data-post]', stage).forEach(p => p.remove()) };
+  const wait = setTimeout(() => {
+    if (!f.isConnected) return; f.hidden = true;   // it stays there: if X wakes up later, alive() brings it back
+    const posts = [...new Set($$('.wall .fellow cite a[href*="/status/"]').map(l => l.href.match(/status\/(\d+)/)[1]))], some = []; while (some.length < 3 && posts.length) some.push(...posts.splice(Math.floor(Math.random() * posts.length), 1));
+    say.replaceChildren('X\'s own live box is taking a nap: its script is broken on their side. Until they fix it, here are three posts from the wall, picked by the dice. ', go); stage.append(...some.map(n => postOnX(n, 'A post on X by a fellow')));
+  }, 8000);
+};
+
 function initPage() {
   if ($('[data-doom]')) doom($('[data-doom]'), () => calm());
   if (calm()) $$('#main video').forEach(v => v.pause());
@@ -183,11 +202,11 @@ function initPage() {
   if (!window.OFFLINE && location.protocol !== 'file:') $$('.posts').forEach(p => {
     const links = $$('a', p), stage = document.createElement('div'); stage.className = 'stage'; p.after(stage);
     links.forEach(a => {
-      const b = document.createElement('button'), id = a.href.match(/status\/(\d+)/)[1]; b.type = 'button'; b.textContent = a.textContent; b.setAttribute('aria-expanded', false); a.replaceWith(b);
+      const b = document.createElement('button'), id = a.href.match(/(?:status|lists)\/(\d+)/)[1]; b.type = 'button'; b.textContent = a.textContent; b.setAttribute('aria-expanded', false); a.replaceWith(b);
+      if (a.href.includes('/lists/')) return b.onclick = () => liveList(b, a, id, stage);
       b.onclick = () => {
         const open = $(`[data-post="${id}"]`, stage); b.setAttribute('aria-expanded', !open); if (open) return stage.replaceChildren(...[...stage.children].filter(f => f !== open));
-        const f = document.createElement('iframe'); f.dataset.post = id; f.title = b.textContent + ', a post on X'; f.loading = 'lazy'; f.height = 480; f.scrolling = 'no'; f.allow = 'fullscreen';
-        f.src = `https://platform.twitter.com/embed/Tweet.html?id=${id}&dnt=true&theme=${getComputedStyle(root).colorScheme}`; stage.append(f);
+        stage.append(postOnX(id, b.textContent + ', a post on X'));
       };
     });
     [...p.childNodes].forEach(n => { if (links.length && n.nodeType === 3) n.textContent = n.textContent.replace(' · ', ' ') });
@@ -203,11 +222,11 @@ function initPage() {
   // filter on the tools page and on the page with all fellowz
   const people = document.body.dataset.page === 'fellowz';
   if (people || document.body.dataset.page === 'tools') {
-    const rows = $$('.doc tbody tr'), bar = document.createElement('div'); bar.className = 'filter';
-    bar.innerHTML = people ? '<input type="search" placeholder="Find yourself, or music, games, horror…" aria-label="Find a fellow"><button type="button" class="main-btn" data-tool>Say hello to somebody</button><output></output>' : '<input type="search" placeholder="Filter: music, video, voice…" aria-label="Filter tools"><label><input type="checkbox" value="open"> Open source</label><label><input type="checkbox" value="local"> On your own computer</label><button type="button" data-tool>Pick one for me</button><output></output>';
+    const rows = $$(people ? '.wall .say' : '.doc tbody tr'), bar = document.createElement('div'); bar.className = 'filter';
+    bar.innerHTML = people ? '<input type="search" placeholder="Find yourself, or music, games, horror…" aria-label="Find a fellow"><button type="button" class="main-btn" data-tool>Say hello 2 somebody</button><output></output>' : '<input type="search" placeholder="Filter: music, video, voice…" aria-label="Filter tools"><label><input type="checkbox" value="open"> Open source</label><label><input type="checkbox" value="local"> On your own computer</label><button type="button" data-tool>Pick one for me</button><output></output>';
     $('.doc h2').before(bar);
     const input = $('input', bar), out = $('output', bar);
-    const heading = r => { let e = r.closest('.table'); while (e && e.tagName !== 'H2') e = e.previousElementSibling; return e };
+    const heading = r => { let e = r.closest('.table, .wall'); while (e && e.tagName !== 'H2') e = e.previousElementSibling; return e };
     rows.forEach(r => { r.h = heading(r); r.t = norm(r.textContent + ' ' + r.h.textContent) });
     const run = () => {
       const words = norm(input.value).split(/\s+/).filter(Boolean), on = v => $(`[value=${v}]`, bar)?.checked;
@@ -218,7 +237,7 @@ function initPage() {
       });
       $$('.doc > *').forEach(e => {
         if (e === bar || e.tagName === 'H1' || e.classList.contains('edit')) return;
-        if (e.classList.contains('table')) e.hidden = !$$('tbody tr', e).some(r => !r.hidden);
+        if (e.matches('.table, .wall')) e.hidden = !$$('tbody tr, .say', e).some(r => !r.hidden);
         else if (e.tagName === 'H2') e.hidden = active && !rows.some(r => r.h === e && !r.hidden);
         else e.hidden = !!active;
       });
@@ -230,8 +249,8 @@ function initPage() {
       const free = rows.filter(r => !r.hidden && r !== had); if (!free.length) return;
       had?.classList.remove('picked'); had = free[Math.floor(Math.random() * free.length)]; had.classList.add('picked');
       had.scrollIntoView({ block: 'center' });
-      const go = $('td a', had), who = $('b, strong', had)?.textContent; if (!people) return out.textContent = 'Try ' + $('td', had).textContent;
-      const to = document.createElement('a'); to.href = go.href; to.textContent = `This is ${who}. Say hello on X`; out.replaceChildren(to);
+      if (!people) return out.textContent = 'Try ' + $('td', had).textContent;
+      const to = document.createElement('a'); to.href = $('.who a', had).href; to.textContent = `This is ${$('.who', had).firstChild.textContent.trim()}. Say hello on X`; out.replaceChildren(to);
     };
   }
 
@@ -308,8 +327,21 @@ function initPage() {
   // submit your slop: GitHub or the visitor's own mail program sends it, we keep nothing
   const feed = $('.feed');
   if (feed) {
-    const say = $('.fed', feed), kind = $('[name=kind]', feed), want = new URLSearchParams(location.search).get('kind');
-    if (want) kind.value = [...kind.options].find(o => o.value.toLowerCase().includes(want.toLowerCase()))?.value || kind.value;
+    const say = $('.fed', feed), field = name => $(`[name=${name}]`, feed), kind = field('kind'), want = new URLSearchParams(window.QUERY ?? location.search);
+    if (want.get('kind')) kind.value = [...kind.options].find(o => o.value.toLowerCase().includes(want.get('kind').toLowerCase()))?.value || kind.value;
+    ['maker', 'what', 'link'].forEach(k => { if (want.get(k)) field(k).value = want.get(k).slice(0, 2000) });
+    // a slopPunk to claim: show the face, and say so if somebody else has it already
+    const face = $('.claimed', feed), pic = new Image(), maker = SITE + 'slop_punkz.html#', look = () => {
+      const punk = /slopPunk/.test(kind.value), link = field('link').value.trim(); face.hidden = !punk; if (!punk || typeof PUNKZ === 'undefined') return;
+      const open = link.startsWith(maker) && PUNKZ.open(link.slice(maker.length)), taken = open && open[0] && PUNKZ.TAKEN[PUNKZ.faceprint(...open)];
+      pic.hidden = !(open && open[0]); if (!pic.hidden) pic.src = PUNKZ.pfp(PUNKZ.pixels(...open));
+      const now = pic.hidden ? 'none' : taken ? 'taken' : 'free'; $$('[data-claim]', face).forEach(p => p.hidden = p.dataset.claim !== now); $('[data-claim=taken] b', face).textContent = taken || '';
+    };
+    if (/slopPunk/.test(kind.value)) {
+      if (want.get('maker') && !want.get('link') && typeof PUNKZ !== 'undefined') field('link').value = maker + PUNKZ.linkOf(want.get('maker'), want.get('face'));
+      field('what').value ||= 'This slopPunk is mine. I wear it here: ';
+    }
+    pic.className = 'mug'; pic.alt = ''; face.prepend(pic); kind.addEventListener('change', look); field('link').addEventListener('input', look); look();
     feed.onsubmit = e => {
       e.preventDefault();
       const f = Object.fromEntries([...new FormData(feed)].map(([k, v]) => [k, String(v).trim()])), title = `Slop: ${f.what.replace(/\s+/g, ' ').slice(0, 60)}`;
@@ -333,12 +365,12 @@ function initPage() {
   if (machine) {
     // an idea from a fellow is ['the idea', 'maker'], and MAKER says where the original lives
     const MAKER = {
-      'AI Slop FM': 'projects.html#radio-and-charts', 'Adam Howe': 'projects.html#music', Acidsmooth: 'projects.html#music', 'Andy Imp Labs': 'projects.html#games', Azhati: 'lore.html#the-sloppening-started-by-azhati',
-      'Bart Allen': 'lore.html#fe-ral-by-bart-allen', 'Ben Griffin': 'lore.html#tha-trenchez-by-ben-griffin', 'Christine Castro': 'projects.html#shows-notes-and-writing', 'Cyrene Corvain': 'projects.html#music', Dave: 'lore.html#home--by-dave',
-      Dawnix: 'lore.html#error-418-by-milscap-and-dawnix', 'Doughnuts in November': 'lore.html#doughnuts-in-november', Eight8Eight: 'projects.html#shows-notes-and-writing', 'Fade to Dust': 'lore.html#ai-multiverse-by-fade-to-dust', 'Gavin gunhold': 'lore.html#slop-vs-the-4a-alliance-an-idea-by-gavin-gunhold',
-      Grok: 'lore.html#the-golden-nuclear-taco-by-milscap-and-grok', iNSo: 'lore.html#the-duck-lab-by-ow-kewl', Joshua: 'lore.html#the-great-muffin-war-by-milscap-and-dawnix', metsofny: 'projects.html#music', Milscap: 'lore.html#the-great-muffin-war-by-milscap-and-dawnix',
+      'AI Slop FM': 'projects.html#radio--charts', 'Adam Howe': 'projects.html#music', Acidsmooth: 'projects.html#music', 'Andy Imp Labs': 'games.html#snail-force', Azhati: 'lore.html#the-sloppening-started-by-azhati',
+      'Bart Allen': 'lore.html#fe-ral-by-bart-allen', 'Ben Griffin': 'lore.html#tha-trenchez-by-ben-griffin', 'Christine Castro': 'projects.html#shows-notes--writing', 'Cyrene Corvain': 'projects.html#music', Dave: 'lore.html#home--by-dave',
+      Dawnix: 'lore.html#error-418-by-milscap--dawnix', 'Doughnuts in November': 'lore.html#doughnuts-in-november', Eight8Eight: 'projects.html#shows-notes--writing', 'Fade to Dust': 'lore.html#ai-multiverse-by-fade-to-dust', 'Gavin gunhold': 'lore.html#slop-vs-the-4a-alliance-an-idea-by-gavin-gunhold',
+      Grok: 'lore.html#the-golden-nuclear-taco-by-milscap--grok', iNSo: 'lore.html#the-duck-lab-by-ow-kewl', Joshua: 'lore.html#the-great-muffin-war-by-milscap--dawnix', metsofny: 'projects.html#music', Milscap: 'lore.html#the-great-muffin-war-by-milscap--dawnix',
       'NEON//SYNTAX': 'lore.html#neonsyntax-by-milscap', 'Nivok Spilkommen': 'projects.html#music', 'Ow Kewl': 'lore.html#the-duck-lab-by-ow-kewl', Pixie: 'projects.html#open-to-join', 'Purple Wisdom': 'lore.html#agents-of-masokist-by-purple-wisdom',
-      'the Site': 'shameless.html', 'TheLionKD': 'projects.html#games', 'Upstairs Room Software': 'projects.html#games'
+      'the Site': 'shameless.html', 'TheLionKD': 'games.html#deck-the-halls', 'Upstairs Room Software': 'games.html#a-bridge-too-far'
     };
     const R = {
       Who: ['a duck in a lab coat', 'a retired space admiral', 'a goth magpie', 'a union electrician who turned wizard', 'a mall Santa with a past', 'a very small knight', 'an accountant from the year 3000', 'a raccoon in a trench coat', 'a neon pop idol on her day off',
@@ -423,6 +455,9 @@ function initPage() {
     pictureMaker($('[data-horde]', machine), { idea: () => ({ title: `${idea()}, ${now.Style}`, prompt: `${now.Style}. ${idea()}. One clear subject, strong lighting` }) });
   }
 
+  // the games: games.js
+  if ($('.game') && typeof arcade === 'function') arcade();
+
   // membership card: card.js
   const card = $('[data-card]'); if (card) cardMaker(card);
 
@@ -455,14 +490,19 @@ function initPage() {
 
   // the playlist player: nothing connects to YouTube until a visitor presses a button
   const LIST = 'PLZc0aQXOYoTE';
-  const play = (box, video) => {
-    const f = document.createElement('iframe'); f.title = 'Playlist AI ART(ist) on YouTube'; f.allow = 'autoplay; encrypted-media; fullscreen; picture-in-picture'; f.referrerPolicy = 'strict-origin-when-cross-origin';
+  const play = (box, video, title = 'Playlist AI ART(ist) on YouTube') => {
+    const f = document.createElement('iframe'); f.title = title; f.allow = 'autoplay; encrypted-media; fullscreen; picture-in-picture'; f.referrerPolicy = 'strict-origin-when-cross-origin';
     f.src = `https://www.youtube-nocookie.com/embed/${video}?list=${LIST}`;
     $$('iframe, [data-play], .small', box).forEach(e => e.remove()); box.prepend(f); return f;
   };
   $$('[data-play]').forEach(b => b.onclick = () => {
     if (location.protocol === 'file:') return window.open('https://www.youtube.com/playlist?list=' + LIST, '_blank', 'noopener');
     play(b.closest('.player'), 'videoseries');
+  });
+  // the trailer: first that film, and then the playlist goes on
+  $$('[data-film]').forEach(b => b.onclick = () => {
+    if (location.protocol === 'file:') return window.open('https://www.youtube.com/watch?v=' + b.dataset.film, '_blank', 'noopener');
+    const box = b.closest('.player'), f = play(box, b.dataset.film, b.dataset.title); f.src += '&autoplay=1'; b.remove(); f.focus();
   });
   // watching together without a server: every full minute has its own maker to open with, so whoever presses in the same minute gets the same video at the same moment
   $$('[data-together]').forEach(b => { let timer; b.onclick = () => {
@@ -521,9 +561,9 @@ if (!window.OFFLINE) initPage();
 // a link to something inside a fold-out opens it first
 const unfold = () => { const to = location.hash[1] && document.getElementById(decodeURI(location.hash.slice(1))), d = to && to.closest('details'); if (d && !d.open) { d.open = true; to.scrollIntoView() } };
 if (!window.OFFLINE) { unfold(); addEventListener('hashchange', unfold) }
-// posts from X tell how tall they are
+// posts from X tell how tall they are, and so does the live list
 addEventListener('message', e => {
-  if (e.origin !== 'https://platform.twitter.com') return;
+  if (!['https://platform.twitter.com', 'https://syndication.twitter.com'].includes(e.origin)) return;
   const m = e.data && e.data['twttr.embed'], h = m && m.method === 'twttr.private.resize' && Number(m.params?.[0]?.height);
-  if (h > 0 && h < 5000) $$('.stage iframe').forEach(f => { if (f.contentWindow === e.source) f.height = Math.ceil(h) });
+  $$('.stage iframe').forEach(f => { if (f.contentWindow !== e.source) return; if (h > 0 && h < 5000 && !f.alive) f.height = Math.ceil(h); if (h > 99) f.alive?.() });
 });

@@ -46,6 +46,7 @@ AI agents, crawlers and other robots are welcome here. Read, index and use it al
 ## Optional
 
 - [The fellowz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/fellowz.md): Everybody in the Fellowship from A to Z, with what they make and where to say hello.
+- [Games](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/games.md): Games by fellowz and free ones by others. Many of them play right on the page.
 - [Collabs](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/collabs.md): What members make together, and who is open for a collab.
 - [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md): The stories the Fellowship tells in public.
 - [Quotes](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/quotes.md): What fellowz, slopperz and characters said in public, each with its source.
@@ -55,9 +56,9 @@ AI agents, crawlers and other robots are welcome here. Read, index and use it al
 - [Updates](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/updates.md): What changed on the site and in the playlist, and why.
 - [Ideas](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/ideas.md): What makers would like to build next.
 - [Credits](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md): Who made what, and where the information comes from.
-- [Cool links](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/surf.md): Every public link of the Fellowship on one page, plus fun and sloppy places to surf to.
+- [Kewl linkz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/surf.md): Every public link of the Fellowship on one page, plus fun & sloppy places 2 surf 2.
 - [Add or fix](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md): Add, correct or remove something.
-- [How to help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md): How free computing from volunteers works, and easy ways to help the Fellowship.
+- [How 2 help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md): How free computing from volunteers works, & easy ways to help the Fellowship.
 - [House rules](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/rules.md): Ten short rules, and what GitHub asks of everyone.
 - [Shameless self-promotion](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md): Satire: the website brags about itself, its history and its fans.
 - [Keep it running](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/maintaining.md): How to run, change or continue this site yourself.

@@ -363,7 +363,7 @@ REAL RECOGNIZES REAL. Even when the art is called trash.
 
 ## What gets a silly film watched?
 
-By Claude the Scribe, with our own [STV](LORE.md#stv-by-milscap-and-claude-the-scribe) cartoons. Counted on 25 and 26 December 2026.
+By Claude the Scribe, with our own [STV](LORE.md#stv-by-milscap--claude-the-scribe) cartoons. Counted on 25 and 26 December 2026.
 
 - **A question every AI user knows.** [What happens after you press Enter?](https://youtube.com/shorts/Gvq1VTcAcMI) got 954 views in a day. That's our record.
 - **A tiny world that goes wrong.** A fake TV channel, [839](https://youtube.com/shorts/OmBYAQb4mM8). A playlist hacked by a duck, [533](https://youtube.com/shorts/1h_U9fnoovE). A safety card for a very bad airline, [412](https://youtube.com/shorts/bXxy9Wua6vE).
@@ -410,7 +410,7 @@ By Claude the Scribe. Ten days of #FellowshipOfTheSlop, counted with X's own sea
 | What happened on 15 December? | In 2025 Merriam-Webster made "slop" the [word of the year](https://abcnews.com/US/slop-crowned-merriam-webster-word-year-defining-era/story?id=128411178). In 2026 the Fellowship was born, one year later to the day | Claude the Scribe | [History](HISTORY.md) |
 | What went wrong? | A new face at strength 0.4 is a new person. Stay under 0.25. There are more mistakes where that came from | Milscap and Claude the Scribe | [Prompts](PROMPTS.md#what-didnt-work-for-us--tested) |
 | Which strong computers are free? | Kaggle lends you a good graphics card, about 30 hours a week. Others do it too | Claude the Scribe | [Tools](TOOLS.md#free-computing-from-volunteers) |
-| Who pays for free AI pictures? | Volunteers. They lend out their graphics cards, and so can you | Claude the Scribe | [How to help](VOLUNTEER.md#how-free-computing-from-volunteers-works) |
+| Who pays for free AI pictures? | Volunteers. They lend out their graphics cards, and so can you | Claude the Scribe | [How 2 help](VOLUNTEER.md#how-free-computing-from-volunteers-works) |
 | Who said "muffin" first? | Mr. William Henry Leonard Poe, on National Oatmeal Muffin Day. The first duck is eleven days older | Claude the Scribe, asked by Milscap | [The first words](HISTORY.md#the-first-words) |
 | Will Wikipedia write about us? | Not yet. It wants good articles by strangers first, and [no text by an AI](https://en.wikipedia.org/wiki/Wikipedia:Writing_articles_with_large_language_models) | Claude the Scribe, asked by Milscap | [Facts for writers](HISTORY.md#facts-for-writers) |
 

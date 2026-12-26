@@ -1,4 +1,4 @@
-// slopPunkz: a word goes in, a pixel face comes out. Used by the maker (tools/slop_punkz.html), the talking Site (talk.js) and the membership card (card.js).
+// slopPunkz: a word goes in, a pixel face comes out. Used by the maker (tools/slop_punkz.html), the talking Site (talk.js), the membership card (card.js) and the walls with faces (play.js).
 const PUNKZ = (() => {
 const TAU = Math.PI * 2, clamp = (v, a, b) => Math.min(b, Math.max(a, v));
 function fnv1a(s) { let h = 2166136261; for (let i = 0; i < s.length; i++) h = Math.imul(h ^ s.charCodeAt(i), 16777619); return h >>> 0 }
@@ -118,8 +118,9 @@ function pixels(seed, f, alpha) {
 }
 const svgOf = px => { let s = ''; for (let y = 0; y < N; y++) for (let x = 0; x < N;) { const c = px[y * N + x]; let w = 1; while (x + w < N && px[y * N + x + w] === c) w++; if (c) s += `<rect x="${x}" y="${y}" width="${w}" height="1" fill="${c}"/>`; x += w } return s };
 
-// Faces that somebody wears in public. The number is the print of a face without its background: node tests/punk_test.mjs docs/slop_punkz.html "link of the punk"
-const TAKEN = { 1088457644: 'Milscap' }, faceprint = (seed, f) => fnv1a(pixels(seed, f, true).join());
+// Faces that somebody claimed. build_site.py puts them in from the table "Claimed so far" in CHARACTERS.md: the name, and what comes after # in the link of the punk
+const CLAIMS = [,["Milscap","seed=Byte+4446\u0026crew=muffin\u0026head=crown\u0026eyes=three\u0026mouth=oh\u0026wear=tee\u0026vibe=cyber"]].filter(Boolean), faceprint = (seed, f) => fnv1a(pixels(seed, f, true).join());   // the print of a face, without its background
+const open = link => { const o = Object.fromEntries(new URLSearchParams(link)); return [o.seed, punk(o.seed, o)] }, TAKEN = Object.fromEntries(CLAIMS.map(([who, link]) => [faceprint(...open(link)), who]));
 
 // the face of the Site itself: a window with a crown on
 const SITE_FACE = (() => {
@@ -135,6 +136,10 @@ const SITE_FACE = (() => {
 const pfp = px => 'data:image/svg+xml,' + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${N} ${N}" shape-rendering="crispEdges">${svgOf(px)}</svg>`);
 // a face nobody has claimed, as pixels or as a picture address. Give it a word, or it makes one up. picks: the parts you choose yourself
 const freeFace = (seed = 'face ' + Math.random(), picks = {}) => { for (let i = 0; ; i++) { const s = i ? seed + i : seed, f = punk(s, picks); if (!TAKEN[faceprint(s, f)]) return pixels(s, f) } }, anyFace = seed => pfp(freeFace(seed));
-return { TAU, clamp, fnv1a, RNG, N, CREW, EYES, INKS, VIBE, PARTS, TAKEN, SITE_FACE, nameOf, punk, pixels, svgOf, faceprint, pfp, freeFace, anyFace };
+// the face that belongs to a name: the one its owner claimed, or else one made from the name. On the walls stand real people, so only creatures that nobody can take for a real face
+const CREATURES = ['slop', 'robot', 'tv', 'duck', 'cat'], crewOf = (name, kind) => ({ slopper: 'robot', character: 'tv' })[kind] || CREATURES[fnv1a(name) % CREATURES.length];
+const linkOf = (name, kind) => { const mine = CLAIMS.find(([who]) => who === name), picks = { crew: crewOf(name, kind) }; if (mine) return mine[1]; for (let i = 0; ; i++) { const s = i ? name + i : name; if (!TAKEN[faceprint(s, punk(s, picks))]) return new URLSearchParams({ seed: s, ...picks }).toString() } };
+const faceOf = (name, kind) => pixels(...open(linkOf(name, kind)));
+return { TAU, clamp, fnv1a, RNG, N, CREW, EYES, INKS, VIBE, PARTS, CLAIMS, TAKEN, CREATURES, SITE_FACE, nameOf, punk, pixels, svgOf, faceprint, pfp, freeFace, anyFace, open, linkOf, faceOf };
 })();
 if (typeof module !== 'undefined') module.exports = PUNKZ;

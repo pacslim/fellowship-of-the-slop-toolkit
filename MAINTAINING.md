@@ -27,7 +27,9 @@ python build_wiki.py ../wiki
 
 The website is then in the folder `docs`. The page frame, colours and scripts are in `site`.
 
-## For AI agents and crawlers
+<a id="for-ai-agents-and-crawlers"></a>
+
+## For AI agents & crawlers
 
 All robots are welcome. `build_ai.py` makes [llms.txt](https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms.txt), a Markdown and JSON version of every page, and `robots.txt`. Agents that work on this repository find their instructions in [AGENTS.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/AGENTS.md), and the state of the work in [HANDOVER.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/HANDOVER.md).
 
@@ -70,7 +72,9 @@ Added or changed a big picture? Run `python make_web_images.py` (it needs `pip i
 
 `site/assets/horde.js` makes pictures with [AI Horde](https://aihorde.net) for the slop machine, the membership card and the character card maker. No picture for days? Look at the [list of models](https://aihorde.net/api/v2/status/models?type=image) and put a few with several workers in `MODELS`. Never put a key in the code: visitors use their own, or none. Keep it slow, small and one at a time, because volunteers do the work.
 
-## Slop themes and easy access
+<a id="slop-themes-and-easy-access"></a>
+
+## Slop themes & easy access
 
 All colours and letters are in `site/assets/looks.css`, for the site and the tools. A new slop theme is two lines there (dark and light), a name in `LOOKS` in `site/assets/easy.js`, and a choice in the box in `site/frame.html`. The tests tell you when a colour is hard to read.
 
@@ -85,20 +89,28 @@ Everybody must be able to use what you add:
 
 The short explanations that appear when you point at a button are in `site/assets/tips.js`, one line each. Phones have no hover, so nothing important may be in a tip only.
 
-## Jokes, slogans, quotes and the tour
+<a id="jokes-slogans-quotes-and-the-tour"></a>
+
+## Jokes, slogans, quotes & the tour
 
 - The slogan at the bottom, the orders of Rule 10, the jokes and the silly adverts are lists in `site/assets/play.js`. Add a line and it joins in. A silly advert has a link to something of ours that does exist. The adverts with a picture come from the table [Our own free tools](TOOLS.md#our-own-free-tools), just like the wall on the home page. `LIGHT` names the pages that get a joke or an advert between two parts: never guides, forms or the page with the virtual singers. No real brands, and no jokes about real people.
 - The tour of "New here?" is a list in `site/assets/tour.js`. A quest shows one thing that makes the site easier and ends when somebody tries it.
 - Quotes stand in [QUOTES.md](QUOTES.md), one row for every line. The build makes a talk box for everybody, and the home page picks another line at every visit. Only public words, or words that somebody gave us for this wall, word for word. *Who* is a name first, then what they are, then their @name with a link, or the place where you meet them: `Post-Human Swarm, founder, [@PostHuman_Swarm](https://x.com/PostHuman_Swarm)`. *Where* links to the place, and the build adds the day of a post on X. "The founder" is a title and not a name, so the build refuses it. The founder is quoted most.
-- The faces beside the quotes are slopPunkz, made from the names. A picture called `images/face-name.png` wins from that. Real people only get creatures (`CREATURES` in `play.js`), never a face that could be somebody's.
+- The faces beside the quotes are slopPunkz, made from the names. A picture called `images/face-name.png` wins from that. Real people only get creatures (`CREATURES` in `punkz.js`), never a face that could be somebody's.
 - The banana is `tape()` in `play.js`. It hangs on another spot every time: always until somebody finds the first one, and in half of the visits after that. Never on a form, next to the singers or on the page of the vault (`BARE`).
+- "Not responsible for" at the bottom of every page is made from three lists in `play.js`: `SORRY`, `NOT_US` and `LAST`. `CAST` has the lines of *Borrow a character* on the home page.
+- The sticker on the home page changes every night. `STICKERS` in `play.js` has one line for each picture `images/sticker-name.webp`: the name, what's on it, and a page of ours. The day picks the next one, so all of them come by.
+- The trailer on the home page is a button with a YouTube number in `site/page-index.html`. The names under it come from the line *Starring* in [Lore](LORE.md#ai-multiverse-by-fade-to-dust).
+- *Live from the Gallery* on the Quotes page is `liveList()` in `app.js`: X's own box for a list. Does X send an empty box? Then it shows three posts from the wall and a button to the list.
 - Calm switches the jokes and the adverts off. Keep it that way: this page must stay pleasant for everybody.
 
 ## The Join page
 
 The founder posts a new invitation now and then. When that happens, change the number of the post in [JOIN.md](JOIN.md): it is in two links, "newest invitation" and "This reply is ready". The group chat has its own invite link on X. It belongs to the founder, so it only goes on the page with the founder's OK.
 
-## The Site's memory, card and dataset
+<a id="the-sites-memory-card-and-dataset"></a>
+
+## The Site's memory, card & dataset
 
 Everything the talking Site knows is in [dataset/memory.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/dataset/memory.md), with the format explained at the top. New lore on the Lore page? Add a question and an answer there. The build makes the chat, the [character card](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/the-site.json) and the dataset. It finds the makers itself, in Projects, Collabs, Characters and Quotes, and the news in Updates.
 
@@ -107,7 +119,16 @@ Everything the talking Site knows is in [dataset/memory.md](https://github.com/p
 
 ## A slopPunk that belongs to somebody
 
-A fellow sends the link of their punk and wants it guarded? Run `node tests/punk_test.mjs docs/slop_punkz.html "the link"`. It prints a number. Put that number with the maker's name in `TAKEN` in `site/assets/punkz.js`, and the maker won't save that face for anybody else. If they want, add the face to [Characters](CHARACTERS.md#sloppunkz-faces-up-for-grabz) too.
+Somebody sends *My slopPunk: I claim this face*? Open the link and look at two things: nobody has this face yet, and it isn't the face of somebody else's name. Then add a row to the table *Claimed so far* in [Characters](CHARACTERS.md#sloppunkz-faces-up-for-grabz), with the link, the @name and the day. That's all: the build puts it in the maker, which won't save that face for anybody else, and hangs a plate with *Reserved* under it on the fellowz page and on the wall with quotes.
+
+## The Games page
+
+[GAMES.md](GAMES.md) has one row for every game. The website makes a card of it, and the arcade machine (`site/assets/games.js`) plays every link that's called *Play here* or *Shop card*.
+
+- **By a fellow:** a public game, with a link to the maker's own page. Name the age when the maker does. Selling is fine, but say so.
+- **By somebody else:** only with a free licence, and a link to it.
+- **In the machine:** does the page allow a frame? Open it in one first. Many shops only allow their own card: `https://itch.io/embed/NUMBER` or `https://store.steampowered.com/widget/NUMBER/`. Refused? Then use a link with another name, such as *Its own page*. The build adds the address to the list of places that may stand in a frame.
+- **The picture:** `images/game-name.png`, 60 by 40 pixels, drawn by ourselves. Never a copy of somebody's cover.
 
 ## The visitor counter
 

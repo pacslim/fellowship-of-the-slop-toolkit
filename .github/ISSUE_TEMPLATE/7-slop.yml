@@ -10,7 +10,7 @@ body:
     id: kind
     attributes:
       label: What kind of slop is it?
-      options: ["Art or a render", "Video", "Song", "Lore or a character", "A line for the slop machine", "A quote", "A tool or free software", "A cool link", "Something else"]
+      options: ["Art or a render", "Video", "Song", "Lore or a character", "A line for the slop machine", "A quote", "A game", "A tool or free software", "A kewl link", "Research, something I found out", "My slopPunk: I claim this face", "Something else"]
     validations: {required: true}
   - type: textarea
     id: what

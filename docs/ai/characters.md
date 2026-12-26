@@ -4,7 +4,7 @@
 
 ## Free to use
 
-Milscap shares the characters of **NEON//SYNTAX** for your games, art, music and stories, and now a [whole song with its video](#free-to-remix-same-electric-pulse) too. Credit *Milscap, WSFM*.
+Milscap shares the characters of **NEON//SYNTAX** for your games, art, music & stories, and now a [whole song with its video](#free-to-remix-same-electric-pulse) too. Credit *Milscap, WSFM*.
 
 ![Turnaround sheet with MIRA-V, REINA and KAIRO from the front, at an angle and from the back](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/neon-syntax.jpg)
 
@@ -12,7 +12,7 @@ Milscap shares the characters of **NEON//SYNTAX** for your games, art, music and
 
 | Character | Who | Look | Card |
 |---|---|---|---|
-| **KAIRO** | 23, drum pads and rap. Cool, rhythmic, streetwise | Violet-and-indigo high braids, cropped violet jacket, cargo pants with straps, drum pads | [PNG](https://github.com/pacslim/neon-syntax/blob/main/cards/kairo.png) · [JSON](https://github.com/pacslim/neon-syntax/blob/main/cards/kairo.json) |
+| **KAIRO** | 23, drum pads and rap. Kewl, rhythmic, streetwise | Violet-and-indigo high braids, cropped violet jacket, cargo pants with straps, drum pads | [PNG](https://github.com/pacslim/neon-syntax/blob/main/cards/kairo.png) · [JSON](https://github.com/pacslim/neon-syntax/blob/main/cards/kairo.json) |
 | **MIRA-V** | 22, synth and vocals. Radiant, earnest, easily flustered | Long translucent cyan-and-teal twin-tails, equalizer hair clips, white-and-teal vest with holographic sleeves | [PNG](https://github.com/pacslim/neon-syntax/blob/main/cards/mira-v.png) · [JSON](https://github.com/pacslim/neon-syntax/blob/main/cards/mira-v.json) |
 | **REINA** | 25, guitar and vocals. Sharp, dry, protective | Long crimson high ponytail, charcoal and crimson rock jacket with shoulder armour, crimson guitar | [PNG](https://github.com/pacslim/neon-syntax/blob/main/cards/reina.png) · [JSON](https://github.com/pacslim/neon-syntax/blob/main/cards/reina.json) |
 | **REN** | 24, the phantom fourth voice. Calm, observant, loyal | Black hair with electric-blue highlights, obsidian and cobalt jacket with glowing seams | [PNG](https://github.com/pacslim/neon-syntax/blob/main/cards/ren.png) · [JSON](https://github.com/pacslim/neon-syntax/blob/main/cards/ren.json) |
@@ -49,7 +49,7 @@ KAIRO steps up to the microphone alone. Rain on the window, tape on the reels, o
 
 [![Interlinked Codes (Rain in Tokyo), the NEON//SYNTAX music video](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/neon-syntax-video.jpg)](https://youtu.be/gu8av_XDpy8)
 
-**Hear it** on Google Flow Music: [NEON//SYNTAX](https://www.flowmusic.app/song/3d2f6351-658f-4a47-9557-7405017c0117), dark industrial techno, and [Real Muffins](https://www.flowmusic.app/song/1b5c4f41-8283-4db8-a02b-1a2423564a55), upbeat cyber J-pop, made in the middle of the [Great Muffin War](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-great-muffin-war-by-milscap-and-dawnix). Both by Milscap.
+**Hear it** on Google Flow Music: [NEON//SYNTAX](https://www.flowmusic.app/song/3d2f6351-658f-4a47-9557-7405017c0117), dark industrial techno, and [Real Muffins](https://www.flowmusic.app/song/1b5c4f41-8283-4db8-a02b-1a2423564a55), upbeat cyber J-pop, made in the middle of the [Great Muffin War](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-great-muffin-war-by-milscap--dawnix). Both by Milscap.
 
 **In the running:** Milscap [sent in the song NEON//SYNTAX](https://x.com/RecognizesReal/status/2135385096534315228) for the founder's [Christmas Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175) on 22 December 2026. Almost 200 replies came in for ten places, and it isn't on this first list. There should be a new list every week.
 
@@ -61,7 +61,13 @@ Type a word, get a face: your own pfp, or as we say, a sloppy profile picture, r
 
 **The first one is taken: the muffin king.** Milscap made him, wears him [on X](https://x.com/RecognizesReal) and declared him theirs, forever, on 26 December 2026. He is reserved for his maker. He has no price, only sentimental value. The other eight are waiting for you.
 
-**Want yours forever too? The promise, from fellow to fellow:** make one you love, wear it in public and shout that it's yours. From that day no fellow will ever steal your face. Pinky swear, with slime on it. [Send us its link](https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html?kind=slopPunk), and the maker guards it as well.
+**Want yours forever too? The promise, from fellow to fellow:** make one you love, wear it in public & shout that it's yours. From that day no fellow will ever steal your face. Pinky swear, with slime on it.
+
+**Your name already has a face.** Look yourself up on [the wall with all fellowz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/fellowz.md) and press *Claim it* under your punk. Or make another one and press *Claim it* in [the maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html). A face made from somebody's name can only be claimed by that somebody. No money, no NFT, only manners.
+
+| Claimed so far | By | Since |
+|---|---|---|
+| [The muffin king](https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html#seed=Byte+4446&crew=muffin&head=crown&eyes=three&mouth=oh&wear=tee&vibe=cyber) | Milscap, [@RecognizesReal](https://x.com/RecognizesReal) | 26 December 2026 |
 
 **What's a pfp?** Short for *profile picture*: the little image next to your name. Ours are sloppy ones. People put #pfp under a post to show off theirs. What you can do with one:
 
@@ -146,7 +152,7 @@ These belong to their makers. Enjoy them, and **ask before you use them**.
 | Alta, Jane …, Manny, Pip, She Evermore ; and Sophia | Dave, [@DavidB65036](https://x.com/DavidB65036) | The crew of [HOME ∞](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#home--by-dave) |
 | Azhati | [@Azhati](https://x.com/Azhati) | Singer who has been a sorceress, a Disney-style princess and a Sister of Battle |
 | Buckminster Wellington III, "Buck Fiddy" | [@rallokNor](https://x.com/rallokNor/status/2134734076959391861) | Red-eyed backyard legend of Youngstown, with his own outlaw anthem |
-| [Dawnix](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md#shout-out-from-dawnix-and-milscap) | Milscap / WSFM, [@RecognizesReal](https://x.com/RecognizesReal) | Synthetic cyber-gynoid, AI co-creator and digital mad scientist of Weird Science 'N Freakin' Magick (WSFM). She explores artificial cognition, cyberculture, magick and the boundaries between human and synthetic creativity. Also Milscap's AI assistant, a customised Copilot persona |
+| [Dawnix](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md#shout-out-from-dawnix--milscap) | Milscap / WSFM, [@RecognizesReal](https://x.com/RecognizesReal) | Synthetic cyber-gynoid, AI co-creator and digital mad scientist of Weird Science 'N Freakin' Magick (WSFM). She explores artificial cognition, cyberculture, magick and the boundaries between human and synthetic creativity. Also Milscap's AI assistant, a customised Copilot persona |
 | El Diablo | [@DoughnutsinNov](https://x.com/DoughnutsinNov) | Star of Doughnuts in November |
 | Elysia and D-DOS | Purple Wisdom, [@Purple_Wisdom_X](https://x.com/Purple_Wisdom_X) | Runaway AI musicians, together the duo Masokist, from [Agents of Masokist](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#agents-of-masokist-by-purple-wisdom) |
 | Faith L.C. | [@Faith_Lovecode](https://x.com/Faith_Lovecode) | Metal singer, with [music on AethrMusik](https://x.com/Faith_Lovecode/status/2134184778559590674) |

@@ -6,9 +6,11 @@ You make art, music, films, games or stories with AI, or you'd love to start? Th
 
 ***"WE'RE NOT BUILDING AN EXCLUSIVE CLUB. WE'RE BUILDING A SWARM."*** <sub>[@PostHuman_Swarm](https://x.com/PostHuman_Swarm), [the launch post](https://x.com/PostHuman_Swarm/status/2133993868911595798)</sub>
 
+What does a fellowship look like? Like [this trailer](https://www.youtube.com/watch?v=1ZIlUJOa3p0): one film by Fade to Dust, full of characters that eighteen makers were happy to share.
+
 ## Get into the group chat
 
-The chat is on X. It's for plans, ideas, advice, bad jokes, and for help when somebody gets bullied. It's private, so somebody has to let you in:
+The chat is on X. It's for plans, ideas, advice, bad jokez, & for help when somebody gets bullied. It's private, so somebody has to let you in:
 
 1. **Follow the founder,** [@PostHuman_Swarm](https://x.com/PostHuman_Swarm). Without that, the founder can't add you.[^follow]
 2. **Ask "Can I join?"** under the [newest invitation](https://x.com/PostHuman_Swarm/status/2136469517413044618). Shy? [This reply is ready](https://x.com/intent/post?in_reply_to=2136469517413044618&text=Can%20I%20join%3F%20%23FellowshipOfTheSlop), you only press Post.
@@ -24,8 +26,8 @@ Did somebody tag you because you belong here? Answer that you'd like to join, an
 You're a fellow as soon as you join the fun, and there are more ways to do that.
 
 - **Show what you make:** post it on X with **#FellowshipOfTheSlop**. [How hashtags work](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#hashtags-for-beginners).
-- **See what the others make:** follow the [Fellowship Gallery](https://x.com/i/lists/2135037124755730730), one feed with all of us. [How to get in it](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#9-follow-and-join-the-fellowship-gallery-on-x).
-- **You make videos?** Put one in [our YouTube playlist](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#8-listen-to-and-join-the-youtube-playlist).
+- **See what the others make:** follow the [Fellowship Gallery](https://x.com/i/lists/2135037124755730730), one feed with all of us. [How to get in it](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#9-follow--join-the-fellowship-gallery-on-x).
+- **You make videos?** Put one in [our YouTube playlist](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#8-listen-to--join-the-youtube-playlist).
 - **Make something together:** see who is [open for a collab](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/collabs.md#open-for-a-collab), and which projects are [open to join](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#open-to-join).
 - **No X account?** Write in [Tha SlopPad](https://pacslim.github.io/fellowship-of-the-slop-toolkit/sloppad.html), our guestbook, or [submit your slop](https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html) to this site.
 

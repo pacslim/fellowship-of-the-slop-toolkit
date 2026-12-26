@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-7l8Hn/MNUXkVT8F5KYptlPqPJbRms9qWO/xqHWn0bXU=' 'sha256-9OmGQDbaD47/IBG3sBiS1RTNUSBhbPgBCmzkV83nXeY=' 'sha256-GT45l5Ihfh8YHbMihYK+vz+KY08NXp1itgUzokXGsCY=' 'sha256-NTs+tkSV372in0QLjb0ANiz4vEMr61gNKy5FQhygCRY=' 'sha256-OH/xyhSbct8xAujlZE6hxTFxtUvUxd2Zz0REMuBhW1c=' 'sha256-Z5GTqJ0oC0LfvKW9NyonblYjOYZwvQ3FrentaOKqCt4=' 'sha256-r/qYLZiG/wXDMNFJVyNT5WxtUcBU4B0oMlcwsPDPGnc='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; media-src 'self' data: blob:; connect-src 'self' https://aihorde.net https://a223539ccf6caa2d76459c9727d276e6.r2.cloudflarestorage.com https://raw.githubusercontent.com https://api.github.com https://slop-counter.pacslim.workers.dev; frame-src 'self' https://www.youtube-nocookie.com https://platform.twitter.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-9OmGQDbaD47/IBG3sBiS1RTNUSBhbPgBCmzkV83nXeY=' 'sha256-GT45l5Ihfh8YHbMihYK+vz+KY08NXp1itgUzokXGsCY=' 'sha256-NTs+tkSV372in0QLjb0ANiz4vEMr61gNKy5FQhygCRY=' 'sha256-OH/xyhSbct8xAujlZE6hxTFxtUvUxd2Zz0REMuBhW1c=' 'sha256-c/7wSePoJ2XPcG0Ott5tA5h63ptuoIeHQqjjmU1jbfQ=' 'sha256-r/qYLZiG/wXDMNFJVyNT5WxtUcBU4B0oMlcwsPDPGnc=' 'sha256-uYu0BrbAUe/WwNGXDnsELPnpFNA3M6dSusJjs+rCW5E='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; media-src 'self' data: blob:; connect-src 'self' https://aihorde.net https://a223539ccf6caa2d76459c9727d276e6.r2.cloudflarestorage.com https://raw.githubusercontent.com https://api.github.com https://slop-counter.pacslim.workers.dev; frame-src 'self' https://www.youtube-nocookie.com https://platform.twitter.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The unofficial official card maker</title>
@@ -333,7 +333,7 @@ function pictureMaker(box, { idea, ask, style, use, url = SITE, width = 768, hei
 }
 </script>
 <script>
-// slopPunkz: a word goes in, a pixel face comes out. Used by the maker (tools/slop_punkz.html), the talking Site (talk.js) and the membership card (card.js).
+// slopPunkz: a word goes in, a pixel face comes out. Used by the maker (tools/slop_punkz.html), the talking Site (talk.js), the membership card (card.js) and the walls with faces (play.js).
 const PUNKZ = (() => {
 const TAU = Math.PI * 2, clamp = (v, a, b) => Math.min(b, Math.max(a, v));
 function fnv1a(s) { let h = 2166136261; for (let i = 0; i < s.length; i++) h = Math.imul(h ^ s.charCodeAt(i), 16777619); return h >>> 0 }
@@ -453,8 +453,9 @@ function pixels(seed, f, alpha) {
 }
 const svgOf = px => { let s = ''; for (let y = 0; y < N; y++) for (let x = 0; x < N;) { const c = px[y * N + x]; let w = 1; while (x + w < N && px[y * N + x + w] === c) w++; if (c) s += `<rect x="${x}" y="${y}" width="${w}" height="1" fill="${c}"/>`; x += w } return s };
 
-// Faces that somebody wears in public. The number is the print of a face without its background: node tests/punk_test.mjs docs/slop_punkz.html "link of the punk"
-const TAKEN = { 1088457644: 'Milscap' }, faceprint = (seed, f) => fnv1a(pixels(seed, f, true).join());
+// Faces that somebody claimed. build_site.py puts them in from the table "Claimed so far" in CHARACTERS.md: the name, and what comes after # in the link of the punk
+const CLAIMS = [,["Milscap","seed=Byte+4446\u0026crew=muffin\u0026head=crown\u0026eyes=three\u0026mouth=oh\u0026wear=tee\u0026vibe=cyber"]].filter(Boolean), faceprint = (seed, f) => fnv1a(pixels(seed, f, true).join());   // the print of a face, without its background
+const open = link => { const o = Object.fromEntries(new URLSearchParams(link)); return [o.seed, punk(o.seed, o)] }, TAKEN = Object.fromEntries(CLAIMS.map(([who, link]) => [faceprint(...open(link)), who]));
 
 // the face of the Site itself: a window with a crown on
 const SITE_FACE = (() => {
@@ -470,7 +471,11 @@ const SITE_FACE = (() => {
 const pfp = px => 'data:image/svg+xml,' + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${N} ${N}" shape-rendering="crispEdges">${svgOf(px)}</svg>`);
 // a face nobody has claimed, as pixels or as a picture address. Give it a word, or it makes one up. picks: the parts you choose yourself
 const freeFace = (seed = 'face ' + Math.random(), picks = {}) => { for (let i = 0; ; i++) { const s = i ? seed + i : seed, f = punk(s, picks); if (!TAKEN[faceprint(s, f)]) return pixels(s, f) } }, anyFace = seed => pfp(freeFace(seed));
-return { TAU, clamp, fnv1a, RNG, N, CREW, EYES, INKS, VIBE, PARTS, TAKEN, SITE_FACE, nameOf, punk, pixels, svgOf, faceprint, pfp, freeFace, anyFace };
+// the face that belongs to a name: the one its owner claimed, or else one made from the name. On the walls stand real people, so only creatures that nobody can take for a real face
+const CREATURES = ['slop', 'robot', 'tv', 'duck', 'cat'], crewOf = (name, kind) => ({ slopper: 'robot', character: 'tv' })[kind] || CREATURES[fnv1a(name) % CREATURES.length];
+const linkOf = (name, kind) => { const mine = CLAIMS.find(([who]) => who === name), picks = { crew: crewOf(name, kind) }; if (mine) return mine[1]; for (let i = 0; ; i++) { const s = i ? name + i : name; if (!TAKEN[faceprint(s, punk(s, picks))]) return new URLSearchParams({ seed: s, ...picks }).toString() } };
+const faceOf = (name, kind) => pixels(...open(linkOf(name, kind)));
+return { TAU, clamp, fnv1a, RNG, N, CREW, EYES, INKS, VIBE, PARTS, CLAIMS, TAKEN, CREATURES, SITE_FACE, nameOf, punk, pixels, svgOf, faceprint, pfp, freeFace, anyFace, open, linkOf, faceOf };
 })();
 if (typeof module !== 'undefined') module.exports = PUNKZ;
 </script>
@@ -566,8 +571,8 @@ function cardMaker(box) {
       <label>Motto<select name="motto" id="motto">${MOTTOS.map(m => `<option>${m}</option>`).join('')}<option value="own">My own words</option></select></label>
       <label hidden>Your own words<input name="own" maxlength="60" autocomplete="off"></label>
       <label>Picture<input type="file" id="photo" accept="image/*"></label>
-      <p class="small">No picture? Then you get the ${link('slop_punkz.html', 'slopPunk')} of your name. <button type="button" data-punk hidden>Back to my slopPunk</button></p>
-      <label class="tick"><input type="checkbox" name="medal" checked> <span>Wear the ${link('lore.html#the-slop-medal-by-milscap-grok-and-ow-kewl', 'slop medal')}</span> <img id="medal" width="338" height="400" alt="Gold slop medal with a taco and a duck"></label>
+      <p class="small">No picture? Then you get the ${link('slop_punkz.html', 'slopPunk')} of your name. <button type="button" data-punk hidden>Back 2 my slopPunk</button></p>
+      <label class="tick"><input type="checkbox" name="medal" checked> <span>Wear the ${link('lore.html#the-slop-medal-by-milscap-grok--ow-kewl', 'slop medal')}</span> <img id="medal" width="338" height="400" alt="Gold slop medal with a taco and a duck"></label>
       <button class="main-btn primary">Save the card</button>
       <button type="button" data-share-card>Share the card</button>
       <button type="button" data-lucky>Surprise me</button>
@@ -642,6 +647,6 @@ function cardMaker(box) {
 <script>
 cardMaker(document.getElementById('room'));
 </script>
-<footer style="max-width:60rem;margin:2rem auto;padding:0 1rem;font-size:.9rem;color:var(--soft)">This page is experimental. We are not responsible for runaway muffins, sudden taco cravings, self-aware AI slop, penguins licking your trophies, or saying "just one more picture" at 3 a.m. We don't guarantee results, or that everything works. Lucky for you, there is a <a style="color:inherit" href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/contributing.html#help-and-bug-reports">support and bug report section</a> ;-)</footer>
+<footer style="max-width:60rem;margin:2rem auto;padding:0 1rem;font-size:.9rem;color:var(--soft)">This page is experimental. <span data-sorry>We, the staff &amp; the volunteers are not responsible for runaway muffins, sudden taco cravings, self-aware AI slop, penguins licking your trophies, or saying "just one more picture" at 3 a.m.</span> We don't guarantee results, or that everything works. Lucky for you, there is a <a style="color:inherit" href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/contributing.html#help--bug-reports">support &amp; bug report section</a> ;-)</footer>
 </body>
 </html>

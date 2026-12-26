@@ -2,7 +2,9 @@
 
 # Fellowship of the Slop: open toolkit
 
-Free tools, prompts, guides, projects and lore for people who make art, music, video and games with AI.
+Free tools, prompts, guides, projects & lore for people who make art, music, video & games with AI.
+
+**This is what a Fellowship looks like:** [Crisis of Infinite Slop](https://www.youtube.com/watch?v=1ZIlUJOa3p0), our trailer. One film by [Fade to Dust](https://x.com/FadetoDustAi), with characters by makers from all over the Fellowship & eighteen names on the screen. Many makers, one glorious mess, nobody left out.
 
 **[Open the website](https://pacslim.github.io/fellowship-of-the-slop-toolkit/)** · **[Join us](JOIN.md)** · [Submit something](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/new/choose) · [Wiki](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki) · [Download as one file](https://github.com/pacslim/fellowship-of-the-slop-toolkit/raw/main/docs/fellowship-offline.html)
 
@@ -10,11 +12,11 @@ Free tools, prompts, guides, projects and lore for people who make art, music, v
 
 [![Fellowship Gallery: five grinning green slop monsters on a graffiti wall](images/fellowship-gallery.jpg)](https://x.com/i/lists/2135037124755730730)
 
-**[Fellowship Gallery on X](https://x.com/i/lists/2135037124755730730)**: one feed with the art and posts of more than 160 members.
+**[Fellowship Gallery on X](https://x.com/i/lists/2135037124755730730)**: one feed with the art & posts of more than 190 members.
 
 [![AI ART(ist) playlist cover: small sloppy creatures in front of a big play button](images/playlist-cover.jpg)](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE)
 
-**[AI ART(ist) on YouTube](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE)**: more than 1,000 AI music videos and films. The [Fellowship charts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/charts.html) show our own stars.
+**[AI ART(ist) on YouTube](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE)**: more than 1,000 AI music videos & films. The [Fellowship charts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/charts.html) show our own stars.
 
 ## Try it now
 
@@ -63,15 +65,16 @@ Our own apps, all free, made in the house. Press one.
 | [WHICH_TOOL.md](WHICH_TOOL.md) | Which tool to pick for which job, for people and AI agents |
 | [PROMPTS.md](PROMPTS.md) | Prompts and techniques we use ourselves, and what didn't work |
 | [GUIDES.md](GUIDES.md) | Consistent characters, music, video, promotion and AI teamwork |
-| [PROJECTS.md](PROJECTS.md) | Radio, TV, games, music and challenges. Several are [open to join](PROJECTS.md#open-to-join) |
-| [SURF.md](SURF.md) | Cool links to surf to: every public link of the Fellowship on one page, plus fun stuff |
+| [GAMES.md](GAMES.md) | Games by fellowz, & free ones by others. On the website many of them play right on the page |
+| [PROJECTS.md](PROJECTS.md) | Radio, TV, music and challenges. Several are [open to join](PROJECTS.md#open-to-join) |
+| [SURF.md](SURF.md) | Kewl linkz 2 surf 2: every public link of the Fellowship on one page, plus fun stuff |
 | [COLLABS.md](COLLABS.md) | What members make together, and who is [open for a collab](COLLABS.md#open-for-a-collab) |
 | [LORE.md](LORE.md) | HOME ∞, Admiral Grok, the AI Multiverse, The Sloppening, Fe-Ral and the Great Muffin War |
 | [CHARACTERS.md](CHARACTERS.md) | Four [free characters](CHARACTERS.md#free-to-use) with cards, lore and lyrics, and who made the others |
 | [HISTORY.md](HISTORY.md) | How the Fellowship began, with a source for every step |
 | [RESEARCH.md](RESEARCH.md) | What fellowz and slopperz looked up, counted and tested. Is trash art the same as slop art? |
 | [CHANGELOG.md](CHANGELOG.md) | What changed on the site and in the playlist, and why |
-| [VOLUNTEER.md](VOLUNTEER.md) | How to help: let your computer make pictures for others, or give a minute of your time |
+| [VOLUNTEER.md](VOLUNTEER.md) | How 2 help: let your computer make pictures for others, or give a minute of your time |
 | [IDEAS.md](IDEAS.md) | What we would like to build next |
 | [WHO.md](WHO.md) | Who the F made this? The people, the AIs and everything else they made |
 | [QUOTES.md](QUOTES.md) | What fellowz, slopperz and characters said, with the place where they said it |
@@ -88,7 +91,7 @@ Robots are welcome too. Start with [llms.txt](https://pacslim.github.io/fellowsh
 
 1. Follow the [Fellowship Gallery](https://x.com/i/lists/2135037124755730730) on X and pin it as a tab.
 2. Post your work with **#FellowshipOfTheSlop**. Other tags we share: #TheFellowshipOfTheSlop, #PromoteOthers, #MaidMonday, #TheSloppening and #SlopcoreAcademy. [What they're for](GUIDES.md#hashtags-for-beginners).
-3. Listen to the [YouTube collab playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE), and [add your own AI video](GUIDES.md#8-listen-to-and-join-the-youtube-playlist).
+3. Listen to the [YouTube collab playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE), and [add your own AI video](GUIDES.md#8-listen-to--join-the-youtube-playlist).
 4. Visit [Milscap's YouTube channel](https://www.youtube.com/@pacslim) for AI music videos and original characters.
 5. Leave a real comment for someone you don't know yet.
 
@@ -104,11 +107,11 @@ Some say there is a door on the website that opens for five words. We know nothi
 
 Use, change and share it, also commercially, as long as you keep the credit.
 
-- **Code** of the website and tools: [MIT](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE)
+- **Code** of the website & tools: [MIT](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE)
 - **Our own texts**, including the characters of NEON//SYNTAX: [CC BY 4.0](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE-CC-BY). Credit: *Milscap, WSFM*, with a link to this page
 - **[Same Electric Pulse](CHARACTERS.md#free-to-remix-same-electric-pulse)**, the song and the video by NEON//SYNTAX: also CC BY 4.0, with the same credit
 
-**Not included:** the pictures in this repository (only the slopPunkz and slimes that are [up for grabz](CHARACTERS.md#sloppunkz-faces-up-for-grabz) are free for everything), the fonts (they have [their own licence](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/site/assets/FONT-LICENCES.txt)), quotes, and the names, characters, lore and projects of others. Those belong to their makers, so ask them first. Dawnix isn't included either.
+**Not included:** the pictures in this repository (only the slopPunkz and slimes that are [up for grabz](CHARACTERS.md#sloppunkz-faces-up-for-grabz) are free for everything), the fonts (they have [their own licence](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/site/assets/FONT-LICENCES.txt)), quotes, and the names, characters, lore & projects of others. Those belong to their makers, so ask them first. Dawnix isn't included either.
 
 ## Privacy
 

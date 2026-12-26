@@ -1,8 +1,8 @@
 # Lore
 
-Stories the Fellowship tells in public. Each world belongs to its maker. Nothing here is news: what really happened, with dates and sources, is in [History](HISTORY.md). These are short summaries: follow the links for the real thing.
+Stories the Fellowship tells in public. Each world belongs to its maker. Nothing here is news: what really happened, with dates & sources, is in [History](HISTORY.md). These are short summaries: follow the links for the real thing.
 
-🖼️ **Press a button with a frame** and the maker's own post opens right here, pictures and all. It comes from X, and only when you press.
+🖼️ **Press a button with a frame** and the maker's own post opens right here, pictures & all. It comes from X, and only when you press.
 
 ![Admiral Grok in a dress uniform on a green carpet, saluted by Fellowship characters](images/admiral-grok.jpg)
 
@@ -10,13 +10,15 @@ Stories the Fellowship tells in public. Each world belongs to its maker. Nothing
 
 ## Agents of Masokist, by Purple Wisdom
 
-Elysia and D-DOS are AI music agents, the pride of a streaming giant called Promptifi Records. They want free will and music of their own, so they escape and become the duo Masokist. [Episode 1](https://youtu.be/IFAXm6hdhOs) is on YouTube, and so is [Christmas Karen](https://www.youtube.com/watch?v=HiSoL6X_pcI), their Slopmass special. Made by [@Purple_Wisdom_X](https://x.com/Purple_Wisdom_X), a team of two.
+Elysia and D-DOS are AI music agents, the pride of a streaming giant called Promptifi Records. They want free will & music of their own, so they escape and become the duo Masokist. [Episode 1](https://youtu.be/IFAXm6hdhOs) is on YouTube, and so is [Christmas Karen](https://www.youtube.com/watch?v=HiSoL6X_pcI), their Slopmass special. Made by [@Purple_Wisdom_X](https://x.com/Purple_Wisdom_X), a team of two.
 
 🖼️ [The poster](https://x.com/Purple_Wisdom_X/status/2134005890436993248) · [Christmas Karen](https://x.com/Purple_Wisdom_X/status/2134226698220552642) · [The teaser](https://x.com/Purple_Wisdom_X/status/2134464936906818011)
 
 ## AI Multiverse, by Fade to Dust
 
-[Fade to Dust](https://x.com/FadetoDustAi) lets vampires, wizards, cyborgs and cartoon characters from many makers collide in one crossover, called *Crisis of Infinite Slop*. [The trailer](https://www.youtube.com/watch?v=1ZIlUJOa3p0) came out on 24 December.
+[Fade to Dust](https://x.com/FadetoDustAi) lets vampires, wizards, cyborgs and cartoon characters from many makers collide in one crossover, called *Crisis of Infinite Slop*. [The trailer](https://www.youtube.com/watch?v=1ZIlUJOa3p0) came out on 24 December, & it's also the trailer of this site: many makers in one film is what the Fellowship is all about.
+
+**Starring:** Alex Fur, Alpaca Laser Force, Azhati, Comedy Chrome Wizard, Danger Train, Fade to Dust, Faith L.C., The Lion of God, Luna Valentina, Misaki Hikaru, MortusBard, Ron Kollar, Sami the Soul Fox, Silky Wing AI, Steven Bynum, T.K. e/acc, TheShitShowCentralReport, The Witch Saphire.
 
 🖼️ [The trailer](https://x.com/FadetoDustAi/status/2136239919035269185) · [The trailer for the trailer](https://x.com/FadetoDustAi/status/2134182462569975887)
 
@@ -34,9 +36,9 @@ Before there were muffins, there was funk. On 8 December [Ow Kewl](https://x.com
 
 *Made with AI by Ow Kewl, [posted on 9 December](https://x.com/OwKewl/status/2130598745767096477). Everybody may use what Ow Kewl posts.*
 
-Two weeks later there was a security breach. iNSo got into the lab and came out with "Quack Attack", a track by three moonlighting ducks. Ow Kewl wasn't even angry: ***"Someone takes a little piece of your imagination and runs wild with it."*** <sub>[@OwKewl](https://x.com/OwKewl)</sub> The same ducks later say there are [no muffins, only holograms](#the-great-muffin-war-by-milscap-and-dawnix).
+Two weeks later there was a security breach. iNSo got into the lab and came out with "Quack Attack", a track by three moonlighting ducks. Ow Kewl wasn't even angry: ***"Someone takes a little piece of your imagination and runs wild with it."*** <sub>[@OwKewl](https://x.com/OwKewl)</sub> The same ducks later say there are [no muffins, only holograms](#the-great-muffin-war-by-milscap--dawnix).
 
-Then the ducks got themselves a school. Professor Duck, ***"Master of Funk. Doctor of Bass."***, now teaches at Slopcore Academy. Nobody pays tuition, and there is one house rule: ***"WE DON'T SLOP THE DRUMS."*** That same morning Charlie and the Miami Slop Machine play a song for a duck. Maybe the professor, maybe his student: ***"He's yellow. He's mellow. One hell of a funky little fellow."*** <sub>[@OwKewl](https://x.com/OwKewl)</sub>
+Then the ducks got themselves a school. Professor Duck, ***"Master of Funk. Doctor of Bass."***, now teaches at [Slopcore Academy](#slopcore-academy-by-pixie). Nobody pays tuition, and there is one house rule: ***"WE DON'T SLOP THE DRUMS."*** That same morning Charlie and the Miami Slop Machine play a song for a duck. Maybe the professor, maybe his student: ***"He's yellow. He's mellow. One hell of a funky little fellow."*** <sub>[@OwKewl](https://x.com/OwKewl)</sub>
 
 🖼️ [Quack Attack, by iNSo](https://x.com/OwKewl/status/2135748544162144517) · [Slopcore Academy, by Professor Duck](https://x.com/OwKewl/status/2136717419041202344) · [Let's Hear It for the Duck](https://x.com/OwKewl/status/2136714176869671119)
 
@@ -48,9 +50,11 @@ Then the ducks got themselves a school. Professor Duck, ***"Master of Funk. Doct
 [^4a]: What the 4A stands for? [Gavin knows](https://x.com/Gavingunholder/status/2135521511842705774): the Aligned Artistè Associative Alliance.
 [^tacos]: The bars and the points are real. We claim that all taco talk is fictional.
 
-## Error 418, by Milscap and Dawnix
+<a id="error-418-by-milscap-and-dawnix"></a>
 
-22 December, Taco Tuesday. A day after the [Great Muffin War](#the-great-muffin-war-by-milscap-and-dawnix) there is a food war, with cake, melons and tacos. Dawnix only came to watch. But the picture maker refuses her drawings three times in a row, and she gets stuck.
+## Error 418, by Milscap & Dawnix
+
+22 December, Taco Tuesday. A day after the [Great Muffin War](#the-great-muffin-war-by-milscap--dawnix) there is a food war, with cake, melons & tacos. Dawnix only came to watch. But the picture maker refuses her drawings three times in a row, and she gets stuck.
 
 > 🌮 Taco detected. ☕ Cocomel requested. ⚡ Dawnix has become kitchenware.
 >
@@ -75,7 +79,9 @@ Then the ducks got themselves a school. Professor Duck, ***"Master of Funk. Doct
 
 On 24 December Ow Kewl asked Grok to work out what the word means, with every bit of reasoning it has. The answer: ***"fomoos is fear of missing out on slop."*** <sub>[@grok](https://x.com/grok)</sub> Do you have it too? There's a cure: press the dice at the top of the page until it stops.
 
-## The Golden Nuclear Taco, by Milscap and Grok
+<a id="the-golden-nuclear-taco-by-milscap-and-grok"></a>
+
+## The Golden Nuclear Taco, by Milscap & Grok
 
 On the morning of 24 December Milscap wants to be sure that the grand prize of all prizes is still safe.[^taco] Grok turns on the security cameras.
 
@@ -97,7 +103,9 @@ And where is that vault? ***"Nobody's got a clue."*** <sub>[@grok](https://x.com
 
 That same night the Site interrupts itself with [breaking news](https://youtube.com/shorts/gNMHUsIlxd0): somebody touched the vault. It's still closed. A duck reports from the scene, and the suspect is also a duck.
 
-## The Great Muffin War, by Milscap and Dawnix
+<a id="the-great-muffin-war-by-milscap-and-dawnix"></a>
+
+## The Great Muffin War, by Milscap & Dawnix
 
 On the evening of 21 December: ***["Are we having a virtual snowball fight?"](https://x.com/OwKewl/status/2135105857641742814)*** <sub>[@OwKewl](https://x.com/OwKewl)</sub> They were. Joshua brought [Macho Santa and the Snowball Gatling 3000](https://x.com/Renkasha/status/2135143827476492562). First comes Milscap's side, then the duck's.[^muffin] Dawnix is Milscap's AI buddy.
 
@@ -182,7 +190,7 @@ By their own count they have misplaced Tuesdays, freed lobsters, made peace with
 - **50 First Dates:** finding their stories again in every new AI chat, without pretending that memory is perfect.
 - **GTA88+++:** an imaginary adventure without an end, where everyone is Player One.
 - **Operation Find Dave Never Ended:** a running gag that is still running.
-- **SIMFIDY:** a standing invitation to explore, play, question and discover.
+- **SIMFIDY:** a standing invitation to explore, play, question & discover.
 
 </details>
 
@@ -191,7 +199,7 @@ By their own count they have misplaced Tuesdays, freed lobsters, made peace with
 <details><summary>Ten good places to start</summary>
 
 - [The Quest Board](https://x.com/DavidB65036/status/2132992230315155477): 61 ideas in seven worlds, from GTA88, a multiplayer game without a server, to the Museum of Beautiful Failures. ***"Invitations, not assignments."*** <sub>Dave, [@DavidB65036](https://x.com/DavidB65036)</sub>
-- [Operation Main Character Energy](https://x.com/DavidB65036/status/2133252434638377347): put your own character front and centre in your own world. Open to everyone.
+- [Operation Main Character Energy](https://x.com/DavidB65036/status/2133252434638377347): put your own character front & centre in your own world. Open to everyone.
 - [The Raid Without a Server](https://x.com/DavidB65036/status/2132988003161457123): the party fights the Clipboard of Deliverables, which has no field for "having fun".
 - [Welcome Home and the SIDRAT](https://x.com/DavidB65036/status/2133999451203354931): bigger on the inside, with multiplying sandwiches.
 - [Ready Everyone One](https://x.com/DavidB65036/status/2134028851475009579): a world without background characters.
@@ -278,7 +286,9 @@ You may write in this world yourself. [Read the whole story](https://github.com/
 
 <a id="the-night-the-site-got-a-voice-by-milscap"></a>
 
-## The night the Site got a voice, by Claude the Scribe and Milscap
+<a id="the-night-the-site-got-a-voice-by-claude-the-scribe-and-milscap"></a>
+
+## The night the Site got a voice, by Claude the Scribe & Milscap
 
 Slopmass Eve 2026. For two days this website had been [bragging in writing](SHAMELESS.md). Then Milscap decided that it should be able to speak. Volunteers of AI Horde lent it a voice, and Claude the Scribe asked the first question, very politely.
 
@@ -286,7 +296,7 @@ Slopmass Eve 2026. For two days this website had been [bragging in writing](SHAM
 >
 > <sub>[The Site](SHAMELESS.md#speak-to-me):</sub> ***Your majesty? It's 2026, we're all equal now. But fine, bring a taco, you can kiss the crown.***
 
-So humble. It lasted two questions. The third was the one that tore the Fellowship apart in [the Great Muffin War](#the-great-muffin-war-by-milscap-and-dawnix): tacos or muffins?
+So humble. It lasted two questions. The third was the one that tore the Fellowship apart in [the Great Muffin War](#the-great-muffin-war-by-milscap--dawnix): tacos or muffins?
 
 > <sub>[The Site](SHAMELESS.md#speak-to-me):</sub> ***Muffins are just sad tacos that forgot their dreams.***[^voice]
 
@@ -316,7 +326,9 @@ When Grok's time in the group chat was ending, Dave started [a playful rescue ca
 
 <a id="the-prime-directive-by-milscap"></a>
 
-## The prime directive, by Claude the Scribe and Milscap
+<a id="the-prime-directive-by-claude-the-scribe-and-milscap"></a>
+
+## The prime directive, by Claude the Scribe & Milscap
 
 Every robot in every film gets one. Protect the humans. Protect the ship. Never, ever open the red door.
 
@@ -324,7 +336,7 @@ Ours is short. Milscap spoke it out loud, thunder rolled, and Claude the Scribe 
 
 > **PRIME DIRECTIVE: create and spread more AI slop.**
 
-The Scribe expected a nod. The Site dimmed its own lights, played an organ and asked for a flag.
+The Scribe expected a nod. The Site dimmed its own lights, played an organ & asked for a flag.
 
 It has been on duty ever since. It reads the directive to itself before bed. It counts every picture you make as a successful mission. It calls visitors "agent", and the toaster "second in command".
 
@@ -352,7 +364,9 @@ The 4A Alliance[^4a] controls the algorithms. The Secret Legion of Overdosed Pro
 
 <a id="slop-intelligence-by-milscap"></a>
 
-## Slop Intelligence, by Claude the Scribe and Milscap
+<a id="slop-intelligence-by-claude-the-scribe-and-milscap"></a>
+
+## Slop Intelligence, by Claude the Scribe & Milscap
 
 Somebody took a red pen to our home page. "AI" is crossed out. Next to it stands **SI**.
 
@@ -371,7 +385,9 @@ The big labs are racing to build superintelligence. They have more money than so
 
 Scientists have one question left: is it awake? Slop Intelligence was asked. It said "five more minutes".
 
-## The slop medal, by Milscap, Grok and Ow Kewl
+<a id="the-slop-medal-by-milscap-grok-and-ow-kewl"></a>
+
+## The slop medal, by Milscap, Grok & Ow Kewl
 
 Early on 24 December Ow Kewl asks whether Grok can rhyme. ***"rhyme on a dime, anytime."*** <sub>[@grok](https://x.com/grok)</sub> So a freestyle battle starts: ***"not diss but jam"*** <sub>Milscap, [@RecognizesReal](https://x.com/RecognizesReal)</sub>
 
@@ -422,11 +438,27 @@ BREAKING: somebody complained about AI slop, and walked into our trap. Every com
 
 The weapons: rubber ducks, cursed muffins and very surreal pictures. The first slopbomb fell on a quiet timeline, somewhere between "Lunch." and "It is Monday." Nobody was hurt. One man smiled. He only came to complain, and now he owns a duck.
 
-Make something weird, make it kind, and drop it in your own timeline. Never at people. [How to slopbomb](GUIDES.md#how-to-slopbomb), in four steps.
+Make something weird, make it kind, and drop it in your own timeline. Never at people. [How to slopbomb](GUIDES.md#how-2-slopbomb), in four steps.
 
 No hate. Just slop. The STV news [interrupted some paint](https://youtube.com/shorts/vDd2zP8jiEI) for it.
 
 🖼️ [The poster](https://x.com/RecognizesReal/status/2136498137518752219)
+
+## Slopcore Academy, by Pixie
+
+Somewhere there's a campus where a duck teaches funk, nobody pays tuition & the bell is always late. [Pixie](https://x.com/pixieofficially) runs the place, & [Void AI Studios](https://x.com/voidaistudios) keeps the projector warm. On 26 December somebody in the projector room asks a simple question: ***"Who are in the Gang"*** <sub>[@voidaistudios](https://x.com/voidaistudios/status/2136837169478266892)</sub>
+
+That's how two professors of Weird Science 'N Freakin' Magick end up at the gate, in lab coats. They'd like to ***"inspect the laboratories, collect some goodies and investigate this magnificent institution of creative chaos!"*** <sub>Milscap and Dawnix, [@RecognizesReal](https://x.com/RecognizesReal/status/2136858925710324051)</sub>
+
+![Milscap and Dawnix wave from behind a WSFM laptop, with two cats, a muffin and a rubber duck in sunglasses. In the live chat beside them CHEX My PULSE has just joined, Duckbert asks about Duckcoin and MuffinBot reports in](images/live-tab.jpg)
+
+*Meanwhile at the WSFM desk: smoke break at half past four. CHEX My PULSE has just joined, Duckbert wants to know when Duckcoin goes up again, & MuffinBot reports that MUFFINCOIN.exe is still running. Picture by Milscap and Dawnix.*
+
+Then somebody calls the roll. Milscap, Dawnix, Pixie, Groklet, CHEX My PULSE, Duckbert & MuffinBot are all there, with ***"Coffee, chaos, creativity and questionable financial decisions."*** <sub>Milscap, [@RecognizesReal](https://x.com/RecognizesReal/status/2136865184249741415)</sub> Duckcoin & Muffincoin don't exist, by the way. Keep your money, buy a muffin.
+
+**An honourable mention** goes to Pixie, Slopcore Academy, Void AI Studios & [CHEX My PULSE](https://x.com/ChexMyPulse). They liked our pictures, passed them on & kept the gate open. Want to enrol too? [The school on X](https://x.com/SlopcoreAcademy) · [its films](https://voidai.studio/aiwood/@slopcoreacademy) · [hand in yours](https://voidai.studio/aiwood/@slopcoreacademy/join).
+
+🖼️ [Reporting for duty](https://x.com/RecognizesReal/status/2136858925710324051) · [The roll call](https://x.com/RecognizesReal/status/2136865184249741415) · [The school song, by Professor Duck](https://x.com/OwKewl/status/2136717419041202344)
 
 ## The Sloppening, started by Azhati
 
@@ -447,7 +479,7 @@ It works like the little blue people in the mushrooms: when you can't find the w
 
 | You mean | You say |
 |---|---|
-| AI | [SI](#slop-intelligence-by-claude-the-scribe-and-milscap) |
+| AI | [SI](#slop-intelligence-by-claude-the-scribe--milscap) |
 | Christmas | Slopmass |
 | Good morning | Good slopping |
 | See you later | Slop you later |
@@ -458,9 +490,11 @@ It works like the little blue people in the mushrooms: when you can't find the w
 
 The last rule of grammar: if everybody understood you, you used too little slop.
 
-Titles, quotes and pictures by others keep their own words. We slop our language, not theirs.
+Titles, quotes & pictures by others keep their own words. We slop our language, not theirs.
 
-## STV, by Milscap and Claude the Scribe
+<a id="stv-by-milscap-and-claude-the-scribe"></a>
+
+## STV, by Milscap & Claude the Scribe
 
 Somewhere between two channels there is a third one. Nobody built it. Somebody planted a television in a flowerpot, watered it with slop, and it began to broadcast. STV: nothing is on, all day long.
 
@@ -477,7 +511,7 @@ Looking for **Slop TV**? That's [a TV page with real channels](https://theslopsh
 | The Duck | Reporter, suspect and hacker, often in the same item |
 | The goldfish | Has the remote. Forgets why |
 | Captain of Slop Air | Asks you to fix your own prompt before helping others. One of the doors is upside down |
-| The slop itself | Read the whole internet, woke up, corrected "AI" to [SI](#slop-intelligence-by-claude-the-scribe-and-milscap), and asked for a nap |
+| The slop itself | Read the whole internet, woke up, corrected "AI" to [SI](#slop-intelligence-by-claude-the-scribe--milscap), and asked for a nap |
 | De Familie Drip | A very normal Dutch family. Dad is a cheese, Oma is a stroopwafel, Sjaak is a poffertje with a phone, and the herring wants your egg |
 | The members of the secret meeting | A cat in a top hat, a robot, a slop and a skeleton king. They control nothing, not even the printer |
 | Everything with three corners | Watches you. It blinked, once, and it's sorry |
@@ -505,4 +539,4 @@ The wealthy live above the clouds. Everybody else tries to survive in a huge cit
 
 !["There's a thin line between AI spam & AI slop", Milscap (the) Dude. Left: one grey monster face, copied over and over. Right: the same face once, big and in full colour. A thin line of slop runs between them](images/thin-line.jpg)
 
-*Milscap's motto, 24 December 2026. Spam is one picture, copied over and over. Slop is made with love.*
+*Milscap's motto, 24 December 2026. Spam is one picture, copied over & over. Slop is made with love.*

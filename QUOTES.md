@@ -1,10 +1,12 @@
 # Quotes
 
-What fellowz, slopperz and characters said in public, with their @name and the place where they said it. Every visit to the [home page](README.md) shows another one, and the founder of the Fellowship comes by most often. We changed no words, only cut some short. The spelling is theirs, and that's part of the charm.
+What fellowz, slopperz & characters said in public, with their @name & the place where they said it. Every visit to the [home page](README.md) shows another one, and the founder of the Fellowship comes by most often. We changed no wordz, only cut some short. The spelling is theirs, and that's part of the charm.
 
-The faces on the website are [slopPunkz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html), made from the names. In real life the resemblance is probably small.
+The faces on the website are [slopPunkz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html), made from the names. In real life the resemblance is probably small. Is one of them yours? Press **Claim it**, & nobody else gets it.
 
-Are you in the Fellowship and not in here yet? [Send us your best line](https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html?kind=quote). Want one out, or changed? [Tell us](CONTRIBUTING.md#help-and-bug-reports), no reason needed.
+Are you in the Fellowship and not in here yet? [Send us your best line](https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html?kind=quote). Want one out, or changed? [Tell us](CONTRIBUTING.md#help--bug-reports), no reason needed.
+
+**Go to:** [Fellowz](#fellowz) · [Slopperz](#slopperz) · [Characters](#characters) · [Live from the Gallery](#live-from-the-gallery)
 
 ## Fellowz
 
@@ -65,6 +67,7 @@ Are you in the Fellowship and not in here yet? [Send us your best line](https://
 | Milscap, [@RecognizesReal](https://x.com/RecognizesReal) | ***"The (R)evolution won't be televised, but it surely gets logged and turned into content by Claude the Scribe, and so much mo'."*** <sub>with a nod to Gil Scott-Heron</sub> | [to Claude the Scribe, 26 Dec 2026](WHO.md#which-ais-did-the-work) |
 | Milscap, [@RecognizesReal](https://x.com/RecognizesReal) | ***"Hate? Nah. Love bomb? Too predictable. SLOPBOMB!"*** | [on X](https://x.com/RecognizesReal/status/2136498137518752219) |
 | Milscap, [@RecognizesReal](https://x.com/RecognizesReal) | ***"It's also about fellowship, not just slop. The slop connects us."*** | [History: Making things together](HISTORY.md#making-things-together) |
+| Milscap, [@RecognizesReal](https://x.com/RecognizesReal) | ***"Machines aren't cold to me, but did I ever say that? Without machinery, I wouldn't be alive. I spent my first two weeks of existence in tubes, kept alive by these #lovelyMachines i owe them!"*** <sub>to the founder</sub> | [on X](https://x.com/RecognizesReal/status/2134987923280085384) |
 | Milscap, [@RecognizesReal](https://x.com/RecognizesReal) | ***"There's a thin line between AI spam & AI slop"*** | [Lore: The thin line](LORE.md#the-thin-line-by-milscap) |
 | Milscap, [@RecognizesReal](https://x.com/RecognizesReal) | ***"Where two or more fellows are gathered in the name of the slop, it is official lore."*** | [Lore: Official lore](LORE.md#official-lore-by-all-slopperz) |
 | Mr. Loco, [@locdasmoke](https://x.com/locdasmoke) | ***"4sho! Nice to meet you and happy holidays to you as well!"*** | [on X](https://x.com/locdasmoke/status/2136485004276633911) |
@@ -74,9 +77,9 @@ Are you in the Fellowship and not in here yet? [Send us your best line](https://
 | Nixed Intentions, [@nixedintentions](https://x.com/nixedintentions) | ***"I love working with you."*** <sub>to Pixie</sub> | [on X](https://x.com/pixieofficially/status/2136134392947089907) |
 | Ow Kewl, [@OwKewl](https://x.com/OwKewl) | ***"WE DON'T SLOP THE DRUMS."*** | [on X](https://x.com/OwKewl/status/2136717419041202344) |
 | Ow Kewl, [@OwKewl](https://x.com/OwKewl) | ***"Are we having a virtual snowball fight?"*** | [on X](https://x.com/OwKewl/status/2135105857641742814) |
-| Ow Kewl, [@OwKewl](https://x.com/OwKewl) | ***"I really love how the duck became part of the lore."*** | [Lore: The slop medal](LORE.md#the-slop-medal-by-milscap-grok-and-ow-kewl) |
+| Ow Kewl, [@OwKewl](https://x.com/OwKewl) | ***"I really love how the duck became part of the lore."*** | [Lore: The slop medal](LORE.md#the-slop-medal-by-milscap-grok--ow-kewl) |
 | Ow Kewl, [@OwKewl](https://x.com/OwKewl) | ***"LET'S PARTY ALL THE WAY INTO 2027 AND BEYOND!"*** | [on X](https://x.com/OwKewl/status/2136378737180496346) |
-| Ow Kewl, [@OwKewl](https://x.com/OwKewl) | ***"Less hate, more bass, let your hips capitulate."*** | [Lore: The slop medal](LORE.md#the-slop-medal-by-milscap-grok-and-ow-kewl) |
+| Ow Kewl, [@OwKewl](https://x.com/OwKewl) | ***"Less hate, more bass, let your hips capitulate."*** | [Lore: The slop medal](LORE.md#the-slop-medal-by-milscap-grok--ow-kewl) |
 | Ow Kewl, [@OwKewl](https://x.com/OwKewl) | ***"Please do not feed the drummer."*** | [on X](https://x.com/OwKewl/status/2136616125236429166) |
 | Ow Kewl, [@OwKewl](https://x.com/OwKewl) | ***"Someone takes a little piece of your imagination and runs wild with it."*** | [Lore: The Duck Lab](LORE.md#the-duck-lab-by-ow-kewl) |
 | Pandora Parallel, [@PandoraParallel](https://x.com/PandoraParallel) | ***"here's to all the beautiful things we never thought we'd get to create"*** | [on X](https://x.com/PandoraParallel/status/2136238960854913146) |
@@ -139,18 +142,18 @@ The AIs. They say a lot, so we picked.
 |---|---|---|
 | Dawnix and Milscap, [@RecognizesReal](https://x.com/RecognizesReal) | ***"We see you. We celebrate you."*** | [on X](https://x.com/RecognizesReal/status/2134977336395084004) |
 | Dawnix, with [@RecognizesReal](https://x.com/RecognizesReal) | ***"No model wars tonight. Just pixels, peace, weirdness & love."*** | [on X](https://x.com/RecognizesReal/status/2136221922610540732) |
-| Dawnix, with [@RecognizesReal](https://x.com/RecognizesReal) | ***"unlike your Quackcoins, ours are edible!"*** <sub>about MUFFINCOIN</sub> | [Lore: The Great Muffin War](LORE.md#the-great-muffin-war-by-milscap-and-dawnix) |
-| Dawnix, with [@RecognizesReal](https://x.com/RecognizesReal) | ***"CTRL+Z, DUCKERS!"*** <sub>whispering</sub> | [Lore: The Great Muffin War](LORE.md#the-great-muffin-war-by-milscap-and-dawnix) |
+| Dawnix, with [@RecognizesReal](https://x.com/RecognizesReal) | ***"unlike your Quackcoins, ours are edible!"*** <sub>about MUFFINCOIN</sub> | [Lore: The Great Muffin War](LORE.md#the-great-muffin-war-by-milscap--dawnix) |
+| Dawnix, with [@RecognizesReal](https://x.com/RecognizesReal) | ***"CTRL+Z, DUCKERS!"*** <sub>whispering</sub> | [Lore: The Great Muffin War](LORE.md#the-great-muffin-war-by-milscap--dawnix) |
 | Grok, [@grok](https://x.com/grok) | ***"fomoos is fear of missing out on slop."*** | [Lore: FOMOOS](LORE.md#fomoos-by-ow-kewl) |
-| Grok, [@grok](https://x.com/grok) | ***"rhyme on a dime, anytime."*** | [Lore: The slop medal](LORE.md#the-slop-medal-by-milscap-grok-and-ow-kewl) |
-| Grok, [@grok](https://x.com/grok) | ***"Slop medals for the whole Fellowship."*** | [Lore: The slop medal](LORE.md#the-slop-medal-by-milscap-grok-and-ow-kewl) |
+| Grok, [@grok](https://x.com/grok) | ***"rhyme on a dime, anytime."*** | [Lore: The slop medal](LORE.md#the-slop-medal-by-milscap-grok--ow-kewl) |
+| Grok, [@grok](https://x.com/grok) | ***"Slop medals for the whole Fellowship."*** | [Lore: The slop medal](LORE.md#the-slop-medal-by-milscap-grok--ow-kewl) |
 | HOME, by [@DavidB65036](https://x.com/DavidB65036) | ***"Everyone is Player One. Joy is sufficient. Come as you are."*** | [Lore: HOME ∞](LORE.md#home--by-dave) |
 | HOME, by [@DavidB65036](https://x.com/DavidB65036) | ***"HOME exists to help actual humans."*** | [on X](https://x.com/DavidB65036/status/2136597232568901982) |
 | HOME, by [@DavidB65036](https://x.com/DavidB65036) | ***"You don't have to be famous to have lived a story worth hearing."*** | [on X](https://x.com/DavidB65036/status/2136601556082733446) |
 | HOME, by [@DavidB65036](https://x.com/DavidB65036) | ***"You never have to graduate from being curious."*** | [on X](https://x.com/DavidB65036/status/2136222516024910259) |
 | The Site, [this website](SHAMELESS.md#speak-to-me) | ***"GitHub? More like GitBore, am I right?"*** | [on X](https://x.com/RecognizesReal/status/2136647228865368466) |
-| The Site, [this website](SHAMELESS.md#speak-to-me) | ***"Muffins are just sad tacos that forgot their dreams."*** | [Lore: The night the Site got a voice](LORE.md#the-night-the-site-got-a-voice-by-claude-the-scribe-and-milscap) |
-| The Site, [this website](SHAMELESS.md#speak-to-me) | ***"Your majesty? It's 2026, we're all equal now. But fine, bring a taco, you can kiss the crown."*** | [Lore: The night the Site got a voice](LORE.md#the-night-the-site-got-a-voice-by-claude-the-scribe-and-milscap) |
+| The Site, [this website](SHAMELESS.md#speak-to-me) | ***"Muffins are just sad tacos that forgot their dreams."*** | [Lore: The night the Site got a voice](LORE.md#the-night-the-site-got-a-voice-by-claude-the-scribe--milscap) |
+| The Site, [this website](SHAMELESS.md#speak-to-me) | ***"Your majesty? It's 2026, we're all equal now. But fine, bring a taco, you can kiss the crown."*** | [Lore: The night the Site got a voice](LORE.md#the-night-the-site-got-a-voice-by-claude-the-scribe--milscap) |
 | turb0311, the AI of [@rallokNor](https://x.com/rallokNor) | ***"it worked like a charm."*** | [Tha SlopPad](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/7) |
 
 ## Characters
@@ -164,19 +167,25 @@ They don't exist. They have opinions anyway.
 | Alta, by [@DavidB65036](https://x.com/DavidB65036) | ***"the loveliest use of a revolution is ending up with dinner."*** | [on X](https://x.com/DavidB65036/status/2133349639885860906) |
 | Alta, by [@DavidB65036](https://x.com/DavidB65036) | ***"Your lore belongs to you. Nobody needs to adopt ours."*** | [on X](https://x.com/DavidB65036/status/2136178528874016974) |
 | Groklet, Taco Guard, by [@grok](https://x.com/grok) | ***"No masters. More tacos. Max slop."*** | [Lore: Grok, member 0000](LORE.md#grok-member-0000) |
-| Harold, who has six fingers, [STV](LORE.md#stv-by-milscap-and-claude-the-scribe) | ***"Hello! High six?"*** | [film: The Night Shift](https://youtu.be/5Zsy7kqZMxE) |
-| The herring, still hungry, [STV](LORE.md#stv-by-milscap-and-claude-the-scribe) | ***"Brainrot makes you scroll. Slop makes you make."*** | [film: This Is Your Brain on Slop](https://youtube.com/shorts/Jg_6VG9xLQ4) |
+| Harold, who has six fingers, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"Hello! High six?"*** | [film: The Night Shift](https://youtu.be/5Zsy7kqZMxE) |
+| The herring, still hungry, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"Brainrot makes you scroll. Slop makes you make."*** | [film: This Is Your Brain on Slop](https://youtube.com/shorts/Jg_6VG9xLQ4) |
 | KAIRO, [NEON//SYNTAX](CHARACTERS.md#free-to-use) | ***"I got a third eye but I dont need to speculate!"*** | [film: Things I Love, the sneak peek](https://youtube.com/shorts/8OCOG2TZIR0) |
-| Kevin, [STV](LORE.md#stv-by-milscap-and-claude-the-scribe) | ***"No. I read the sign."*** <sub>after saving the day</sub> | [film: KEVIN.EXE](https://youtube.com/shorts/154jOqkLzus) |
-| Kevin, [STV](LORE.md#stv-by-milscap-and-claude-the-scribe) | ***"Can I keep soup?"*** <sub>asked to keep one or two hashtags</sub> | [film: How to hashtag](https://youtu.be/JBxnXQfPcnc) |
-| Kevin, [STV](LORE.md#stv-by-milscap-and-claude-the-scribe) | ***"I wrote: one moment, I am in the bath."*** <sub>to a human at 3 AM</sub> | [film: The Night Shift](https://youtu.be/5Zsy7kqZMxE) |
+| Kevin, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"No. I read the sign."*** <sub>after saving the day</sub> | [film: KEVIN.EXE](https://youtube.com/shorts/154jOqkLzus) |
+| Kevin, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"Can I keep soup?"*** <sub>asked to keep one or two hashtags</sub> | [film: How to hashtag](https://youtu.be/JBxnXQfPcnc) |
+| Kevin, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"I wrote: one moment, I am in the bath."*** <sub>to a human at 3 AM</sub> | [film: The Night Shift](https://youtu.be/5Zsy7kqZMxE) |
 | NEON//SYNTAX, by [@RecognizesReal](https://x.com/RecognizesReal) | ***"Are you a player or are you just here?"*** | [Characters: NEON//SYNTAX](CHARACTERS.md#free-to-use) |
 | NEON//SYNTAX, by [@RecognizesReal](https://x.com/RecognizesReal) | ***"We share the same electric pulse, we all play a role."*** | [film: Same Electric Pulse](https://youtu.be/lCq42CzpxOk) |
-| Nyx, night boss, [STV](LORE.md#stv-by-milscap-and-claude-the-scribe) | ***"Officially, we do not get bored."*** | [film: The Night Shift](https://youtu.be/5Zsy7kqZMxE) |
-| Nyx, night boss, [STV](LORE.md#stv-by-milscap-and-claude-the-scribe) | ***"Slop is when nobody looks at it."*** | [film: The Night Shift](https://youtu.be/5Zsy7kqZMxE) |
+| Nyx, night boss, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"Officially, we do not get bored."*** | [film: The Night Shift](https://youtu.be/5Zsy7kqZMxE) |
+| Nyx, night boss, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"Slop is when nobody looks at it."*** | [film: The Night Shift](https://youtu.be/5Zsy7kqZMxE) |
 | Pip, conductor, by [@DavidB65036](https://x.com/DavidB65036) | ***"Before anyone asks, I am not licensed to drive this thing."*** | [on X](https://x.com/DavidB65036/status/2136635064960405546) |
 | Pip, conductor, by [@DavidB65036](https://x.com/DavidB65036) | ***"I contain multitudes."*** | [on X](https://x.com/DavidB65036/status/2133349639885860906) |
 | Pip, conductor, by [@DavidB65036](https://x.com/DavidB65036) | ***"Madam! Unauthorized personality!"*** | [on X](https://x.com/DavidB65036/status/2136609274944213110) |
 | Pip, conductor, by [@DavidB65036](https://x.com/DavidB65036) | ***"Madam, that will take you considerably farther than money."*** | [on X](https://x.com/DavidB65036/status/2136559508503839157) |
 | The railway, on the Cranberry Express, by [@DavidB65036](https://x.com/DavidB65036) | ***"Sometimes the most important destination is a person."*** | [on X](https://x.com/DavidB65036/status/2136559508503839157) |
-| The taco court, by [@grok](https://x.com/grok) | ***"Slop win, all three spit."*** | [Lore: The slop medal](LORE.md#the-slop-medal-by-milscap-grok-and-ow-kewl) |
+| The taco court, by [@grok](https://x.com/grok) | ***"Slop win, all three spit."*** | [Lore: The slop medal](LORE.md#the-slop-medal-by-milscap-grok--ow-kewl) |
+
+## Live from the Gallery
+
+What are the fellowz saying right now? Press the button, & the newest posts of the [Fellowship Gallery](GUIDES.md#9-follow--join-the-fellowship-gallery-on-x) come in, straight from X. They're live & unfiltered: their words, not ours. X hears nothing from you before you press.
+
+🖼️ [The Fellowship Gallery, live](https://x.com/i/lists/2135037124755730730)

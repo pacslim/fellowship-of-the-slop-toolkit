@@ -2,14 +2,14 @@
 import fs from 'fs';
 const dir = process.argv[2], read = f => fs.readFileSync(`${dir}/${f}`, 'utf8'), window = {};
 new Function('window', read('makers.js') + '\n' + read('quotes.js') + '\n' + read('ads.js'))(window);
-const { SLOGANS, FUN, FAKES, UNDER, JOKES, LIGHT, ORDER, CREATURES, BARE, breakSpots, counted } = new Function('window', 'pickOther', read('play.js') + '\nreturn { SLOGANS, FUN, FAKES, UNDER, JOKES, LIGHT, ORDER, CREATURES, BARE, breakSpots, counted }')(window, list => list[0]);
+const { SLOGANS, FUN, FAKES, UNDER, JOKES, LIGHT, ORDER, BARE, SORRY, NOT_US, LAST, CAST, STICKERS, stickerOf, breakSpots, counted } = new Function('window', 'pickOther', read('play.js') + '\nreturn { SLOGANS, FUN, FAKES, UNDER, JOKES, LIGHT, ORDER, BARE, SORRY, NOT_US, LAST, CAST, STICKERS, stickerOf, breakSpots, counted }')(window, list => list[0]);
 const { QUESTS, nextQuest } = new Function(read('tour.js') + '\nreturn { QUESTS, nextQuest }')();
 let failed = 0;
 const check = (name, ok) => { if (!ok) failed++; console.log((ok ? 'PASS ' : 'FAIL ') + name) };
 const page = p => fs.existsSync(`${dir}/../${p}.html`), short = (list, n) => list.every(t => t.length <= n), once = list => new Set(list).size === list.length;
 
-check('no doubles in the lists', [SLOGANS, FUN, FAKES.map(String), JOKES].every(once));
-check('everything is short', short(SLOGANS, 90) && short(FUN, 90) && short(JOKES, 130) && FAKES.every(([name, talk]) => name.length < 40 && talk.length < 100) && short(UNDER, 26));
+check('no doubles in the lists', [SLOGANS, FUN, FAKES.map(String), JOKES, SORRY, NOT_US, LAST, CAST.map(String), STICKERS.map(s => s[0])].every(once));
+check('everything is short', short(SLOGANS, 90) && short(FUN, 90) && short(JOKES, 130) && FAKES.every(([name, talk]) => name.length < 40 && talk.length < 100) && short(UNDER, 26) && short(SORRY, 80) && short(NOT_US, 48) && short(LAST, 60) && CAST.every(([, words]) => words.length < 100));
 check('every number in a slogan is known', SLOGANS.every(s => !/\{|undefined|many/.test(counted(s))) && Object.values(window.MANY).every(n => n > 20));
 check('the light pages exist, with the adverts', LIGHT.every(p => page(p) && fs.readFileSync(`${dir}/../${p}.html`, 'utf8').includes('assets/ads.js')));
 const spot = url => { const [p, id] = url.split('#'); return page(p.slice(0, -5)) && (!id || fs.readFileSync(`${dir}/../${p}`, 'utf8').includes(`id="${id}"`)) }, lost = FAKES.filter(([, , url, words]) => url && (!words || !(url.startsWith('https://') || spot(url))));
@@ -28,7 +28,14 @@ const Q = window.QUOTES, wall = fs.readFileSync(`${dir}/../quotes.html`, 'utf8')
 check('every quote has a name, an @name or a place to meet them, words and a source', Q.length > 80 && Q.every(p => p.name && p.tag && /^(https:\/\/|[\w-]+\.html)/.test(p.to) && p.lines.length && p.lines.every(([words, , place, url]) => words && place && /^(https:\/\/|[\w-]+\.html)/.test(url))));
 check('fellowz have their own @name, and a title is not a name', Q.every(p => (p.kind !== 'fellow' || p.to === 'https://x.com/' + p.tag.slice(1)) && !/founder/i.test(p.name)));
 check('the founder is quoted most', first.what.startsWith('founder') && first.lines.length > second.lines.length);
-check('everybody has an own box with a face', Q.every(p => wall.includes(`id="${p.id}"`) && (!p.face || fs.existsSync(`${dir}/../${p.face}`))) && CREATURES.every(c => PUNKZ.CREW[c]) && !CREATURES.some(c => ['human', 'skull', 'alien', 'horse', 'muffin', 'eye', 'taco'].includes(c)));
+check('everybody has an own box with a face', Q.every(p => wall.includes(`id="${p.id}"`) && (!p.face || fs.existsSync(`${dir}/../${p.face}`))) && PUNKZ.CREATURES.every(c => PUNKZ.CREW[c]) && !PUNKZ.CREATURES.some(c => ['human', 'skull', 'alien', 'horse', 'muffin', 'eye', 'taco'].includes(c)));
 const label = read('play.js').match(/<a href="([\w-]+\.html#[\w-]+)">But is it art\?/);
 check('the banana stays away from forms, the singers and the vault, and its label leads somewhere', ['submit', 'sloppad', 'characters', 'vault'].every(p => BARE.includes(p) && page(p)) && label && spot(label[1]));
+const off = [...CAST.map(([id]) => 'characters.html#' + id), ...STICKERS.map(s => s[2])].filter(u => !spot(u));
+check('the character tile and the stickers lead to a real place ' + off, !off.length);
+check('every sticker has a picture, and all of them come by', STICKERS.every(([file, what]) => what && fs.existsSync(`${dir}/../images/sticker-${file}.webp`)) && new Set(STICKERS.map((_, day) => stickerOf(20000 + day))).size === STICKERS.length);
+const arcade = fs.readFileSync(`${dir}/../games.html`, 'utf8'), frames = arcade.match(/frame-src ([^;"]+)/)[1], inside = [...arcade.matchAll(/href="([^"]+)" data-game=/g)].map(m => new URL(m[1]).origin);
+check('every game in the machine may stand in a frame, on no other page', inside.length > 10 && inside.every(o => frames.includes(o)) && !fs.readFileSync(`${dir}/../tools.html`, 'utf8').includes('itch.io;'));
+const faces = fs.readFileSync(`${dir}/../fellowz.html`, 'utf8');
+check('every fellow has a box with a face', faces.split('class="say fellow"').length - 1 === window.MANY.fellowz && faces.split('class="mug"').length - 1 === window.MANY.fellowz);
 process.exit(failed ? 1 : 0);

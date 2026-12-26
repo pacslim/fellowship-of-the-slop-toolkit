@@ -8,7 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).parent
 # page: the headings whose tables are sorted, or None for every table
-TABLES = {"PROJECTS.md": None, "COLLABS.md": None, "TOOLS.md": None, "CHARACTERS.md": None, "IDEAS.md": None, "CREDITS.md": None, "WHO.md": None, "SURF.md": None, "QUOTES.md": None, "FELLOWZ.md": None,
+TABLES = {"PROJECTS.md": None, "COLLABS.md": None, "TOOLS.md": None, "CHARACTERS.md": None, "IDEAS.md": None, "CREDITS.md": None, "WHO.md": None, "SURF.md": None, "QUOTES.md": None, "FELLOWZ.md": None, "GAMES.md": None,
           "GUIDES.md": ["Our own hashtags", "Wider hashtags"], "VOLUNTEER.md": ["Other good causes for a spare computer"], "RESEARCH.md": ["Everything else we found out"]}
 BULLETS = {"IDEAS.md": ["Open: who wants to start?"]}
 SECTIONS = ["LORE.md"]
@@ -37,8 +37,9 @@ def order(name, text):
         i = max(i + 1, end)
     text = "\n".join(lines)
     if name in SECTIONS:
-        top, *parts = re.split(r"(?m)^(?=## )", text)
-        text = top + "\n\n".join(p.rstrip("\n") for p in sorted(parts, key=lambda p: key(p.split("\n")[0]))) + "\n"
+        # an old address, <a id="..."></a>, belongs to the title below it
+        top, *parts = re.split(r'(?m)(?<!</a>\n\n)(?<!</a>\n)^(?=(?:<a id="[^"]+"></a>\n+)*## )', text)
+        text = top + "\n\n".join(p.rstrip("\n") for p in sorted(parts, key=lambda p: key(re.search(r"(?m)^## .+", p)[0]))) + "\n"
     return text
 
 

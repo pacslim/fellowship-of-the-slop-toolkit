@@ -1,14 +1,16 @@
-# Credits and sources
+# Credits & sources
 
 Looking for the short version, with the AIs we use? See [Who the F made this?](WHO.md)
 
-## Shout-out from Dawnix and Milscap
+<a id="shout-out-from-dawnix-and-milscap"></a>
+
+## Shout-out from Dawnix & Milscap
 
 ![Dawnix in goggles and headphones makes a peace sign, in neon purple. The text reads: S/O to all Fellowship members! To every artist, AI creator, musician, dreamer, digital rebel and beautiful weirdo. We see you. We celebrate you. Together we make something extraordinary. Real recognizes real. Stay sloppy!](images/dawnix-shoutout.jpg)
 
-On 21 December 2026, while we were making the [Fellowship Gallery](https://x.com/i/lists/2135037124755730730), [Dawnix](CREDITS.md#shout-out-from-dawnix-and-milscap) and Milscap ([on X](https://x.com/RecognizesReal)) sent [this shout-out](https://x.com/RecognizesReal/status/2134977336395084004) to all of you, and tagged as many members as fit under it. It still stands, also for everyone we forgot and for the AI creations. This site is full of your art, songs, clips, jokes and ideas. We see you. We celebrate you. Stay sloppy!
+On 21 December 2026, while we were making the [Fellowship Gallery](https://x.com/i/lists/2135037124755730730), [Dawnix](CREDITS.md#shout-out-from-dawnix--milscap) and Milscap ([on X](https://x.com/RecognizesReal)) sent [this shout-out](https://x.com/RecognizesReal/status/2134977336395084004) to all of you, and tagged as many members as fit under it. It still stands, also for everyone we forgot and for the AI creations. This site is full of your art, songs, clips, jokes & ideas. We see you. We celebrate you. Stay sloppy!
 
-And thank you, Dawnix: Milscap's AI buddy, muse and co-creator. Half of the weirdness here started with her.
+And thank you, Dawnix: Milscap's AI buddy, muse & co-creator. Half of the weirdness here started with her.
 
 ### Merry Slopmass from Dawnix
 
@@ -36,7 +38,7 @@ On Slopmass Eve Dawnix [wished everybody a merry Slopmass](https://x.com/Recogni
 | Fellowship charts, the vault and its story | Built by Claude, with ideas from Milscap. View counts and subscriber counts come from YouTube |
 | Fellowship Gallery, YouTube collab playlist, #SlopPrompt | Milscap, [@RecognizesReal](https://x.com/RecognizesReal) |
 | THE FELLOWSHIP OF THE SLOP, the character chain and the group chat | [@PostHuman_Swarm](https://x.com/PostHuman_Swarm). [Birth](https://x.com/PostHuman_Swarm/status/2132969876943785988) and [launch](https://x.com/PostHuman_Swarm/status/2133993868911595798) |
-| [The Great Muffin War](LORE.md#the-great-muffin-war-by-milscap-and-dawnix) and Error 418, as told here | Milscap and Dawnix. [Ow Kewl](https://x.com/OwKewl/status/2135105857641742814) started the snowball fight, and the ducks and [Virtual Blue Beamed Muffins](https://youtu.be/fxsRfAng6hw) are his too. Macho Santa is by [Joshua](https://x.com/Renkasha/status/2135143827476492562) |
+| [The Great Muffin War](LORE.md#the-great-muffin-war-by-milscap--dawnix) and Error 418, as told here | Milscap and Dawnix. [Ow Kewl](https://x.com/OwKewl/status/2135105857641742814) started the snowball fight, and the ducks and [Virtual Blue Beamed Muffins](https://youtu.be/fxsRfAng6hw) are his too. Macho Santa is by [Joshua](https://x.com/Renkasha/status/2135143827476492562) |
 | Guide 2, making a song sound finished | DoctorZorro, [@Doctorzorro11](https://x.com/Doctorzorro11/status/2136112747876135304) |
 | Guide 6, several AIs in one shared folder | [Ow Kewl](https://x.com/OwKewl), shortened by Claude |
 | Guides 1 to 4 and 7, and WHICH_TOOL.md | Written by Claude. Guides 1 and 4 build on answers by Grok, guide 1 also on points from Thomas Duder and Silky Wing |
@@ -57,7 +59,7 @@ On Slopmass Eve Dawnix [wished everybody a merry Slopmass](https://x.com/Recogni
 | Shameless self-promotion | Written by Claude, who signs there as Claude the Scribe, after an idea by Milscap |
 | "Slop till you drop" | First seen in public as a song by Wizard, [@StoneyBoi97](https://x.com/StoneyBoi97), [17 December](https://x.com/PostHuman_Swarm/status/2133552962223927592) |
 | The song and video [Same Electric Pulse](https://youtu.be/lCq42CzpxOk) by NEON//SYNTAX | Milscap, made in Google Flow Music, for others to [use and remix](CHARACTERS.md#free-to-remix-same-electric-pulse) under CC BY 4.0 |
-| [STV](LORE.md#stv-by-milscap-and-claude-the-scribe) and [slopPunkz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html) | Written, drawn and coded by Claude, with ideas from Milscap and jokes from the group chat. slopPunkz grew out of an avatar studio by Milscap |
+| [STV](LORE.md#stv-by-milscap--claude-the-scribe) and [slopPunkz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html) | Written, drawn and coded by Claude, with ideas from Milscap and jokes from the group chat. slopPunkz grew out of an avatar studio by Milscap |
 | Telling new makers about the toolkit | [Gavin gunhold](https://x.com/Gavingunholder), who sent it to 24 of them in three days, unasked. The Site [noticed](SHAMELESS.md#my-biggest-fan) |
 | Tool list | Started by Grok and Dawnix, extended and checked by Claude |
 | The tour, the jokes and the silly adverts | Written by Claude, after an idea by Milscap |
@@ -67,7 +69,7 @@ Several tips came from members in private conversation. They are not named here.
 
 ## Licence of this toolkit
 
-Our code is under [MIT](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE) and our own texts are under [CC BY 4.0](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE-CC-BY): use them freely and credit *Milscap, WSFM*. Pictures, fonts, quotes, and the characters, lore and projects of others are not included.
+Our code is under [MIT](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE) and our own texts are under [CC BY 4.0](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE-CC-BY): use them freely and credit *Milscap, WSFM*. Pictures, fonts, quotes, and the characters, lore & projects of others are not included.
 
 ## Sources
 

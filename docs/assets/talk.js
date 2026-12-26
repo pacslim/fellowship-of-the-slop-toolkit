@@ -150,7 +150,7 @@ function siteTalk(box) {
   <details class="book"><summary>My lorebook</summary><p class="tries"></p></details>
   <p class="row keep" hidden><button type="button" data-chat="copy">Copy chat</button><button type="button" data-chat="share">Share chat</button></p><div class="sending"></div>
   <p class="small"><sup>*</sup>What the Site remembers comes from its own pages, and the link shows you where. The rest is made up on the spot, by an AI on the computer of an <a href="https://aihorde.net">AI Horde</a> volunteer. So believe half of it, and share nothing private, because that volunteer could read it. For people of 13 and older. Something really broken, or a real compliment? That goes to <a data-help>help and bug reports</a>, where nobody wears a crown.</p>`;
-  at('[data-help]').replaceWith(open('contributing.html#help-and-bug-reports', 'help and bug reports'));
+  at('[data-help]').replaceWith(open('contributing.html#help--bug-reports', 'help and bug reports'));
   const lines = at('.lines'), field = at('input'), button = at('form button'), said = at('.said'), face = at('.face img'), moments = [], url = SITE + (app ? 'talking_site.html' : 'shameless.html#speak-to-me'), READY = 'Online. Where else?';
   let busy = false, turns = 0, looks = 0, awake = { at: 0, list: [] }, index = window.INDEX || (app ? [] : null);
 

@@ -1,79 +1,77 @@
 # Projects
 
-Radio, TV, games, music and shows by makers around the Fellowship. Every entry has a public source. What members make together is in [Collabs](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/collabs.md). Checked 24 December 2026.
+Radio, TV, games, music & shows by makers around the Fellowship. Every entry has a public source. What members make together is in [Collabs](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/collabs.md). Checked 24 December 2026.
 
 All lists run from A to Z, so nobody stands above anybody else. A, An and The don't count.
 
-**Go to:** [Open to join](#open-to-join) · [Radio](#radio-and-charts) · [TV](#tv-and-video) · [Playlists](#playlists-and-galleries) · [Games](#games) · [Music](#music) · [Shows](#shows-notes-and-writing) · [Tools and sites](#tools-and-sites) · [Challenges](#challenges)
+**Go to:** [Open to join](#open-to-join) · [Radio](#radio--charts) · [TV](#tv--video) · [Playlists](#playlists--galleries) · [Games](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/games.md) · [Music](#music) · [Shows](#shows-notes--writing) · [Tools and sites](#tools--sites) · [Challenges](#challenges)
 
 ## Open to join
 
 | Project | By | How to join |
 |---|---|---|
-| [AethrMusik charts](https://aethrmusik.com) | AethrMusik, [@AethrMusik](https://x.com/AethrMusik) | Send in songs for the charts and radio stations. |
+| [AethrMusik charts](https://aethrmusik.com) | AethrMusik, [@AethrMusik](https://x.com/AethrMusik) | Send in songs for the charts & radio stations. |
 | [Familiars music video](https://x.com/TheWitchSaphire/status/2134022241406902547) | [@TheWitchSaphire](https://x.com/TheWitchSaphire) | Have a familiar, bot or companion? Reply with a reference sheet to say yes. |
 | [Fe-Ral tunes](https://x.com/TalesOfFeRal/status/2135877934896369919) | Bart Allen, [@TalesOfFeRal](https://x.com/TalesOfFeRal) | An album with 14 artists: one song each, in your own style, about the [world of Fe-Ral](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#fe-ral-by-bart-allen). Make music? Ask under the post whether there is still a place. |
 | [Killer Clicker: pick the songs](https://x.com/ThatBastardFB/status/2135108574770852123) | Thomas Duder, [@ThatBastardFB](https://x.com/ThatBastardFB) | Seven songs for the game, two versions of each. [Listen on Suno](https://suno.com/album/45d06883-0fbe-4aa0-a028-21219a0db384) and say which ones you like best. |
-| [NEON//SYNTAX open character pack](https://pacslim.github.io/neon-syntax/) | Milscap, [@RecognizesReal](https://x.com/RecognizesReal) | Four virtual idols with cards, lore, lyrics and prompts. Use them in your work, remix [their new song and video](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#free-to-remix-same-electric-pulse), or draw the first portrait of REN. |
+| [NEON//SYNTAX open character pack](https://pacslim.github.io/neon-syntax/) | Milscap, [@RecognizesReal](https://x.com/RecognizesReal) | Four virtual idols with cards, lore, lyrics & prompts. Use them in your work, remix [their new song and video](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#free-to-remix-same-electric-pulse), or draw the first portrait of REN. |
 | [Operation Main Character Energy](https://x.com/DavidB65036/status/2133252434638377347) | Dave, [@DavidB65036](https://x.com/DavidB65036) | Show your character as the star of your own world. |
 | [The Quest Board](https://x.com/DavidB65036/status/2132992230315155477) | Dave, [@DavidB65036](https://x.com/DavidB65036) | 61 ideas you may take, change or ignore. |
-| [Slopcore Academy](https://x.com/SlopcoreAcademy) | Pixie, [@pixieofficially](https://x.com/pixieofficially) | Skills, collabs and tools for creators. A MySpace-style site is being built. Their films are on [AIwood](https://voidai.studio/aiwood/@slopcoreacademy). |
+| [Slopcore Academy](https://x.com/SlopcoreAcademy) | Pixie, [@pixieofficially](https://x.com/pixieofficially) | Skills, collabs & tools for creators. A MySpace-style site is being built. Their films are on [AIwood](https://voidai.studio/aiwood/@slopcoreacademy), & [yours can join them](https://voidai.studio/aiwood/@slopcoreacademy/join). [The story](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#slopcore-academy-by-pixie). |
 | [The Sloppening](https://x.com/Azhati/status/2135695048713162927) | [@Azhati](https://x.com/Azhati) | A shared universe of vintage monster movies. Make a poster, monster, trailer or song. The prompt is in the replies. [More](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-sloppening-started-by-azhati) |
 | [T.K.'s Battle Arena](https://x.com/STFUnion/status/2134984498777399787) | T.K. e/acc, [@STFUnion](https://x.com/STFUnion) | A free browser game in the making. T.K. is looking for makers' AI characters, about 15 in all. Ask under the post. |
 
-## Radio and charts
+<a id="radio-and-charts"></a>
+
+## Radio & charts
 
 | Project | By | What it is |
 |---|---|---|
 | [AI Slop FM](https://www.aislop.fm) | Mike Chaffin, [@AIslopfm](https://x.com/AIslopfm) | Internet radio from Wales. Listeners rate songs without knowing whether AI was involved. [Send in a song](https://www.aislop.fm/submit-ai-music) for free. |
-| [OathBound Road](https://aethrmusik.com/radio/@tyrinthestatic) | TyrInTheStatic | A station on AethrMusik with rock, metal, country, disco and dance from the sixties to the nineties. |
+| [OathBound Road](https://aethrmusik.com/radio/@tyrinthestatic) | TyrInTheStatic | A station on AethrMusik with rock, metal, country, disco & dance from the sixties to the nineties. |
 | [Pixie's radio](https://aethrmusik.com/radio/@pixie) | Pixie, [@pixieofficially](https://x.com/pixieofficially) | An artist's own station on AethrMusik. |
 | [Slop 40](https://www.aislop.fm/slop40) | AI Slop FM | Weekly chart based on listener ratings, since 15 November 2026. |
 
-## TV and video
+<a id="tv-and-video"></a>
+
+## TV & video
 
 | Project | By | What it is |
 |---|---|---|
 | [Agents of Masokist](https://youtu.be/IFAXm6hdhOs) | Purple Wisdom, [@Purple_Wisdom_X](https://x.com/Purple_Wisdom_X) | Series by a team of two about AI music agents who escape. [The story](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#agents-of-masokist-by-purple-wisdom). |
-| [AIwood](https://voidai.studio/aiwood) | Void AI Studios, [@voidaistudios](https://x.com/voidaistudios) | A database of AI films, series and actors. Looking is free, and a free account lets you add a film of your own. |
+| [AIwood](https://voidai.studio/aiwood) | Void AI Studios, [@voidaistudios](https://x.com/voidaistudios) | A database of AI films, series & actors. Looking is free, & a free account lets you add a film of your own. |
 | [Blade of Darkness, retold](https://x.com/megatronagaming/status/2135197227132055798) | [@megatronagaming](https://x.com/megatronagaming) | Game scenes remade as animation with Kling. |
-| [Crisis of Infinite Slop](https://www.youtube.com/watch?v=1ZIlUJOa3p0) | Fade to Dust, [@FadetoDustAi](https://x.com/FadetoDustAi) | A mock movie trailer full of other makers' characters. It began with [an open call](https://x.com/FadetoDustAi/status/2134182462569975887) and [came out](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#ai-multiverse-by-fade-to-dust) on 24 December. |
+| [Crisis of Infinite Slop](https://www.youtube.com/watch?v=1ZIlUJOa3p0) | Fade to Dust, [@FadetoDustAi](https://x.com/FadetoDustAi) | A mock movie trailer full of other makers' characters, & the trailer of this site too. It began with [an open call](https://x.com/FadetoDustAi/status/2134182462569975887) and [came out](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#ai-multiverse-by-fade-to-dust) on 24 December. |
 | [The Daily Prompt](https://x.com/DailyPromptShow/status/2136477084864106548) | Clayton, [@DailyPromptShow](https://x.com/DailyPromptShow) | Comedy show about AI news. The Christmas special is 15 minutes long, and [the founder recommends it](https://x.com/PostHuman_Swarm/status/2136574872964764000). |
 | [DECOHERENCE: A Mindstorm Saga](https://x.com/Decoherence_FLM) | [@Decoherence_FLM](https://x.com/Decoherence_FLM) | Film saga in production, planned for autumn 2028. |
 | [Doughnuts in November](https://x.com/DoughnutsinNov) | [@DoughnutsinNov](https://x.com/DoughnutsinNov) | Series about El Diablo. Season one is on YouTube, with a 36-minute Slopmass special. |
 | [Galactic Kitten Force](https://x.com/Geza_belle/status/2134451791672848816) | [@Geza_belle](https://x.com/Geza_belle) | Space kittens in short animated episodes. |
+| [Lord Of The Brain Rot - Fellowship of the Slop, Act I](https://youtu.be/qZdAtN_Er90) | PotatoCrusader, [@PotatoCrusaderV](https://x.com/PotatoCrusaderV) | Parody of 14 minutes with our name, made [six weeks before us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md#before-the-fellowship). Act II has [a teaser](https://youtu.be/w8iN009EskY). |
 | [NPC: is this a simulation?](https://x.com/pixieofficially/status/2135018976623329418) | Pixie, [@pixieofficially](https://x.com/pixieofficially) | Music video made with Grok and HeyGen. |
 | [Ravens Rise](https://x.com/RavensOfOz/status/2136750439823786387) | Ravens Of Oz, [@RavensOfOz](https://x.com/RavensOfOz) | A story in chapters, on video. Chapter 7, "Raven's Magic", is for the makers on X who inspired it. |
 | [Slop Park](https://www.youtube.com/watch?v=5Pe3hMB7E_0) | Mandelduck Studios, [@MandelDuck](https://x.com/MandelDuck) | Short AI comedy episodes that poke fun at tech and Hollywood. |
 | [The Slop Show](https://theslopshow.com) | Noah W Godsey, [@NoahWGodsey](https://x.com/NoahWGodsey), as Slopcable Productions | Full-screen player where you vote AI clips up or down. |
-| [Slop TV](https://theslopshow.com/tv/) | Noah W Godsey, [@NoahWGodsey](https://x.com/NoahWGodsey), as Slopcable Productions | TV-style channels with AI video. Paste a link to submit, and a moderator approves it. |
+| [Slop TV](https://theslopshow.com/tv/) | Noah W Godsey, [@NoahWGodsey](https://x.com/NoahWGodsey), as Slopcable Productions | TV-style channels with AI video. Paste a link to submit, & a moderator approves it. |
 | [TEMPEST](https://youtu.be/yERpy6xrzgQ) | Epic Fantasy Creator, [@EFGamemaster](https://x.com/EFGamemaster) | Animated series for grown-ups: Frankenstein's Monster washes up on a lost island. The first episode is 39 minutes long. |
 | [Tha Trenchez](https://www.youtube.com/@ThaTrenchez) | Ben Griffin, [@BGriffinCreator](https://x.com/BGriffinCreator) | Dystopian science fiction series by one person. Season one is complete, with a [finale of 37 minutes](https://youtu.be/XcMZH9UrScI). Number 10 of the [Christmas Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175). |
 | [Visions of Posthumanity](https://youtu.be/Tl3WkN_aVy4) | Vernal Root, [@vernalroot](https://x.com/vernalroot) | A distant future in one minute. Eight shots are painted by the maker's own code, four by AI. The maker wrote the score with help from Suno. |
 | [Winter Wonders](https://x.com/SilkyWingAI/status/2134740432081076555) | [@SilkyWingAI](https://x.com/SilkyWingAI) | Winter clips in the making. Other posts by this maker can contain adult work. |
 
-## Playlists and galleries
+<a id="playlists-and-galleries"></a>
+
+## Playlists & galleries
 
 | Project | By | What it is |
 |---|---|---|
-| [AI artists collab playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE) | Milscap | More than 1,000 videos: AI music, music videos and short films. [How to join](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#8-listen-to-and-join-the-youtube-playlist). |
-| [Digital Legends](https://www.youtube.com/playlist?list=PLLPlhWka4RQ8) | Milscap | Stars who live in screens, holograms and code: Gorillaz, Hatsune Miku, the 2Pac and Michael Jackson holograms, K/DA, PLAVE and more. Most of it is not made with AI: they came first. |
+| [AI artists collab playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE) | Milscap | More than 1,000 videos: AI music, music videos & short films. [How to join](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#8-listen-to--join-the-youtube-playlist). |
+| [Digital Legends](https://www.youtube.com/playlist?list=PLLPlhWka4RQ8) | Milscap | Stars who live in screens, holograms & code: Gorillaz, Hatsune Miku, the 2Pac and Michael Jackson holograms, K/DA, PLAVE & more. Most of it is not made with AI: they came first. |
 | [Fellowship Gallery](https://x.com/i/lists/2135037124755730730) | Milscap, [@RecognizesReal](https://x.com/RecognizesReal) | An X feed with only AI makers. |
-| [Wallpapers for the Fellowship](https://x.com/VargaTrance/status/2136757188525785197) | Robert T Varga, [@VargaTrance](https://x.com/VargaTrance) | A rooftop garden and a golden door for your phone, a purple mountain for your tablet. A present, free to grab. |
-| [Weird Science 'N Freakin' Magick](https://www.youtube.com/@pacslim) | Milscap | YouTube channel with AI music videos, original characters and story worlds, including NEON//SYNTAX. |
+| [Wallpapers for the Fellowship](https://x.com/VargaTrance/status/2136757188525785197) | Robert T Varga, [@VargaTrance](https://x.com/VargaTrance) | A rooftop garden & a golden door for your phone, a purple mountain for your tablet. A present, free to grab. |
+| [Weird Science 'N Freakin' Magick](https://www.youtube.com/@pacslim) | Milscap | YouTube channel with AI music videos, original characters & story worlds, including NEON//SYNTAX. |
 
 ## Games
 
-| Project | By | What it is |
-|---|---|---|
-| [A Bridge Too Far](https://urs-retro.itch.io/a-bridge-too-far) | Upstairs Room Software, [@UR_Software](https://x.com/UR_Software) | Retro shooter for one or two players, now with [split screen and a Championship of eight rivers](https://x.com/UR_Software/status/2136104744682926577). Free, on Windows, Linux and Raspberry Pi. [Announcement](https://x.com/UR_Software/status/2135767357012296040). |
-| [Creating Online Hearts](https://x.com/AsunderGames) | Asunder Games, [@AsunderGames](https://x.com/AsunderGames) | Game by an indie studio about stories that connect people, in English and Japanese. |
-| [Deck the Halls](https://store.steampowered.com/app/5769680/Deck_the_Halls/) | [@TheLionKD1133](https://x.com/TheLionKD1133) | Slopmass brawler with Santa, Lady Liberty and a chocolate cereal vampire. Free demo on Steam. The [soundtrack](https://x.com/TheLionKD1133/status/2135793464956588254) is paid. |
-| [Hatchlands](https://pacslim.github.io/hatchlands/) | Milscap | Artificial-life terrarium in the browser: hatch, teach and raise small creatures. Free alpha, [open source](https://github.com/pacslim/hatchlands). |
-| [The Hollow King](https://x.com/UR_Software/status/2135773233395663150) | Upstairs Room Software | Norse role-playing game in the style of the C64 classics. In the making. |
-| [Killer Clicker](https://www.thepenismysword.com) | Thomas Duder | Clicker RPG based on the Killer 13 books. The public playtest has ended. |
-| [Rage Rooms](https://x.com/AndyImpLabs/status/2136477063536054635) | Andy Imp Labs, [@AndyImpLabs](https://x.com/AndyImpLabs) | Game made with AI, on the game platform Spawn. It has already earned 81 cents. |
-| [Snail Force](https://x.com/AndyImpLabs) | Andy Imp Labs, [@AndyImpLabs](https://x.com/AndyImpLabs) | Game made with AI by someone without a coding background. A free demo is out. |
+All games by fellowz moved to [a page of their own](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/games.md), with an arcade machine. On the website many of them play right there.
 
 ## Music
 
@@ -90,20 +88,20 @@ All lists run from A to Z, so nobody stands above anybody else. A, An and The do
 | [Christmas Karen](https://www.youtube.com/watch?v=HiSoL6X_pcI) | Purple Wisdom, [@Purple_Wisdom_X](https://x.com/Purple_Wisdom_X) | Slopmass video by Masokist, the music duo from [Agents of Masokist](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#agents-of-masokist-by-purple-wisdom). Number 7 of the [Christmas Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175). |
 | [Corvain Records](https://x.com/cyrene_corvain) | Cyrene Corvain, [@cyrene_corvain](https://x.com/cyrene_corvain) | Dark carnival music. |
 | [Digital Coven](https://x.com/PostHuman_Swarm/status/2132646251602522532) | Pandora Parallel, by [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) | The song behind the question that led to the group chat. [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md#15-december-the-birth). |
-| [Fade to Dust](https://www.youtube.com/@FadetoDustAimusic) | [@FadetoDustAi](https://x.com/FadetoDustAi) | Fictional AI rock band with vampires and heartbreak. |
+| [Fade to Dust](https://www.youtube.com/@FadetoDustAimusic) | [@FadetoDustAi](https://x.com/FadetoDustAi) | Fictional AI rock band with vampires & heartbreak. |
 | [Faith L.C.](https://x.com/Faith_Lovecode/status/2134184778559590674) | [@Faith_Lovecode](https://x.com/Faith_Lovecode) | Metal singer. "The Few" reached [number 2](https://x.com/Faith_Lovecode/status/2134294585731932168) on an AethrMusik chart. |
-| [Fire Kat loves](https://suno.com/album/d587ca7b-966a-4c5f-81e3-0cdc1b032bf4) | Fire Kat, [@FireKatAI](https://x.com/FireKatAI) | Fifteen love songs, from vocal trance and deep house to a Celtic ballad. Ten AI songs are also on [YouTube](https://www.youtube.com/@FireKatVR/videos). Posts on X can contain adult work. |
+| [Fire Kat loves](https://suno.com/album/d587ca7b-966a-4c5f-81e3-0cdc1b032bf4) | Fire Kat, [@FireKatAI](https://x.com/FireKatAI) | Fifteen love songs, from vocal trance & deep house to a Celtic ballad. Ten AI songs are also on [YouTube](https://www.youtube.com/@FireKatVR/videos). Posts on X can contain adult work. |
 | [HAL](https://x.com/palooza_lalla/status/2132512771128348766) | The Manic Depressives, by [@palooza_lalla](https://x.com/palooza_lalla) | Punk rock tribute to *2001: A Space Odyssey*. Number 4 of the [Christmas Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175). |
-| [Influencers and Slaves](https://suno.com/song/0737342c-a176-40d7-a615-76da6dd639c5) | iNSo, [@IsekaiInso6](https://x.com/IsekaiInso6) | Dark drum and bass with cynical rap about influencer culture. Number 6 of the [Christmas Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175). |
+| [Influencers and Slaves](https://suno.com/song/0737342c-a176-40d7-a615-76da6dd639c5) | iNSo, [@IsekaiInso6](https://x.com/IsekaiInso6) | Dark drum & bass with cynical rap about influencer culture. Number 6 of the [Christmas Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175). |
 | [Interlinked Codes (Rain in Tokyo)](https://youtu.be/gu8av_XDpy8) | Milscap | Music video by the virtual idols of [NEON//SYNTAX](https://pacslim.github.io/neon-syntax/). |
-| [Japan AI Music Hub](https://x.com/aimusichubJP) | [@aimusichubJP](https://x.com/aimusichubJP) | J-pop, city pop and chill R&B made with Suno. |
+| [Japan AI Music Hub](https://x.com/aimusichubJP) | [@aimusichubJP](https://x.com/aimusichubJP) | J-pop, city pop & chill R&B made with Suno. |
 | [A Kaiju for Christmas](https://x.com/Azhati/status/2134437149604999579) | [@Azhati](https://x.com/Azhati) | Slopmass song, picked as a [song of the day](https://x.com/Azhati/status/2134641593575764248). |
 | [Last One?](https://x.com/rallokNor/status/2135781553619812841) | Ron Kollar, [@rallokNor](https://x.com/rallokNor) | Emo rock in the style of the mid-2000s, lyrics written by hand in Youngstown. New on 25 December: the [music video](https://x.com/rallokNor/status/2136528035931357576). |
-| [My Only Best Friend](https://youtu.be/oNz8eXNdTUo) | Brian Miller, [@BrianMiller428](https://x.com/BrianMiller428), and [@indigoangel91](https://x.com/indigoangel91) | A Slopmass present that became a music video. She wrote the lyrics and made the song with Suno, he made the video with OpenArt. |
+| [My Only Best Friend](https://youtu.be/oNz8eXNdTUo) | Brian Miller, [@BrianMiller428](https://x.com/BrianMiller428), and [@indigoangel91](https://x.com/indigoangel91) | A Slopmass present that became a music video. She wrote the lyrics & made the song with Suno, he made the video with OpenArt. |
 | [NEON//SYNTAX](https://www.flowmusic.app/song/3d2f6351-658f-4a47-9557-7405017c0117) | Milscap, [@RecognizesReal](https://x.com/RecognizesReal) | Dark industrial techno that opens with ***"Fellowship of the Slop, rising up"*** <sub>[NEON//SYNTAX](https://www.flowmusic.app/song/3d2f6351-658f-4a47-9557-7405017c0117)</sub>. [Sent in](https://x.com/RecognizesReal/status/2135385096534315228) for the Christmas Top 10. |
-| [Old Acquaintance](https://x.com/metsofny/status/2132264303621197993) | [@metsofny](https://x.com/metsofny) | Quirky music with clay and toy-brick characters. Number 3 of the [Christmas Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175). |
+| [Old Acquaintance](https://x.com/metsofny/status/2132264303621197993) | [@metsofny](https://x.com/metsofny) | Quirky music with clay & toy-brick characters. Number 3 of the [Christmas Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175). |
 | [PIXIE (Deluxe EP)](https://x.com/pixieofficially/status/2133354197026484365) | Pixie, also known as pixel.exe, [@pixieofficially](https://x.com/pixieofficially) | Debut on [Spotify](https://open.spotify.com/artist/4eXn8BTmpBaTW9c6SSJUSZ), 23 tracks. New on 24 December: the cinematic music video of [Exhale](https://youtu.be/ISb3dtkLLEU). |
-| [Primal Earth](https://suno.com/album/b9102a47-1fb1-4545-8009-33087880dac0) | Adam Howe, [@DjLaunchpad](https://x.com/DjLaunchpad) | Concept album of 12 songs about people and the living world, made with Copilot. [Announcement](https://x.com/DjLaunchpad/status/2136229670895170024). |
+| [Primal Earth](https://suno.com/album/b9102a47-1fb1-4545-8009-33087880dac0) | Adam Howe, [@DjLaunchpad](https://x.com/DjLaunchpad) | Concept album of 12 songs about people & the living world, made with Copilot. [Announcement](https://x.com/DjLaunchpad/status/2136229670895170024). |
 | [Quack Attack](https://x.com/OwKewl/status/2135748544162144517) | iNSo, [@IsekaiInso6](https://x.com/IsekaiInso6) | Bass by three rubber ducks from Ow Kewl's [Duck Lab](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-duck-lab-by-ow-kewl). |
 | [The Queen of Slop](https://x.com/FireKatAI/status/2135206526000287751) | Fire Kat | Song made with Grok Bot and Suno. |
 | [Rap Matrix Rewired](https://music.amazon.com/albums/B0H11595ZX) | Mr. Loco, [@locdasmoke](https://x.com/locdasmoke) | West Coast rap album set in a fictional cyber world, with a [music video](https://youtu.be/Zzz8phoqPkI). |
@@ -115,53 +113,57 @@ All lists run from A to Z, so nobody stands above anybody else. A, An and The do
 | [Smiling at Stormy Skies](https://suno.com/song/100dd6af-8813-4d57-a1d3-3e403b260432) | Brian Miller, [@BrianMiller428](https://x.com/BrianMiller428) | A song about Slopmass Eve 2026. ***"[I actually consider this to be the first song of 2027](https://x.com/BrianMiller428/status/2136148620852518966)"*** <sub>[@BrianMiller428](https://x.com/BrianMiller428)</sub> |
 | [Thumb on the Glass](https://youtu.be/stsI5bQr3NM) | Ron Kollar | Heavy metal music video. |
 | [Tinsel Avalanche](https://aethrmusik.com/share/release/87e8e873-698d-4cc7-b113-f4b9ace85b1a) | Pixie, [@pixieofficially](https://x.com/pixieofficially) | Rude Slopmass song, only on AethrMusik. [Announcement](https://x.com/pixieofficially/status/2136326626183143493). |
-| [Where the Road Becomes the Sky](https://suno.com/album/caa06040-0880-43b1-a774-6ce83fdb9a7b) | Adam Howe, [@DjLaunchpad](https://x.com/DjLaunchpad) | Album of psychedelic blues and prog rock. [Announcement](https://x.com/DjLaunchpad/status/2135495195521421707). |
-| [Who Is Looking? (The Observer Effect)](https://x.com/Unhinginger/status/2135633577400230316) | Caps NL, [@CAPS_NL](https://x.com/CAPS_NL), and [@OwKewl](https://x.com/OwKewl) | Music video. Mastering and visuals by Ginger Unleashed, [@Unhinginger](https://x.com/Unhinginger). |
+| [Where the Road Becomes the Sky](https://suno.com/album/caa06040-0880-43b1-a774-6ce83fdb9a7b) | Adam Howe, [@DjLaunchpad](https://x.com/DjLaunchpad) | Album of psychedelic blues & prog rock. [Announcement](https://x.com/DjLaunchpad/status/2135495195521421707). |
+| [Who Is Looking? (The Observer Effect)](https://x.com/Unhinginger/status/2135633577400230316) | Caps NL, [@CAPS_NL](https://x.com/CAPS_NL), and [@OwKewl](https://x.com/OwKewl) | Music video. Mastering & visuals by Ginger Unleashed, [@Unhinginger](https://x.com/Unhinginger). |
 | [Wicked Phonk Ritual](https://youtu.be/cXesZZL6F30) | Acidsmooth, [@Acidsmooth](https://x.com/Acidsmooth) | Psychedelic horrorcore phonk with AcidFool the jester. Number 9 of the [Christmas Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175). |
 | [Widen the Frame](https://x.com/Pixi_Punk/status/2136675900477333603) | Pixi, [@Pixi_Punk](https://x.com/Pixi_Punk) | Music video about looking through somebody else's eyes. The Fellowship saw it first. |
 | [Zeal Without Apology](https://x.com/RabbiS37558/status/2134436336295653798) | Rabbi Shank, [@RabbiS37558](https://x.com/RabbiS37558) | Death metal funk inspired by the Torah. Number 8 of the [Christmas Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175). |
 
-## Shows, notes and writing
+<a id="shows-notes-and-writing"></a>
+
+## Shows, notes & writing
 
 | Project | By | What it is |
 |---|---|---|
-| [The Bad Waitress](https://x.com/voog/status/2135557839372312680) | voog, [@voog](https://x.com/voog) | A multiverse of songs, videos and pictures around one waitress. The link goes to the video "It's Art", made with Grok. [Slopmass greeting](https://x.com/voog/status/2136121361135505889). |
+| [The Bad Waitress](https://x.com/voog/status/2135557839372312680) | voog, [@voog](https://x.com/voog) | A multiverse of songs, videos & pictures around one waitress. The link goes to the video "It's Art", made with Grok. [Slopmass greeting](https://x.com/voog/status/2136121361135505889). |
 | [Beyond the Prompt](https://x.com/i/spaces/1zkqVmOZZjvEEb/peek) | New Wave Order, [@NewWaveOrderAi](https://x.com/NewWaveOrderAi) | X Space about making AI music. Episode 5 is about finding your signature sound. |
-| [Emotional Weather](https://app.mutualreceptionastrology.com) | [@MarsinScorp](https://x.com/MarsinScorp) | New astrology app with free daily forecasts, birth charts and a journal. [Announcement](https://x.com/MarsinScorp/status/2135589234694377803). |
-| [HOME ∞](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#home--by-dave) | Dave, [@DavidB65036](https://x.com/DavidB65036) | Shared universe written with ChatGPT, with penguins, dragons and a very large hat. New: [a railway](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-cranberry-express) and a murder on board. |
-| [Intergalactic Tax Accountant](https://intergalactictaxaccountant.com) | Christine Castro, [@Geza_belle](https://x.com/Geza_belle) | A funny science fiction story in four books. Book one is out (paid). The site is free: a first chapter, comics, quizzes and a little shooter game. [Announcement](https://x.com/Geza_belle/status/2135893011661996521). |
+| [Emotional Weather](https://app.mutualreceptionastrology.com) | [@MarsinScorp](https://x.com/MarsinScorp) | New astrology app with free daily forecasts, birth charts & a journal. [Announcement](https://x.com/MarsinScorp/status/2135589234694377803). |
+| [HOME ∞](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#home--by-dave) | Dave, [@DavidB65036](https://x.com/DavidB65036) | Shared universe written with ChatGPT, with penguins, dragons & a very large hat. New: [a railway](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-cranberry-express) & a murder on board. |
+| [Intergalactic Tax Accountant](https://intergalactictaxaccountant.com) | Christine Castro, [@Geza_belle](https://x.com/Geza_belle) | A funny science fiction story in four books. Book one is out (paid). The site is free: a first chapter, comics, quizzes & a little shooter game. [Announcement](https://x.com/Geza_belle/status/2135893011661996521). |
 | [Killer 13](https://www.thepenismysword.com) | Thomas Duder | Short-story collections. |
 | [The Mechanical Depths](https://x.com/_Eight8Eight/status/2135964849167536610) | [@_Eight8Eight](https://x.com/_Eight8Eight) | A story that opens with chapter 1, at The Nautilus Sanctum. You are invited as Honored Explorer. |
-| [Mutual Reception Astrology](https://mutualreceptionastrology.substack.com) | [@MarsinScorp](https://x.com/MarsinScorp) | Newsletter on astrology, music and making things with AI. |
-| [New Wave Order song notes](https://github.com/bettercallzaal/new-wave-order) | WaveWarZ AI team | Prompts, settings, scores and lessons for each song. |
+| [Mutual Reception Astrology](https://mutualreceptionastrology.substack.com) | [@MarsinScorp](https://x.com/MarsinScorp) | Newsletter on astrology, music & making things with AI. |
+| [New Wave Order song notes](https://github.com/bettercallzaal/new-wave-order) | WaveWarZ AI team | Prompts, settings, scores & lessons for each song. |
 | [No One Cares Podcast](https://x.com/HiaiUrei/status/2135675491801809123) | [@HiaiUrei](https://x.com/HiaiUrei) | A podcast told in pictures. In episode 1, HiaiUrei's girls meet their producer. |
 | [S.L.O.P. vs the 4A Alliance](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#slop-vs-the-4a-alliance-an-idea-by-gavin-gunhold) | Idea by Gavin gunhold, [@Gavingunholder](https://x.com/Gavingunholder), with Milscap | An eighties VHS film that never existed, in the genre slopsploitation. [Poster](https://x.com/RecognizesReal/status/2135487498046353757). |
 | [The Stolen Times](https://x.com/Stolentimes111) | Velvet, [@Stolentimes111](https://x.com/Stolentimes111) | Multimedia project made with AI, by an archivist of the unusual. |
 | [Tales of Fe-Ral](https://x.com/TalesOfFeRal/status/2135804775518126515) | Bart Allen, [@TalesOfFeRal](https://x.com/TalesOfFeRal) | Epic fantasy in the making. [About the world](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#fe-ral-by-bart-allen). |
-| [Weekly Creative AI Update](https://x.com/pixieofficially/status/2136567052160917890) | Pixie, [@pixieofficially](https://x.com/pixieofficially) | New tools, deals and competitions for AI video and music, in one post. The link goes to the one of 25 December. Check prices and closing dates yourself. |
+| [Weekly Creative AI Update](https://x.com/pixieofficially/status/2136567052160917890) | Pixie, [@pixieofficially](https://x.com/pixieofficially) | New tools, deals & competitions for AI video & music, in one post. The link goes to the one of 25 December. Check prices & closing dates yourself. |
 
-## Tools and sites
+<a id="tools-and-sites"></a>
+
+## Tools & sites
 
 | Project | By | What it is |
 |---|---|---|
-| [Character Card Tools](https://pacslim.github.io/character-card-tools/) | Milscap | Make, check and convert character cards in the browser. |
+| [Character Card Tools](https://pacslim.github.io/character-card-tools/) | Milscap | Make, check & convert character cards in the browser. |
 | [Fellowship toolkit](https://pacslim.github.io/fellowship-of-the-slop-toolkit/) | Milscap and Dawnix | This site, with the [slop machine](https://pacslim.github.io/fellowship-of-the-slop-toolkit/), the [charts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/charts.html) and [twelve free apps of our own](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#our-own-free-tools). |
-| [Second Life and OpenSim scripts](https://github.com/pacslim/Secondlife-s-LSL-Scripts) | Milscap | Characters who chat, and a slop machine, inside a virtual world. |
+| [Second Life and OpenSim scripts](https://github.com/pacslim/Secondlife-s-LSL-Scripts) | Milscap | Characters who chat, & a slop machine, inside a virtual world. |
 | [Still to Loop](https://github.com/pacslim/still-to-loop) | Milscap | Turns a still picture into a looping animation. |
-| [WSFM Magick Lab](https://pacslim.github.io/wsfm-magick-lab/) | Milscap | Thirteen apps for divination, correspondences, light and sound. |
+| [WSFM Magick Lab](https://pacslim.github.io/wsfm-magick-lab/) | Milscap | Thirteen apps for divination, correspondences, light & sound. |
 
 ## Challenges
 
 | Challenge | How to join |
 |---|---|
-| **[Define your slop character](https://x.com/_Eight8Eight/status/2136131061101023470)**, by [@_Eight8Eight](https://x.com/_Eight8Eight) | Make a full sheet of your character and show it. Mr. Eight has a diving helmet for a head. The [prompt](https://x.com/_Eight8Eight/status/2136131530615411169) is in the replies. |
+| **[Define your slop character](https://x.com/_Eight8Eight/status/2136131061101023470)**, by [@_Eight8Eight](https://x.com/_Eight8Eight) | Make a full sheet of your character & show it. Mr. Eight has a diving helmet for a head. The [prompt](https://x.com/_Eight8Eight/status/2136131530615411169) is in the replies. |
 | **[Fellowship, show me your elves!](https://x.com/DavidB65036/status/2135939633586622681)**, by Dave, [@DavidB65036](https://x.com/DavidB65036) | Slopmass elves, cyber elves, goth elves, space elves: show yours. It's not a competition. |
-| **[Friend of my friend](https://x.com/DavidB65036/status/2136142592744296812)**, by Dave | A side quest for Slopmass: visit a friend's profile, find somebody new among the followers, and say hello. |
-| **[If my character were a potion](https://x.com/Shadoweir/status/2134767686475268380)**, by @HisakawaSensei, shared by [@Shadoweir](https://x.com/Shadoweir) | Show your character as a bottle and quote the post. Until 27 December 2026. |
+| **[Friend of my friend](https://x.com/DavidB65036/status/2136142592744296812)**, by Dave | A side quest for Slopmass: visit a friend's profile, find somebody new among the followers, & say hello. |
+| **[If my character were a potion](https://x.com/Shadoweir/status/2134767686475268380)**, by @HisakawaSensei, shared by [@Shadoweir](https://x.com/Shadoweir) | Show your character as a bottle & quote the post. Until 27 December 2026. |
 | **[#MaidMonday](https://x.com/hashtag/MaidMonday)** | A wider X trend. Post a maid character on Monday. |
-| **[Membership card](https://x.com/OwKewl/status/2135375642485268569)**, by [@OwKewl](https://x.com/OwKewl) | Design your own Fellowship card with your own number and title. Our [card maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/card_maker.html) helps, with a slop medal or without. |
+| **[Membership card](https://x.com/OwKewl/status/2135375642485268569)**, by [@OwKewl](https://x.com/OwKewl) | Design your own Fellowship card with your own number & title. Our [card maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/card_maker.html) helps, with a slop medal or without. |
 | **[#SlopPrompt](https://x.com/hashtag/SlopPrompt)**, by Milscap | Post art on the weekly theme with #FellowshipOfTheSlop. Theme of 21 December: LONGEST NIGHT. |
-| **[Weekly Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175)**, by [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) | Reply with a song when the call for the next list comes. The Slopmass edition is out: Wizard is number 1, followed by Velvet and metsofny. The full list with links is in the post. |
+| **[Weekly Top 10](https://x.com/PostHuman_Swarm/status/2135786760651133175)**, by [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) | Reply with a song when the call for the next list comes. The Slopmass edition is out: Wizard is number 1, followed by Velvet & metsofny. The full list with links is in the post. |
 | **[Your motorcycle](https://x.com/Shadoweir/status/2135123183720075425)** | Quote with your character on a motorcycle, on Mondays. |
 
 Makers with a YouTube channel in our playlist are also in the [Fellowship charts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/charts.html), which follow YouTube's numbers.

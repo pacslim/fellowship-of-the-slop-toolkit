@@ -1,4 +1,4 @@
-# Free and open tools for AI creators
+# Free & open tools for AI creators
 
 Checked 23 December 2026: links tested, and licences of the open-source projects looked up on their own pages. Pixabay, Ko-fi and Chub block automatic checks.
 
@@ -29,7 +29,9 @@ Checked 23 December 2026: links tested, and licences of the open-source projects
 | [Udio](https://www.udio.com) | Complete songs | Free plan | Downloads can be restricted |
 | [YuE](https://github.com/multimodal-art-projection/YuE) | Full songs on your own computer | Open source, Apache-2.0 | Needs a strong graphics card |
 
-## Mixing, stems and mastering
+<a id="mixing-stems-and-mastering"></a>
+
+## Mixing, stems & mastering
 
 | Tool | Good for | Cost |
 |---|---|---|
@@ -96,7 +98,7 @@ Checked 23 December 2026: links tested, and licences of the open-source projects
 
 ## Really free software for makers
 
-No trial, no subscription, no account. All open source, to download or to use in your browser. Also free and open, further up this page: [Audacity](#mixing-stems-and-mastering), [GIMP](#images), and [FFmpeg, Kdenlive, OBS Studio and Shotcut](#video). [Godot](#characters-and-games) is below.
+No trial, no subscription, no account. All open source, to download or to use in your browser. Also free & open, further up this page: [Audacity](#mixing-stems--mastering), [GIMP](#images), and [FFmpeg, Kdenlive, OBS Studio and Shotcut](#video). [Godot](#characters--games) is below.
 
 | Tool | Good for | Cost |
 |---|---|---|
@@ -140,7 +142,9 @@ The AI Horde runs on volunteers' computers. **[How it works, and how you can hel
 
 Colab, Kaggle and Spaces belong to companies that let you use their computers over the internet. The limits change, and at busy times you wait. Stop your session when you're done, that saves your free hours. No crypto mining, and [on free Colab](https://research.google.com/colaboratory/faq.html) no picture makers with their own web page, or your session gets cut off.
 
-## Writing, research and agents
+<a id="writing-research-and-agents"></a>
+
+## Writing, research & agents
 
 | Tool | Good for | Cost |
 |---|---|---|
@@ -161,7 +165,9 @@ Colab, Kaggle and Spaces belong to companies that let you use their computers ov
 | [There's An AI For That](https://theresanaiforthat.com) | Finding an AI tool for almost any job, when this page has none | Free to search, some parts need a free account. Many listed tools are paid |
 | [Venice](https://venice.ai) | Chat and images with a privacy focus | Free plan |
 
-## Characters and games
+<a id="characters-and-games"></a>
+
+## Characters & games
 
 | Tool | Good for | Cost |
 |---|---|---|
@@ -209,7 +215,9 @@ Some places don't want AI work. Bandcamp has been [reported to ban AI music](htt
 |---|---|---|
 | [OpenDyslexic](https://opendyslexic.org) | A typeface that some people with dyslexia find easier to read | Free |
 
-## VPN and privacy
+<a id="vpn-and-privacy"></a>
+
+## VPN & privacy
 
 A VPN hides your internet address from the sites you visit, and your traffic from the network you're on. The VPN company takes that place, so pick one you trust.
 
@@ -260,7 +268,9 @@ And now a word from our sponsor: us. Made by Milscap (WSFM) together with the AI
 | ![The whole site, to go: a slime with a golden crown sits on a full orange suitcase, on the railway tracks](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/ad-to-go.jpg) [The whole site, to go](https://pacslim.github.io/fellowship-of-the-slop-toolkit/index.html#take) | Our website in one file. Fits on eight floppy disks. Nine, with the crown. | Every page and every app without internet: on a train, on a stick, or in a cabin in the woods | Free |
 | ![WSFM Magick Lab: a slime in a lab coat with candles, a potion and a glowing globe](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/ad-magick-lab.jpg) [WSFM Magick Lab](https://pacslim.github.io/wsfm-magick-lab/) | Thirteen apps for stars, signs, sound and light. The crystal ball says you will click. | Divination, correspondences, light and sound. [Code](https://github.com/pacslim/wsfm-magick-lab) | Free |
 
-## Bonus: repos for characters and prompts
+<a id="bonus-repos-for-characters-and-prompts"></a>
+
+## Bonus: repos for characters & prompts
 
 Found while building our own characters. Thank you to the makers.
 

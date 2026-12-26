@@ -1,11 +1,11 @@
 """Builds the site and runs every check. From the main folder: python tests/run.py (needs Python 3 and Node.js)"""
-import os, pathlib, subprocess, sys
+import os, pathlib, subprocess, sys, tempfile
 from concurrent.futures import ThreadPoolExecutor
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 PY, APP = sys.executable, "docs/assets/app.js"
 STEPS = [[PY, "build_site.py"], [PY, "build_ai.py"], [PY, "build_offline.py"], [PY, "tests/samebuild.py"],
-         [PY, "tests/linkcheck.py"], [PY, "tests/xss_test.py"], [PY, "tests/blocked_test.py"], [PY, "tests/contrast_test.py"], [PY, "tests/vault_test.py"], [PY, "tests/memory_test.py"],
+         [PY, "build_wiki.py", tempfile.mkdtemp()], [PY, "tests/linkcheck.py"], [PY, "tests/xss_test.py"], [PY, "tests/blocked_test.py"], [PY, "tests/contrast_test.py"], [PY, "tests/vault_test.py"], [PY, "tests/memory_test.py"],
          ["node", "tests/sitecount_test.mjs", APP], ["node", "tests/pad_test.mjs", APP],
          ["node", "tests/padwait_test.mjs", APP], ["node", "tests/share_test.mjs", "docs/assets/share.js"],
          ["node", "tests/fun_test.mjs", "docs/assets/fun.js"], ["node", "tests/doom_test.mjs", "docs/assets/doom.js"], ["node", "tests/talk_test.mjs", "docs/assets/talk.js"], ["node", "tests/play_test.mjs", "docs/assets"],

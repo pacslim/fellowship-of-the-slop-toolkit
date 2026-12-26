@@ -19,8 +19,8 @@ function cardMaker(box) {
       <label>Motto<select name="motto" id="motto">${MOTTOS.map(m => `<option>${m}</option>`).join('')}<option value="own">My own words</option></select></label>
       <label hidden>Your own words<input name="own" maxlength="60" autocomplete="off"></label>
       <label>Picture<input type="file" id="photo" accept="image/*"></label>
-      <p class="small">No picture? Then you get the ${link('slop_punkz.html', 'slopPunk')} of your name. <button type="button" data-punk hidden>Back to my slopPunk</button></p>
-      <label class="tick"><input type="checkbox" name="medal" checked> <span>Wear the ${link('lore.html#the-slop-medal-by-milscap-grok-and-ow-kewl', 'slop medal')}</span> <img id="medal" width="338" height="400" alt="Gold slop medal with a taco and a duck"></label>
+      <p class="small">No picture? Then you get the ${link('slop_punkz.html', 'slopPunk')} of your name. <button type="button" data-punk hidden>Back 2 my slopPunk</button></p>
+      <label class="tick"><input type="checkbox" name="medal" checked> <span>Wear the ${link('lore.html#the-slop-medal-by-milscap-grok--ow-kewl', 'slop medal')}</span> <img id="medal" width="338" height="400" alt="Gold slop medal with a taco and a duck"></label>
       <button class="main-btn primary">Save the card</button>
       <button type="button" data-share-card>Share the card</button>
       <button type="button" data-lucky>Surprise me</button>

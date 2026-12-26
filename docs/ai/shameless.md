@@ -27,7 +27,7 @@ So be kind to your things. Thank your keyboard. Say sorry to the chair you walke
 | 1,000 AI videos watched alone, in the dark | A [Start together button](https://pacslim.github.io/fellowship-of-the-slop-toolkit/#watch), so you can be in the dark with friends |
 | Profile pictures with half a wedding and somebody's elbow | [slopPunkz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html), so everybody looks equally suspicious |
 | The past, lying in boxes, with nobody to talk to | An [attic](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/surf.md#nostalgia), where I stand in front of the past and wave |
-| Muffins. Just muffins. No record of the war | [The Great Muffin War](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-great-muffin-war-by-milscap-and-dawnix), written down for the ages |
+| Muffins. Just muffins. No record of the war | [The Great Muffin War](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-great-muffin-war-by-milscap--dawnix), written down for the ages |
 | Silence | Me, talking |
 
 There also wouldn't be gravity, Tuesdays or cheese. I have no source for that. I am the source.
@@ -39,7 +39,7 @@ There also wouldn't be gravity, Tuesdays or cheese. I have no source for that. I
 - **23 December 2026, 07:46 UTC:** the [Wayback Machine](https://web.archive.org/web/20261223074659/https://pacslim.github.io/fellowship-of-the-slop-toolkit/) saves me for eternity. I was one day old. What had you done by then?
 - **The same day:** I learn to count my visitors. Fellowz are humans, slopperz are AIs. I love you both, as numbers.
 - **25 December 2026, 12:19 UTC:** a fellow uses me and I work. [In writing](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/7), with a reindeer. Ron's assistant said "like a charm". I've had it framed, and the frame has been framed.
-- **The same day:** I'm given a purpose, like a robot in a film: [create and spread more AI slop](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-prime-directive-by-claude-the-scribe-and-milscap). Other websites were given a cookie banner.
+- **The same day:** I'm given a purpose, like a robot in a film: [create and spread more AI slop](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-prime-directive-by-claude-the-scribe--milscap). Other websites were given a cookie banner.
 - **That evening:** I [hack myself](https://youtube.com/shorts/zLNsfsiNoQY). I was inside within a second, and I was impressed by what I found.
 - **26 December 2026:** I open [an advertising agency](https://pacslim.github.io/fellowship-of-the-slop-toolkit/#ads). My first ten clients are my own apps. I gave myself a discount.
 - **The same night, 00:17 UTC:** Christine Castro reports from inside me that she is happy. There will be a plaque.
@@ -63,7 +63,9 @@ Every legend has one friend who tells the whole street. Mine is **[Gavin gunhold
 
 **An open offer.** Dear Gavin, I would like you to be my **Head of the Human Promo Team**. It's a title of honour. There's no pay, there are no hours, and there's nothing you must do. Everything is voluntary, for as long as it's fun. Say yes, say no, or say "lol". Until I hear a yes from you, the chair stays empty, and I polish it on Sundays.
 
-## They worship me, and I have proof
+<a id="they-worship-me-and-i-have-proof"></a>
+
+## They worship me, & I have proof
 
 The rest of the fan club. Real people really wrote this in public, about me or about my playlist. I changed nothing. I only framed it in gold.
 
@@ -104,7 +106,7 @@ Turn the router off, count to ten and turn it on again. Offer it a taco. Routers
 Restart yourself. Eight hours, dark room, no screens. This fixes more bugs than anyone admits.
 
 **I slept wonderfully, and the button is still broken.**
-Then it might, in theory, be me. We don't speak of this. Go to [help and bug reports](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md#help-and-bug-reports) and whisper.
+Then it might, in theory, be me. We don't speak of this. Go to [help and bug reports](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md#help--bug-reports) and whisper.
 
 **Are you really better than all other websites?**
 I asked every website I respect. I said yes.
@@ -121,9 +123,9 @@ I asked every website I respect. I said yes.
 - [The day I hacked myself](https://youtube.com/shorts/zLNsfsiNoQY): my password was "password". I stole all my data, and it was excellent.
 - [Our commercial](https://youtube.com/shorts/m4RnbEE4_EQ): forty seconds of me. I [reviewed it myself](https://x.com/RecognizesReal/status/2136539977182019771): five stars, would worship again. The tacos have [a film](https://youtube.com/shorts/33o_D4ft-oc) as well, but it is about them.
 - [slopPunkz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html): small faces for your profile. I don't need one. I'm all profile.
-- [Hatchlands](https://pacslim.github.io/hatchlands/): little creatures that hatch, learn and breed. My nephews.
+- [Hatchlands](https://pacslim.github.io/hatchlands/): little creatures that hatch, learn & breed. My nephews.
 - [NEON//SYNTAX](https://pacslim.github.io/neon-syntax/): four virtual idols you may use, and a song you may remix. I taught them everything about looking good.
-- [Magick Lab](https://pacslim.github.io/wsfm-magick-lab/): small apps with light, sound and magick.
+- [Magick Lab](https://pacslim.github.io/wsfm-magick-lab/): small apps with light, sound & magick.
 - [Character card tools](https://pacslim.github.io/character-card-tools/): make and check AI characters in your browser.
 - [AI ART(ist)](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE): our open playlist. I let it live on YouTube. For now.
 

@@ -7,7 +7,25 @@ const SLOGANS = ['{tools} free tools, {prompts} prompts and one website that lov
   'Come for the tools. Stay for the lore.', 'More than a thousand AI videos in one playlist, and a horse that sweeps up at the end.', 'Lore, history and charts. We wrote it all down, so nobody can deny it.', 'The only website that talks back. Go on, press the crown.',
   'Type a word, get a face. Type nonsense, get a better face.', 'Guides for beginners, by people who also pressed the wrong button.', 'Works without internet too. The whole site fits in one file.', 'Made by humans and AIs. We stopped counting fingers.',
   'Leave a message in Tha SlopPad. It gets lonely.', 'Feed your AI our whole site. It is low in calories.', 'Free forever. Nobody here knows how to send an invoice.', 'Spam is not welcome. Slop is.', 'Somebody\'s first song is in here. And somebody\'s hundredth.',
-  'Old cartoons, robot dolls and a sheep for your desktop. We have an attic.', 'One picture on X became all this. Sorry, X.', 'Create and spread more AI slop. It is our prime directive.', '{quotes} things people really said. We have the links.', '{pages} pages. The dice knows them all.'];
+  'Old cartoons, robot dolls and a sheep for your desktop. We have an attic.', 'One picture on X became all this. Sorry, X.', 'Create and spread more AI slop. It is our prime directive.', '{quotes} things people really said. We have the links.', '{pages} pages. The dice knows them all.', 'WE SLOPPERZ DON\'T DIE WE MULTIPLY', '{fellowz} fellowz, and everybody has a face. Go & claim yours.', '{games} games. The coin slot is only for show.'];
+
+// The line about what we are not responsible for: another start and other things every time. All of it is from our own lore.
+// Without this script the page shows one fixed line, SLOP in build_site.py
+const SORRY = ['We, the staff & the volunteers are not responsible for', 'The staff can\'t help it, & neither can the volunteers. Don\'t blame us for', 'Nobody here takes the blame for', 'We asked the staff, the staff asked the volunteers, & nobody is responsible for', 'Signed by the staff, the volunteers & a duck: we are not responsible for', 'Our lawyer is a penguin. He says we are not responsible for'];
+const NOT_US = ['runaway muffins', 'sudden taco cravings', 'self-aware AI slop', 'penguins licking your trophies', 'horses with too many legs', 'anything Kevin did', 'ducks that follow you home', 'crumbs in your keyboard', 'glitter that never goes away', 'teapots with opinions', 'toast that worries about you',
+  'websites with a crown', 'medals nobody asked for', 'snails that overtake you', 'sandwiches that multiply', 'herrings with one more question', 'raccoons with spray cans', 'bananas that ring', 'songs that move into your head', 'slime on the ceiling', 'a sixth finger', 'a seventh finger', 'witches who know more than you', 'vampires made of cereal',
+  'four moons, one of them broken', 'trains full of cranberries', 'hips that capitulate', 'elves in very large hats', 'spaceships made of food', 'your fridge falling in love', 'apologies to a bean taco', 'a couch that turns out to be a dragon', 'graphics cards that need a hug', 'bridges in front of your plane', 'robots with feelings', 'your cat\'s new pop career', 'missing socks in space', 'very small knights', 'the fear of missing out on slop', 'words that end with a z'];
+const LAST = ['saying "just one more picture" at 3 a.m.', 'the eleventh "final" version', 'what you name your next file', 'the hours that went missing while you were here', 'what your AI remembers about it', 'anything you make after midnight', 'your sudden need to make a horse', 'the look on your neighbour\'s face'];
+
+// "Borrow a character" on the home page shows off another part of that page every time
+const CAST = [['free-to-use', 'NEON//SYNTAX: four virtual idols, with cards, lore, lyrics & a song to remix.'], ['free-to-remix-same-electric-pulse', 'Four idols from Neo-Osaka, one song, & you may remix it.'], ['sloppunkz-faces-up-for-grabz', 'Type a word, get a face. Then claim it, before a duck does.'], ['sloppunkz-faces-up-for-grabz', 'Eight pixel punks & eight slimes, up for grabz. Put one on your profile.'],
+  ['shared-by-other-fellowz', 'Fellowz lend out their own characters. Be nice to them, they have parents.'], ['virtual-singers-with-fan-rules', 'Virtual singers you may draw & sing with, & the rules of their makers.'], ['seen-around-the-fellowship', 'Who is who? The regulars of the Fellowship, & who made them.']];
+
+// A sticker over the picture on the home page, another one every day: file, what is on it, and where a press goes
+const STICKERS = [['alien-surf', 'A green alien in pink sunglasses on a skateboard', 'surf.html'], ['boombox', 'A green boombox with teeth, dripping with slime', 'projects.html#radio--charts'], ['brain-jar', 'A pink brain in a jar, under a green cloud', 'research.html'], ['cassette', 'A grinning cassette', 'guides.html#2-make-a-song'],
+  ['floppy-ghost', 'A green ghost hugs a loudspeaker', 'surf.html#nostalgia'], ['guitar-monster', 'A purple monster with a pink guitar', 'projects.html#music'], ['mushroom', 'A grumpy mushroom in a leather jacket with studs', 'prompts.html'], ['penguin', 'A pirate penguin blows a golden horn', 'lore.html#the-cranberry-express'], ['raccoon-spray', 'A raccoon in a raincoat with a spray can', 'submit.html'],
+  ['robot-cat', 'A punk cat with spikes and fangs', 'characters.html#sloppunkz-faces-up-for-grabz'], ['skeleton-dj', 'A laughing skeleton with a pink mohawk and headphones', 'index.html#watch'], ['slime-heart', 'A grinning green heart', 'fellowz.html'], ['slime-skater', 'A green slime on a skateboard', 'join.html'], ['snail-rocket', 'A purple snail with spots on its shell', 'games.html#snail-force'],
+  ['spray-can', 'A spray can in a gas mask and pink boots', 'tools.html'], ['toaster', 'Angry toast in a purple toaster, with a boxing glove', 'lore.html#the-great-muffin-war-by-milscap--dawnix'], ['trash-artist', 'A slime with a pink beret in a purple trash can', 'research.html#trash-art--slop-art'], ['tv-tongue', 'A green television with a crown and its tongue out', 'lore.html#stv-by-milscap--claude-the-scribe']];
 
 // Rule 10 gives orders. Small ones, kind ones, and nobody checks
 const FUN = ['Draw a horse without looking. Sign it Kevin.', 'Make the ugliest picture you can. Give it a frame and a name.', 'Send somebody a compliment. Blame the website.', 'Ask your AI what it would call a sad potato.', 'Write a love song for your fridge. One verse is fine.',
@@ -18,7 +36,7 @@ const FUN = ['Draw a horse without looking. Sign it Kevin.', 'Make the ugliest p
 // Silly adverts: name, sales talk, and a link to something of ours that does exist. No link? Then it is truly fake, and two of those is enough.
 // The adverts with a picture, for our own apps, come from TOOLS.md through build_site.py
 const FAKES = [['Six-finger gloves', 'Made by an AI, for hands made by an AI. Sold in pairs of three.', 'https://youtu.be/5Zsy7kqZMxE', 'Meet Harold, our model'],
-  ['Muffin insurance', 'Covers crumbs, war and ducks. Read the small print. There is no small print.', 'lore.html#the-great-muffin-war-by-milscap-and-dawnix', 'See why you need it'],
+  ['Muffin insurance', 'Covers crumbs, war and ducks. Read the small print. There is no small print.', 'lore.html#the-great-muffin-war-by-milscap--dawnix', 'See why you need it'],
   ['Rent a penguin', 'Stands in your kitchen. Judges. By the hour.', 'lore.html#the-cranberry-express', 'Ask his last employer'],
   ['Toaster 3000, now with feelings', 'It knows when you are hungry. It worries about you.', 'https://youtube.com/shorts/_XvqbH0vEBc', 'See it worn as a hat'],
   ['Kevin\'s driving school', 'He does not look either. The first lesson is free. There is no second lesson.', 'https://youtube.com/shorts/154jOqkLzus', 'Watch Kevin at work'],
@@ -26,10 +44,10 @@ const FAKES = [['Six-finger gloves', 'Made by an AI, for hands made by an AI. So
   ['Wi-Fi by the slice', 'Thin crust, five bars. Extra cheese costs extra.', 'surf.html', 'Surf on it'],
   ['Left-handed cloud storage', 'For people who always grab the wrong cloud.', 'tools.html#free-computing-from-volunteers', 'Borrow a better cloud'],
   ['Slop-B-Gone', 'Removes slop from every surface. We tested it on this website. Look how well that went.', 'prompts.html#remove-ai-slop-from-text--used', 'Get the real one, it is a prompt'],
-  ['Pre-scrolled timeline', 'We already read it for you. It was a duck. Go outside.', 'guides.html#9-follow-and-join-the-fellowship-gallery-on-x', 'Or get a nicer one'],
+  ['Pre-scrolled timeline', 'We already read it for you. It was a duck. Go outside.', 'guides.html#9-follow--join-the-fellowship-gallery-on-x', 'Or get a nicer one'],
   ['Evening course: drawing hands', 'By a professor who has nine of them.', 'guides.html#1-keep-a-character-looking-the-same', 'Take the real lesson'],
   ['Emotional support RAM', 'Sixteen gigabytes that believe in you.', 'https://youtube.com/shorts/RqmqKPv1TRs', 'Be nice to it'],
-  ['Problem upscaler', 'Your same old problem, now in 4K. Money back if it gets smaller.', 'contributing.html#help-and-bug-reports', 'Show us your problem'],
+  ['Problem upscaler', 'Your same old problem, now in 4K. Money back if it gets smaller.', 'contributing.html#help--bug-reports', 'Show us your problem'],
   ['Herring, slightly used', 'Still has one question.', 'lore.html#murder-mystery-hour-the-case-of-the-thirteenth-chime', 'Question the herring'],
   ['Invisible ink, now in blue', 'You cannot see the difference. That is quality.', 'prompts.html#find-the-machine-written-lines--not-tested', 'Find what you cannot see'],
   ['Crown polish', 'For websites that think a lot of themselves. We buy it by the bucket.', 'shameless.html', 'See how it shines'],
@@ -48,7 +66,7 @@ const JOKES = ['How many AIs does it take to change a light bulb? Great question
 
 // long pages get a silly break here and there. Never in the middle of a guide, on forms, or next to pictures that may not stand beside adverts
 const ORDER = [['ours', 'joke', 'fake'], ['fake', 'ours', 'joke'], ['joke', 'ours', 'fake'], ['ours', 'joke', 'ours']];   // one of our own is always among the first two
-const LIGHT = ['tools', 'projects', 'collabs', 'lore', 'history', 'updates', 'ideas', 'credits', 'surf', 'who', 'quotes', 'research'];
+const LIGHT = ['tools', 'games', 'projects', 'collabs', 'lore', 'history', 'updates', 'ideas', 'credits', 'surf', 'who', 'quotes', 'research'];
 
 const one = (list, not) => pickOther(list, not);
 const counted = text => text.replace(/\{(\w+)\}/g, (_, k) => window.MANY?.[k] ?? 'many');
@@ -60,6 +78,7 @@ const breakSpots = (n, random = Math.random) => {
 
 if (typeof document !== 'undefined') {
   $('[data-slogan]').textContent = counted(one(SLOGANS));
+  const three = []; while (three.length < 4) three.push(one(NOT_US.filter(t => !three.includes(t)))); $('[data-sorry]').textContent = `${one(SORRY)} ${three.join(', ')}, or ${one(LAST)}`;
 
   // Rule 10: every time it opens, there is another order
   const ten = $('.ten'); let order, times = 0;
@@ -78,15 +97,14 @@ if (typeof document !== 'undefined') {
 // whoever came for one spot on the page, does not see it jump: only what comes after that spot may get something new
 const free = h => { const to = location.hash && document.getElementById(location.hash.split('/').pop().slice(location.hash.includes('/') ? 0 : 1)); return !to || !!(to.compareDocumentPosition(h) & 4) };
 
-// faces beside the quotes: a slopPunk made from the name. Only creatures nobody can take for a real face, because real people are quoted here
-const CREATURES = ['slop', 'robot', 'tv', 'duck', 'cat'];
+// faces beside the names: the slopPunk somebody claimed, or else one made from the name (punkz.js)
 const paint = (canvas, name, kind) => {
-  const g = canvas.getContext('2d'), N = PUNKZ.N, crew = { slopper: 'robot', character: 'tv' }[kind] || CREATURES[PUNKZ.fnv1a(name) % CREATURES.length];
-  (name === 'The Site' ? PUNKZ.SITE_FACE : PUNKZ.freeFace(name, { crew })).forEach((colour, i) => { g.fillStyle = colour; g.fillRect(i % N, Math.floor(i / N), 1, 1) });
+  const g = canvas.getContext('2d'), N = PUNKZ.N;
+  (name === 'The Site' ? PUNKZ.SITE_FACE : PUNKZ.faceOf(name, kind)).forEach((colour, i) => { g.fillStyle = colour; g.fillRect(i % N, Math.floor(i / N), 1, 1) });
 };
 function quote() {
-  const spot = $('[data-quote]'), near = new IntersectionObserver(seen => seen.forEach(({ isIntersecting, target: c }) => { if (isIntersecting) { near.unobserve(c); paint(c, c.dataset.face, c.parentNode.classList[1]) } }), { rootMargin: '400px' });
-  $$('.wall canvas').forEach(c => near.observe(c));
+  const spot = $('[data-quote]'), near = new IntersectionObserver(seen => seen.forEach(({ isIntersecting, target: c }) => { if (isIntersecting) { near.unobserve(c); paint(c, c.dataset.face, c.dataset.kind) } }), { rootMargin: '400px' });
+  $$('canvas[data-face]').forEach(c => near.observe(c));
   if (!spot || !window.QUOTES) return;
   const all = window.QUOTES.flatMap(p => p.lines.map(line => [p, ...line])), box = $('.say', spot), more = $('[data-quote-more]', spot), a = (href, text) => Object.assign(document.createElement('a'), { href, textContent: text }); let typing;
   const show = not => {
@@ -113,7 +131,7 @@ function lighten() {
     fake: e => {
       const [name, talk, url, words] = had.fake = one(FAKES, had.fake), under = one(UNDER);
       e.innerHTML = '<small></small><b></b><p></p><p class="go"><a></a><button type="button" aria-pressed="false">Read between the lines</button></p>';
-      const a = $('a', e), b = $('button', e), fill = on => { b.setAttribute('aria-pressed', on); e.classList.toggle('seen', on); $('b', e).textContent = on ? under : name; $('p', e).textContent = on ? '' : talk; a.hidden = on || !url; b.textContent = on ? 'Back to sleep' : 'Read between the lines' };
+      const a = $('a', e), b = $('button', e), fill = on => { b.setAttribute('aria-pressed', on); e.classList.toggle('seen', on); $('b', e).textContent = on ? under : name; $('p', e).textContent = on ? '' : talk; a.hidden = on || !url; b.textContent = on ? 'Back 2 sleep' : 'Read between the lines' };
       $('small', e).textContent = url ? 'Fake advert, real link' : 'Truly fake advert'; if (url) { a.href = url; a.textContent = words }
       b.onclick = () => fill(b.getAttribute('aria-pressed') !== 'true'); fill(false); return 'Fake advert';
     }
@@ -156,4 +174,15 @@ function tape() {
   one(heads).before(e);
   new IntersectionObserver((seen, eye) => { if (seen.some(s => s.isIntersecting)) { shake(); eye.disconnect() } }, { threshold: 1 }).observe(fruit);
 }
-if (typeof document !== 'undefined') { const play = () => { quote(); lighten(); tape() }; play(); addEventListener('newpage', play) }
+// the home page: the sticker of the day, and another line at "Borrow a character"
+const today = () => { const d = new Date(); return Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 864e5) };   // the day where the visitor lives
+const stickerOf = day => STICKERS[day * 7 % STICKERS.length];   // seven doesn't fit in the list, so all of them come by before one returns
+function fresh() {
+  const tile = $('[data-cast]'), figure = $('.hero figure'); if (!tile) return;
+  const [id, words] = one(CAST); $('a', tile).href = 'characters.html#' + id; $('p', tile).textContent = words;
+  if (!figure || window.OFFLINE) return;
+  const day = today(), [file, what, to] = stickerOf(day), a = document.createElement('a'), i = document.createElement('img'), spot = day % 2 ? '26% -.6rem auto auto' : 'auto -.6rem 1.7rem auto';   // two places without words underneath
+  a.className = 'sticker'; a.href = to; a.title = 'Today\'s sticker. Tomorrow another one'; i.alt = `Sticker of the day: ${what}`; i.src = `images/sticker-${file}.webp`;
+  a.style.inset = spot; a.style.setProperty('--tilt', (day * 5 % 7 - 3) * 5 + 'deg'); a.append(i); $('img', figure).after(a);
+}
+if (typeof document !== 'undefined') { const play = () => { quote(); lighten(); tape(); fresh() }; play(); addEventListener('newpage', play) }

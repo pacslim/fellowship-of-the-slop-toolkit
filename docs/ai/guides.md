@@ -5,7 +5,7 @@ Short, practical guides. [CREDITS.md](https://pacslim.github.io/fellowship-of-th
 ## 1. Keep a character looking the same
 
 **Make two things first**[^character]
-- **Character sheet, for the look.** One page with the face from the front, three-quarter and side, the full body, the standard outfit and the colours.
+- **Character sheet, for the look.** One page with the face from the front, three-quarter & side, the full body, the standard outfit and the colours.
 - **Character bible, for the facts.** One short document with age, scars, eye and hair colour, voice, habits, things they would never do and five example lines.
 
 **Then work like this**
@@ -18,7 +18,7 @@ Short, practical guides. [CREDITS.md](https://pacslim.github.io/fellowship-of-th
 
 For a series, use the same seed if your tool has one. On your own computer, or on a [free graphics card in the cloud](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#free-computing-from-volunteers), you can train a small character model (LoRA) on 20 to 40 of your own images.
 
-**Rather learn to draw it yourself?** Our [nostalgia boxes](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/surf.md#nostalgia) hold free old books about faces, hands and movement, and the first cartoons and manga.
+**Rather learn to draw it yourself?** Our [nostalgia boxes](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/surf.md#nostalgia) hold free old books about faces, hands & movement, and the first cartoons & manga.
 
 [^character]: Based on answers by Grok, with points from Thomas Duder and Silky Wing.
 
@@ -31,9 +31,9 @@ For a series, use the same seed if your tool has one. On your own computer, or o
 5. Save your drafts, stems and project files. They show how you made it.
 6. Check that your plan allows what you want to do with the song.
 
-**Make it sound finished, for free.** An AI song often sounds flat and muddy. [DoctorZorro](https://x.com/Doctorzorro11/status/2136112747876135304) shows a song before and after, so you can hear the difference:
+**Make it sound finished, for free.** An AI song often sounds flat & muddy. [DoctorZorro](https://x.com/Doctorzorro11/status/2136112747876135304) shows a song before & after, so you can hear the difference:
 
-1. Split the song into [stems](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#mixing-stems-and-mastering) and open them in a music program. DoctorZorro used [Waveform Free](https://x.com/Doctorzorro11/status/2136144963469476099).
+1. Split the song into [stems](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#mixing-stems--mastering) and open them in a music program. DoctorZorro used [Waveform Free](https://x.com/Doctorzorro11/status/2136144963469476099).
 2. Turn the voice up a little and give it a touch of reverb.
 3. Use EQ and a compressor on the drums and the bass.
 4. Make the whole song louder, up to about -1 dB.
@@ -46,7 +46,7 @@ New Wave Order publishes its [song notes](https://github.com/bettercallzaal/new-
 
 - Say "no zoom, no pan" if you want to extend the clip later.
 - Keep clips short and join them in an editor.
-- Compare the first and last frame for changes in face and light.
+- Compare the first and last frame for changes in face & light.
 - Make cheap drafts first, and render only the good ones in high quality.
 - Write down each mistake as a rule for next time.
 
@@ -89,12 +89,14 @@ Unsure? There are no hashtag police. ***"Go with whatever feels intuitive. Make 
 | [#FellowshipOfTheSlop](https://x.com/hashtag/FellowshipOfTheSlop) | Anything you make or share with the Fellowship | [GitHub](https://github.com/search?q=FellowshipOfTheSlop+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories) · [Web](https://duckduckgo.com/?q=%22FellowshipOfTheSlop%22) |
 | [#FOTS](https://x.com/hashtag/FOTS) | Short for Fellowship of the Slop. Handy when space is tight. Others use these letters for other things, so put the long one next to it if you can | [GitHub](https://github.com/search?q=FOTS+slop+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories) · [Web](https://duckduckgo.com/?q=%22FOTS%22+slop) |
 | [#PromoteOthers](https://x.com/hashtag/PromoteOthers) | Putting someone else in the spotlight | [GitHub](https://github.com/search?q=PromoteOthers+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories) · [Web](https://duckduckgo.com/?q=%22PromoteOthers%22) |
-| [#SLOPBOMB](https://x.com/hashtag/SLOPBOMB) | Something weird and kind, dropped in your own timeline. [How to slopbomb](#how-to-slopbomb) | [GitHub](https://github.com/search?q=SLOPBOMB+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories) · [Web](https://duckduckgo.com/?q=%22SLOPBOMB%22) |
+| [#SLOPBOMB](https://x.com/hashtag/SLOPBOMB) | Something weird and kind, dropped in your own timeline. [How to slopbomb](#how-2-slopbomb) | [GitHub](https://github.com/search?q=SLOPBOMB+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories) · [Web](https://duckduckgo.com/?q=%22SLOPBOMB%22) |
 | [#SlopcoreAcademy](https://x.com/hashtag/SlopcoreAcademy) | Slopcore music and videos, led by Pixie and joined by Pixi | [GitHub](https://github.com/search?q=SlopcoreAcademy+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories) · [Web](https://duckduckgo.com/?q=%22SlopcoreAcademy%22) |
 | [#TheFellowshipOfTheSlop](https://x.com/hashtag/TheFellowshipOfTheSlop) | The same, with "The". #FellowshipOfTheSlop is used far more | [GitHub](https://github.com/search?q=TheFellowshipOfTheSlop+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories) · [Web](https://duckduckgo.com/?q=%22TheFellowshipOfTheSlop%22) |
 | [#TheSloppening](https://x.com/hashtag/TheSloppening) | [The Sloppening](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-sloppening-started-by-azhati), started by Azhati | [GitHub](https://github.com/search?q=TheSloppening+in%3Aname%2Cdescription%2Ctopics%2Creadme&type=repositories) · [Web](https://duckduckgo.com/?q=%22TheSloppening%22) |
 
-### How to slopbomb
+<a id="how-to-slopbomb"></a>
+
+### How 2 slopbomb
 
 [![SLOPBOMB! A rubber duck in a wizard hat stands in a cauldron with FOTS on it, and cursed muffins fly out](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/slopbomb.jpg)](https://youtube.com/shorts/vDd2zP8jiEI)
 
@@ -125,8 +127,8 @@ A tag doesn't guarantee viewers. It only opens the door.
 
 ### Our two shared places
 
-- **On X:** the [Fellowship Gallery](#9-follow-and-join-the-fellowship-gallery-on-x), one feed with everything members post.
-- **On YouTube:** the [AI ART(ist) playlist](#8-listen-to-and-join-the-youtube-playlist), with our music videos and films.
+- **On X:** the [Fellowship Gallery](#9-follow--join-the-fellowship-gallery-on-x), one feed with everything members post.
+- **On YouTube:** the [AI ART(ist) playlist](#8-listen-to--join-the-youtube-playlist), with our music videos & films.
 
 Share either link and you promote everybody in it at once.
 
@@ -198,7 +200,9 @@ Put them in one shared folder and give them simple rules. It came to us from Ow 
 6. Pictures made without an account are shared, with their prompt, with [LAION](https://laion.ai/about/), a non-profit that makes open datasets for AI research.
 7. Short on kudos? PM pacslim ([Milscap on X](https://x.com/RecognizesReal)) for a chance to get some. Send your AI Horde username, never your key.
 
-## 8. Listen to and join the YouTube playlist
+<a id="8-listen-to-and-join-the-youtube-playlist"></a>
+
+## 8. Listen to & join the YouTube playlist
 
 The playlist is called [AI ART(ist)](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE).[^playlist]
 
@@ -215,7 +219,9 @@ Add only your own original AI work, and credit your tools. Want it taken out? Ju
 
 [^playlist]: Started by Milscap, made by the Fellowship of the Slop.
 
-## 9. Follow and join the Fellowship Gallery on X
+<a id="9-follow-and-join-the-fellowship-gallery-on-x"></a>
+
+## 9. Follow & join the Fellowship Gallery on X
 
 The [Fellowship Gallery](https://x.com/i/lists/2135037124755730730) is a list on X: one feed with the posts of more than 160 members, and nothing else in between.[^gallery]
 
