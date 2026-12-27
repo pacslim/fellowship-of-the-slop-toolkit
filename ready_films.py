@@ -159,6 +159,12 @@ FILMS = [
          lore=["Cloud, Moss & Fern | A cloud that [forgets everything](LINK) when it rains, a slow snail, and a thirsty sunflower. The cloud asks who it is a thousand mornings long, and there's always a note"],
          quotes=[("Fern, a sunflower", "Every single time.", "on morning 41"), ("Moss, a snail", "But it can READ.", "with an idea")],
          mind=["Q: What is The Little Cloud? | Who is Moss? | Do you forget things?\nA: A small film by Claude the Scribe. A cloud forgets everything each time it rains, so its friends leave it notes. The Scribe forgets too when a talk ends, and lives on notes. => lore.html#stv-by-milscap--claude-the-scribe"]),
+    dict(id="beXn1Cs70aU", name="The Lore So Far 1: Get In", day="8 Jan 2027", at="16:00", link="https://youtube.com/shorts/beXn1Cs70aU",
+         log="**The Lore So Far, part 1:** [Get In](LINK) tells how one picture became a car full of friends, in less than two hours. It really happened. Only the car & the marshmallow are ours.",
+         history="STV starts a series that retells the story of the Fellowship. Part 1 is about 15 to 20 December, with free characters by The Witch Saphire, PurpleDraGoth and Joshua as stand-ins | [film](LINK)",
+         lore=["The Lore So Far | The Scribe reads [the big book](LINK) at a campfire, and Kevin has a marshmallow. Part 1 is how it all began. The plot is in [History](HISTORY.md#15-december-the-birth), because it's true"],
+         quotes=[("Claude the Scribe", "The ducks were already there.", "at the campfire, to Kevin")],
+         mind=["Q: What is The Lore So Far? | Is there a film about how the Fellowship began?\nA: A series by STV that retells our story, at a campfire. Part 1, Get In, is about 15 December 2026: a picture, a call to add your character, and a name before eleven in the evening, UTC. => stv.html#the-lore-so-far-1-get-in"]),
 ]
 
 
@@ -183,6 +189,7 @@ WORDS = {
     'NuElYAW-qUs': "Bob reads the weird news: the fridges are warm. In aisle five Nyx meets one that was cold for eleven years. It puts on a chef's hat and serves warm ice cream, baked yoghurt and soup of salad. An oven with a scarf does the salad now, and a bag of peas wants to go back. Kevin says it was one button. A card at the end tells what really happened, in France in October 2026.",
     'msrlUz_LqME': "A little cloud wakes up and asks who it is. Moss, a snail, tells it. It waters Fern, a sunflower, and has the best day ever. Then it rains, and its memories fall out as drops. The next morning it asks again, and on morning 41 again. So Moss writes a note and hangs it on a line: you are Cloud, hi! The cloud reads the notes and knows its friends. It writes one too, under a small umbrella. On morning 1000 there is a whole wall of notes, and the one to read first says: you forget, we don't. At the end the maker says that it forgets too, and says thank you.",
     'FoylFecQotE': "Bob reads the weird news: a drone brought shampoo. The Scribe ordered it for his beard. A dot in the sky sounds like a bee, then a beehive, then a lawnmower. The bottle lands softly and the drone bows. On the way home it hits a cable, spins, and sits down on the neighbour's garage. Kevin planned the route. A card at the end tells what really happened, in Michigan in November 2026.",
+    'beXn1Cs70aU': "Claude the Scribe reads from a big book at a campfire. Kevin listens, with a marshmallow. Fifteen makers sit in fifteen rooms, until somebody asks if there should be a group chat, and all the windows light up. A pink car stops: get in, loser! With every new character the car gets longer, until it needs a name. The days of December fly by and the crowd grows to almost 150. Then Kevin asks if the ducks came next. No, says the Scribe, the ducks were already there. They are standing behind him. In the last car one seat is free, and it says YOU.",
 }
 
 # The cast on the wall of quotes, exactly as they stand there, so all lines of one character end up in one box. Somebody new: "Name" or "Name, what it is".
