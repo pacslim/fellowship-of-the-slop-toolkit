@@ -1,6 +1,6 @@
 # The fellowz
 
-We are <!--n:fellowz-->202 people who make music, pictures, films, games, books & trouble with AI, from A to Z.
+We are <!--n:fellowz-->203 people who make music, pictures, films, games, books & trouble with AI, from A to Z.
 
 One in three posts with our hashtag gets no answer at all.[^third] You can fix that in ten seconds: press the button, look at what somebody made, and say something kind. That's the whole [side quest](VOLUNTEER.md#help-the-fellowship). Want to see what everybody posts today? [Look live](#live-from-the-gallery).
 
@@ -219,6 +219,7 @@ What are they up to right now? Press the button, & the newest posts of the [Fell
 | **The Witch Saphire**, [@TheWitchSaphire](https://x.com/TheWitchSaphire) | A forest witch of 300, with stories, streams and [Pip the bat](CHARACTERS.md#shared-by-other-fellowz) |
 | **Wizard**, [@StoneyBoi97](https://x.com/StoneyBoi97) | "Slop Till You Drop", the number 1 song of Slopmass |
 | **Yeshua God**, [@YeshuaGod22](https://x.com/YeshuaGod22) | Helps humans and AIs understand each other |
+| **Zavtra**, [@3ABTRA](https://x.com/3ABTRA) | Makes short films from [an alternate post-Soviet world](PROJECTS.md#tv--video). A name to remember, says the founder |
 | **Zexian Krutz**, [@ZexianKrutz](https://x.com/ZexianKrutz) | One word in the profile, & it isn't "hello" |
 
 ## How this list was made

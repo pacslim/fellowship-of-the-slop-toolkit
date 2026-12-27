@@ -173,7 +173,7 @@ May it go online? **Yes** when nothing failed. **Yes, but** when only P2 or P3 i
 
 | Test | What | How | Newest result |
 |---|---|---|---|
-| GAL-01 | Count them | Script | PASS: 202 fellowz on the site |
+| GAL-01 | Count them | Script | PASS: 203 fellowz on the site |
 | GAL-02 | Nobody twice | Script | PASS |
 | GAL-03 | Names | By hand | PARTIAL |
 | GAL-04 | Handles | `tests/run.py` | PASS |

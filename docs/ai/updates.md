@@ -21,6 +21,8 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 - **Block by block:** [Scratch](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/games.md#make-your-own-block-by-block) gets an honourable mention on Games, with its faster cousin, two versions with AI inside, & one from 2008 for Second Life that we found in the Wayback Machine. Asked for by Milscap.
 - **Old machines, the legal way:** where 2 find [emulators & old games](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/games.md#old-machines-the-legal-way) whose owners said yes. Three new ones play in the arcade machine: Pong, a flying cat, & a city for your pocket.
 - **202 fellowz:** Alex Fur, a rainbow black tiger, & Mortusbard, a poet of the dark, are on [the page with everybody](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/fellowz.md) now. You may know them from [the trailer](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#ai-multiverse-by-fade-to-dust).
+- **18 of 18:** we asked three free AIs if they understand this site, & every test of [the audit](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/AUDIT.md) passed. Yesterday it was 16. The test plan is by Dawnix.
+- **Number 203:** Zavtra has a place on [the page with everybody](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/fellowz.md) too.
 - **Midnight news:** two short films by Zavtra are in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#tv--video), & the founder says to remember that name. And Ravens Of Oz has a flag now, made by BearClaw. Both are in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).
 
 ### In the playlist

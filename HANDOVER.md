@@ -1,6 +1,6 @@
 # Handover for AI agents
 
-For the next agent, whichever AI you are, and for people who take over. Last checked: 26 December 2026.
+For the next agent, whichever AI you are, and for people who take over. Last checked: 27 December 2026.
 
 This file is public, so it holds only public things. Private plans, keys and chats are not here: ask the owner.
 
@@ -67,6 +67,10 @@ Continue only after `ALL PASS`. Commit the sources and `docs` together, push, wa
 | Sharing | `site/assets/share.js` | Ready texts and the share panel. Add a text or a platform to the lists at the top |
 | Jokes, slogans, quotes and the tour | `site/assets/play.js`, `site/assets/tour.js`, `QUOTES.md` | Lists with one line each. Calm hides the jokes |
 | Slop themes and easy access | `site/assets/looks.css`, `site/assets/easy.js`, the box in `site/frame.html` | One place for all colours and letters, also for the tools |
+| Reading out loud | `site/assets/voice.js`, `tests/voice_test.mjs` | Uses the voice of the visitor's own device. Asks before it uses an online voice |
+| Easy access and STV in wordz | `ACCESS.md`, `STV.md`, `tests/access_test.mjs` | Every new film gets a part in words. The test looks for things without a name or description |
+| The small sound button and the desktop helper | `site/assets/retro.js` | Off until somebody presses them |
+| The test plan | `CHECKLIST.md`, `AUDIT.md`, issue form 8 | By Dawnix. Write down what nobody has tested yet too |
 | The talking Site | `dataset/memory.md`, `build_memory.py`, `site/assets/talk.js`, `tools/talking_site.html` | Answers from its memory first, and asks AI Horde only when it has to make something up |
 | The box for other websites | `tools/embed.html`, `feed()` and `LANES` in `build_site.py` | Shows `docs/creators.json`, which comes from `FELLOWZ.md`. Other sites have it in a frame, so keep its address and its options |
 | Picture maker | `site/assets/horde.js` | Uses AI Horde volunteers. No key in the code |
