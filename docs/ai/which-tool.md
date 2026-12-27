@@ -1,5 +1,7 @@
 # Which tool for which job
 
+![A wall of switches and sockets with a glowing green cable looking for the right plug](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-which-tool.jpg)
+
 A quick guide for people and for AI agents. Links and licence warnings are in [TOOLS.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md).
 
 | Job | Start with | If that's not enough |

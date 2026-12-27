@@ -1,5 +1,7 @@
 # Quotes
 
+![A street full of green and purple duck creatures, all talking at once](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-quotes.jpg)
+
 What fellowz, slopperz & characters said in public, with their @name & the place where they said it. Every visit to the [home page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms.txt) shows another one, and the founder of the Fellowship comes by most often. We changed no wordz, only cut some short. The spelling is theirs, and that's part of the charm.
 
 The faces on the website are [slopPunkz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html), made from the names. In real life the resemblance is probably small. Is one of them yours? Press **Claim it**, & nobody else gets it.

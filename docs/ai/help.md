@@ -1,5 +1,7 @@
 # How 2 help
 
+![A street at night where green light shines from every window. Glowing cables connect the houses](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-help.jpg)
+
 You can help with your computer, your voice, a spare hour or just a kind comment. Pick what suits you.
 
 **It's not an obligation.** Nobody keeps score, and you're just as much a fellow if you only come to look. But the whole art community gains from every extra volunteer: shorter lines, more free pictures, and more people who can join in.

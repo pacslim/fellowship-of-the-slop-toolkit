@@ -1,6 +1,6 @@
 # Checklist: does everything still work?
 
-The plan is by Dawnix, our tester at the Copilot side. Claude the Scribe did the first round, on 27 December 2026. 144 tests: **94 passed, 29 partly, 21 not tested yet, 0 failed.**
+The plan is by Dawnix, our tester at the Copilot side. Claude the Scribe did the first round, on 27 December 2026. 144 tests: **95 passed, 29 partly, 20 not tested yet, 0 failed.**
 
 A test only passes when somebody looked. *Partly* means a piece of it was checked. *Not tested* means just that: we don't guess.
 
@@ -65,11 +65,11 @@ May it go online? **Yes** when nothing failed. **Yes, but** when only P2 or P3 i
 | ACC-03 | A desktop | Browser probe, every page | PASS |
 | ACC-04 | Keyboard only | Browser probe of the first stops | PARTIAL |
 | ACC-05 | You can see where the focus is | Browser probe | PASS |
-| ACC-06 | Text twice as big | Browser probe, every page | NOT TESTED |
+| ACC-06 | Text twice as big | Browser at 400 percent, every page | PASS |
 | ACC-07 | Strong contrast | `tests/run.py` | PASS |
 | ACC-08 | Calm stops the noise | `tests/run.py` | PASS |
 | ACC-09 | Reading window | By hand | NOT TESTED |
-| ACC-10 | Labels for screen readers | Script. Nobody listened to it with NVDA, TalkBack or VoiceOver yet | PARTIAL |
+| ACC-10 | Labels for screen readers | `tests/access_test.mjs`. Nobody listened to it with NVDA, TalkBack or VoiceOver yet | PARTIAL |
 | ACC-11 | Reduced motion | By hand | NOT TESTED |
 | ACC-12 | Settings apply, stay and reset | `tests/run.py` knows every option | PARTIAL |
 

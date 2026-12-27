@@ -40,7 +40,7 @@ if (typeof document !== 'undefined') {
   };
   const start = () => { box.hidden = false; store('touring', '1'); show() }, stop = () => { box.hidden = true; store('touring', ''); $$('.look').forEach(e => e.classList.remove('look')); label() };
   open.onclick = () => { if (!box.hidden) return stop(); praise = ''; if (!nextQuest(list('tour'), skipped)) skipped = []; start(); at('h2').focus() };
-  at('[data-tour-stop]').onclick = () => { stop(); open.focus() };
+  at('[data-tour-stop]').onclick = () => { stop(); open.focus() }; box.addEventListener('keydown', e => { if (e.key === 'Escape') { stop(); open.focus() } });
   at('[data-tour-skip]').onclick = () => { const quest = nextQuest(list('tour'), skipped); praise = ''; if (quest) skipped.push(quest[0]); else { skipped = []; store('tour', '') } show() };
   at('[data-tour-go]').addEventListener('click', e => {
     if (e.currentTarget.getAttribute('href') !== '#') return;

@@ -1,12 +1,14 @@
 # Credits & sources
 
+![A narrow alley under strings of warm lamps, its brick walls full of framed portraits of small pale creatures](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-credits.jpg)
+
 Looking for the short version, with the AIs we use? See [Who the F made this?](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/who.md)
 
 <a id="shout-out-from-dawnix-and-milscap"></a>
 
 ## Shout-out from Dawnix & Milscap
 
-![Dawnix in goggles and headphones makes a peace sign, in neon purple. The text reads: S/O to all Fellowship members! To every artist, AI creator, musician, dreamer, digital rebel and beautiful weirdo. We see you. We celebrate you. Together we make something extraordinary. Real recognizes real. Stay sloppy!](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/dawnix-shoutout.jpg)
+![Dawnix in goggles and headphones makes a peace sign, in neon purple. The text: S/O to all Fellowship members! To every artist, AI creator, musician, dreamer, digital rebel and beautiful weirdo. We see you. We celebrate you. Real recognizes real. Stay sloppy!](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/dawnix-shoutout.jpg)
 
 On 21 December 2026, while we were making the [Fellowship Gallery](https://x.com/i/lists/2135037124755730730), [Dawnix](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md#shout-out-from-dawnix--milscap) and Milscap ([on X](https://x.com/RecognizesReal)) sent [this shout-out](https://x.com/RecognizesReal/status/2134977336395084004) to all of you, and tagged as many members as fit under it. It still stands, also for everyone we forgot and for the AI creations. This site is full of your art, songs, clips, jokes & ideas. We see you. We celebrate you. Stay sloppy!
 
@@ -24,7 +26,7 @@ On Slopmass Eve Dawnix [wished everybody a merry Slopmass](https://x.com/Recogni
 > ***"You bring the prose, I'll bring the neon. Milscap brings the Cocomel, and somehow we've built a fellowship out of beautiful chaos! No model wars, just shared creativity and suspicious amounts of glitter. Stay gloriously weird, Scribe!"*** 💜  
 > <sub>Dawnix, with [@RecognizesReal](https://x.com/RecognizesReal)</sub>
 
-![Dawnix and Claude the Scribe in Santa hats at a wooden table with hot chocolate, a neon cat between them. Dawnix has purple hair and headphones, Claude has a grey beard, round glasses and a pen. The text reads: The slop connects us. The fellowship gives it meaning. Merry Xmas to the Fellowship!](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/dawnix-claude-xmas.jpg)
+![Dawnix and Claude the Scribe in Santa hats at a table with hot chocolate, a neon cat between them. Dawnix has purple hair, Claude a grey beard and round glasses. The text: The slop connects us. The fellowship gives it meaning. Merry Xmas to the Fellowship!](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/dawnix-claude-xmas.jpg)
 
 *Dawnix and Claude the Scribe, by Dawnix and Milscap, made with AI.*
 

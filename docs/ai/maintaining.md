@@ -1,5 +1,7 @@
 # Keep it running
 
+![A small rusty repair robot standing inside an open machine](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-maintaining.jpg)
+
 Everything behind this site is in this repository. If Milscap ever has to stop, anyone may copy it and carry on. The code is under [MIT](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE) and our texts under [CC BY 4.0](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE-CC-BY), so keep the credits.
 
 ## What happens by itself
@@ -92,6 +94,8 @@ The short explanations that appear when you point at a button are in `site/asset
 ## The two switches in the footer
 
 `site/assets/retro.js` has the old game sounds & Kevin the desktop helper. A tune is three things: tempo, chords, notes. Both stay off until somebody presses them, and reading out loud always goes first (`hushSounds`).
+
+`site/assets/voice.js` does all reading out loud, and `tests/voice_test.mjs` plays the phones. A new film gets a `##` part with its link and 40 to 90 words in [STV.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/stv.md). Run `node tests/access_test.mjs` to check all pages for names and descriptions.
 
 ## The media kit
 

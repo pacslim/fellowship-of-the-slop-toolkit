@@ -20,43 +20,43 @@ label();
 // the easy access box
 const picks = $$('[data-easy]', easy), sync = () => picks.forEach(p => { const v = root.dataset[p.dataset.easy] || ''; if (p.type === 'checkbox') p.checked = !!v; else p.value = v });
 const calmed = () => { if (root.dataset.calm) dispatchEvent(new Event('calm')) };
-$('#easy-open').onclick = () => { sync(); voices(); easy.showModal() };
+$('#easy-open').onclick = () => { sync(); saidEasy.textContent = ''; voiceList(); easy.showModal() };
 easy.onclick = e => { if (e.target === easy || e.target.closest('a')) easy.close() };
-easy.oninput = e => { const p = e.target; choose(p.dataset.easy, p.type === 'checkbox' ? p.checked && '1' : p.value); calmed() };
-$('[data-easy-off]').onclick = () => { picks.forEach(p => choose(p.dataset.easy, '')); sync(); heard.textContent = 'Everything is back to normal' };
+easy.oninput = e => { const p = e.target; if (!p.dataset.easy) return; choose(p.dataset.easy, p.type === 'checkbox' ? p.checked && '1' : p.value); calmed() };
+$('[data-easy-off]').onclick = () => { picks.forEach(p => choose(p.dataset.easy, '')); sync(); ['voice', 'speed', 'online'].forEach(k => ALOUD.keep(k, '')); voiceList(); heard.textContent = 'Everything is back to normal' };
 
 // the reading window follows the mouse and the Tab key. On a touch screen it stays in the middle and the page moves
 const lookAt = y => root.style.setProperty('--at', y + 'px'), middle = e => { const r = e.getBoundingClientRect(); lookAt(r.top + r.height / 2) };
 addEventListener('pointermove', e => { if (e.pointerType === 'mouse') lookAt(e.clientY) }, { passive: true });
 addEventListener('focusin', e => { if (e.target.matches(':focus-visible')) middle(e.target) });
 
-// Reads the page out loud from where you are. Only with a voice of the device itself, so no text is sent anywhere
-const aloud = $('#aloud'), voices = () => (window.speechSynthesis?.getVoices() || []).filter(v => v.lang.startsWith('en') && v.localService);
-let queue = [], said = [], turn = 0;
+// Reads the page out loud from where you are. voice.js does the talking
+const aloud = $('#aloud'), pauseIt = $('[data-pause]'), saidEasy = $('.said', easy), voicePick = $('[data-voice]'), speedPick = $('[data-speed]');
 const toRead = e => {
-  const c = e.cloneNode(true); $$('button, .here, [aria-hidden]', c).forEach(x => x.remove()); $$('td, th', c).forEach(x => x.append('. '));
-  return c.textContent.replace(/\s+/g, ' ').trim();
+  const c = e.cloneNode(true); $$('button, .here, .note, script, style, [hidden], [aria-hidden=true], [role=doc-backlink]', c).forEach(x => x.remove()); $$('td, th, p, br', c).forEach(x => x.append('. ')); $$('br', c).forEach(x => x.replaceWith('. '));
+  return c.textContent.replace(/\s+/g, ' ').replace(/([.!?:;,…]["”’)]*)(?: ?\.)+(?=\s|$)/g, '$1').trim();
 };
-const hush = () => { turn++; queue = []; $('.reading')?.classList.remove('reading'); aloud.hidden = true; window.speechSynthesis?.cancel() };
-const readOn = () => {
-  $('.reading')?.classList.remove('reading');
-  const e = queue.shift(), mine = turn; if (!e?.isConnected) return hush();
-  const text = toRead(e); if (!text) return readOn();
-  e.classList.add('reading'); e.scrollIntoView({ block: 'center', behavior: 'instant' }); middle(e);
-  // short pieces: some browsers stop in the middle of a long one
-  said = text.match(/.{1,200}(?=\s|$)/g).map(t => Object.assign(new SpeechSynthesisUtterance(t), { voice: voices()[0], lang: 'en' }));
-  said.at(-1).onend = () => { if (mine === turn) readOn() };
-  said.forEach(u => speechSynthesis.speak(u));
+const unmark = () => $('.reading')?.classList.remove('reading');
+$('[data-aloud]').onclick = () => {
+  const parts = $$('h1, h2, h3, h4, p, li, tr, pre, summary, blockquote', $('#main')).filter(e => !e.parentElement.closest('li, tr, pre, blockquote, .light, .taped, [aria-hidden=true]') && !e.matches('.posts, .edit') && e.checkVisibility?.({ visibilityProperty: true }) !== false);
+  const first = parts.findIndex(e => e.getBoundingClientRect().bottom > 90), queue = parts.slice(Math.max(0, first));
+  ALOUD.read(() => {
+    unmark(); const e = queue.shift(); if (!e?.isConnected) return;
+    const text = toRead(e); if (!text) return { text };
+    e.classList.add('reading'); e.scrollIntoView({ block: 'center', behavior: 'instant' }); middle(e);
+    return { text, lang: e.closest('[lang]').lang };
+  }, {
+    note: saidEasy, state: () => { easy.close(); aloud.hidden = false; pauseIt.textContent = 'Pause'; pauseIt.focus({ preventScroll: true }) },
+    end: () => { const here = aloud.contains(document.activeElement); unmark(); aloud.hidden = true; if (here) $('#easy-open').focus({ preventScroll: true }) }
+  });
 };
-$('[data-aloud]').onclick = async () => {
-  // some browsers load their voices late
-  if (!voices().length) await new Promise(r => { window.speechSynthesis?.addEventListener('voiceschanged', r, { once: true }); setTimeout(r, 1000) });
-  if (!voices().length) return heard.textContent = $('.said', easy).textContent = 'This browser has no English voice of its own. Edge, Chrome and Safari usually have one.';
-  easy.close(); hush();
-  const parts = $$('h1, h2, h3, p, li, tr, pre, blockquote', $('#main')).filter(e => !e.parentElement.closest('li, tr, pre, blockquote, .light') && e.checkVisibility?.() !== false);
-  const first = parts.findIndex(e => e.getBoundingClientRect().bottom > 90);
-  queue = parts.slice(Math.max(0, first)); aloud.hidden = false; $('[data-pause]').textContent = 'Pause'; $('[data-pause]').focus(); readOn();
-};
-$('[data-pause]').onclick = e => { const go = speechSynthesis.paused; go ? speechSynthesis.resume() : speechSynthesis.pause(); e.target.textContent = go ? 'Pause' : 'Go on' };
-$('[data-hush]').onclick = () => { hush(); $('#easy-open').focus() };
-addEventListener('pagehide', hush);
+pauseIt.onclick = () => { pauseIt.textContent = ALOUD.pause() ? 'Go on' : 'Pause' };
+$('[data-hush]').onclick = ALOUD.stop;
+addEventListener('newpage', ALOUD.stop);
+// which voice, and how fast. Only voices of this device, or online ones for whoever said yes
+function voiceList() {
+  const had = ALOUD.kept('voice'); voicePick.replaceChildren(new Option("The device's own choice", ''), ...ALOUD.usable('en').map(v => new Option(v.name.replace(/^Microsoft | - English.*$/g, '') + (v.localService === false ? ' (online)' : ''), v.voiceURI)));
+  voicePick.value = had; if (voicePick.selectedIndex < 0) voicePick.value = ''; speedPick.value = ALOUD.kept('speed');
+}
+window.speechSynthesis?.addEventListener?.('voiceschanged', () => { if (easy.open) voiceList() });
+voicePick.onchange = () => ALOUD.keep('voice', voicePick.value); speedPick.onchange = () => ALOUD.keep('speed', speedPick.value);

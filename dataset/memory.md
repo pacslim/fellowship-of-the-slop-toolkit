@@ -796,6 +796,12 @@ A: Very. There's a file for robots called llms.txt, every page as plain text, an
 Q: How do I let two AIs work together? | Can Claude and Grok work together?
 A: Put them in one shared folder and let them leave notes for each other. Guide 6 explains it, after an idea by Ow Kewl. They argue less than people do. => guides.html#6-let-several-ais-work-together
 
+Q: Can you read aloud?
+A: Yes, with your own device's voice. Press the 🔊 at my answer. I sound almost as good as I look. => access.html#read-aloud
+
+Q: Can I use the site with a screen reader or only a keyboard?
+A: Yes, it's made for that. Pictures, tables and buttons have names, and our cartoons are described in words. Nobody has tried a real screen reader yet, so tell us what's wrong. => access.html
+
 ## Our own apps
 link: tools.html#our-own-free-tools
 by: Milscap (WSFM), with the AIs around the house

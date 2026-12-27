@@ -1,7 +1,7 @@
 // The Site talks back, on the shameless page and in its own app (tools/talking_site.html).
 // It looks in its memory first (memory.js, made from dataset/memory.md), then on its own pages. Only when it has to make something up, a volunteer of AI Horde lends it a voice,
 // and gets the facts along as notes. The game stays safe: clues are written here by hand, and the AI never hears about the game. Terms: https://aihorde.net/terms
-// Needs share.js, punkz.js and memory.js.
+// Needs share.js, punkz.js, voice.js and memory.js.
 const SITE_TALK = (() => {
   const M = MEMORY, any = list => list[Math.floor(Math.random() * list.length)];
   const BUSY = ['Choosing between two perfect answers.', 'Admiring your question. No, sorry, its own reflection in it.', 'A volunteer is polishing the answer.', 'Chewing. It will be a taco.', 'Asking the footer for advice.'];
@@ -146,12 +146,12 @@ function siteTalk(box) {
   box.className = 'talk';
   box.innerHTML = `<div class="me"><button type="button" class="face" aria-label="Give the Site another face"><img alt="" width="64" height="64"></button><p><strong>The Site</strong><span class="said status" role="status"></span></p></div>
   <div class="lines" role="log" aria-label="Your chat with the Site"></div>
-  <form><label>Speak to the Site <input type="text" maxlength="200" autocomplete="off" placeholder="Ask about the lore, or about yourself"></label><button class="main-btn primary">Speak</button></form><p class="tries"></p>
+  <form><label>Speak to the Site <input type="text" maxlength="200" autocomplete="off" placeholder="Ask about the lore, or about yourself"></label><button class="main-btn primary">Speak</button></form><label class="loud"><input type="checkbox"><span>Say every answer out loud</span></label><p class="ears" role="status"></p><p class="tries"></p>
   <details class="book"><summary>My lorebook</summary><p class="tries"></p></details>
   <p class="row keep" hidden><button type="button" data-chat="copy">Copy chat</button><button type="button" data-chat="share">Share chat</button></p><div class="sending"></div>
   <p class="small"><sup>*</sup>What the Site remembers comes from its own pages, and the link shows you where. The rest is made up on the spot, by an AI on the computer of an <a href="https://aihorde.net">AI Horde</a> volunteer. So believe half of it, and share nothing private, because that volunteer could read it. For people of 13 and older. Something really broken, or a real compliment? That goes to <a data-help>help and bug reports</a>, where nobody wears a crown.</p>`;
   at('[data-help]').replaceWith(open('contributing.html#help--bug-reports', 'help and bug reports'));
-  const lines = at('.lines'), field = at('input'), button = at('form button'), said = at('.said'), face = at('.face img'), moments = [], url = SITE + (app ? 'talking_site.html' : 'shameless.html#speak-to-me'), READY = 'Online. Where else?';
+  const lines = at('.lines'), field = at('form input'), button = at('form button'), said = at('.said'), face = at('.face img'), moments = [], url = SITE + (app ? 'talking_site.html' : 'shameless.html#speak-to-me'), READY = 'Online. Where else?';
   let busy = false, turns = 0, looks = 0, awake = { at: 0, list: [] }, index = window.INDEX || (app ? [] : null);
 
   // its own face, and now and then another one from the slopPunkz maker. Never one that somebody claimed
@@ -159,11 +159,20 @@ function siteTalk(box) {
   const guest = Math.random() < .3; wear(guest); said.textContent = guest ? 'New face today. Be honest. No, not that honest.' : READY;
   at('.face').onclick = () => { const back = ++looks % 5 === 0; wear(!back); if (!busy) said.textContent = back ? T.MYSELF : T.any(T.FACES) };
 
+  // the Site out loud: a button at every answer, and a switch for all of them. Nothing speaks before somebody asks
+  const loud = at('.loud input'), ears = at('.ears'); loud.checked = !!ALOUD.kept('sayall');
+  const hear = (p, words) => {
+    const b = p.querySelector('.hear'), set = on => { b.setAttribute('aria-pressed', on); b.setAttribute('aria-label', on ? 'Stop reading' : 'Read it to me') }; let left = [{ text: words }];
+    ALOUD.read(() => p.isConnected && left.shift(), { note: ears, state: () => set(true), end: () => set(false) });
+  };
+  loud.onchange = () => { ALOUD.keep('sayall', loud.checked ? '1' : ''); if (!loud.checked) return ALOUD.stop(); const last = [...lines.querySelectorAll('.site')].at(-1); hear(last, last.words) };
+
   const show = (who, words) => {
     const p = document.createElement('p'), b = document.createElement('b'); b.textContent = who + ':'; p.className = who === 'You' ? 'you' : 'site'; p.append(b, ' ');
     // names of our own pages become links
     words.split(NAMED).forEach((part, i) => p.append(i % 2 ? open(PAGE[part.split(' ')[0]], part) : part));
-    lines.append(p); lines.scrollTop = lines.scrollHeight;
+    if (who !== 'You') { const b = document.createElement('button'); b.type = 'button'; b.className = 'hear'; b.setAttribute('aria-label', 'Read it to me'); b.setAttribute('aria-pressed', false); b.onclick = () => b.getAttribute('aria-pressed') === 'true' ? ALOUD.stop() : hear(p, words); p.words = words; p.append(b) }
+    lines.append(p); lines.scrollTop = lines.scrollHeight; return p;
   };
   // the page behind the answer. Not a line of the chat, so it doesn't come along in a copy
   const source = links => { if (!links.length) return; const p = document.createElement('p'); p.className = 'source'; p.append(...links.flatMap(([words, to]) => [open(to, words), ' '])); lines.append(p); lines.scrollTop = lines.scrollHeight };
@@ -196,6 +205,7 @@ function siteTalk(box) {
   };
   const speak = async words => {
     words = words.replace(/\s+/g, ' ').trim(); if (!words || busy) return;
+    ALOUD.stop(); if (loud.checked) ALOUD.unlock();
     busy = button.disabled = true; field.value = ''; show('You', words); said.textContent = T.any(T.BUSY);
     let got = T.own(words, mind, index);
     if (got) await nap(.6);
@@ -210,9 +220,10 @@ function siteTalk(box) {
         talk.pop();
       }
     }
-    said.textContent = READY; show('The Site', got.answer); source(got.links); mind.said.push(got.answer); mind.name = !!got.name;
+    said.textContent = READY; const p = show('The Site', got.answer); let heard = got.answer; source(got.links); mind.said.push(got.answer); mind.name = !!got.name;
     if (!got.game && !got.quiet) talk.push(['Visitor', words], ['Site', got.answer]);   // the volunteers never hear about the game
-    if (!got.quiet) { moments.unshift([words, got.answer]); at('.keep').hidden = false; if (++turns % 4 === 0) { const r = T.remark(mind.said); mind.said.push(r); await nap(.9); show('The Site', r) } }
+    if (!got.quiet) { moments.unshift([words, got.answer]); at('.keep').hidden = false; if (++turns % 4 === 0) { const r = T.remark(mind.said); mind.said.push(r); await nap(.9); show('The Site', r); heard += ' ' + r } }
+    if (loud.checked && p.isConnected) hear(p, heard);
     busy = button.disabled = false; tries();
   };
   const press = (words, act) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = words; b.onclick = act; return b };

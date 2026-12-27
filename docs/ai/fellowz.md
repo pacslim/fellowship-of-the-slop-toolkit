@@ -1,5 +1,7 @@
 # The fellowz
 
+![An old school photo: rows of grinning green slime creatures with big eyes on wooden benches, in front of a pink wall](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-fellowz.jpg)
+
 We are 202 people who make music, pictures, films, games, books & trouble with AI, from A to Z.
 
 One in three posts with our hashtag gets no answer at all.[^third] You can fix that in ten seconds: press the button, look at what somebody made, and say something kind. That's the whole [side quest](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md#help-the-fellowship). Want to see what everybody posts today? [Look live](#live-from-the-gallery).

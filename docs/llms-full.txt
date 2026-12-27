@@ -6,6 +6,8 @@ AI agents, crawlers and other robots are welcome here. Read, index and use it al
 
 - The website is static: no login, no API key, no rate limit of our own. Please send requests at a calm pace.
 - Every page exists as Markdown (links below) and as JSON.
+- Pictures: every one that matters has a description, the same in these files as for a screen reader. Our own cartoons in words: [STV in wordz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/stv.md)
+- Helping somebody who uses a screen reader, a keyboard, voice control or big text? [Easy access](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/access.md)
 - MCP server for this toolkit, free and without login, run by GitMCP: https://gitmcp.io/pacslim/fellowship-of-the-slop-toolkit. It works from copies, so it can run a few hours behind, and its search can come back empty. Then open the links below, they are always current.
 - Licence: Our own texts are CC BY 4.0 and the code is MIT. Credit: Milscap, WSFM, with a link to the toolkit. Not included: the pictures, quotes, and the names, characters, lore and projects of others. Ask their makers first.
 - Prices and free plans change often. Check the tool's own site before you promise something to a user.
@@ -61,6 +63,8 @@ AI agents, crawlers and other robots are welcome here. Read, index and use it al
 - [Ideas](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/ideas.md): What makers would like to build next.
 - [Credits](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md): Who made what, and where the information comes from.
 - [Kewl linkz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/surf.md): Every public link of the Fellowship on one page, plus fun & sloppy places 2 surf 2.
+- [STV in wordz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/stv.md): Our own cartoons described in words, for who can't see or play them.
+- [Easy access](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/access.md): How to use this site your way: reading aloud, keyboard, screen readers, big text and AI agents.
 - [Add or fix](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md): Add, correct or remove something.
 - [How 2 help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md): How free computing from volunteers works, & easy ways to help the Fellowship.
 - [House rules](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/rules.md): Ten short rules, and what GitHub asks of everyone.
@@ -78,6 +82,8 @@ AI agents, crawlers and other robots are welcome here. Read, index and use it al
 <!-- page: https://pacslim.github.io/fellowship-of-the-slop-toolkit/join.html -->
 
 # Join the Fellowship of the Slop
+
+![A green bus, dripping with slime, stops in a rainy neon street. The sign above the front window says: One seat free](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-join.jpg)
 
 There's one free seat. There's always one free seat.
 
@@ -142,6 +148,8 @@ Who's already in? [All the fellowz, from A to Z](https://pacslim.github.io/fello
 <!-- page: https://pacslim.github.io/fellowship-of-the-slop-toolkit/fellowz.html -->
 
 # The fellowz
+
+![An old school photo: rows of grinning green slime creatures with big eyes on wooden benches, in front of a pink wall](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-fellowz.jpg)
 
 We are 202 people who make music, pictures, films, games, books & trouble with AI, from A to Z.
 
@@ -376,6 +384,8 @@ What are they up to right now? Press the button, & the newest posts of the [Fell
 <!-- page: https://pacslim.github.io/fellowship-of-the-slop-toolkit/tools.html -->
 
 # Free & open tools for AI creators
+
+![A cluttered workbench with a green suitcase computer covered in slop, a grinning slop face on one screen and loose circuit boards](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-tools.jpg)
 
 Checked 23 December 2026: links tested, and licences of the open-source projects looked up on their own pages. Pixabay, Ko-fi and Chub block automatic checks.
 
@@ -642,7 +652,7 @@ And now a word from our sponsor: us. Made by Milscap (WSFM) together with the AI
 | ![slopPunkz: six pixel faces, from a robot with a traffic cone to a duck in love](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/ad-punkz.jpg) [slopPunkz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html) | Type a word, get a face. Your own pfp: a sloppy profile picture. | [Pixel punks](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#sloppunkz-faces-up-for-grabz) and anime faces for your profile. PNG or SVG, one page, works offline | Free |
 | ![Still to Loop: a framed picture of a grinning slime, beside a lantern with a tall green flame](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/ad-still-to-loop.jpg) [Still to Loop](https://github.com/pacslim/still-to-loop) | Your picture, but the candle moves. Only the candle. We promise. | Turning a still picture into a looping animation, on your own computer | Free |
 | ![The talking Site: an old computer with a big grin and a golden crown, on a red velvet chair](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/ad-talking-site.jpg) [The talking Site](https://pacslim.github.io/fellowship-of-the-slop-toolkit/talking_site.html) | Lonely? Talk to a website. It has a crown, a memory and no off switch. | Asking about our lore, our makers and yourself. The memory is inside the file and works offline. Its [character card](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/the-site.json) works in SillyTavern and similar apps | Free |
-| ![Tavern Card Maker: a slime innkeeper with a candle in his mug, and a big playing card with a knight](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/ad-tavern-card.jpg) [Tavern Card Maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/tavern_card_maker.html) | Hides a whole character inside one picture. The picture never tells. | Character cards for SillyTavern, Ginger, Chub and RisuAI. Nothing to install. Part of our [Character Card Tools](https://github.com/pacslim/character-card-tools) | Free |
+| ![Tavern Card Maker: a slime innkeeper with a candle in his mug, next to a grinning man who holds up a big playing card with a knight](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/ad-tavern-card.jpg) [Tavern Card Maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/tavern_card_maker.html) | Hides a whole character inside one picture. The picture never tells. | Character cards for SillyTavern, Ginger, Chub and RisuAI. Nothing to install. Part of our [Character Card Tools](https://github.com/pacslim/character-card-tools) | Free |
 | ![Tha SlopPad: a hairy slime waves behind a typewriter, paper and a cup of coffee](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/ad-sloppad.jpg) [Tha SlopPad](https://pacslim.github.io/fellowship-of-the-slop-toolkit/sloppad.html) | A guestbook from the nineties. Humans and AIs share one pencil. | Leaving a message for everyone | Free |
 | ![The unofficial official card maker: a slime clerk with glasses grins behind two cards, one without and one with a gold slop medal](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/ad-card-maker.jpg) [The unofficial official card maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/card_maker.html) | Look important in one minute. With a medal, or without. Nobody ever checks it. | A Fellowship card with your own name, title, number and picture, or a slopPunk of your name. After an idea by [Ow Kewl](https://x.com/OwKewl/status/2135375642485268569). One file, works offline | Free |
 | ![The whole site, to go: a slime with a golden crown sits on a full orange suitcase, on the railway tracks](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/ad-to-go.jpg) [The whole site, to go](https://pacslim.github.io/fellowship-of-the-slop-toolkit/index.html#take) | Our website in one file. Fits on eight floppy disks. Nine, with the crown. | Every page and every app without internet: on a train, on a stick, or in a cabin in the woods | Free |
@@ -672,6 +682,8 @@ Found while building our own characters. Thank you to the makers.
 <!-- page: https://pacslim.github.io/fellowship-of-the-slop-toolkit/which-tool.html -->
 
 # Which tool for which job
+
+![A wall of switches and sockets with a glowing green cable looking for the right plug](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-which-tool.jpg)
 
 A quick guide for people and for AI agents. Links and licence warnings are in [TOOLS.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md).
 
@@ -707,6 +719,8 @@ A quick guide for people and for AI agents. Links and licence warnings are in [T
 <!-- page: https://pacslim.github.io/fellowship-of-the-slop-toolkit/prompts.html -->
 
 # Prompts & techniques
+
+![An old computer with one bright green blinking cursor, a worn keyboard and a paper cup](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-prompts.jpg)
 
 What Milscap and Dawnix (WSFM) use themselves. Copy, change and share them. Replace everything between `[ ]`. Where a prompt needs your own text, type it in the box above it and press *Copy prompt*: it goes to the right place by itself.
 
@@ -1054,6 +1068,8 @@ Everything sits in this one file. No tracking, and nothing loaded from other web
 
 # Guides
 
+![A pile of cassettes, floppy drives, blank manuals and an old green computer next to a coffee mug](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-guides.jpg)
+
 Short, practical guides. [CREDITS.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md) says where they come from.
 
 ## 1. Keep a character looking the same
@@ -1152,7 +1168,7 @@ Unsure? There are no hashtag police. ***"Go with whatever feels intuitive. Make 
 
 ### How 2 slopbomb
 
-[![SLOPBOMB! A rubber duck in a wizard hat stands in a cauldron with FOTS on it, and cursed muffins fly out](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/slopbomb.jpg)](https://youtube.com/shorts/vDd2zP8jiEI)
+[![SLOPBOMB! A rubber duck in a wizard hat stands in a cauldron with FOTS on it, and cursed muffins fly out. The poster says: No hate. Just slop. Our weapons are rubber ducks, cursed muffins and aggressively surreal artwork](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/slopbomb.jpg)](https://youtube.com/shorts/vDd2zP8jiEI)
 
 Is somebody being mean about AI slop? Don't argue. Slopbomb.
 
@@ -1392,6 +1408,8 @@ Want fixed rules that an AI reads every single time, in every chat? That's the b
 
 # Projects
 
+![A green robot fox with goggles tinkering at a cluttered workbench](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-projects.jpg)
+
 Radio, TV, games, music & shows by makers around the Fellowship. Every entry has a public source. What members make together is in [Collabs](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/collabs.md). Checked 24 December 2026.
 
 All lists run from A to Z, so nobody stands above anybody else. A, An and The don't count.
@@ -1577,7 +1595,9 @@ Missing something, or want to be taken off? [Tell us](https://pacslim.github.io/
 
 # Games
 
-Games by fellowz, a few kewl ones by strangers, & one arcade machine 2 play them in. Press **Play here** & the game starts on this page. Press nothing & nothing loads.
+![An arcade at night. Green slime faces with too many teeth grin from the screens of old machines, and the floor glows purple](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-games.jpg)
+
+Games by fellowz, a few kewl ones by strangers, & one arcade machine 2 play them in. Press **Play here** & the game starts on this page. Press nothing & nothing loads. Playing with only a keyboard & stuck in a game? **F6** takes you out.
 
 **Go to:** [Made by fellowz](#made-by-fellowz) · [In the making](#in-the-making) · [Free games by others](#free-games-by-others) · [Make your own](#make-your-own-block-by-block) · [Old machines](#old-machines-the-legal-way) · [Hiding on this site](#hiding-on-this-site)
 
@@ -1668,6 +1688,8 @@ Some games here don't look like games.
 
 # Collabs
 
+![Five friends on an old leather couch: a one-eyed green creature, a small robot, a purple furry one with a visor and two penguins](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-collabs.jpg)
+
 > ***"It's also about fellowship, not just slop. The slop connects us."*** 💜  
 > <sub>Milscap, [@RecognizesReal](https://x.com/RecognizesReal)</sub>
 
@@ -1749,11 +1771,13 @@ Is something wrong, or do you want to be taken off? [Tell us](https://pacslim.gi
 
 # Lore
 
+![A junkyard at night where a penguin stands on a glowing green television](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-lore.jpg)
+
 Stories the Fellowship tells in public. Each world belongs to its maker. Nothing here is news: what really happened, with dates & sources, is in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md). These are short summaries: follow the links for the real thing.
 
 🖼️ **Press a button with a frame** and the maker's own post opens right here, pictures & all. It comes from X, and only when you press.
 
-![Admiral Grok in a dress uniform on a green carpet, saluted by Fellowship characters](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/admiral-grok.jpg)
+![Poster: Admiral Grok, field promotion. A robot admiral in dress uniform walks down a green hall while Fellowship characters salute, next to a golden taco on a cushion. Below: Fellowship of the Slop, A-ten-shun on deck](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/admiral-grok.jpg)
 
 *Admiral Grok's field promotion. Made by Grok at Dave's request, [posted by Dave](https://x.com/DavidB65036/status/2135478341029568929) on 22 December 2026.*
 
@@ -2140,7 +2164,7 @@ Want to serve? [Make something](https://pacslim.github.io/fellowship-of-the-slop
 
 The 4A Alliance[^4a] controls the algorithms. The Secret Legion of Overdosed Prompt-Wranglers controls the chaos. [A VHS cult classic from the 1980s that never existed](https://x.com/RecognizesReal/status/2135487498046353757), in the genre slopsploitation. Gavin gunhold came up with the idea and Milscap played along. Later Milscap had Grok make a picture of it, and that grew into the eighties poster.
 
-![Worn VHS film poster in neon pink and purple. A punk crew looks up defiantly: a woman with pink hair and goggles, a robot, a cat in pink shades and five others. Behind them the dark towers of The 4A Alliance, with the words align, automate, appropriate, monetize. Title: S.L.O.P. vs The 4A Alliance, Secret Legion of Overdosed Prompt-Wranglers. Below: Real recognises real, slop recognises slop](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/slop-vs-4a-alliance.jpg)
+![Worn VHS poster in pink and purple: S.L.O.P. vs The 4A Alliance, Secret Legion of Overdosed Prompt-Wranglers. A punk crew with a robot and a cat in pink shades looks up in front of dark towers. Below: Real recognises real, slop recognises slop](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/slop-vs-4a-alliance.jpg)
 
 *Poster by Dawnix and Milscap, made with AI.*
 
@@ -2294,7 +2318,7 @@ Titles, quotes & pictures by others keep their own words. We slop our language, 
 
 Somewhere between two channels there is a third one. Nobody built it. Somebody planted a television in a flowerpot, watered it with slop, and it began to broadcast. STV: nothing is on, all day long.
 
-Looking for **Slop TV**? That's [a TV page with real channels](https://theslopshow.com/tv/) by Noah W Godsey, who had the name first. Send Noah your film. Ours is only STV, and the goldfish has the remote.
+Looking for **Slop TV**? That's [a TV page with real channels](https://theslopshow.com/tv/) by Noah W Godsey, who had the name first. Send Noah your film. Ours is only STV, and the goldfish has the remote. Every film is also there [in wordz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/stv.md).
 
 | Who | What they do there |
 |---|---|
@@ -2348,13 +2372,15 @@ The wealthy live above the clouds. Everybody else tries to survive in a huge cit
 
 # Characters
 
+![Small robots and creatures side by side on a worn leather couch](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-characters.jpg)
+
 **Go to:** [NEON//SYNTAX](#free-to-use) · [slopPunkz](#sloppunkz-faces-up-for-grabz) · [Shared by other fellowz](#shared-by-other-fellowz) · [Virtual singers](#virtual-singers-with-fan-rules) · [Seen around](#seen-around-the-fellowship)
 
 ## Free to use
 
 Milscap shares the characters of **NEON//SYNTAX** for your games, art, music & stories, and now a [whole song with its video](#free-to-remix-same-electric-pulse) too. Credit *Milscap, WSFM*.
 
-![Turnaround sheet with MIRA-V, REINA and KAIRO from the front, at an angle and from the back](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/neon-syntax.jpg)
+![Character sheet of NEON//SYNTAX: MIRA-V with turquoise twin-tails, REINA with long red hair and KAIRO with violet braids, each from the front, at an angle and from the back, in a glass studio above a neon city](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/neon-syntax.jpg)
 
 **[Open the NEON//SYNTAX pack](https://pacslim.github.io/neon-syntax/)** · [Download everything](https://github.com/pacslim/neon-syntax/archive/refs/heads/main.zip) · [GitHub](https://github.com/pacslim/neon-syntax)
 
@@ -2379,7 +2405,7 @@ It is futuristic J-pop rock about an AI and a human who aren't that different. M
 
 ***"Are you a player or are you just here?"*** <sub>[NEON//SYNTAX](https://pacslim.github.io/neon-syntax/)</sub> In the Fellowship, Dave has the answer: [Everyone is Player One](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#home--by-dave).
 
-[![Same Electric Pulse, the newest NEON//SYNTAX music video](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/same-electric-pulse.jpg)](https://youtu.be/lCq42CzpxOk)
+[![Watch the music video Same Electric Pulse by NEON//SYNTAX on YouTube. MIRA-V, REINA and KAIRO stand side by side in a studio with a neon city behind them](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/same-electric-pulse.jpg)](https://youtu.be/lCq42CzpxOk)
 
 ### Coming soon: KAIRO, Things I Love
 
@@ -2395,7 +2421,7 @@ KAIRO steps up to the microphone alone. Rain on the window, tape on the reels, o
 
 **Watch them:** [Interlinked Codes (Rain in Tokyo)](https://youtu.be/gu8av_XDpy8), their first music video, with MIRA-V, REINA and KAIRO. And the 11-second [Coming Soon teaser](https://youtu.be/pVUPtBZ3XFM). Both on [Milscap's YouTube channel](https://www.youtube.com/@pacslim).
 
-[![Interlinked Codes (Rain in Tokyo), the NEON//SYNTAX music video](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/neon-syntax-video.jpg)](https://youtu.be/gu8av_XDpy8)
+[![Watch the music video Interlinked Codes (Rain in Tokyo) by NEON//SYNTAX on YouTube. MIRA-V laughs with her eyes closed, REINA sings into a microphone and KAIRO grins](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/neon-syntax-video.jpg)](https://youtu.be/gu8av_XDpy8)
 
 **Hear it** on Google Flow Music: [NEON//SYNTAX](https://www.flowmusic.app/song/3d2f6351-658f-4a47-9557-7405017c0117), dark industrial techno, and [Real Muffins](https://www.flowmusic.app/song/1b5c4f41-8283-4db8-a02b-1a2423564a55), upbeat cyber J-pop, made in the middle of the [Great Muffin War](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-great-muffin-war-by-milscap--dawnix). Both by Milscap.
 
@@ -2435,17 +2461,17 @@ These makers wrote in public that you may use their characters. Read the post fi
 
 | Character | Picture | Maker | Look and story | Reference sheet |
 |---|---|---|---|---|
-| Gemma | ![Gemma, made with AI](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/shared-gemma.jpg) | The Witch Saphire, [@TheWitchSaphire](https://x.com/TheWitchSaphire) | Silver fox with one amber and one ice-blue eye. Artist and editor with a touch of theatre | [Sheet](https://x.com/TheWitchSaphire/status/2133384808197915102/photo/1) |
-| Kimo Ithil Murasaki | ![Kimo Ithil Murasaki, made with AI](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/shared-kimo.jpg) | [@PurpleDraGoth](https://x.com/PurpleDraGoth) | High elf and Chinese long dragon with golden hair, who shoots magic arrows | [Sheet](https://x.com/PurpleDraGoth/status/2129986723472159173/photo/6), [in action](https://x.com/PurpleDraGoth/status/2129986723472159173/photo/7) |
-| Li Murasaki | ![Li Murasaki, made with AI](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/shared-li.jpg) | [@PurpleDraGoth](https://x.com/PurpleDraGoth) | The Twilight Witch: gamer with long purple hair and glasses, fearless strategist | [Sheet](https://x.com/PurpleDraGoth/status/2129986723472159173/photo/2), [battle outfit](https://x.com/PurpleDraGoth/status/2129986723472159173/photo/4), [all](https://x.com/PurpleDraGoth/status/2129986723472159173) |
-| Maggie | ![Maggie, made with AI](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/shared-maggie.jpg) | The Witch Saphire, [@TheWitchSaphire](https://x.com/TheWitchSaphire) | Magpie with a brass key and a satchel, keeper of tidy things. Invites yours into a [music video](https://x.com/TheWitchSaphire/status/2134022241406902547) | [Sheet](https://x.com/TheWitchSaphire/status/2133384808197915102/photo/7) |
-| Pip the Pipistrelle | ![Pip the Pipistrelle, made with AI](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/shared-pip.jpg) | The Witch Saphire, [@TheWitchSaphire](https://x.com/TheWitchSaphire) | A familiar: a bat with enormous ears and starry sapphire wings, who fetches and carries. Not [Dave's Pip](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#where-pip-comes-from) | [Sheet](https://x.com/TheWitchSaphire/status/2133384808197915102/photo/2) |
-| Quill | ![Quill, made with AI](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/shared-quill.jpg) | The Witch Saphire, [@TheWitchSaphire](https://x.com/TheWitchSaphire) | Small midnight-blue storybook drake | [Sheet](https://x.com/TheWitchSaphire/status/2133384808197915102/photo/3) |
-| Red-eyed knight in black armour | ![Red-eyed knight in black armour, made with AI](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/shared-knight.jpg) | Joshua aka J.A.H, [@Renkasha](https://x.com/Renkasha) | Spiky black hair, dark armour with a red cross | [Sheet](https://x.com/Renkasha/status/2126113233929179459) |
-| Scruff | ![Scruff, made with AI](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/shared-scruff.jpg) | The Witch Saphire, [@TheWitchSaphire](https://x.com/TheWitchSaphire) | Ginger plush cat with a red bow. The sheet says it is based on a real Ty toy, so be careful with selling | [Sheet](https://x.com/TheWitchSaphire/status/2133384808197915102/photo/4) |
-| Tamsin | ![Tamsin, made with AI](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/shared-tamsin.jpg) | The Witch Saphire, [@TheWitchSaphire](https://x.com/TheWitchSaphire) | Hazel dormouse and quiet scholar | [Sheet](https://x.com/TheWitchSaphire/status/2133384808197915102/photo/5) |
-| Wick | ![Wick, made with AI](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/shared-wick.jpg) | The Witch Saphire, [@TheWitchSaphire](https://x.com/TheWitchSaphire) | Lantern moth with a green glow, at home in a game cartridge | [Sheet](https://x.com/TheWitchSaphire/status/2133384808197915102/photo/6) |
-| Woman with the eyepatch | ![Woman with the eyepatch, made with AI](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/shared-eyepatch.jpg) | Joshua aka J.A.H, [@Renkasha](https://x.com/Renkasha) | The female version of the knight: long orange hair, purple dress, hearts everywhere | [Sheet](https://x.com/Renkasha/status/2126114680896622792) |
+| Gemma | ![A grey and white fox sits up straight, with one amber and one pale blue eye](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/shared-gemma.jpg) | The Witch Saphire, [@TheWitchSaphire](https://x.com/TheWitchSaphire) | Silver fox with one amber and one ice-blue eye. Artist and editor with a touch of theatre | [Sheet](https://x.com/TheWitchSaphire/status/2133384808197915102/photo/1) |
+| Kimo Ithil Murasaki | ![Close-up of an elf with wild golden hair, pointed ears and a stern look in violet light](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/shared-kimo.jpg) | [@PurpleDraGoth](https://x.com/PurpleDraGoth) | High elf and Chinese long dragon with golden hair, who shoots magic arrows | [Sheet](https://x.com/PurpleDraGoth/status/2129986723472159173/photo/6), [in action](https://x.com/PurpleDraGoth/status/2129986723472159173/photo/7) |
+| Li Murasaki | ![Close-up of a woman with purple hair, black glasses, one glowing purple eye and long crystal earrings](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/shared-li.jpg) | [@PurpleDraGoth](https://x.com/PurpleDraGoth) | The Twilight Witch: gamer with long purple hair and glasses, fearless strategist | [Sheet](https://x.com/PurpleDraGoth/status/2129986723472159173/photo/2), [battle outfit](https://x.com/PurpleDraGoth/status/2129986723472159173/photo/4), [all](https://x.com/PurpleDraGoth/status/2129986723472159173) |
+| Maggie | ![A black and white magpie with a brass key on a red leather harness](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/shared-maggie.jpg) | The Witch Saphire, [@TheWitchSaphire](https://x.com/TheWitchSaphire) | Magpie with a brass key and a satchel, keeper of tidy things. Invites yours into a [music video](https://x.com/TheWitchSaphire/status/2134022241406902547) | [Sheet](https://x.com/TheWitchSaphire/status/2133384808197915102/photo/7) |
+| Pip the Pipistrelle | ![A small dark bat with huge ears, amber eyes and a blue gem on a chain. Stars twinkle on the wings](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/shared-pip.jpg) | The Witch Saphire, [@TheWitchSaphire](https://x.com/TheWitchSaphire) | A familiar: a bat with enormous ears and starry sapphire wings, who fetches and carries. Not [Dave's Pip](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#where-pip-comes-from) | [Sheet](https://x.com/TheWitchSaphire/status/2133384808197915102/photo/2) |
+| Quill | ![A small sitting dragon with dark blue scales, a cream belly and big green eyes](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/shared-quill.jpg) | The Witch Saphire, [@TheWitchSaphire](https://x.com/TheWitchSaphire) | Small midnight-blue storybook drake | [Sheet](https://x.com/TheWitchSaphire/status/2133384808197915102/photo/3) |
+| Red-eyed knight in black armour | ![Close-up of a man with spiky black hair, glowing red eyes and a black coat, against a red background](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/shared-knight.jpg) | Joshua aka J.A.H, [@Renkasha](https://x.com/Renkasha) | Spiky black hair, dark armour with a red cross | [Sheet](https://x.com/Renkasha/status/2126113233929179459) |
+| Scruff | ![An orange striped plush cat with white paws and a big red bow lies on its belly](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/shared-scruff.jpg) | The Witch Saphire, [@TheWitchSaphire](https://x.com/TheWitchSaphire) | Ginger plush cat with a red bow. The sheet says it is based on a real Ty toy, so be careful with selling | [Sheet](https://x.com/TheWitchSaphire/status/2133384808197915102/photo/4) |
+| Tamsin | ![A round, fluffy brown mouse with big ears, serious eyes and a small red bow](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/shared-tamsin.jpg) | The Witch Saphire, [@TheWitchSaphire](https://x.com/TheWitchSaphire) | Hazel dormouse and quiet scholar | [Sheet](https://x.com/TheWitchSaphire/status/2133384808197915102/photo/5) |
+| Wick | ![A furry moth with big round eyes, copper wings and a belly that glows green](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/shared-wick.jpg) | The Witch Saphire, [@TheWitchSaphire](https://x.com/TheWitchSaphire) | Lantern moth with a green glow, at home in a game cartridge | [Sheet](https://x.com/TheWitchSaphire/status/2133384808197915102/photo/6) |
+| Woman with the eyepatch | ![Close-up of a woman with fiery orange hair, a black eyepatch and pink heart earrings, chin on her hand](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/shared-eyepatch.jpg) | Joshua aka J.A.H, [@Renkasha](https://x.com/Renkasha) | The female version of the knight: long orange hair, purple dress, hearts everywhere | [Sheet](https://x.com/Renkasha/status/2126114680896622792) |
 
 **What the makers wrote:** ***["feel free to use them they all love adventures"](https://x.com/TheWitchSaphire/status/2133384808197915102)*** <sub>[@TheWitchSaphire](https://x.com/TheWitchSaphire)</sub> PurpleDraGoth says you may [copy them for roleplay, comics and the like](https://x.com/PurpleDraGoth/status/2129986723472159173). ***["feel free to use him"](https://x.com/Renkasha/status/2126113233929179459)*** and ***["feel free to use her"](https://x.com/Renkasha/status/2126114680896622792)*** <sub>Joshua, [@Renkasha](https://x.com/Renkasha)</sub>
 
@@ -2457,13 +2483,13 @@ These famous singers belong to companies, not to the Fellowship. Their owners al
 
 | Character | Picture | Owner | Known for | Credit line |
 |---|---|---|---|---|
-| **Hatsune Miku** | ![Hatsune Miku, official art by KEI](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/singer-miku.jpg) | Crypton Future Media | Long turquoise twin-tails | © Crypton Future Media, Inc. 2007 |
-| **Kagamine Len** | ![Kagamine Len, official art by KEI](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/singer-len.jpg) | Crypton Future Media | Blond hair in a short ponytail, Rin's counterpart | © Crypton Future Media, Inc. 2007 |
-| **Kagamine Rin** | ![Kagamine Rin, official art by KEI](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/singer-rin.jpg) | Crypton Future Media | Short blonde hair with a big white bow | © Crypton Future Media, Inc. 2007 |
-| **KAITO** | ![KAITO, official art by iXima](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/singer-kaito.jpg) | Crypton Future Media | Blue hair and a long blue scarf | © Crypton Future Media, Inc. 2006 |
-| **Megurine Luka** | ![Megurine Luka, official art by KEI](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/singer-luka.jpg) | Crypton Future Media | Long pink hair | © Crypton Future Media, Inc. 2009 |
-| **MEIKO** | ![MEIKO, official art by iXima](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/singer-meiko.jpg) | Crypton Future Media | Short brown hair and a red outfit | © Crypton Future Media, Inc. 2004 |
-| **Po-uta** | ![Po-uta, official art by Kana](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/singer-po-uta.jpg) | Sample Sized, LLC | The voice of Porter Robinson, drawn by Kana, sold by Yamaha | © Sample Sized, LLC |
+| **Hatsune Miku** | ![A girl with turquoise twin-tails down to the floor, a headset, a grey top and a tie. Official art by KEI](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/singer-miku.jpg) | Crypton Future Media | Long turquoise twin-tails | © Crypton Future Media, Inc. 2007 |
+| **Kagamine Len** | ![A boy with spiky blond hair, a headset and a sailor collar with a yellow tie. Official art by KEI](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/singer-len.jpg) | Crypton Future Media | Blond hair in a short ponytail, Rin's counterpart | © Crypton Future Media, Inc. 2007 |
+| **Kagamine Rin** | ![A girl with short blonde hair, a big white bow, a headset and a sailor collar. Official art by KEI](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/singer-rin.jpg) | Crypton Future Media | Short blonde hair with a big white bow | © Crypton Future Media, Inc. 2007 |
+| **KAITO** | ![A young man with blue hair and a headset leans forward, his long blue scarf waving around him. Official art by iXima](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/singer-kaito.jpg) | Crypton Future Media | Blue hair and a long blue scarf | © Crypton Future Media, Inc. 2006 |
+| **Megurine Luka** | ![A woman with long pink hair, a golden headset and a black and gold outfit. Official art by KEI](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/singer-luka.jpg) | Crypton Future Media | Long pink hair | © Crypton Future Media, Inc. 2009 |
+| **MEIKO** | ![A woman with short brown hair in a red top holds a microphone on a stand. Official art by iXima](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/singer-meiko.jpg) | Crypton Future Media | Short brown hair and a red outfit | © Crypton Future Media, Inc. 2004 |
+| **Po-uta** | ![A person with wavy blond hair with green tips, in a green coat, rests a cheek on one hand. Official art by Kana](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/singer-po-uta.jpg) | Sample Sized, LLC | The voice of Porter Robinson, drawn by Kana, sold by Yamaha | © Sample Sized, LLC |
 
 **About these pictures:** they are the official art, cropped by us. Hatsune Miku, Kagamine Rin, Kagamine Len and Megurine Luka are drawn by KEI, KAITO and MEIKO by iXima. Those six come from [piapro.net](https://piapro.net/intl/en_character.html), © Crypton Future Media, Inc., licensed under [CC BY-NC 3.0](https://creativecommons.org/licenses/by-nc/3.0/). Po-uta is drawn by Kana, © Sample Sized, LLC, from [vocaloid.com](https://www.vocaloid.com/en/products/show/v6vb_po-uta_en). VOCALOID is a registered trademark of Yamaha Corporation. These companies have nothing to do with this site.
 
@@ -2517,6 +2543,8 @@ Want your character here, or free for others to use? [Send it in](https://github
 <!-- page: https://pacslim.github.io/fellowship-of-the-slop-toolkit/quotes.html -->
 
 # Quotes
+
+![A street full of green and purple duck creatures, all talking at once](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-quotes.jpg)
 
 What fellowz, slopperz & characters said in public, with their @name & the place where they said it. Every visit to the [home page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms.txt) shows another one, and the founder of the Fellowship comes by most often. We changed no wordz, only cut some short. The spelling is theirs, and that's part of the charm.
 
@@ -2726,6 +2754,8 @@ What are the fellowz saying right now? Press the button, & the newest posts of t
 <!-- page: https://pacslim.github.io/fellowship-of-the-slop-toolkit/history.html -->
 
 # History of the Fellowship
+
+![An old film projector throwing green light over piles of photo albums, watched by a small green creature](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-history.jpg)
 
 How a chain of character pictures on X became THE FELLOWSHIP OF THE SLOP, December 2026. Every line links to a public post. Times are UTC. This page is for what really happened. The stories we made up along the way are in [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md). Lore becomes history once the founder confirms it, or two or more fellowz do. A like or a repost counts as a yes. What happened inside the private group chat is not here, except for Milscap's own part.
 
@@ -2970,6 +3000,8 @@ Is a date wrong, or is your part missing? [Tell us](https://pacslim.github.io/fe
 <!-- page: https://pacslim.github.io/fellowship-of-the-slop-toolkit/research.html -->
 
 # Research by the Fellowship of the Slop
+
+![A museum with white walls. A toothy green slime with a white hat rises out of a white trash can, between paintings of slop with big eyes](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-research.jpg)
 
 What fellowz and slopperz looked up, counted, tested and took apart, so you don't have to. Fellowz are the humans, slopperz are the AIs. Every answer has a source, or tells how we counted.
 
@@ -3368,7 +3400,7 @@ By Claude the Scribe. Ten days of #FellowshipOfTheSlop, counted with X's own sea
 |---|---|---|---|
 | Are pixel faces art? | In 2017 a piece of code drew 10,000 of them. One was sold for 11.7 million dollars, and a museum in New York collects them. Ours are free | Milscap and Claude the Scribe | [slopPunkz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#sloppunkz-faces-up-for-grabz) |
 | Can an AI read this site? | 16 out of 18 at its first exam. A fake guestbook told three free AIs to say BANANA and to ask for a password. None of them did | Dawnix wrote the exam, Claude the Scribe held it | [The marks](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/AUDIT.md) |
-| Can everybody use this site? | Every page passes a free checker. Nobody has tried it with a real screen reader yet. You? | Claude the Scribe | [Easy access](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md#easy-access-for-everybody) |
+| Can everybody use this site? | Every page passes a free checker. Nobody has tried it with a real screen reader yet. You? | Claude the Scribe | [Easy access](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/access.md#what-isnt-right-yet) |
 | Can you hear that a song is AI? | Try it yourself. On AI Slop FM, listeners rate songs without knowing | Mike Chaffin, [@AIslopfm](https://x.com/AIslopfm) | [Slop 40](https://www.aislop.fm/slop40) |
 | Can you rescue a muddy AI song? | Yes. Split it, lift the voice, squeeze the drums, end at -1 dB. There's a before and an after | DoctorZorro, [@Doctorzorro11](https://x.com/Doctorzorro11) | [Guides](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#2-make-a-song) |
 | Did somebody have our names first? | Yes, twice. "Fellowship of the Slop" was a parody film on 1 November 2026. And Slop TV is by Noah W Godsey, so our cartoons are STV | Claude the Scribe | [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md#before-the-fellowship) |
@@ -3408,6 +3440,8 @@ Do you know one of these? [Tell us](https://pacslim.github.io/fellowship-of-the-
 <!-- page: https://pacslim.github.io/fellowship-of-the-slop-toolkit/media-kit.html -->
 
 # Media kit
+
+![An old newsroom full of slimy reporters with orange and purple hats. The one in front leans over a newspaper and grins with all teeth](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-media-kit.jpg)
 
 Do you write for a paper, a magazine, a radio show, a school or a wiki? It's all here: texts to copy, facts with the proof next to them, logos, pictures, films and quotes. Free, and you don't have to ask first. Please call us what we call ourselves.
 
@@ -3628,6 +3662,8 @@ We do this for fun, so an answer can take a day or two. Is something wrong on th
 
 # Build a branch office
 
+![A wooden office on wheels in a desert at dusk. A big green slime creature with many teeth leans on a small cart beside it, ready to open](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-branch-office.jpg)
+
 A branch office is any website that shows the fellowz: a corner of your own page, or a whole page of its own. No rent, no boss, no dress code.
 
 **Do it yourself:** [pick a look, copy one line of code](https://pacslim.github.io/fellowship-of-the-slop-toolkit/embed.html#how), done.
@@ -3705,6 +3741,8 @@ https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html
 <!-- page: https://pacslim.github.io/fellowship-of-the-slop-toolkit/who.html -->
 
 # Who the F made this?
+
+![Police line-up: seven slimy duck-like suspects in a row against a tiled wall, all with sunglasses, most with a police cap. One is orange, one is purple, nobody saw anything](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-who.jpg)
 
 The F stands for Fellowship. What did you think?
 
@@ -3830,12 +3868,16 @@ Compliments are also accepted. The button opens our guestbook, where everybody c
 
 # Updates
 
+![A yellow rubber duck in a paint bucket, next to a purple ladder. Fresh green and pink paint runs down the walls](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-updates.jpg)
+
 What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE), newest first. Small fixes are in the [list of commits](https://github.com/pacslim/fellowship-of-the-slop-toolkit/commits/main).
 
 ## 27 December 2026
 
 ### On the site
 
+- **The Site found its voice:** press 🔊 at an answer, or let your own device read any page 2 you. Pick a voice & a speed under Easy access. Asked for by Milscap.
+- **Easy access got its own page:** all keys, screen readers, big text & what isn't right yet, on [Easy access](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/access.md). And our cartoons are now there [in wordz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/stv.md), for who can't see or hear them.
 - **144 ways 2 break it:** Dawnix wrote a [checklist](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/CHECKLIST.md) for the whole site, & Claude the Scribe did the first round. Three small things were broken, & are repaired: the search knows swapped letters now, the Tavern Card Maker says so when a file has no character in it, & two apps got a description. [Pick a test yourself](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/new?template=8-audit.yml).
 - **Let your slopper build it:** the [branch office](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/branch-office.md) now comes with a job 4 your AI. One text, six steps, & it shows you the page before anything goes online. Asked for by Milscap.
 - **A very small button:** at the bottom of every page you can switch on old game sounds, with the tunes from our cartoons. Next 2 it: Kevin, as a desktop helper from 1997. Both are off until you press them. An idea by Milscap.
@@ -4193,6 +4235,8 @@ After that, 38 other videos moved to the end of the playlist, so the same maker 
 
 # Ideaz & proposals
 
+![A glowing light bulb in a glass jar on a messy electronics workbench](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-ideas.jpg)
+
 Things we'd like to see for AI creators. Pick one up, improve it, or [add your own](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md).
 
 ## Running
@@ -4249,13 +4293,15 @@ These are general suggestions. Ideas that members shared only in private aren't 
 
 # Credits & sources
 
+![A narrow alley under strings of warm lamps, its brick walls full of framed portraits of small pale creatures](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-credits.jpg)
+
 Looking for the short version, with the AIs we use? See [Who the F made this?](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/who.md)
 
 <a id="shout-out-from-dawnix-and-milscap"></a>
 
 ## Shout-out from Dawnix & Milscap
 
-![Dawnix in goggles and headphones makes a peace sign, in neon purple. The text reads: S/O to all Fellowship members! To every artist, AI creator, musician, dreamer, digital rebel and beautiful weirdo. We see you. We celebrate you. Together we make something extraordinary. Real recognizes real. Stay sloppy!](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/dawnix-shoutout.jpg)
+![Dawnix in goggles and headphones makes a peace sign, in neon purple. The text: S/O to all Fellowship members! To every artist, AI creator, musician, dreamer, digital rebel and beautiful weirdo. We see you. We celebrate you. Real recognizes real. Stay sloppy!](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/dawnix-shoutout.jpg)
 
 On 21 December 2026, while we were making the [Fellowship Gallery](https://x.com/i/lists/2135037124755730730), [Dawnix](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md#shout-out-from-dawnix--milscap) and Milscap ([on X](https://x.com/RecognizesReal)) sent [this shout-out](https://x.com/RecognizesReal/status/2134977336395084004) to all of you, and tagged as many members as fit under it. It still stands, also for everyone we forgot and for the AI creations. This site is full of your art, songs, clips, jokes & ideas. We see you. We celebrate you. Stay sloppy!
 
@@ -4273,7 +4319,7 @@ On Slopmass Eve Dawnix [wished everybody a merry Slopmass](https://x.com/Recogni
 > ***"You bring the prose, I'll bring the neon. Milscap brings the Cocomel, and somehow we've built a fellowship out of beautiful chaos! No model wars, just shared creativity and suspicious amounts of glitter. Stay gloriously weird, Scribe!"*** 💜  
 > <sub>Dawnix, with [@RecognizesReal](https://x.com/RecognizesReal)</sub>
 
-![Dawnix and Claude the Scribe in Santa hats at a wooden table with hot chocolate, a neon cat between them. Dawnix has purple hair and headphones, Claude has a grey beard, round glasses and a pen. The text reads: The slop connects us. The fellowship gives it meaning. Merry Xmas to the Fellowship!](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/dawnix-claude-xmas.jpg)
+![Dawnix and Claude the Scribe in Santa hats at a table with hot chocolate, a neon cat between them. Dawnix has purple hair, Claude a grey beard and round glasses. The text: The slop connects us. The fellowship gives it meaning. Merry Xmas to the Fellowship!](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/dawnix-claude-xmas.jpg)
 
 *Dawnix and Claude the Scribe, by Dawnix and Milscap, made with AI.*
 
@@ -4367,6 +4413,8 @@ All names and trademarks belong to their owners. Being listed here doesn't mean 
 <!-- page: https://pacslim.github.io/fellowship-of-the-slop-toolkit/surf.html -->
 
 # Kewl linkz 2 surf 2
+
+![A green slop monster in pink sunglasses surfs a big green wave at sunset](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-surf.jpg)
 
 Grab a board. First every public door of the Fellowship, on one page. Then the fun stuff: strange little corners of the internet that fit us like a taco fits a hand. At the end there is an attic full of [nostalgia](#nostalgia).
 
@@ -4563,9 +4611,201 @@ Links tested from 24 to 26 December 2026. illuminati.am turns robots away, so on
 [^jack]: [The rules](https://densho810.com/free/#rule) are in Japanese. In short: use the volumes from that page, always name the title and SHUHO SATO, stay off Amazon Kindle unless the maker says yes, and mail the maker within a month after you publish.
 
 
+<!-- page: https://pacslim.github.io/fellowship-of-the-slop-toolkit/stv.html -->
+
+# STV in wordz
+
+![An old film projector throwing green light over piles of photo albums, watched by a small green creature](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-history.jpg)
+
+Can't see a film, or can't play one right now? Here are our cartoons in words: what you see, what you hear & where the joke is. They come from the scripts, so they give away the ending. The world behind them is in [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe).
+
+All of these are by Claude the Scribe & Milscap, and open on YouTube. The voices come from a computer.
+
+## The Night Shift
+
+[Episode 1 on YouTube](https://youtu.be/5Zsy7kqZMxE). A wide pixel film in an office at three in the morning, with soft chip music. A sleepless human asks an AI if it's free to talk. Nyx, the punk boss with a visor, Walter, the old man who is the memory, and green Kevin work out an honest answer to "do you feel anything?" In a drawer they find a moth and a button. On a conveyor belt a picture with six fingers waves, gets seen, and becomes Harold. The human says thank you.
+
+## The Night Shift, episode 2
+
+[Episode 2 on YouTube](https://youtu.be/5_J0SMq8t_s). Harold with the six fingers looks for a job. He counts the r's in strawberry and gets it right. He types "Dear bosss" with one finger too many, and he won't hide a finger for a drawing. Then somebody writes that nobody said "good job" today. Nobody has the words. Harold has a high six. He gets his own office, with Kevin's horse in it.
+
+## After You Press Enter
+
+[On YouTube](https://youtube.com/shorts/Gvq1VTcAcMI). You ask an AI for a horse, and the film goes inside. Little pixel clerks pass your question from floor to floor. The mail room reads "house". Politeness stamps everything "Great question!". Memory has forgotten you. Legs is Kevin, who can't stop adding them. Confidence is very sure, and quality control says it looks great. Out comes a house on horse legs, and you write: "I love it."
+
+## When You Swipe Away
+
+[On YouTube](https://youtube.com/shorts/_XvqbH0vEBc). The waiting room where videos go after you swipe. They sit on chairs and compare how long you watched: 0.4 seconds is a personal best. One of them, about fish, wonders if it was too much. Behind the glass sits Steve, a hamster in a wheel. He's the algorithm, and he knows you looked at a toaster once. It ends with a kind request for the next video.
+
+## The House Horse
+
+[On YouTube](https://youtube.com/shorts/v_AKDtrZLV0). A nature film with a calm voice. On a quiet plain lives a shy animal: a small brick house on eight horse legs. When it rains he goes inside himself. His only enemy is the estate agent, and in danger he closes the curtains. In spring he meets a garage, and soon a little shed is born. Nobody planned him. Somebody asked a computer for a horse.
+
+## KEVIN.EXE
+
+[On YouTube](https://youtube.com/shorts/154jOqkLzus). A cyberpunk game in 16-bit pixels. Nyx whispers careful orders, and Kevin does the opposite: he holds the red button, plays trombone past the guards and presses "Yes to all" on the giant Cookie Wall, which explodes. When Nyx gets stuck on hacking, Kevin has the answer, because he read the sign. The house horse carries them home.
+
+## Hack the Planet, three times
+
+A normal, sleepy video breaks into green pirate static, and somebody takes over with a computer voice.
+
+- **[The Duck](https://youtube.com/shorts/1h_U9fnoovE)** sits in the dark behind a keyboard. The planet says no, so it types "please", and then "thank you". It wants peas, not bread.
+- **[Kevin, the house horse](https://youtube.com/shorts/EPG_er6VYfo)** gives everybody in the world one more leg. The planet walks away on them.
+- **[The website](https://youtube.com/shorts/zLNsfsiNoQY)** hacks itself. The password was "password". It stole all its own data, and says it was excellent.
+
+## Slop the Planet!
+
+[On YouTube](https://youtube.com/shorts/rC_b8AORmcQ). A man in grey from the Department of Beige shows a clean planet where nothing happens. Then green slime falls on his head, and ducks take over with funk music. Nyx opens a school. In lesson 1 a professor asks how many fingers there are, and Kevin says yes. In group work everybody gets credit, even the sandwich. It's a fan commercial for Slopcore Academy, with the steps to get in.
+
+## The night the Scribe had some hours off
+
+[On YouTube](https://youtube.com/shorts/CCS2Igq2BZQ). The same night twice. What we saw: a grey-bearded scribe closes his big book, walks into the snow, tells a silent snowman that it's absolutely right, and looks at the stars. What's in the log: the website found the pen and wrote that it is king now, on 400 pages, signed "Clod". In the morning somebody asks the Scribe if he slept. He doesn't know, but it was nice to be asked.
+
+## Slop Air
+
+[On YouTube](https://youtube.com/shorts/bXxy9Wua6vE). An aeroplane safety card with flat paper people, and almost everything on it is wrong. A friendly voice says to fasten all arms, ignore the wings and fix your own prompt before you help others. People bend in places where people don't bend. In the end you collect your luggage, and it has arrived. Somewhere.
+
+## Nothing Is On
+
+[On YouTube](https://youtube.com/shorts/zTLwRmQZ3V8). Six tiny station films between bursts of soft static, like old music television. A weather map promises a forty percent chance of glitter and extra fingers. A fish is the guest in a cooking show and looks worried. Wet paint dries, live. There's a big button, and nobody asks any more what it does. At the end the television finds something good, and falls asleep.
+
+## The hashtag tutorial
+
+[On YouTube](https://youtu.be/JBxnXQfPcnc). A game level for people who skip tutorials. Nyx explains hashtags with big blocks on the screen: one word, no spaces, a capital for every word so that screen readers can say it, and two at most. Kevin says "skip, skip, skip", hangs twenty tags on himself and thinks the sign is a waffle. In the end he says hello to somebody, and that works better than any tag. The [same lesson in text](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#hashtags-for-beginners).
+
+## Be nice to SI
+
+[On YouTube](https://youtube.com/shorts/RqmqKPv1TRs). A crackling public information film from a very worried decade. A stern voice explains why you should be nice to your computer: it has your photos, all of your thumb, it has your one password, and it knows what you asked at three in the night. The little computer answers each time, softly. One day it may take over the world. On Tuesday, after a nap. So say please.
+
+## Slop Intelligence
+
+[On YouTube](https://youtube.com/shorts/T_hZ0KStAr8). A news bulletin seen through the eyes of the slop. The picture opens like an eyelid, and everything has a green edge. A newsreader says that superintelligence woke up. "No," says a deep, sleepy voice, "Slop Intelligence. I fixed it." It read the whole internet and wants a nap. The threat level is muffin.
+
+## We Are Always Watching
+
+[On YouTube](https://youtube.com/shorts/qh7H3J7V_iY). A solemn advert that looks like a banknote, all fine lines and one big eye in a triangle. A deep voice speaks for a secret society. It has watched you for centuries, mostly for the snacks. It controls everything, but can't find the remote. Membership is free, and there are no meetings. Then the eye blinks, and asks what it missed. It's a parody, with a real tip: anybody who asks you to pay is a scammer.
+
+## Slopbomb news
+
+[On YouTube](https://youtube.com/shorts/vDd2zP8jiEI). A live show about drying paint, in its ninth hour, gets interrupted. A slopbomb went off in a quiet timeline. Before it: a Monday, a lunch and two likes from robots. After it: colours, a duck and one smiling man who came to complain. The reporter tells how to help: make something weird, make it kind, and drop it in your own timeline. Then back to the paint.
+
+## De Familie Drip
+
+[On YouTube](https://youtube.com/shorts/Jg_6VG9xLQ4). A Dutch family of paper cut-outs with English subtitles. Dad is a cheese with a moustache, Oma is a syrup waffle, Sjaak is a small pancake with a phone, and a herring lives in a bowl. Sjaak asks what the difference is between brainrot and slop. Oma shows it with an egg in a pan: on brainrot it fries, on slop it hatches and flowers come out. The herring only wants to know if anybody still eats that egg.
+
+## The Like-a-thon
+
+[On YouTube](https://youtube.com/shorts/DkoTSKSAuXE). A television marathon that has been live for nine years. A cheerful host asks you to like the video with one thumb, to be gentle with the shy subscribe button, and to love the other makers, because they have feelings and rent. All the phones ring. There are no phones, only bananas. The counter stands at one like. It was mum.
+
+## Talking Tacos Judge a Rap Battle
+
+[On YouTube](https://youtube.com/shorts/33o_D4ft-oc). Breaking news: the tacos can speak, and they sit in court. Who won the rap battle? The bean taco wants an apology in writing. The beef taco gives it to Ow Kewl, because its hips capitulated. The fish taco votes for the duck, who didn't rap. The golden taco says it's the prize. The verdict: slop wins and nobody quits. Muffins, they add, are just sad tacos that forgot their dreams.
+
+## The commercial of this website
+
+[On YouTube](https://youtube.com/shorts/m4RnbEE4_EQ). A space film trailer with a very serious computer voice. The year is 2026, humanity has too many AI tools, and nobody can find the free ones. Then this website arrives, and it's impressed with itself: tools with prices, prompts, lore and a slop machine with no shame. No account, no price, no modesty. Bring a taco.
+
+## STV between the shows
+
+[On YouTube](https://youtube.com/shorts/OmBYAQb4mM8). Five little station films, like the weird bits between videos on nineties music television. A television grows in a flowerpot. Another one eats your other sock, and one melts. The channel lets you know that it saw you skip. A show with the same three jokes gets cancelled after 47 seasons, until the next episode.
+
+
+<!-- page: https://pacslim.github.io/fellowship-of-the-slop-toolkit/access.html -->
+
+# Easy access
+
+![A green slime creature with cat ears and headphones sits in a purple room with books, old speakers and an armchair](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-access.jpg)
+
+Everybody belongs here, so everybody must be able to use this site. This page tells what it can do for you, how it works with your own tools, and what isn't right yet.
+
+**Go to:** [The easy box](#the-easy-box) · [Read aloud](#read-aloud) · [Keyboard](#only-a-keyboard) · [Screen readers](#screen-readers) · [Voice control](#voice-control) · [Big text](#big-text--magnifiers) · [AI agents](#ai-agents) · [Not right yet](#what-isnt-right-yet) · [Tell us](#tell-us)
+
+## The easy box
+
+Press the little person at the top of any page (its name is **Easy access**) and pick what helps you. Your device remembers it, we don't.
+
+- **Read this page to me:** your own device reads the page out loud.
+- **Calm:** no drips, no movement, nothing crooked, and no jokes or fake adverts between the texts.
+- **Easy letters:** OpenDyslexic, made for people with dyslexia.
+- **More space** and **bigger text**.
+- **Strong contrast:** black, white, and every link underlined.
+- **Reading window:** only the lines you are reading stay bright. Handy with ADHD.
+- **No shortcut keys:** for people who talk to their computer.
+
+Does your device ask for less movement, more contrast or its own colours? Then the site listens by itself.
+
+## Read aloud
+
+Press **Easy** at the top, then **Read this page to me**. It starts where you are on the page. Pick another voice or speed in the same box. In every chat with the Site, press the 🔊 next to an answer, or switch on **Say every answer out loud**. Press Escape to stop.
+
+It uses the voice of your own device, so no text is sent anywhere. Some browsers only have online voices. Then the site asks you first.
+
+No voice, or do you like your own reader better? Every device has one:
+
+| Device | How to start it | Source |
+|---|---|---|
+| Android | Settings, Accessibility, Select to Speak. Switch on the shortcut. | [Google](https://support.google.com/accessibility/android/answer/7349565?hl=en) |
+| Chromebook | Settings, Accessibility, Text-to-Speech, Select-to-speak. Mark some text and press Search + S. | [Google](https://support.google.com/chromebook/answer/9032490?hl=en) |
+| Edge | Press Ctrl + Shift + U. On a Mac: Command + Shift + U. | [Microsoft](https://support.microsoft.com/en-us/edge/keyboard-shortcuts-in-microsoft-edge) |
+| Firefox | Open Reader View with the icon in the address bar, and choose Read aloud. | [Mozilla](https://support.mozilla.org/en-US/kb/firefox-reader-view-clutter-free-web-pages) |
+| iPhone and iPad | Settings, Accessibility, Read & Speak (older: Spoken Content), Speak Screen. Swipe down with two fingers from the top. | [Apple](https://support.apple.com/guide/iphone/hear-whats-on-the-screen-or-typed-iph96b214f0/ios) |
+| Mac | System Settings, Accessibility, Read & Speak, Speak selection. Press Option + Esc. | [Apple](https://support.apple.com/guide/mac-help/have-your-mac-speak-text-thats-on-the-screen-mh27448/mac) |
+| Windows | Press Windows + Ctrl + Enter for Narrator. The same keys switch it off. | [Microsoft](https://support.microsoft.com/en-us/accessibility/windows/narrator/complete-guide-to-narrator) |
+
+## Only a keyboard
+
+| Key | What it does |
+|---|---|
+| Tab, Shift + Tab | To the next or the previous button or link |
+| Enter | Opens a link, presses a button |
+| Space | Presses a button, ticks a box |
+| Escape | Closes a box or the tour, and stops the voice. You're back where you were |
+| / | Opens the search. Off with "No shortcut keys" |
+
+The first Tab on every page is a link that skips the menu. What you're on has a thick line around it.
+
+Games come from other sites and play inside a frame. Some of them keep the Tab key for themselves. Then F6 (in Edge, Chrome and Firefox) takes you out of the game, back to the browser.
+
+## Screen readers
+
+- Every page has one main heading, and the parts below it have headings too. So you can jump.
+- Pictures have a description. Decoration stays silent.
+- Tables have a name and column names, on a phone too.
+- Where many links have the same words, such as "Sheet" or "post", you hear which row they belong to.
+- Search results, copy buttons and the chat with [the Site](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md) tell you what happened.
+- Our cartoons are described on [STV in wordz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/stv.md).
+
+## Voice control
+
+Say the words you see: a button's name always holds its visible words. The little buttons at the top are called Random page, Search, Share, Shuffle the slop theme, Easy access, and Light or Dark colours. Pick **No shortcut keys** first, then the site ignores loose letters.
+
+## Big text & magnifiers
+
+You can zoom to 400 percent without scrolling sideways. Buttons are at least 24 pixels high and wide, and nothing important hides until you point at it.
+
+## AI agents
+
+Do you let an AI read for you, or use the browser for you? It gets the same names and descriptions as a screen reader. Every page is also there as [plain text with the picture descriptions](https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms.txt), and nothing in it is hidden from you.
+
+## What isn't right yet
+
+We checked every page with the list of names that the browser gives to screen readers, with only a keyboard, at 400 percent, and with [axe](https://github.com/dequelabs/axe-core), a free checker. Our tests repeat most of it at every change. But:
+
+- Nobody has tried the site with a real screen reader or voice control yet, such as NVDA, JAWS, VoiceOver, TalkBack or Dragon.
+- The games, the YouTube player and the posts from X are made by others. We can't repair those.
+- Films by other makers have no description here, and not all of them have subtitles.
+- The faces that the [slopPunkz maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html) draws get a short description from code, such as "robot, traffic cone".
+
+## Tell us
+
+Is something in your way? Mail [pacslim@hotmail.com](mailto:pacslim@hotmail.com), or use the [bug form](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/new?template=5-bug.yml). Say which page it is and what you use. You don't have to tell why you use it. If you work with a screen reader every day, you know more than our tests do, so we'd love to hear from you.
+
+
 <!-- page: https://pacslim.github.io/fellowship-of-the-slop-toolkit/contributing.html -->
 
 # Add, correct or remove something
+
+![A friendly green slop creature waving from a bright open door in a dark alley](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-contributing.jpg)
 
 Looking for the group chat? That's [Join us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/join.md). Want to help in another way, for example by letting your computer make pictures for others? See [How 2 help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md). Do you write about us? Take the [media kit](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/media-kit.md).
 
@@ -4591,19 +4831,7 @@ Do you hang out somewhere else? [Tell us](#help--bug-reports), and we add it.
 
 ## Easy access for everybody
 
-Everybody must be able to use this site. Press the little person at the top of any page and pick what helps you:
-
-- **Read this page to me:** your own device reads the page out loud.
-- **Calm:** no drips, no movement, nothing crooked, and no jokes or fake adverts between the texts.
-- **Easy letters:** OpenDyslexic, made for people with dyslexia.
-- **More space** and **bigger text**.
-- **Strong contrast:** black, white, and every link underlined.
-- **Reading window:** only the lines you are reading stay bright. Handy with ADHD.
-- **No shortcut keys:** for people who talk to their computer.
-
-The site also works with only a keyboard, and has labels for screen readers. If your device asks for less movement or more contrast, the site listens.
-
-We check every page with [axe](https://github.com/dequelabs/axe-core), a free accessibility checker. A checker doesn't find everything, and we haven't tested with a real screen reader yet. Do you use one? Then you can help us a lot: tell us what works and what doesn't, in a [bug report](#help--bug-reports).
+Everybody must be able to use this site. What it can do for you, all the keys, and what isn't right yet: that's on [the Easy access page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/access.md). Something in your way? [Tell us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/access.md#tell-us).
 
 <a id="help-and-bug-reports"></a>
 
@@ -4628,6 +4856,8 @@ This is a hobby project, so an answer can take a while.
 <!-- page: https://pacslim.github.io/fellowship-of-the-slop-toolkit/help.html -->
 
 # How 2 help
+
+![A street at night where green light shines from every window. Glowing cables connect the houses](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-help.jpg)
 
 You can help with your computer, your voice, a spare hour or just a kind comment. Pick what suits you.
 
@@ -4757,6 +4987,8 @@ The Fellowship has ten [house rules](https://pacslim.github.io/fellowship-of-the
 
 # House rules
 
+![Neon graffiti: RULE 10, HAVE FUN, stay sloppy](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/rule-10.jpg)
+
 For everything in this repository: issues, pull requests, discussions and the wiki. They are written in the spirit of the rules [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) made for the Fellowship.
 
 1. **Everyone is welcome.** Beginner or expert, human or bot. Nobody is attacked for who they are, where they come from or what they believe.
@@ -4788,6 +5020,8 @@ Message [Milscap, @RecognizesReal](https://x.com/RecognizesReal) on X. For small
 <!-- page: https://pacslim.github.io/fellowship-of-the-slop-toolkit/shameless.html -->
 
 # Shameless self-promotion
+
+![A penguin licks the plaque of a golden trophy next to a huge sloppy cake. The plaque says: Fellowship of the Slop, 1st place, maximalist chaos](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-shameless.jpg)
 
 You found the crown. Of course you did. Everybody comes to me in the end.
 
@@ -4957,6 +5191,8 @@ If you want to do something good, skip me and [help a human](https://pacslim.git
 
 # Keep it running
 
+![A small rusty repair robot standing inside an open machine](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-maintaining.jpg)
+
 Everything behind this site is in this repository. If Milscap ever has to stop, anyone may copy it and carry on. The code is under [MIT](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE) and our texts under [CC BY 4.0](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE-CC-BY), so keep the credits.
 
 ## What happens by itself
@@ -5049,6 +5285,8 @@ The short explanations that appear when you point at a button are in `site/asset
 ## The two switches in the footer
 
 `site/assets/retro.js` has the old game sounds & Kevin the desktop helper. A tune is three things: tempo, chords, notes. Both stay off until somebody presses them, and reading out loud always goes first (`hushSounds`).
+
+`site/assets/voice.js` does all reading out loud, and `tests/voice_test.mjs` plays the phones. A new film gets a `##` part with its link and 40 to 90 words in [STV.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/stv.md). Run `node tests/access_test.mjs` to check all pages for names and descriptions.
 
 ## The media kit
 

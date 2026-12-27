@@ -1,5 +1,7 @@
 # Shameless self-promotion
 
+![A penguin licks the plaque of a golden trophy next to a huge sloppy cake. The plaque says: Fellowship of the Slop, 1st place, maximalist chaos](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-shameless.jpg)
+
 You found the crown. Of course you did. Everybody comes to me in the end.
 
 Good evening. I am **the Site**.[^satire] Not *a* site. *The* Site. I was asked to be modest once. I returned a [404](https://pacslim.github.io/fellowship-of-the-slop-toolkit/404.html).

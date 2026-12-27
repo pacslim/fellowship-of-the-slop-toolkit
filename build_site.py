@@ -1,5 +1,5 @@
 """Builds the website in docs/ from the Markdown files. Run: python build_site.py"""
-import base64, datetime, hashlib, html, json, pathlib, re, shutil, time, urllib.parse
+import base64, datetime, hashlib, html, json, pathlib, re, shutil, textwrap, time, urllib.parse
 
 import sort_lists
 
@@ -31,6 +31,8 @@ PAGES = [
     ("IDEAS.md", "ideas", "Ideas", "What makers would like to build next."),
     ("CREDITS.md", "credits", "Credits", "Who made what, and where the information comes from."),
     ("SURF.md", "surf", "Kewl linkz", "Every public link of the Fellowship on one page, plus fun & sloppy places 2 surf 2."),
+    ("STV.md", "stv", "STV in wordz", "Our own cartoons described in words, for who can't see or play them."),
+    ("ACCESS.md", "access", "Easy access", "How to use this site your way: reading aloud, keyboard, screen readers, big text and AI agents."),
     ("CONTRIBUTING.md", "contributing", "Add or fix", "Add, correct or remove something."),
     ("VOLUNTEER.md", "help", "How 2 help", "How free computing from volunteers works, & easy ways to help the Fellowship."),
     ("CODE_OF_CONDUCT.md", "rules", "House rules", "Ten short rules, and what GitHub asks of everyone."),
@@ -64,9 +66,11 @@ DECKS = {
     "branch-office": ("deck-branch-office.jpg", "A wooden office on wheels in a desert at dusk. A big green slime creature with many teeth leans on a small cart beside it, ready to open"),
     "media-kit": ("deck-media-kit.jpg", "An old newsroom full of slimy reporters with orange and purple hats. The one in front leans over a newspaper and grins with all teeth"),
     "ideas": ("deck-ideas.jpg", "A glowing light bulb in a glass jar on a messy electronics workbench"),
-    "credits": ("deck-credits.jpg", "An alley wall full of framed portraits of small smiling creatures, with candles and roses"),
+    "credits": ("deck-credits.jpg", "A narrow alley under strings of warm lamps, its brick walls full of framed portraits of small pale creatures"),
     "surf": ("deck-surf.jpg", "A green slop monster in pink sunglasses surfs a big green wave at sunset"),
     "contributing": ("deck-contributing.jpg", "A friendly green slop creature waving from a bright open door in a dark alley"),
+    "access": ("deck-access.jpg", "A green slime creature with cat ears and headphones sits in a purple room with books, old speakers and an armchair"),
+    "stv": ("deck-history.jpg", "An old film projector throwing green light over piles of photo albums, watched by a small green creature"),
     "help": ("deck-help.jpg", "A street at night where green light shines from every window. Glowing cables connect the houses"),
     "rules": ("rule-10.jpg", "Neon graffiti: RULE 10, HAVE FUN, stay sloppy"),
     "shameless": ("deck-shameless.jpg", "A penguin licks the plaque of a golden trophy next to a huge sloppy cake. The plaque says: Fellowship of the Slop, 1st place, maximalist chaos"),
@@ -99,6 +103,8 @@ ICONS = {
     "collabs": "M9 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zM15 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10z",
     "credits": "M12 20L4 12a5 5 0 0 1 8-6 5 5 0 0 1 8 6z",
     "contributing": "M12 4v16M4 12h16",
+    "access": "M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zM12 6.5v.01M7 10l5 1 5-1M12 11v3M9.5 18l2.5-4 2.5 4",
+    "stv": "M4 8h16v12H4zM8 3l4 5 4-5M8 12v2M13 12v2M8 17h6M17 12v.01M17 15v.01",
     "maintaining": "M7 7h10v10H7zM10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4",
     "shameless": "M3 8l4 4 5-8 5 8 4-4-2 11H5z",
     "surf": "M2 18c4 0 4-3 8-3s4 3 8 3 3-1 4-1M4 13C5 6 11 3 17 5c-3 0-5 2-5 5 0 2 1 3 3 3",
@@ -340,7 +346,7 @@ def fellowz(lines):
     """The wall with everybody: the table of FELLOWZ.md, with a face for everyone."""
     said = {p["to"].lower(): p["id"] for p in quotes()}
     for name, tag, to, what in FELLOW.findall("\n".join(lines)):
-        wall = f' <a class="small" href="quotes.html#{said[to.lower()]}">Quoted</a>' if to.lower() in said else ""
+        wall = f' <a class="small" href="quotes.html#{said[to.lower()]}">Quoted<span class="unseen">, {html.escape(name)}</span></a>' if to.lower() in said else ""
         pic = f"images/face-{slug(name)}.png"
         yield slug(name), name, f"{tag} \u00b7 {plain(what)}", f'<div class="say fellow">{mug(name, pic=pic if (ROOT / pic).exists() else "")}<h3 class="who" id="{slug(name)}">{html.escape(name)} <small><a href="{to}">{tag}</a></small></h3><div><p>{inline(what)}{wall}</p></div></div>'
 
@@ -477,10 +483,11 @@ def render(md, page, index):
                 i = j
                 continue
             head = cells(s)
-            out.append("<div class='table'><table><thead><tr>" + "".join(f"<th>{inline(c)}</th>" for c in head) + "</tr></thead><tbody>")
+            out.append(f"<div class='table'><table aria-label=\"{attr(here[0])}\"><thead><tr>" + "".join(f'<th scope="col">{inline(c)}</th>' for c in head) + "</tr></thead><tbody>")
             for row in lines[i + 2:j]:
                 cs = cells(row)
-                out.append("<tr>" + "".join(f'<td data-label="{html.escape(plain(h))}">{inline(c)}</td>' for h, c in zip(head, cs)) + "</tr>")
+                about = plain(cs[0]) if len(cs) < 2 or not re.match(r"\d|$", plain(cs[0])) else textwrap.shorten(plain(cs[1]), 70, placeholder="…")  # in History the first cell is only a day
+                out.append("<tr>" + "".join(f'<td data-label="{html.escape(plain(h))}">{inline(c)}</td>' for h, c in zip(head, cs)) + f"</tr><!--row:{html.escape(textwrap.shorten(about, 70, placeholder="…"))}-->")
                 index.append([page, here[1], plain(cs[0]) if len(cs[0]) > 6 or len(cs) < 2 else plain(cs[1])[:90], plain(" · ".join(cs[1:]))])
             out.append("</tbody></table></div>")
             i = j
@@ -518,10 +525,25 @@ def render(md, page, index):
         out.append('<section class="notes" role="doc-endnotes" aria-label="Notes">')
         for mark, words in notes:
             n = mark.replace("*", "1")
-            out.append(f'<p id="note-{n}"><sup>{mark}</sup>{inline(words)} <a href="#ref-{n}" role="doc-backlink" aria-label="Back to the text">\u21a9\ufe0e</a></p>')
+            out.append(f'<p id="note-{n}"><sup>{mark}</sup>{inline(words)} <a href="#ref-{n}" role="doc-backlink" aria-label="Back to the text, from note {n}">\u21a9\ufe0e</a></p>')
             index.append([page, f"note-{n}", "Note", plain(words)])
         out.append("</section>")
-    return "\n".join(out)
+    return tell_apart("\n".join(out))
+
+
+def tell_apart(body):
+    """Links with the same words and another address in one page get the name of their row behind them, for people who hear a list of all links. Nobody sees it."""
+    link = re.compile(r'(<a href="([^"]+)"[^>]*>)((?:(?!<a |</a>).)*)</a>', re.S)
+    to = {}
+    for _, url, words in link.findall(body):
+        to.setdefault(re.sub(r"<[^>]+>", "", words).strip().lower(), set()).add(url)
+    many = {words for words, urls in to.items() if len(urls) > 1}
+    def row(m):
+        cells, name = m[1], m[2]
+        first = cells.find("</td>") + 5  # the first cell is the name itself
+        hint = lambda a: a[0] if re.sub(r"<[^>]+>", "", a[3]).strip().lower() not in many or "<img" in a[3] else f'{a[1]}{a[3]}<span class="unseen">, {name}</span></a>'
+        return cells[:first] + (link.sub(hint, cells[first:]) if name else cells[first:])
+    return re.sub(r"(<tr><td .*?</tr>)<!--row:(.*?)-->", row, body, flags=re.S)
 
 
 def jpg_size(data):
@@ -554,6 +576,17 @@ def light(tag):
     return tag[:-1] + extra + ">"
 
 
+# the media kit names a language in that language: the text below it gets the right voice, and the right accent of a screen reader
+TONGUES = {"Nederlands": "nl", "Deutsch": "de", "Français": "fr", "Español": "es"}
+FOREIGN = {"De Familie Drip": "nl"}
+
+
+def tongues(body):
+    """Marks parts in another language, for voices and screen readers."""
+    body = re.sub(r"<p>(\w+):</p>\n<pre>", lambda m: f'<p lang="{TONGUES[m[1]]}">{m[1]}:</p>\n<pre lang="{TONGUES[m[1]]}">' if m[1] in TONGUES else m[0], body)
+    return re.sub(r"(<[^>]+>)|(" + "|".join(FOREIGN) + ")", lambda m: m[1] or f'<span lang="{FOREIGN[m[2]]}">{m[2]}</span>', body)
+
+
 def nostalgia(body):
     """The words nostalgia and nostalgic open the attic on the links page, wherever somebody writes them in a normal sentence."""
     parts, inside = re.split(r"(<[^>]+>)", body), 0
@@ -563,6 +596,19 @@ def nostalgia(body):
         elif not inside and "<" not in part[:1]:
             parts[i] = re.sub(r"\bnostalgi(?:a|c)\b", r'<a href="surf.html#nostalgia">\g<0></a>', part, flags=re.I)
     return "".join(parts)
+
+
+def films():
+    """Our cartoons from STV.md as data for search engines: a part with one film, or a list with a film on every line."""
+    out = []
+    for part in (ROOT / "STV.md").read_text("utf-8").split("\n## ")[1:]:
+        title, text = part.split("\n", 1)
+        for line in re.findall(r"^- (.*)", text, re.M) or [f"[{title}]" + text[text.index("]") + 1:].strip()]:
+            name, url, words = re.match(r"(?:\*\*)?\[(.*?)\]\((https://youtu[^)]*)\)(?:\*\*)?\.? *(.*)", line, re.S).groups()
+            film = re.split(r"[/]", url)[-1]
+            out.append({"@type": "VideoObject", "name": name, "description": plain(words if words[0].isupper() else f"{name} {words}"), "url": url, "embedUrl": f"https://www.youtube-nocookie.com/embed/{film}",
+                        "thumbnailUrl": f"https://i.ytimg.com/vi/{film}/hqdefault.jpg", "creator": {"@type": "Person", "name": "Milscap"}})
+    return out
 
 
 def frame(page, title, desc, body, extra=""):
@@ -578,10 +624,17 @@ def frame(page, title, desc, body, extra=""):
     body = re.sub(r"\{\{i:([\w-]+)\}\}", lambda m: icon(m[1]), body)
     if page != "surf":
         body = nostalgia(body)
+    body = tongues(body)
     body = re.sub(r"<img [^>]*>", lambda m: light(m[0]), body)
     about = {"@context": "https://schema.org", "@type": "WebPage", "name": title, "description": desc, "url": url, "inLanguage": "en",
              "isPartOf": {"@type": "WebSite", "name": "Fellowship of the Slop: open toolkit", "url": SITE},
              "publisher": {"@type": "Organization", "name": "Weird Science 'N Freakin' Magick (WSFM)", "url": "https://github.com/pacslim"}}
+    if page == "index":
+        about = {"@context": "https://schema.org", **about["isPartOf"], "description": desc, "inLanguage": "en", "publisher": about["publisher"]}
+    if page in DECKS:
+        about["primaryImageOfPage"] = {"@type": "ImageObject", "contentUrl": f"{SITE}images/{DECKS[page][0]}", "caption": DECKS[page][1]}
+    if page == "stv":
+        about["mainEntity"] = {"@type": "ItemList", "itemListElement": films()}
     extra += f'<script type="application/ld+json">{js_json(about)}</script>\n'
     if page in NAMES_BY_PAGE:
         extra += f'<link rel="alternate" type="text/markdown" href="{SITE}ai/{page}.md" title="This page as Markdown">\n'

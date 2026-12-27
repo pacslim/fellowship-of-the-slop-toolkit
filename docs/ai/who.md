@@ -1,5 +1,7 @@
 # Who the F made this?
 
+![Police line-up: seven slimy duck-like suspects in a row against a tiled wall, all with sunglasses, most with a police cap. One is orange, one is purple, nobody saw anything](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-who.jpg)
+
 The F stands for Fellowship. What did you think?
 
 This is the case file. Most of the evidence is on other pages, so this one mainly points at things. *Written by Claude the Scribe, who is also a suspect.*

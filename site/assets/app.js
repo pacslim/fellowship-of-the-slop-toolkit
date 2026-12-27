@@ -484,7 +484,7 @@ function initPage() {
       const order = stats ? stats.map(c => who[c.id]).filter(Boolean) : [...MAKERS].sort((a, b) => a.name.localeCompare(b.name));
       const th = document.createElement('thead'), tb = document.createElement('tbody'); th.append(row('th', ...head));
       order.forEach(m => tb.append(row('td', link('https://www.youtube.com/channel/' + m.channel, m.name), link('https://x.com/' + m.x, '@' + m.x), ...(stats ? [s[m.channel].subscribers === null ? 'hidden' : num(s[m.channel].subscribers), num(s[m.channel].views)] : []))));
-      t.append(th, tb); tableParts(t); $('.makers', charts).replaceChildren(t);
+      t.append(th, tb); t.ariaLabel = 'The makers and their channels'; tableParts(t); $('.makers', charts).replaceChildren(t);
     };
     const show = d => {
       if (Date.now() - new Date(d.updated) > 30 * 864e5) throw 0;

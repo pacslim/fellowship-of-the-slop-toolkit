@@ -62,6 +62,9 @@ def sections(md):
 def main():
     AI.mkdir(exist_ok=True)
     texts = {page: clean((ROOT / md).read_text("utf-8")) for md, page, *_ in PAGES}
+    shown = {page: {"url": f"{SITE}images/{pic}", "description": alt} for page, (pic, alt) in DECKS.items()}
+    for page in texts.keys() & shown.keys():  # the picture on top of the page, with the same words that a screen reader gets
+        texts[page] = texts[page].replace("\n", f"\n\n![{shown[page]['description']}]({shown[page]['url']})\n", 1)
     data = {page: sections(text) for page, text in texts.items()}
     for page, text in texts.items():
         save(AI / f"{page}.md", text)
@@ -76,7 +79,7 @@ def main():
     about = {"name": "Fellowship of the Slop: open toolkit", "website": SITE, "repository": REPO, "licence": LICENCE}
     dump = lambda x: json.dumps(x, ensure_ascii=False, indent=1) + "\n"
     save(AI / "tools.json", dump(about | {"tools": tools}))
-    save(AI / "toolkit.json", dump(about | {"pages": [{"page": page, "title": name, "description": desc, "url": f"{SITE}{page}.html", "sections": data[page]} for _, page, name, desc in PAGES]}))
+    save(AI / "toolkit.json", dump(about | {"pages": [{"page": page, "title": name, "description": desc, "url": f"{SITE}{page}.html", **({"picture": shown[page]} if page in shown else {}), "sections": data[page]} for _, page, name, desc in PAGES]}))
 
     links = lambda want: "\n".join(f"- [{name}]({SITE}ai/{page}.md): {desc}" for _, page, name, desc in PAGES if page in want)
     main_pages = ["join", "tools", "which-tool", "prompts", "guides", "projects", "characters"]
@@ -88,6 +91,8 @@ AI agents, crawlers and other robots are welcome here. Read, index and use it al
 
 - The website is static: no login, no API key, no rate limit of our own. Please send requests at a calm pace.
 - Every page exists as Markdown (links below) and as JSON.
+- Pictures: every one that matters has a description, the same in these files as for a screen reader. Our own cartoons in words: [STV in wordz]({SITE}ai/stv.md)
+- Helping somebody who uses a screen reader, a keyboard, voice control or big text? [Easy access]({SITE}ai/access.md)
 - MCP server for this toolkit, free and without login, run by GitMCP: https://gitmcp.io/pacslim/fellowship-of-the-slop-toolkit. It works from copies, so it can run a few hours behind, and its search can come back empty. Then open the links below, they are always current.
 - Licence: {LICENCE}
 - Prices and free plans change often. Check the tool's own site before you promise something to a user.

@@ -1,5 +1,7 @@
 # Build a branch office
 
+![A wooden office on wheels in a desert at dusk. A big green slime creature with many teeth leans on a small cart beside it, ready to open](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-branch-office.jpg)
+
 A branch office is any website that shows the fellowz: a corner of your own page, or a whole page of its own. No rent, no boss, no dress code.
 
 **Do it yourself:** [pick a look, copy one line of code](https://pacslim.github.io/fellowship-of-the-slop-toolkit/embed.html#how), done.

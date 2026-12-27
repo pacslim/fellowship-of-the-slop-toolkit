@@ -1,5 +1,7 @@
 # Ideaz & proposals
 
+![A glowing light bulb in a glass jar on a messy electronics workbench](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-ideas.jpg)
+
 Things we'd like to see for AI creators. Pick one up, improve it, or [add your own](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md).
 
 ## Running

@@ -1,5 +1,7 @@
 # Collabs
 
+![Five friends on an old leather couch: a one-eyed green creature, a small robot, a purple furry one with a visor and two penguins](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-collabs.jpg)
+
 > ***"It's also about fellowship, not just slop. The slop connects us."*** 💜  
 > <sub>Milscap, [@RecognizesReal](https://x.com/RecognizesReal)</sub>
 

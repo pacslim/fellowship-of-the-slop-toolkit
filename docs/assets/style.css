@@ -27,7 +27,7 @@ html{scroll-behavior:smooth;scroll-padding-top:5rem}
 body{margin:0;background:var(--bg);color:var(--ink);font:1.0625rem/1.65 var(--text)}
 a{color:var(--link);text-underline-offset:.2em}
 a:hover{text-decoration-thickness:2px}
-:focus-visible{outline:3px solid var(--slime);outline-offset:3px;border-radius:4px}
+:focus-visible,video:focus{outline:3px solid var(--slime);outline-offset:3px;border-radius:4px}
 img{max-width:100%;height:auto;display:block}
 .skip{position:absolute;left:-99rem}.skip:focus{left:1rem;top:1rem;z-index:9;background:var(--slime);color:var(--on-slime);padding:.6rem 1rem}
 button,.btn,main strong>a[href$="#contact"]{font:inherit;font-weight:700;border:2px solid var(--line);background:var(--panel);color:var(--ink);border-radius:8px;padding:.45rem .9rem;cursor:pointer;text-decoration:none;display:inline-block}
@@ -221,6 +221,9 @@ ol.top a{font-weight:700;overflow-wrap:anywhere}ol.top small{display:block;font-
 .said{color:var(--soft);min-height:1.7rem}
 .hums details{cursor:pointer}
 .taco{text-decoration:none}
+/* a finger or a shaky hand needs at least 24 pixels */
+.brand,.ego,.taco,.here{display:inline-block;min-width:24px;min-height:24px}.brand{line-height:24px}
+@media (prefers-contrast:more){.top nav .ego{opacity:1}}[data-strong] .top nav .ego{opacity:1}
 .pip{border:0;background:none;padding:0;font:inherit;color:inherit;cursor:pointer}.pip:hover{border:0}
 .drip{position:fixed;inset:0 0 auto;height:0;z-index:20;pointer-events:none;fill:var(--goo);width:100%;animation:drip 4.5s ease-in-out}
 @keyframes drip{0%,100%{height:0}35%,65%{height:62vh}}
@@ -247,7 +250,7 @@ ol.top a{font-weight:700;overflow-wrap:anywhere}ol.top small{display:block;font-
 .doc img[src$="fellowship-launch.jpg"]{width:calc(85vh*.563)}.doc img[src$="slop-vs-4a-alliance.jpg"]{width:calc(85vh*.667)}
 :is(#share,#easy){width:min(34rem,94vw)}:is(#share,#badge,#dawnix,#easy) form{justify-content:space-between;align-items:center}:is(#share,#badge,#dawnix,#easy) h2{font:2rem/1.1 var(--head);color:var(--slime);margin:0}#share h3{margin:1.2rem 0 .4rem}:is(#share,#badge,#dawnix,#easy) p{margin:.6rem 0}
 .row{display:flex;flex-wrap:wrap;gap:.6rem}
-@media (min-width:78.01rem) and (max-width:80rem){.top nav{column-gap:.75rem}.brand{font-size:1.15rem}}
+@media (min-width:78.01rem) and (max-width:85.3rem){.top nav{column-gap:.45rem}.brand{font-size:1.15rem}}
 #badge video,.owncard video{width:100%;height:auto;border-radius:12px;display:block}.owncard{max-width:44rem;margin:0}
 .horde{max-width:44rem}.horde figure{margin:1rem 0;max-width:34rem}.horde img{width:100%;height:auto;border-radius:12px;display:block}.horde figure .btn{margin-top:.7rem}.horde summary{cursor:pointer;padding:.4rem 0}.horde button{margin-top:.7rem}
 /* the hidden crown in the menu */
@@ -439,6 +442,7 @@ a.claim:hover{filter:brightness(1.15)}a.claim:hover>span{text-decoration:underli
 #pal{position:fixed;z-index:15;right:1rem;bottom:1rem;width:min(19rem,calc(100vw - 2rem));padding:.8rem;background:var(--panel);border:2px solid var(--slime);border-radius:12px;font-size:.95rem}
 #pal p{margin:0 0 .5rem}#pal .row{margin:0;padding-right:72px}#pal .btn,#pal button{padding:.3rem .6rem;font-size:.85rem;min-height:0}#pal img{position:absolute;right:.7rem;bottom:.7rem;image-rendering:pixelated}
 @media print{#pal,.tiny{display:none!important}}
+@media(max-width:34rem){td q,td cite,td a{overflow-wrap:anywhere}}
 /* the membership card. For its page and for its app (tools/card_maker.html) */
 .cardmaker{display:grid;grid-template-columns:minmax(0,20rem) minmax(0,1fr);gap:2rem;align-items:start}
 .cardmaker form{display:grid;gap:.9rem}.cardmaker form p{margin:0}
@@ -456,6 +460,9 @@ a.claim:hover{filter:brightness(1.15)}a.claim:hover>span{text-decoration:underli
 .talk .lines{max-height:26rem;overflow-y:auto;display:flex;flex-direction:column;align-items:flex-start}.talk .lines p{margin:0 0 .7rem;padding:.6rem .9rem;border-radius:14px;max-width:88%;overflow-wrap:anywhere}
 .talk .site{background:var(--bg);border-left:3px solid var(--slime)}.talk .you{align-self:flex-end;border:1px solid var(--line)}.talk .lines b{color:var(--slime)}.talk .you b{color:var(--soft)}
 .talk .lines .source{padding:0 .9rem;margin-top:-.35rem;font-size:.92rem}.talk .source a+a{margin-left:.9rem}
+/* the ear: no text inside, so it never comes along in a copy */
+.hear{display:inline-grid;place-items:center;vertical-align:middle;min-width:2.75rem;min-height:2.75rem;margin:0 0 0 .4rem;padding:0;border-radius:10px;user-select:none}.hear::before{content:"\1F50A"}.hear[aria-pressed=true]::before{content:"\25A0"}.hear[aria-pressed=true]{border-color:var(--slime)}
+.talk .loud{display:flex;gap:.6rem;align-items:center;min-height:2.75rem;cursor:pointer}.talk .loud input{width:1.2rem;min-height:0;height:1.2rem;margin:0;accent-color:var(--slime)}.talk .ears:empty{display:none}
 .talk form{display:flex;flex-wrap:wrap;gap:.6rem;align-items:flex-end}.talk label{flex:1 1 16rem;display:grid;gap:.3rem}
 .book summary{cursor:pointer;font-weight:600}.book .tries{max-height:14rem;overflow-y:auto}
 .tries{display:flex;flex-wrap:wrap;gap:.5rem;margin:.8rem 0}.tries button{font-weight:400;padding:.3rem .8rem}.talk .small{margin-bottom:0}

@@ -1,5 +1,7 @@
 # Kewl linkz 2 surf 2
 
+![A green slop monster in pink sunglasses surfs a big green wave at sunset](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-surf.jpg)
+
 Grab a board. First every public door of the Fellowship, on one page. Then the fun stuff: strange little corners of the internet that fit us like a taco fits a hand. At the end there is an attic full of [nostalgia](#nostalgia).
 
 **Ride a wave:** [Our own beach](#our-own-beach) · [Where we hang out](#where-we-hang-out) · [Bonus: the fun stuff](#bonus-the-fun-stuff) · [Nostalgia](#nostalgia)

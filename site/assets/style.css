@@ -5,7 +5,7 @@ html{scroll-behavior:smooth;scroll-padding-top:5rem}
 body{margin:0;background:var(--bg);color:var(--ink);font:1.0625rem/1.65 var(--text)}
 a{color:var(--link);text-underline-offset:.2em}
 a:hover{text-decoration-thickness:2px}
-:focus-visible{outline:3px solid var(--slime);outline-offset:3px;border-radius:4px}
+:focus-visible,video:focus{outline:3px solid var(--slime);outline-offset:3px;border-radius:4px}
 img{max-width:100%;height:auto;display:block}
 .skip{position:absolute;left:-99rem}.skip:focus{left:1rem;top:1rem;z-index:9;background:var(--slime);color:var(--on-slime);padding:.6rem 1rem}
 button,.btn,main strong>a[href$="#contact"]{font:inherit;font-weight:700;border:2px solid var(--line);background:var(--panel);color:var(--ink);border-radius:8px;padding:.45rem .9rem;cursor:pointer;text-decoration:none;display:inline-block}
@@ -199,6 +199,9 @@ ol.top a{font-weight:700;overflow-wrap:anywhere}ol.top small{display:block;font-
 .said{color:var(--soft);min-height:1.7rem}
 .hums details{cursor:pointer}
 .taco{text-decoration:none}
+/* a finger or a shaky hand needs at least 24 pixels */
+.brand,.ego,.taco,.here{display:inline-block;min-width:24px;min-height:24px}.brand{line-height:24px}
+@media (prefers-contrast:more){.top nav .ego{opacity:1}}[data-strong] .top nav .ego{opacity:1}
 .pip{border:0;background:none;padding:0;font:inherit;color:inherit;cursor:pointer}.pip:hover{border:0}
 .drip{position:fixed;inset:0 0 auto;height:0;z-index:20;pointer-events:none;fill:var(--goo);width:100%;animation:drip 4.5s ease-in-out}
 @keyframes drip{0%,100%{height:0}35%,65%{height:62vh}}
@@ -225,7 +228,7 @@ ol.top a{font-weight:700;overflow-wrap:anywhere}ol.top small{display:block;font-
 .doc img[src$="fellowship-launch.jpg"]{width:calc(85vh*.563)}.doc img[src$="slop-vs-4a-alliance.jpg"]{width:calc(85vh*.667)}
 :is(#share,#easy){width:min(34rem,94vw)}:is(#share,#badge,#dawnix,#easy) form{justify-content:space-between;align-items:center}:is(#share,#badge,#dawnix,#easy) h2{font:2rem/1.1 var(--head);color:var(--slime);margin:0}#share h3{margin:1.2rem 0 .4rem}:is(#share,#badge,#dawnix,#easy) p{margin:.6rem 0}
 .row{display:flex;flex-wrap:wrap;gap:.6rem}
-@media (min-width:78.01rem) and (max-width:80rem){.top nav{column-gap:.75rem}.brand{font-size:1.15rem}}
+@media (min-width:78.01rem) and (max-width:85.3rem){.top nav{column-gap:.45rem}.brand{font-size:1.15rem}}
 #badge video,.owncard video{width:100%;height:auto;border-radius:12px;display:block}.owncard{max-width:44rem;margin:0}
 .horde{max-width:44rem}.horde figure{margin:1rem 0;max-width:34rem}.horde img{width:100%;height:auto;border-radius:12px;display:block}.horde figure .btn{margin-top:.7rem}.horde summary{cursor:pointer;padding:.4rem 0}.horde button{margin-top:.7rem}
 /* the hidden crown in the menu */
@@ -417,3 +420,4 @@ a.claim:hover{filter:brightness(1.15)}a.claim:hover>span{text-decoration:underli
 #pal{position:fixed;z-index:15;right:1rem;bottom:1rem;width:min(19rem,calc(100vw - 2rem));padding:.8rem;background:var(--panel);border:2px solid var(--slime);border-radius:12px;font-size:.95rem}
 #pal p{margin:0 0 .5rem}#pal .row{margin:0;padding-right:72px}#pal .btn,#pal button{padding:.3rem .6rem;font-size:.85rem;min-height:0}#pal img{position:absolute;right:.7rem;bottom:.7rem;image-rendering:pixelated}
 @media print{#pal,.tiny{display:none!important}}
+@media(max-width:34rem){td q,td cite,td a{overflow-wrap:anywhere}}

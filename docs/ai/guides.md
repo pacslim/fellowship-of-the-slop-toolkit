@@ -1,5 +1,7 @@
 # Guides
 
+![A pile of cassettes, floppy drives, blank manuals and an old green computer next to a coffee mug](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-guides.jpg)
+
 Short, practical guides. [CREDITS.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md) says where they come from.
 
 ## 1. Keep a character looking the same
@@ -98,7 +100,7 @@ Unsure? There are no hashtag police. ***"Go with whatever feels intuitive. Make 
 
 ### How 2 slopbomb
 
-[![SLOPBOMB! A rubber duck in a wizard hat stands in a cauldron with FOTS on it, and cursed muffins fly out](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/slopbomb.jpg)](https://youtube.com/shorts/vDd2zP8jiEI)
+[![SLOPBOMB! A rubber duck in a wizard hat stands in a cauldron with FOTS on it, and cursed muffins fly out. The poster says: No hate. Just slop. Our weapons are rubber ducks, cursed muffins and aggressively surreal artwork](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/slopbomb.jpg)](https://youtube.com/shorts/vDd2zP8jiEI)
 
 Is somebody being mean about AI slop? Don't argue. Slopbomb.
 

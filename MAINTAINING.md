@@ -93,6 +93,8 @@ The short explanations that appear when you point at a button are in `site/asset
 
 `site/assets/retro.js` has the old game sounds & Kevin the desktop helper. A tune is three things: tempo, chords, notes. Both stay off until somebody presses them, and reading out loud always goes first (`hushSounds`).
 
+`site/assets/voice.js` does all reading out loud, and `tests/voice_test.mjs` plays the phones. A new film gets a `##` part with its link and 40 to 90 words in [STV.md](STV.md). Run `node tests/access_test.mjs` to check all pages for names and descriptions.
+
 ## The media kit
 
 [MEDIA_KIT.md](MEDIA_KIT.md) is the page for writers. `build_kit.py` packs its texts, tables and pictures into `docs/fots-media-kit.zip`, so there is nothing to keep up twice. Only our own pictures go in, or those whose maker said yes, each with a name. A quote has to stand in [QUOTES.md](QUOTES.md) too: take it out there, and the build asks you to take it out here. Did you check the facts again? Change the date at the top.

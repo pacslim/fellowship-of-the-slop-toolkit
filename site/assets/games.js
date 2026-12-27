@@ -25,7 +25,7 @@ function arcade() {
     f.sandbox = 'allow-scripts allow-same-origin allow-pointer-lock allow-popups allow-popups-to-escape-sandbox allow-forms allow-modals allow-downloads';
     f.src = a.href; f.onload = () => f.focus({ preventScroll: true });
     screen.className = 'screen ' + (shop ? 'shop' : 'on'); screen.replaceChildren(f); if (!calm()) coin();
-    plate.textContent = shop ? `${game.name}: this card comes straight from the shop.` : `You're playing ${game.name}. Do the keys do nothing? Click in the screen first.`;
+    plate.textContent = shop ? `${game.name}: this card comes straight from the shop.` : `You're playing ${game.name}. Do the keys do nothing? Click in the screen first. Stuck in it with your keyboard? F6 takes you out.`;
     own.href = $$('.row a', game.e).find(x => !x.dataset.game)?.href || a.href; own.hidden = stop.hidden = false; full.hidden = shop; pick.textContent = 'Another game';
     box.scrollIntoView({ block: 'start' });
   };

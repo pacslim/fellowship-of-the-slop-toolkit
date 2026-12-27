@@ -1,5 +1,7 @@
 # Add, correct or remove something
 
+![A friendly green slop creature waving from a bright open door in a dark alley](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-contributing.jpg)
+
 Looking for the group chat? That's [Join us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/join.md). Want to help in another way, for example by letting your computer make pictures for others? See [How 2 help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md). Do you write about us? Take the [media kit](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/media-kit.md).
 
 **[Submit your slop](https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html)**, whatever it is: we need more of it. Or **[pick a form](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/new/choose)**. No GitHub account? Mail [pacslim@hotmail.com](mailto:pacslim@hotmail.com), or message [@RecognizesReal](https://x.com/RecognizesReal) on X. Looking for us? See [where we hang out](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/surf.md#where-we-hang-out).
@@ -24,19 +26,7 @@ Do you hang out somewhere else? [Tell us](#help--bug-reports), and we add it.
 
 ## Easy access for everybody
 
-Everybody must be able to use this site. Press the little person at the top of any page and pick what helps you:
-
-- **Read this page to me:** your own device reads the page out loud.
-- **Calm:** no drips, no movement, nothing crooked, and no jokes or fake adverts between the texts.
-- **Easy letters:** OpenDyslexic, made for people with dyslexia.
-- **More space** and **bigger text**.
-- **Strong contrast:** black, white, and every link underlined.
-- **Reading window:** only the lines you are reading stay bright. Handy with ADHD.
-- **No shortcut keys:** for people who talk to their computer.
-
-The site also works with only a keyboard, and has labels for screen readers. If your device asks for less movement or more contrast, the site listens.
-
-We check every page with [axe](https://github.com/dequelabs/axe-core), a free accessibility checker. A checker doesn't find everything, and we haven't tested with a real screen reader yet. Do you use one? Then you can help us a lot: tell us what works and what doesn't, in a [bug report](#help--bug-reports).
+Everybody must be able to use this site. What it can do for you, all the keys, and what isn't right yet: that's on [the Easy access page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/access.md). Something in your way? [Tell us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/access.md#tell-us).
 
 <a id="help-and-bug-reports"></a>
 

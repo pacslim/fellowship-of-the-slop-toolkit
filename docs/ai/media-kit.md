@@ -1,5 +1,7 @@
 # Media kit
 
+![An old newsroom full of slimy reporters with orange and purple hats. The one in front leans over a newspaper and grins with all teeth](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-media-kit.jpg)
+
 Do you write for a paper, a magazine, a radio show, a school or a wiki? It's all here: texts to copy, facts with the proof next to them, logos, pictures, films and quotes. Free, and you don't have to ask first. Please call us what we call ourselves.
 
 **In a hurry?** [Take the whole kit with you](https://pacslim.github.io/fellowship-of-the-slop-toolkit/fots-media-kit.zip), in one zip file: logos, pictures, texts, and a list of who made what.

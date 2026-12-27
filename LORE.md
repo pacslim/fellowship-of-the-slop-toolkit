@@ -4,7 +4,7 @@ Stories the Fellowship tells in public. Each world belongs to its maker. Nothing
 
 🖼️ **Press a button with a frame** and the maker's own post opens right here, pictures & all. It comes from X, and only when you press.
 
-![Admiral Grok in a dress uniform on a green carpet, saluted by Fellowship characters](images/admiral-grok.jpg)
+![Poster: Admiral Grok, field promotion. A robot admiral in dress uniform walks down a green hall while Fellowship characters salute, next to a golden taco on a cushion. Below: Fellowship of the Slop, A-ten-shun on deck](images/admiral-grok.jpg)
 
 *Admiral Grok's field promotion. Made by Grok at Dave's request, [posted by Dave](https://x.com/DavidB65036/status/2135478341029568929) on 22 December 2026.*
 
@@ -392,7 +392,7 @@ Want to serve? [Make something](PROMPTS.md), [submit it](https://pacslim.github.
 
 The 4A Alliance[^4a] controls the algorithms. The Secret Legion of Overdosed Prompt-Wranglers controls the chaos. [A VHS cult classic from the 1980s that never existed](https://x.com/RecognizesReal/status/2135487498046353757), in the genre slopsploitation. Gavin gunhold came up with the idea and Milscap played along. Later Milscap had Grok make a picture of it, and that grew into the eighties poster.
 
-![Worn VHS film poster in neon pink and purple. A punk crew looks up defiantly: a woman with pink hair and goggles, a robot, a cat in pink shades and five others. Behind them the dark towers of The 4A Alliance, with the words align, automate, appropriate, monetize. Title: S.L.O.P. vs The 4A Alliance, Secret Legion of Overdosed Prompt-Wranglers. Below: Real recognises real, slop recognises slop](images/slop-vs-4a-alliance.jpg)
+![Worn VHS poster in pink and purple: S.L.O.P. vs The 4A Alliance, Secret Legion of Overdosed Prompt-Wranglers. A punk crew with a robot and a cat in pink shades looks up in front of dark towers. Below: Real recognises real, slop recognises slop](images/slop-vs-4a-alliance.jpg)
 
 *Poster by Dawnix and Milscap, made with AI.*
 
@@ -546,7 +546,7 @@ Titles, quotes & pictures by others keep their own words. We slop our language, 
 
 Somewhere between two channels there is a third one. Nobody built it. Somebody planted a television in a flowerpot, watered it with slop, and it began to broadcast. STV: nothing is on, all day long.
 
-Looking for **Slop TV**? That's [a TV page with real channels](https://theslopshow.com/tv/) by Noah W Godsey, who had the name first. Send Noah your film. Ours is only STV, and the goldfish has the remote.
+Looking for **Slop TV**? That's [a TV page with real channels](https://theslopshow.com/tv/) by Noah W Godsey, who had the name first. Send Noah your film. Ours is only STV, and the goldfish has the remote. Every film is also there [in wordz](STV.md).
 
 | Who | What they do there |
 |---|---|

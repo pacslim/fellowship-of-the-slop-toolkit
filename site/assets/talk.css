@@ -7,6 +7,9 @@
 .talk .lines{max-height:26rem;overflow-y:auto;display:flex;flex-direction:column;align-items:flex-start}.talk .lines p{margin:0 0 .7rem;padding:.6rem .9rem;border-radius:14px;max-width:88%;overflow-wrap:anywhere}
 .talk .site{background:var(--bg);border-left:3px solid var(--slime)}.talk .you{align-self:flex-end;border:1px solid var(--line)}.talk .lines b{color:var(--slime)}.talk .you b{color:var(--soft)}
 .talk .lines .source{padding:0 .9rem;margin-top:-.35rem;font-size:.92rem}.talk .source a+a{margin-left:.9rem}
+/* the ear: no text inside, so it never comes along in a copy */
+.hear{display:inline-grid;place-items:center;vertical-align:middle;min-width:2.75rem;min-height:2.75rem;margin:0 0 0 .4rem;padding:0;border-radius:10px;user-select:none}.hear::before{content:"\1F50A"}.hear[aria-pressed=true]::before{content:"\25A0"}.hear[aria-pressed=true]{border-color:var(--slime)}
+.talk .loud{display:flex;gap:.6rem;align-items:center;min-height:2.75rem;cursor:pointer}.talk .loud input{width:1.2rem;min-height:0;height:1.2rem;margin:0;accent-color:var(--slime)}.talk .ears:empty{display:none}
 .talk form{display:flex;flex-wrap:wrap;gap:.6rem;align-items:flex-end}.talk label{flex:1 1 16rem;display:grid;gap:.3rem}
 .book summary{cursor:pointer;font-weight:600}.book .tries{max-height:14rem;overflow-y:auto}
 .tries{display:flex;flex-wrap:wrap;gap:.5rem;margin:.8rem 0}.tries button{font-weight:400;padding:.3rem .8rem}.talk .small{margin-bottom:0}

@@ -1,5 +1,7 @@
 # Projects
 
+![A green robot fox with goggles tinkering at a cluttered workbench](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-projects.jpg)
+
 Radio, TV, games, music & shows by makers around the Fellowship. Every entry has a public source. What members make together is in [Collabs](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/collabs.md). Checked 24 December 2026.
 
 All lists run from A to Z, so nobody stands above anybody else. A, An and The don't count.

@@ -1,5 +1,7 @@
 # Join the Fellowship of the Slop
 
+![A green bus, dripping with slime, stops in a rainy neon street. The sign above the front window says: One seat free](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-join.jpg)
+
 There's one free seat. There's always one free seat.
 
 You make art, music, films, games or stories with AI, or you'd love to start? Then sit down. It costs nothing, there's no test, and nobody looks at your follower count.

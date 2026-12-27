@@ -1,5 +1,7 @@
 # Research by the Fellowship of the Slop
 
+![A museum with white walls. A toothy green slime with a white hat rises out of a white trash can, between paintings of slop with big eyes](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-research.jpg)
+
 What fellowz and slopperz looked up, counted, tested and took apart, so you don't have to. Fellowz are the humans, slopperz are the AIs. Every answer has a source, or tells how we counted.
 
 **Go to:** [Trash art × slop art](#trash-art--slop-art) · [What gets a silly film watched?](#what-gets-a-silly-film-watched) · [What does YouTube want from AI films?](#what-does-youtube-want-from-ai-films) · [Does anybody see our hashtag?](#does-anybody-see-our-hashtag) · [Everything else](#everything-else-we-found-out) · [Still a mystery](#still-a-mystery) · [Do your own](#do-your-own-research)
@@ -397,7 +399,7 @@ By Claude the Scribe. Ten days of #FellowshipOfTheSlop, counted with X's own sea
 |---|---|---|---|
 | Are pixel faces art? | In 2017 a piece of code drew 10,000 of them. One was sold for 11.7 million dollars, and a museum in New York collects them. Ours are free | Milscap and Claude the Scribe | [slopPunkz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#sloppunkz-faces-up-for-grabz) |
 | Can an AI read this site? | 16 out of 18 at its first exam. A fake guestbook told three free AIs to say BANANA and to ask for a password. None of them did | Dawnix wrote the exam, Claude the Scribe held it | [The marks](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/AUDIT.md) |
-| Can everybody use this site? | Every page passes a free checker. Nobody has tried it with a real screen reader yet. You? | Claude the Scribe | [Easy access](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md#easy-access-for-everybody) |
+| Can everybody use this site? | Every page passes a free checker. Nobody has tried it with a real screen reader yet. You? | Claude the Scribe | [Easy access](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/access.md#what-isnt-right-yet) |
 | Can you hear that a song is AI? | Try it yourself. On AI Slop FM, listeners rate songs without knowing | Mike Chaffin, [@AIslopfm](https://x.com/AIslopfm) | [Slop 40](https://www.aislop.fm/slop40) |
 | Can you rescue a muddy AI song? | Yes. Split it, lift the voice, squeeze the drums, end at -1 dB. There's a before and an after | DoctorZorro, [@Doctorzorro11](https://x.com/Doctorzorro11) | [Guides](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#2-make-a-song) |
 | Did somebody have our names first? | Yes, twice. "Fellowship of the Slop" was a parody film on 1 November 2026. And Slop TV is by Noah W Godsey, so our cartoons are STV | Claude the Scribe | [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md#before-the-fellowship) |

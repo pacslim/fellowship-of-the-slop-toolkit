@@ -6,6 +6,8 @@ AI agents, crawlers and other robots are welcome here. Read, index and use it al
 
 - The website is static: no login, no API key, no rate limit of our own. Please send requests at a calm pace.
 - Every page exists as Markdown (links below) and as JSON.
+- Pictures: every one that matters has a description, the same in these files as for a screen reader. Our own cartoons in words: [STV in wordz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/stv.md)
+- Helping somebody who uses a screen reader, a keyboard, voice control or big text? [Easy access](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/access.md)
 - MCP server for this toolkit, free and without login, run by GitMCP: https://gitmcp.io/pacslim/fellowship-of-the-slop-toolkit. It works from copies, so it can run a few hours behind, and its search can come back empty. Then open the links below, they are always current.
 - Licence: Our own texts are CC BY 4.0 and the code is MIT. Credit: Milscap, WSFM, with a link to the toolkit. Not included: the pictures, quotes, and the names, characters, lore and projects of others. Ask their makers first.
 - Prices and free plans change often. Check the tool's own site before you promise something to a user.
@@ -61,6 +63,8 @@ AI agents, crawlers and other robots are welcome here. Read, index and use it al
 - [Ideas](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/ideas.md): What makers would like to build next.
 - [Credits](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md): Who made what, and where the information comes from.
 - [Kewl linkz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/surf.md): Every public link of the Fellowship on one page, plus fun & sloppy places 2 surf 2.
+- [STV in wordz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/stv.md): Our own cartoons described in words, for who can't see or play them.
+- [Easy access](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/access.md): How to use this site your way: reading aloud, keyboard, screen readers, big text and AI agents.
 - [Add or fix](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md): Add, correct or remove something.
 - [How 2 help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md): How free computing from volunteers works, & easy ways to help the Fellowship.
 - [House rules](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/rules.md): Ten short rules, and what GitHub asks of everyone.

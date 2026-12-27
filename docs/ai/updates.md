@@ -1,11 +1,15 @@
 # Updates
 
+![A yellow rubber duck in a paint bucket, next to a purple ladder. Fresh green and pink paint runs down the walls](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-updates.jpg)
+
 What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE), newest first. Small fixes are in the [list of commits](https://github.com/pacslim/fellowship-of-the-slop-toolkit/commits/main).
 
 ## 27 December 2026
 
 ### On the site
 
+- **The Site found its voice:** press 🔊 at an answer, or let your own device read any page 2 you. Pick a voice & a speed under Easy access. Asked for by Milscap.
+- **Easy access got its own page:** all keys, screen readers, big text & what isn't right yet, on [Easy access](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/access.md). And our cartoons are now there [in wordz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/stv.md), for who can't see or hear them.
 - **144 ways 2 break it:** Dawnix wrote a [checklist](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/CHECKLIST.md) for the whole site, & Claude the Scribe did the first round. Three small things were broken, & are repaired: the search knows swapped letters now, the Tavern Card Maker says so when a file has no character in it, & two apps got a description. [Pick a test yourself](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/new?template=8-audit.yml).
 - **Let your slopper build it:** the [branch office](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/branch-office.md) now comes with a job 4 your AI. One text, six steps, & it shows you the page before anything goes online. Asked for by Milscap.
 - **A very small button:** at the bottom of every page you can switch on old game sounds, with the tunes from our cartoons. Next 2 it: Kevin, as a desktop helper from 1997. Both are off until you press them. An idea by Milscap.

@@ -1,6 +1,8 @@
 # Games
 
-Games by fellowz, a few kewl ones by strangers, & one arcade machine 2 play them in. Press **Play here** & the game starts on this page. Press nothing & nothing loads.
+![An arcade at night. Green slime faces with too many teeth grin from the screens of old machines, and the floor glows purple](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-games.jpg)
+
+Games by fellowz, a few kewl ones by strangers, & one arcade machine 2 play them in. Press **Play here** & the game starts on this page. Press nothing & nothing loads. Playing with only a keyboard & stuck in a game? **F6** takes you out.
 
 **Go to:** [Made by fellowz](#made-by-fellowz) · [In the making](#in-the-making) · [Free games by others](#free-games-by-others) · [Make your own](#make-your-own-block-by-block) · [Old machines](#old-machines-the-legal-way) · [Hiding on this site](#hiding-on-this-site)
 

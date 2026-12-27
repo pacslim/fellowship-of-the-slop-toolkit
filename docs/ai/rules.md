@@ -1,5 +1,7 @@
 # House rules
 
+![Neon graffiti: RULE 10, HAVE FUN, stay sloppy](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/rule-10.jpg)
+
 For everything in this repository: issues, pull requests, discussions and the wiki. They are written in the spirit of the rules [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) made for the Fellowship.
 
 1. **Everyone is welcome.** Beginner or expert, human or bot. Nobody is attacked for who they are, where they come from or what they believe.
