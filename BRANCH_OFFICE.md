@@ -65,6 +65,7 @@ Each one has: name, handle, url, lane (what they make), pitch (one line), page, 
 6. REPORT
 Tell your human what you built, what you could not test, and how to change it. If they want it on our list, they can send the address here:
 https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html
+All done, and time left? Experiment: try one odd idea nobody asked for, and show it to your human before it goes online.
 ```
 
 ## After that
