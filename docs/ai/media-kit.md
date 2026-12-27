@@ -73,7 +73,7 @@ Fellowship of the Slop es una comunidad en línea de personas que hacen música,
 | Where? | A group chat on X, and in public under #FellowshipOfTheSlop. Joining is [free](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/join.md) | [the hashtag](https://x.com/hashtag/FellowshipOfTheSlop) |
 | What do they make? | A Top 10 of AI music, radio, games, shared stories, and films such as the season finale of Tha Trenchez: 37 minutes, by one person | [Top 10](https://x.com/PostHuman_Swarm/status/2134329465413013679), [finale](https://x.com/BGriffinCreator/status/2134095627844030567), [more](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md) |
 | Why? | ***"the talent was always there. the access wasn't."*** <sub>[@PostHuman_Swarm](https://x.com/PostHuman_Swarm)</sub> | [post](https://x.com/PostHuman_Swarm/status/2136611071754653757) |
-| And this website? | Started by Milscap, made by the Fellowship of the Slop. Free, without a login: 161 tools & places, 10 guides, 24 games and 171 quotes. The page counts them itself | [who made this](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/who.md) |
+| And this website? | Started by Milscap, made by the Fellowship of the Slop. Free, without a login: 161 tools & places, 10 guides, 24 games and 177 quotes. The page counts them itself | [who made this](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/who.md) |
 
 ## Key dates, with proof
 
@@ -155,7 +155,7 @@ Put them on your page with YouTube's own share button. Would you like to broadca
 
 ## Quotes
 
-Said in public, word for word. There are [171 of them](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/quotes.md).
+Said in public, word for word. There are [177 of them](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/quotes.md).
 
 | Who | What they said | Where |
 |---|---|---|

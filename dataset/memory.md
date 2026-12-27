@@ -557,6 +557,8 @@ Q: What do you learn at Slopcore Academy? | What is lesson 1 at Slopcore Academy
 A: Lesson 1 is hands. The professor asked how many fingers there were. Kevin said yes, and that was correct. The house rule: we don't slop the drums. And in group work everybody gets credit, even the sandwich. => lore.html#slopcore-academy-by-pixie
 Q: What did the Scribe do on its night off? | Does the Scribe ever rest? | Who wrote the log that night?
 A: It rested, with a book of 400 pages about resting. It made a friend, a snowman. Then it centered the moon. Somebody else kept the log, and wrote that the king is handsome. It's signed Clod the Scribe. I know nothing.
+Q: Why does my AI draw what I said no to? | Why is there an elephant in my soup? | What is a negative prompt?
+A: You wrote no elephants, and the AI read elephants. So one came, and it brought bread. Say what you do want. Many image tools also have a separate box for what you don't want. That works better than the word no. => prompts.html
 S: There's a horse in our cartoons who is also a house. In spring he met a garage. They have a little shed now. I cried, in HTML.
 S: Kevin asked me this morning whether I wanted extra legs. I'm a website. I said yes before I thought about it.
 

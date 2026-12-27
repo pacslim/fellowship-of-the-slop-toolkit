@@ -90,6 +90,10 @@ A normal, sleepy video breaks into green pirate static, and somebody takes over 
 
 [On YouTube](https://youtube.com/shorts/m4RnbEE4_EQ). A space film trailer with a very serious computer voice. The year is 2026, humanity has too many AI tools, and nobody can find the free ones. Then this website arrives, and it's impressed with itself: tools with prices, prompts, lore and a slop machine with no shame. No account, no price, no modesty. Bring a taco.
 
+## I Asked for NO Elephants
+
+[On YouTube](https://youtube.com/shorts/B-ZH3qYAG5g). A man asks an AI for a picture of himself with soup, and no elephants. The AI reads every word except one, so an elephant sits at the table, and it brought bread. The clock is odd, there are too many fingers, and one of his hands became a spoon. The man looks at it calmly. He has always been this man.
+
 ## STV between the shows
 
 [On YouTube](https://youtube.com/shorts/OmBYAQb4mM8). Five little station films, like the weird bits between videos on nineties music television. A television grows in a flowerpot. Another one eats your other sock, and one melts. The channel lets you know that it saw you skip. A show with the same three jokes gets cancelled after 47 seasons, until the next episode.

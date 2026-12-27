@@ -125,7 +125,7 @@ Text:
 
 ## 4. Images
 
-Works with [AI Horde](https://aihorde.net) and most other image models. The part after `###` is the negative prompt: what you don't want to see.
+Works with [AI Horde](https://aihorde.net) and most other image models. The part after `###` is the negative prompt: what you don't want to see. Keep it out of the first part: ["no elephants" is mostly elephants](https://youtube.com/shorts/B-ZH3qYAG5g).
 
 ### Avatar · used
 ```

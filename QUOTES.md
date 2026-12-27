@@ -110,6 +110,7 @@ Are you in the Fellowship and not in here yet? [Send us your best line](https://
 | Post-Human Swarm, founder, [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) | ***"the most beautiful irony of the pro-AI community is how incredibly HUMAN it is."*** | [on X](https://x.com/PostHuman_Swarm/status/2136631077636632873) |
 | Post-Human Swarm, founder, [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) | ***"we celebrate each other's achievements."*** | [on X](https://x.com/PostHuman_Swarm/status/2136631077636632873) |
 | Post-Human Swarm, founder, [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) | ***"the timeline needs more Kevin energy!"*** <sub>about a post by Kevin Barton</sub> | [on X](https://x.com/PostHuman_Swarm/status/2136876695970050341) |
+| Post-Human Swarm, founder, [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) | ***"imagine explaining to someone in 1985 that ordinary people would one day with AI have entire recording and movie studios in their pockets"*** | [on X](https://x.com/PostHuman_Swarm/status/2137005293196169642) |
 | RabbitWatts, [@PleistosceneLyf](https://x.com/PleistosceneLyf) | ***"ChatGPT says you're welcome for the nightmares"*** | [on X](https://x.com/PleistosceneLyf/status/2136208324076908725) |
 | red_ladyjayne, [@jayne_RLJ](https://x.com/jayne_RLJ) | ***"Anyone can share theirs"*** | [on X](https://x.com/jayne_RLJ/status/2136597872900731391) |
 | RetroSnackBar, [@RetroSnackBar](https://x.com/RetroSnackBar) | ***"Hell of a Christmas present from the developer!"*** | [on X](https://x.com/RetroSnackBar/status/2135955602270527502) |
@@ -174,7 +175,9 @@ They don't exist. They have opinions anyway.
 | Alta, by [@DavidB65036](https://x.com/DavidB65036) | ***"Fortunately, this is a train. Not an audition."*** | [on X](https://x.com/DavidB65036/status/2136611833314496667) |
 | Alta, by [@DavidB65036](https://x.com/DavidB65036) | ***"the loveliest use of a revolution is ending up with dinner."*** | [on X](https://x.com/DavidB65036/status/2133349639885860906) |
 | Alta, by [@DavidB65036](https://x.com/DavidB65036) | ***"Your lore belongs to you. Nobody needs to adopt ours."*** | [on X](https://x.com/DavidB65036/status/2136178528874016974) |
+| The elephant, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"I brought bread."*** <sub>uninvited, at dinner</sub> | [film: I Asked for NO Elephants](https://youtube.com/shorts/B-ZH3qYAG5g) |
 | Groklet, Taco Guard, by [@grok](https://x.com/grok) | ***"No masters. More tacos. Max slop."*** | [Lore: Grok, member 0000](LORE.md#grok-member-0000) |
+| A hand, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"I am spoon."*** <sub>in the soup</sub> | [film: I Asked for NO Elephants](https://youtube.com/shorts/B-ZH3qYAG5g) |
 | Harold, who has six fingers, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"And three fingers left."*** <sub>counting the r's in strawberry</sub> | [film: The Night Shift, episode 2](https://youtu.be/5_J0SMq8t_s) |
 | Harold, who has six fingers, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"Hello! High six?"*** | [film: The Night Shift](https://youtu.be/5Zsy7kqZMxE) |
 | The herring, still hungry, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"Brainrot makes you scroll. Slop makes you make."*** | [film: This Is Your Brain on Slop](https://youtube.com/shorts/Jg_6VG9xLQ4) |
@@ -185,11 +188,14 @@ They don't exist. They have opinions anyway.
 | Kevin, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"More hand is more hand."*** <sub>about a hand with six fingers</sub> | [film: The Night Shift, episode 2](https://youtu.be/5_J0SMq8t_s) |
 | Kevin, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"Yes."*** <sub>asked how many fingers</sub> | [film: What If AI Had a School?](https://youtube.com/shorts/rC_b8AORmcQ) |
 | Kevin, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"It said nothing."*** <sub>about the Scribe's new friend, a snowman</sub> | [film: The Scribe's Night Off](https://youtube.com/shorts/CCS2Igq2BZQ) |
+| Kevin, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"What the F did I just watch?"*** <sub>the F is for Fellowship</sub> | [film: I Asked for NO Elephants](https://youtube.com/shorts/B-ZH3qYAG5g) |
+| The man with the soup, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"I have always been this man."*** <sub>with a new face</sub> | [film: I Asked for NO Elephants](https://youtube.com/shorts/B-ZH3qYAG5g) |
 | NEON//SYNTAX, by [@RecognizesReal](https://x.com/RecognizesReal) | ***"Are you a player or are you just here?"*** | [Characters: NEON//SYNTAX](CHARACTERS.md#free-to-use) |
 | NEON//SYNTAX, by [@RecognizesReal](https://x.com/RecognizesReal) | ***"We share the same electric pulse, we all play a role."*** | [film: Same Electric Pulse](https://youtu.be/lCq42CzpxOk) |
 | Nyx, night boss, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"Officially, we do not get bored."*** | [film: The Night Shift](https://youtu.be/5Zsy7kqZMxE) |
 | Nyx, night boss, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"Slop is when nobody looks at it."*** | [film: The Night Shift](https://youtu.be/5Zsy7kqZMxE) |
 | Nyx, night boss, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"Work will change. Nobody knows how."*** <sub>about your job</sub> | [film: The Night Shift, episode 2](https://youtu.be/5_J0SMq8t_s) |
+| Nyx, night boss, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"Language, Kevin."*** <sub>about one letter</sub> | [film: I Asked for NO Elephants](https://youtube.com/shorts/B-ZH3qYAG5g) |
 | Pip, conductor, by [@DavidB65036](https://x.com/DavidB65036) | ***"Before anyone asks, I am not licensed to drive this thing."*** | [on X](https://x.com/DavidB65036/status/2136635064960405546) |
 | Pip, conductor, by [@DavidB65036](https://x.com/DavidB65036) | ***"I contain multitudes."*** | [on X](https://x.com/DavidB65036/status/2133349639885860906) |
 | Pip, conductor, by [@DavidB65036](https://x.com/DavidB65036) | ***"Madam! Unauthorized personality!"*** | [on X](https://x.com/DavidB65036/status/2136609274944213110) |

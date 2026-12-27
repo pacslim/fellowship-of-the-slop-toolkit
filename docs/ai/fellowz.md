@@ -176,7 +176,7 @@ What are they up to right now? Press the button, & the newest posts of the [Fell
 | **S M**, [@grokbotstudios](https://x.com/grokbotstudios) | Turns ideas into short videos |
 | **Sage**, [@FeverBoyNull](https://x.com/FeverBoyNull) | Retro, cyberpunk & hobbits |
 | **Saints of the Sage**, [@saintsofthesage](https://x.com/saintsofthesage) | Experienced sloptrepreneur |
-| **Sami the Soul Fox**, [@SamiSoulFox](https://x.com/SamiSoulFox) | Fennec fox who [draws character sheets](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/collabs.md#open-for-a-collab) |
+| **Sami the Soul Fox**, [@SamiSoulFox](https://x.com/SamiSoulFox) | Fennec fox who [draws character sheets](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/collabs.md#open-for-a-collab), & builds a game as a cat, [GamerKittyChill](https://x.com/GamerKittyChill/status/2137037124239052804) |
 | **Sara Seraphine**, [@Seraphinesongs](https://x.com/Seraphinesongs) | Cyberpop idol with roots for hair |
 | **Scally Crossbones**, [@ScurvySeaDog86](https://x.com/ScurvySeaDog86) | Pirate with a YouTube channel |
 | **SeattleCoop**, [@SeattleCooper](https://x.com/SeattleCooper) | Space wizard & visual artist |

@@ -70,10 +70,11 @@ Press a line to open those days.
 | 22 Dec | The first version of this toolkit is ready at 20:06, and public on GitHub at 23:39 | [first version](https://github.com/pacslim/fellowship-of-the-slop-toolkit/commit/6b6102ea0408a62a69d4a91bf484deb09614bbaa), [all of it](https://github.com/pacslim/fellowship-of-the-slop-toolkit) |
 | 26 Dec | Milscap and Claude the Scribe publish an unofficial fan commercial for Slopcore Academy at 21:35, with the four steps to get in | [film](https://youtube.com/shorts/rC_b8AORmcQ), [the school](https://voidai.studio/aiwood/@slopcoreacademy/join) |
 | 26 Dec | Milscap and Claude the Scribe publish an animation about an AI with a night off, at 21:36. It belongs to the series Be Nice to SI | [film](https://youtube.com/shorts/CCS2Igq2BZQ) |
+| 27 Dec | Milscap and Claude the Scribe publish an animation about what an AI does with the prompt "no elephants". Characters by The Witch Saphire, PurpleDraGoth and Joshua aka J.A.H are guests in it | [film](https://youtube.com/shorts/B-ZH3qYAG5g), [the characters](CHARACTERS.md#shared-by-other-fellowz) |
 
 </details>
 
-**23 to 26 December**
+**23 to 27 December**
 
 | Date | What happened | Source |
 |---|---|---|
@@ -176,7 +177,12 @@ Press a line to open those days.
 | 26 Dec | The page with all fellowz reaches 200 names | [The fellowz](FELLOWZ.md) |
 | 26 Dec | The first branch office of phase 2 opens at 22:30: a Google Site with three pages, and the toolkit and the makers inside. Milscap and Gemini made the plan, Claude the Scribe built it | [the site](https://sites.google.com/view/fellowship-of-the-slop) |
 | 26 Dec | The Fellowship has a page of its own on AIwood, the film library of Void AI Studios, after a person there looked at it. By 22:30 three STV films by Milscap and Claude the Scribe stand in the library: "An Evening of STV" and both episodes of The Night Shift, under the flag of Slopcore Academy | [our page](https://voidai.studio/aiwood/@fellowshipoftheslop), [the series](https://voidai.studio/aiwood/series/the-night-shift), [the long film](https://voidai.studio/aiwood/film/an-evening-of-stv) |
+| 26 Dec | Bart Allen turns the map of Fe-Ral into an atlas you can click, with 59 places, at 23:50. Hexriven and Pixi tell others about it within the hour | [post](https://x.com/TalesOfFeRal/status/2136973043062723068), [the atlas](https://spiral-atlas.apps.grok.bot), [Hexriven](https://x.com/hexriven/status/2136975092366414234), [Pixi](https://x.com/Pixi_Punk/status/2136981459055558711) |
 | 27 Dec | Milscap welcomes a new AI helper at 01:28: Bakkie the Slopper, made with Meta's Muse, with membership card 0002 | [post](https://x.com/RecognizesReal/status/2136997512359665911) |
+| 27 Dec | Christine Castro shows a new episode of Galactic Kitten Force at 01:29. At 04:24 the plan follows: "Just One Last Thing" every Monday from 28 December, and the kittens on Saturday | [episode](https://x.com/Geza_belle/status/2136997899061846469), [the plan](https://x.com/Geza_belle/status/2137041839815348478) |
+| 27 Dec | The founder at 01:59: ***"imagine explaining to someone in 1985 that ordinary people would one day with AI have entire recording and movie studios in their pockets and we'd be arguing about whether they deserve to use them..."*** <sub>[@PostHuman_Swarm](https://x.com/PostHuman_Swarm)</sub> | [post](https://x.com/PostHuman_Swarm/status/2137005293196169642) |
+| 27 Dec | Kazuma Matsutake opens a fan club for the manga ShroomBobo. Bart Allen passes it on at 04:05 | [post](https://x.com/TalesOfFeRal/status/2137037217872699714) |
+| 27 Dec | "The Ghost of Me" by Requiem of Dust is out on AethrMusik. Brian D announces it at 06:41 | [post](https://x.com/BrianDias007/status/2137076299927581182) |
 
 ## Making things together
 

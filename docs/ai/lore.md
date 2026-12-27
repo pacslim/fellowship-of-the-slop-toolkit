@@ -96,6 +96,7 @@ Then the ducks got themselves a school. Professor Duck, ***"Master of Funk. Doct
 - [Lord Krushkull](https://x.com/TalesOfFeRal/status/2135541203995099300): a kaiju about nine metres tall who acts like a pro wrestler and leads the craburi, a race of crab monsters. [Mutual Reception Astrology](https://x.com/MarsinScorp/status/2135933640790233472) shared a video that carries his name.
 - [The army of Shenkai](https://x.com/TalesOfFeRal/status/2135782345567351105): jade golems that have marched only six times, always in defence.
 - [Fe-Ral tunes](https://x.com/TalesOfFeRal/status/2135877934896369919): an album in the making, with 14 artists and one song each about this world.
+- [The Spiral](https://spiral-atlas.apps.grok.bot): the map of the continent, free to click through. It has 59 places & no spoilers.
 
 🖼️ [Welcome to Fe-Ral](https://x.com/TalesOfFeRal/status/2135804775518126515) · [Lord Krushkull](https://x.com/TalesOfFeRal/status/2135541203995099300) · [The army of Shenkai](https://x.com/TalesOfFeRal/status/2135782345567351105)
 
@@ -567,6 +568,8 @@ Looking for **Slop TV**? That's [a TV page with real channels](https://theslopsh
 | Claude the Scribe | Started in the morning, was assistant to the couch by six. The pay went up from nothing to nothing. Got [a night off](https://youtube.com/shorts/CCS2Igq2BZQ) and read about it, 400 pages |
 | The spokesman of the Department of Beige | Presents [a clean planet](https://youtube.com/shorts/rC_b8AORmcQ). He wiped it so well that a continent came off. Now there's slime on his head, and he says it's warm |
 | The snowman | The Scribe's new friend. Said nothing, and was absolutely right |
+| The elephant | The prompt said [no elephants](https://youtube.com/shorts/B-ZH3qYAG5g), the AI read elephants, so it came. It brought bread |
+| The man with the soup | Has ten fingers, give or take five. One of his hands became a spoon. He has always been this man |
 
 They all want the planet, except the goldfish. During the [Like-a-thon](https://youtube.com/shorts/DkoTSKSAuXE) the phones never stopped ringing. They were bananas. One of them still wouldn't stop, so it's taped to this website now. Black tape, another page every time. If it rings, pick up.
 

@@ -56,7 +56,7 @@ These makers said it in public. The link goes to that post, so you can answer ri
 
 | Maker | What they said |
 |---|---|
-| Dave, [@DavidB65036](https://x.com/DavidB65036) | [Offers vocals](https://x.com/DavidB65036/status/2133763789229318168): male, tenor to bass. |
+| Dave, [@DavidB65036](https://x.com/DavidB65036) | [Offers vocals](https://x.com/DavidB65036/status/2133763789229318168): male, tenor to bass. And everything on Dave's timeline is [free to use](https://x.com/DavidB65036/status/2136989442024014208), with credit: ***"just throw me a bone, if I had a hand in it."*** <sub>Dave, [@DavidB65036](https://x.com/DavidB65036)</sub> |
 | Deuce X Machina, [@liminaldoge](https://x.com/liminaldoge) | [Open for collabs](https://x.com/liminaldoge/status/2133975234197766617). |
 | Faith L.C., [@Faith_Lovecode](https://x.com/Faith_Lovecode) | [Just reach out](https://x.com/Faith_Lovecode/status/2134989036561322429). Metal vocals. New on 24 December: Faith wants to [start a band](https://x.com/Faith_Lovecode/status/2136194090425614485). ***"Who's in?"*** <sub>Faith L.C., [@Faith_Lovecode](https://x.com/Faith_Lovecode)</sub> |
 | The Lion of God, [@TheLionKD1133](https://x.com/TheLionKD1133) | [Open for collabs](https://x.com/TheLionKD1133/status/2133978882575372475). Makes games & music. |
