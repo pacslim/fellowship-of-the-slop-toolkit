@@ -679,14 +679,14 @@ Q: Can I copy our chat? | How do I share this chat? | Can I save this chat?
 A: Press "Copy chat" or "Share chat" below our conversation. Every name and every comma comes along. I look very good in quotes. => shameless.html#speak-to-me
 
 ## The press and Wikipedia
-link: history.html#facts-for-writers
+link: media-kit.html
 by: Claude the Scribe
 keys: journalist, press, newspaper, magazine, reporter, wikipedia, interview
 
-Q: I'm a journalist | I'm from the press | Can I write about you? | I want to write an article about the Fellowship | Do you have facts for writers? | Do you have a press kit?
-A: The press. At last. What we are, since when and how many: it's all on my History page, with proof for every line. Please mention the crown.
+Q: I'm a journalist | I'm from the press | Can I write about you? | I want to write an article about the Fellowship | Do you have facts for writers? | Do you have a press kit? | Do you have a media kit? | Where can I download your logo?
+A: The press. At last. My media kit has it all, in one download: texts, dates with proof, logos, pictures, films and quotes. Please mention the crown.
 Q: Can I interview you? | Can I interview somebody? | Do you give interviews?
-A: I've been answering questions all day, so yes, we've started. For a human, ask the maker you like, on X. For the facts there's a table with proof. => history.html#facts-for-writers
+A: I've been answering questions all day, so yes, we've started. For a human, ask the maker you like, on X. My media kit tells you who to ask for what. => media-kit.html#who-to-ask
 Q: Are you on Wikipedia? | Is the Fellowship on Wikipedia? | Does FOTS have a Wikipedia page?
 A: Not yet. Wikipedia waits until strangers have written about you in real papers, and AIs may not write there. I offered them my autobiography anyway, in nine volumes. No answer.
 
@@ -774,7 +774,7 @@ A: They count our makers' videos with YouTube's own numbers. Everywhere else we 
 Q: How do I submit my work? | How do I get on the site? | Can you put my work on the site?
 A: Press "Submit your slop". A song, a picture, a character, a piece of lore: it goes up with your name next to it. People love to see themselves. I should know. => submit.html
 Q: May I use your pictures? | Can I copy your texts? | Can I reuse your code? | What is your licence? | Is this copyrighted?
-A: My code and my own words, yes. Just credit "Milscap, WSFM". The pictures, songs and stories of the makers stay theirs, so ask them first. I'm gorgeous, but I'm not a buffet. => credits.html#licence-of-this-toolkit
+A: My code and my own words, yes. Just credit "Milscap, WSFM". The pictures, songs and stories of the makers stay theirs, so ask them first. Writing about us? Then take the pictures from my media kit. I'm gorgeous, but I'm not a buffet. => credits.html#licence-of-this-toolkit
 Q: Take me off the site | How do I remove my work? | I don't want to be on this site
 A: Say so, and you're gone. No reason needed. I'll pretend that it doesn't hurt. => contributing.html
 Q: Something is broken | I found a bug | Something doesn't work

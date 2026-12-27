@@ -127,6 +127,7 @@ Are you in the Fellowship and not in here yet? [Send us your best line](https://
 | SMUD, [@0xjaimes_](https://x.com/0xjaimes_) | ***"What the hell is this death trap?"*** | [on X](https://x.com/0xjaimes_/status/2136590802826494319) |
 | Steven Bynum, [@csgbbb](https://x.com/csgbbb) | ***"I hope things get better for you."*** | [on X](https://x.com/csgbbb/status/2136301199863505067) |
 | T.K., [@STFUnion](https://x.com/STFUnion) | ***"Is that a lot? Is that a little?"*** <sub>after 31,588 lines of code</sub> | [on X](https://x.com/STFUnion/status/2136108329386533220) |
+| Tales of Fe-Ral, [@TalesOfFeRal](https://x.com/TalesOfFeRal) | ***"now ive got a whole gang of happy friends who helped me believe in myself again."*** | [on X](https://x.com/TalesOfFeRal/status/2136918989615841485) |
 | Tales of Fe-Ral, [@TalesOfFeRal](https://x.com/TalesOfFeRal) | ***"WHAT ARE YOU DOING BACK THERE DAVE!"*** | [on X](https://x.com/TalesOfFeRal/status/2136309581957435532) |
 | The Tetsuo Twins, [@TheTetsuoTwins](https://x.com/TheTetsuoTwins) | ***"Ours is usually whatever we're finishing at midnight."*** | [on X](https://x.com/TheTetsuoTwins/status/2136099597315698968) |
 | theXoCillian, [@theXoCillian](https://x.com/theXoCillian) | ***"Merry Xmas to everyone and Happy Holidays"*** | [on X](https://x.com/theXoCillian/status/2136588896708309500) |

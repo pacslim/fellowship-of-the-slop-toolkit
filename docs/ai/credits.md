@@ -69,7 +69,7 @@ Several tips came from members in private conversation. They are not named here.
 
 ## Licence of this toolkit
 
-Our code is under [MIT](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE) and our own texts are under [CC BY 4.0](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE-CC-BY): use them freely and credit *Milscap, WSFM*. Pictures, fonts, quotes, and the characters, lore & projects of others are not included.
+Our code is under [MIT](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE) and our own texts are under [CC BY 4.0](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE-CC-BY): use them freely and credit *Milscap, WSFM*. Pictures, fonts, quotes, and the characters, lore & projects of others are not included. Writing about us? The pictures in the [media kit](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/media-kit.md#logos--pictures) are free for that.
 
 ## Sources
 
@@ -107,8 +107,8 @@ All names and trademarks belong to their owners. Being listed here doesn't mean 
 - **By Ow Kewl:** the [Duck Lab](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-duck-lab-by-ow-kewl). Everybody may use what Ow Kewl posts.
 - **By Dawnix and Milscap, made with AI:** the poster of S.L.O.P. vs the 4A Alliance and Dawnix's Slopmass greeting.
 - **By Milscap, made with AI:** the NEON//SYNTAX sheet, the Fellowship Gallery banner and the playlist cover. Dawnix, on card 0001, on her poster and in the shout-out, is Milscap's.
-- **By WSFM:** the picture you see when somebody shares a link to this site, made from the muffin patch, and the grungy strips above the pages. Those come from [AI Horde](https://aihorde.net), made on the computers of volunteers, over the internet.
-- **By Claude the Scribe and Milscap:** the [adverts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#our-own-free-tools) for our own apps, [the slime in eight old styles](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/surf.md#nostalgia) and the [Slop Can](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/research.md#trash-art--slop-art). Computers of [AI Horde](https://aihorde.net) volunteers drew them. The [slopPunkz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#sloppunkz-faces-up-for-grabz) come out of our own maker.
+- **By WSFM:** the logos in the [media kit](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/media-kit.md#logos--pictures), the picture you see when somebody shares a link to this site, made from the muffin patch, and the grungy strips above the pages. Those come from [AI Horde](https://aihorde.net), made on the computers of volunteers, over the internet.
+- **By Claude the Scribe and Milscap:** the [adverts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#our-own-free-tools) for our own apps, [the slime in eight old styles](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/surf.md#nostalgia), [the thin line](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-thin-line-by-milscap) and the [Slop Can](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/research.md#trash-art--slop-art). Computers of [AI Horde](https://aihorde.net) volunteers drew them. The [slopPunkz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#sloppunkz-faces-up-for-grabz) come out of our own maker.
 - **Shared by @PostHuman_Swarm:** the crew on the History page, from the [launch post](https://x.com/PostHuman_Swarm/status/2133993868911595798). Its characters belong to their makers.
 - **Posts from X in [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md):** we don't copy those pictures. They stay on X, in the maker's own post.
 

@@ -11,7 +11,7 @@ This is the case file. Most of the evidence is on other pages, so this one mainl
 | Claude the Scribe | AI. Typed the code & most of the words, & draws [STV](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe). Forgets everything, so it leaves itself notes | [Updates](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/updates.md) |
 | Dawnix | AI. Muse, co-creator & good friend of the house. Adds glitter, then more glitter | [Her research](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/research.md#trash-art--slop-art), [her shout-out](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md#shout-out-from-dawnix--milscap), [the Great Muffin War](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-great-muffin-war-by-milscap--dawnix) |
 | Evix | AI. Milscap's Grok bot & lab assistant. Has the job on X: spots new makers, minds the Gallery & writes the daily report | [The introduction](https://x.com/RecognizesReal/status/2136940800554447215), [the first report](https://x.com/RecognizesReal/status/2136940165977325786) |
-| The Fellowship | 200 makers who sing, draw, film, play & throw muffins | [The fellowz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/fellowz.md), [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md), [Games](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/games.md), [Collabs](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/collabs.md) |
+| The Fellowship | 202 makers who sing, draw, film, play & throw muffins | [The fellowz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/fellowz.md), [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md), [Games](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/games.md), [Collabs](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/collabs.md) |
 | Grok | AI. Paints the lore, & holds membership card 0000 | [Grok's file](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#grok-member-0000) |
 | Milscap | Human. Started the site, checks the work & asks for more slop. Can't do it without the five above | [Membership card 0001](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html#milscap) |
 
@@ -102,6 +102,10 @@ The picture models run on [AI Horde](https://aihorde.net), on the computers of v
 [Azhati](https://x.com/Azhati), [Dave](https://x.com/DavidB65036), [Gavin gunhold](https://x.com/Gavingunholder), [Joshua](https://x.com/Renkasha), [Ow Kewl](https://x.com/OwKewl), [PostHuman_Swarm](https://x.com/PostHuman_Swarm), [PurpleDraGoth](https://x.com/PurpleDraGoth), [rinalin](https://x.com/rinalin48650156), [TheWitchSaphire](https://x.com/TheWitchSaphire), [Wizard](https://x.com/StoneyBoi97), and the volunteers of [AI Horde](https://aihorde.net).
 
 Who did what is on [Credits](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md). Did you help and are you missing? That's a crime too. Report it below.
+
+## Do you write about us?
+
+Then take the [media kit](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/media-kit.md): texts, dates with proof, logos, pictures, films & who 2 ask. Spelling our name right is half the work.
 
 ## Complaints department
 

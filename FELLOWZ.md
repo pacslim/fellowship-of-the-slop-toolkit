@@ -1,6 +1,6 @@
 # The fellowz
 
-202 people who make music, pictures, films, games, books & trouble with AI, from A to Z.
+We are <!--n:fellowz-->202 people who make music, pictures, films, games, books & trouble with AI, from A to Z.
 
 One in three posts with our hashtag gets no answer at all.[^third] You can fix that in ten seconds: press the button, look at what somebody made, and say something kind. That's the whole [side quest](VOLUNTEER.md#help-the-fellowship). Want to see what everybody posts today? [Look live](#live-from-the-gallery).
 

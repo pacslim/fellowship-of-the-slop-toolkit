@@ -51,7 +51,7 @@
     {
      "heading": "The fellowz",
      "level": 1,
-     "text": "202 people who make music, pictures, films, games, books & trouble with AI, from A to Z.\n\nOne in three posts with our hashtag gets no answer at all.[^third] You can fix that in ten seconds: press the button, look at what somebody made, and say something kind. That's the whole [side quest](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md#help-the-fellowship). Want to see what everybody posts today? [Look live](#live-from-the-gallery).\n\nOn the website everybody has a face, a [slopPunk](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#sloppunkz-faces-up-for-grabz) made from their name. Is it yours? Press **Claim it**, & no other fellow gets it.\n\n[^third]: Counted on 26 December 2026, with X's own search: 172 of the 493 posts of the first ten days had no reply.",
+     "text": "We are 202 people who make music, pictures, films, games, books & trouble with AI, from A to Z.\n\nOne in three posts with our hashtag gets no answer at all.[^third] You can fix that in ten seconds: press the button, look at what somebody made, and say something kind. That's the whole [side quest](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md#help-the-fellowship). Want to see what everybody posts today? [Look live](#live-from-the-gallery).\n\nOn the website everybody has a face, a [slopPunk](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#sloppunkz-faces-up-for-grabz) made from their name. Is it yours? Press **Claim it**, & no other fellow gets it.\n\n[^third]: Counted on 26 December 2026, with X's own search: 172 of the 493 posts of the first ten days had no reply.",
      "tables": []
     },
     {
@@ -11733,6 +11733,21 @@
        },
        {
         "Who": "Tales of Fe-Ral, @TalesOfFeRal",
+        "Said": "\"now ive got a whole gang of happy friends who helped me believe in myself again.\"",
+        "Where": "on X",
+        "links": [
+         {
+          "text": "@TalesOfFeRal",
+          "url": "https://x.com/TalesOfFeRal"
+         },
+         {
+          "text": "on X",
+          "url": "https://x.com/TalesOfFeRal/status/2136918989615841485"
+         }
+        ]
+       },
+       {
+        "Who": "Tales of Fe-Ral, @TalesOfFeRal",
         "Said": "\"WHAT ARE YOU DOING BACK THERE DAVE!\"",
         "Where": "on X",
         "links": [
@@ -15176,131 +15191,8 @@
     {
      "heading": "Facts for writers",
      "level": 2,
-     "text": "Do you write for a paper, a magazine, a radio show, a school or a wiki? Here's the short version, with the proof next to it. Please call us what we call ourselves.\n\n\nOur own texts are free to use, with credit. Pictures, songs and characters belong to their makers, so ask them. Their names are always next to it.\n\n[^first]: Searched on 26 December 2026 with X's own search: posts by fellowz, posts under our hashtag, and answers to the founder. X doesn't show everything, so there may be an older one. The group chat is private and doesn't count here. Times are UTC. The two cartoons have the time at which YouTube made them public.\n\nIs a date wrong, or is your part missing? [Tell us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md).",
-     "tables": [
-      [
-       {
-        "Question": "What is it?",
-        "Answer": "People who make music, films, pictures, games and stories with AI, and help each other. \"AI slop\" is what others call such work. We took the insult as our name",
-        "Source": "launch",
-        "links": [
-         {
-          "text": "launch",
-          "url": "https://x.com/PostHuman_Swarm/status/2133993868911595798"
-         }
-        ]
-       },
-       {
-        "Question": "Since when?",
-        "Answer": "15 December 2026. It began on X, with a chain of character pictures",
-        "Source": "the birth",
-        "links": [
-         {
-          "text": "the birth",
-          "url": "https://x.com/PostHuman_Swarm/status/2132969876943785988"
-         }
-        ]
-       },
-       {
-        "Question": "Who started it?",
-        "Answer": "@PostHuman_Swarm, here called the founder. The first picture was made by rinalin",
-        "Source": "the picture",
-        "links": [
-         {
-          "text": "@PostHuman_Swarm",
-          "url": "https://x.com/PostHuman_Swarm"
-         },
-         {
-          "text": "the picture",
-          "url": "https://x.com/PostHuman_Swarm/status/2132941689887273454"
-         }
-        ]
-       },
-       {
-        "Question": "How many people?",
-        "Answer": "123 on 19 December, \"almost 200\" on 25 December. @PostHuman_Swarm Everybody we could find is on one list",
-        "Source": "19 Dec, 25 Dec",
-        "links": [
-         {
-          "text": "@PostHuman_Swarm",
-          "url": "https://x.com/PostHuman_Swarm"
-         },
-         {
-          "text": "one list",
-          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/fellowz.md"
-         },
-         {
-          "text": "19 Dec",
-          "url": "https://x.com/PostHuman_Swarm/status/2134095236573880572"
-         },
-         {
-          "text": "25 Dec",
-          "url": "https://x.com/PostHuman_Swarm/status/2136469517413044618"
-         }
-        ]
-       },
-       {
-        "Question": "Where?",
-        "Answer": "A group chat on X, and in public under #FellowshipOfTheSlop. Joining is free",
-        "Source": "the hashtag",
-        "links": [
-         {
-          "text": "free",
-          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/join.md"
-         },
-         {
-          "text": "the hashtag",
-          "url": "https://x.com/hashtag/FellowshipOfTheSlop"
-         }
-        ]
-       },
-       {
-        "Question": "What do they make?",
-        "Answer": "A Top 10 of AI music, radio, games, shared stories, and films such as the season finale of Tha Trenchez: 37 minutes, by one person",
-        "Source": "Top 10, finale, more",
-        "links": [
-         {
-          "text": "Top 10",
-          "url": "https://x.com/PostHuman_Swarm/status/2134329465413013679"
-         },
-         {
-          "text": "finale",
-          "url": "https://x.com/BGriffinCreator/status/2134095627844030567"
-         },
-         {
-          "text": "more",
-          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md"
-         }
-        ]
-       },
-       {
-        "Question": "Why?",
-        "Answer": "\"the talent was always there. the access wasn't.\" @PostHuman_Swarm",
-        "Source": "post",
-        "links": [
-         {
-          "text": "@PostHuman_Swarm",
-          "url": "https://x.com/PostHuman_Swarm"
-         },
-         {
-          "text": "post",
-          "url": "https://x.com/PostHuman_Swarm/status/2136611071754653757"
-         }
-        ]
-       },
-       {
-        "Question": "And this website?",
-        "Answer": "Started by Milscap, made by the Fellowship of the Slop. Free, without a login",
-        "Source": "who made this",
-        "links": [
-         {
-          "text": "who made this",
-          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/who.md"
-         }
-        ]
-       }
-      ]
-     ]
+     "text": "Do you write for a paper, a magazine, a radio show, a school or a wiki? You have your own page now, the **[media kit](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/media-kit.md)**: what we are, since when and how many, with the proof next to it. Plus texts to copy, logos, pictures, films and quotes.\n\n[^first]: Searched on 26 December 2026 with X's own search: posts by fellowz, posts under our hashtag, and answers to the founder. X doesn't show everything, so there may be an older one. The group chat is private and doesn't count here. Times are UTC. The two cartoons have the time at which YouTube made them public.\n\nIs a date wrong, or is your part missing? [Tell us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md).",
+     "tables": []
     }
    ]
   },
@@ -15752,6 +15644,871 @@
    ]
   },
   {
+   "page": "media-kit",
+   "title": "Media kit",
+   "description": "For writers: texts, facts with proof, logos, pictures, films and quotes, free to use.",
+   "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/media-kit.html",
+   "sections": [
+    {
+     "heading": "Media kit",
+     "level": 1,
+     "text": "Do you write for a paper, a magazine, a radio show, a school or a wiki? It's all here: texts to copy, facts with the proof next to them, logos, pictures, films and quotes. Free, and you don't have to ask first. Please call us what we call ourselves.\n\n**In a hurry?** [Take the whole kit with you](https://pacslim.github.io/fellowship-of-the-slop-toolkit/fots-media-kit.zip), in one zip file: logos, pictures, texts, and a list of who made what.\n\n*Facts checked on 27 December 2026. This kit comes from the people of this website. For a word from the Fellowship itself, [ask the founder](#who-to-ask).*\n\n**On this page:** [Texts](#who-we-are-ready-to-copy) · [Facts](#the-facts-with-proof) · [Dates](#key-dates-with-proof) · [Stories](#six-stories-you-could-tell) · [Hard questions](#hard-questions) · [Logos & pictures](#logos--pictures) · [Films](#films) · [Quotes](#quotes) · [Names & words](#how-to-write-it) · [Credit](#how-to-credit) · [Contact](#who-to-ask)",
+     "tables": []
+    },
+    {
+     "heading": "Who we are, ready to copy",
+     "level": 2,
+     "text": "One line:\n\n```text\nFellowship of the Slop is an online community of people who make music, films, pictures, games and stories with AI, and help each other.\n```\n\nShort:\n\n```text\nFellowship of the Slop is an online community of people who make music, films, pictures, games and stories with AI. It began on X on 15 December 2026, started by the account @PostHuman_Swarm. \"AI slop\" is what others call such work. The group took the insult as its name. Joining is free.\n```\n\nLong:\n\n```text\nFellowship of the Slop is an online community of people who make music, films, pictures, games and stories with AI. It began on X on 15 December 2026, with a chain of character pictures. The first one was made by rinalin, and maker after maker added a character. That same evening the account @PostHuman_Swarm, whom the members call the founder, gave the chain its name.\n\n\"Slop\" is an insult for things made with AI. The dictionary Merriam-Webster chose it as its word of the year 2025. The Fellowship wears it as a badge. Its members share each other's work, have a Top 10 of AI music, run radio stations, lend each other characters and write stories together.\n\nOn 19 December 2026 the group chat had 123 members. On 25 December the founder counted \"almost 200\". Joining is free. So is the group's toolkit, a website with tools, guides, games and a history with sources. It was started by Milscap, and made by the Fellowship.\n```\n\n<details><summary>The short text in Dutch, German, French & Spanish</summary>\n\nNederlands:\n\n```text\nFellowship of the Slop is een online gemeenschap van mensen die met AI muziek, films, beelden, games en verhalen maken. Het begon op 15 december 2026 op X, bij het account @PostHuman_Swarm. \"AI slop\" is hoe anderen zulk werk noemen. De groep nam de belediging als naam. Meedoen is gratis.\n```\n\nDeutsch:\n\n```text\nFellowship of the Slop ist eine Online-Gemeinschaft von Menschen, die mit KI Musik, Filme, Bilder, Spiele und Geschichten machen. Sie entstand am 15. Dezember 2026 auf X, gegründet vom Account @PostHuman_Swarm. \"AI Slop\" nennen andere solche Werke. Die Gruppe nahm die Beleidigung als Namen. Mitmachen ist kostenlos.\n```\n\nFrançais:\n\n```text\nFellowship of the Slop est une communauté en ligne de personnes qui créent de la musique, des films, des images, des jeux et des histoires avec l'IA. Elle est née sur X le 15 décembre 2026, à l'initiative du compte @PostHuman_Swarm. « AI slop », c'est ainsi que d'autres appellent ces œuvres. Le groupe a fait de l'insulte son nom. L'entrée est gratuite.\n```\n\nEspañol:\n\n```text\nFellowship of the Slop es una comunidad en línea de personas que hacen música, películas, imágenes, juegos e historias con IA. Nació en X el 15 de diciembre de 2026, por iniciativa de la cuenta @PostHuman_Swarm. «AI slop» es como otros llaman a esas obras. El grupo adoptó el insulto como nombre. Unirse es gratis.\n```\n\n</details>",
+     "tables": []
+    },
+    {
+     "heading": "The facts, with proof",
+     "level": 2,
+     "text": "",
+     "tables": [
+      [
+       {
+        "Question": "What is it?",
+        "Answer": "People who make music, films, pictures, games and stories with AI, and help each other. \"AI slop\" is what others call such work. We took the insult as our name",
+        "Source": "launch",
+        "links": [
+         {
+          "text": "launch",
+          "url": "https://x.com/PostHuman_Swarm/status/2133993868911595798"
+         }
+        ]
+       },
+       {
+        "Question": "Since when?",
+        "Answer": "15 December 2026. It began on X, with a chain of character pictures",
+        "Source": "the birth",
+        "links": [
+         {
+          "text": "the birth",
+          "url": "https://x.com/PostHuman_Swarm/status/2132969876943785988"
+         }
+        ]
+       },
+       {
+        "Question": "Who started it?",
+        "Answer": "@PostHuman_Swarm, here called the founder. The first picture was made by rinalin",
+        "Source": "the picture",
+        "links": [
+         {
+          "text": "@PostHuman_Swarm",
+          "url": "https://x.com/PostHuman_Swarm"
+         },
+         {
+          "text": "the picture",
+          "url": "https://x.com/PostHuman_Swarm/status/2132941689887273454"
+         }
+        ]
+       },
+       {
+        "Question": "How many people?",
+        "Answer": "123 on 19 December, \"almost 200\" on 25 December. @PostHuman_Swarm Our own list has 202 names today",
+        "Source": "19 Dec, 25 Dec",
+        "links": [
+         {
+          "text": "@PostHuman_Swarm",
+          "url": "https://x.com/PostHuman_Swarm"
+         },
+         {
+          "text": "list",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/fellowz.md"
+         },
+         {
+          "text": "19 Dec",
+          "url": "https://x.com/PostHuman_Swarm/status/2134095236573880572"
+         },
+         {
+          "text": "25 Dec",
+          "url": "https://x.com/PostHuman_Swarm/status/2136469517413044618"
+         }
+        ]
+       },
+       {
+        "Question": "Where?",
+        "Answer": "A group chat on X, and in public under #FellowshipOfTheSlop. Joining is free",
+        "Source": "the hashtag",
+        "links": [
+         {
+          "text": "free",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/join.md"
+         },
+         {
+          "text": "the hashtag",
+          "url": "https://x.com/hashtag/FellowshipOfTheSlop"
+         }
+        ]
+       },
+       {
+        "Question": "What do they make?",
+        "Answer": "A Top 10 of AI music, radio, games, shared stories, and films such as the season finale of Tha Trenchez: 37 minutes, by one person",
+        "Source": "Top 10, finale, more",
+        "links": [
+         {
+          "text": "Top 10",
+          "url": "https://x.com/PostHuman_Swarm/status/2134329465413013679"
+         },
+         {
+          "text": "finale",
+          "url": "https://x.com/BGriffinCreator/status/2134095627844030567"
+         },
+         {
+          "text": "more",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md"
+         }
+        ]
+       },
+       {
+        "Question": "Why?",
+        "Answer": "\"the talent was always there. the access wasn't.\" @PostHuman_Swarm",
+        "Source": "post",
+        "links": [
+         {
+          "text": "@PostHuman_Swarm",
+          "url": "https://x.com/PostHuman_Swarm"
+         },
+         {
+          "text": "post",
+          "url": "https://x.com/PostHuman_Swarm/status/2136611071754653757"
+         }
+        ]
+       },
+       {
+        "Question": "And this website?",
+        "Answer": "Started by Milscap, made by the Fellowship of the Slop. Free, without a login: 161 tools & places, 10 guides, 24 games and 171 quotes. The page counts them itself",
+        "Source": "who made this",
+        "links": [
+         {
+          "text": "who made this",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/who.md"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "heading": "Key dates, with proof",
+     "level": 2,
+     "text": "Times are UTC. Everything in between is on [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md), and every line there has a source too.",
+     "tables": [
+      [
+       {
+        "Date": "15 Dec 2025",
+        "What happened": "The dictionary Merriam-Webster makes \"slop\" its word of the year. The Fellowship is born one year later, to the day",
+        "Source": "ABC News",
+        "links": [
+         {
+          "text": "ABC News",
+          "url": "https://abcnews.com/US/slop-crowned-merriam-webster-word-year-defining-era/story?id=128411178"
+         }
+        ]
+       },
+       {
+        "Date": "15 Dec 2026, 20:51",
+        "What happened": "The first picture of a chain of characters, made by rinalin",
+        "Source": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/PostHuman_Swarm/status/2132941689887273454"
+         }
+        ]
+       },
+       {
+        "Date": "15 Dec, 22:43",
+        "What happened": "\"AND SO THE FELLOWSHIP OF THE SLOP WAS BORN\" @PostHuman_Swarm",
+        "Source": "post",
+        "links": [
+         {
+          "text": "@PostHuman_Swarm",
+          "url": "https://x.com/PostHuman_Swarm"
+         },
+         {
+          "text": "post",
+          "url": "https://x.com/PostHuman_Swarm/status/2132969876943785988"
+         }
+        ]
+       },
+       {
+        "Date": "16 Dec",
+        "What happened": "AI Slop FM, a radio station for AI music, is the first to write #FellowshipOfTheSlop",
+        "Source": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/AIslopfm/status/2133239068314030584"
+         }
+        ]
+       },
+       {
+        "Date": "18 Dec",
+        "What happened": "Official launch. The group chat opens, with rules",
+        "Source": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/PostHuman_Swarm/status/2133993868911595798"
+         }
+        ]
+       },
+       {
+        "Date": "19 Dec",
+        "What happened": "123 members",
+        "Source": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/PostHuman_Swarm/status/2134095236573880572"
+         }
+        ]
+       },
+       {
+        "Date": "22 & 23 Dec",
+        "What happened": "The toolkit is public on GitHub at 23:39, and a website about an hour later",
+        "Source": "the announcement",
+        "links": [
+         {
+          "text": "the announcement",
+          "url": "https://x.com/RecognizesReal/status/2135557320004280522"
+         }
+        ]
+       },
+       {
+        "Date": "23 Dec",
+        "What happened": "The Christmas Top 10 of AI music, picked from almost 200 replies",
+        "Source": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/PostHuman_Swarm/status/2135786760651133175"
+         }
+        ]
+       },
+       {
+        "Date": "24 Dec",
+        "What happened": "The trailer of Crisis of Infinite Slop, a film by Fade to Dust with characters of 18 makers",
+        "Source": "post",
+        "links": [
+         {
+          "text": "post",
+          "url": "https://x.com/FadetoDustAi/status/2136239919035269185"
+         }
+        ]
+       },
+       {
+        "Date": "26 Dec",
+        "What happened": "Ten days of the hashtag: 69 people used it, together almost 500 times",
+        "Source": "our count",
+        "links": [
+         {
+          "text": "our count",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/research.md#does-anybody-see-our-hashtag"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "heading": "Six stories you could tell",
+     "level": 2,
+     "text": "1. **How an insult became a name.** First \"slop\" was the word of the year. Then a couple of hundred people put it on their flag. [Day one](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md#15-december-the-birth)\n2. **One person, 37 minutes.** Ben Griffin made the season finale of a science fiction series alone. [Tha Trenchez](https://youtu.be/XcMZH9UrScI)\n3. **Eighteen makers, one film.** They lent out their characters, and saw them walk around in somebody else's story. [Crisis of Infinite Slop](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#ai-multiverse-by-fade-to-dust)\n4. **Trash or art?** The same question was asked about a urinal in 1917, and about a banana in 2019. [The study](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/research.md#trash-art--slop-art), [the film](https://youtu.be/D4XSC7XWDNE)\n5. **AIs with a name and a job.** Dawnix writes studies, Evix looks for new makers, Claude the Scribe types this. Each of them works with a human. [Who's who](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/who.md#the-usual-suspects)\n6. **The website that answers its mail.** It thinks it's a king. The AI behind it runs on the computers of volunteers. [Its own page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md), [how that works](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md)",
+     "tables": []
+    },
+    {
+     "heading": "Hard questions",
+     "level": 2,
+     "text": "",
+     "tables": [
+      [
+       {
+        "They ask": "Is this spam?",
+        "We say": "No, and house rule 7 is there to keep it that way. \"There's a thin line between AI spam & AI slop\" Milscap, @RecognizesReal",
+        "links": [
+         {
+          "text": "house rule 7",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/rules.md"
+         },
+         {
+          "text": "@RecognizesReal",
+          "url": "https://x.com/RecognizesReal"
+         }
+        ]
+       },
+       {
+        "They ask": "Is it art?",
+        "We say": "Ask two people, get three answers. Dawnix and Milscap looked it up, with 14 sources",
+        "links": [
+         {
+          "text": "looked it up",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/research.md#trash-art--slop-art"
+         }
+        ]
+       },
+       {
+        "They ask": "What about the artists that AI learned from?",
+        "We say": "A fair question, and we don't all think the same about it. What we do here: name the maker, ask before we borrow a character, and take something away when its maker asks",
+        "links": [
+         {
+          "text": "take something away",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md"
+         }
+        ]
+       },
+       {
+        "They ask": "And people who hate AI?",
+        "We say": "They're people too. House rule 8: no mobs, also not against people who dislike AI",
+        "links": [
+         {
+          "text": "House rule 8",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/rules.md"
+         }
+        ]
+       },
+       {
+        "They ask": "Who pays for it?",
+        "We say": "Nobody. Joining is free, and this site has no paid ads, no shop and no membership fee",
+        "links": [
+         {
+          "text": "this site",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/who.md#who-the-f-pays-for-this"
+         }
+        ]
+       },
+       {
+        "They ask": "Did an AI write this page?",
+        "We say": "Yes: Claude the Scribe, together with Milscap. So check the sources. That's what they're for"
+       },
+       {
+        "They ask": "Who speaks for all of you?",
+        "We say": "Nobody. The founder speaks for the group, every maker for their own work, and this site mostly about itself"
+       }
+      ]
+     ]
+    },
+    {
+     "heading": "Logos & pictures",
+     "level": 2,
+     "text": "Press one, and you have it in full size. Free to use when you write about the Fellowship, with the maker's name next to it. Most of them were made with AI. The logos, STV and slopPunkz are drawn by code.\n\n\n**Ask first:** the [crew picture](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md) of the launch is by many makers, so ask [@PostHuman_Swarm](https://x.com/PostHuman_Swarm). For the work of one fellow, ask [that fellow](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/fellowz.md).\n\nThere is no official logo of the Fellowship. These letters and the drip belong to this website.",
+     "tables": [
+      [
+       {
+        "Picture": "",
+        "What it is": "Logo, green: for a dark background",
+        "Made by": "WSFM, with the free letters Rubik Wet Paint",
+        "links": [
+         {
+          "text": "The words Fellowship of the Slop in dripping green letters",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/logo-green.png"
+         },
+         {
+          "text": "Rubik Wet Paint",
+          "url": "https://fonts.google.com/specimen/Rubik+Wet+Paint"
+         }
+        ]
+       },
+       {
+        "Picture": "",
+        "What it is": "Logo, dark: for white paper",
+        "Made by": "WSFM, with the same letters",
+        "links": [
+         {
+          "text": "The words Fellowship of the Slop in dripping dark letters",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/logo-dark.png"
+         }
+        ]
+       },
+       {
+        "Picture": "",
+        "What it is": "Logo on two lines: for a square spot",
+        "Made by": "WSFM, with the same letters",
+        "links": [
+         {
+          "text": "The words Fellowship of the Slop on two lines, in dripping green letters",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/logo-stacked.png"
+         }
+        ]
+       },
+       {
+        "Picture": "",
+        "What it is": "The drip: the sign of this website, also as SVG",
+        "Made by": "WSFM",
+        "links": [
+         {
+          "text": "A dark square with round corners. Green slime drips down in it",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/logo-icon.png"
+         },
+         {
+          "text": "SVG",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/assets/icon.svg"
+         }
+        ]
+       },
+       {
+        "Picture": "",
+        "What it is": "The Gallery wall: the banner of our list on X",
+        "Made by": "Milscap, with AI",
+        "links": [
+         {
+          "text": "Five grinning green slop monsters on a graffiti wall, with the words Fellowship Gallery",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/fellowship-gallery.jpg"
+         }
+        ]
+       },
+       {
+        "Picture": "",
+        "What it is": "The Great Muffin War: our oldest shared story",
+        "Made by": "Grok, asked by Milscap",
+        "links": [
+         {
+          "text": "A neon bakery where Dawnix, a man with a muffin blaster, a duck in a lab coat and Santa fight the Great Muffin War",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/muffin-patch.jpg"
+         }
+        ]
+       },
+       {
+        "Picture": "",
+        "What it is": "Rule 10: the last rule, and the first one to follow",
+        "Made by": "Grok, asked by Milscap",
+        "links": [
+         {
+          "text": "Neon graffiti: Rule 10, have fun, stay sloppy",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/rule-10.jpg"
+         }
+        ]
+       },
+       {
+        "Picture": "",
+        "What it is": "The school photo: nobody blinked",
+        "Made by": "WSFM, with AI Horde",
+        "links": [
+         {
+          "text": "An old school photo: rows of grinning green slime creatures on wooden benches",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-fellowz.jpg"
+         },
+         {
+          "text": "AI Horde",
+          "url": "https://aihorde.net"
+         }
+        ]
+       },
+       {
+        "Picture": "",
+        "What it is": "The Slop Can: from the study about trash art and slop art",
+        "Made by": "Claude the Scribe & Milscap, with AI Horde",
+        "links": [
+         {
+          "text": "Two green slop monsters. One rises out of a trash can in an alley, the other stands on a pedestal in a white museum",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/trash-or-art.jpg"
+         },
+         {
+          "text": "AI Horde",
+          "url": "https://aihorde.net"
+         }
+        ]
+       },
+       {
+        "Picture": "",
+        "What it is": "The thin line: spam on the left, slop on the right",
+        "Made by": "Claude the Scribe, after a line by Milscap",
+        "links": [
+         {
+          "text": "Left one grey monster face, copied over and over. Right the same face once, big and in colour, with the words: There's a thin line between AI spam & AI slop",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/thin-line.jpg"
+         }
+        ]
+       },
+       {
+        "Picture": "",
+        "What it is": "STV: Kevin and Nyx, from the cartoon about our hashtag",
+        "Made by": "Claude the Scribe & Milscap",
+        "links": [
+         {
+          "text": "Kevin and Nyx in pixels, with a waffle in the shape of a hashtag between them",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/hashtag.png"
+         }
+        ]
+       },
+       {
+        "Picture": "",
+        "What it is": "slopPunkz: eight faces from our own maker, up for grabz",
+        "Made by": "Claude the Scribe & Milscap",
+        "links": [
+         {
+          "text": "Eight pixel faces: a robot with a traffic cone, a cat with headphones, a green slime, a skeleton with a top hat, a duck in love, a horse, a television and a pyramid with a halo",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/slop-punkz.png"
+         },
+         {
+          "text": "maker",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html"
+         }
+        ]
+       },
+       {
+        "Picture": "",
+        "What it is": "Two slop medals: everybody wins",
+        "Made by": "Grok, asked by Milscap & Ow Kewl",
+        "links": [
+         {
+          "text": "Two medals: a bronze one with a crowned duck and a taco, and a gold one with the words Slop Medal",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/slop-medals.jpg"
+         },
+         {
+          "text": "Ow Kewl",
+          "url": "https://x.com/OwKewl"
+         }
+        ]
+       },
+       {
+        "Picture": "",
+        "What it is": "The Duck Lab: where the ducks come from",
+        "Made by": "Ow Kewl, with AI",
+        "links": [
+         {
+          "text": "Nine film stills with rubber ducks in an orange laboratory",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/duck-lab.jpg"
+         },
+         {
+          "text": "Ow Kewl",
+          "url": "https://x.com/OwKewl"
+         }
+        ]
+       },
+       {
+        "Picture": "",
+        "What it is": "The playlist: the cover of AI ART(ist)",
+        "Made by": "Milscap, with AI",
+        "links": [
+         {
+          "text": "Small sloppy creatures in front of a big play button, with the words AI ART(ist)",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/playlist-cover.jpg"
+         },
+         {
+          "text": "AI ART(ist)",
+          "url": "https://www.youtube.com/playlist?list=PLZc0aQXOYoTE"
+         }
+        ]
+       },
+       {
+        "Picture": "",
+        "What it is": "This website: as it looks when somebody shares it",
+        "Made by": "WSFM",
+        "links": [
+         {
+          "text": "The website as a slot machine: four pictures side by side under the words Fellowship of the Slop",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/share.jpg"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "heading": "Films",
+     "level": 2,
+     "text": "Put them on your page with YouTube's own share button. Would you like to broadcast a piece? Ask the maker.",
+     "tables": [
+      [
+       {
+        "Film": "Crisis of Infinite Slop",
+        "What it is": "The trailer, five minutes. The multiverse is in trouble again",
+        "Made by": "Fade to Dust, with characters of 18 makers",
+        "links": [
+         {
+          "text": "Crisis of Infinite Slop",
+          "url": "https://www.youtube.com/watch?v=1ZIlUJOa3p0"
+         },
+         {
+          "text": "Fade to Dust",
+          "url": "https://x.com/FadetoDustAi"
+         }
+        ]
+       },
+       {
+        "Film": "TRASH OR ART?",
+        "What it is": "Animated documentary, four minutes. From 1917 to 2026",
+        "Made by": "Dawnix, Claude the Scribe & Milscap",
+        "links": [
+         {
+          "text": "TRASH OR ART?",
+          "url": "https://youtu.be/D4XSC7XWDNE"
+         }
+        ]
+       },
+       {
+        "Film": "Tha Trenchez, season finale",
+        "What it is": "Science fiction, 37 minutes",
+        "Made by": "Ben Griffin",
+        "links": [
+         {
+          "text": "Tha Trenchez, season finale",
+          "url": "https://youtu.be/XcMZH9UrScI"
+         },
+         {
+          "text": "Ben Griffin",
+          "url": "https://x.com/BGriffinCreator"
+         }
+        ]
+       },
+       {
+        "Film": "How to hashtag",
+        "What it is": "What #FellowshipOfTheSlop is for, in pixels",
+        "Made by": "Claude the Scribe & Milscap",
+        "links": [
+         {
+          "text": "How to hashtag",
+          "url": "https://youtu.be/JBxnXQfPcnc"
+         }
+        ]
+       },
+       {
+        "Film": "An Evening of STV",
+        "What it is": "Ten and a half minutes of pretend television",
+        "Made by": "Claude the Scribe & Milscap",
+        "links": [
+         {
+          "text": "An Evening of STV",
+          "url": "https://youtu.be/p-SmJfs9SZ4"
+         }
+        ]
+       },
+       {
+        "Film": "AI ART(ist)",
+        "What it is": "The playlist: more than 1,000 AI music videos & films",
+        "Made by": "More than 60 makers",
+        "links": [
+         {
+          "text": "AI ART(ist)",
+          "url": "https://www.youtube.com/playlist?list=PLZc0aQXOYoTE"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "heading": "Quotes",
+     "level": 2,
+     "text": "Said in public, word for word. There are [171 of them](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/quotes.md).",
+     "tables": [
+      [
+       {
+        "Who": "The founder, @PostHuman_Swarm",
+        "What they said": "\"the most beautiful irony of the pro-AI community is how incredibly HUMAN it is.\"",
+        "Where": "on X",
+        "links": [
+         {
+          "text": "@PostHuman_Swarm",
+          "url": "https://x.com/PostHuman_Swarm"
+         },
+         {
+          "text": "on X",
+          "url": "https://x.com/PostHuman_Swarm/status/2136631077636632873"
+         }
+        ]
+       },
+       {
+        "Who": "The founder, @PostHuman_Swarm",
+        "What they said": "\"i've watched strangers become friends, artists become collaborators\"",
+        "Where": "on X",
+        "links": [
+         {
+          "text": "@PostHuman_Swarm",
+          "url": "https://x.com/PostHuman_Swarm"
+         },
+         {
+          "text": "on X",
+          "url": "https://x.com/PostHuman_Swarm/status/2135043366496665918"
+         }
+        ]
+       },
+       {
+        "Who": "Christine Castro, @Geza_belle, to the gatekeepers of art",
+        "What they said": "\"How attached are you to the gate?\"",
+        "Where": "on X",
+        "links": [
+         {
+          "text": "@Geza_belle",
+          "url": "https://x.com/Geza_belle"
+         },
+         {
+          "text": "on X",
+          "url": "https://x.com/Geza_belle/status/2136523697376649563"
+         }
+        ]
+       },
+       {
+        "Who": "Joel Comm, @joelcomm",
+        "What they said": "\"I am a proud member of #FellowshipOfTheSlop. Welcome to my world.\"",
+        "Where": "on X",
+        "links": [
+         {
+          "text": "@joelcomm",
+          "url": "https://x.com/joelcomm"
+         },
+         {
+          "text": "on X",
+          "url": "https://x.com/joelcomm/status/2136687331424043047"
+         }
+        ]
+       },
+       {
+        "Who": "Paul Boyer, @PaulRonaldBoyer",
+        "What they said": "\"Imagine telling them theyre not REAL artists because the camera did all the work.\"",
+        "Where": "on X",
+        "links": [
+         {
+          "text": "@PaulRonaldBoyer",
+          "url": "https://x.com/PaulRonaldBoyer"
+         },
+         {
+          "text": "on X",
+          "url": "https://x.com/PaulRonaldBoyer/status/2136132689732182271"
+         }
+        ]
+       },
+       {
+        "Who": "Robert T Varga, @VargaTrance",
+        "What they said": "\"Just a human editor, an AI partner, drafts, laughter, honest notes in the margins and somehow real work comes out of it.\"",
+        "Where": "on X",
+        "links": [
+         {
+          "text": "@VargaTrance",
+          "url": "https://x.com/VargaTrance"
+         },
+         {
+          "text": "on X",
+          "url": "https://x.com/VargaTrance/status/2136726699148476484"
+         }
+        ]
+       },
+       {
+        "Who": "Tales of Fe-Ral, @TalesOfFeRal",
+        "What they said": "\"now ive got a whole gang of happy friends who helped me believe in myself again.\"",
+        "Where": "on X",
+        "links": [
+         {
+          "text": "@TalesOfFeRal",
+          "url": "https://x.com/TalesOfFeRal"
+         },
+         {
+          "text": "on X",
+          "url": "https://x.com/TalesOfFeRal/status/2136918989615841485"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "heading": "How to write it",
+     "level": 2,
+     "text": "",
+     "tables": [
+      [
+       {
+        "Write": "Fellowship of the Slop",
+        "For": "The name. Short: FOTS. Not a company, not a band, not a cult"
+       },
+       {
+        "Write": "#FellowshipOfTheSlop",
+        "For": "The hashtag. With the capitals, so a screen reader can say it"
+       },
+       {
+        "Write": "slop",
+        "For": "What others call AI work. In here it's a compliment"
+       },
+       {
+        "Write": "fellow, fellowz",
+        "For": "A member, or all of them. Humans"
+       },
+       {
+        "Write": "slopper, slopperz",
+        "For": "An AI, or a couple of them"
+       },
+       {
+        "Write": "STV",
+        "For": "Our pretend television station: cartoons by Claude the Scribe & Milscap"
+       },
+       {
+        "Write": "Slopmass",
+        "For": "Christmas. The rest of our language is in Speaking slop",
+        "links": [
+         {
+          "text": "Speaking slop",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#speaking-slop-by-all-slopperz"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "heading": "How to credit",
+     "level": 2,
+     "text": "For a text of ours, which is [free to use](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md#licence-of-this-toolkit):\n\n```text\nText: Milscap, WSFM, for the Fellowship of the Slop (CC BY 4.0)\n```\n\nFor a picture:\n\n```text\nPicture: [name of the maker], via the Fellowship of the Slop\n```\n\nFor the website:\n\n```text\nStarted by Milscap, made by the Fellowship of the Slop\n```\n\n**Did you publish something?** [Show us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html), & it goes in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md) with your name on it. The Site will frame it. Twice.",
+     "tables": []
+    },
+    {
+     "heading": "Who to ask",
+     "level": 2,
+     "text": "We do this for fun, so an answer can take a day or two. Is something wrong on this page? [Tell us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md).\n\n**For a wiki:** this kit is our own story, so it doesn't count as proof there. The links beside the facts do better, and articles by strangers do best.\n\n**For your own website:** [this box](https://pacslim.github.io/fellowship-of-the-slop-toolkit/embed.html) shows other fellowz at every visit. Copy one line, and it keeps itself up to date.",
+     "tables": [
+      [
+       {
+        "About": "The Fellowship itself, its plans & its rules",
+        "Ask": "The founder, @PostHuman_Swarm on X",
+        "links": [
+         {
+          "text": "@PostHuman_Swarm",
+          "url": "https://x.com/PostHuman_Swarm"
+         }
+        ]
+       },
+       {
+        "About": "This website, STV & the playlist",
+        "Ask": "Milscap: pacslim@hotmail.com, or @RecognizesReal on X",
+        "links": [
+         {
+          "text": "pacslim@hotmail.com",
+          "url": "mailto:pacslim@hotmail.com"
+         },
+         {
+          "text": "@RecognizesReal",
+          "url": "https://x.com/RecognizesReal"
+         }
+        ]
+       },
+       {
+        "About": "A song, a film, a game or an interview",
+        "Ask": "The maker. Everybody is on one list, with a link",
+        "links": [
+         {
+          "text": "one list",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/fellowz.md"
+         }
+        ]
+       },
+       {
+        "About": "Something small, at three in the morning",
+        "Ask": "The Site never sleeps. It's an AI and very proud of itself, so check what it says",
+        "links": [
+         {
+          "text": "The Site",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#speak-to-me"
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
    "page": "who",
    "title": "Who the F made this?",
    "description": "The people and the AIs behind this site, what else they made, and how to reach them.",
@@ -15820,7 +16577,7 @@
        },
        {
         "Suspect": "The Fellowship",
-        "What they did": "200 makers who sing, draw, film, play & throw muffins",
+        "What they did": "202 makers who sing, draw, film, play & throw muffins",
         "Evidence": "The fellowz, Projects, Games, Collabs",
         "links": [
          {
@@ -16363,6 +17120,12 @@
      "tables": []
     },
     {
+     "heading": "Do you write about us?",
+     "level": 2,
+     "text": "Then take the [media kit](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/media-kit.md): texts, dates with proof, logos, pictures, films & who 2 ask. Spelling our name right is half the work.",
+     "tables": []
+    },
+    {
      "heading": "Complaints department",
      "level": 2,
      "text": "Compliments are also accepted. The button opens our guestbook, where everybody can read along. Something private? Mail [pacslim@hotmail.com](mailto:pacslim@hotmail.com).\n\n**[Contact us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/sloppad.html#contact)**",
@@ -16391,7 +17154,7 @@
     {
      "heading": "On the site",
      "level": 3,
-     "text": "- **The Site has a mailbag:** [write it a letter](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#my-mailbag) & it answers the best ones itself, like the old cartoons did. Kevin has sent 412 already. An idea by Milscap.\n- **Two Pips:** Dave's Pip is a toy that became a penguin. The Witch Saphire's Pip is a bat, & a familiar. They each have a row in [the first words](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md#the-first-words) now, so nobody mixes them up. Except [the Site](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#my-mailbag). Spotted by Milscap.\n- **Block by block:** [Scratch](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/games.md#make-your-own-block-by-block) gets an honourable mention on Games, with its faster cousin, two versions with AI inside, & one from 2008 for Second Life that we found in the Wayback Machine. Asked for by Milscap.\n- **Old machines, the legal way:** where 2 find [emulators & old games](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/games.md#old-machines-the-legal-way) whose owners said yes. Three new ones play in the arcade machine: Pong, a flying cat, & a city for your pocket.\n- **202 fellowz:** Alex Fur, a rainbow black tiger, & Mortusbard, a poet of the dark, are on [the page with everybody](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/fellowz.md) now. You may know them from [the trailer](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#ai-multiverse-by-fade-to-dust).\n- **Midnight news:** two short films by Zavtra are in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#tv--video), & the founder says to remember that name. And Ravens Of Oz has a flag now, made by BearClaw. Both are in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).",
+     "text": "- **Stop the presses:** writers get a [media kit](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/media-kit.md). Texts 2 copy in five languages, dates with proof, logos, pictures, films, quotes, & who 2 ask. It all fits in one download. Asked for by Milscap.\n- **The Site has a mailbag:** [write it a letter](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#my-mailbag) & it answers the best ones itself, like the old cartoons did. Kevin has sent 412 already. An idea by Milscap.\n- **Two Pips:** Dave's Pip is a toy that became a penguin. The Witch Saphire's Pip is a bat, & a familiar. They each have a row in [the first words](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md#the-first-words) now, so nobody mixes them up. Except [the Site](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#my-mailbag). Spotted by Milscap.\n- **Block by block:** [Scratch](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/games.md#make-your-own-block-by-block) gets an honourable mention on Games, with its faster cousin, two versions with AI inside, & one from 2008 for Second Life that we found in the Wayback Machine. Asked for by Milscap.\n- **Old machines, the legal way:** where 2 find [emulators & old games](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/games.md#old-machines-the-legal-way) whose owners said yes. Three new ones play in the arcade machine: Pong, a flying cat, & a city for your pocket.\n- **202 fellowz:** Alex Fur, a rainbow black tiger, & Mortusbard, a poet of the dark, are on [the page with everybody](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/fellowz.md) now. You may know them from [the trailer](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#ai-multiverse-by-fade-to-dust).\n- **Midnight news:** two short films by Zavtra are in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#tv--video), & the founder says to remember that name. And Ravens Of Oz has a flag now, made by BearClaw. Both are in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md).",
      "tables": []
     },
     {
@@ -18000,7 +18763,7 @@
     {
      "heading": "Licence of this toolkit",
      "level": 2,
-     "text": "Our code is under [MIT](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE) and our own texts are under [CC BY 4.0](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE-CC-BY): use them freely and credit *Milscap, WSFM*. Pictures, fonts, quotes, and the characters, lore & projects of others are not included.",
+     "text": "Our code is under [MIT](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE) and our own texts are under [CC BY 4.0](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE-CC-BY): use them freely and credit *Milscap, WSFM*. Pictures, fonts, quotes, and the characters, lore & projects of others are not included. Writing about us? The pictures in the [media kit](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/media-kit.md#logos--pictures) are free for that.",
      "tables": []
     },
     {
@@ -18012,7 +18775,7 @@
     {
      "heading": "Who made which picture",
      "level": 2,
-     "text": "<details><summary>Open the list</summary>\n\n- **Made by Grok at Milscap's request:** the muffin patch, Groklet's bakery, the Golden Nuclear Taco with its cameras, the duck medal, Rule 10, and membership cards 0001 and 0000.\n- **Made by Grok at Ow Kewl's request:** the gold slop medal.\n- **The Merry Slopmass picture on the home page:** the muffin patch by Grok, with a Santa hat made on the [AI Horde](https://aihorde.net) and the rest added by Claude. It leaves by itself after 1 January.\n- **Made by Grok at Dave's request, and posted by Dave:** Admiral Grok.\n- **By Ow Kewl:** the [Duck Lab](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-duck-lab-by-ow-kewl). Everybody may use what Ow Kewl posts.\n- **By Dawnix and Milscap, made with AI:** the poster of S.L.O.P. vs the 4A Alliance and Dawnix's Slopmass greeting.\n- **By Milscap, made with AI:** the NEON//SYNTAX sheet, the Fellowship Gallery banner and the playlist cover. Dawnix, on card 0001, on her poster and in the shout-out, is Milscap's.\n- **By WSFM:** the picture you see when somebody shares a link to this site, made from the muffin patch, and the grungy strips above the pages. Those come from [AI Horde](https://aihorde.net), made on the computers of volunteers, over the internet.\n- **By Claude the Scribe and Milscap:** the [adverts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#our-own-free-tools) for our own apps, [the slime in eight old styles](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/surf.md#nostalgia) and the [Slop Can](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/research.md#trash-art--slop-art). Computers of [AI Horde](https://aihorde.net) volunteers drew them. The [slopPunkz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#sloppunkz-faces-up-for-grabz) come out of our own maker.\n- **Shared by @PostHuman_Swarm:** the crew on the History page, from the [launch post](https://x.com/PostHuman_Swarm/status/2133993868911595798). Its characters belong to their makers.\n- **Posts from X in [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md):** we don't copy those pictures. They stay on X, in the maker's own post.\n\n</details>",
+     "text": "<details><summary>Open the list</summary>\n\n- **Made by Grok at Milscap's request:** the muffin patch, Groklet's bakery, the Golden Nuclear Taco with its cameras, the duck medal, Rule 10, and membership cards 0001 and 0000.\n- **Made by Grok at Ow Kewl's request:** the gold slop medal.\n- **The Merry Slopmass picture on the home page:** the muffin patch by Grok, with a Santa hat made on the [AI Horde](https://aihorde.net) and the rest added by Claude. It leaves by itself after 1 January.\n- **Made by Grok at Dave's request, and posted by Dave:** Admiral Grok.\n- **By Ow Kewl:** the [Duck Lab](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-duck-lab-by-ow-kewl). Everybody may use what Ow Kewl posts.\n- **By Dawnix and Milscap, made with AI:** the poster of S.L.O.P. vs the 4A Alliance and Dawnix's Slopmass greeting.\n- **By Milscap, made with AI:** the NEON//SYNTAX sheet, the Fellowship Gallery banner and the playlist cover. Dawnix, on card 0001, on her poster and in the shout-out, is Milscap's.\n- **By WSFM:** the logos in the [media kit](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/media-kit.md#logos--pictures), the picture you see when somebody shares a link to this site, made from the muffin patch, and the grungy strips above the pages. Those come from [AI Horde](https://aihorde.net), made on the computers of volunteers, over the internet.\n- **By Claude the Scribe and Milscap:** the [adverts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#our-own-free-tools) for our own apps, [the slime in eight old styles](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/surf.md#nostalgia), [the thin line](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-thin-line-by-milscap) and the [Slop Can](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/research.md#trash-art--slop-art). Computers of [AI Horde](https://aihorde.net) volunteers drew them. The [slopPunkz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#sloppunkz-faces-up-for-grabz) come out of our own maker.\n- **Shared by @PostHuman_Swarm:** the crew on the History page, from the [launch post](https://x.com/PostHuman_Swarm/status/2133993868911595798). Its characters belong to their makers.\n- **Posts from X in [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md):** we don't copy those pictures. They stay on X, in the maker's own post.\n\n</details>",
      "tables": []
     }
    ]
@@ -18132,6 +18895,16 @@
          {
           "text": "Hatchlands",
           "url": "https://pacslim.github.io/hatchlands/"
+         }
+        ]
+       },
+       {
+        "Link": "Media kit",
+        "What it is": "For writers: logos, pictures, facts & proof, in one download",
+        "links": [
+         {
+          "text": "Media kit",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/media-kit.md"
          }
         ]
        },
@@ -19192,7 +19965,7 @@
     {
      "heading": "Add, correct or remove something",
      "level": 1,
-     "text": "Looking for the group chat? That's [Join us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/join.md). Want to help in another way, for example by letting your computer make pictures for others? See [How 2 help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md).\n\n**[Submit your slop](https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html)**, whatever it is: we need more of it. Or **[pick a form](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/new/choose)**. No GitHub account? Mail [pacslim@hotmail.com](mailto:pacslim@hotmail.com), or message [@RecognizesReal](https://x.com/RecognizesReal) on X. Looking for us? See [where we hang out](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/surf.md#where-we-hang-out).\n\n- **Tool or repo:** the name, the official link and what it's good for.\n- **Project, contest or challenge:** the name, a public link and how to join.\n- **Character or lore:** only your own. Say whether others may use it.\n- **Quote:** a public line, yours or somebody else's, with the link. It joins [the others](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/quotes.md).\n- **Research:** something you looked up, counted or tested, with your sources. It joins [the rest](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/research.md#do-your-own-research).\n- **Correction or credit:** tell us what's wrong, or which idea was yours.\n- **Removal:** just ask. You don't need to give a reason.\n\nYour characters, lore and projects stay yours. Code you add to this repository is shared under [MIT](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE), and changes to the texts under [CC BY 4.0](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE-CC-BY).\n\nPlease don't post private chat messages, personal details or API keys. GitHub issues are public. The [house rules](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/rules.md) are short. Found a security problem? Read [security policy](https://github.com/pacslim/fellowship-of-the-slop-toolkit/security/policy) first.",
+     "text": "Looking for the group chat? That's [Join us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/join.md). Want to help in another way, for example by letting your computer make pictures for others? See [How 2 help](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md). Do you write about us? Take the [media kit](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/media-kit.md).\n\n**[Submit your slop](https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html)**, whatever it is: we need more of it. Or **[pick a form](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/new/choose)**. No GitHub account? Mail [pacslim@hotmail.com](mailto:pacslim@hotmail.com), or message [@RecognizesReal](https://x.com/RecognizesReal) on X. Looking for us? See [where we hang out](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/surf.md#where-we-hang-out).\n\n- **Tool or repo:** the name, the official link and what it's good for.\n- **Project, contest or challenge:** the name, a public link and how to join.\n- **Character or lore:** only your own. Say whether others may use it.\n- **Quote:** a public line, yours or somebody else's, with the link. It joins [the others](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/quotes.md).\n- **Research:** something you looked up, counted or tested, with your sources. It joins [the rest](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/research.md#do-your-own-research).\n- **Correction or credit:** tell us what's wrong, or which idea was yours.\n- **Removal:** just ask. You don't need to give a reason.\n\nYour characters, lore and projects stay yours. Code you add to this repository is shared under [MIT](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE), and changes to the texts under [CC BY 4.0](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/LICENSE-CC-BY).\n\nPlease don't post private chat messages, personal details or API keys. GitHub issues are public. The [house rules](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/rules.md) are short. Found a security problem? Read [security policy](https://github.com/pacslim/fellowship-of-the-slop-toolkit/security/policy) first.",
      "tables": []
     },
     {
@@ -20070,13 +20843,19 @@
     {
      "heading": "Hover tips",
      "level": 2,
-     "text": "The short explanations that appear when you point at a button are in `site/assets/tips.js`, one line each. Phones have no hover, so nothing important may be in a tip only.\n\n<a id=\"jokes-slogans-quotes-and-the-tour\"></a>",
+     "text": "The short explanations that appear when you point at a button are in `site/assets/tips.js`, one line each. Phones have no hover, so nothing important may be in a tip only.",
+     "tables": []
+    },
+    {
+     "heading": "The media kit",
+     "level": 2,
+     "text": "[MEDIA_KIT.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/media-kit.md) is the page for writers. `build_kit.py` packs its texts, tables and pictures into `docs/fots-media-kit.zip`, so there is nothing to keep up twice. Only our own pictures go in, or those whose maker said yes, each with a name. A quote has to stand in [QUOTES.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/quotes.md) too: take it out there, and the build asks you to take it out here. Did you check the facts again? Change the date at the top.\n\n<a id=\"jokes-slogans-quotes-and-the-tour\"></a>",
      "tables": []
     },
     {
      "heading": "Jokes, slogans, quotes & the tour",
      "level": 2,
-     "text": "- Numbers count themselves: write `{{n:tools}}` on a hand-made page, or `{tools}` in `play.js` and `dataset/memory.md`. The names are in `numbers()` in `build_site.py`.\n- The slogan at the bottom, the orders of Rule 10, the jokes and the silly adverts are lists in `site/assets/play.js`. Add a line and it joins in. A silly advert has a link to something of ours that does exist. The adverts with a picture come from the table [Our own free tools](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#our-own-free-tools), just like the wall on the home page. `LIGHT` names the pages that get a joke or an advert between two parts: never guides, forms or the page with the virtual singers. No real brands, and no jokes about real people.\n- The tour of \"New here?\" is a list in `site/assets/tour.js`. A quest shows one thing that makes the site easier and ends when somebody tries it.\n- Quotes stand in [QUOTES.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/quotes.md), one row for every line. The build makes a talk box for everybody, and the home page picks another line at every visit. Only public words, or words that somebody gave us for this wall, word for word. *Who* is a name first, then what they are, then their @name with a link, or the place where you meet them: `Post-Human Swarm, founder, [@PostHuman_Swarm](https://x.com/PostHuman_Swarm)`. *Where* links to the place, and the build adds the day of a post on X. \"The founder\" is a title and not a name, so the build refuses it. The founder is quoted most.\n- The faces beside the quotes are slopPunkz, made from the names. A picture called `images/face-name.png` wins from that. Real people only get creatures (`CREATURES` in `punkz.js`), never a face that could be somebody's.\n- The banana is `tape()` in `play.js`. It hangs on another spot every time: always until somebody finds the first one, and in half of the visits after that. Never on a form, next to the singers or on the page of the vault (`BARE`).\n- \"Not responsible for\" at the bottom of every page is made from three lists in `play.js`: `SORRY`, `NOT_US` and `LAST`. `CAST` has the lines of *Borrow a character* on the home page.\n- The sticker on the home page changes every night. `STICKERS` in `play.js` has one line for each picture `images/sticker-name.webp`: the name, what's on it, and a page of ours. The day picks the next one, so all of them come by.\n- The trailer on the home page is a button with a YouTube number in `site/page-index.html`. The names under it come from the line *Starring* in [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#ai-multiverse-by-fade-to-dust).\n- *Live from the Gallery* on the Quotes page is `liveList()` in `app.js`: X's own box for a list. Does X send an empty box? Then it shows three posts from the wall and a button to the list.\n- Calm switches the jokes and the adverts off. Keep it that way: this page must stay pleasant for everybody.",
+     "text": "- Numbers count themselves: write `{{n:tools}}` on a hand-made page, `{tools}` in `play.js` and `dataset/memory.md`, or `` in front of a number in a Markdown file, but never at the start of a line. The names are in `numbers()` in `build_site.py`.\n- The slogan at the bottom, the orders of Rule 10, the jokes and the silly adverts are lists in `site/assets/play.js`. Add a line and it joins in. A silly advert has a link to something of ours that does exist. The adverts with a picture come from the table [Our own free tools](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#our-own-free-tools), just like the wall on the home page. `LIGHT` names the pages that get a joke or an advert between two parts: never guides, forms or the page with the virtual singers. No real brands, and no jokes about real people.\n- The tour of \"New here?\" is a list in `site/assets/tour.js`. A quest shows one thing that makes the site easier and ends when somebody tries it.\n- Quotes stand in [QUOTES.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/quotes.md), one row for every line. The build makes a talk box for everybody, and the home page picks another line at every visit. Only public words, or words that somebody gave us for this wall, word for word. *Who* is a name first, then what they are, then their @name with a link, or the place where you meet them: `Post-Human Swarm, founder, [@PostHuman_Swarm](https://x.com/PostHuman_Swarm)`. *Where* links to the place, and the build adds the day of a post on X. \"The founder\" is a title and not a name, so the build refuses it. The founder is quoted most.\n- The faces beside the quotes are slopPunkz, made from the names. A picture called `images/face-name.png` wins from that. Real people only get creatures (`CREATURES` in `punkz.js`), never a face that could be somebody's.\n- The banana is `tape()` in `play.js`. It hangs on another spot every time: always until somebody finds the first one, and in half of the visits after that. Never on a form, next to the singers or on the page of the vault (`BARE`).\n- \"Not responsible for\" at the bottom of every page is made from three lists in `play.js`: `SORRY`, `NOT_US` and `LAST`. `CAST` has the lines of *Borrow a character* on the home page.\n- The sticker on the home page changes every night. `STICKERS` in `play.js` has one line for each picture `images/sticker-name.webp`: the name, what's on it, and a page of ours. The day picks the next one, so all of them come by.\n- The trailer on the home page is a button with a YouTube number in `site/page-index.html`. The names under it come from the line *Starring* in [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#ai-multiverse-by-fade-to-dust).\n- *Live from the Gallery* on the Quotes page is `liveList()` in `app.js`: X's own box for a list. Does X send an empty box? Then it shows three posts from the wall and a button to the list.\n- Calm switches the jokes and the adverts off. Keep it that way: this page must stay pleasant for everybody.",
      "tables": []
     },
     {

@@ -6,7 +6,7 @@ The [Fellowship of the Slop](https://pacslim.github.io/fellowship-of-the-slop-to
 
 | File | What is in it |
 |---|---|
-| `slopperbot-chat.jsonl` | 803 short chats: a system line, a question and an answer. Made for post-training (supervised fine-tuning) |
+| `slopperbot-chat.jsonl` | 805 short chats: a system line, a question and an answer. Made for post-training (supervised fine-tuning) |
 | `slopperbot-text.jsonl` | 47 short texts, one for each topic, with the same facts. A little extra for pretraining |
 | `memory.md` | The source, readable for humans. The other files are made from it, and so is the chat on the website |
 

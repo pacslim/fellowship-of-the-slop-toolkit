@@ -6,6 +6,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 
 ### On the site
 
+- **Stop the presses:** writers get a [media kit](MEDIA_KIT.md). Texts 2 copy in five languages, dates with proof, logos, pictures, films, quotes, & who 2 ask. It all fits in one download. Asked for by Milscap.
 - **The Site has a mailbag:** [write it a letter](SHAMELESS.md#my-mailbag) & it answers the best ones itself, like the old cartoons did. Kevin has sent 412 already. An idea by Milscap.
 - **Two Pips:** Dave's Pip is a toy that became a penguin. The Witch Saphire's Pip is a bat, & a familiar. They each have a row in [the first words](HISTORY.md#the-first-words) now, so nobody mixes them up. Except [the Site](SHAMELESS.md#my-mailbag). Spotted by Milscap.
 - **Block by block:** [Scratch](GAMES.md#make-your-own-block-by-block) gets an honourable mention on Games, with its faster cousin, two versions with AI inside, & one from 2008 for Second Life that we found in the Wayback Machine. Asked for by Milscap.

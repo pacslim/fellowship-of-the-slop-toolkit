@@ -89,6 +89,7 @@ Missing somebody? [Say who we should know](https://pacslim.github.io/fellowship-
 | [LORE.md](LORE.md) | HOME ∞, Admiral Grok, the AI Multiverse, The Sloppening, Fe-Ral and the Great Muffin War |
 | [CHARACTERS.md](CHARACTERS.md) | Four [free characters](CHARACTERS.md#free-to-use) with cards, lore and lyrics, and who made the others |
 | [HISTORY.md](HISTORY.md) | How the Fellowship began, with a source for every step |
+| [MEDIA_KIT.md](MEDIA_KIT.md) | For writers: texts to copy, facts with proof, logos, pictures, films and quotes |
 | [RESEARCH.md](RESEARCH.md) | What fellowz and slopperz looked up, counted and tested. Is trash art the same as slop art? |
 | [CHANGELOG.md](CHANGELOG.md) | What changed on the site and in the playlist, and why |
 | [VOLUNTEER.md](VOLUNTEER.md) | How 2 help: let your computer make pictures for others, or give a minute of your time |

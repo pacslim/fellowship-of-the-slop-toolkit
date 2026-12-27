@@ -89,11 +89,15 @@ Everybody must be able to use what you add:
 
 The short explanations that appear when you point at a button are in `site/assets/tips.js`, one line each. Phones have no hover, so nothing important may be in a tip only.
 
+## The media kit
+
+[MEDIA_KIT.md](MEDIA_KIT.md) is the page for writers. `build_kit.py` packs its texts, tables and pictures into `docs/fots-media-kit.zip`, so there is nothing to keep up twice. Only our own pictures go in, or those whose maker said yes, each with a name. A quote has to stand in [QUOTES.md](QUOTES.md) too: take it out there, and the build asks you to take it out here. Did you check the facts again? Change the date at the top.
+
 <a id="jokes-slogans-quotes-and-the-tour"></a>
 
 ## Jokes, slogans, quotes & the tour
 
-- Numbers count themselves: write `{{n:tools}}` on a hand-made page, or `{tools}` in `play.js` and `dataset/memory.md`. The names are in `numbers()` in `build_site.py`.
+- Numbers count themselves: write `{{n:tools}}` on a hand-made page, `{tools}` in `play.js` and `dataset/memory.md`, or `<!--n:tools-->` in front of a number in a Markdown file, but never at the start of a line. The names are in `numbers()` in `build_site.py`.
 - The slogan at the bottom, the orders of Rule 10, the jokes and the silly adverts are lists in `site/assets/play.js`. Add a line and it joins in. A silly advert has a link to something of ours that does exist. The adverts with a picture come from the table [Our own free tools](TOOLS.md#our-own-free-tools), just like the wall on the home page. `LIGHT` names the pages that get a joke or an advert between two parts: never guides, forms or the page with the virtual singers. No real brands, and no jokes about real people.
 - The tour of "New here?" is a list in `site/assets/tour.js`. A quest shows one thing that makes the site easier and ends when somebody tries it.
 - Quotes stand in [QUOTES.md](QUOTES.md), one row for every line. The build makes a talk box for everybody, and the home page picks another line at every visit. Only public words, or words that somebody gave us for this wall, word for word. *Who* is a name first, then what they are, then their @name with a link, or the place where you meet them: `Post-Human Swarm, founder, [@PostHuman_Swarm](https://x.com/PostHuman_Swarm)`. *Where* links to the place, and the build adds the day of a post on X. "The founder" is a title and not a name, so the build refuses it. The founder is quoted most.

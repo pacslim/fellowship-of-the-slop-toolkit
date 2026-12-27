@@ -232,20 +232,7 @@ Every running joke started with somebody. These are the oldest public posts we c
 
 ## Facts for writers
 
-Do you write for a paper, a magazine, a radio show, a school or a wiki? Here's the short version, with the proof next to it. Please call us what we call ourselves.
-
-| Question | Answer | Source |
-|---|---|---|
-| What is it? | People who make music, films, pictures, games and stories with AI, and help each other. "AI slop" is what others call such work. We took the insult as our name | [launch](https://x.com/PostHuman_Swarm/status/2133993868911595798) |
-| Since when? | 15 December 2026. It began on X, with a chain of character pictures | [the birth](https://x.com/PostHuman_Swarm/status/2132969876943785988) |
-| Who started it? | [@PostHuman_Swarm](https://x.com/PostHuman_Swarm), here called the founder. The first picture was made by rinalin | [the picture](https://x.com/PostHuman_Swarm/status/2132941689887273454) |
-| How many people? | 123 on 19 December, ***"almost 200"*** on 25 December. <sub>[@PostHuman_Swarm](https://x.com/PostHuman_Swarm)</sub> Everybody we could find is on [one list](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/fellowz.md) | [19 Dec](https://x.com/PostHuman_Swarm/status/2134095236573880572), [25 Dec](https://x.com/PostHuman_Swarm/status/2136469517413044618) |
-| Where? | A group chat on X, and in public under #FellowshipOfTheSlop. Joining is [free](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/join.md) | [the hashtag](https://x.com/hashtag/FellowshipOfTheSlop) |
-| What do they make? | A Top 10 of AI music, radio, games, shared stories, and films such as the season finale of Tha Trenchez: 37 minutes, by one person | [Top 10](https://x.com/PostHuman_Swarm/status/2134329465413013679), [finale](https://x.com/BGriffinCreator/status/2134095627844030567), [more](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md) |
-| Why? | ***"the talent was always there. the access wasn't."*** <sub>[@PostHuman_Swarm](https://x.com/PostHuman_Swarm)</sub> | [post](https://x.com/PostHuman_Swarm/status/2136611071754653757) |
-| And this website? | Started by Milscap, made by the Fellowship of the Slop. Free, without a login | [who made this](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/who.md) |
-
-Our own texts are free to use, with credit. Pictures, songs and characters belong to their makers, so ask them. Their names are always next to it.
+Do you write for a paper, a magazine, a radio show, a school or a wiki? You have your own page now, the **[media kit](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/media-kit.md)**: what we are, since when and how many, with the proof next to it. Plus texts to copy, logos, pictures, films and quotes.
 
 [^first]: Searched on 26 December 2026 with X's own search: posts by fellowz, posts under our hashtag, and answers to the founder. X doesn't show everything, so there may be an older one. The group chat is private and doesn't count here. Times are UTC. The two cartoons have the time at which YouTube made them public.
 

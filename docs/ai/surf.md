@@ -18,6 +18,7 @@ Grab a board. First every public door of the Fellowship, on one page. Then the f
 | [The Fellowship on your own site](https://pacslim.github.io/fellowship-of-the-slop-toolkit/embed.html) | A box for any website, with other fellowz at every visit |
 | [Fellowship toolkit](https://pacslim.github.io/fellowship-of-the-slop-toolkit/) | This site. It says hi, & that it's superior |
 | [Hatchlands](https://pacslim.github.io/hatchlands/) | A little world in your browser where creatures hatch & learn |
+| [Media kit](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/media-kit.md) | For writers: logos, pictures, facts & proof, in one download |
 | [Membership card](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html) | Make yours, slop included |
 | [NEON//SYNTAX](https://pacslim.github.io/neon-syntax/) | Four virtual idols you may use in your own work |
 | [Research](https://pacslim.github.io/fellowship-of-the-slop-toolkit/research.html) | What we looked up, counted & took apart, with the sources |

@@ -24,6 +24,7 @@ PAGES = [
     ("QUOTES.md", "quotes", "Quotes", "What fellowz, slopperz and characters said in public, each with its source."),
     ("HISTORY.md", "history", "History", "How the Fellowship of the Slop began, with a source for every step."),
     ("RESEARCH.md", "research", "Research", "What fellowz and slopperz looked up, counted and tested, with sources."),
+    ("MEDIA_KIT.md", "media-kit", "Media kit", "For writers: texts, facts with proof, logos, pictures, films and quotes, free to use."),
     ("WHO.md", "who", "Who the F made this?", "The people and the AIs behind this site, what else they made, and how to reach them."),
     ("CHANGELOG.md", "updates", "Updates", "What changed on the site and in the playlist, and why."),
     ("IDEAS.md", "ideas", "Ideas", "What makers would like to build next."),
@@ -59,6 +60,7 @@ DECKS = {
     "research": ("deck-research.jpg", "A museum with white walls. A toothy green slime with a white hat rises out of a white trash can, between paintings of slop with big eyes"),
     "who": ("deck-who.jpg", "Police line-up: seven slimy duck-like suspects in a row against a tiled wall, all with sunglasses, most with a police cap. One is orange, one is purple, nobody saw anything"),
     "updates": ("deck-updates.jpg", "A yellow rubber duck in a paint bucket, next to a purple ladder. Fresh green and pink paint runs down the walls"),
+    "media-kit": ("deck-media-kit.jpg", "An old newsroom full of slimy reporters with orange and purple hats. The one in front leans over a newspaper and grins with all teeth"),
     "ideas": ("deck-ideas.jpg", "A glowing light bulb in a glass jar on a messy electronics workbench"),
     "credits": ("deck-credits.jpg", "An alley wall full of framed portraits of small smiling creatures, with candles and roses"),
     "surf": ("deck-surf.jpg", "A green slop monster in pink sunglasses surfs a big green wave at sunset"),
@@ -86,6 +88,7 @@ ICONS = {
     "history": "M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 7v5l4 2",
     "research": "M9 3h6M10 3v6l-6 9a2 2 0 0 0 2 3h12a2 2 0 0 0 2-3l-6-9V3M7.500 14h9M11 17.500v.01",
     "quotes": "M3 4h18v12H12l-5 5v-5H3zM9 8v3M14 8v3",
+    "media-kit": "M3 5h14v14H5a2 2 0 0 1-2-2zM17 9h4v8a2 2 0 0 1-4 0M6 8h8v4H6zM6 15h8",
     "tour": "M6 21V4h12l-3 4 3 4H6",
     "updates": "M20 12a8 8 0 1 1-3-6M20 3v5h-5M12 8v4l3 2",
     "ideas": "M9 18h6M10 21h4M8 15c-2-2-3-3-3-6a7 7 0 0 1 14 0c0 3-1 4-3 6z",
@@ -349,6 +352,21 @@ def games(lines):
         yield a, name, f"{plain(by)} \u00b7 {plain(what)}", f'<article class="game"><img src="images/game-{a}.png" width="240" height="160" alt="" loading="lazy"><h3 id="{a}">{html.escape(name)}</h3><p class="by">{inline(by)}</p><p>{inline(what)}</p><p class="row">{go}</p></article>'
 
 
+def shots(lines):
+    """The logos and pictures in the media kit: picture, description, name, words and maker. build_kit.py packs the same ones."""
+    for pic, what, by in lines:
+        alt, src = re.fullmatch(r"!\[(.*?)\]\((images/[\w.-]+)\)", pic).groups()
+        name, words = re.fullmatch(r"\*\*(.+?):\*\* (.+)", what).groups()
+        yield src, alt, name, words, by
+
+
+def downloads(lines):
+    """The same pictures as cards. Press one and you have it."""
+    for src, alt, name, words, by in shots(map(cells, lines)):
+        paper = ' class="paper"' if "-dark." in src else ""  # dark letters need a white ground
+        yield slug(name), name, plain(f"{words} \u00b7 {by}"), f'<li><a href="{attr(src)}" download><img src="{attr(src)}" alt="{attr(alt)}"{paper} loading="lazy"><b><span class="unseen">Download: </span>{html.escape(name)}</b></a><p>{inline(words)}</p><p class="by">{inline(by)}</p></li>'
+
+
 def box(p, head="h3"):
     """Somebody who says something, as in an old game: a face, a name and the words. On the home page the words change, so no plate there."""
     e = html.escape
@@ -370,6 +388,13 @@ def numbers():
     """How much there is: {{n:tools}} on the hand-made pages, {tools} in the slogans of play.js and in the Site's memory."""
     own = {f.stem[5:] for f in (ROOT / "site").glob("page-*.html")} - {"vault", "404"}
     return {"tools": len(rows("TOOLS.md")), "prompts": (ROOT / "PROMPTS.md").read_text("utf-8").count("\n```") // 2, "quotes": sum(len(p["lines"]) for p in quotes()), "fellowz": len(rows("FELLOWZ.md")), "games": len(rows("GAMES.md")), "guides": len(re.findall(r"(?m)^## \d", (ROOT / "GUIDES.md").read_text("utf-8"))), "apps": len(list(ads())), "pages": len(PAGES) + len(own) + len(list((ROOT / "tools").glob("*.html")))}
+
+
+def recount(count):
+    """<!--n:fellowz-->202 in a Markdown file: the build keeps the number behind such a mark right, on GitHub too."""
+    for md, *_ in PAGES:
+        text = (ROOT / md).read_text("utf-8")
+        save(ROOT / md, re.sub(r"(<!--n:(\w+)-->)[\d,]+", lambda m: m[1] + f"{count[m[2]]:,}", text))
 
 
 def ads():
@@ -435,6 +460,12 @@ def render(md, page, index):
             j = i
             while j < len(lines) and lines[j].startswith("|"):
                 j += 1
+            if page == "media-kit" and cells(s)[0] == "Picture":  # pictures to download here, a plain table on GitHub
+                cards = list(downloads(lines[i + 2:j]))
+                out.append('<ul class="ads shots">' + "".join(c[3] for c in cards) + "</ul>")
+                index += [[page, here[1], *c[1:3]] for c in cards]
+                i = j
+                continue
             if page in ("fellowz", "games"):  # cards and faces here, a plain table on GitHub
                 cards = list({"fellowz": fellowz, "games": games}[page](lines[i + 2:j]))
                 assert len(cards) == j - i - 2, f"{page}: a row has another shape than the others, near {lines[i + 2]}"
@@ -561,8 +592,10 @@ def frame(page, title, desc, body, extra=""):
 
 
 def main():
-    import build_memory  # here, because it uses this file too
+    import build_kit, build_memory  # here, because they use this file too
     sort_lists.run(save)
+    count = numbers()
+    recount(count)
     readme_ads()
     index = []
     OUT.mkdir(exist_ok=True)
@@ -583,7 +616,6 @@ def main():
         edit = f'<p class="edit"><a href="{REPO}/blob/main/{md}">See this page on GitHub</a></p>'
         frame(page, name + " · Fellowship of the Slop", desc, f'<article class="doc">{body}{edit}</article>')
     born = next({**p, "lines": p["lines"][:1]} for p in quotes() if p["what"].startswith("founder"))  # the box on the home page, before play.js takes another one
-    count = numbers()
     for f in sorted((ROOT / "site").glob("page-*.html"), key=lambda f: f.name):
         page = f.stem[5:]
         first, body = f.read_text("utf-8").split("\n", 1)
@@ -595,6 +627,7 @@ def main():
             index.append([page, "", title.split(" · ")[0], desc])
         frame(page, title, desc, body)
     build_memory.main(count, index)
+    build_kit.main()
     everybody = feed()
     save(OUT / "creators.json", json.dumps(everybody, ensure_ascii=False, indent=1) + "\n")
     save(OUT / "assets" / "creators.js", "window.FELLOWZ=" + js_json({k: everybody[k] for k in ("creators", "lanes")} | {"many": count}) + ";\n")

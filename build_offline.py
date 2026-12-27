@@ -57,7 +57,7 @@ def main():
         if '<main id="main">' not in t:
             apps[f.stem] = t
             continue
-        body = re.search(r'<main id="main">\n(.*?)\n</main>', t, re.S)[1].replace(SITE + '"', 'index.html"').replace(SITE + "images/", "images/")
+        body = re.search(r'<main id="main">\n(.*?)\n</main>', t, re.S)[1].replace(SITE + '"', 'index.html"').replace(SITE + "images/", "images/").replace('href="images/', f'href="{SITE}images/')
         body = pack(re.sub(r' (?:srcset|sizes|fetchpriority)="[^"]*"', "", body))
         if f.stem == "index":
             body = re.sub(r'<a href="fellowship-offline\.html" download>.*?</a>\. ', "You are using it now. ", body).replace("Open it in any browser: the", "The")
