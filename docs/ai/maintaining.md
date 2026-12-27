@@ -9,6 +9,7 @@ Everything behind this site is in this repository. If Milscap ever has to stop, 
 | What | When | How |
 |---|---|---|
 | Website, version for AI agents, one-file version and wiki | After every change on the main branch | GitHub runs `.github/workflows/site.yml` |
+| Our own films | Three times a day | The same workflow first runs `ready_films.py put`. A film that went public gets its lines on Updates, History, Lore, Quotes, STV in wordz and in the memory of the Site |
 | Charts | Once a day | GitHub runs `.github/workflows/charts.yml` and replaces the numbers |
 
 No computer at home has to be on. GitHub pauses the daily charts after 60 days without any change in the repository. Open the Actions tab and press Enable to start them again.

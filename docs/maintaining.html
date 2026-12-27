@@ -52,6 +52,7 @@
 <h2 id="what-happens-by-itself">What happens by itself</h2>
 <div class='table'><table aria-label="What happens by itself"><thead><tr><th scope="col">What</th><th scope="col">When</th><th scope="col">How</th></tr></thead><tbody>
 <tr><td data-label="What">Website, version for AI agents, one-file version and wiki</td><td data-label="When">After every change on the main branch</td><td data-label="How">GitHub runs <code>.github/workflows/site.yml</code></td></tr>
+<tr><td data-label="What">Our own films</td><td data-label="When">Three times a day</td><td data-label="How">The same workflow first runs <code>ready_films.py put</code>. A film that went public gets its lines on Updates, History, Lore, Quotes, STV in wordz and in the memory of the Site</td></tr>
 <tr><td data-label="What">Charts</td><td data-label="When">Once a day</td><td data-label="How">GitHub runs <code>.github/workflows/charts.yml</code> and replaces the numbers</td></tr>
 </tbody></table></div>
 <p>No computer at home has to be on. GitHub pauses the daily charts after 60 days without any change in the repository. Open the Actions tab and press Enable to start them again.</p>

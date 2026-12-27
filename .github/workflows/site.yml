@@ -1,9 +1,13 @@
-# After a change on the main branch: rebuild the website, the one-file version and the wiki.
+# After a change on the main branch, and when a film of ours goes public: rebuild the website, the one-file version and the wiki.
 name: Build the site
 on:
   push:
     branches: [main]
     paths: ["*.md", "*.py", "site/**", "tools/**", "images/**", "charts/**", "dataset/**", ".github/workflows/site.yml"]
+  schedule:                      # our films go public at 11:00 and 16:00 UTC
+    - cron: "25 11 * * *"
+    - cron: "25 16 * * *"
+    - cron: "40 20 * * *"        # once more, for a film that was late
   workflow_dispatch:
 permissions:
   contents: write
@@ -18,10 +22,14 @@ jobs:
       BOT: -c user.name=github-actions[bot] -c user.email=41898282+github-actions[bot]@users.noreply.github.com
     steps:
       - uses: actions/checkout@v7
+      - name: Put films that are public now on the site
+        run: python3 ready_films.py put
       - run: python3 build_site.py && python3 build_ai.py && python3 build_offline.py
+      - name: Check the links and the memory
+        run: python3 tests/linkcheck.py && python3 tests/memory_test.py
       - name: Save the new site
         run: |
-          git add docs dataset
+          git add docs dataset site "*.md"
           if git diff --cached --quiet; then echo "The site was already up to date."; exit 0; fi
           git $BOT commit -qm "Rebuild the site"
           git push

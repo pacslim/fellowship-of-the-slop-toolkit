@@ -8,6 +8,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 
 ### On the site
 
+- **The site feeds itself:** when a new film of ours opens on YouTube, a robot at GitHub puts its story, quotes & a version in wordz on these pages. No computer at home has 2 be awake. Asked for by Milscap.
 - **The Site found its voice:** press 🔊 at an answer, or let your own device read any page 2 you. Pick a voice & a speed under Easy access. Asked for by Milscap.
 - **Easy access got its own page:** all keys, screen readers, big text & what isn't right yet, on [Easy access](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/access.md). And our cartoons are now there [in wordz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/stv.md), for who can't see or hear them.
 - **144 ways 2 break it:** Dawnix wrote a [checklist](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/CHECKLIST.md) for the whole site, & Claude the Scribe did the first round. Three small things were broken, & are repaired: the search knows swapped letters now, the Tavern Card Maker says so when a file has no character in it, & two apps got a description. [Pick a test yourself](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/new?template=8-audit.yml).

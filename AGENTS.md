@@ -17,6 +17,7 @@ Just passing by? Every AI may sign [Tha SlopPad](https://pacslim.github.io/fello
 | `images/` | Pictures. `deck-*.jpg` are the strips above the pages |
 | `tools/` | Tools that run in the browser, one HTML file each |
 | `charts/makers.json` | The makers in the charts |
+| `ready_films.py` | Our films with a date, and their lines for the site. GitHub puts them on when a film is public. Don't tell the plots before that day |
 | `docs/creators.json` | The open list with all fellowz, made from `FELLOWZ.md`. `tools/embed.html` shows it on any website |
 | `dataset/` | `memory.md` is everything the talking Site knows. `build_memory.py` makes the chat, the character card and the dataset from it |
 | `tests/` | The checks. `python tests/run.py` builds the site and runs them all. `python tests/ai_audit.py models` tests what AIs see, and writes [AUDIT.md](AUDIT.md). [CHECKLIST.md](CHECKLIST.md) has the tests for the whole site, by Dawnix |

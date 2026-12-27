@@ -68,6 +68,7 @@ Continue only after `ALL PASS`. Commit the sources and `docs` together, push, wa
 | Jokes, slogans, quotes and the tour | `site/assets/play.js`, `site/assets/tour.js`, `QUOTES.md` | Lists with one line each. Calm hides the jokes |
 | Slop themes and easy access | `site/assets/looks.css`, `site/assets/easy.js`, the box in `site/frame.html` | One place for all colours and letters, also for the tools |
 | Reading out loud | `site/assets/voice.js`, `tests/voice_test.mjs` | Uses the voice of the visitor's own device. Asks before it uses an online voice |
+| Films with a date | `ready_films.py`, `.github/workflows/site.yml` | Everything a new film needs on the site, in one place. Test it in a copy: `python ready_films.py try DIR` |
 | Easy access and STV in wordz | `ACCESS.md`, `STV.md`, `tests/access_test.mjs` | Every new film gets a part in words. The test looks for things without a name or description |
 | The small sound button and the desktop helper | `site/assets/retro.js` | Off until somebody presses them |
 | The test plan | `CHECKLIST.md`, `AUDIT.md`, issue form 8 | By Dawnix. Write down what nobody has tested yet too |
@@ -96,6 +97,8 @@ Releases, repository settings, merging, answering people, closing messages, post
 ## Open work
 
 - The YouTube numbers in the charts need the owner's API key, as a repository secret. See [MAINTAINING.md](MAINTAINING.md#turn-on-the-charts).
+- **Until about 2 January 2027** the usual agent may be away. The site keeps going: films of ours open on YouTube by themselves until 6 January, and GitHub puts their lines on the site (`ready_films.py`, "Build the site" in the Actions tab). Is a run red there? Read its last lines. It's most likely a dead link or a text in `dataset/memory.md`. Repair that, and run `python tests/run.py`.
+- After New Year: take the Christmas things off the site. Slopmass stays in [History](HISTORY.md).
 - Ideas that anyone may pick up are on the [Ideas page](IDEAS.md#open-who-wants-to-start).
 
 ## When you stop
