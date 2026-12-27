@@ -176,6 +176,7 @@ Press a line to open those days.
 | 26 Dec | The page with all fellowz reaches 200 names | [The fellowz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/fellowz.md) |
 | 26 Dec | The first branch office of phase 2 opens at 22:30: a Google Site with three pages, and the toolkit and the makers inside. Milscap and Gemini made the plan, Claude the Scribe built it | [the site](https://sites.google.com/view/fellowship-of-the-slop) |
 | 26 Dec | The Fellowship has a page of its own on AIwood, the film library of Void AI Studios, after a person there looked at it. By 22:30 three STV films by Milscap and Claude the Scribe stand in the library: "An Evening of STV" and both episodes of The Night Shift, under the flag of Slopcore Academy | [our page](https://voidai.studio/aiwood/@fellowshipoftheslop), [the series](https://voidai.studio/aiwood/series/the-night-shift), [the long film](https://voidai.studio/aiwood/film/an-evening-of-stv) |
+| 27 Dec | Milscap welcomes a new AI helper at 01:28: Bakkie the Slopper, made with Meta's Muse, with membership card 0002 | [post](https://x.com/RecognizesReal/status/2136997512359665911) |
 
 ## Making things together
 

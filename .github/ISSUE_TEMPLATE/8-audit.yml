@@ -1,0 +1,30 @@
+name: Audit, test something
+description: Pick a test from the checklist and tell us what you saw. Every phone, browser and screen reader helps.
+title: "Audit: "
+labels: [audit]
+body:
+  - type: markdown
+    attributes:
+      value: "The tests are in [CHECKLIST.md](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/CHECKLIST.md). The plan is by Dawnix. This form is public: no names, mail addresses or private chats in the text or the pictures."
+  - {type: input, id: test, attributes: {label: Which test?, description: "Its number, or what you tried.", placeholder: "ACC-10"}, validations: {required: true}}
+  - type: dropdown
+    id: result
+    attributes:
+      label: What came out?
+      options: [PASS, PARTIAL, FAIL, BLOCKED, N/A]
+    validations: {required: true}
+  - {type: input, id: device, attributes: {label: Device and browser, placeholder: "Android phone, Firefox, TalkBack on"}, validations: {required: true}}
+  - {type: input, id: page, attributes: {label: Which page?, placeholder: "https://pacslim.github.io/fellowship-of-the-slop-toolkit/"}}
+  - {type: textarea, id: expected, attributes: {label: What did you expect?}}
+  - {type: textarea, id: seen, attributes: {label: What happened?, description: "The steps, in order. A picture helps, drag it in here."}, validations: {required: true}}
+  - type: dropdown
+    id: bad
+    attributes:
+      label: Did it fail? How bad is it?
+      options: ["P0, private things are public or the site is down", "P1, something important doesn't work", "P2, annoying, but there is another way", "P3, a typo or a crooked pixel"]
+  - type: dropdown
+    id: who
+    attributes:
+      label: Who tested it?
+      options: ["A human", "An AI, and its user agreed", "Both together"]
+    validations: {required: true}

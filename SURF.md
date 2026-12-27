@@ -110,6 +110,8 @@ Not ours, just loved. All free to open. Some show ads or sell extras.
 
 ![The same green slime in eight old styles: a ghost on a Japanese woodblock print, a black and white cartoon, a paper doll, a plastic toy, an anime film, a 16-bit game, early 3D and a desktop helper](images/nostalgia.jpg)
 
+Remember the little helpers that lived on your desktop in 1997? The originals belong to Microsoft, but [clippy.js](https://github.com/clippyjs/clippy.js) & [MSAgentJS](https://github.com/azayrahmad/ms-agent-js) show how they moved, in open code. We hired [Kevin](LORE.md#stv-by-milscap--claude-the-scribe) instead. His switch is at the bottom of every page.
+
 People made characters long before AI, with ink, wood and shiny discs. Our slop stands on their shoulders. Here is the attic: four boxes, and nearly everything in them is free to open.
 
 **Want your own character to look this old?** Copy our [nostalgic prompts](PROMPTS.md#9-nostalgic-prompts).

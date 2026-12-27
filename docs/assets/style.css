@@ -434,6 +434,11 @@ a.claim:hover{filter:brightness(1.15)}a.claim:hover>span{text-decoration:underli
 @media(max-width:60rem){.trailer{grid-template-columns:minmax(0,1fr)}}
 .hero figure{position:relative}.sticker{position:absolute;z-index:1;width:clamp(5rem,21%,9.5rem);transform:rotate(var(--tilt));filter:drop-shadow(0 3px 5px #0009);transition:transform .25s}.hero .sticker img{border-radius:0;width:100%}.sticker:hover{transform:rotate(calc(var(--tilt) + 6deg)) scale(1.06)}
 @media print{.sticker{display:none}}
+/* two tiny switches in the footer, and Kevin */
+.tiny button{padding:.3rem .7rem;font-size:.85rem;min-height:0}.tiny button[aria-pressed=true]{border-color:var(--slime)}.tiny button[aria-pressed=true]::after{content:" · on"}
+#pal{position:fixed;z-index:15;right:1rem;bottom:1rem;width:min(19rem,calc(100vw - 2rem));padding:.8rem;background:var(--panel);border:2px solid var(--slime);border-radius:12px;font-size:.95rem}
+#pal p{margin:0 0 .5rem}#pal .row{margin:0;padding-right:72px}#pal .btn,#pal button{padding:.3rem .6rem;font-size:.85rem;min-height:0}#pal img{position:absolute;right:.7rem;bottom:.7rem;image-rendering:pixelated}
+@media print{#pal,.tiny{display:none!important}}
 /* the membership card. For its page and for its app (tools/card_maker.html) */
 .cardmaker{display:grid;grid-template-columns:minmax(0,20rem) minmax(0,1fr);gap:2rem;align-items:start}
 .cardmaker form{display:grid;gap:.9rem}.cardmaker form p{margin:0}

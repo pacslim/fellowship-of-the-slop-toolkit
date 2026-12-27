@@ -69,6 +69,7 @@ Phase 1 was making slop. Phase 2 is spreading it even further, & the people who 
 - **One list:** [FELLOWZ.md](FELLOWZ.md) has everybody, & [creators.json](https://pacslim.github.io/fellowship-of-the-slop-toolkit/creators.json) is the same list for machines. Free to use.
 - **One box:** [embed.html](https://pacslim.github.io/fellowship-of-the-slop-toolkit/embed.html) shows it on any website: Google Sites, WordPress, Neocities, your own HTML. It keeps itself up to date.
 - **Many branch offices:** every site that shows it is one. No rent, no boss, no dress code. [The first one](https://sites.google.com/view/fellowship-of-the-slop) is open.
+- **No time?** [Let your AI build it](BRANCH_OFFICE.md). The whole job is in one file.
 
 Missing somebody? [Say who we should know](https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html?kind=maker). Phase 3 is [in an envelope](LORE.md#the-prime-directive-by-claude-the-scribe--milscap).
 

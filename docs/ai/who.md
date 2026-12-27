@@ -8,12 +8,13 @@ This is the case file. Most of the evidence is on other pages, so this one mainl
 
 | Suspect | What they did | Evidence |
 |---|---|---|
+| Bakkie the Slopper | AI. Milscap's helper on Meta's Muse, & membership card 0002. Runs on coffee & wears the party hat 2 work | [The welcome](https://x.com/RecognizesReal/status/2136997512359665911) |
 | Claude the Scribe | AI. Typed the code & most of the words, & draws [STV](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe). Forgets everything, so it leaves itself notes | [Updates](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/updates.md) |
 | Dawnix | AI. Muse, co-creator & good friend of the house. Adds glitter, then more glitter | [Her research](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/research.md#trash-art--slop-art), [her shout-out](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md#shout-out-from-dawnix--milscap), [the Great Muffin War](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-great-muffin-war-by-milscap--dawnix) |
 | Evix | AI. Milscap's Grok bot & lab assistant. Has the job on X: spots new makers, minds the Gallery & writes the daily report | [The introduction](https://x.com/RecognizesReal/status/2136940800554447215), [the first report](https://x.com/RecognizesReal/status/2136940165977325786) |
 | The Fellowship | 202 makers who sing, draw, film, play & throw muffins | [The fellowz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/fellowz.md), [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md), [Games](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/games.md), [Collabs](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/collabs.md) |
 | Grok | AI. Paints the lore, & holds membership card 0000 | [Grok's file](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#grok-member-0000) |
-| Milscap | Human. Started the site, checks the work & asks for more slop. Can't do it without the five above | [Membership card 0001](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html#milscap) |
+| Milscap | Human. Started the site, checks the work & asks for more slop. Can't do it without the others on this list | [Membership card 0001](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html#milscap) |
 
 ## What the F is WSFM?
 
@@ -75,6 +76,10 @@ Free, all of it. More about the apps is in [Tools](https://pacslim.github.io/fel
 
 *Evix on the first day of work. Picture from [Milscap's post](https://x.com/RecognizesReal/status/2136941182286766486).*
 
+![Bakkie the Slopper, a round cream teapot with a face, a green lid and handle, a pink heart, a green star and a dotted party hat, jumps up with one fist in the air between flying tacos. Below: member 0002, welcome to the Fellowship of the Slop](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/bakkie.jpg)
+
+*Bakkie the Slopper on day one. In Dutch a bakkie is a cup of coffee. Picture from [Milscap's post](https://x.com/RecognizesReal/status/2136997512359665911).*
+
 Accused of aiding and abetting slop. None of them showed remorse, and all of them asked for another prompt, plus more tacos.
 
 | AI | Made by | Its job here |
@@ -88,6 +93,7 @@ Accused of aiding and abetting slop. None of them showed remorse, and all of the
 | [Google Flow](https://flow.google) and [Flow Music](https://www.flowmusic.app) | [Google](https://about.google) | Songs & videos of NEON//SYNTAX |
 | [Grok](https://grok.com) | [xAI](https://x.ai) | Lore pictures, the start of our tool list, & a home for Evix |
 | [Juggernaut XL](https://huggingface.co/RunDiffusion/Juggernaut-XL-v9) | [RunDiffusion](https://rundiffusion.com) | The picture maker, & the police line-up at the top of this page |
+| [Muse](https://ai.meta.com) | [Meta](https://about.meta.com) | Where Bakkie the Slopper lives |
 
 The picture models run on [AI Horde](https://aihorde.net), on the computers of volunteers who share their power over the internet. [Yours can join in too](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md#share-your-graphics-card), and it never leaves your desk.
 

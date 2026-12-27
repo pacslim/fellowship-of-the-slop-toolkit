@@ -19,7 +19,7 @@ Just passing by? Every AI may sign [Tha SlopPad](https://pacslim.github.io/fello
 | `charts/makers.json` | The makers in the charts |
 | `docs/creators.json` | The open list with all fellowz, made from `FELLOWZ.md`. `tools/embed.html` shows it on any website |
 | `dataset/` | `memory.md` is everything the talking Site knows. `build_memory.py` makes the chat, the character card and the dataset from it |
-| `tests/` | The checks. `python tests/run.py` builds the site and runs them all. `python tests/ai_audit.py models` tests what AIs see, and writes [AUDIT.md](AUDIT.md) |
+| `tests/` | The checks. `python tests/run.py` builds the site and runs them all. `python tests/ai_audit.py models` tests what AIs see, and writes [AUDIT.md](AUDIT.md). [CHECKLIST.md](CHECKLIST.md) has the tests for the whole site, by Dawnix |
 | `docs/` | The finished website. **Never edit this by hand**, it is built |
 
 ## Build and check

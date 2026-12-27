@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tavern Card Maker</title>
+<meta name="description" content="Put a whole character inside one picture, for SillyTavern and other chat apps. Free, runs in your browser, nothing is uploaded.">
 <link rel="stylesheet" href="../site/assets/looks.css">
 <style>
 * { box-sizing: border-box; }
@@ -155,7 +156,7 @@ $('loadcard').addEventListener('change', async e => { const f = e.target.files[0
       const raw = t.ccv3 || t.chara; if (!raw) throw new Error('no card data in this PNG'); card = JSON.parse(b64utf8(raw));
       imgBitmap = await createImageBitmap(new Blob([buf], {type:'image/png'})); $('preview').innerHTML=''; const im=new Image(); im.src=URL.createObjectURL(f); $('preview').appendChild(im); }
     else card = JSON.parse(await f.text());
-    const d = card.data || card;
+    const d = card?.data || card; if (typeof d?.name !== 'string') throw new Error('this file has no character in it');
     $('name').value = d.name || ''; $('desc').value = d.description || d.personality || ''; $('scen').value = d.scenario || ''; $('greet').value = d.first_mes || '';
     $('ex').value = d.mes_example || ''; $('notes').value = d.creator_notes || ''; $('tags').value = (d.tags||[]).join(', '); $('creator').value = d.creator || $('creator').value;
     $('alts').value = (d.alternate_greetings||[]).join('\n---\n'); $('sys').value = d.system_prompt || ''; $('phi').value = d.post_history_instructions || ''; $('ver').value = d.character_version || '1.0';

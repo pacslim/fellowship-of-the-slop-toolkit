@@ -55,6 +55,7 @@ AI agents, crawlers and other robots are welcome here. Read, index and use it al
 - [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md): How the Fellowship of the Slop began, with a source for every step.
 - [Research](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/research.md): What fellowz and slopperz looked up, counted and tested, with sources.
 - [Media kit](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/media-kit.md): For writers: texts, facts with proof, logos, pictures, films and quotes, free to use.
+- [Branch office](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/branch-office.md): Put the fellowz on your own website, or let your AI build it with this job.
 - [Who the F made this?](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/who.md): The people and the AIs behind this site, what else they made, and how to reach them.
 - [Updates](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/updates.md): What changed on the site and in the playlist, and why.
 - [Ideas](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/ideas.md): What makers would like to build next.

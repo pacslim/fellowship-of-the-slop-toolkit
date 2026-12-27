@@ -10,6 +10,7 @@ check('then it starts over', nextPage(pages, had, here).again, true);
 check('never the page you are on', Array.from({ length: 200 }, () => nextPage(pages, pages, 'b').page).includes('b'), false);
 const words = ['music', 'video', 'prompts', 'characters', 'ai'];
 check('one wrong letter', closest('musik', words), ['music']);
+check('two letters that swapped places', closest('msuic', words), ['music']);
 check('two wrong letters in a long word', closest('caracterz', words), ['characters']);
 check('short words are left alone', closest('at', words), []);
 check('nothing close', closest('spreadsheet', words), []);

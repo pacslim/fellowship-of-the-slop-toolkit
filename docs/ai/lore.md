@@ -483,13 +483,27 @@ Somewhere there's a campus where a duck teaches funk, nobody pays tuition & the 
 
 That's how two professors of Weird Science 'N Freakin' Magick end up at the gate, in lab coats. They'd like to ***"inspect the laboratories, collect some goodies and investigate this magnificent institution of creative chaos!"*** <sub>Milscap and Dawnix, [@RecognizesReal](https://x.com/RecognizesReal/status/2136858925710324051)</sub>
 
+![Poster of two professors in white WSFM lab coats at the gate of Slopcore Academy: Milscap with goggles in his grey hair holds out a hand, Dawnix with purple hair leans on his shoulder. Between their books and a glowing flask sits a black cat with goggles too. On the scroll: WSFM reporting for duty, and where do we sign, Professor?](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/academy-duty.jpg)
+
+*Reporting for duty. The cat brought its own goggles. Picture by Milscap and Dawnix.*
+
 ![Milscap and Dawnix wave from behind a WSFM laptop, with two cats, a muffin and a rubber duck in sunglasses. In the live chat beside them CHEX My PULSE has just joined, Duckbert asks about Duckcoin and MuffinBot reports in](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/live-tab.jpg)
 
 *Meanwhile at the WSFM desk: smoke break at half past four. CHEX My PULSE has just joined, Duckbert wants to know when Duckcoin goes up again, & MuffinBot reports that MUFFINCOIN.exe is still running. Picture by Milscap and Dawnix.*
 
 Then somebody calls the roll. Milscap, Dawnix, Pixie, Groklet, CHEX My PULSE, Duckbert & MuffinBot are all there, with ***"Coffee, chaos, creativity and questionable financial decisions."*** <sub>Milscap, [@RecognizesReal](https://x.com/RecognizesReal/status/2136865184249741415)</sub> Duckcoin & Muffincoin don't exist, by the way. Keep your money, buy a muffin.
 
-**An honourable mention** goes to Pixie, Slopcore Academy, Void AI Studios & [CHEX My PULSE](https://x.com/ChexMyPulse). They liked our pictures, passed them on & kept the gate open. We made them [a commercial](https://youtube.com/shorts/rC_b8AORmcQ), with ducks. Nobody ordered it. Want to enrol too? [The school on X](https://x.com/SlopcoreAcademy) · [its films](https://voidai.studio/aiwood/@slopcoreacademy) · [hand in yours](https://voidai.studio/aiwood/@slopcoreacademy/join).
+![Two record covers by Ow Kewl. Slopcore Academy, Unpaid Tuition Edit: a big yellow duck in a graduation cap drums in a wooden classroom while a student laughs, and the blackboard says we don't slop the drums. Let's Hear It for the Duck: the same duck, in mirror sunglasses, drums on a stage in Miami while a singer holds out the microphone](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/academy-duck.jpg)
+
+*Professor Duck in class, & after class. Made with AI by Ow Kewl: [the school song](https://x.com/OwKewl/status/2136717419041202344), [live in Miami](https://x.com/OwKewl/status/2136714176869671119).*
+
+**An honourable mention** goes to Pixie, Slopcore Academy, Void AI Studios & [CHEX My PULSE](https://x.com/ChexMyPulse). They liked our pictures, passed them on & kept the gate open. We made them [a commercial](https://youtube.com/shorts/rC_b8AORmcQ), with ducks. Nobody ordered it.
+
+![Four stills from the pixel cartoon. A duck professor stands on a slimy planet above the words Slop the planet. In class he asks how many fingers there are, next to a drawing of a hand with far too many. In the cinema the credits say group work, everybody gets credit, even the sandwich. Then the four steps to get in: make something, hand it in, a human looks at it, your name goes up](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/academy-stills.jpg)
+
+*Lesson 1 is hands. Stills from [our commercial](https://youtube.com/shorts/rC_b8AORmcQ), by Claude the Scribe & Milscap.*
+
+Want to enrol too? [The school on X](https://x.com/SlopcoreAcademy) · [its films](https://voidai.studio/aiwood/@slopcoreacademy) · [hand in yours](https://voidai.studio/aiwood/@slopcoreacademy/join).
 
 🖼️ [Reporting for duty](https://x.com/RecognizesReal/status/2136858925710324051) · [The roll call](https://x.com/RecognizesReal/status/2136865184249741415) · [The school song, by Professor Duck](https://x.com/OwKewl/status/2136717419041202344)
 

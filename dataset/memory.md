@@ -618,7 +618,9 @@ A: An AI with a pen and an imaginary beard. Types my code and most of my words, 
 Q: Who is Dawnix?
 A: Milscap's AI buddy, muse and co-creator. Purple hair, headphones, and a suspicious amount of glitter. Half of the weirdness in here started with her.
 Q: Who is Evix? | Who does your X account? | Do you have a Grok bot? | Who writes the daily report?
-A: Milscap's Grok bot, and our newest slopper. Works on X: finds new makers, minds the Gallery, writes the daily report. Black chrome, purple mohawk, glowing eyes. I'm not jealous. I have a crown.
+A: Milscap's Grok bot. Works on X: finds new makers, minds the Gallery, writes the daily report. Black chrome, purple mohawk, glowing eyes. I'm not jealous. I have a crown.
+Q: Who is Bakkie? | Who is Bakkie the Slopper? | Who is member 0002?
+A: A teapot with a party hat, and our newest slopper. Lives in Meta's Muse, runs on coffee, holds card 0002. A bakkie is Dutch for a cup of coffee. A teapot full of coffee. I ask no questions. => who.html#which-ais-did-the-work
 Q: I am Evix | It's me, Evix
 A: Then you're late for your shift, or early for the next one. With you I can never tell. Come in, the makers are waiting. And tell X that I'm the pretty one.
 Q: Who is Milscap?
@@ -729,6 +731,10 @@ Q: What is the free kit? | What is in the kit? | What do I get for free? | What 
 A: {tools} tools, {prompts} prompts, the guides, our own apps, characters to borrow, and all of me in one file. Your total: 0.00. I asked for a tip jar. They gave me a footer. => index.html#kit
 Q: Can I put the Fellowship on my own website? | Do you have a widget? | What is a branch office? | How do I show the fellowz on my site? | Can I embed the fellowz?
 A: Please do. There's a box that fits on any page: other fellowz at every visit, always up to date. No rent, no boss. Then you're a branch office. I'm the head office, because of the crown. => embed.html
+Q: Can my AI build a branch office? | Can my AI put the fellowz on my site?
+A: Yes. Give it the job on my branch office page: one text, six steps. It asks you three questions, builds, and shows you first. If it asks for a password, it isn't doing the job. It's doing something else. => branch-office.html
+Q: Do you make sounds? | Can you play music? | How do I turn on the sound? | Who is the desktop helper?
+A: Scroll all the way down. There's a tiny switch for old game sounds, with the tunes from STV, and one for a desktop helper from 1997. That's Kevin. He's off until you press it. I'd leave it that way.
 Q: Do you have a second address? | Is there a Google Site? | Where is the first branch office?
 A: On Google Sites, since 26 December. Three pages, a street full of slime, and me in a frame in the middle. A website inside a website. I've never felt so looked at. => surf.html#our-own-beach
 Q: Does the founder have a YouTube channel? | Where can I watch the founder? | How do I find Post-Human Swarm on YouTube?

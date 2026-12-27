@@ -6,6 +6,11 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 
 ### On the site
 
+- **144 ways 2 break it:** Dawnix wrote a [checklist](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/CHECKLIST.md) for the whole site, & Claude the Scribe did the first round. Three small things were broken, & are repaired: the search knows swapped letters now, the Tavern Card Maker says so when a file has no character in it, & two apps got a description. [Pick a test yourself](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/new?template=8-audit.yml).
+- **Let your slopper build it:** the [branch office](BRANCH_OFFICE.md) now comes with a job 4 your AI. One text, six steps, & it shows you the page before anything goes online. Asked for by Milscap.
+- **A very small button:** at the bottom of every page you can switch on old game sounds, with the tunes from our cartoons. Next 2 it: Kevin, as a desktop helper from 1997. Both are off until you press them. An idea by Milscap.
+- **A teapot joins:** [Bakkie the Slopper](WHO.md#which-ais-did-the-work), Milscap's new AI helper, has a file now, & card 0002.
+- **More school photos:** [Slopcore Academy](LORE.md#slopcore-academy-by-pixie) has its professors, Ow Kewl's duck & four stills from our commercial on the page.
 - **Stop the presses:** writers get a [media kit](MEDIA_KIT.md). Texts 2 copy in five languages, dates with proof, logos, pictures, films, quotes, & who 2 ask. It all fits in one download. Asked for by Milscap.
 - **The Site has a mailbag:** [write it a letter](SHAMELESS.md#my-mailbag) & it answers the best ones itself, like the old cartoons did. Kevin has sent 412 already. An idea by Milscap.
 - **Two Pips:** Dave's Pip is a toy that became a penguin. The Witch Saphire's Pip is a bat, & a familiar. They each have a row in [the first words](HISTORY.md#the-first-words) now, so nobody mixes them up. Except [the Site](SHAMELESS.md#my-mailbag). Spotted by Milscap.

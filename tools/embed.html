@@ -85,6 +85,12 @@ pre { margin:12px 0 0; padding:12px; border-radius:10px; background:var(--code);
       <li><b>WordPress, Neocities, Carrd or your own HTML:</b> paste the code where it takes HTML.</li>
       <li><b>Building something yourself?</b> The list behind it is open: <a href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/creators.json">creators.json</a> has every name, link, kind of slop &amp; one line about them.</li>
     </ol>
+    <h3>Or let your slopper build it for you</h3>
+    <p>Paste this into any AI that makes websites. It asks you three questions, builds the page, &amp; shows it to you first. <a href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/branch-office.html">The whole job is here</a>.</p>
+    <pre><code id="job">Build me a branch office of the Fellowship of the Slop.
+Your job, step by step: https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/branch-office.md
+Read it, ask me the questions in it, then build. Show me the result before anything goes online.</code></pre>
+    <p class="row"><button data-copy="job">Copy this for my AI</button></p>
     <p>Everything in it is public already. Fellowz who call their own work 18+ only show up when somebody looks for them by name. Want to be in it, or out? <a href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/contributing.html">Tell us</a>, no reason needed. This box counts nobody &amp; remembers nothing.</p>
   </div>
 </section>
@@ -130,7 +136,7 @@ $('.gang').append(...shuffle([...ALL]).slice(0, 3).map(face));
 $('#pick').addEventListener('submit', e => e.preventDefault()); $('#pick').addEventListener('input', deal); $('#more').addEventListener('click', deal);
 make.addEventListener('change', dress); make.addEventListener('submit', e => e.preventDefault());
 $$('[data-copy]').forEach(b => { const say = b.textContent; b.addEventListener('click', async () => {
-  const code = $('#code'); try { await navigator.clipboard.writeText(b.dataset.copy === 'code' ? code.textContent : code.dataset.address); b.textContent = 'Copied' } catch { getSelection().selectAllChildren(code); b.textContent = 'Now press Ctrl+C' }
+  const code = $(b.dataset.copy === 'job' ? '#job' : '#code'); try { await navigator.clipboard.writeText(b.dataset.copy === 'address' ? code.dataset.address : code.textContent); b.textContent = 'Copied' } catch { getSelection().selectAllChildren(code); b.textContent = 'Now press Ctrl+C' }
   setTimeout(() => { b.textContent = say }, 2000);
 }) });
 dress();
