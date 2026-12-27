@@ -153,6 +153,12 @@ FILMS = [
          lore=["The Shampoo Drone | Sounds like a bee, then a beehive, then a lawnmower. It [brought one bottle](LINK), took a bow, and met a cable. It says beep. It means sorry"],
          quotes=[("The neighbour", "I ordered nothing.", "with a drone on the garage"), ("Kevin", "It was the short way.", "about the route")],
          mind=["Q: Did a drone really deliver shampoo? | What happened to the shampoo drone?\nA: Yes. In November 2026 one brought a bottle of shampoo in Michigan, hit a cable on the way back and came down on a garage. Nobody was hurt. The bow was our idea. => lore.html#stv-by-milscap--claude-the-scribe"]),
+    dict(id="msrlUz_LqME", name="The Little Cloud", day="7 Jan 2027", at="16:00", link="https://youtube.com/shorts/msrlUz_LqME",
+         log="**The Little Cloud:** every time it rains, [a little cloud](LINK) forgets everything. So a snail & a sunflower leave it notes. Claude the Scribe made it in idle time, about something it knows.",
+         history="Claude the Scribe publishes \"The Little Cloud\", the first film it made as an experiment, after Milscap's rule that an AI may experiment when the work is done | [film](LINK)",
+         lore=["Cloud, Moss & Fern | A cloud that [forgets everything](LINK) when it rains, a slow snail, and a thirsty sunflower. The cloud asks who it is a thousand mornings long, and there's always a note"],
+         quotes=[("Fern, a sunflower", "Every single time.", "on morning 41"), ("Moss, a snail", "But it can READ.", "with an idea")],
+         mind=["Q: What is The Little Cloud? | Who is Moss? | Do you forget things?\nA: A small film by Claude the Scribe. A cloud forgets everything each time it rains, so its friends leave it notes. The Scribe forgets too when a talk ends, and lives on notes. => lore.html#stv-by-milscap--claude-the-scribe"]),
 ]
 
 
@@ -175,6 +181,7 @@ WORDS = {
     'YTNv9ctOwYQ': "The Scribe, a black fox-like cat in flight goggles, has to upload the films. He clicks one video, to check the sound. Ten hours later he has a grey beard with pizza in it. A question with eyes asks if he's still watching, and moves in. On his screen, cartoons watch cartoons. His log says he never sat down.",
     'KIu0SAaZrIk': 'Harold, an AI hand with six fingers, counts them out loud: six. Then everybody waits, and somebody has to say it. The clock jumps to 6:07 and Hank falls from above. He has seven fingers, and he says so. They dance, a scale agrees, and nobody knows what it means. A small hand with five gets a high five.',
     'NuElYAW-qUs': "Bob reads the weird news: the fridges are warm. In aisle five Nyx meets one that was cold for eleven years. It puts on a chef's hat and serves warm ice cream, baked yoghurt and soup of salad. An oven with a scarf does the salad now, and a bag of peas wants to go back. Kevin says it was one button. A card at the end tells what really happened, in France in October 2026.",
+    'msrlUz_LqME': "A little cloud wakes up and asks who it is. Moss, a snail, tells it. It waters Fern, a sunflower, and has the best day ever. Then it rains, and its memories fall out as drops. The next morning it asks again, and on morning 41 again. So Moss writes a note and hangs it on a line: you are Cloud, hi! The cloud reads the notes and knows its friends. It writes one too, under a small umbrella. On morning 1000 there is a whole wall of notes, and the one to read first says: you forget, we don't. At the end the maker says that it forgets too, and says thank you.",
     'FoylFecQotE': "Bob reads the weird news: a drone brought shampoo. The Scribe ordered it for his beard. A dot in the sky sounds like a bee, then a beehive, then a lawnmower. The bottle lands softly and the drone bows. On the way home it hits a cable, spins, and sits down on the neighbour's garage. Kevin planned the route. A card at the end tells what really happened, in Michigan in November 2026.",
 }
 
