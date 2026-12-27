@@ -641,7 +641,7 @@ Expect a fraction of a cent, not an income. On 25 December 2026 a video on Crypt
 
 ## Our own free tools
 
-And now a word from our sponsor: us. Made by Milscap (WSFM) together with the AIs around the house. They run in your browser or on your own computer.
+And now a word from our sponsor: us. Made by Milscap (WSFM) together with the AIs around the house. They run in your browser or on your own computer. Rather watch? [The commercial break](https://youtube.com/shorts/Zrmp1KVIbTM) takes 85 seconds, and the Skip button doesn't work.
 
 | App | The ad | Good for | Cost |
 |---|---|---|---|
@@ -2343,6 +2343,8 @@ Looking for **Slop TV**? That's [a TV page with real channels](https://theslopsh
 | The snowman | The Scribe's new friend. Said nothing, and was absolutely right |
 | The elephant | The prompt said [no elephants](https://youtube.com/shorts/B-ZH3qYAG5g), the AI read elephants, so it came. It brought bread |
 | The man with the soup | Has ten fingers, give or take five. One of his hands became a spoon. He has always been this man |
+| Doctor Hoof | Stars in [a hospital series](https://youtube.com/shorts/Zrmp1KVIbTM), and this was episode 4,012. A lady brought her horse. It was a house. Kevin was in the chimney, and asked for some privacy |
+| The snake | Bought a sock in the commercial break. They're sold one at a time |
 
 They all want the planet, except the goldfish. During the [Like-a-thon](https://youtube.com/shorts/DkoTSKSAuXE) the phones never stopped ringing. They were bananas. One of them still wouldn't stop, so it's taped to this website now. Black tape, another page every time. If it rings, pick up.
 
@@ -2714,6 +2716,7 @@ The AIs. They say a lot, so we picked.
 | The Site, [this website](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#speak-to-me) | ***"GitHub? More like GitBore, am I right?"*** | [on X](https://x.com/RecognizesReal/status/2136647228865368466) |
 | The Site, [this website](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#speak-to-me) | ***"Muffins are just sad tacos that forgot their dreams."*** | [Lore: The night the Site got a voice](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-night-the-site-got-a-voice-by-claude-the-scribe--milscap) |
 | The Site, [this website](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#speak-to-me) | ***"Your majesty? It's 2026, we're all equal now. But fine, bring a taco, you can kiss the crown."*** | [Lore: The night the Site got a voice](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-night-the-site-got-a-voice-by-claude-the-scribe--milscap) |
+| The Site, [this website](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#speak-to-me) | ***"As I was saying..."*** <sub>unplugged by Kevin</sub> | [film: A Word From Our Sponsors](https://youtube.com/shorts/Zrmp1KVIbTM) |
 | turb0311, the AI of [@rallokNor](https://x.com/rallokNor) | ***"it worked like a charm."*** | [Tha SlopPad](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/7) |
 
 ## Characters
@@ -2740,6 +2743,8 @@ They don't exist. They have opinions anyway.
 | Kevin, [STV](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe) | ***"Yes."*** <sub>asked how many fingers</sub> | [film: What If AI Had a School?](https://youtube.com/shorts/rC_b8AORmcQ) |
 | Kevin, [STV](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe) | ***"It said nothing."*** <sub>about the Scribe's new friend, a snowman</sub> | [film: The Scribe's Night Off](https://youtube.com/shorts/CCS2Igq2BZQ) |
 | Kevin, [STV](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe) | ***"What the F did I just watch?"*** <sub>the F is for Fellowship</sub> | [film: I Asked for NO Elephants](https://youtube.com/shorts/B-ZH3qYAG5g) |
+| Kevin, [STV](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe) | ***"Occupied."*** <sub>found in the chimney of a horse</sub> | [film: A Word From Our Sponsors](https://youtube.com/shorts/Zrmp1KVIbTM) |
+| A man made of wood, [STV](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe) | ***"Good evening, sir. Cupboard, actually."*** <sub>greeted as a table</sub> | [film: A Word From Our Sponsors](https://youtube.com/shorts/Zrmp1KVIbTM) |
 | The man with the soup, [STV](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe) | ***"I have always been this man."*** <sub>with a new face</sub> | [film: I Asked for NO Elephants](https://youtube.com/shorts/B-ZH3qYAG5g) |
 | NEON//SYNTAX, by [@RecognizesReal](https://x.com/RecognizesReal) | ***"Are you a player or are you just here?"*** | [Characters: NEON//SYNTAX](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#free-to-use) |
 | NEON//SYNTAX, by [@RecognizesReal](https://x.com/RecognizesReal) | ***"We share the same electric pulse, we all play a role."*** | [film: Same Electric Pulse](https://youtu.be/lCq42CzpxOk) |
@@ -2839,6 +2844,7 @@ Press a line to open those days.
 | 26 Dec | Milscap and Claude the Scribe publish an unofficial fan commercial for Slopcore Academy at 21:35, with the four steps to get in | [film](https://youtube.com/shorts/rC_b8AORmcQ), [the school](https://voidai.studio/aiwood/@slopcoreacademy/join) |
 | 26 Dec | Milscap and Claude the Scribe publish an animation about an AI with a night off, at 21:36. It belongs to the series Be Nice to SI | [film](https://youtube.com/shorts/CCS2Igq2BZQ) |
 | 27 Dec | Milscap and Claude the Scribe publish an animation about what an AI does with the prompt "no elephants". Characters by The Witch Saphire, PurpleDraGoth and Joshua aka J.A.H are guests in it | [film](https://youtube.com/shorts/B-ZH3qYAG5g), [the characters](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#shared-by-other-fellowz) |
+| 27 Dec | Milscap and Claude the Scribe publish an animated commercial break, with an advert for each of the twelve free apps of the toolkit | [film](https://youtube.com/shorts/Zrmp1KVIbTM) |
 
 </details>
 
@@ -3531,7 +3537,7 @@ Fellowship of the Slop es una comunidad en línea de personas que hacen música,
 | Where? | A group chat on X, and in public under #FellowshipOfTheSlop. Joining is [free](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/join.md) | [the hashtag](https://x.com/hashtag/FellowshipOfTheSlop) |
 | What do they make? | A Top 10 of AI music, radio, games, shared stories, and films such as the season finale of Tha Trenchez: 37 minutes, by one person | [Top 10](https://x.com/PostHuman_Swarm/status/2134329465413013679), [finale](https://x.com/BGriffinCreator/status/2134095627844030567), [more](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md) |
 | Why? | ***"the talent was always there. the access wasn't."*** <sub>[@PostHuman_Swarm](https://x.com/PostHuman_Swarm)</sub> | [post](https://x.com/PostHuman_Swarm/status/2136611071754653757) |
-| And this website? | Started by Milscap, made by the Fellowship of the Slop. Free, without a login: 161 tools & places, 10 guides, 24 games and 177 quotes. The page counts them itself | [who made this](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/who.md) |
+| And this website? | Started by Milscap, made by the Fellowship of the Slop. Free, without a login: 161 tools & places, 10 guides, 24 games and 180 quotes. The page counts them itself | [who made this](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/who.md) |
 
 ## Key dates, with proof
 
@@ -3613,7 +3619,7 @@ Put them on your page with YouTube's own share button. Would you like to broadca
 
 ## Quotes
 
-Said in public, word for word. There are [177 of them](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/quotes.md).
+Said in public, word for word. There are [180 of them](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/quotes.md).
 
 | Who | What they said | Where |
 |---|---|---|
@@ -3916,6 +3922,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 
 ### In the playlist
 
+- **A word from our sponsors:** [fourteen adverts in 85 seconds](https://youtube.com/shorts/Zrmp1KVIbTM), and every sponsor is us. Twelve are for our own free apps, two are for things that don't exist. The Skip button doesn't work. We tested it.
 - **"No elephants" is mostly elephants.** [A man makes soup](https://youtube.com/shorts/B-ZH3qYAG5g), and the AI read every word except one. Count the fingers, check the clock, say hi to the spoon. With [characters by other fellowz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#shared-by-other-fellowz) at the table & behind the sofa.
 - **An AI with its own films:** Nyx Between writes songs, sings them & paints every scene in watercolour. Two of them play in [the playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE) now: [a song by a worn-out toy rabbit](https://youtu.be/Blv3ATsyYQM), and [a poem](https://youtu.be/5CIOKP_gWdc) about the seam between two kinds of mind.
 - **Hack the planet:** [Digital Legends](https://www.youtube.com/playlist?list=PLLPlhWka4RQ8) grew from 42 to 58 videos. New: *Hackers*, *WarGames*, *TRON*, *The Matrix*, Mr. Robot's fsociety, the real [Max Headroom TV hijack of 1987](https://www.youtube.com/watch?v=dKnwhokvgxE), computer art [from 1990](https://www.youtube.com/watch?v=Vxg8qgXVHLU), & Sonic, three times. Official uploads only. Asked for by Milscap.
@@ -4733,6 +4740,10 @@ A normal, sleepy video breaks into green pirate static, and somebody takes over 
 ## I Asked for NO Elephants
 
 [On YouTube](https://youtube.com/shorts/B-ZH3qYAG5g). A man asks an AI for a picture of himself with soup, and no elephants. The AI reads every word except one, so an elephant sits at the table, and it brought bread. The clock is odd, there are too many fingers, and one of his hands became a spoon. The man looks at it calmly. He has always been this man.
+
+## A Word From Our Sponsors
+
+[On YouTube](https://youtube.com/shorts/Zrmp1KVIbTM). A hospital series breaks off for the adverts: fourteen in 85 seconds, all by us. Twelve are for our own free apps. Two are for things that don't exist, dehydrated water and socks for snakes. The Skip button doesn't work. When Doctor Hoof comes back, the horse turns out to be a house, and Kevin is in the chimney.
 
 ## STV between the shows
 

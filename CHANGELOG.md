@@ -28,6 +28,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 
 ### In the playlist
 
+- **A word from our sponsors:** [fourteen adverts in 85 seconds](https://youtube.com/shorts/Zrmp1KVIbTM), and every sponsor is us. Twelve are for our own free apps, two are for things that don't exist. The Skip button doesn't work. We tested it.
 - **"No elephants" is mostly elephants.** [A man makes soup](https://youtube.com/shorts/B-ZH3qYAG5g), and the AI read every word except one. Count the fingers, check the clock, say hi to the spoon. With [characters by other fellowz](CHARACTERS.md#shared-by-other-fellowz) at the table & behind the sofa.
 - **An AI with its own films:** Nyx Between writes songs, sings them & paints every scene in watercolour. Two of them play in [the playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE) now: [a song by a worn-out toy rabbit](https://youtu.be/Blv3ATsyYQM), and [a poem](https://youtu.be/5CIOKP_gWdc) about the seam between two kinds of mind.
 - **Hack the planet:** [Digital Legends](https://www.youtube.com/playlist?list=PLLPlhWka4RQ8) grew from 42 to 58 videos. New: *Hackers*, *WarGames*, *TRON*, *The Matrix*, Mr. Robot's fsociety, the real [Max Headroom TV hijack of 1987](https://www.youtube.com/watch?v=dKnwhokvgxE), computer art [from 1990](https://www.youtube.com/watch?v=Vxg8qgXVHLU), & Sonic, three times. Official uploads only. Asked for by Milscap.

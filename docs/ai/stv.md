@@ -94,6 +94,10 @@ A normal, sleepy video breaks into green pirate static, and somebody takes over 
 
 [On YouTube](https://youtube.com/shorts/B-ZH3qYAG5g). A man asks an AI for a picture of himself with soup, and no elephants. The AI reads every word except one, so an elephant sits at the table, and it brought bread. The clock is odd, there are too many fingers, and one of his hands became a spoon. The man looks at it calmly. He has always been this man.
 
+## A Word From Our Sponsors
+
+[On YouTube](https://youtube.com/shorts/Zrmp1KVIbTM). A hospital series breaks off for the adverts: fourteen in 85 seconds, all by us. Twelve are for our own free apps. Two are for things that don't exist, dehydrated water and socks for snakes. The Skip button doesn't work. When Doctor Hoof comes back, the horse turns out to be a house, and Kevin is in the chimney.
+
 ## STV between the shows
 
 [On YouTube](https://youtube.com/shorts/OmBYAQb4mM8). Five little station films, like the weird bits between videos on nineties music television. A television grows in a flowerpot. Another one eats your other sock, and one melts. The channel lets you know that it saw you skip. A show with the same three jokes gets cancelled after 47 seasons, until the next episode.

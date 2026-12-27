@@ -253,7 +253,7 @@ Expect a fraction of a cent, not an income. On 25 December 2026 a video on Crypt
 
 ## Our own free tools
 
-And now a word from our sponsor: us. Made by Milscap (WSFM) together with the AIs around the house. They run in your browser or on your own computer.
+And now a word from our sponsor: us. Made by Milscap (WSFM) together with the AIs around the house. They run in your browser or on your own computer. Rather watch? [The commercial break](https://youtube.com/shorts/Zrmp1KVIbTM) takes 85 seconds, and the Skip button doesn't work.
 
 | App | The ad | Good for | Cost |
 |---|---|---|---|

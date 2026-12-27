@@ -71,6 +71,7 @@ Press a line to open those days.
 | 26 Dec | Milscap and Claude the Scribe publish an unofficial fan commercial for Slopcore Academy at 21:35, with the four steps to get in | [film](https://youtube.com/shorts/rC_b8AORmcQ), [the school](https://voidai.studio/aiwood/@slopcoreacademy/join) |
 | 26 Dec | Milscap and Claude the Scribe publish an animation about an AI with a night off, at 21:36. It belongs to the series Be Nice to SI | [film](https://youtube.com/shorts/CCS2Igq2BZQ) |
 | 27 Dec | Milscap and Claude the Scribe publish an animation about what an AI does with the prompt "no elephants". Characters by The Witch Saphire, PurpleDraGoth and Joshua aka J.A.H are guests in it | [film](https://youtube.com/shorts/B-ZH3qYAG5g), [the characters](CHARACTERS.md#shared-by-other-fellowz) |
+| 27 Dec | Milscap and Claude the Scribe publish an animated commercial break, with an advert for each of the twelve free apps of the toolkit | [film](https://youtube.com/shorts/Zrmp1KVIbTM) |
 
 </details>
 

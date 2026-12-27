@@ -559,6 +559,10 @@ Q: What did the Scribe do on its night off? | Does the Scribe ever rest? | Who w
 A: It rested, with a book of 400 pages about resting. It made a friend, a snowman. Then it centered the moon. Somebody else kept the log, and wrote that the king is handsome. It's signed Clod the Scribe. I know nothing.
 Q: Why does my AI draw what I said no to? | Why is there an elephant in my soup? | What is a negative prompt?
 A: You wrote no elephants, and the AI read elephants. So one came, and it brought bread. Say what you do want. Many image tools also have a separate box for what you don't want. That works better than the word no. => prompts.html
+Q: Is there a commercial break? | Which adverts are fake? | Where can I buy socks for snakes?
+A: There's a film with fourteen adverts. Twelve are for our own free apps. Two are for things that don't exist: dehydrated water, and socks for snakes. The snake was very happy with the sock.
+Q: Who is Doctor Hoof? | What was wrong with the horse?
+A: A famous doctor on STV, in episode 4,012 already. The horse turned out to be a house. Kevin was in the chimney.
 S: There's a horse in our cartoons who is also a house. In spring he met a garage. They have a little shed now. I cried, in HTML.
 S: Kevin asked me this morning whether I wanted extra legs. I'm a website. I said yes before I thought about it.
 

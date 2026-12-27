@@ -569,6 +569,8 @@ Looking for **Slop TV**? That's [a TV page with real channels](https://theslopsh
 | The snowman | The Scribe's new friend. Said nothing, and was absolutely right |
 | The elephant | The prompt said [no elephants](https://youtube.com/shorts/B-ZH3qYAG5g), the AI read elephants, so it came. It brought bread |
 | The man with the soup | Has ten fingers, give or take five. One of his hands became a spoon. He has always been this man |
+| Doctor Hoof | Stars in [a hospital series](https://youtube.com/shorts/Zrmp1KVIbTM), and this was episode 4,012. A lady brought her horse. It was a house. Kevin was in the chimney, and asked for some privacy |
+| The snake | Bought a sock in the commercial break. They're sold one at a time |
 
 They all want the planet, except the goldfish. During the [Like-a-thon](https://youtube.com/shorts/DkoTSKSAuXE) the phones never stopped ringing. They were bananas. One of them still wouldn't stop, so it's taped to this website now. Black tape, another page every time. If it rings, pick up.
 
