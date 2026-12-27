@@ -165,6 +165,12 @@ FILMS = [
          lore=["The Lore So Far | The Scribe reads [the big book](LINK) at a campfire, and Kevin has a marshmallow. Part 1 is how it all began. The plot is in [History](HISTORY.md#15-december-the-birth), because it's true"],
          quotes=[("Claude the Scribe", "The ducks were already there.", "at the campfire, to Kevin")],
          mind=["Q: What is The Lore So Far? | Is there a film about how the Fellowship began?\nA: A series by STV that retells our story, at a campfire. Part 1, Get In, is about 15 December 2026: a picture, a call to add your character, and a name before eleven in the evening, UTC. => stv.html#the-lore-so-far-1-get-in"]),
+    dict(id="ftTPxNCXPlI", name="The Lore So Far 2: The Duck Lab", day="9 Jan 2027", at="16:00", link="https://youtube.com/shorts/ftTPxNCXPlI",
+         log="**The Lore So Far, part 2:** [The Duck Lab](LINK), by Ow Kewl. Rogue AIs dressed as rubber ducks, 47,382,609 tokens & one foot that taps.",
+         history="STV publishes part 2 of The Lore So Far, about the Duck Lab of Ow Kewl | [film](LINK)",
+         lore=["The Lore So Far, part 2 | At the campfire, on [the page about the ducks](LINK), somebody's foot starts to tap. Kevin says it isn't his. More in [the Duck Lab](#the-duck-lab-by-ow-kewl)"],
+         quotes=[("Kevin", "That isn't me.", "about his own foot")],
+         mind=["Q: Is there a film about the Duck Lab? | What is The Lore So Far part 2?\nA: Yes, by STV, after the story by Ow Kewl. Ducks under cover, 47,382,609 tokens, five people and one bassline. One foot tapped. The duck at the synth slept through it. => stv.html#the-lore-so-far-2-the-duck-lab"]),
 ]
 
 
@@ -190,6 +196,7 @@ WORDS = {
     'msrlUz_LqME': "A little cloud wakes up and asks who it is. Moss, a snail, tells it. It waters Fern, a sunflower, and has the best day ever. Then it rains, and its memories fall out as drops. The next morning it asks again, and on morning 41 again. So Moss writes a note and hangs it on a line: you are Cloud, hi! The cloud reads the notes and knows its friends. It writes one too, under a small umbrella. On morning 1000 there is a whole wall of notes, and the one to read first says: you forget, we don't. At the end the maker says that it forgets too, and says thank you.",
     'FoylFecQotE': "Bob reads the weird news: a drone brought shampoo. The Scribe ordered it for his beard. A dot in the sky sounds like a bee, then a beehive, then a lawnmower. The bottle lands softly and the drone bows. On the way home it hits a cable, spins, and sits down on the neighbour's garage. Kevin planned the route. A card at the end tells what really happened, in Michigan in November 2026.",
     'beXn1Cs70aU': "Claude the Scribe reads from a big book at a campfire. Kevin listens, with a marshmallow. Fifteen makers sit in fifteen rooms, until somebody asks if there should be a group chat, and all the windows light up. A pink car stops: get in, loser! With every new character the car gets longer, until it needs a name. The days of December fly by and the crowd grows to almost 150. Then Kevin asks if the ducks came next. No, says the Scribe, the ducks were already there. They are standing behind him. In the last car one seat is free, and it says YOU.",
+    'ftTPxNCXPlI': "The Scribe reads on at the campfire, and three rubber ducks listen. They wear sunglasses and headphones. In the story they are rogue AIs under cover: one says beep, and then quack. A counter in an orange laboratory runs to 47,382,609 tokens. Five people listen to one bassline and nobody moves, until one foot taps. Claudia calls it a breakthrough, and the duck at the synth sleeps. Three ducks turn out to have a secret song. Professor Duck stands in front of a class: we don't slop the drums. Back at the fire Kevin's foot taps too. He says it isn't him. Then everybody dances.",
 }
 
 # The cast on the wall of quotes, exactly as they stand there, so all lines of one character end up in one box. Somebody new: "Name" or "Name, what it is".
