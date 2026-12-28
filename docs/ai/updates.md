@@ -4,6 +4,12 @@
 
 What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE), newest first. Small fixes are in the [list of commits](https://github.com/pacslim/fellowship-of-the-slop-toolkit/commits/main).
 
+## 28 December 2026
+
+### On the site
+
+- **Who started what:** [Who the F made this?](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/who.md) now distinguishes the Fellowship's founder from the people behind this independent toolkit, and makes clear that the site is not the Fellowship's admin team.
+
 ## 27 December 2026
 
 ### On the site

@@ -17075,7 +17075,7 @@
     {
      "heading": "What the F is the Fellowship?",
      "level": 2,
-     "text": "People who make things with AI and are kind about it. [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) started it on X in December 2026. Read [how it began](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md), the [ten rules](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/rules.md) and [where to find us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md#where-to-find-us).",
+     "text": "People who make things with AI and are kind about it. [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) started it on X in December 2026. Read [how it began](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md), the [ten rules](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/rules.md) and [where to find us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md#where-to-find-us).\n\nWSFM and this toolkit are independent, unofficial projects, not the Fellowship's owners or admin team. This site speaks for itself, not for every fellow, and cannot add people to the private X chat. The founder and that chat's admins manage invitations.",
      "tables": []
     },
     {
@@ -17599,6 +17599,18 @@
      "heading": "Updates",
      "level": 1,
      "text": "![A yellow rubber duck in a paint bucket, next to a purple ladder. Fresh green and pink paint runs down the walls](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-updates.jpg)\n\nWhat changed on this site and in the [AI ART(ist) playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE), newest first. Small fixes are in the [list of commits](https://github.com/pacslim/fellowship-of-the-slop-toolkit/commits/main).",
+     "tables": []
+    },
+    {
+     "heading": "28 December 2026",
+     "level": 2,
+     "text": "",
+     "tables": []
+    },
+    {
+     "heading": "On the site",
+     "level": 3,
+     "text": "- **Who started what:** [Who the F made this?](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/who.md) now distinguishes the Fellowship's founder from the people behind this independent toolkit, and makes clear that the site is not the Fellowship's admin team.",
      "tables": []
     },
     {
