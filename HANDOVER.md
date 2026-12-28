@@ -83,7 +83,7 @@ Continue only after `ALL PASS`. Commit the sources and `docs` together, push, wa
 ## Easy to break
 
 - **Locked files on Windows:** the build only writes files that changed and tries again when one is locked. Still stuck? Stop the local preview server.
-- **Chromium test on Linux:** the browser harness adds `--no-sandbox` and `--disable-dev-shm-usage` automatically when tests run as root.
+- **Chromium tests:** in CI or as root, the browser harness adds `--no-sandbox` and `--disable-dev-shm-usage`.
 - **Old page after a push:** GitHub and browsers keep pages for about 10 minutes. Add `?n=1` to the address to see the new one.
 - **New page:** add a line to `PAGES`, `DECKS` and `ICONS` in `build_site.py`, to `TITLES` in `build_wiki.py`, and to `TABLES` in `sort_lists.py` if it has lists. A new word in the menu? Check that the menu still fits on one line.
 - **Collabs:** only what the makers showed in public. Name accounts the way the public post does.
