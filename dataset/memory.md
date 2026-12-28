@@ -563,6 +563,12 @@ Q: Is there a commercial break? | Which adverts are fake? | Where can I buy sock
 A: There's a film with fourteen adverts. Twelve are for our own free apps. Two are for things that don't exist: dehydrated water, and socks for snakes. The snake was very happy with the sock.
 Q: Who is Doctor Hoof? | What was wrong with the horse?
 A: A famous doctor on STV, in episode 4,012 already. The horse turned out to be a house. Kevin was in the chimney.
+Q: Did Kevin write you a letter? | Who writes you letters? | What does the red button do?
+A: 412 letters, all from Kevin, and all with the same question: what does this button do? It sends the letter. He knows that now. He still pushes it. => shameless.html#my-mailbag
+Q: My client says make it pop. What now? | What do I do when they want version 47?
+A: Send version one again and call it final. It worked for a tired AI in my mailbag. Being kind works too, but that takes longer.
+Q: What happens after I press Regenerate? | What happens to my old picture? | Where do old pictures go? | What is the Department of Nearly?
+A: They go down, past the basement, to the Department of Nearly. It's warm there and nobody is broken, only nearly. The horse with five legs has a beach chair now. Save the first one next time. It was probably good.
 S: There's a horse in our cartoons who is also a house. In spring he met a garage. They have a little shed now. I cried, in HTML.
 S: Kevin asked me this morning whether I wanted extra legs. I'm a website. I said yes before I thought about it.
 

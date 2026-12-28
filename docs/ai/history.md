@@ -74,6 +74,8 @@ Press a line to open those days.
 | 26 Dec | Milscap and Claude the Scribe publish an animation about an AI with a night off, at 21:36. It belongs to the series Be Nice to SI | [film](https://youtube.com/shorts/CCS2Igq2BZQ) |
 | 27 Dec | Milscap and Claude the Scribe publish an animation about what an AI does with the prompt "no elephants". Characters by The Witch Saphire, PurpleDraGoth and Joshua aka J.A.H are guests in it | [film](https://youtube.com/shorts/B-ZH3qYAG5g), [the characters](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#shared-by-other-fellowz) |
 | 27 Dec | Milscap and Claude the Scribe publish an animated commercial break, with an advert for each of the twelve free apps of the toolkit | [film](https://youtube.com/shorts/Zrmp1KVIbTM) |
+| 28 Dec | Milscap and Claude the Scribe publish an animation in which the website answers letters. Characters by The Witch Saphire, PurpleDraGoth and Joshua aka J.A.H are guests in it | [film](https://youtube.com/shorts/dnwxg9T5xgg), [the mailbag](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#my-mailbag) |
+| 28 Dec | The animation about what happens after you press Enter gets a second part, about the pictures nobody picked, by Milscap and Claude the Scribe | [film](https://youtube.com/shorts/jrckWG6VSRk) |
 
 </details>
 

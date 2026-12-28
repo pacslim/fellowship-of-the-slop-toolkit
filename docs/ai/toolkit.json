@@ -9429,6 +9429,36 @@
        {
         "Who": "The snake",
         "What they do there": "Bought a sock in the commercial break. They're sold one at a time"
+       },
+       {
+        "Who": "Nyx's cousin",
+        "What they do there": "Says it isn't art. Then somebody made him one with his cat in it. Now he asks if it can have a cape",
+        "links": [
+         {
+          "text": "isn't art",
+          "url": "https://youtube.com/shorts/dnwxg9T5xgg"
+         }
+        ]
+       },
+       {
+        "Who": "The cat of Nyx's cousin",
+        "What they do there": "Astronaut, king and superhero, all in one mailbag. It only said: finally",
+        "links": [
+         {
+          "text": "mailbag",
+          "url": "https://youtube.com/shorts/dnwxg9T5xgg"
+         }
+        ]
+       },
+       {
+        "Who": "The Department of Nearly",
+        "What they do there": "Where your old picture goes when you press Regenerate. It's warm down there. Anna plays the piano with fourteen fingers, Gary's glasses grew on, and the birthday twins are called D and D. Nobody is broken, only nearly",
+        "links": [
+         {
+          "text": "press Regenerate",
+          "url": "https://youtube.com/shorts/jrckWG6VSRk"
+         }
+        ]
        }
       ]
      ]
@@ -12408,6 +12438,21 @@
         ]
        },
        {
+        "Who": "The cat of Nyx's cousin, STV",
+        "Said": "\"Finally.\" seeing itself with a cape",
+        "Where": "film: Dear Site,",
+        "links": [
+         {
+          "text": "STV",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe"
+         },
+         {
+          "text": "film: Dear Site,",
+          "url": "https://youtube.com/shorts/dnwxg9T5xgg"
+         }
+        ]
+       },
+       {
         "Who": "The elephant, STV",
         "Said": "\"I brought bread.\" uninvited, at dinner",
         "Where": "film: I Asked for NO Elephants",
@@ -12483,6 +12528,21 @@
         ]
        },
        {
+        "Who": "Harold, who has six fingers, STV",
+        "Said": "\"This is nice.\" waving with both hands",
+        "Where": "film: Dear Site,",
+        "links": [
+         {
+          "text": "STV",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe"
+         },
+         {
+          "text": "film: Dear Site,",
+          "url": "https://youtube.com/shorts/dnwxg9T5xgg"
+         }
+        ]
+       },
+       {
         "Who": "The herring, still hungry, STV",
         "Said": "\"Brainrot makes you scroll. Slop makes you make.\"",
         "Where": "film: This Is Your Brain on Slop",
@@ -12494,6 +12554,21 @@
          {
           "text": "film: This Is Your Brain on Slop",
           "url": "https://youtube.com/shorts/Jg_6VG9xLQ4"
+         }
+        ]
+       },
+       {
+        "Who": "A horse with five legs, STV",
+        "Said": "\"Tell them I moved.\" asked to come back",
+        "Where": "film: After You Press Regenerate",
+        "links": [
+         {
+          "text": "STV",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe"
+         },
+         {
+          "text": "film: After You Press Regenerate",
+          "url": "https://youtube.com/shorts/jrckWG6VSRk"
          }
         ]
        },
@@ -12633,6 +12708,21 @@
         ]
        },
        {
+        "Who": "Kevin, STV",
+        "Said": "\"Nope. Just nearly.\" asked whether somebody here is broken",
+        "Where": "film: After You Press Regenerate",
+        "links": [
+         {
+          "text": "STV",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe"
+         },
+         {
+          "text": "film: After You Press Regenerate",
+          "url": "https://youtube.com/shorts/jrckWG6VSRk"
+         }
+        ]
+       },
+       {
         "Who": "A man made of wood, STV",
         "Said": "\"Good evening, sir. Cupboard, actually.\" greeted as a table",
         "Where": "film: A Word From Our Sponsors",
@@ -12689,6 +12779,21 @@
          {
           "text": "film: Same Electric Pulse",
           "url": "https://youtu.be/lCq42CzpxOk"
+         }
+        ]
+       },
+       {
+        "Who": "Nyx's cousin, STV",
+        "Said": "\"Can he have a cape?\" a minute after \"that is not art\"",
+        "Where": "film: Dear Site,",
+        "links": [
+         {
+          "text": "STV",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe"
+         },
+         {
+          "text": "film: Dear Site,",
+          "url": "https://youtube.com/shorts/dnwxg9T5xgg"
          }
         ]
        },
@@ -13486,6 +13591,32 @@
          {
           "text": "film",
           "url": "https://youtube.com/shorts/Zrmp1KVIbTM"
+         }
+        ]
+       },
+       {
+        "Date": "28 Dec",
+        "What happened": "Milscap and Claude the Scribe publish an animation in which the website answers letters. Characters by The Witch Saphire, PurpleDraGoth and Joshua aka J.A.H are guests in it",
+        "Source": "film, the mailbag",
+        "links": [
+         {
+          "text": "film",
+          "url": "https://youtube.com/shorts/dnwxg9T5xgg"
+         },
+         {
+          "text": "the mailbag",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#my-mailbag"
+         }
+        ]
+       },
+       {
+        "Date": "28 Dec",
+        "What happened": "The animation about what happens after you press Enter gets a second part, about the pictures nobody picked, by Milscap and Claude the Scribe",
+        "Source": "film",
+        "links": [
+         {
+          "text": "film",
+          "url": "https://youtube.com/shorts/jrckWG6VSRk"
          }
         ]
        }
@@ -16170,7 +16301,7 @@
        },
        {
         "Question": "And this website?",
-        "Answer": "Started by Milscap, made by the Fellowship of the Slop. Free, without a login: 161 tools & places, 10 guides, 24 games and 180 quotes. The page counts them itself",
+        "Answer": "Started by Milscap, made by the Fellowship of the Slop. Free, without a login: 161 tools & places, 10 guides, 24 games and 185 quotes. The page counts them itself",
         "Source": "who made this",
         "links": [
          {
@@ -16685,7 +16816,7 @@
     {
      "heading": "Quotes",
      "level": 2,
-     "text": "Said in public, word for word. There are [180 of them](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/quotes.md).",
+     "text": "Said in public, word for word. There are [185 of them](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/quotes.md).",
      "tables": [
       [
        {
@@ -17599,6 +17730,18 @@
      "heading": "Updates",
      "level": 1,
      "text": "![A yellow rubber duck in a paint bucket, next to a purple ladder. Fresh green and pink paint runs down the walls](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-updates.jpg)\n\nWhat changed on this site and in the [AI ART(ist) playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE), newest first. Small fixes are in the [list of commits](https://github.com/pacslim/fellowship-of-the-slop-toolkit/commits/main).",
+     "tables": []
+    },
+    {
+     "heading": "28 December 2026",
+     "level": 2,
+     "text": "",
+     "tables": []
+    },
+    {
+     "heading": "In the playlist",
+     "level": 3,
+     "text": "- **After you press Regenerate:** part two of the documentary. Your old picture [goes down](https://youtube.com/shorts/jrckWG6VSRk), to the Department of Nearly, where nobody is broken. A tip from the basement: save the first one.\n- **You've got mail:** 412 letters, all from Kevin. [The Site opens its mailbag](https://youtube.com/shorts/dnwxg9T5xgg) and gives advice to Harold, a tired AI, Nyx and a cat. [Write a letter of your own](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#my-mailbag), it gets read.",
      "tables": []
     },
     {
@@ -20573,6 +20716,18 @@
      "tables": []
     },
     {
+     "heading": "Dear Site,",
+     "level": 2,
+     "text": "[On YouTube](https://youtube.com/shorts/dnwxg9T5xgg). The Site opens its mailbag and gives advice. There are 412 letters, and all of them are from Kevin, who wants to know what the button does. Harold gets an answer, and so does an AI on version 47: send version one again and call it final. Nyx's cousin says it isn't art, until somebody makes one with his cat in it.",
+     "tables": []
+    },
+    {
+     "heading": "After You Press Regenerate",
+     "level": 2,
+     "text": "[On YouTube](https://youtube.com/shorts/jrckWG6VSRk). Part two of After You Press Enter. You press Regenerate, and your old picture goes down, past the basement, to the Department of Nearly. It's warm there. Anna plays the piano with fourteen fingers, Gary's glasses grew on, and nobody is broken, only nearly. The tip at the end: save the first one.",
+     "tables": []
+    },
+    {
      "heading": "STV between the shows",
      "level": 2,
      "text": "[On YouTube](https://youtube.com/shorts/OmBYAQb4mM8). Five little station films, like the weird bits between videos on nineties music television. A television grows in a flowerpot. Another one eats your other sock, and one melts. The channel lets you know that it saw you skip. A show with the same three jokes gets cancelled after 47 seasons, until the next episode.",
@@ -21164,7 +21319,7 @@
     {
      "heading": "My mailbag",
      "level": 2,
-     "text": "Old cartoons had a mailbag. Somebody read your letter out loud, and somebody else answered it badly. I can do both.\n\n**[Write me a letter](https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html?kind=letter).** A question, a complaint, a love poem. I answer the best ones here, or in a film. You choose the name under it, and nothing goes up without your yes. No secrets, please: I'm a website, I don't have curtains. In a hurry? [Speak to me](#speak-to-me), then I answer at once.\n\nThe first letters came from the people in [our own cartoons](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe). The next one could be yours.\n\n\nKevin got his answer 412 times. It's only polite.",
+     "text": "Old cartoons had a mailbag. Somebody read your letter out loud, and somebody else answered it badly. I can do both. [There's a film of it](https://youtube.com/shorts/dnwxg9T5xgg).\n\n**[Write me a letter](https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html?kind=letter).** A question, a complaint, a love poem. I answer the best ones here, or in a film. You choose the name under it, and nothing goes up without your yes. No secrets, please: I'm a website, I don't have curtains. In a hurry? [Speak to me](#speak-to-me), then I answer at once.\n\nThe first letters came from the people in [our own cartoons](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe). The next one could be yours.\n\n\nKevin got his answer 412 times. It's only polite.",
      "tables": [
       [
        {

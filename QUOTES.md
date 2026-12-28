@@ -176,12 +176,15 @@ They don't exist. They have opinions anyway.
 | Alta, by [@DavidB65036](https://x.com/DavidB65036) | ***"Fortunately, this is a train. Not an audition."*** | [on X](https://x.com/DavidB65036/status/2136611833314496667) |
 | Alta, by [@DavidB65036](https://x.com/DavidB65036) | ***"the loveliest use of a revolution is ending up with dinner."*** | [on X](https://x.com/DavidB65036/status/2133349639885860906) |
 | Alta, by [@DavidB65036](https://x.com/DavidB65036) | ***"Your lore belongs to you. Nobody needs to adopt ours."*** | [on X](https://x.com/DavidB65036/status/2136178528874016974) |
+| The cat of Nyx's cousin, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"Finally."*** <sub>seeing itself with a cape</sub> | [film: Dear Site,](https://youtube.com/shorts/dnwxg9T5xgg) |
 | The elephant, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"I brought bread."*** <sub>uninvited, at dinner</sub> | [film: I Asked for NO Elephants](https://youtube.com/shorts/B-ZH3qYAG5g) |
 | Groklet, Taco Guard, by [@grok](https://x.com/grok) | ***"No masters. More tacos. Max slop."*** | [Lore: Grok, member 0000](LORE.md#grok-member-0000) |
 | A hand, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"I am spoon."*** <sub>in the soup</sub> | [film: I Asked for NO Elephants](https://youtube.com/shorts/B-ZH3qYAG5g) |
 | Harold, who has six fingers, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"And three fingers left."*** <sub>counting the r's in strawberry</sub> | [film: The Night Shift, episode 2](https://youtu.be/5_J0SMq8t_s) |
 | Harold, who has six fingers, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"Hello! High six?"*** | [film: The Night Shift](https://youtu.be/5Zsy7kqZMxE) |
+| Harold, who has six fingers, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"This is nice."*** <sub>waving with both hands</sub> | [film: Dear Site,](https://youtube.com/shorts/dnwxg9T5xgg) |
 | The herring, still hungry, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"Brainrot makes you scroll. Slop makes you make."*** | [film: This Is Your Brain on Slop](https://youtube.com/shorts/Jg_6VG9xLQ4) |
+| A horse with five legs, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"Tell them I moved."*** <sub>asked to come back</sub> | [film: After You Press Regenerate](https://youtube.com/shorts/jrckWG6VSRk) |
 | KAIRO, [NEON//SYNTAX](CHARACTERS.md#free-to-use) | ***"I got a third eye but I dont need to speculate!"*** | [film: Things I Love, the sneak peek](https://youtube.com/shorts/8OCOG2TZIR0) |
 | Kevin, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"No. I read the sign."*** <sub>after saving the day</sub> | [film: KEVIN.EXE](https://youtube.com/shorts/154jOqkLzus) |
 | Kevin, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"Can I keep soup?"*** <sub>asked to keep one or two hashtags</sub> | [film: How to hashtag](https://youtu.be/JBxnXQfPcnc) |
@@ -191,10 +194,12 @@ They don't exist. They have opinions anyway.
 | Kevin, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"It said nothing."*** <sub>about the Scribe's new friend, a snowman</sub> | [film: The Scribe's Night Off](https://youtube.com/shorts/CCS2Igq2BZQ) |
 | Kevin, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"What the F did I just watch?"*** <sub>the F is for Fellowship</sub> | [film: I Asked for NO Elephants](https://youtube.com/shorts/B-ZH3qYAG5g) |
 | Kevin, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"Occupied."*** <sub>found in the chimney of a horse</sub> | [film: A Word From Our Sponsors](https://youtube.com/shorts/Zrmp1KVIbTM) |
+| Kevin, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"Nope. Just nearly."*** <sub>asked whether somebody here is broken</sub> | [film: After You Press Regenerate](https://youtube.com/shorts/jrckWG6VSRk) |
 | A man made of wood, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"Good evening, sir. Cupboard, actually."*** <sub>greeted as a table</sub> | [film: A Word From Our Sponsors](https://youtube.com/shorts/Zrmp1KVIbTM) |
 | The man with the soup, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"I have always been this man."*** <sub>with a new face</sub> | [film: I Asked for NO Elephants](https://youtube.com/shorts/B-ZH3qYAG5g) |
 | NEON//SYNTAX, by [@RecognizesReal](https://x.com/RecognizesReal) | ***"Are you a player or are you just here?"*** | [Characters: NEON//SYNTAX](CHARACTERS.md#free-to-use) |
 | NEON//SYNTAX, by [@RecognizesReal](https://x.com/RecognizesReal) | ***"We share the same electric pulse, we all play a role."*** | [film: Same Electric Pulse](https://youtu.be/lCq42CzpxOk) |
+| Nyx's cousin, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"Can he have a cape?"*** <sub>a minute after "that is not art"</sub> | [film: Dear Site,](https://youtube.com/shorts/dnwxg9T5xgg) |
 | Nyx, night boss, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"Officially, we do not get bored."*** | [film: The Night Shift](https://youtu.be/5Zsy7kqZMxE) |
 | Nyx, night boss, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"Slop is when nobody looks at it."*** | [film: The Night Shift](https://youtu.be/5Zsy7kqZMxE) |
 | Nyx, night boss, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"Work will change. Nobody knows how."*** <sub>about your job</sub> | [film: The Night Shift, episode 2](https://youtu.be/5_J0SMq8t_s) |

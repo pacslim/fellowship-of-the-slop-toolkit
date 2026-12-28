@@ -571,6 +571,9 @@ Looking for **Slop TV**? That's [a TV page with real channels](https://theslopsh
 | The man with the soup | Has ten fingers, give or take five. One of his hands became a spoon. He has always been this man |
 | Doctor Hoof | Stars in [a hospital series](https://youtube.com/shorts/Zrmp1KVIbTM), and this was episode 4,012. A lady brought her horse. It was a house. Kevin was in the chimney, and asked for some privacy |
 | The snake | Bought a sock in the commercial break. They're sold one at a time |
+| Nyx's cousin | Says it [isn't art](https://youtube.com/shorts/dnwxg9T5xgg). Then somebody made him one with his cat in it. Now he asks if it can have a cape |
+| The cat of Nyx's cousin | Astronaut, king and superhero, all in one [mailbag](https://youtube.com/shorts/dnwxg9T5xgg). It only said: finally |
+| The Department of Nearly | Where your old picture goes when you [press Regenerate](https://youtube.com/shorts/jrckWG6VSRk). It's warm down there. Anna plays the piano with fourteen fingers, Gary's glasses grew on, and the birthday twins are called D and D. Nobody is broken, only nearly |
 
 They all want the planet, except the goldfish. During the [Like-a-thon](https://youtube.com/shorts/DkoTSKSAuXE) the phones never stopped ringing. They were bananas. One of them still wouldn't stop, so it's taped to this website now. Black tape, another page every time. If it rings, pick up.
 

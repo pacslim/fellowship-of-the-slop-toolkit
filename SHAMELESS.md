@@ -10,7 +10,7 @@ Go on. I'm listening, mostly to myself. On [my own page](https://pacslim.github.
 
 ## My mailbag
 
-Old cartoons had a mailbag. Somebody read your letter out loud, and somebody else answered it badly. I can do both.
+Old cartoons had a mailbag. Somebody read your letter out loud, and somebody else answered it badly. I can do both. [There's a film of it](https://youtube.com/shorts/dnwxg9T5xgg).
 
 **[Write me a letter](https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html?kind=letter).** A question, a complaint, a love poem. I answer the best ones here, or in a film. You choose the name under it, and nothing goes up without your yes. No secrets, please: I'm a website, I don't have curtains. In a hurry? [Speak to me](#speak-to-me), then I answer at once.
 

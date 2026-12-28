@@ -2,6 +2,13 @@
 
 What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE), newest first. Small fixes are in the [list of commits](https://github.com/pacslim/fellowship-of-the-slop-toolkit/commits/main).
 
+## 28 December 2026
+
+### In the playlist
+
+- **After you press Regenerate:** part two of the documentary. Your old picture [goes down](https://youtube.com/shorts/jrckWG6VSRk), to the Department of Nearly, where nobody is broken. A tip from the basement: save the first one.
+- **You've got mail:** 412 letters, all from Kevin. [The Site opens its mailbag](https://youtube.com/shorts/dnwxg9T5xgg) and gives advice to Harold, a tired AI, Nyx and a cat. [Write a letter of your own](SHAMELESS.md#my-mailbag), it gets read.
+
 ## 27 December 2026
 
 ### On the site
