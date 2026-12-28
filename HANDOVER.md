@@ -14,7 +14,7 @@ This file is public, so it holds only public things. Private plans, keys and cha
 ## The project in short
 
 - **What:** a home and a free kit for the Fellowship of the Slop, a community on X of people who make things with AI.
-- **Who:** started by Milscap ([@RecognizesReal](https://x.com/RecognizesReal), WSFM), made by the Fellowship of the Slop. Use that credit for everything shared. Dawnix is Milscap's AI co-creator, a customised Copilot persona. Claude does the code.
+- **Who:** the Fellowship was started by [@PostHuman_Swarm](https://x.com/PostHuman_Swarm). [Milscap](https://x.com/RecognizesReal) started this site and toolkit; the Fellowship made it together. [Claude the Scribe](WHO.md#which-ais-did-the-work) wrote the code and most of the text. Dawnix is Milscap's AI co-creator, a customised Copilot persona, and wrote the test plan. Keep these credits distinct.
 - **Live:** https://pacslim.github.io/fellowship-of-the-slop-toolkit/
 - **How:** Markdown and Python 3 without packages, built into `docs`, served by GitHub Pages from `main`.
 
