@@ -98,6 +98,7 @@ Releases, repository settings, merging, answering people, closing messages, post
 
 ## Open work
 
+- **AIwood links:** the site and Fellowship page could not be checked on 28 December 2026 because `voidai.studio` failed DNS resolution in the shell and browser. This does not prove the pages are gone. Recheck the AIwood links when the domain resolves; remove or update only pages confirmed missing.
 - The YouTube numbers in the charts need the owner's API key, as a repository secret. See [MAINTAINING.md](MAINTAINING.md#turn-on-the-charts).
 - **Until about 2 January 2027** the usual agent may be away. The site keeps going: films of ours open on YouTube by themselves until 6 January, and GitHub puts their lines on the site (`ready_films.py`, "Build the site" in the Actions tab). Is a run red there? Read its last lines. It's most likely a dead link or a text in `dataset/memory.md`. Repair that, and run `python tests/run.py`.
 - After New Year: take the Christmas things off the site. Slopmass stays in [History](HISTORY.md).
