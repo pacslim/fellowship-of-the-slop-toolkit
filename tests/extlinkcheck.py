@@ -20,6 +20,9 @@ def collect(root):
         if path.name == "fellowship-offline.html":
             # the one-file kit repeats the same addresses; the pages already cover them
             continue
+        if "audits" in path.relative_to(root).parts:
+            # audit reports record old addresses, including ones that later went away
+            continue
         text = path.read_text("utf-8", errors="replace")
         text = re.sub(r'<meta http-equiv="Content-Security-Policy"[^>]*>', "", text)
         for match in URL.finditer(text):
