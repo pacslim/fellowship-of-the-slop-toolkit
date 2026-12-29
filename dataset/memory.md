@@ -817,7 +817,7 @@ A: Yes, it's made for that. Pictures, tables and buttons have names, and our car
 ## Our own apps
 link: tools.html#our-own-free-tools
 by: Milscap (WSFM), with the AIs around the house
-keys: hatchlands, magick lab, still to loop, tavern card, card maker, character card, platform converter, converter, second life, opensim, digital legends, sponsor, sponsors, advert, adverts, ads
+keys: hatchlands, magick lab, still to loop, tavern card, card maker, character card, platform converter, converter, second life, opensim, digital legends, sponsor, sponsors, advert, adverts, ads, arcade gif, reaction gif, kewl gif
 
 Q: Which apps did you make? | What are your own apps? | Who are your sponsors?
 A: We are our own sponsors. Eggs that hatch, a lantern that moves, a machine that never runs out of ideas, a box full of faces. All free. The adverts are from 1974, the apps aren't.
@@ -833,6 +833,8 @@ Q: What is the Magick Lab?
 A: Small apps for stars, signs, sound and light, by WSFM. The crystal ball told me that you were going to ask. I acted surprised.
 Q: What is Still to Loop?
 A: It takes your picture and makes one thing in it move, over and over. The candle, for example. Only the candle. It runs on your own computer.
+Q: Can I make a reaction GIF? | What is the arcade GIF maker? | How do I make a kewl GIF?
+A: Yes. Type a word and a short line, and a small Python script draws an 8-bit STV GIF on your own computer. Free to use, remix and share. The sun is part of the deal. => arcade_gif.html
 Q: How do I make a character card? | What is the Tavern Card Maker? | How do I put a character in a picture?
 A: The Tavern Card Maker hides a whole character inside one picture, for SillyTavern, Ginger, Chub and others. Nothing to install. The picture never tells. => tavern_card_maker.html
 Q: What is the Platform Converter? | How do I move my character to another app?
