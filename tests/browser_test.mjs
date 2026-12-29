@@ -7,16 +7,27 @@ const B = await launch(), click = s => `(e => { e.click(); return true })(docume
 const type = (s, v) => `(e => { e.value = ${JSON.stringify(v)}; e.dispatchEvent(new Event('input', { bubbles: true })); return true })(document.querySelector(${JSON.stringify(s)}))`;
 const files = fs.readdirSync(DOCS).filter(f => f.endsWith('.html') && f !== 'fellowship-offline.html'), pages = files.filter(f => fs.readFileSync(`${DOCS}/${f}`, 'utf8').includes('<main id="main">')).map(f => f.slice(0, -5));
 
-async function phone(list) {
-  const p = await B.page(390, 844), wide = [], empty = [];
-  for (const f of list) { await p.go(f); if (await p.js('document.documentElement.scrollWidth') > 390) wide.push(f); if (!await p.js("!!document.querySelector('h1')?.textContent.trim()")) empty.push(f) }
+async function sized(list, width, height) {
+  const p = await B.page(width, height), wide = [], empty = [];
+  for (const f of list) { await p.go(f); if (await p.js('document.documentElement.scrollWidth') > width) wide.push(f); if (!await p.js("!!document.querySelector('h1')?.textContent.trim()")) empty.push(f) }
   return { wide, empty, log: p.log };
 }
 async function onPhone() {
-  const got = await Promise.all([0, 1, 2].map(n => phone(files.filter((_, i) => i % 3 === n)))), all = k => got.flatMap(g => g[k]);
+  const got = await Promise.all([0, 1, 2].map(n => sized(files.filter((_, i) => i % 3 === n), 390, 844))), all = k => got.flatMap(g => g[k]);
   check(`${files.length} pages have a title on a phone`, !all('empty').length, all('empty'));
   check('no page is wider than a phone', !all('wide').length, all('wide'));
   check('no script trips', !all('log').length, all('log').slice(0, 5).join(' | '));
+}
+async function onDesktop() {
+  const p = await B.page(1280, 900), wide = [], empty = [];
+  for (const f of files) { await p.go(f); if (await p.js('document.documentElement.scrollWidth') > 1280) wide.push(f); if (!await p.js("!!document.querySelector('h1')?.textContent.trim()")) empty.push(f) }
+  check(`${files.length} pages have a title on a desktop`, !empty.length, empty);
+  check('no page is wider than a desktop window', !wide.length, wide);
+  check('no script trips on a desktop', !p.log.length, p.log.slice(0, 5).join(' | '));
+  await p.go('404.html');
+  check('the lost page still finds its stylesheet', await p.js("[...document.styleSheets].some(s => (s.href || '').includes('style.css'))"));
+  await p.go('no-such-folder/no-such-page');
+  check('a missing address with a slash still finds the stylesheet', await p.js("document.body.dataset.page === '404' && [...document.styleSheets].some(s => (s.href || '').includes('style.css'))"));
 }
 async function tour() {
   const p = await B.page(), count = n => p.until(`document.querySelector('[data-tour-count]').textContent.startsWith('${n} of')`), to = async page => { await p.js(click('[data-tour-go]')); return p.until(`document.body.dataset.page === '${page}' && document.readyState === 'complete' && document.querySelector('.look')`) };
@@ -73,6 +84,12 @@ async function offline() {
     if (await p.js('new Promise(r => setTimeout(() => r(scrollY), 60))') > 0) low.push(page);
   }
   await p.js("location.hash = '#membership-card'"); check('it makes cards too', await p.until("document.querySelector('#main #card')?.getAttribute('aria-label')"));
+  const apps = files.filter(f => !fs.readFileSync(`${DOCS}/${f}`, 'utf8').includes('<main id="main">')).map(f => f.slice(0, -5)), dead = [];
+  for (const app of apps) {
+    await p.js(`location.hash = '#${app}'`);
+    if (!await p.until(`document.body.dataset.page === '${app}' && document.querySelector('#main iframe.app')?.contentDocument?.querySelector('h1, h2, button, canvas, textarea, input')`, 4000)) dead.push(app);
+  }
+  check('every tool in the offline file opens', !dead.length, dead);
   const broken = await p.js("[...document.querySelectorAll('#main img, header img')].filter(i => !i.src.startsWith('data:')).length");
   check('the offline file shows every page', !bad.length, bad);
   check('every page there starts at the top', !low.length, low);
@@ -80,5 +97,5 @@ async function offline() {
   const out = [...new Set(p.asked.filter(u => /^https?:/.test(u) && !/\/data\/charts\.json$|\/issues\?state=all/.test(u)))];   // the numbers of the charts and the messages of the SlopPad are live
   check('it asks nothing else from the internet', !out.length && !broken, out.slice(0, 5));
 }
-try { await Promise.all([onPhone(), tour(), card(), branch(), offline()]) } catch (e) { check('the browser test itself', false, e.stack) } finally { await B.close() }
+try { await Promise.all([onPhone(), onDesktop(), tour(), card(), branch(), offline()]) } catch (e) { check('the browser test itself', false, e.stack) } finally { await B.close() }
 process.exit(failed ? 1 : 0);

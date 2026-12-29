@@ -71,7 +71,7 @@ const pageText = () => {
 $('#share-open').onclick = () => {
   $('#share-people').replaceChildren(sharePanel({ kind: document.body.dataset.page, it: document.title.split(' · ')[0], url: share().url }));
   $$('.said', shareBox).forEach(p => p.textContent = '');
-  $('#share-ai').replaceChildren(...Object.entries(AIS).map(([name, url]) => { const a = document.createElement('a'); a.className = 'btn'; a.textContent = name; a.href = url + encodeURIComponent(share().ai); a.target = '_blank'; a.rel = 'noopener'; return a }));
+  $('#share-ai').replaceChildren(...Object.entries(AIS).map(([name, url]) => { const a = document.createElement('a'); a.className = 'btn'; a.textContent = name; a.href = url + encodeURIComponent(share().ai); a.target = '_blank'; a.rel = 'noopener noreferrer'; return a }));
   shareBox.showModal();
 };
 // buttons that hand the site to an AI, on the home page and in the share box
@@ -327,7 +327,7 @@ function initPage() {
       if (!text) return;
       if (LINKS.test(text)) { note.textContent = 'That looks like it has a link in it. Links do not show up here, so take it out first.'; return }
       const url = `https://github.com/${REPO}/issues/new?` + new URLSearchParams({ template: '6-sloppad.yml', title: 'SlopPad: ' + text.replace(/\s+/g, ' ').slice(0, 40), who: f.get('who'), message: text }), a = el('a', '', 'Open GitHub here');
-      a.href = url; a.target = '_blank'; a.rel = 'noopener'; waiting = 9;
+      a.href = url; a.target = '_blank'; a.rel = 'noopener noreferrer'; waiting = 9;
       note.replaceChildren('GitHub opens in another tab. Press Create there, then come back here: your message appears by itself. No new tab? ', a, '.');
       open(url, '_blank', 'noopener');
     };
@@ -363,7 +363,7 @@ function initPage() {
         say.textContent = 'Your mail program opens with everything filled in. You can add a picture there. Then press Send.'; return;
       }
       const a = document.createElement('a'); a.href = `https://github.com/${REPO}/issues/new?` + new URLSearchParams({ template: '7-slop.yml', title, ...f });
-      a.target = '_blank'; a.rel = 'noopener'; a.textContent = 'Open GitHub here';
+      a.target = '_blank'; a.rel = 'noopener noreferrer'; a.textContent = 'Open GitHub here';
       say.replaceChildren('GitHub opens in another tab with everything filled in. You can drop a picture in there. Then press Create. No new tab? ', a, '.'); open(a.href, '_blank', 'noopener');
     };
   }
@@ -551,7 +551,7 @@ function initPage() {
       $('form', claim).onsubmit = async e => {
         e.preventDefault(); const name = $('#claimer').value.trim(), out = $('[role=status]', claim); if (!name) return;
         const code = await proofOf(words, name), body = `I opened the vault.\n\nName: ${name}\nProof: ${code}\n\nYou may put this name on the site, in the Lore, the History and the breaking news.`;
-        out.innerHTML = '<p>Your proof is <strong></strong>. The words are not in it, so it gives nothing away. Send it to Milscap:</p><p class="row"><a class="btn main-btn" target="_blank" rel="noopener">Claim it on GitHub</a><a class="btn">Claim it by mail</a></p><p class="small">On GitHub everybody can see your claim and its date. By sending it you say that your name may be on the site.</p>';
+        out.innerHTML = '<p>Your proof is <strong></strong>. The words are not in it, so it gives nothing away. Send it to Milscap:</p><p class="row"><a class="btn main-btn" target="_blank" rel="noopener noreferrer">Claim it on GitHub</a><a class="btn">Claim it by mail</a></p><p class="small">On GitHub everybody can see your claim and its date. By sending it you say that your name may be on the site.</p>';
         $('strong', out).textContent = code; const [git, mail] = $$('a', out);
         git.href = `https://github.com/${REPO}/issues/new?` + new URLSearchParams({ title: 'Vault: ' + name, body });
         mail.href = `mailto:pacslim@hotmail.com?subject=${encodeURIComponent('Vault: ' + name)}&body=${encodeURIComponent(body)}`;
