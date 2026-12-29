@@ -24,10 +24,11 @@ async function onDesktop() {
   check(`${files.length} pages have a title on a desktop`, !empty.length, empty);
   check('no page is wider than a desktop window', !wide.length, wide);
   check('no script trips on a desktop', !p.log.length, p.log.slice(0, 5).join(' | '));
+  const lost = "document.body.dataset.page === '404' && [...document.styleSheets].some(s => (s.href || '').includes('style.css')) && document.querySelector('.deck img')?.naturalWidth > 0 && !!document.querySelector('.burger')";
   await p.go('404.html');
-  check('the lost page still finds its stylesheet', await p.js("[...document.styleSheets].some(s => (s.href || '').includes('style.css'))"));
+  check('the lost page still finds its stylesheet, picture and scripts', await p.until(lost) && await p.js("document.querySelector('.burger').click() || document.querySelector('#menu').classList.contains('open')"));
   await p.go('no-such-folder/no-such-page');
-  check('a missing address with a slash still finds the stylesheet', await p.js("document.body.dataset.page === '404' && [...document.styleSheets].some(s => (s.href || '').includes('style.css'))"));
+  check('a missing address with a slash still finds the stylesheet, picture and scripts', await p.until(lost) && await p.js("document.querySelector('.burger').click() || document.querySelector('#menu').classList.contains('open')"));
 }
 async function tour() {
   const p = await B.page(), count = n => p.until(`document.querySelector('[data-tour-count]').textContent.startsWith('${n} of')`), to = async page => { await p.js(click('[data-tour-go]')); return p.until(`document.body.dataset.page === '${page}' && document.readyState === 'complete' && document.querySelector('.look')`) };

@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-3xic9VZo2U6HfFpOTNyhMYA/V3mqTwd9fCEkjFGUyzs=' 'sha256-5V4PVuGF2fzFQZR/YKDgME/fZ5r0akbDp2q7NoYRTSQ=' 'sha256-GT45l5Ihfh8YHbMihYK+vz+KY08NXp1itgUzokXGsCY=' 'sha256-JUM3N9eem2o7xeSsMsW+Lgmkl29cC6QrHdXecfDh7kk=' 'sha256-ZzU2mSiLx3iEXJdZ5+6ae920ox8Iwrz/3zigzlDw28w=' 'sha256-a7Ma8HeeTK1wM0/0gORBfHJcCUyVRVH+NRTpL6cGz40=' 'sha256-c/7wSePoJ2XPcG0Ott5tA5h63ptuoIeHQqjjmU1jbfQ='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; media-src 'self' data: blob:; connect-src 'self' https://aihorde.net https://a223539ccf6caa2d76459c9727d276e6.r2.cloudflarestorage.com https://raw.githubusercontent.com https://api.github.com https://slop-counter.pacslim.workers.dev; frame-src 'self' https://www.youtube-nocookie.com https://platform.twitter.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-5LXgxjw51aIMg+Mb3/8Nfm7dOpIcRhDVatIfIe8Ez2Q=' 'sha256-5V4PVuGF2fzFQZR/YKDgME/fZ5r0akbDp2q7NoYRTSQ=' 'sha256-GT45l5Ihfh8YHbMihYK+vz+KY08NXp1itgUzokXGsCY=' 'sha256-JUM3N9eem2o7xeSsMsW+Lgmkl29cC6QrHdXecfDh7kk=' 'sha256-ZzU2mSiLx3iEXJdZ5+6ae920ox8Iwrz/3zigzlDw28w=' 'sha256-a7Ma8HeeTK1wM0/0gORBfHJcCUyVRVH+NRTpL6cGz40=' 'sha256-c/7wSePoJ2XPcG0Ott5tA5h63ptuoIeHQqjjmU1jbfQ='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; media-src 'self' data: blob:; connect-src 'self' https://aihorde.net https://a223539ccf6caa2d76459c9727d276e6.r2.cloudflarestorage.com https://raw.githubusercontent.com https://api.github.com https://slop-counter.pacslim.workers.dev; frame-src 'self' https://www.youtube-nocookie.com https://platform.twitter.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The talking Site</title>
@@ -208,7 +208,7 @@ function sharePanel(thing) {
     a.onclick = async e => {
       a.href = link(text.value, url);
       if (!file || copied) return;
-      e.preventDefault(); const ok = await copyPicture(), w = name === 'E-mail' ? (location.href = a.href) : open(a.href, '_blank');
+      e.preventDefault(); const ok = await copyPicture(), w = name === 'E-mail' ? (location.href = a.href) : open(a.href, '_blank', 'noopener,noreferrer');
       if (w?.opener) w.opener = null;
       copied = true; said.textContent = (ok ? PASTE : SAVE) + (w ? '' : ` Now press ${name} again.`);
     };

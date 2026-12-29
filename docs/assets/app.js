@@ -329,7 +329,7 @@ function initPage() {
       const url = `https://github.com/${REPO}/issues/new?` + new URLSearchParams({ template: '6-sloppad.yml', title: 'SlopPad: ' + text.replace(/\s+/g, ' ').slice(0, 40), who: f.get('who'), message: text }), a = el('a', '', 'Open GitHub here');
       a.href = url; a.target = '_blank'; a.rel = 'noopener noreferrer'; waiting = 9;
       note.replaceChildren('GitHub opens in another tab. Press Create there, then come back here: your message appears by itself. No new tab? ', a, '.');
-      open(url, '_blank', 'noopener');
+      open(url, '_blank', 'noopener,noreferrer');
     };
   }
 
@@ -364,7 +364,7 @@ function initPage() {
       }
       const a = document.createElement('a'); a.href = `https://github.com/${REPO}/issues/new?` + new URLSearchParams({ template: '7-slop.yml', title, ...f });
       a.target = '_blank'; a.rel = 'noopener noreferrer'; a.textContent = 'Open GitHub here';
-      say.replaceChildren('GitHub opens in another tab with everything filled in. You can drop a picture in there. Then press Create. No new tab? ', a, '.'); open(a.href, '_blank', 'noopener');
+      say.replaceChildren('GitHub opens in another tab with everything filled in. You can drop a picture in there. Then press Create. No new tab? ', a, '.'); open(a.href, '_blank', 'noopener,noreferrer');
     };
   }
 
@@ -508,17 +508,17 @@ function initPage() {
     $$('iframe, [data-play], .small', box).forEach(e => e.remove()); box.prepend(f); return f;
   };
   $$('[data-play]').forEach(b => b.onclick = () => {
-    if (location.protocol === 'file:') return window.open('https://www.youtube.com/playlist?list=' + LIST, '_blank', 'noopener');
+    if (location.protocol === 'file:') return window.open('https://www.youtube.com/playlist?list=' + LIST, '_blank', 'noopener,noreferrer');
     play(b.closest('.player'), 'videoseries');
   });
   // the trailer: first that film, and then the playlist goes on
   $$('[data-film]').forEach(b => b.onclick = () => {
-    if (location.protocol === 'file:') return window.open('https://www.youtube.com/watch?v=' + b.dataset.film, '_blank', 'noopener');
+    if (location.protocol === 'file:') return window.open('https://www.youtube.com/watch?v=' + b.dataset.film, '_blank', 'noopener,noreferrer');
     const box = b.closest('.player'), f = play(box, b.dataset.film, b.dataset.title); f.src += '&autoplay=1'; b.remove(); f.focus();
   });
   // watching together without a server: every full minute has its own maker to open with, so whoever presses in the same minute gets the same video at the same moment
   $$('[data-together]').forEach(b => { let timer; b.onclick = () => {
-    if (location.protocol === 'file:') return window.open(SITE + '#watch', '_blank', 'noopener');
+    if (location.protocol === 'file:') return window.open(SITE + '#watch', '_blank', 'noopener,noreferrer');
     const box = b.closest('.player'), say = $('[role=timer]', box), minute = Math.floor(Date.now() / 6e4) + 1;
     const makers = MAKERS.filter(m => m.video), maker = makers[minute % makers.length], f = play(box, maker.video);
     const tick = () => {

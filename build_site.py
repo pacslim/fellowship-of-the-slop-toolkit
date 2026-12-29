@@ -652,7 +652,7 @@ def frame(page, title, desc, body, extra=""):
         t = t.replace("{{" + k + "}}", v)
     # GitHub Pages serves this file for a missing address such as /foo/bar. Relative files would then look under /foo/.
     if page == "404":
-        t = t.replace("<head>", '<head>\n<script>(()=>{const p=location.pathname,r="/fellowship-of-the-slop-toolkit/",b=document.createElement("base");b.href=p.includes(r)?p.slice(0,p.indexOf(r)+r.length):"/";document.head.insertAdjacentElement("afterbegin",b)})()</script>', 1)
+        t = t.replace("<head>", '<head>\n<script>(()=>{const b=document.createElement("base"),p=location.pathname,r="/fellowship-of-the-slop-toolkit/";b.href=location.protocol==="file:"?location.href.replace(/[^/]*$/,""):p.includes(r)?p.slice(0,p.indexOf(r)+r.length):"/";document.head.insertAdjacentElement("afterbegin",b)})()</script>', 1)
     save(OUT / f"{page}.html", with_csp(t, name=page))
 
 

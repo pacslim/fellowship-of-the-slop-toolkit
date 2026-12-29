@@ -124,7 +124,7 @@ function sharePanel(thing) {
     a.onclick = async e => {
       a.href = link(text.value, url);
       if (!file || copied) return;
-      e.preventDefault(); const ok = await copyPicture(), w = name === 'E-mail' ? (location.href = a.href) : open(a.href, '_blank');
+      e.preventDefault(); const ok = await copyPicture(), w = name === 'E-mail' ? (location.href = a.href) : open(a.href, '_blank', 'noopener,noreferrer');
       if (w?.opener) w.opener = null;
       copied = true; said.textContent = (ok ? PASTE : SAVE) + (w ? '' : ` Now press ${name} again.`);
     };
