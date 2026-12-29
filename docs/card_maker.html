@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-EkYWGUbnOO+Xv2UNly/vb5lEOs5WNzRUwz64ZhCYEWU=' 'sha256-GT45l5Ihfh8YHbMihYK+vz+KY08NXp1itgUzokXGsCY=' 'sha256-NTs+tkSV372in0QLjb0ANiz4vEMr61gNKy5FQhygCRY=' 'sha256-OH/xyhSbct8xAujlZE6hxTFxtUvUxd2Zz0REMuBhW1c=' 'sha256-c/7wSePoJ2XPcG0Ott5tA5h63ptuoIeHQqjjmU1jbfQ=' 'sha256-r/qYLZiG/wXDMNFJVyNT5WxtUcBU4B0oMlcwsPDPGnc=' 'sha256-uYu0BrbAUe/WwNGXDnsELPnpFNA3M6dSusJjs+rCW5E='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; media-src 'self' data: blob:; connect-src 'self' https://aihorde.net https://a223539ccf6caa2d76459c9727d276e6.r2.cloudflarestorage.com https://raw.githubusercontent.com https://api.github.com https://slop-counter.pacslim.workers.dev; frame-src 'self' https://www.youtube-nocookie.com https://platform.twitter.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-5LXgxjw51aIMg+Mb3/8Nfm7dOpIcRhDVatIfIe8Ez2Q=' 'sha256-GT45l5Ihfh8YHbMihYK+vz+KY08NXp1itgUzokXGsCY=' 'sha256-NTs+tkSV372in0QLjb0ANiz4vEMr61gNKy5FQhygCRY=' 'sha256-OH/xyhSbct8xAujlZE6hxTFxtUvUxd2Zz0REMuBhW1c=' 'sha256-c/7wSePoJ2XPcG0Ott5tA5h63ptuoIeHQqjjmU1jbfQ=' 'sha256-r/qYLZiG/wXDMNFJVyNT5WxtUcBU4B0oMlcwsPDPGnc=' 'sha256-uYu0BrbAUe/WwNGXDnsELPnpFNA3M6dSusJjs+rCW5E='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; media-src 'self' data: blob:; connect-src 'self' https://aihorde.net https://a223539ccf6caa2d76459c9727d276e6.r2.cloudflarestorage.com https://raw.githubusercontent.com https://api.github.com https://slop-counter.pacslim.workers.dev; frame-src 'self' https://www.youtube-nocookie.com https://platform.twitter.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The unofficial official card maker</title>
@@ -195,12 +195,12 @@ function sharePanel(thing) {
   const PASTE = 'Picture copied. Paste it in your post with Ctrl+V, or Cmd+V on a Mac.', SAVE = 'This browser cannot copy pictures. Save the picture and add it to your post yourself.';
   text.value = shareText(thing, last); at('[data-s=send]').hidden = !can; said.textContent = note || '';
   for (const [name, link] of Object.entries(file ? PEOPLE : { ...PEOPLE, ...PAGES_ONLY })) {
-    const a = document.createElement('a'); a.className = 'btn'; a.textContent = name; a.target = '_blank'; a.rel = 'noopener'; a.href = link(text.value, url);
+    const a = document.createElement('a'); a.className = 'btn'; a.textContent = name; a.target = '_blank'; a.rel = 'noopener noreferrer'; a.href = link(text.value, url);
     // a link cannot carry a picture, so it is copied first
     a.onclick = async e => {
       a.href = link(text.value, url);
       if (!file || copied) return;
-      e.preventDefault(); const ok = await copyPicture(), w = name === 'E-mail' ? (location.href = a.href) : open(a.href, '_blank');
+      e.preventDefault(); const ok = await copyPicture(), w = name === 'E-mail' ? (location.href = a.href) : open(a.href, '_blank', 'noopener,noreferrer');
       if (w?.opener) w.opener = null;
       copied = true; said.textContent = (ok ? PASTE : SAVE) + (w ? '' : ` Now press ${name} again.`);
     };

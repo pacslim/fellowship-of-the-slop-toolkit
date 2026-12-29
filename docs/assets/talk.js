@@ -142,7 +142,7 @@ function siteTalk(box) {
   const at = s => box.querySelector(s), nap = s => new Promise(r => setTimeout(r, s * 1000)), talk = [], mind = { said: [], clue: 0, name: false };
   // on the site a link goes to the page next door, in the app to the website
   const PAGE = Object.fromEntries(['Tools', 'Prompts', 'Guides', 'Projects', 'Lore', 'Characters', 'History', 'Research', 'Collabs', 'Charts', 'Credits', 'Quotes'].map(n => [n, n.toLowerCase() + '.html'])), NAMED = new RegExp(`\\b((?:${Object.keys(PAGE).join('|')}) page)\\b`);
-  const app = !document.body.dataset.page, open = (to, words) => { const a = document.createElement('a'); a.href = (app ? SITE : '') + to; if (app) { a.target = '_blank'; a.rel = 'noopener' } a.textContent = words; return a };
+  const app = !document.body.dataset.page, open = (to, words) => { const a = document.createElement('a'); a.href = (app ? SITE : '') + to; if (app) { a.target = '_blank'; a.rel = 'noopener noreferrer' } a.textContent = words; return a };
   box.className = 'talk';
   box.innerHTML = `<div class="me"><button type="button" class="face" aria-label="Give the Site another face"><img alt="" width="64" height="64"></button><p><strong>The Site</strong><span class="said status" role="status"></span></p></div>
   <div class="lines" role="log" aria-label="Your chat with the Site"></div>

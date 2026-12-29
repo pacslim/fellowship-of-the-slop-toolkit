@@ -367,7 +367,7 @@ def games(lines):
         a = slug(name)
         assert (ROOT / "images" / f"game-{a}.png").exists(), f"GAMES.md: {name} needs a picture, images/game-{a}.png. MAINTAINING.md tells how"
         go = "".join(f'<a class="btn{"" if n else " main-btn"}" href="{attr(link(url))}"' + (f' data-game="{how[text]}"' if text in how else "") + f'>{html.escape(text)}<span class="unseen">: {html.escape(name)}</span></a>' for n, (text, url) in enumerate(re.findall(r"\[([^\]]+)\]\(([^)]+)\)", links)))
-        yield a, name, f"{plain(by)} \u00b7 {plain(what)}", f'<article class="game"><img src="images/game-{a}.png" width="240" height="160" alt="" loading="lazy"><h3 id="{a}">{html.escape(name)}</h3><p class="by">{inline(by)}</p><p>{inline(what)}</p><p class="row">{go}</p></article>'
+        yield a, name, f"{plain(by)} \u00b7 {plain(what)}", f'<article class="game"><img src="images/game-{a}.png" width="240" height="160" alt="Screenshot of {html.escape(name)}" loading="lazy"><h3 id="{a}">{html.escape(name)}</h3><p class="by">{inline(by)}</p><p>{inline(what)}</p><p class="row">{go}</p></article>'
 
 
 def shots(lines):
@@ -653,6 +653,9 @@ def frame(page, title, desc, body, extra=""):
         t = t.replace('<main id="main">', news + '<main id="main">')
     for k, v in dict(TITLE=html.escape(title), DESC=html.escape(desc), URL=url, SITE=SITE, MENU=menu, FOOT=foot, REPO=REPO, PAGE=page, SLOP=SLOP.format(""), ISEARCH=icon("search"), IDICE=icon("dice"), ITOUR=icon("tour"), IDROP=icon("drop"), IEASY=icon("easy"), ISHARE=icon("share"), ISUN=icon("sun"), EXTRA=extra, OWN="".join(f'<script src="assets/{f}" defer></script>\n' for f in OWN_SCRIPT.get(page, [])), BODY=body).items():
         t = t.replace("{{" + k + "}}", v)
+    # GitHub Pages serves this file for a missing address such as /foo/bar. Relative files would then look under /foo/.
+    if page == "404":
+        t = t.replace("<head>", '<head>\n<script>(()=>{const b=document.createElement("base"),p=location.pathname,r="/fellowship-of-the-slop-toolkit/";b.href=location.protocol==="file:"?location.href.replace(/[^/]*$/,""):p.includes(r)?p.slice(0,p.indexOf(r)+r.length):"/";document.head.insertAdjacentElement("afterbegin",b)})()</script>', 1)
     save(OUT / f"{page}.html", with_csp(t, name=page))
 
 
