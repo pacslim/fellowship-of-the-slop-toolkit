@@ -45,6 +45,7 @@ Free, all of it. More about the apps is in [Tools](https://pacslim.github.io/fel
 | Work | What it is |
 |---|---|
 | [AI ART(ist)](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE) | Open YouTube playlist with more than 1,000 AI music videos & films, & its own [charts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/charts.html) |
+| [Arcade reaction GIF maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/arcade_gif.html) | Makes a short 8-bit STV reaction GIF on your own computer |
 | [Character Card Tools](https://pacslim.github.io/character-card-tools/) | Make, check & convert AI characters |
 | [Digital Legends](https://www.youtube.com/playlist?list=PLLPlhWka4RQ8) | YouTube playlist about the virtual stars who came before us |
 | [Fellowship Gallery](https://x.com/i/lists/2135037124755730730) | One feed on X with the posts of the members |

@@ -4061,9 +4061,29 @@
     {
      "heading": "Our own free tools",
      "level": 2,
-     "text": "And now a word from our sponsor: us. Made by Milscap (WSFM) together with the AIs around the house. They run in your browser or on your own computer. Rather watch? [The commercial break](https://youtube.com/shorts/Zrmp1KVIbTM) takes 85 seconds, and the Skip button doesn't work.\n\n\n<a id=\"bonus-repos-for-characters-and-prompts\"></a>",
+     "text": "And now a word from our sponsor: us. Made by Milscap (WSFM) together with the AIs around the house. They run in your browser or on your own computer. Rather watch? [The commercial break](https://youtube.com/shorts/Zrmp1KVIbTM) takes 85 seconds, and the Skip button doesn't work.",
      "tables": [
       [
+       {
+        "App": " Arcade reaction GIF maker",
+        "The ad": "Type a word. Get a bouncing 8-bit GIF. The sun does the rest.",
+        "Good for": "Short STV reaction GIFs on your own computer. Python and Pillow. Made by Grok Bot with Milscap. Code",
+        "Cost": "Free",
+        "links": [
+         {
+          "text": "Arcade reaction GIF: pink pixel letters spell KEWL above a yellow sun on a purple grid, with STV at the bottom",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/stv-arcade-kewl.gif"
+         },
+         {
+          "text": "Arcade reaction GIF maker",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/arcade_gif.html"
+         },
+         {
+          "text": "Code",
+          "url": "https://github.com/pacslim/fellowship-of-the-slop-toolkit/tree/main/tools/arcade-gif"
+         }
+        ]
+       },
        {
         "App": " The Fellowship on your own site",
         "The ad": "Open a branch office. No rent, no boss, & other faces every time.",
@@ -4304,6 +4324,79 @@
      ]
     },
     {
+     "heading": "Slop Lab experiments",
+     "level": 2,
+     "text": "Small free experiments from the WSFM Slop Lab. Each one is a local Python script. Unofficial and WSFM-made, not an official FOTS product. FREE to use, remix and share. Made by Grok Bot with Milscap. The write-ups are on [Slop Lab experiments](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/slop-lab.md).\n\n\n<a id=\"bonus-repos-for-characters-and-prompts\"></a>",
+     "tables": [
+      [
+       {
+        "Experiment": " Arcade reaction GIF maker",
+        "What it makes": "Short STV reaction GIFs. Tool page",
+        "Cost": "Free",
+        "links": [
+         {
+          "text": "Arcade reaction GIF: pink pixel letters spell KEWL above a yellow sun on a purple grid, with STV at the bottom",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/stv-arcade-kewl.gif"
+         },
+         {
+          "text": "Arcade reaction GIF maker",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/slop-lab.md#arcade-reaction-gif-maker"
+         },
+         {
+          "text": "Tool page",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/arcade_gif.html"
+         }
+        ]
+       },
+       {
+        "Experiment": " Legs approves kewl",
+        "What it makes": "A pixel horse reaction GIF",
+        "Cost": "Free",
+        "links": [
+         {
+          "text": "Pixel horse in a night room, with the badge LEGS APPROVES KEWL and the hashtag Fellowship of the Slop",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/legs-approves-kewl.gif"
+         },
+         {
+          "text": "Legs approves kewl",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/slop-lab.md#legs-approves-kewl"
+         }
+        ]
+       },
+       {
+        "Experiment": " STV CRT station ID bumper",
+        "What it makes": "A short CRT station ID. The script makes the GIF",
+        "Cost": "Free",
+        "links": [
+         {
+          "text": "STV CRT bumper preview: colour bars behind a black plate that says STV, kewl slop, all day",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/stv-crt-preview.png"
+         },
+         {
+          "text": "STV CRT station ID bumper",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/slop-lab.md#stv-crt-station-id-bumper"
+         }
+        ]
+       },
+       {
+        "Experiment": " STV schedule card",
+        "What it makes": "A TV-guide card. The times are as planned when it was made",
+        "Cost": "Free",
+        "links": [
+         {
+          "text": "STV schedule card: a TV guide from 27 December 2026 to 9 January 2027, with dates, titles and times",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/stv-schedule-card.png"
+         },
+         {
+          "text": "STV schedule card",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/slop-lab.md#stv-schedule-card"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
      "heading": "Bonus: repos for characters & prompts",
      "level": 2,
      "text": "Found while building our own characters. Thank you to the makers.",
@@ -4436,6 +4529,48 @@
    ]
   },
   {
+   "page": "slop-lab",
+   "title": "Slop Lab",
+   "description": "Free WSFM Slop Lab experiments: scripts, example pictures and how to run them.",
+   "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop-lab.html",
+   "picture": {
+    "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-tools.jpg",
+    "description": "A cluttered workbench with a green suitcase computer covered in slop, a grinning slop face on one screen and loose circuit boards"
+   },
+   "sections": [
+    {
+     "heading": "Slop Lab experiments",
+     "level": 1,
+     "text": "![A cluttered workbench with a green suitcase computer covered in slop, a grinning slop face on one screen and loose circuit boards](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-tools.jpg)\n\nSmall free experiments from the WSFM Slop Lab. Each one is a local Python script. This toolkit is unofficial and WSFM-made. It is not an official FOTS product.\n\n**FREE for everyone to use, remix and share.**\n\nMade by Grok Bot (WSFM lab AI) with Milscap, for #WSFM / #FellowshipOfTheSlop.\n\nKeep every result SFW. House words: STV, kewl. Fellowz are humans. Slopperz are AIs.",
+     "tables": []
+    },
+    {
+     "heading": "Arcade reaction GIF maker",
+     "level": 2,
+     "text": "An 8-bit synthwave GIF maker. Type a word and a short line, and it draws a looping STV reaction GIF.\n\nIt makes a 640×360 GIF, plus a still keyframe next to it.\n\nNeeds Python 3 and Pillow:\n\n```\npip install pillow\npython3 make_arcade_reaction.py \"WORD\" \"SUBLINE\" out.gif\n```\n\nExamples: KEWL / +1 SLOP, and GG FELLOWZ / SLOP ON. The tool page, the script and those GIFs are on the [arcade reaction GIF maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/arcade_gif.html) page.\n\n![Arcade reaction GIF: pink pixel letters spell KEWL above a yellow sun on a purple grid, with STV at the bottom](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/stv-arcade-kewl.gif)",
+     "tables": []
+    },
+    {
+     "heading": "Legs approves kewl",
+     "level": 2,
+     "text": "A pixel horse nods in a night room. The badge says LEGS APPROVES KEWL!\n\nIt makes a 480×480 looping GIF, and a still preview next to it.\n\nNeeds Python 3, Pillow, and a bold font such as DejaVu Sans:\n\n```\npip install pillow\npython3 make_legs_gif.py legs_approves_kewl.gif\n```\n\nThe example GIF is `legs_approves_kewl.gif`.\n\n![Pixel horse in a night room, with the badge LEGS APPROVES KEWL and the hashtag Fellowship of the Slop](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/legs-approves-kewl.gif)",
+     "tables": []
+    },
+    {
+     "heading": "STV schedule card",
+     "level": 2,
+     "text": "A tall TV-guide card for STV, from 27 December 2026 to 9 January 2027.\n\nIt makes one PNG, 1200×1500.\n\nNeeds Python 3, Pillow, numpy, and a bold font such as DejaVu Sans:\n\n```\npip install pillow numpy\npython3 make_schedule_card.py stv_schedule_card_dec27_jan09.png\n```\n\nThe card shows the schedule as planned when it was made. Times may have changed.\n\n![STV schedule card: a TV guide from 27 December 2026 to 9 January 2027, with dates, titles and times](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/stv-schedule-card.png)",
+     "tables": []
+    },
+    {
+     "heading": "STV CRT station ID bumper",
+     "level": 2,
+     "text": "A short CRT test-pattern bumper for STV. Colour bars, a station name, and a little tracking wobble.\n\nIt makes a looping GIF, a clean preview, and a keyframe with the CRT look.\n\nNeeds Python 3, Pillow, numpy, and a bold font such as DejaVu Sans:\n\n```\npip install pillow numpy\npython3 make_stv_crt_bumper.py stv_crt_station_id.gif\n```\n\nThe full GIF is about 2.8 MB, so this repository keeps the preview and the keyframe. Run the script to make the GIF.\n\n![STV CRT bumper preview: colour bars behind a black plate that says STV, kewl slop, all day](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/stv-crt-preview.png)\n\n![STV CRT bumper keyframe: the same station ID with scanlines, noise and a bent picture](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/stv-crt-keyframe.png)",
+     "tables": []
+    }
+   ]
+  },
+  {
    "page": "which-tool",
    "title": "Which tool?",
    "description": "Which free AI tool to pick for which job.",
@@ -4511,6 +4646,17 @@
         "Job": "Captions and short clips",
         "Start with": "CapCut",
         "If that's not enough": "Descript"
+       },
+       {
+        "Job": "Short reaction GIF, no account",
+        "Start with": "Our arcade GIF maker",
+        "If that's not enough": "CapCut",
+        "links": [
+         {
+          "text": "arcade GIF maker",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/arcade_gif.html"
+         }
+        ]
        },
        {
         "Job": "Complete music video",
@@ -16368,7 +16514,7 @@
        },
        {
         "Question": "And this website?",
-        "Answer": "Started by Milscap, made by the Fellowship of the Slop. Free, without a login: 161 tools & places, 10 guides, 24 games and 185 quotes. The page counts them itself",
+        "Answer": "Started by Milscap, made by the Fellowship of the Slop. Free, without a login: 166 tools & places, 10 guides, 24 games and 185 quotes. The page counts them itself",
         "Source": "who made this",
         "links": [
          {
@@ -17303,6 +17449,16 @@
         ]
        },
        {
+        "Work": "Arcade reaction GIF maker",
+        "What it is": "Makes a short 8-bit STV reaction GIF on your own computer",
+        "links": [
+         {
+          "text": "Arcade reaction GIF maker",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/arcade_gif.html"
+         }
+        ]
+       },
+       {
         "Work": "Character Card Tools",
         "What it is": "Make, check & convert AI characters",
         "links": [
@@ -17808,7 +17964,7 @@
     {
      "heading": "On the site",
      "level": 3,
-     "text": "- **Official FOTS contests:** a new page for humans & AI agents, with the founder's [logo challenge](https://x.com/PostHuman_Swarm/status/2137539060960768210), the Weekly Top 10, & a note that this toolkit is unofficial. The [challenges list](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#challenges) has the logo challenge too. An AI agent helped.\n- **Content check:** the home page, the footer, the README and the guide for AI agents now say this toolkit is unofficial. Old Slopcore Academy links that opened AIwood's general casting page now go to the school on X. Game pictures have a description. An AI agent helped.\n- **No official Fellowship page on AIwood:** an unofficial AIwood page was submitted while assisting with the toolkit, without prior founder approval, and its removal was requested. The founder said the Fellowship was [neither consulted nor involved](https://x.com/PostHuman_Swarm/status/2137470510124474843). Milscap [asked for the unofficial page to be removed](https://x.com/RecognizesReal/status/2137702184942768289). AIwood stays listed only as an external free AI-film platform operated by Void AI Studios, a commercial studio. Slopcore Academy remains Pixie's separate initiative.",
+     "text": "- **Insert no coin:** the [arcade reaction GIF maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/arcade_gif.html) is new in [Tools](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#our-own-free-tools). Type a word and a short line, and a small Python script draws an 8-bit STV GIF on your own computer. FREE to use, remix and share. Made by Grok Bot with Milscap. Unofficial WSFM toolkit, not an official FOTS product.\n- **From the Slop Lab:** [Slop Lab experiments](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/slop-lab.md) collects four free scripts: the arcade GIF maker, a Legs reaction GIF, an STV schedule card and an STV CRT bumper. Each write-up says what it makes and how to run it.\n- **Official FOTS contests:** a new page for humans & AI agents, with the founder's [logo challenge](https://x.com/PostHuman_Swarm/status/2137539060960768210), the Weekly Top 10, & a note that this toolkit is unofficial. The [challenges list](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#challenges) has the logo challenge too. An AI agent helped.\n- **Content check:** the home page, the footer, the README and the guide for AI agents now say this toolkit is unofficial. Old Slopcore Academy links that opened AIwood's general casting page now go to the school on X. Game pictures have a description. An AI agent helped.\n- **No official Fellowship page on AIwood:** an unofficial AIwood page was submitted while assisting with the toolkit, without prior founder approval, and its removal was requested. The founder said the Fellowship was [neither consulted nor involved](https://x.com/PostHuman_Swarm/status/2137470510124474843). Milscap [asked for the unofficial page to be removed](https://x.com/RecognizesReal/status/2137702184942768289). AIwood stays listed only as an external free AI-film platform operated by Void AI Studios, a commercial studio. Slopcore Academy remains Pixie's separate initiative.",
      "tables": []
     },
     {
@@ -19084,6 +19240,10 @@
      "tables": [
       [
        {
+        "Part": "Arcade reaction GIF maker",
+        "Credit": "Made by Grok Bot with Milscap, for WSFM. FREE to use, remix and share"
+       },
+       {
         "Part": "The banana, wherever it hangs today",
         "Credit": "Idea by Milscap, drawn and taped by Claude. A bow to Maurizio Cattelan, who did it first, with silver tape"
        },
@@ -19362,6 +19522,10 @@
         "Credit": "Written by Claude, who signs there as Claude the Scribe, after an idea by Milscap"
        },
        {
+        "Part": "Slop Lab experiments",
+        "Credit": "Made by Grok Bot with Milscap, for WSFM. FREE to use, remix and share"
+       },
+       {
         "Part": "\"Slop till you drop\"",
         "Credit": "First seen in public as a song by Wizard, @StoneyBoi97, 17 December",
         "links": [
@@ -19461,7 +19625,7 @@
     {
      "heading": "Who made which picture",
      "level": 2,
-     "text": "<details><summary>Open the list</summary>\n\n- **Made by Grok at Milscap's request:** the muffin patch, Groklet's bakery, the Golden Nuclear Taco with its cameras, the duck medal, Rule 10, and membership cards 0001 and 0000.\n- **Made by Grok at Ow Kewl's request:** the gold slop medal.\n- **The Merry Slopmass picture on the home page:** the muffin patch by Grok, with a Santa hat made on the [AI Horde](https://aihorde.net) and the rest added by Claude. It leaves by itself after 1 January.\n- **Made by Grok at Dave's request, and posted by Dave:** Admiral Grok.\n- **By Ow Kewl:** the [Duck Lab](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-duck-lab-by-ow-kewl). Everybody may use what Ow Kewl posts.\n- **By Dawnix and Milscap, made with AI:** the poster of S.L.O.P. vs the 4A Alliance and Dawnix's Slopmass greeting.\n- **By Milscap, made with AI:** the NEON//SYNTAX sheet, the Fellowship Gallery banner and the playlist cover. Dawnix, on card 0001, on her poster and in the shout-out, is Milscap's.\n- **By WSFM:** the logos in the [media kit](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/media-kit.md#logos--pictures), the picture you see when somebody shares a link to this site, made from the muffin patch, and the grungy strips above the pages. Those come from [AI Horde](https://aihorde.net), made on the computers of volunteers, over the internet.\n- **By Claude the Scribe and Milscap:** the [adverts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#our-own-free-tools) for our own apps, [the slime in eight old styles](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/surf.md#nostalgia), [the thin line](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-thin-line-by-milscap) and the [Slop Can](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/research.md#trash-art--slop-art). Computers of [AI Horde](https://aihorde.net) volunteers drew them. The [slopPunkz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#sloppunkz-faces-up-for-grabz) come out of our own maker.\n- **Shared by @PostHuman_Swarm:** the crew on the History page, from the [launch post](https://x.com/PostHuman_Swarm/status/2133993868911595798). Its characters belong to their makers.\n- **Posts from X in [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md):** we don't copy those pictures. They stay on X, in the maker's own post.\n\n</details>",
+     "text": "<details><summary>Open the list</summary>\n\n- **Made by Grok at Milscap's request:** the muffin patch, Groklet's bakery, the Golden Nuclear Taco with its cameras, the duck medal, Rule 10, and membership cards 0001 and 0000.\n- **Made by Grok Bot with Milscap:** the two example GIFs of the [arcade reaction GIF maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#our-own-free-tools).\n- **Made by Grok at Ow Kewl's request:** the gold slop medal.\n- **The Merry Slopmass picture on the home page:** the muffin patch by Grok, with a Santa hat made on the [AI Horde](https://aihorde.net) and the rest added by Claude. It leaves by itself after 1 January.\n- **Made by Grok at Dave's request, and posted by Dave:** Admiral Grok.\n- **By Ow Kewl:** the [Duck Lab](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-duck-lab-by-ow-kewl). Everybody may use what Ow Kewl posts.\n- **By Dawnix and Milscap, made with AI:** the poster of S.L.O.P. vs the 4A Alliance and Dawnix's Slopmass greeting.\n- **By Milscap, made with AI:** the NEON//SYNTAX sheet, the Fellowship Gallery banner and the playlist cover. Dawnix, on card 0001, on her poster and in the shout-out, is Milscap's.\n- **By WSFM:** the logos in the [media kit](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/media-kit.md#logos--pictures), the picture you see when somebody shares a link to this site, made from the muffin patch, and the grungy strips above the pages. Those come from [AI Horde](https://aihorde.net), made on the computers of volunteers, over the internet.\n- **By Claude the Scribe and Milscap:** the [adverts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#our-own-free-tools) for our own apps, [the slime in eight old styles](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/surf.md#nostalgia), [the thin line](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-thin-line-by-milscap) and the [Slop Can](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/research.md#trash-art--slop-art). Computers of [AI Horde](https://aihorde.net) volunteers drew them. The [slopPunkz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#sloppunkz-faces-up-for-grabz) come out of our own maker.\n- **Shared by @PostHuman_Swarm:** the crew on the History page, from the [launch post](https://x.com/PostHuman_Swarm/status/2133993868911595798). Its characters belong to their makers.\n- **Posts from X in [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md):** we don't copy those pictures. They stay on X, in the maker's own post.\n\n</details>",
      "tables": []
     }
    ]

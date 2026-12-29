@@ -1,6 +1,6 @@
 # Content and compliance audit, 29 December 2026
 
-Audit of `main` after pull requests #9 and #10. Pull request #11, the Slop Lab arcade GIF maker, was left alone.
+Audit of `main` after pull requests #9 and #10. Pull request #11, the Slop Lab arcade GIF maker, was left alone during the audit. After #11 was merged, this branch took that work in and kept the audit fixes.
 
 Checked: the Markdown pages, the README, the AI Markdown under `docs/ai/`, `docs/llms.txt`, `docs/llms-full.txt`, and the offline kit `docs/fellowship-offline.html`.
 

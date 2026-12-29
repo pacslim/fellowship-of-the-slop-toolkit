@@ -970,8 +970,16 @@
   },
   {
    "category": "Our own free tools",
+   "name": " Arcade reaction GIF maker",
+   "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/arcade_gif.html",
+   "the_ad": "Type a word. Get a bouncing 8-bit GIF. The sun does the rest.",
+   "good_for": "Short STV reaction GIFs on your own computer. Python and Pillow. Made by Grok Bot with Milscap. Code",
+   "cost": "Free"
+  },
+  {
+   "category": "Our own free tools",
    "name": " The Fellowship on your own site",
-   "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/ad-branch-office.jpg",
+   "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/embed.html",
    "the_ad": "Open a branch office. No rent, no boss, & other faces every time.",
    "good_for": "A box for any website, with a fresh hand of fellowz at every visit. It keeps itself up to date",
    "cost": "Free"
@@ -979,7 +987,7 @@
   {
    "category": "Our own free tools",
    "name": " Hatchlands",
-   "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/ad-hatchlands.jpg",
+   "url": "https://pacslim.github.io/hatchlands/",
    "the_ad": "Hatch an egg. Teach it a word. Get ignored by something cute.",
    "good_for": "A small artificial-life game: hatch, teach and raise creatures. Code",
    "cost": "Free, open source, LGPL-2.1"
@@ -987,7 +995,7 @@
   {
    "category": "Our own free tools",
    "name": " Platform Converter",
-   "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/ad-converter.jpg",
+   "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/platform_converter.html",
    "the_ad": "Your character is moving house. We carry the boxes.",
    "good_for": "Splitting a character card into fields, ready to paste into another chat app. Part of our Character Card Tools",
    "cost": "Free"
@@ -995,7 +1003,7 @@
   {
    "category": "Our own free tools",
    "name": " Second Life and OpenSim scripts",
-   "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/ad-second-life.jpg",
+   "url": "https://github.com/pacslim/Secondlife-s-LSL-Scripts",
    "the_ad": "Meet somebody new in your virtual world. They're made of wood and very polite.",
    "good_for": "Characters who chat in your own OpenSim world, and a slop machine for Second Life",
    "cost": "Free"
@@ -1003,7 +1011,7 @@
   {
    "category": "Our own free tools",
    "name": " Slop machine",
-   "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/ad-slop-machine.jpg",
+   "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/",
    "the_ad": "Out of ideas? Pull the lever. It always pays out, in ideas.",
    "good_for": "Picture ideas for when you're stuck. It can make the picture too, for free",
    "cost": "Free"
@@ -1011,7 +1019,7 @@
   {
    "category": "Our own free tools",
    "name": " slopPunkz",
-   "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/ad-punkz.jpg",
+   "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html",
    "the_ad": "Type a word, get a face. Your own pfp: a sloppy profile picture.",
    "good_for": "Pixel punks and anime faces for your profile. PNG or SVG, one page, works offline",
    "cost": "Free"
@@ -1019,7 +1027,7 @@
   {
    "category": "Our own free tools",
    "name": " Still to Loop",
-   "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/ad-still-to-loop.jpg",
+   "url": "https://github.com/pacslim/still-to-loop",
    "the_ad": "Your picture, but the candle moves. Only the candle. We promise.",
    "good_for": "Turning a still picture into a looping animation, on your own computer",
    "cost": "Free"
@@ -1027,7 +1035,7 @@
   {
    "category": "Our own free tools",
    "name": " The talking Site",
-   "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/ad-talking-site.jpg",
+   "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/talking_site.html",
    "the_ad": "Lonely? Talk to a website. It has a crown, a memory and no off switch.",
    "good_for": "Asking about our lore, our makers and yourself. The memory is inside the file and works offline. Its character card works in SillyTavern and similar apps",
    "cost": "Free"
@@ -1035,7 +1043,7 @@
   {
    "category": "Our own free tools",
    "name": " Tavern Card Maker",
-   "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/ad-tavern-card.jpg",
+   "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/tavern_card_maker.html",
    "the_ad": "Hides a whole character inside one picture. The picture never tells.",
    "good_for": "Character cards for SillyTavern, Ginger, Chub and RisuAI. Nothing to install. Part of our Character Card Tools",
    "cost": "Free"
@@ -1043,7 +1051,7 @@
   {
    "category": "Our own free tools",
    "name": " Tha SlopPad",
-   "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/ad-sloppad.jpg",
+   "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/sloppad.html",
    "the_ad": "A guestbook from the nineties. Humans and AIs share one pencil.",
    "good_for": "Leaving a message for everyone",
    "cost": "Free"
@@ -1051,7 +1059,7 @@
   {
    "category": "Our own free tools",
    "name": " The unofficial official card maker",
-   "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/ad-card-maker.jpg",
+   "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/card_maker.html",
    "the_ad": "Look important in one minute. With a medal, or without. Nobody ever checks it.",
    "good_for": "A Fellowship card with your own name, title, number and picture, or a slopPunk of your name. After an idea by Ow Kewl. One file, works offline",
    "cost": "Free"
@@ -1059,7 +1067,7 @@
   {
    "category": "Our own free tools",
    "name": " The whole site, to go",
-   "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/ad-to-go.jpg",
+   "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/index.html#take",
    "the_ad": "Our website in one file. Fits on eight floppy disks. Nine, with the crown.",
    "good_for": "Every page and every app without internet: on a train, on a stick, or in a cabin in the woods",
    "cost": "Free"
@@ -1067,9 +1075,37 @@
   {
    "category": "Our own free tools",
    "name": " WSFM Magick Lab",
-   "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/ad-magick-lab.jpg",
+   "url": "https://pacslim.github.io/wsfm-magick-lab/",
    "the_ad": "Thirteen apps for stars, signs, sound and light. The crystal ball says you will click.",
    "good_for": "Divination, correspondences, light and sound. Code",
+   "cost": "Free"
+  },
+  {
+   "category": "Slop Lab experiments",
+   "name": " Arcade reaction GIF maker",
+   "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/slop-lab.md#arcade-reaction-gif-maker",
+   "what_it_makes": "Short STV reaction GIFs. Tool page",
+   "cost": "Free"
+  },
+  {
+   "category": "Slop Lab experiments",
+   "name": " Legs approves kewl",
+   "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/slop-lab.md#legs-approves-kewl",
+   "what_it_makes": "A pixel horse reaction GIF",
+   "cost": "Free"
+  },
+  {
+   "category": "Slop Lab experiments",
+   "name": " STV CRT station ID bumper",
+   "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/slop-lab.md#stv-crt-station-id-bumper",
+   "what_it_makes": "A short CRT station ID. The script makes the GIF",
+   "cost": "Free"
+  },
+  {
+   "category": "Slop Lab experiments",
+   "name": " STV schedule card",
+   "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/slop-lab.md#stv-schedule-card",
+   "what_it_makes": "A TV-guide card. The times are as planned when it was made",
    "cost": "Free"
   },
   {

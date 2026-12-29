@@ -257,6 +257,7 @@ And now a word from our sponsor: us. Made by Milscap (WSFM) together with the AI
 
 | App | The ad | Good for | Cost |
 |---|---|---|---|
+| ![Arcade reaction GIF: pink pixel letters spell KEWL above a yellow sun on a purple grid, with STV at the bottom](images/stv-arcade-kewl.gif) [Arcade reaction GIF maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/arcade_gif.html) | Type a word. Get a bouncing 8-bit GIF. The sun does the rest. | Short STV reaction GIFs on your own computer. Python and Pillow. Made by Grok Bot with Milscap. [Code](https://github.com/pacslim/fellowship-of-the-slop-toolkit/tree/main/tools/arcade-gif) | Free |
 | ![Branch office: a green slime with a huge grin looks out of a little wooden hut, all alone in the desert](images/ad-branch-office.jpg) [The Fellowship on your own site](https://pacslim.github.io/fellowship-of-the-slop-toolkit/embed.html) | Open a branch office. No rent, no boss, & other faces every time. | A box for any website, with a fresh hand of fellowz at every visit. It keeps itself up to date | Free |
 | ![Hatchlands: four eggs with big eyes and wide grins in the grass](images/ad-hatchlands.jpg) [Hatchlands](https://pacslim.github.io/hatchlands/) | Hatch an egg. Teach it a word. Get ignored by something cute. | A small artificial-life game: hatch, teach and raise creatures. [Code](https://github.com/pacslim/hatchlands) | Free, open source, LGPL-2.1 |
 | ![Platform Converter: a mechanic presses a button on a big green machine that smiles back](images/ad-converter.jpg) [Platform Converter](https://pacslim.github.io/fellowship-of-the-slop-toolkit/platform_converter.html) | Your character is moving house. We carry the boxes. | Splitting a character card into fields, ready to paste into another chat app. Part of our [Character Card Tools](https://github.com/pacslim/character-card-tools) | Free |
@@ -270,6 +271,17 @@ And now a word from our sponsor: us. Made by Milscap (WSFM) together with the AI
 | ![The unofficial official card maker: a slime clerk with glasses grins behind two cards, one without and one with a gold slop medal](images/ad-card-maker.jpg) [The unofficial official card maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/card_maker.html) | Look important in one minute. With a medal, or without. Nobody ever checks it. | A Fellowship card with your own name, title, number and picture, or a slopPunk of your name. After an idea by [Ow Kewl](https://x.com/OwKewl/status/2135375642485268569). One file, works offline | Free |
 | ![The whole site, to go: a slime with a golden crown sits on a full orange suitcase, on the railway tracks](images/ad-to-go.jpg) [The whole site, to go](https://pacslim.github.io/fellowship-of-the-slop-toolkit/index.html#take) | Our website in one file. Fits on eight floppy disks. Nine, with the crown. | Every page and every app without internet: on a train, on a stick, or in a cabin in the woods | Free |
 | ![WSFM Magick Lab: a slime in a lab coat with candles, a potion and a glowing globe](images/ad-magick-lab.jpg) [WSFM Magick Lab](https://pacslim.github.io/wsfm-magick-lab/) | Thirteen apps for stars, signs, sound and light. The crystal ball says you will click. | Divination, correspondences, light and sound. [Code](https://github.com/pacslim/wsfm-magick-lab) | Free |
+
+## Slop Lab experiments
+
+Small free experiments from the WSFM Slop Lab. Each one is a local Python script. Unofficial and WSFM-made, not an official FOTS product. FREE to use, remix and share. Made by Grok Bot with Milscap. The write-ups are on [Slop Lab experiments](SLOP_LAB.md).
+
+| Experiment | What it makes | Cost |
+|---|---|---|
+| ![Arcade reaction GIF: pink pixel letters spell KEWL above a yellow sun on a purple grid, with STV at the bottom](images/stv-arcade-kewl.gif) [Arcade reaction GIF maker](SLOP_LAB.md#arcade-reaction-gif-maker) | Short STV reaction GIFs. [Tool page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/arcade_gif.html) | Free |
+| ![Pixel horse in a night room, with the badge LEGS APPROVES KEWL and the hashtag Fellowship of the Slop](images/legs-approves-kewl.gif) [Legs approves kewl](SLOP_LAB.md#legs-approves-kewl) | A pixel horse reaction GIF | Free |
+| ![STV CRT bumper preview: colour bars behind a black plate that says STV, kewl slop, all day](images/stv-crt-preview.png) [STV CRT station ID bumper](SLOP_LAB.md#stv-crt-station-id-bumper) | A short CRT station ID. The script makes the GIF | Free |
+| ![STV schedule card: a TV guide from 27 December 2026 to 9 January 2027, with dates, titles and times](images/stv-schedule-card.png) [STV schedule card](SLOP_LAB.md#stv-schedule-card) | A TV-guide card. The times are as planned when it was made | Free |
 
 <a id="bonus-repos-for-characters-and-prompts"></a>
 
