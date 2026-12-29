@@ -15,13 +15,13 @@ python3 ../../arcade-gif/make_arcade_reaction.py "WORD" "SUBLINE" out.gif
 
 | File | Words |
 |---|---|
-| `stv-arcade-kewl.gif` | KEWL / +1 SLOP |
-| `stv-arcade-gg.gif` | GG / SLOP ON |
-| `stv-arcade-slop-on.gif` | SLOP ON / FELLOWZ |
-| `stv-arcade-fellowz.gif` | FELLOWZ / KEWL |
-| `stv-arcade-stv.gif` | STV / CH 33 |
-| `stv-arcade-w.gif` | W / SLOP ON |
-| `stv-arcade-lfg.gif` | LFG / KEWL |
-| `stv-arcade-slopperz.gif` | SLOPPERZ / GG |
-| `stv-arcade-plus-one.gif` | +1 SLOP / STV |
-| `stv-arcade-kewl-slop.gif` | KEWL SLOP / ALL DAY |
+| [stv-arcade-kewl.gif](stv-arcade-kewl.gif) | KEWL / +1 SLOP |
+| [stv-arcade-gg.gif](stv-arcade-gg.gif) | GG / SLOP ON |
+| [stv-arcade-slop-on.gif](stv-arcade-slop-on.gif) | SLOP ON / FELLOWZ |
+| [stv-arcade-fellowz.gif](stv-arcade-fellowz.gif) | FELLOWZ / KEWL |
+| [stv-arcade-stv.gif](stv-arcade-stv.gif) | STV / CH 33 |
+| [stv-arcade-w.gif](stv-arcade-w.gif) | W / SLOP ON |
+| [stv-arcade-lfg.gif](stv-arcade-lfg.gif) | LFG / KEWL |
+| [stv-arcade-slopperz.gif](stv-arcade-slopperz.gif) | SLOPPERZ / GG |
+| [stv-arcade-plus-one.gif](stv-arcade-plus-one.gif) | +1 SLOP / STV |
+| [stv-arcade-kewl-slop.gif](stv-arcade-kewl-slop.gif) | KEWL SLOP / ALL DAY |

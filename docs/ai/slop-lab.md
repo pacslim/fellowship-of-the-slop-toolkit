@@ -100,7 +100,18 @@ Open the [STV schedule card maker](https://pacslim.github.io/fellowship-of-the-s
 
 Ten ready-made looping GIFs in the arcade style: KEWL, GG, SLOP ON, FELLOWZ, STV, W, LFG, SLOPPERZ, +1 SLOP and KEWL SLOP.
 
-Each one is 640×360, 24 frames, and under 2 MB. The files are in `tools/slop-lab/reaction-pack/`.
+Each one is 640×360, 24 frames, and under 2 MB. Download them here:
+
+- [KEWL / +1 SLOP](https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop-lab/reaction-pack/stv-arcade-kewl.gif)
+- [GG / SLOP ON](https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop-lab/reaction-pack/stv-arcade-gg.gif)
+- [SLOP ON / FELLOWZ](https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop-lab/reaction-pack/stv-arcade-slop-on.gif)
+- [FELLOWZ / KEWL](https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop-lab/reaction-pack/stv-arcade-fellowz.gif)
+- [STV / CH 33](https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop-lab/reaction-pack/stv-arcade-stv.gif)
+- [W / SLOP ON](https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop-lab/reaction-pack/stv-arcade-w.gif)
+- [LFG / KEWL](https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop-lab/reaction-pack/stv-arcade-lfg.gif)
+- [SLOPPERZ / GG](https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop-lab/reaction-pack/stv-arcade-slopperz.gif)
+- [+1 SLOP / STV](https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop-lab/reaction-pack/stv-arcade-plus-one.gif)
+- [KEWL SLOP / ALL DAY](https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop-lab/reaction-pack/stv-arcade-kewl-slop.gif)
 
 ![Arcade reaction GIF: pixel letters spell SLOP ON above a yellow sun on a purple grid](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/stv-arcade-slop-on.gif)
 
