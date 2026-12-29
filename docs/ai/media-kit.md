@@ -31,7 +31,7 @@ Fellowship of the Slop is an online community of people who make music, films, p
 
 "Slop" is an insult for things made with AI. The dictionary Merriam-Webster chose it as its word of the year 2025. The Fellowship wears it as a badge. Its members share each other's work, have a Top 10 of AI music, run radio stations, lend each other characters and write stories together.
 
-On 19 December 2026 the group chat had 123 members. On 25 December the founder counted "almost 200". Joining is free. So is the group's toolkit, a website with tools, guides, games and a history with sources. It was started by Milscap, and made by the Fellowship.
+On 19 December 2026 the group chat had 123 members. On 25 December the founder counted "almost 200". Joining is free. So is an unofficial toolkit, a website with tools, guides, games and a history with sources. It was started by Milscap, and made with the Fellowship. It does not speak for the Fellowship.
 ```
 
 <details><summary>The short text in Dutch, German, French & Spanish</summary>
@@ -69,11 +69,11 @@ Fellowship of the Slop es una comunidad en línea de personas que hacen música,
 | What is it? | People who make music, films, pictures, games and stories with AI, and help each other. "AI slop" is what others call such work. We took the insult as our name | [launch](https://x.com/PostHuman_Swarm/status/2133993868911595798) |
 | Since when? | 15 December 2026. It began on X, with a chain of character pictures | [the birth](https://x.com/PostHuman_Swarm/status/2132969876943785988) |
 | Who started it? | [@PostHuman_Swarm](https://x.com/PostHuman_Swarm), here called the founder. The first picture was made by rinalin | [the picture](https://x.com/PostHuman_Swarm/status/2132941689887273454) |
-| How many people? | 123 on 19 December, ***"almost 200"*** on 25 December. <sub>[@PostHuman_Swarm](https://x.com/PostHuman_Swarm)</sub> Our own [list](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/fellowz.md) has 203 names today | [19 Dec](https://x.com/PostHuman_Swarm/status/2134095236573880572), [25 Dec](https://x.com/PostHuman_Swarm/status/2136469517413044618) |
+| How many people? | 123 on 19 December, ***"almost 200"*** on 25 December. <sub>[@PostHuman_Swarm](https://x.com/PostHuman_Swarm)</sub> Our own [list](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/fellowz.md) has 201 names today | [19 Dec](https://x.com/PostHuman_Swarm/status/2134095236573880572), [25 Dec](https://x.com/PostHuman_Swarm/status/2136469517413044618) |
 | Where? | A group chat on X, and in public under #FellowshipOfTheSlop. Joining is [free](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/join.md) | [the hashtag](https://x.com/hashtag/FellowshipOfTheSlop) |
 | What do they make? | A Top 10 of AI music, radio, games, shared stories, and films such as the season finale of Tha Trenchez: 37 minutes, by one person | [Top 10](https://x.com/PostHuman_Swarm/status/2134329465413013679), [finale](https://x.com/BGriffinCreator/status/2134095627844030567), [more](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md) |
 | Why? | ***"the talent was always there. the access wasn't."*** <sub>[@PostHuman_Swarm](https://x.com/PostHuman_Swarm)</sub> | [post](https://x.com/PostHuman_Swarm/status/2136611071754653757) |
-| And this website? | Started by Milscap, made by the Fellowship of the Slop. Free, without a login: 166 tools & places, 10 guides, 24 games and 185 quotes. The page counts them itself | [who made this](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/who.md) |
+| And this website? | An unofficial toolkit. Started by Milscap, made by the Fellowship of the Slop. It does not speak for the Fellowship. Free, without a login: 166 tools & places, 10 guides, 24 games and 183 quotes. The page counts them itself | [who made this](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/who.md) |
 
 ## Key dates, with proof
 
@@ -155,7 +155,7 @@ Put them on your page with YouTube's own share button. Would you like to broadca
 
 ## Quotes
 
-Said in public, word for word. There are [185 of them](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/quotes.md).
+Said in public, word for word. There are [183 of them](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/quotes.md).
 
 | Who | What they said | Where |
 |---|---|---|
@@ -196,7 +196,7 @@ Picture: [name of the maker], via the Fellowship of the Slop
 For the website:
 
 ```text
-Started by Milscap, made by the Fellowship of the Slop
+Started by Milscap, made by the Fellowship of the Slop. This toolkit is unofficial. It does not speak for the Fellowship.
 ```
 
 **Did you publish something?** [Show us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html), & it goes in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md) with your name on it. The Site will frame it. Twice.

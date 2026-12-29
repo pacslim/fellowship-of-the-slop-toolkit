@@ -329,7 +329,7 @@ footer{padding-bottom:0}footer::after{content:"";display:block;height:40px;clip-
 .ten summary:hover{background:var(--slime);color:var(--on-slime)}.ten b{font:1.12em/1 var(--head);text-transform:uppercase;margin-left:.2em}
 .ten div{position:absolute;right:0;top:calc(100% + .55rem);width:min(19rem,82vw);padding:.8rem 1rem;background:var(--panel);border:2px solid var(--slime);border-radius:16px 4px 16px 16px;box-shadow:0 8px 30px #0009}.ten p{margin:0 0 .5rem;font-weight:700}
 #tour{position:fixed;left:clamp(.6rem,2vw,1.4rem);bottom:clamp(.6rem,2vw,1.4rem);z-index:14;width:min(23rem,calc(100vw - 1.2rem));max-height:72vh;overflow:auto;padding:.7rem 1rem 1rem;background:var(--panel);border:2px solid var(--slime);border-radius:16px;box-shadow:0 10px 40px #000a}
-#tour p{margin:.5rem 0}#tour h2{font:1.55rem/1.1 var(--head);color:var(--slime);margin:.3rem 0}#tour h2:focus{outline:0}
+#tour p{margin:.5rem 0}#tour h2{font:1.55rem/1.1 var(--head);color:var(--slime);margin:.3rem 0}#tour h2:focus{outline:3px solid var(--slime);outline-offset:3px}
 #tour .bar{display:flex;align-items:center;gap:.7rem;margin:0}#tour .bar button{margin-left:auto;padding:.15rem .7rem;font-size:.95rem}#tour .row{margin:.8rem 0 0}
 #tour .praise{color:var(--slime);font-weight:700}.praise:empty{display:none}#tour img{float:right;width:6.5rem;margin:0 0 .4rem .8rem}
 .dots{display:flex;gap:.3rem}.dots i{width:.65rem;height:.65rem;border-radius:50%;border:2px solid var(--line)}.dots .now{border-color:var(--slime)}.dots .on{background:var(--slime);border-color:var(--slime)}
