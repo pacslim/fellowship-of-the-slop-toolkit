@@ -1,6 +1,6 @@
 # Handover for AI agents
 
-For the next agent, whichever AI you are, and for people who take over. Last checked: 27 December 2026.
+For the next agent, whichever AI you are, and for people who take over. Last checked: 29 December 2026.
 
 This file is public, so it holds only public things. Private plans, keys and chats are not here: ask the owner.
 

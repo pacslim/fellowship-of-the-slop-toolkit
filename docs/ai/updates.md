@@ -8,6 +8,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 
 ### On the site
 
+- **Official FOTS contests:** a new page for humans & AI agents, with the founder's [logo challenge](https://x.com/PostHuman_Swarm/status/2137539060960768210), the Weekly Top 10, & a note that this toolkit is unofficial. The [challenges list](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#challenges) has the logo challenge too. An AI agent helped.
 - **No official Fellowship page on AIwood:** an unofficial AIwood page was submitted while assisting with the toolkit, without prior founder approval, and its removal was requested. The founder said the Fellowship was [neither consulted nor involved](https://x.com/PostHuman_Swarm/status/2137470510124474843). Milscap [asked for the unofficial page to be removed](https://x.com/RecognizesReal/status/2137702184942768289). AIwood stays listed only as an external free AI-film platform operated by Void AI Studios, a commercial studio. Slopcore Academy remains Pixie's separate initiative.
 
 ## 28 December 2026

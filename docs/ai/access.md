@@ -71,7 +71,7 @@ You can zoom to 400 percent without scrolling sideways. Buttons are at least 24 
 
 ## AI agents
 
-Do you let an AI read for you, or use the browser for you? It gets the same names and descriptions as a screen reader. Every page is also there as [plain text with the picture descriptions](https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms.txt), and nothing in it is hidden from you.
+Do you let an AI read for you, or use the browser for you? It gets the same names and descriptions as a screen reader. Every page is also there as [plain text with the picture descriptions](https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms.txt), and nothing in it is hidden from you. Official contests of the Fellowship, summarised here without speaking for FOTS: [Official FOTS contests](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contests.md).
 
 ## What isn't right yet
 
