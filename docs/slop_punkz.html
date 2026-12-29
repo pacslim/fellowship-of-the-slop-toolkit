@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-EkYWGUbnOO+Xv2UNly/vb5lEOs5WNzRUwz64ZhCYEWU=' 'sha256-GT45l5Ihfh8YHbMihYK+vz+KY08NXp1itgUzokXGsCY=' 'sha256-c/7wSePoJ2XPcG0Ott5tA5h63ptuoIeHQqjjmU1jbfQ=' 'sha256-l6VJC27d18p5avw5lqR0HYO9bCcxtU404KG37agscao='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; media-src 'self' data: blob:; connect-src 'self' https://aihorde.net https://a223539ccf6caa2d76459c9727d276e6.r2.cloudflarestorage.com https://raw.githubusercontent.com https://api.github.com https://slop-counter.pacslim.workers.dev; frame-src 'self' https://www.youtube-nocookie.com https://platform.twitter.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-5LXgxjw51aIMg+Mb3/8Nfm7dOpIcRhDVatIfIe8Ez2Q=' 'sha256-GT45l5Ihfh8YHbMihYK+vz+KY08NXp1itgUzokXGsCY=' 'sha256-c/7wSePoJ2XPcG0Ott5tA5h63ptuoIeHQqjjmU1jbfQ=' 'sha256-l6VJC27d18p5avw5lqR0HYO9bCcxtU404KG37agscao='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; media-src 'self' data: blob:; connect-src 'self' https://aihorde.net https://a223539ccf6caa2d76459c9727d276e6.r2.cloudflarestorage.com https://raw.githubusercontent.com https://api.github.com https://slop-counter.pacslim.workers.dev; frame-src 'self' https://www.youtube-nocookie.com https://platform.twitter.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>slopPunkz maker</title>
@@ -101,7 +101,7 @@ canvas { display:block; width:100%; height:auto; border-radius:10px; }
       <div><label for="frame">Shape</label><select id="frame"><option value="none">Square</option><option value="circle">Circle</option><option value="rounded">Rounded</option></select></div>
     </div>
     <label class="tick"><input type="checkbox" id="alpha"> No background</label>
-    <div><button class="primary" id="png">Save the picture</button><button id="svg">Save as SVG</button><button id="link">Copy the link</button><button id="share">Share</button><a class="btn" id="claim" target="_blank" rel="noopener">Claim it</a></div>
+    <div><button class="primary" id="png">Save the picture</button><button id="svg">Save as SVG</button><button id="link">Copy the link</button><button id="share">Share</button><a class="btn" id="claim" target="_blank" rel="noopener noreferrer">Claim it</a></div>
     <p class="status" id="status" role="status"></p>
     <div id="shareplace"></div>
   </section>
@@ -244,12 +244,12 @@ function sharePanel(thing) {
   const PASTE = 'Picture copied. Paste it in your post with Ctrl+V, or Cmd+V on a Mac.', SAVE = 'This browser cannot copy pictures. Save the picture and add it to your post yourself.';
   text.value = shareText(thing, last); at('[data-s=send]').hidden = !can; said.textContent = note || '';
   for (const [name, link] of Object.entries(file ? PEOPLE : { ...PEOPLE, ...PAGES_ONLY })) {
-    const a = document.createElement('a'); a.className = 'btn'; a.textContent = name; a.target = '_blank'; a.rel = 'noopener'; a.href = link(text.value, url);
+    const a = document.createElement('a'); a.className = 'btn'; a.textContent = name; a.target = '_blank'; a.rel = 'noopener noreferrer'; a.href = link(text.value, url);
     // a link cannot carry a picture, so it is copied first
     a.onclick = async e => {
       a.href = link(text.value, url);
       if (!file || copied) return;
-      e.preventDefault(); const ok = await copyPicture(), w = name === 'E-mail' ? (location.href = a.href) : open(a.href, '_blank');
+      e.preventDefault(); const ok = await copyPicture(), w = name === 'E-mail' ? (location.href = a.href) : open(a.href, '_blank', 'noopener,noreferrer');
       if (w?.opener) w.opener = null;
       copied = true; said.textContent = (ok ? PASTE : SAVE) + (w ? '' : ` Now press ${name} again.`);
     };

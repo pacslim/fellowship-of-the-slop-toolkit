@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-0VgESZ7Rf9ZP1z45efeaOsjqt/rB+TLeqHhR3fzOfZw=' 'sha256-BdHhwexAFfXWABOEdtfKKuXDWe6BO66Z7pGLnQjmxZQ=' 'sha256-GT45l5Ihfh8YHbMihYK+vz+KY08NXp1itgUzokXGsCY=' 'sha256-c/7wSePoJ2XPcG0Ott5tA5h63ptuoIeHQqjjmU1jbfQ='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; media-src 'self' data: blob:; connect-src 'self' https://aihorde.net https://a223539ccf6caa2d76459c9727d276e6.r2.cloudflarestorage.com https://raw.githubusercontent.com https://api.github.com https://slop-counter.pacslim.workers.dev; frame-src 'self' https://www.youtube-nocookie.com https://platform.twitter.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-BdHhwexAFfXWABOEdtfKKuXDWe6BO66Z7pGLnQjmxZQ=' 'sha256-GT45l5Ihfh8YHbMihYK+vz+KY08NXp1itgUzokXGsCY=' 'sha256-c/7wSePoJ2XPcG0Ott5tA5h63ptuoIeHQqjjmU1jbfQ=' 'sha256-ztYzrDrmA/DdaKP9sKisA3A53oZ0oHfZZpOc+uFA5eY='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; media-src 'self' data: blob:; connect-src 'self' https://aihorde.net https://a223539ccf6caa2d76459c9727d276e6.r2.cloudflarestorage.com https://raw.githubusercontent.com https://api.github.com https://slop-counter.pacslim.workers.dev; frame-src 'self' https://www.youtube-nocookie.com https://platform.twitter.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Fellowship on your own site</title>
@@ -278,7 +278,7 @@ const shuffle = l => { for (let i = l.length; i > 1;) { const j = Math.random() 
 if (self !== top) { root.dataset.framed = ''; document.head.append(el('base', '', { target: '_blank' })) }
 
 const face = m => {
-  if (m.face) return el('img', '', { src: SITE + m.face, alt: '', className: 'mug' });
+  if (m.face) return el('img', '', { src: m.face.startsWith('data:') ? m.face : SITE + m.face, alt: '', className: 'mug' });
   const c = el('canvas', '', { width: PUNKZ.N, height: PUNKZ.N }), g = c.getContext('2d'); c.setAttribute('aria-hidden', true);
   PUNKZ.faceOf(m.name, 'fellow').forEach((colour, i) => { g.fillStyle = colour; g.fillRect(i % PUNKZ.N, i / PUNKZ.N | 0, 1, 1) });
   return c;

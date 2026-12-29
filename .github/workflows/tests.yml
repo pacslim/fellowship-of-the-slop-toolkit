@@ -1,0 +1,16 @@
+# On every pull request, and on main: build the site and run every check. This workflow only reads.
+name: Test the site
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+concurrency: tests
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 tests/run.py
