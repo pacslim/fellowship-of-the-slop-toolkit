@@ -970,6 +970,14 @@
   },
   {
    "category": "Our own free tools",
+   "name": " Arcade reaction GIF maker",
+   "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/stv-arcade-kewl.gif",
+   "the_ad": "Type a word. Get a bouncing 8-bit GIF. The sun does the rest.",
+   "good_for": "Short STV reaction GIFs on your own computer. Python and Pillow. Made by Grok Bot with Milscap. Code",
+   "cost": "Free"
+  },
+  {
+   "category": "Our own free tools",
    "name": " The Fellowship on your own site",
    "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/ad-branch-office.jpg",
    "the_ad": "Open a branch office. No rent, no boss, & other faces every time.",

@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-GT45l5Ihfh8YHbMihYK+vz+KY08NXp1itgUzokXGsCY='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; media-src 'self' data: blob:; connect-src 'self' https://aihorde.net https://a223539ccf6caa2d76459c9727d276e6.r2.cloudflarestorage.com https://raw.githubusercontent.com https://api.github.com https://slop-counter.pacslim.workers.dev; frame-src 'self' https://www.youtube-nocookie.com https://platform.twitter.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arcade reaction GIF maker</title>
+<meta name="description" content="Make a free 8-bit STV reaction GIF on your own computer. Type a word and a short line. Python and Pillow. Unofficial WSFM toolkit.">
+<style>
+/* Colours, letters and easy access, for the site and the tools. build_site.py puts this file in style.css and in every tool */
+@font-face{font-family:Wet;src:url(assets/wetpaint.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Atkinson;src:url(assets/atkinson-400.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Atkinson;src:url(assets/atkinson-700.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:OpenDyslexic;src:url(assets/opendyslexic-400.woff2) format("woff2");font-display:swap}
+@font-face{font-family:OpenDyslexic;src:url(assets/opendyslexic-700.woff2) format("woff2");font-weight:700;font-display:swap}
+/* goo is the colour of the slop, pop the lamps, night and edge the dark machines. They stay the same in light. mark is the marker stripe behind a quote */
+:root{color-scheme:dark;--mark:#3a4226;--bg:#17101f;--panel:#221730;--line:#443055;--ink:#f4eefb;--soft:#c3b4d3;--slime:#b8f53d;--on-slime:#17101f;--link:#ff8fdb;--code:#120c19;--goo:#b8f53d;--goo2:#93c926;--pop:#ff8fdb;--pop2:#a0156f;--night:#120c19;--edge:#443055;--chalk:#c3b4d3;--ok:#6fcf93;--warn:#ff8a65;--text:Atkinson,system-ui,sans-serif;--head:Wet,Atkinson,sans-serif}
+:root[data-theme=light]{color-scheme:light;--mark:#dff5a3;--bg:#f8f4fc;--panel:#fff;--line:#d9cce6;--ink:#1d1328;--soft:#5b4c6b;--slime:#4a7300;--on-slime:#fff;--link:#a0156f;--code:#efe7f6;--ok:#2f7a4a;--warn:#b2401f}
+:root[data-color=gold]{--mark:#3f3315;--bg:#0b0a08;--panel:#17140d;--line:#4d3f1e;--ink:#fbf5e6;--soft:#cdbf9c;--slime:#f5c542;--on-slime:#14100a;--link:#ffe3a1;--code:#050403;--goo:#f5c542;--goo2:#c4921a;--pop:#fff3cf;--pop2:#8f6400;--night:#0b0a08;--edge:#5a4a1f;--chalk:#cdbf9c}
+:root[data-color=gold][data-theme=light]{--mark:#fbe6a2;--bg:#fbf7ec;--panel:#fff;--line:#e0d3ae;--ink:#1a1508;--soft:#5c5135;--slime:#755300;--on-slime:#fff;--link:#8a3c00;--code:#f3ead2}
+:root[data-color=neon]{--mark:#461d48;--bg:#12061f;--panel:#1f0d33;--line:#4f2a78;--ink:#fdf0ff;--soft:#cfb6e4;--slime:#ff6fd8;--on-slime:#1c0628;--link:#a9b8ff;--code:#0b0314;--goo:#ff5fd2;--goo2:#cf36a4;--pop:#8fe9ff;--pop2:#2f6fb8;--night:#12061f;--edge:#5a2f86;--chalk:#cfb6e4}
+:root[data-color=neon][data-theme=light]{--mark:#ffd3f1;--bg:#fdf3fc;--panel:#fff;--line:#ecc9e8;--ink:#260d33;--soft:#66456f;--slime:#a3127f;--on-slime:#fff;--link:#5b2bb5;--code:#f8e3f5}
+/* what a visitor picks under Easy access. Rules for one page part are in style.css */
+[data-calm]{--head:var(--text);scroll-behavior:auto}[data-calm] h1{font-weight:700}
+[data-calm] :is(*,::before,::after){transition:none!important;animation:none!important}
+[data-letters]{--text:OpenDyslexic,Atkinson,sans-serif;--head:var(--text)}/* this typeface is very wide, so it gets a bit tighter */[data-letters] body{line-height:1.8}[data-letters] :is(body,h1,h2,h3,.brand){letter-spacing:-.07em;word-spacing:-.3em}
+[data-size="1"]{font-size:118.75%}[data-size="2"]{font-size:143.75%}
+[data-space] body{line-height:2;letter-spacing:.06em;word-spacing:.18em}[data-space][data-letters] :is(body,h1,h2,h3,.brand){letter-spacing:0;word-spacing:-.05em}
+:root[data-strong]{--bg:#000;--panel:#000;--line:#fff;--ink:#fff;--soft:#fff;--link:#ff0;--on-slime:#000;--code:#000;--night:#000;--edge:#fff;--chalk:#fff}
+:root[data-strong][data-theme=light]{--bg:#fff;--panel:#fff;--line:#000;--ink:#000;--soft:#000;--slime:#000;--link:#00c;--on-slime:#fff;--code:#fff}
+[data-strong] a:not(.btn){text-decoration:underline!important}
+</style>
+<script>for(const k of['theme','color','calm','letters','size','space','strong','ruler','keys']){let v;try{v=localStorage[k]}catch{}v??=k==='strong'&&matchMedia('(prefers-contrast:more)').matches?'1':'';if(v)document.documentElement.dataset[k]=v}</script>
+<style>
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font:1rem/1.55 var(--text); overflow-wrap:break-word; }
+header, main { max-width:46rem; margin:auto; padding:16px; }
+h1 { margin:0 0 8px; font:400 clamp(1.8rem,6vw,2.6rem)/1.1 var(--head); color:var(--slime); }
+h2 { margin:28px 0 8px; font-size:1.25rem; }
+p { margin:8px 0 0; } a { color:var(--link); }
+.sub { color:var(--soft); }
+.gifs { display:grid; gap:16px; margin-top:16px; }
+.gifs figure { margin:0; }
+.gifs img { width:100%; height:auto; image-rendering:pixelated; border-radius:12px; display:block; background:#0c081c; }
+.gifs figcaption { margin-top:6px; color:var(--soft); font-size:.95rem; }
+pre { overflow:auto; padding:12px 14px; border:1px solid var(--line); border-radius:12px; background:var(--panel); }
+code { font-size:.95rem; }
+.btn { display:inline-block; margin:12px 8px 0 0; padding:9px 15px; border-radius:10px; border:2px solid var(--line); background:var(--panel); color:var(--ink); font:700 1rem/1.3 var(--text); text-decoration:none; }
+.main-btn { background:var(--slime); border-color:var(--slime); color:var(--on-slime); }
+</style>
+</head>
+<body>
+<header>
+  <p class="sub"><a href="tools.html#our-own-free-tools">Tools</a> · unofficial WSFM toolkit</p>
+  <h1>Arcade reaction GIF maker</h1>
+  <p>Type a word and a short line. A small Python script draws a looping 8-bit STV GIF on your own computer. No account, no bill.</p>
+  <p><b>FREE for everyone to use, remix and share.</b></p>
+</header>
+<main>
+  <div class="gifs">
+    <figure>
+      <img src="images/stv-arcade-kewl.gif" width="640" height="360" alt="Pink pixel letters spell KEWL above a yellow sun on a purple grid, with STV at the bottom">
+      <figcaption>KEWL / +1 SLOP</figcaption>
+    </figure>
+    <figure>
+      <img src="images/stv-arcade-gg.gif" width="640" height="360" alt="Pink pixel letters spell GG FELLOWZ above a yellow sun on a purple grid, with STV at the bottom">
+      <figcaption>GG FELLOWZ / SLOP ON</figcaption>
+    </figure>
+  </div>
+
+  <h2>Install</h2>
+  <p>You need Python 3 and Pillow:</p>
+  <pre><code>pip install pillow</code></pre>
+
+  <h2>Use</h2>
+  <pre><code>python3 make_arcade_reaction.py "WORD" "SUBLINE" out.gif</code></pre>
+  <p>Keep the words short, and keep it SFW. Fellowz are humans. Slopperz are AIs.</p>
+
+  <h2>Examples</h2>
+  <pre><code>python3 make_arcade_reaction.py "KEWL" "+1 SLOP" stv_arcade_kewl.gif
+python3 make_arcade_reaction.py "GG FELLOWZ" "SLOP ON" stv_arcade_gg.gif</code></pre>
+
+  <p>
+    <a class="btn main-btn" href="arcade-gif/make_arcade_reaction.py" download>Download the script</a>
+    <a class="btn" href="https://github.com/pacslim/fellowship-of-the-slop-toolkit/tree/main/tools/arcade-gif">Files on GitHub</a>
+  </p>
+  <p class="sub">Made by Grok Bot (WSFM lab AI) with Milscap, for #WSFM / #FellowshipOfTheSlop. This toolkit is unofficial and WSFM-made. It is not an official FOTS product.</p>
+</main>
+<footer style="max-width:60rem;margin:2rem auto;padding:0 1rem;font-size:.9rem;color:var(--soft)">This page is experimental. <span data-sorry>We, the staff &amp; the volunteers are not responsible for runaway muffins, sudden taco cravings, self-aware AI slop, penguins licking your trophies, or saying "just one more picture" at 3 a.m.</span> We don't guarantee results, or that everything works. Lucky for you, there is a <a style="color:inherit" href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/contributing.html#help--bug-reports">support &amp; bug report section</a> ;-)</footer>
+</body>
+</html>

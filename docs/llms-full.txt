@@ -26,7 +26,7 @@ AI agents, crawlers and other robots are welcome here. Read, index and use it al
 
 ## Data
 
-- [All tools as JSON](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.json): 161 tools and places with category, link, use and cost
+- [All tools as JSON](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.json): 162 tools and places with category, link, use and cost
 - [All pages as JSON](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/toolkit.json): sections, text and tables
 - [Slop machine ideas as JSON](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/slop-machine.json): four lists, pick one of each
 - [Everything in one text file](https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms-full.txt)
@@ -645,6 +645,7 @@ And now a word from our sponsor: us. Made by Milscap (WSFM) together with the AI
 
 | App | The ad | Good for | Cost |
 |---|---|---|---|
+| ![Arcade reaction GIF: pink pixel letters spell KEWL above a yellow sun on a purple grid, with STV at the bottom](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/stv-arcade-kewl.gif) [Arcade reaction GIF maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/arcade_gif.html) | Type a word. Get a bouncing 8-bit GIF. The sun does the rest. | Short STV reaction GIFs on your own computer. Python and Pillow. Made by Grok Bot with Milscap. [Code](https://github.com/pacslim/fellowship-of-the-slop-toolkit/tree/main/tools/arcade-gif) | Free |
 | ![Branch office: a green slime with a huge grin looks out of a little wooden hut, all alone in the desert](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/ad-branch-office.jpg) [The Fellowship on your own site](https://pacslim.github.io/fellowship-of-the-slop-toolkit/embed.html) | Open a branch office. No rent, no boss, & other faces every time. | A box for any website, with a fresh hand of fellowz at every visit. It keeps itself up to date | Free |
 | ![Hatchlands: four eggs with big eyes and wide grins in the grass](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/ad-hatchlands.jpg) [Hatchlands](https://pacslim.github.io/hatchlands/) | Hatch an egg. Teach it a word. Get ignored by something cute. | A small artificial-life game: hatch, teach and raise creatures. [Code](https://github.com/pacslim/hatchlands) | Free, open source, LGPL-2.1 |
 | ![Platform Converter: a mechanic presses a button on a big green machine that smiles back](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/ad-converter.jpg) [Platform Converter](https://pacslim.github.io/fellowship-of-the-slop-toolkit/platform_converter.html) | Your character is moving house. We carry the boxes. | Splitting a character card into fields, ready to paste into another chat app. Part of our [Character Card Tools](https://github.com/pacslim/character-card-tools) | Free |
@@ -701,6 +702,7 @@ A quick guide for people and for AI agents. Links and licence warnings are in [T
 | Same character in every picture | Gemini or Grok with a reference sheet | ComfyUI with a trained character model |
 | Still image turned into video | Google Flow or Kling | Wan 2.2 on your own computer |
 | Captions and short clips | CapCut | Descript |
+| Short reaction GIF, no account | Our [arcade GIF maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/arcade_gif.html) | CapCut |
 | Complete music video | CapCut with your own clips | slopcore toolkit, if you have the budget |
 | Checking your story for contradictions | NotebookLM | Claude |
 | Long coding sessions | Your coding agent with Caveman | A smaller model for simple steps |
@@ -3547,7 +3549,7 @@ Fellowship of the Slop es una comunidad en línea de personas que hacen música,
 | Where? | A group chat on X, and in public under #FellowshipOfTheSlop. Joining is [free](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/join.md) | [the hashtag](https://x.com/hashtag/FellowshipOfTheSlop) |
 | What do they make? | A Top 10 of AI music, radio, games, shared stories, and films such as the season finale of Tha Trenchez: 37 minutes, by one person | [Top 10](https://x.com/PostHuman_Swarm/status/2134329465413013679), [finale](https://x.com/BGriffinCreator/status/2134095627844030567), [more](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md) |
 | Why? | ***"the talent was always there. the access wasn't."*** <sub>[@PostHuman_Swarm](https://x.com/PostHuman_Swarm)</sub> | [post](https://x.com/PostHuman_Swarm/status/2136611071754653757) |
-| And this website? | Started by Milscap, made by the Fellowship of the Slop. Free, without a login: 161 tools & places, 10 guides, 24 games and 185 quotes. The page counts them itself | [who made this](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/who.md) |
+| And this website? | Started by Milscap, made by the Fellowship of the Slop. Free, without a login: 162 tools & places, 10 guides, 24 games and 185 quotes. The page counts them itself | [who made this](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/who.md) |
 
 ## Key dates, with proof
 
@@ -3821,6 +3823,7 @@ Free, all of it. More about the apps is in [Tools](https://pacslim.github.io/fel
 | Work | What it is |
 |---|---|
 | [AI ART(ist)](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE) | Open YouTube playlist with more than 1,000 AI music videos & films, & its own [charts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/charts.html) |
+| [Arcade reaction GIF maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/arcade_gif.html) | Makes a short 8-bit STV reaction GIF on your own computer |
 | [Character Card Tools](https://pacslim.github.io/character-card-tools/) | Make, check & convert AI characters |
 | [Digital Legends](https://www.youtube.com/playlist?list=PLLPlhWka4RQ8) | YouTube playlist about the virtual stars who came before us |
 | [Fellowship Gallery](https://x.com/i/lists/2135037124755730730) | One feed on X with the posts of the members |
@@ -3905,6 +3908,12 @@ Compliments are also accepted. The button opens our guestbook, where everybody c
 ![A yellow rubber duck in a paint bucket, next to a purple ladder. Fresh green and pink paint runs down the walls](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-updates.jpg)
 
 What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE), newest first. Small fixes are in the [list of commits](https://github.com/pacslim/fellowship-of-the-slop-toolkit/commits/main).
+
+## 29 December 2026
+
+### On the site
+
+- **Insert no coin:** the [arcade reaction GIF maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/arcade_gif.html) is new in [Tools](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#our-own-free-tools). Type a word and a short line, and a small Python script draws an 8-bit STV GIF on your own computer. FREE to use, remix and share. Made by Grok Bot with Milscap. Unofficial WSFM toolkit, not an official FOTS product.
 
 ## 28 December 2026
 
@@ -4376,6 +4385,7 @@ On Slopmass Eve Dawnix [wished everybody a merry Slopmass](https://x.com/Recogni
 
 | Part | Credit |
 |---|---|
+| Arcade reaction GIF maker | Made by Grok Bot with Milscap, for WSFM. FREE to use, remix and share |
 | The banana, wherever it hangs today | Idea by Milscap, drawn and taped by Claude. A bow to Maurizio Cattelan, who did it first, with silver tape |
 | Community building on X | [@PostHuman_Swarm](https://x.com/PostHuman_Swarm), see [this post](https://x.com/PostHuman_Swarm/status/2135153297401270761) |
 | Creator toolkit posts in guide 5, promotion network idea | Dawnix, who works with Milscap |
@@ -4445,6 +4455,7 @@ All names and trademarks belong to their owners. Being listed here doesn't mean 
 <details><summary>Open the list</summary>
 
 - **Made by Grok at Milscap's request:** the muffin patch, Groklet's bakery, the Golden Nuclear Taco with its cameras, the duck medal, Rule 10, and membership cards 0001 and 0000.
+- **Made by Grok Bot with Milscap:** the two example GIFs of the [arcade reaction GIF maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#our-own-free-tools).
 - **Made by Grok at Ow Kewl's request:** the gold slop medal.
 - **The Merry Slopmass picture on the home page:** the muffin patch by Grok, with a Santa hat made on the [AI Horde](https://aihorde.net) and the rest added by Claude. It leaves by itself after 1 January.
 - **Made by Grok at Dave's request, and posted by Dave:** Admiral Grok.

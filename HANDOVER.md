@@ -1,6 +1,6 @@
 # Handover for AI agents
 
-For the next agent, whichever AI you are, and for people who take over. Last checked: 27 December 2026.
+For the next agent, whichever AI you are, and for people who take over. Last checked: 29 December 2026.
 
 This file is public, so it holds only public things. Private plans, keys and chats are not here: ask the owner.
 
@@ -75,6 +75,7 @@ Continue only after `ALL PASS`. Commit the sources and `docs` together, push, wa
 | The talking Site | `dataset/memory.md`, `build_memory.py`, `site/assets/talk.js`, `tools/talking_site.html` | Answers from its memory first, and asks AI Horde only when it has to make something up |
 | The box for other websites | `tools/embed.html`, `feed()` and `LANES` in `build_site.py` | Shows `docs/creators.json`, which comes from `FELLOWZ.md`. Other sites have it in a frame, so keep its address and its options |
 | Picture maker | `site/assets/horde.js` | Uses AI Horde volunteers. No key in the code |
+| Arcade reaction GIF maker | `tools/arcade-gif/`, `tools/arcade_gif.html` | Python and Pillow, on your own computer. `pip install pillow`, then `python3 make_arcade_reaction.py "WORD" "SUBLINE" out.gif`. FREE to use, remix and share. Made by Grok Bot with Milscap. Unofficial WSFM toolkit, not an official FOTS product. Keep it SFW. House words: STV, kewl, fellowz, slopperz |
 | Tha SlopPad and the contact form | `site/page-sloppad.html`, `const pad` in `app.js`, issue form 6 | Messages are GitHub issues. `#contact` opens the same form. Close one as "not planned" to hide it, after the owner agrees |
 | Sorting A to Z | `sort_lists.py` | Runs at the start of the build and edits the Markdown files |
 | Vault | `site/page-vault.html`, `site/vault.json` | A puzzle. Never write its answers anywhere |

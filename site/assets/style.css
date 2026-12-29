@@ -73,7 +73,7 @@ pre button{position:sticky;top:4.4rem;z-index:1;display:block;margin:0 0 .8rem a
 table{border-collapse:collapse;width:100%}
 th{text-align:left;color:var(--soft);font-weight:400;border-bottom:2px solid var(--line);padding:.4rem .9rem .4rem 0}
 td{vertical-align:top;border-bottom:1px solid var(--line);padding:.6rem .9rem .6rem 0;overflow-wrap:break-word}
-td:first-child{font-weight:700;min-width:9rem}td img{width:5.5rem;height:5.5rem;object-fit:cover;border-radius:12px;display:block}
+td:first-child{font-weight:700;min-width:9rem}td img{width:5.5rem;height:5.5rem;object-fit:cover;border-radius:12px;display:block}td img[src$=".gif"]{width:11rem;height:auto;max-width:100%;object-fit:contain;background:#0c081c}
 tr:target,h2:target,h3:target{color:var(--slime)}
 
 .filter{position:sticky;top:3.6rem;z-index:3;background:var(--bg);display:flex;flex-wrap:wrap;gap:.7rem 1.4rem;align-items:center;padding:1.3rem 0 .8rem;border-bottom:1px solid var(--line)}
@@ -184,7 +184,7 @@ dialog form{display:flex;gap:.6rem}
 :is(.lists,.ads) b{display:block;color:var(--link);font-size:1.2rem;text-decoration:underline;text-underline-offset:.2em}
 :is(.lists,.ads) a:hover b{text-decoration-thickness:2px}
 .ads{display:grid;grid-template-columns:repeat(auto-fill,minmax(max(min(11.5rem,45%),22%),1fr));gap:1.5rem 1.3rem;list-style:none;padding:0;margin:1rem 0 2.5rem}
-.ads img{aspect-ratio:3/2;object-fit:cover}
+.ads img{aspect-ratio:3/2;object-fit:cover}.ads img[src$=".gif"]{object-fit:contain;background:#0c081c}
 .ads span{font-size:.95rem}
 .doc .shots{max-width:none}.shots p::first-letter{text-transform:uppercase}.shots li,.doc .shots p{margin:0}.shots img{object-fit:contain;background:#17101f;border:1px solid var(--line);margin-bottom:.5rem}.shots img.paper{background:#fff}.shots p{font-size:.95rem;line-height:1.4}.shots .by{color:var(--soft)}.shots p a{display:inline;color:var(--link);text-decoration:underline}
 .faces{display:flex;flex-wrap:wrap;gap:.7rem}.faces img{width:6rem;height:6rem;border-radius:14px}

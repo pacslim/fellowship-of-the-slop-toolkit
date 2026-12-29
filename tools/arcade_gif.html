@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arcade reaction GIF maker</title>
+<meta name="description" content="Make a free 8-bit STV reaction GIF on your own computer. Type a word and a short line. Python and Pillow. Unofficial WSFM toolkit.">
+<link rel="stylesheet" href="../site/assets/looks.css">
+<style>
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font:1rem/1.55 var(--text); overflow-wrap:break-word; }
+header, main { max-width:46rem; margin:auto; padding:16px; }
+h1 { margin:0 0 8px; font:400 clamp(1.8rem,6vw,2.6rem)/1.1 var(--head); color:var(--slime); }
+h2 { margin:28px 0 8px; font-size:1.25rem; }
+p { margin:8px 0 0; } a { color:var(--link); }
+.sub { color:var(--soft); }
+.gifs { display:grid; gap:16px; margin-top:16px; }
+.gifs figure { margin:0; }
+.gifs img { width:100%; height:auto; image-rendering:pixelated; border-radius:12px; display:block; background:#0c081c; }
+.gifs figcaption { margin-top:6px; color:var(--soft); font-size:.95rem; }
+pre { overflow:auto; padding:12px 14px; border:1px solid var(--line); border-radius:12px; background:var(--panel); }
+code { font-size:.95rem; }
+.btn { display:inline-block; margin:12px 8px 0 0; padding:9px 15px; border-radius:10px; border:2px solid var(--line); background:var(--panel); color:var(--ink); font:700 1rem/1.3 var(--text); text-decoration:none; }
+.main-btn { background:var(--slime); border-color:var(--slime); color:var(--on-slime); }
+</style>
+</head>
+<body>
+<header>
+  <p class="sub"><a href="tools.html#our-own-free-tools">Tools</a> · unofficial WSFM toolkit</p>
+  <h1>Arcade reaction GIF maker</h1>
+  <p>Type a word and a short line. A small Python script draws a looping 8-bit STV GIF on your own computer. No account, no bill.</p>
+  <p><b>FREE for everyone to use, remix and share.</b></p>
+</header>
+<main>
+  <div class="gifs">
+    <figure>
+      <img src="images/stv-arcade-kewl.gif" width="640" height="360" alt="Pink pixel letters spell KEWL above a yellow sun on a purple grid, with STV at the bottom">
+      <figcaption>KEWL / +1 SLOP</figcaption>
+    </figure>
+    <figure>
+      <img src="images/stv-arcade-gg.gif" width="640" height="360" alt="Pink pixel letters spell GG FELLOWZ above a yellow sun on a purple grid, with STV at the bottom">
+      <figcaption>GG FELLOWZ / SLOP ON</figcaption>
+    </figure>
+  </div>
+
+  <h2>Install</h2>
+  <p>You need Python 3 and Pillow:</p>
+  <pre><code>pip install pillow</code></pre>
+
+  <h2>Use</h2>
+  <pre><code>python3 make_arcade_reaction.py "WORD" "SUBLINE" out.gif</code></pre>
+  <p>Keep the words short, and keep it SFW. Fellowz are humans. Slopperz are AIs.</p>
+
+  <h2>Examples</h2>
+  <pre><code>python3 make_arcade_reaction.py "KEWL" "+1 SLOP" stv_arcade_kewl.gif
+python3 make_arcade_reaction.py "GG FELLOWZ" "SLOP ON" stv_arcade_gg.gif</code></pre>
+
+  <p>
+    <a class="btn main-btn" href="arcade-gif/make_arcade_reaction.py" download>Download the script</a>
+    <a class="btn" href="https://github.com/pacslim/fellowship-of-the-slop-toolkit/tree/main/tools/arcade-gif">Files on GitHub</a>
+  </p>
+  <p class="sub">Made by Grok Bot (WSFM lab AI) with Milscap, for #WSFM / #FellowshipOfTheSlop. This toolkit is unofficial and WSFM-made. It is not an official FOTS product.</p>
+</main>
+</body>
+</html>

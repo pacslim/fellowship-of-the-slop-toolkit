@@ -17,6 +17,7 @@ A quick guide for people and for AI agents. Links and licence warnings are in [T
 | Same character in every picture | Gemini or Grok with a reference sheet | ComfyUI with a trained character model |
 | Still image turned into video | Google Flow or Kling | Wan 2.2 on your own computer |
 | Captions and short clips | CapCut | Descript |
+| Short reaction GIF, no account | Our [arcade GIF maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/arcade_gif.html) | CapCut |
 | Complete music video | CapCut with your own clips | slopcore toolkit, if you have the budget |
 | Checking your story for contradictions | NotebookLM | Claude |
 | Long coding sessions | Your coding agent with Caveman | A smaller model for simple steps |

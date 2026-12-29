@@ -667,6 +667,8 @@ def main():
     save(OUT / "assets" / "style.css", css["looks.css"] + css["style.css"] + css["card.css"] + css["talk.css"])
     picked = re.search(r"<script>for.*?</script>", (ROOT / "site" / "frame.html").read_text("utf-8"))[0]
     shutil.copytree(ROOT / "images", OUT / "images", dirs_exist_ok=True, copy_function=lambda a, b: save(pathlib.Path(b), pathlib.Path(a).read_bytes()))
+    if (ROOT / "tools" / "arcade-gif").is_dir():  # Python GIF maker: script, examples and README, next to the other tools
+        shutil.copytree(ROOT / "tools" / "arcade-gif", OUT / "arcade-gif", dirs_exist_ok=True, copy_function=lambda a, b: save(pathlib.Path(b), pathlib.Path(a).read_bytes()))
     for md, page, name, desc in PAGES:
         body = render((ROOT / md).read_text("utf-8"), page, index)
         edit = f'<p class="edit"><a href="{REPO}/blob/main/{md}">See this page on GitHub</a></p>'

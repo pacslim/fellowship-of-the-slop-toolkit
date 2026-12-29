@@ -34,6 +34,7 @@ On Slopmass Eve Dawnix [wished everybody a merry Slopmass](https://x.com/Recogni
 
 | Part | Credit |
 |---|---|
+| Arcade reaction GIF maker | Made by Grok Bot with Milscap, for WSFM. FREE to use, remix and share |
 | The banana, wherever it hangs today | Idea by Milscap, drawn and taped by Claude. A bow to Maurizio Cattelan, who did it first, with silver tape |
 | Community building on X | [@PostHuman_Swarm](https://x.com/PostHuman_Swarm), see [this post](https://x.com/PostHuman_Swarm/status/2135153297401270761) |
 | Creator toolkit posts in guide 5, promotion network idea | Dawnix, who works with Milscap |
@@ -103,6 +104,7 @@ All names and trademarks belong to their owners. Being listed here doesn't mean 
 <details><summary>Open the list</summary>
 
 - **Made by Grok at Milscap's request:** the muffin patch, Groklet's bakery, the Golden Nuclear Taco with its cameras, the duck medal, Rule 10, and membership cards 0001 and 0000.
+- **Made by Grok Bot with Milscap:** the two example GIFs of the [arcade reaction GIF maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#our-own-free-tools).
 - **Made by Grok at Ow Kewl's request:** the gold slop medal.
 - **The Merry Slopmass picture on the home page:** the muffin patch by Grok, with a Santa hat made on the [AI Horde](https://aihorde.net) and the rest added by Claude. It leaves by itself after 1 January.
 - **Made by Grok at Dave's request, and posted by Dave:** Admiral Grok.
