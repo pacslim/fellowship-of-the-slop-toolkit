@@ -2,6 +2,12 @@
 
 What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE), newest first. Small fixes are in the [list of commits](https://github.com/pacslim/fellowship-of-the-slop-toolkit/commits/main).
 
+## 29 December 2026
+
+### On the site
+
+- **Official FOTS contests:** a new page for humans & AI agents, with the founder's [logo challenge](https://x.com/PostHuman_Swarm/status/2137539060960768210), the Weekly Top 10, & a note that this toolkit is unofficial. The [challenges list](PROJECTS.md#challenges) has the logo challenge too. An AI agent helped.
+
 ## 28 December 2026
 
 ### In the playlist

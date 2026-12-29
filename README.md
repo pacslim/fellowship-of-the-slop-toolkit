@@ -85,6 +85,7 @@ Missing somebody? [Say who we should know](https://pacslim.github.io/fellowship-
 | [GUIDES.md](GUIDES.md) | Consistent characters, music, video, promotion and AI teamwork |
 | [GAMES.md](GAMES.md) | Games by fellowz, & free ones by others. On the website many of them play right on the page |
 | [PROJECTS.md](PROJECTS.md) | Radio, TV, music and challenges. Several are [open to join](PROJECTS.md#open-to-join) |
+| [CONTESTS.md](CONTESTS.md) | Unofficial summary of official FOTS contests, for humans and AI agents |
 | [SURF.md](SURF.md) | Kewl linkz 2 surf 2: every public link of the Fellowship on one page, plus fun stuff |
 | [COLLABS.md](COLLABS.md) | What members make together, and who is [open for a collab](COLLABS.md#open-for-a-collab) |
 | [LORE.md](LORE.md) | HOME ∞, Admiral Grok, the AI Multiverse, The Sloppening, Fe-Ral and the Great Muffin War |
