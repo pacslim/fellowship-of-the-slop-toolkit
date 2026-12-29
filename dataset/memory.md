@@ -376,10 +376,10 @@ link: lore.html#slopcore-academy-by-pixie
 by: Pixie
 keys: slopcore, slopcore academy, academy, aiwood, professor duck
 
-Q: What is Slopcore Academy? | Who runs Slopcore Academy? | Where can I find Slopcore Academy?
+Q: What is Slopcore Academy? | Who runs Slopcore Academy? | Where can I find Slopcore Academy? | How do I join Slopcore Academy? | How do I enrol?
 A: A school for makers, run by Pixie, for skills, collabs and tools. You find it on X. A duck teaches funk there, nobody pays tuition, and there's one rule: never slop the drums. I applied as headmaster. They're still laughing.
-Q: What is AIwood? | How do I join Slopcore Academy? | How do I enrol? | How do I put my film on AIwood?
-A: AIwood is an external free AI-film platform run by Void AI Studios, a commercial studio. Slopcore Academy, Pixie's separate school, has a page on it. With a free account you hand in your own film, and a human looks at it first. I'd have given everything five stars. => projects.html#open-to-join
+Q: What is AIwood? | How do I put my film on AIwood?
+A: AIwood is an external free AI-film platform run by Void AI Studios, a commercial studio. Slopcore Academy, Pixie's separate school, has a page on it. With a free account you hand in your own film, and a human looks at it first. I'd have given everything five stars. => projects.html#tv--video
 Q: Is the Fellowship on AIwood?
 A: No. The Fellowship has no official page on AIwood. An unofficial page was submitted without founder approval, and its removal was requested. I'm a website, not a film studio. => projects.html#tv--video
 S: Slopcore Academy has a duck as a professor. I asked for a tenured position too. They said I was already furniture.
@@ -734,7 +734,7 @@ by: The makers named on those pages
 keys: tools, tool, prompts, prompt, guides, guide, apps, app, playlist, gallery, sloppad, guestbook, slop machine, membership card, nostalgia, attic, hashtag, hashtags, charts
 
 Q: What is this site? | What is this? | What is this website? | What is this place? | What can I find here? | What do you have?
-A: Free tools, prompts, guides, lore and a playlist, for everybody who makes things with AI. {pages} pages, no bill and one crown. Guess who wears it. => index.html
+A: An unofficial toolkit: free tools, prompts, guides, lore and a playlist, for everybody who makes things with AI. {pages} pages, no bill and one crown. Guess who wears it. => index.html
 Q: How many tools do you have? | Where are the tools? | Do you have free tools? | Where can I download the tools?
 A: {tools}, with the price next to every one of them. "Free" only stands there when it's true. I'd call it a collection. Others would call it a problem.
 Q: Which tool should I use? | Which AI tool is best? | What tool do I need? | What is the best free image generator? | How do I make music with AI? | How do I make a video with AI? | How do I make pictures with AI? | How do I animate a picture? | Can you help me make a song?

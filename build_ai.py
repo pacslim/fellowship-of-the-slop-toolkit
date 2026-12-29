@@ -85,7 +85,7 @@ def main():
     main_pages = ["join", "tools", "which-tool", "prompts", "guides", "projects", "characters"]
     llms = f"""# Fellowship of the Slop: open toolkit
 
-> Free tools, prompts, guides, projects and lore for people who make art, music, video and games with AI. Started by Milscap (WSFM), made by the Fellowship of the Slop, a community on X. For everybody.
+> Free tools, prompts, guides, projects and lore for people who make art, music, video and games with AI. An unofficial toolkit. Started by Milscap (WSFM), made by the Fellowship of the Slop, a community on X. For everybody. It does not speak for the Fellowship.
 
 AI agents, crawlers and other robots are welcome here. Read, index and use it all.{" " + HELLO if HELLO else ""}
 

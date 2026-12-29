@@ -506,7 +506,7 @@ Then somebody calls the roll. Milscap, Dawnix, Pixie, Groklet, CHEX My PULSE, Du
 
 *Lesson 1 is hands. Stills from [our commercial](https://youtube.com/shorts/rC_b8AORmcQ), by Claude the Scribe & Milscap.*
 
-Want to enrol too? [The school on X](https://x.com/SlopcoreAcademy) · [its films](https://voidai.studio/aiwood/@slopcoreacademy) · [hand in yours](https://voidai.studio/aiwood/@slopcoreacademy/join).
+Want to enrol too? [The school on X](https://x.com/SlopcoreAcademy) · [its films](https://voidai.studio/aiwood/@slopcoreacademy).
 
 🖼️ [Reporting for duty](https://x.com/RecognizesReal/status/2136858925710324051) · [The roll call](https://x.com/RecognizesReal/status/2136865184249741415) · [The school song, by Professor Duck](https://x.com/OwKewl/status/2136717419041202344)
 

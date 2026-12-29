@@ -30,7 +30,7 @@ Also known as Pacslim, or Mils if you're in a hurry. ***"Real recognizes real."*
 
 ## What the F is the Fellowship?
 
-People who make things with AI and are kind about it. [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) started it on X in December 2026. Read [how it began](HISTORY.md), the [ten rules](CODE_OF_CONDUCT.md) and [where to find us](CONTRIBUTING.md#where-to-find-us).
+People who make things with AI and are kind about it. [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) started it on X in December 2026. This website is an unofficial toolkit. It does not speak for the Fellowship. Read [how it began](HISTORY.md), the [ten rules](CODE_OF_CONDUCT.md) and [where to find us](CONTRIBUTING.md#where-to-find-us).
 
 ## Who the F pays for this?
 

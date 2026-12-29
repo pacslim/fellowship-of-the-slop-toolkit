@@ -29,7 +29,7 @@ Fellowship of the Slop is an online community of people who make music, films, p
 
 "Slop" is an insult for things made with AI. The dictionary Merriam-Webster chose it as its word of the year 2025. The Fellowship wears it as a badge. Its members share each other's work, have a Top 10 of AI music, run radio stations, lend each other characters and write stories together.
 
-On 19 December 2026 the group chat had 123 members. On 25 December the founder counted "almost 200". Joining is free. So is the group's toolkit, a website with tools, guides, games and a history with sources. It was started by Milscap, and made by the Fellowship.
+On 19 December 2026 the group chat had 123 members. On 25 December the founder counted "almost 200". Joining is free. So is an unofficial toolkit, a website with tools, guides, games and a history with sources. It was started by Milscap, and made with the Fellowship. It does not speak for the Fellowship.
 ```
 
 <details><summary>The short text in Dutch, German, French & Spanish</summary>
