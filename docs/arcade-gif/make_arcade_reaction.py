@@ -64,5 +64,5 @@ for f in range(N):
     for yy in range(0,H*S,8): sd.line((0,yy+7,W*S,yy+7),fill=0)
     frames.append(big)
 frames[0].save(out,save_all=True,append_images=frames[1:],duration=80,loop=0,optimize=True,disposal=1)
-frames[8].convert("RGB").save(out.replace(".gif","_keyframe.png"))
+frames[8].convert("RGB").save(out.rsplit(".",1)[0]+"_keyframe.png")
 print("saved",out)
