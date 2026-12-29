@@ -21,7 +21,7 @@ pip install pillow
 python3 make_arcade_reaction.py "WORD" "SUBLINE" out.gif
 ```
 
-Examples: KEWL / +1 SLOP, and GG FELLOWZ / SLOP ON. The tool page, the script and those GIFs are on the [arcade reaction GIF maker](arcade_gif.html) page.
+Examples: KEWL / +1 SLOP, and GG FELLOWZ / SLOP ON. The tool page, the script and those GIFs are on the [arcade reaction GIF maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/arcade_gif.html) page.
 
 ![Arcade reaction GIF: pink pixel letters spell KEWL above a yellow sun on a purple grid, with STV at the bottom](images/stv-arcade-kewl.gif)
 

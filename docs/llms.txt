@@ -51,6 +51,7 @@ AI agents, crawlers and other robots are welcome here. Read, index and use it al
 
 - [The fellowz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/fellowz.md): Everybody in the Fellowship from A to Z, with what they make and where to say hello.
 - [Slop Lab](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/slop-lab.md): Free WSFM Slop Lab experiments: scripts, example pictures and how to run them.
+- [Contestz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contests.md): Unofficial summary of official FOTS contests, for humans and AI agents.
 - [Games](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/games.md): Games by fellowz and free ones by others. Many of them play right on the page.
 - [Collabs](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/collabs.md): What members make together, and who is open for a collab.
 - [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md): The stories the Fellowship tells in public.

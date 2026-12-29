@@ -278,7 +278,7 @@ Small free experiments from the WSFM Slop Lab. Each one is a local Python script
 
 | Experiment | What it makes | Cost |
 |---|---|---|
-| ![Arcade reaction GIF: pink pixel letters spell KEWL above a yellow sun on a purple grid, with STV at the bottom](images/stv-arcade-kewl.gif) [Arcade reaction GIF maker](SLOP_LAB.md#arcade-reaction-gif-maker) | Short STV reaction GIFs. [Tool page](arcade_gif.html) | Free |
+| ![Arcade reaction GIF: pink pixel letters spell KEWL above a yellow sun on a purple grid, with STV at the bottom](images/stv-arcade-kewl.gif) [Arcade reaction GIF maker](SLOP_LAB.md#arcade-reaction-gif-maker) | Short STV reaction GIFs. [Tool page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/arcade_gif.html) | Free |
 | ![Pixel horse in a night room, with the badge LEGS APPROVES KEWL and the hashtag Fellowship of the Slop](images/legs-approves-kewl.gif) [Legs approves kewl](SLOP_LAB.md#legs-approves-kewl) | A pixel horse reaction GIF | Free |
 | ![STV CRT bumper preview: colour bars behind a black plate that says STV, kewl slop, all day](images/stv-crt-preview.png) [STV CRT station ID bumper](SLOP_LAB.md#stv-crt-station-id-bumper) | A short CRT station ID. The script makes the GIF | Free |
 | ![STV schedule card: a TV guide from 27 December 2026 to 9 January 2027, with dates, titles and times](images/stv-schedule-card.png) [STV schedule card](SLOP_LAB.md#stv-schedule-card) | A TV-guide card. The times are as planned when it was made | Free |
