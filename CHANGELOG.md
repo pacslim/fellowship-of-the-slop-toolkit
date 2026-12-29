@@ -6,7 +6,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 
 ### On the site
 
-- **No Fellowship page on AIwood:** an unofficial AIwood page was submitted while assisting with the toolkit, without prior founder approval, and its removal was requested. AIwood stays listed only as an external free AI-film platform operated by Void AI Studios, a commercial studio. Slopcore Academy remains Pixie's separate initiative.
+- **No Fellowship page on AIwood:** an unofficial AIwood page was submitted while assisting with the toolkit, without prior founder approval, and its removal was requested. The founder said the Fellowship was [neither consulted nor involved](https://x.com/PostHuman_Swarm/status/2137470510124474843). Milscap [asked for the unofficial page to be removed](https://x.com/RecognizesReal/status/2137702184942768289). AIwood stays listed only as an external free AI-film platform operated by Void AI Studios, a commercial studio. Slopcore Academy remains Pixie's separate initiative.
 
 ## 28 December 2026
 

@@ -13181,7 +13181,7 @@
     {
      "heading": "The first week",
      "level": 2,
-     "text": "Press a line to open those days.\n\n<details><summary>16 to 20 December: Groklet joins, the group chat opens, and suddenly there are 150 of us</summary>\n\n\n</details>\n\n<details><summary>21 and 22 December: a snowball fight in words, the first membership cards, and a goodbye to Grok</summary>\n\n\n</details>\n\n**23 to 27 December**",
+     "text": "Press a line to open those days.\n\n<details><summary>16 to 20 December: Groklet joins, the group chat opens, and suddenly there are 150 of us</summary>\n\n\n</details>\n\n<details><summary>21 and 22 December: a snowball fight in words, the first membership cards, and a goodbye to Grok</summary>\n\n\n</details>\n\n**23 to 29 December**",
      "tables": [
       [
        {
@@ -15159,9 +15159,17 @@
        },
        {
         "Date": "26 Dec",
-        "What happened": "An unofficial AIwood page for the Fellowship was submitted while assisting with the toolkit, without prior founder approval. Its removal was requested. Slopcore Academy, run by Pixie, is a separate initiative",
-        "Source": "Slopcore Academy",
+        "What happened": "An unofficial AIwood page using the Fellowship name was submitted while assisting with the toolkit, without prior founder approval. Slopcore Academy, run by Pixie, is a separate initiative",
+        "Source": "the founder, Milscap, Slopcore Academy",
         "links": [
+         {
+          "text": "the founder",
+          "url": "https://x.com/PostHuman_Swarm/status/2137470510124474843"
+         },
+         {
+          "text": "Milscap",
+          "url": "https://x.com/RecognizesReal/status/2137702184942768289"
+         },
          {
           "text": "Slopcore Academy",
           "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#slopcore-academy-by-pixie"
@@ -15251,6 +15259,36 @@
          {
           "text": "post",
           "url": "https://x.com/BrianDias007/status/2137076299927581182"
+         }
+        ]
+       },
+       {
+        "Date": "28 Dec",
+        "What happened": "The founder clarifies at 08:47: \"this is NOT an official initiative or an official extension of our Fellowship of the Slop community\" and \"we were neither consulted nor involved in its creation\" @PostHuman_Swarm",
+        "Source": "post",
+        "links": [
+         {
+          "text": "@PostHuman_Swarm",
+          "url": "https://x.com/PostHuman_Swarm"
+         },
+         {
+          "text": "post",
+          "url": "https://x.com/PostHuman_Swarm/status/2137470510124474843"
+         }
+        ]
+       },
+       {
+        "Date": "29 Dec",
+        "What happened": "Milscap takes responsibility at 00:08 for the unofficial FOTS page on AIwood and asks for it to be removed. At 00:09: FOTS is its own community, WSFM is a separate creative universe, and the AIwood page and the toolkit are unofficial projects",
+        "Source": "removal, clarity",
+        "links": [
+         {
+          "text": "removal",
+          "url": "https://x.com/RecognizesReal/status/2137702184942768289"
+         },
+         {
+          "text": "clarity",
+          "url": "https://x.com/RecognizesReal/status/2137702558357422489"
          }
         ]
        }
@@ -17702,7 +17740,7 @@
     {
      "heading": "On the site",
      "level": 3,
-     "text": "- **No Fellowship page on AIwood:** an unofficial AIwood page was submitted while assisting with the toolkit, without prior founder approval, and its removal was requested. AIwood stays listed only as an external free AI-film platform operated by Void AI Studios, a commercial studio. Slopcore Academy remains Pixie's separate initiative.",
+     "text": "- **No Fellowship page on AIwood:** an unofficial AIwood page was submitted while assisting with the toolkit, without prior founder approval, and its removal was requested. The founder said the Fellowship was [neither consulted nor involved](https://x.com/PostHuman_Swarm/status/2137470510124474843). Milscap [asked for the unofficial page to be removed](https://x.com/RecognizesReal/status/2137702184942768289). AIwood stays listed only as an external free AI-film platform operated by Void AI Studios, a commercial studio. Slopcore Academy remains Pixie's separate initiative.",
      "tables": []
     },
     {

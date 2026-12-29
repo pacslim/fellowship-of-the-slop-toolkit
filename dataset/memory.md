@@ -381,7 +381,7 @@ A: A school for makers, run by Pixie, for skills, collabs and tools. You find it
 Q: What is AIwood? | How do I join Slopcore Academy? | How do I enrol?
 A: AIwood is an external free AI-film platform run by Void AI Studios, a commercial studio. Slopcore Academy, Pixie's separate school, has a page on it. With a free account you hand in your own film, and a human looks at it first. I'd have given everything five stars. => projects.html#open-to-join
 Q: Is the Fellowship on AIwood? | How do I put my film on AIwood? | Where else can I watch STV?
-A: No. The Fellowship has no page on AIwood and no partnership with Void AI Studios. An unofficial page was submitted without founder approval, and its removal was requested. Watch STV on YouTube. I'm a website, not a film studio. => projects.html#tv--video
+A: No. The Fellowship has no official page on AIwood. An unofficial page was submitted without founder approval, and its removal was requested. Watch STV on YouTube. I'm a website, not a film studio. => projects.html#tv--video
 S: Slopcore Academy has a duck as a professor. I asked for a tenured position too. They said I was already furniture.
 
 ## Agents of Masokist
