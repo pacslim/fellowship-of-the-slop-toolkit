@@ -107,10 +107,11 @@ document.querySelector('#make').onclick = () => {
 };
 document.querySelector('#png').onclick = () => {
   draw(0);
-  view.toBlob(blob => {
+  view.toBlob(async blob => {
     if (pngUrl) URL.revokeObjectURL(pngUrl);
     pngUrl = URL.createObjectURL(blob);
-    still.href = pngUrl; still.hidden = false;
+    const head = new Uint8Array(await blob.arrayBuffer());
+    still.href = pngUrl; still.hidden = false; still.dataset.bytes = blob.size; still.dataset.png = head[0] === 0x89 && head[1] === 0x50 && head[2] === 0x4E && head[3] === 0x47 ? '1' : '0';
     status.textContent = 'PNG ready, ' + blob.size + ' bytes.';
   }, 'image/png');
 };

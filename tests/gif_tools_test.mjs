@@ -20,6 +20,12 @@ try {
     const ready = await p.until("!document.querySelector('#save').hidden && document.querySelector('#save').href.startsWith('blob:')");
     const info = ready ? await p.js("({ bytes: +document.querySelector('#save').dataset.bytes, frames: +document.querySelector('#save').dataset.frames, gif: document.querySelector('#save').dataset.gif === '1' })") : null;
     check(label + ' saves a looping GIF', info && info.gif && info.frames > 1 && info.bytes > 0 && info.bytes < 2_000_000, JSON.stringify(info));
+    if (page === 'schedule_card.html') {
+      await p.js("document.querySelector('#png').click()");
+      const pngReady = await p.until("!document.querySelector('#still').hidden && document.querySelector('#still').href.startsWith('blob:') && document.querySelector('#still').dataset.png === '1'");
+      const png = pngReady ? await p.js("({ bytes: +document.querySelector('#still').dataset.bytes, png: document.querySelector('#still').dataset.png === '1' })") : null;
+      check('schedule card saves a PNG', png && png.png && png.bytes > 0, JSON.stringify(png));
+    }
     check(label + ' sends nothing away', !p.asked.some(u => /^https?:/.test(u) && !u.startsWith(p.base)), p.asked.filter(u => /^https?:/.test(u) && !u.startsWith(p.base)).slice(0, 3));
     check(label + ' has no script error', !p.log.length, p.log.slice(0, 2).join(' | '));
   }

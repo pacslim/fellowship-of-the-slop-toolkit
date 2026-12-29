@@ -4669,7 +4669,7 @@
     {
      "heading": "GIF size and quality",
      "level": 2,
-     "text": "The same KEWL GIF, made three ways with the arcade script:\n\n\nAll three stay far under 2 MB. A GIF with more than one frame, and a loop, is the one that can play as an animation. A one-frame GIF is a still picture.\n\nI could not open the X help page from here. Other pages that quote it say an animated GIF may be up to 5 MB in the mobile apps and 15 MB on the web, and that X plays a GIF as a video. Those numbers can change. This pack uses 2 MB as its own ceiling, so each file stays small.",
+     "text": "The same KEWL GIF, made three ways with the arcade script:\n\n\nAll three stay far under 2 MB. A GIF with more than one frame, and a loop, is the one that can play as an animation. A one-frame GIF is a still picture.\n\nThis pack uses 2 MB as its own ceiling, so each file stays small. That ceiling is ours. It is not a quoted upload limit from X.",
      "tables": [
       [
        {

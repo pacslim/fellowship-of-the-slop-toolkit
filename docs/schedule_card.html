@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-GT45l5Ihfh8YHbMihYK+vz+KY08NXp1itgUzokXGsCY=' 'sha256-b6ebVKPU0iLBUKcdPCtWZMvuWZiUw1AVc+OpiGgBJNs=' 'sha256-ferTWtKqrwjrjrHI5VBavRJD78amcy0khTxnCDxoRk4='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; media-src 'self' data: blob:; connect-src 'self' https://aihorde.net https://a223539ccf6caa2d76459c9727d276e6.r2.cloudflarestorage.com https://raw.githubusercontent.com https://api.github.com https://slop-counter.pacslim.workers.dev; frame-src 'self' https://www.youtube-nocookie.com https://platform.twitter.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-GT45l5Ihfh8YHbMihYK+vz+KY08NXp1itgUzokXGsCY=' 'sha256-ferTWtKqrwjrjrHI5VBavRJD78amcy0khTxnCDxoRk4=' 'sha256-sP91H2d29/5VMWyN8Xrh8FuAai6vdWULtYYLabvdBN8='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; media-src 'self' data: blob:; connect-src 'self' https://aihorde.net https://a223539ccf6caa2d76459c9727d276e6.r2.cloudflarestorage.com https://raw.githubusercontent.com https://api.github.com https://slop-counter.pacslim.workers.dev; frame-src 'self' https://www.youtube-nocookie.com https://platform.twitter.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>STV schedule card maker</title>
@@ -201,10 +201,11 @@ document.querySelector('#make').onclick = () => {
 };
 document.querySelector('#png').onclick = () => {
   draw(0);
-  view.toBlob(blob => {
+  view.toBlob(async blob => {
     if (pngUrl) URL.revokeObjectURL(pngUrl);
     pngUrl = URL.createObjectURL(blob);
-    still.href = pngUrl; still.hidden = false;
+    const head = new Uint8Array(await blob.arrayBuffer());
+    still.href = pngUrl; still.hidden = false; still.dataset.bytes = blob.size; still.dataset.png = head[0] === 0x89 && head[1] === 0x50 && head[2] === 0x4E && head[3] === 0x47 ? '1' : '0';
     status.textContent = 'PNG ready, ' + blob.size + ' bytes.';
   }, 'image/png');
 };
