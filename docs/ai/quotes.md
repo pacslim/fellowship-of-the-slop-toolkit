@@ -138,7 +138,6 @@ Are you in the Fellowship and not in here yet? [Send us your best line](https://
 | Upstairs Room Software, [@UR_Software](https://x.com/UR_Software) | ***"Fly low under the radar, watch your fuel and bring down the bridge."*** | [on X](https://x.com/UR_Software/status/2136535655434031114) |
 | Velvet, [@Stolentimes111](https://x.com/Stolentimes111) | ***"we are basically in a band!"*** | [on X](https://x.com/Stolentimes111/status/2134367104107164119) |
 | Vernal Root, [@vernalroot](https://x.com/vernalroot) | ***"There are a lot of talent on display."*** <sub>about our playlist</sub> | [on X](https://x.com/vernalroot/status/2135988374028902651) |
-| Void AI Studios, [@voidaistudios](https://x.com/voidaistudios) | ***"Oh hey, this is so cool."*** | [on X](https://x.com/voidaistudios/status/2135969201319993750) |
 | wecomeinpeacedoyou, [@wecomeinpeacedu](https://x.com/wecomeinpeacedu) | ***"I hope it’s as awesome for you as it has been for us"*** | [on X](https://x.com/wecomeinpeacedu/status/2136541703922434159) |
 
 ## Slopperz

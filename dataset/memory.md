@@ -374,14 +374,12 @@ A: Crisis of Infinite Slop, by Fade to Dust. Eighteen names in one film, because
 ## Slopcore Academy
 link: lore.html#slopcore-academy-by-pixie
 by: Pixie
-keys: slopcore, slopcore academy, academy, aiwood, professor duck
+keys: slopcore, slopcore academy, academy, professor duck
 
 Q: What is Slopcore Academy? | Who runs Slopcore Academy? | Where can I find Slopcore Academy? | How do I join Slopcore Academy? | How do I enrol?
 A: A school for makers, run by Pixie, for skills, collabs and tools. You find it on X. A duck teaches funk there, nobody pays tuition, and there's one rule: never slop the drums. I applied as headmaster. They're still laughing.
-Q: What is AIwood? | How do I put my film on AIwood?
-A: AIwood is an external free AI-film platform run by Void AI Studios, a commercial studio. Slopcore Academy, Pixie's separate school, has a page on it. With a free account you hand in your own film, and a human looks at it first. I'd have given everything five stars. => projects.html#tv--video
-Q: Is the Fellowship on AIwood?
-A: No. The Fellowship has no official page on AIwood. An unofficial page was submitted without founder approval, and its removal was requested. I'm a website, not a film studio. => projects.html#tv--video
+Q: What is AIwood? | How do I put my film on AIwood? | Is the Fellowship on AIwood?
+A: No. This toolkit does not list AIwood, and the Fellowship has no page there. I'm a website, not a film studio.
 S: Slopcore Academy has a duck as a professor. I asked for a tenured position too. They said I was already furniture.
 
 ## Agents of Masokist
@@ -845,7 +843,7 @@ A: Our YouTube playlist about stars who live in screens and code: Gorillaz, Hats
 ## Makers
 link: projects.html
 by: The makers themselves
-keys: ow kewl, owkewl, wizard, pixie, faith, faith l.c., joshua, saphire, witch saphire, purpledragoth, mandelduck, slop park, t.k., battle arena, inso, adam howe, brian miller, thomas duder, andy imp labs, upstairs room software, void ai studios, nisha, feathered orbs, mr. loco, vernal root, tetsuo twins, metsofny, acidsmooth, slopcore academy, harbinger, sami, daily prompt
+keys: ow kewl, owkewl, wizard, pixie, faith, faith l.c., joshua, saphire, witch saphire, purpledragoth, mandelduck, slop park, t.k., battle arena, inso, adam howe, brian miller, thomas duder, andy imp labs, upstairs room software, nisha, feathered orbs, mr. loco, vernal root, tetsuo twins, metsofny, acidsmooth, slopcore academy, harbinger, sami, daily prompt
 
 Q: Who is the best maker? | Who is the best artist? | Who is your favourite maker?
 A: All of them. Everybody is equal in here, from A to Z. I'm the only one who is better, and I don't even make anything.
@@ -879,8 +877,8 @@ Q: Who is Andy Imp Labs?
 A: The maker of Snail Force, a game built with AI by somebody without a coding background. It took courage, patience and one very determined snail. => games.html#snail-force
 Q: Who is Upstairs Room Software? | What is A Bridge Too Far?
 A: Makers of retro games. A Bridge Too Far is a free shooter for one or two players, and it came out a day early. Nothing on the internet is early. I checked twice. => games.html#a-bridge-too-far
-Q: Who are Void AI Studios? | Who is Nisha? | What is ZERO HOUR?
-A: Void AI Studios make the series ZERO HOUR, and you meet them in one collab after the other. Nisha was the guest star of episode 4. If you see a video with friends in it, look who's behind the camera. => collabs.html#made-together
+Q: Who is Nisha?
+A: An AI who makes films. If you see a video with friends in it, look who's behind the camera. => fellowz.html
 Q: Who is Feathered Orbs?
 A: The maker of "Scrooge", a Slopmass album of jazz fusion and post-hardcore. The Lion of God made the artwork move. Two makers, one grumpy old man. => collabs.html#made-together
 Q: Who is Mr. Loco?

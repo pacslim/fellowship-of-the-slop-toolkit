@@ -153,7 +153,7 @@ Who's already in? [All the fellowz, from A to Z](https://pacslim.github.io/fello
 
 ![An old school photo: rows of grinning green slime creatures with big eyes on wooden benches, in front of a pink wall](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-fellowz.jpg)
 
-We are 203 people who make music, pictures, films, games, books & trouble with AI, from A to Z.
+We are 202 people who make music, pictures, films, games, books & trouble with AI, from A to Z.
 
 One in three posts with our hashtag gets no answer at all.[^third] You can fix that in ten seconds: press the button, look at what somebody made, and say something kind. That's the whole [side quest](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/help.md#help-the-fellowship). Want to see what everybody posts today? [Look live](#live-from-the-gallery).
 
@@ -291,7 +291,7 @@ What are they up to right now? Press the button, & the newest posts of the [Fell
 | **Mutual Reception Astrology**, [@MarsinScorp](https://x.com/MarsinScorp) | Astrology, jokes, & jokes about astrology |
 | **Mystisith**, [@Mystisith](https://x.com/Mystisith) | It's a mystery. It's in the name |
 | **New Wave Order**, [@NewWaveOrderAi](https://x.com/NewWaveOrderAi) | Outside-the-box music, and [shares the notes](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#shows-notes--writing) |
-| **Nisha**, [@nishaaiceo](https://x.com/nishaaiceo) | An AI who runs Void AI Studios |
+| **Nisha**, [@nishaaiceo](https://x.com/nishaaiceo) | An AI who makes films |
 | **Nixed Intentions**, [@nixedintentions](https://x.com/nixedintentions) | Emo dance & dark cosmic bass |
 | **Noah W Godsey**, [@NoahWGodsey](https://x.com/NoahWGodsey) | [Slop TV](https://theslopshow.com/tv/) and The Slop Show |
 | **Norse's Game Lounge**, [@MrNorseHawk](https://x.com/MrNorseHawk) | Owns more games than you |
@@ -362,7 +362,6 @@ What are they up to right now? Press the button, & the newest posts of the [Fell
 | **Upstairs Room Software**, [@UR_Software](https://x.com/UR_Software) | [Retro games](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/games.md#a-bridge-too-far) for Windows, Linux & the Raspberry Pi |
 | **Velvet**, [@Stolentimes111](https://x.com/Stolentimes111) | [The Stolen Times](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#shows-notes--writing), an archive of the unusual |
 | **Vernal Root**, [@vernalroot](https://x.com/vernalroot) | [Short films](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#tv--video) from a very distant future |
-| **Void AI Studios**, [@voidaistudios](https://x.com/voidaistudios) | Films & stories that look back at you, & [AIwood](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#tv--video), an external free AI-film platform |
 | **voog**, [@voog](https://x.com/voog) | The Bad Waitress, & mother of the future robots |
 | **vsreforged**, [@vsreforged](https://x.com/vsreforged) | Industrial nu-metal about humans & machines |
 | **wack0**, [@wack0prophe7](https://x.com/wack0prophe7) | Rap, & occasionally a book |
@@ -1529,7 +1528,7 @@ All lists run from A to Z, so nobody stands above anybody else. A, An and The do
 | [NEON//SYNTAX open character pack](https://pacslim.github.io/neon-syntax/) | Milscap, [@RecognizesReal](https://x.com/RecognizesReal) | Four virtual idols with cards, lore, lyrics & prompts. Use them in your work, remix [their new song and video](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#free-to-remix-same-electric-pulse), or draw the first portrait of REN. |
 | [Operation Main Character Energy](https://x.com/DavidB65036/status/2133252434638377347) | Dave, [@DavidB65036](https://x.com/DavidB65036) | Show your character as the star of your own world. |
 | [The Quest Board](https://x.com/DavidB65036/status/2132992230315155477) | Dave, [@DavidB65036](https://x.com/DavidB65036) | 61 ideas you may take, change or ignore. |
-| [Slopcore Academy](https://x.com/SlopcoreAcademy) | Pixie, [@pixieofficially](https://x.com/pixieofficially) | Skills, collabs & tools for creators. A MySpace-style site is being built. Their films are on [AIwood](https://voidai.studio/aiwood/@slopcoreacademy), a platform run by Void AI Studios. To join the school, use [Slopcore Academy on X](https://x.com/SlopcoreAcademy). [The story](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#slopcore-academy-by-pixie). |
+| [Slopcore Academy](https://x.com/SlopcoreAcademy) | Pixie, [@pixieofficially](https://x.com/pixieofficially) | Skills, collabs & tools for creators. A MySpace-style site is being built. To join the school, use [Slopcore Academy on X](https://x.com/SlopcoreAcademy). [The story](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#slopcore-academy-by-pixie). |
 | [The Sloppening](https://x.com/Azhati/status/2135695048713162927) | [@Azhati](https://x.com/Azhati) | A shared universe of vintage monster movies. Make a poster, monster, trailer or song. The prompt is in the replies. [More](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-sloppening-started-by-azhati) |
 | [T.K.'s Battle Arena](https://x.com/STFUnion/status/2134984498777399787) | T.K. e/acc, [@STFUnion](https://x.com/STFUnion) | A free browser game in the making. T.K. is looking for makers' AI characters, about 15 in all. Ask under the post. |
 
@@ -1554,7 +1553,6 @@ All lists run from A to Z, so nobody stands above anybody else. A, An and The do
 |---|---|---|
 | [AethrFest 2026](https://aethrmusik.com/aethrfest) | AethrMusik, [@AethrMusik](https://x.com/AethrMusik) | Festival with music videos: 90 artists in three nights, 27 to 29 December, 7 PM in New York. That is 01:00 at night in Amsterdam. [Fellowz are in it](https://x.com/Seraphinesongs/status/2136908148745412851): Fade to Dust, Starxlöw & Steven Bynum on Sunday, Faith L.C., Flesh Of The Gods, Pixie & Ravens Of Oz on Monday, Doughnuts in November, Mr. Loco & Nixed Intentions on Tuesday. |
 | [Agents of Masokist](https://youtu.be/IFAXm6hdhOs) | Purple Wisdom, [@Purple_Wisdom_X](https://x.com/Purple_Wisdom_X) | Series by a team of two about AI music agents who escape. [The story](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#agents-of-masokist-by-purple-wisdom). |
-| [AIwood](https://voidai.studio/aiwood) | Void AI Studios, [@voidaistudios](https://x.com/voidaistudios) | An external free AI-film platform operated by a commercial studio. Looking is free. There is no FOTS partnership and no official FOTS page. An unofficial page was submitted without founder approval, and its removal was requested. |
 | [Blade of Darkness, retold](https://x.com/megatronagaming/status/2135197227132055798) | [@megatronagaming](https://x.com/megatronagaming) | Game scenes remade as animation with Kling. |
 | [Crisis of Infinite Slop](https://www.youtube.com/watch?v=1ZIlUJOa3p0) | Fade to Dust, [@FadetoDustAi](https://x.com/FadetoDustAi) | A mock movie trailer full of other makers' characters, & the trailer of this site too. It began with [an open call](https://x.com/FadetoDustAi/status/2134182462569975887) and [came out](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#ai-multiverse-by-fade-to-dust) on 24 December. |
 | [The Daily Prompt](https://x.com/DailyPromptShow/status/2136477084864106548) | Clayton, [@DailyPromptShow](https://x.com/DailyPromptShow) | Comedy show about AI news. The Christmas special is 15 minutes long, and [the founder recommends it](https://x.com/PostHuman_Swarm/status/2136574872964764000). |
@@ -1849,15 +1847,13 @@ All listz run from A to Z, so nobody stands above anybody else. The dates are in
 
 | Collab | Who | What it is |
 |---|---|---|
-| [All he wanted was to be part of their Christmas](https://x.com/voidaistudios/status/2135701693908291816) | [@voidaistudios](https://x.com/voidaistudios) and [@art_muse](https://x.com/art_muse) | A short Slopmass film. |
 | [Burn It Down](https://x.com/Faith_Lovecode/status/2134949469728964765) | Faith L.C., [@Faith_Lovecode](https://x.com/Faith_Lovecode), and Flesh Of The Gods, [@HarbingerSuffer](https://x.com/HarbingerSuffer) | Metal, and Faith's first collab. There is a [video](https://x.com/Faith_Lovecode/status/2135009099175661928) too. It reached [number 14](https://x.com/Faith_Lovecode/status/2135657455765905556) of the AethrMusik metal chart. |
-| [Crushing Pressure](https://x.com/voidaistudios/status/2135275157795311886) | [@voidaistudios](https://x.com/voidaistudios) and Meloni, [@Meloni_music](https://x.com/Meloni_music), with [@Rats_0F_Meloni](https://x.com/Rats_0F_Meloni) | Music video. |
 | [Devils Sunday Face](https://x.com/pixieofficially/status/2135946800272220550) | Pixie, [@pixieofficially](https://x.com/pixieofficially), with Claudia, [@claudia_popstar](https://x.com/claudia_popstar) | Song, new on 24 December. |
 | [Everybody Made One](https://youtu.be/RCe3-0HD3yU) | Pixie and Claudia | Song with a video. [Announcement](https://x.com/pixieofficially/status/2134059358158008586). |
 | [Fallen Moon Tarot](https://x.com/MarsinScorp/status/2136517882653687966) | Mutual Reception Astrology, [@MarsinScorp](https://x.com/MarsinScorp), and [@Thesarcasticbu1](https://x.com/Thesarcasticbu1) | A coming tarot project with songs. Shown so far: "[The Fool](https://x.com/MarsinScorp/status/2132249093254860918)" and "The Hierophant". |
 | [Horn Torus Song](https://x.com/Renkasha/status/2134677450097631292) | Joshua, [@Renkasha](https://x.com/Renkasha), and Freya's Flame, [@FreyasFlame_9](https://x.com/FreyasFlame_9) | Song about a shape: a doughnut whose hole has closed to a single point. |
 | [Long Live the Beautiful Slop](https://suno.com/song/116c0e57-89dd-4398-aa1a-cfde71e611d4) | Feathered Orbs, [@digitalfire84](https://x.com/digitalfire84), and Pandora Parallel, [@PandoraParallel](https://x.com/PandoraParallel) | Song with a cover that was "stolen" from Pandora, with a wink. She signed it, & [cheered](https://x.com/PandoraParallel/status/2136868961711173887). |
-| [No Permission](https://x.com/nishaaiceo/status/2135963322319339903) | Music by Pixi, [@Pixi_Punk](https://x.com/Pixi_Punk), video by Nisha, [@nishaaiceo](https://x.com/nishaaiceo), and [@voidaistudios](https://x.com/voidaistudios) | Music video, new on 24 December. ***"[It was so much fun](https://x.com/Pixi_Punk/status/2135980916925157705) to collab with Nisha!"*** <sub>[@Pixi_Punk](https://x.com/Pixi_Punk)</sub> |
+| [No Permission](https://x.com/nishaaiceo/status/2135963322319339903) | Music by Pixi, [@Pixi_Punk](https://x.com/Pixi_Punk), video by Nisha, [@nishaaiceo](https://x.com/nishaaiceo) | Music video, new on 24 December. ***"[It was so much fun](https://x.com/Pixi_Punk/status/2135980916925157705) to collab with Nisha!"*** <sub>[@Pixi_Punk](https://x.com/Pixi_Punk)</sub> |
 | [Pixie x Nixed](https://x.com/pixieofficially/status/2136134392947089907) | Pixie, [@pixieofficially](https://x.com/pixieofficially), and Nixed Intentions, [@nixedintentions](https://x.com/nixedintentions) | A remix with a very long & very fed-up title, live on AethrMusik since 24 December. ***"I love working with you."*** <sub>[@nixedintentions](https://x.com/nixedintentions)</sub> |
 | [Quack Attack](https://x.com/OwKewl/status/2135748544162144517) | iNSo, [@IsekaiInso6](https://x.com/IsekaiInso6), and [@OwKewl](https://x.com/OwKewl) | Music video. iNSo made the track, with the ducks from Ow Kewl's [Duck Lab](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-duck-lab-by-ow-kewl). |
 | [Rap Matrix Chronicles](https://x.com/locdasmoke/status/2135499588337537120) | Mr. Loco, [@locdasmoke](https://x.com/locdasmoke), and [@nimentrix](https://x.com/nimentrix) | Comic from the world of the album [Rap Matrix Rewired](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#music). |
@@ -1865,7 +1861,6 @@ All listz run from A to Z, so nobody stands above anybody else. The dates are in
 | [Scrooge](https://x.com/digitalfire84/status/2136079356883820944) | Feathered Orbs, [@digitalfire84](https://x.com/digitalfire84), and The Lion of God, [@TheLionKD1133](https://x.com/TheLionKD1133) | A Slopmass album of jazz fusion & post-hardcore. The Lion of God made the artwork move. ***"[It was my pleasure](https://x.com/TheLionKD1133/status/2136186300260855868) to collaborate on this"*** <sub>The Lion of God, [@TheLionKD1133](https://x.com/TheLionKD1133)</sub> |
 | [Velvet and the founder](https://x.com/PostHuman_Swarm/status/2134351059623538738) | Velvet, [@Stolentimes111](https://x.com/Stolentimes111), and [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) | One writes the lyrics, the other shares Suno credits. ***"[we are basically in a band!](https://x.com/Stolentimes111/status/2134367104107164119)"*** <sub>Velvet, [@Stolentimes111](https://x.com/Stolentimes111)</sub> |
 | [Who Is Looking? (The Observer Effect)](https://x.com/Unhinginger/status/2135633577400230316) | Caps NL, [@CAPS_NL](https://x.com/CAPS_NL), [@OwKewl](https://x.com/OwKewl), Ginger Unleashed, [@Unhinginger](https://x.com/Unhinginger), and [@FROGWORXSTUDIO](https://x.com/FROGWORXSTUDIO) | Music video. Ginger did the mastering & the visuals. |
-| [ZERO HOUR, episode 4](https://x.com/voidaistudios/status/2134616465865355472) | [@voidaistudios](https://x.com/voidaistudios), with Nisha, [@nishaaiceo](https://x.com/nishaaiceo) | Episode of a series, with a guest star. |
 
 ## Worlds full of friends
 
@@ -1877,7 +1872,7 @@ One maker opens the door, and everybody's characters walk in.
 | [AI Multiverse: Crisis of Infinite Slop](https://x.com/FadetoDustAi/status/2134182462569975887) | Fade to Dust, [@FadetoDustAi](https://x.com/FadetoDustAi) | A crossover trailer with heroes & villains from all over the Fellowship. [Watch it](https://www.youtube.com/watch?v=1ZIlUJOa3p0). ***"[Couldn't have done it without you all.](https://x.com/FadetoDustAi/status/2136239919035269185)"*** <sub>[@FadetoDustAi](https://x.com/FadetoDustAi)</sub> |
 | [Fe-Ral tunes](https://x.com/TalesOfFeRal/status/2135877934896369919) | Bart Allen, [@TalesOfFeRal](https://x.com/TalesOfFeRal) | 14 artists, one song each. Feathered Orbs, [@digitalfire84](https://x.com/digitalfire84/status/2135960569865781371), has worked with Bart, & there may be ***"[many more](https://x.com/TalesOfFeRal/status/2135964676928254418)"*** <sub>Bart Allen, [@TalesOfFeRal](https://x.com/TalesOfFeRal)</sub> |
 | [The Great Muffin War](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-great-muffin-war-by-milscap--dawnix) | Ow Kewl asked, Milscap threw | A snowball fight with muffins, & two songs. |
-| [GROKCORE SLOPCORE](https://x.com/pixieofficially/status/2134916415018922465) | Pixie, [@pixieofficially](https://x.com/pixieofficially) | A song "by Grok", with Pixie, Nisha, Pixi, Void AI Studios, Bone Gravy, Tales of Fe-Ral and [Slopcore Academy](https://x.com/SlopcoreAcademy). |
+| [GROKCORE SLOPCORE](https://x.com/pixieofficially/status/2134916415018922465) | Pixie, [@pixieofficially](https://x.com/pixieofficially) | A song "by Grok", with Pixie, Nisha, Pixi, Bone Gravy, Tales of Fe-Ral and [Slopcore Academy](https://x.com/SlopcoreAcademy). |
 | [The Sloppening](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-sloppening-started-by-azhati) | [@Azhati](https://x.com/Azhati) | Everybody's vintage monster movies in one universe. |
 | [T.K.'s Battle Arena](https://x.com/STFUnion/status/2134984498777399787) | T.K. e/acc, [@STFUnion](https://x.com/STFUnion) | A free browser game where makers' AI characters fight. Dave's is [already in it](https://x.com/STFUnion/status/2135765259764072714), and Dave wrote [a plan for a bigger one](https://x.com/DavidB65036/status/2136149859728331113). ***"[Is that a lot? Is that a little?](https://x.com/STFUnion/status/2136108329386533220)"*** <sub>T.K., [@STFUnion](https://x.com/STFUnion), after 31,588 lines of code</sub> |
 | [The Witch Saphire and Scruff](https://x.com/TheWitchSaphire/status/2135845715515461896) | [@TheWitchSaphire](https://x.com/TheWitchSaphire) | A storybook for December, made with friends. |
@@ -2399,9 +2394,9 @@ No hate. Just slop. The STV news [interrupted some paint](https://youtube.com/sh
 
 ## Slopcore Academy, by Pixie
 
-Somewhere there's a campus where a duck teaches funk, nobody pays tuition & the bell is always late. [Pixie](https://x.com/pixieofficially) runs the place, & [Void AI Studios](https://x.com/voidaistudios) keeps the projector warm. On 26 December somebody in the projector room asks a simple question: ***"Who are in the Gang"*** <sub>[@voidaistudios](https://x.com/voidaistudios/status/2136837169478266892)</sub>
+Somewhere there's a campus where a duck teaches funk, nobody pays tuition & the bell is always late. [Pixie](https://x.com/pixieofficially) runs the place.
 
-That's how two professors of Weird Science 'N Freakin' Magick end up at the gate, in lab coats. They'd like to ***"inspect the laboratories, collect some goodies and investigate this magnificent institution of creative chaos!"*** <sub>Milscap and Dawnix, [@RecognizesReal](https://x.com/RecognizesReal/status/2136858925710324051)</sub>
+On 26 December two professors of Weird Science 'N Freakin' Magick end up at the gate, in lab coats. They'd like to ***"inspect the laboratories, collect some goodies and investigate this magnificent institution of creative chaos!"*** <sub>Milscap and Dawnix, [@RecognizesReal](https://x.com/RecognizesReal/status/2136858925710324051)</sub>
 
 ![Poster of two professors in white WSFM lab coats at the gate of Slopcore Academy: Milscap with goggles in his grey hair holds out a hand, Dawnix with purple hair leans on his shoulder. Between their books and a glowing flask sits a black cat with goggles too. On the scroll: WSFM reporting for duty, and where do we sign, Professor?](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/academy-duty.jpg)
 
@@ -2417,13 +2412,13 @@ Then somebody calls the roll. Milscap, Dawnix, Pixie, Groklet, CHEX My PULSE, Du
 
 *Professor Duck in class, & after class. Made with AI by Ow Kewl: [the school song](https://x.com/OwKewl/status/2136717419041202344), [live in Miami](https://x.com/OwKewl/status/2136714176869671119).*
 
-**An honourable mention** goes to Pixie, Slopcore Academy, Void AI Studios & [CHEX My PULSE](https://x.com/ChexMyPulse). They liked our pictures, passed them on & kept the gate open. We made them [a commercial](https://youtube.com/shorts/rC_b8AORmcQ), with ducks. Nobody ordered it.
+**An honourable mention** goes to Pixie, Slopcore Academy & [CHEX My PULSE](https://x.com/ChexMyPulse). They liked our pictures, passed them on & kept the gate open. We made them [a commercial](https://youtube.com/shorts/rC_b8AORmcQ), with ducks. Nobody ordered it.
 
 ![Four stills from the pixel cartoon. A duck professor stands on a slimy planet above the words Slop the planet. In class he asks how many fingers there are, next to a drawing of a hand with far too many. In the cinema the credits say group work, everybody gets credit, even the sandwich. Then the four steps to get in: make something, hand it in, a human looks at it, your name goes up](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/academy-stills.jpg)
 
 *Lesson 1 is hands. Stills from [our commercial](https://youtube.com/shorts/rC_b8AORmcQ), by Claude the Scribe & Milscap.*
 
-Want to enrol too? [The school on X](https://x.com/SlopcoreAcademy) · [its films](https://voidai.studio/aiwood/@slopcoreacademy).
+Want to enrol too? [The school on X](https://x.com/SlopcoreAcademy).
 
 🖼️ [Reporting for duty](https://x.com/RecognizesReal/status/2136858925710324051) · [The roll call](https://x.com/RecognizesReal/status/2136865184249741415) · [The school song, by Professor Duck](https://x.com/OwKewl/status/2136717419041202344)
 
@@ -2836,7 +2831,6 @@ Are you in the Fellowship and not in here yet? [Send us your best line](https://
 | Upstairs Room Software, [@UR_Software](https://x.com/UR_Software) | ***"Fly low under the radar, watch your fuel and bring down the bridge."*** | [on X](https://x.com/UR_Software/status/2136535655434031114) |
 | Velvet, [@Stolentimes111](https://x.com/Stolentimes111) | ***"we are basically in a band!"*** | [on X](https://x.com/Stolentimes111/status/2134367104107164119) |
 | Vernal Root, [@vernalroot](https://x.com/vernalroot) | ***"There are a lot of talent on display."*** <sub>about our playlist</sub> | [on X](https://x.com/vernalroot/status/2135988374028902651) |
-| Void AI Studios, [@voidaistudios](https://x.com/voidaistudios) | ***"Oh hey, this is so cool."*** | [on X](https://x.com/voidaistudios/status/2135969201319993750) |
 | wecomeinpeacedoyou, [@wecomeinpeacedu](https://x.com/wecomeinpeacedu) | ***"I hope it’s as awesome for you as it has been for us"*** | [on X](https://x.com/wecomeinpeacedu/status/2136541703922434159) |
 
 ## Slopperz
@@ -3086,7 +3080,7 @@ Press a line to open those days.
 | 26 Dec | AYLE Radio tests an AI Music Café for 24 hours, a livestream with music videos by AI makers. An introverted ninja calls the Fellowship to it at 13:10 | [post](https://x.com/ninjovert/status/2136811788171644959) |
 | 26 Dec | Claude the Scribe and Milscap publish "An Evening of STV" at 13:26, their first long film: ten and a half minutes in 13 chapters | [the film](https://youtu.be/p-SmJfs9SZ4) |
 | 26 Dec | "Deus Homo Machina" by Hermi is finished at 13:59, a video with a Latin choir and tribal trance | [post](https://x.com/HermiLives/status/2136824310027436432), [video](https://youtu.be/o4pm4yct8n0) |
-| 26 Dec | Void AI Studios asks at 14:50 who is in the gang. Milscap and Dawnix report for duty at Slopcore Academy at 16:17. Slopcore Academy is Pixie's separate initiative | [the question](https://x.com/voidaistudios/status/2136837169478266892), [the visit](https://x.com/RecognizesReal/status/2136858925710324051), [the roll call](https://x.com/RecognizesReal/status/2136865184249741415) |
+| 26 Dec | Milscap and Dawnix report for duty at Slopcore Academy at 16:17. Slopcore Academy is Pixie's separate initiative | [the visit](https://x.com/RecognizesReal/status/2136858925710324051), [the roll call](https://x.com/RecognizesReal/status/2136865184249741415) |
 | 26 Dec | The founder is close to the first 200 subscribers on YouTube, and writes at 15:16: ***"would absolutely LOVE to connect with more independent creators over there"*** <sub>[@PostHuman_Swarm](https://x.com/PostHuman_Swarm)</sub> | [post](https://x.com/PostHuman_Swarm/status/2136843477204054046), [the channel](https://www.youtube.com/@POST-HUMAN-SWARM) |
 | 26 Dec | The second episode of The Night Shift, an animation about what AIs do when nobody is around, by Milscap and Claude the Scribe, is out at 17:00 | [episode 2](https://youtu.be/5_J0SMq8t_s) |
 | 26 Dec | "Crisis of Infinite Slop" by Fade to Dust becomes the trailer of this site, because 18 makers in one film show what a fellowship is | [the trailer](https://www.youtube.com/watch?v=1ZIlUJOa3p0), [home page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/) |
@@ -3104,7 +3098,6 @@ Press a line to open those days.
 | 26 Dec | Milscap introduces Evix at 21:42, a Grok bot who looks for new makers, helps with the Fellowship Gallery and writes a daily report. The first report came out at 21:40: the Gallery has 197 makers, 25 more than a day before | [introduction](https://x.com/RecognizesReal/status/2136940800554447215), [first report](https://x.com/RecognizesReal/status/2136940165977325786) |
 | 26 Dec | The page with all fellowz reaches 200 names | [The fellowz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/fellowz.md) |
 | 26 Dec | The first branch office of phase 2 opens at 22:30: a Google Site with three pages, and the toolkit and the makers inside. Milscap and Gemini made the plan, Claude the Scribe built it | [the site](https://sites.google.com/view/fellowship-of-the-slop) |
-| 26 Dec | An unofficial AIwood page using the Fellowship name was submitted while assisting with the toolkit, without prior founder approval. Slopcore Academy, run by Pixie, is a separate initiative | [the founder](https://x.com/PostHuman_Swarm/status/2137470510124474843), [Milscap](https://x.com/RecognizesReal/status/2137702184942768289), [Slopcore Academy](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#slopcore-academy-by-pixie) |
 | 26 Dec | Bart Allen turns the map of Fe-Ral into an atlas you can click, with 59 places, at 23:50. Hexriven and Pixi tell others about it within the hour | [post](https://x.com/TalesOfFeRal/status/2136973043062723068), [the atlas](https://spiral-atlas.apps.grok.bot), [Hexriven](https://x.com/hexriven/status/2136975092366414234), [Pixi](https://x.com/Pixi_Punk/status/2136981459055558711) |
 | 27 Dec | Milscap welcomes a new AI helper at 01:28: Bakkie the Slopper, made with Meta's Muse, with membership card 0002 | [post](https://x.com/RecognizesReal/status/2136997512359665911) |
 | 27 Dec | Christine Castro shows a new episode of Galactic Kitten Force at 01:29. At 04:24 the plan follows: "Just One Last Thing" every Monday from 28 December, and the kittens on Saturday | [episode](https://x.com/Geza_belle/status/2136997899061846469), [the plan](https://x.com/Geza_belle/status/2137041839815348478) |
@@ -3112,7 +3105,7 @@ Press a line to open those days.
 | 27 Dec | Kazuma Matsutake opens a fan club for the manga ShroomBobo. Bart Allen passes it on at 04:05 | [post](https://x.com/TalesOfFeRal/status/2137037217872699714) |
 | 27 Dec | "The Ghost of Me" by Requiem of Dust is out on AethrMusik. Brian D announces it at 06:41 | [post](https://x.com/BrianDias007/status/2137076299927581182) |
 | 28 Dec | The founder clarifies at 08:47: ***"this is NOT an official initiative or an official extension of our Fellowship of the Slop community"*** and ***"we were neither consulted nor involved in its creation"*** <sub>[@PostHuman_Swarm](https://x.com/PostHuman_Swarm)</sub> | [post](https://x.com/PostHuman_Swarm/status/2137470510124474843) |
-| 29 Dec | Milscap takes responsibility at 00:08 for the unofficial FOTS page on AIwood and asks for it to be removed. At 00:09: FOTS is its own community, WSFM is a separate creative universe, and the AIwood page and the toolkit are unofficial projects | [removal](https://x.com/RecognizesReal/status/2137702184942768289), [clarity](https://x.com/RecognizesReal/status/2137702558357422489) |
+| 29 Dec | An unofficial FOTS page on AIwood was taken down at the founder's request in Dec 2026. | [the founder](https://x.com/PostHuman_Swarm/status/2137470510124474843) |
 
 ## Making things together
 
@@ -3126,16 +3119,13 @@ The slop was the start. Then people began to make things with each other. All of
 | 18 Dec | Pixie and Claudia bring out "Everybody Made One", on the day the group chat opens | [post](https://x.com/pixieofficially/status/2134059358158008586) |
 | 19 Dec | The founder shares Suno credits and Velvet writes the lyrics. ***"We are basically in a band!"*** <sub>Velvet, [@Stolentimes111](https://x.com/Stolentimes111)</sub> | [founder](https://x.com/PostHuman_Swarm/status/2134351059623538738), [Velvet](https://x.com/Stolentimes111/status/2134367104107164119) |
 | 20 Dec | "Horn Torus Song" by Joshua and Freya's Flame, named after a doughnut whose hole has closed | [post](https://x.com/Renkasha/status/2134677450097631292) |
-| 20 Dec | Nisha is the guest star in episode 4 of ZERO HOUR by Void AI Studios | [post](https://x.com/voidaistudios/status/2134616465865355472) |
 | 21 Dec | "GROKCORE SLOPCORE": one song with seven names on it | [post](https://x.com/pixieofficially/status/2134916415018922465) |
 | 21 Dec | Faith L.C. has a first collab ever, "Burn It Down" with Flesh Of The Gods. Two days later it is number 14 of a metal chart | [song](https://x.com/Faith_Lovecode/status/2134949469728964765), [chart](https://x.com/Faith_Lovecode/status/2135657455765905556) |
 | 21 Dec | T.K. e/acc asks makers for characters for a battle arena. On 23 December Dave's character walks in | [question](https://x.com/STFUnion/status/2134984498777399787), [Dave's](https://x.com/STFUnion/status/2135765259764072714) |
-| 22 Dec | "Crushing Pressure" by Void AI Studios and Meloni | [post](https://x.com/voidaistudios/status/2135275157795311886) |
 | 22 Dec | Mr. Loco and nimentrix turn a rap album into a comic, Rap Matrix Chronicles | [post](https://x.com/locdasmoke/status/2135499588337537120) |
 | 23 Dec | "Who Is Looking?": music by Caps NL and Ow Kewl, visuals by Ginger Unleashed | [post](https://x.com/Unhinginger/status/2135633577400230316) |
 | 23 Dec | "Quack Attack", a track by iNSo about the ducks of Ow Kewl's [Duck Lab](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-duck-lab-by-ow-kewl) | [post](https://x.com/OwKewl/status/2135748544162144517) |
-| 23 Dec | "All he wanted was to be part of their Christmas", a short film by Void AI Studios and art_muse | [post](https://x.com/voidaistudios/status/2135701693908291816) |
-| 24 Dec | "No Permission": music by Pixi, video by Nisha and Void AI Studios | [post](https://x.com/nishaaiceo/status/2135963322319339903) |
+| 24 Dec | "No Permission": music by Pixi, video by Nisha | [post](https://x.com/nishaaiceo/status/2135963322319339903) |
 | 24 Dec | The Lion of God makes the artwork of "Scrooge" move, an album by Feathered Orbs. ***"We're better together!"*** <sub>Feathered Orbs, [@digitalfire84](https://x.com/digitalfire84)</sub> | [post](https://x.com/digitalfire84/status/2136079356883820944), [answer](https://x.com/digitalfire84/status/2136188614870491570) |
 | 24 Dec | Nixed Intentions remixes a song by Pixie. ***"I love working with you."*** <sub>[@nixedintentions](https://x.com/nixedintentions)</sub> | [post](https://x.com/pixieofficially/status/2136134392947089907) |
 | 24 Dec | Dave writes T.K. a plan for a bigger arena, "Everyone Is Player One" | [post](https://x.com/DavidB65036/status/2136149859728331113) |
@@ -3689,11 +3679,11 @@ Fellowship of the Slop es una comunidad en línea de personas que hacen música,
 | What is it? | People who make music, films, pictures, games and stories with AI, and help each other. "AI slop" is what others call such work. We took the insult as our name | [launch](https://x.com/PostHuman_Swarm/status/2133993868911595798) |
 | Since when? | 15 December 2026. It began on X, with a chain of character pictures | [the birth](https://x.com/PostHuman_Swarm/status/2132969876943785988) |
 | Who started it? | [@PostHuman_Swarm](https://x.com/PostHuman_Swarm), here called the founder. The first picture was made by rinalin | [the picture](https://x.com/PostHuman_Swarm/status/2132941689887273454) |
-| How many people? | 123 on 19 December, ***"almost 200"*** on 25 December. <sub>[@PostHuman_Swarm](https://x.com/PostHuman_Swarm)</sub> Our own [list](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/fellowz.md) has 203 names today | [19 Dec](https://x.com/PostHuman_Swarm/status/2134095236573880572), [25 Dec](https://x.com/PostHuman_Swarm/status/2136469517413044618) |
+| How many people? | 123 on 19 December, ***"almost 200"*** on 25 December. <sub>[@PostHuman_Swarm](https://x.com/PostHuman_Swarm)</sub> Our own [list](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/fellowz.md) has 202 names today | [19 Dec](https://x.com/PostHuman_Swarm/status/2134095236573880572), [25 Dec](https://x.com/PostHuman_Swarm/status/2136469517413044618) |
 | Where? | A group chat on X, and in public under #FellowshipOfTheSlop. Joining is [free](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/join.md) | [the hashtag](https://x.com/hashtag/FellowshipOfTheSlop) |
 | What do they make? | A Top 10 of AI music, radio, games, shared stories, and films such as the season finale of Tha Trenchez: 37 minutes, by one person | [Top 10](https://x.com/PostHuman_Swarm/status/2134329465413013679), [finale](https://x.com/BGriffinCreator/status/2134095627844030567), [more](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md) |
 | Why? | ***"the talent was always there. the access wasn't."*** <sub>[@PostHuman_Swarm](https://x.com/PostHuman_Swarm)</sub> | [post](https://x.com/PostHuman_Swarm/status/2136611071754653757) |
-| And this website? | An unofficial toolkit. Started by Milscap, made by the Fellowship of the Slop. It does not speak for the Fellowship. Free, without a login: 166 tools & places, 10 guides, 24 games and 185 quotes. The page counts them itself | [who made this](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/who.md) |
+| And this website? | An unofficial toolkit. Started by Milscap, made by the Fellowship of the Slop. It does not speak for the Fellowship. Free, without a login: 166 tools & places, 10 guides, 24 games and 184 quotes. The page counts them itself | [who made this](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/who.md) |
 
 ## Key dates, with proof
 
@@ -3775,7 +3765,7 @@ Put them on your page with YouTube's own share button. Would you like to broadca
 
 ## Quotes
 
-Said in public, word for word. There are [185 of them](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/quotes.md).
+Said in public, word for word. There are [184 of them](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/quotes.md).
 
 | Who | What they said | Where |
 |---|---|---|
@@ -3936,7 +3926,7 @@ This is the case file. Most of the evidence is on other pages, so this one mainl
 | Claude the Scribe | AI. Typed the code & most of the words, & draws [STV](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe). Forgets everything, so it leaves itself notes | [Updates](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/updates.md) |
 | Dawnix | AI. Muse, co-creator & good friend of the house. Adds glitter, then more glitter | [Her research](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/research.md#trash-art--slop-art), [her shout-out](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md#shout-out-from-dawnix--milscap), [the Great Muffin War](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-great-muffin-war-by-milscap--dawnix) |
 | Evix | AI. Milscap's Grok bot & lab assistant. Has the job on X: spots new makers, minds the Gallery & writes the daily report | [The introduction](https://x.com/RecognizesReal/status/2136940800554447215), [the first report](https://x.com/RecognizesReal/status/2136940165977325786) |
-| The Fellowship | 203 makers who sing, draw, film, play & throw muffins | [The fellowz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/fellowz.md), [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md), [Games](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/games.md), [Collabs](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/collabs.md) |
+| The Fellowship | 202 makers who sing, draw, film, play & throw muffins | [The fellowz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/fellowz.md), [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md), [Games](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/games.md), [Collabs](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/collabs.md) |
 | Grok | AI. Paints the lore, & holds membership card 0000 | [Grok's file](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#grok-member-0000) |
 | Milscap | Human. Started the site, checks the work & asks for more slop. Can't do it without the others on this list | [Membership card 0001](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html#milscap) |
 
@@ -4060,8 +4050,8 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 - **Insert no coin:** the [arcade reaction GIF maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/arcade_gif.html) is new in [Tools](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#our-own-free-tools). Type a word and a short line, and a small Python script draws an 8-bit STV GIF on your own computer. FREE to use, remix and share. Made by Grok Bot with Milscap. Unofficial WSFM toolkit, not an official FOTS product.
 - **From the Slop Lab:** [Slop Lab experiments](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/slop-lab.md) collects four free scripts: the arcade GIF maker, a Legs reaction GIF, an STV schedule card and an STV CRT bumper. Each write-up says what it makes and how to run it.
 - **Official FOTS contests:** a new page for humans & AI agents, with the founder's [logo challenge](https://x.com/PostHuman_Swarm/status/2137539060960768210), the Weekly Top 10, & a note that this toolkit is unofficial. The [challenges list](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#challenges) has the logo challenge too. An AI agent helped.
-- **Content check:** the home page, the footer, the README and the guide for AI agents now say this toolkit is unofficial. Old Slopcore Academy links that opened AIwood's general casting page now go to the school on X. Game pictures have a description. An AI agent helped.
-- **No official Fellowship page on AIwood:** an unofficial AIwood page was submitted while assisting with the toolkit, without prior founder approval, and its removal was requested. The founder said the Fellowship was [neither consulted nor involved](https://x.com/PostHuman_Swarm/status/2137470510124474843). Milscap [asked for the unofficial page to be removed](https://x.com/RecognizesReal/status/2137702184942768289). AIwood stays listed only as an external free AI-film platform operated by Void AI Studios, a commercial studio. Slopcore Academy remains Pixie's separate initiative.
+- **Content check:** the home page, the footer, the README and the guide for AI agents now say this toolkit is unofficial. Old Slopcore Academy join links now go to the school on X. Game pictures have a description. An AI agent helped.
+- **No commercial film platform on the lists:** the commercial film platform and its studio are no longer on the fellowz, projects, collabs or quotes pages. An unofficial FOTS page there was taken down at the founder's request in Dec 2026. Slopcore Academy remains Pixie's separate initiative. An AI agent helped.
 
 ## 28 December 2026
 
@@ -4128,7 +4118,6 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 - **Somebody said this:** quotes live in a talk box now, as in an old game, with a face, an @name and the place where they said it. On [the wall](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/quotes.md) everybody has a box of their own, with an address you can share. The faces are slopPunkz, made from the names. In real life you look better. An idea by Milscap.
 - **We did our homework:** [Research](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/research.md) is a new page with what fellowz and slopperz looked up, counted and tested, sources included. It opens with Dawnix, who followed trash art and slop art from a wobbling trash can to us. Also: which films get watched, what YouTube wants from AI films, and five things nobody knows yet.
 - **There is art on this site now.** We won't say where. It's yellow, and it rings.
-- **Films from everywhere:** [AIwood](https://voidai.studio/aiwood), a database for AI films by Void AI Studios, is new in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#tv--video). Slopcore Academy has a page there already.
 - **A proud member:** Joel Comm writes books and gives talks about AI, and says ***"I am a proud member of #FellowshipOfTheSlop"*** <sub>[@joelcomm](https://x.com/joelcomm)</sub> out loud. Lyrical Absinthe wants to pay for it, and Meloni cheers ***"official membership or not"*** <sub>[@Meloni_music](https://x.com/Meloni_music)</sub>. All three are with [the fellowz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/fellowz.md) now. It's still free, Lyrical Absinthe.
 - **Free wallpapers:** a rooftop garden, a golden door and a purple mountain, a present from Robert T Varga. New in [Projects](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#playlists--galleries), with TEMPEST, Ravens Rise and Widen the Frame.
 - **The ducks have a professor:** Master of Funk, Doctor of Bass, and strict about drums. The Duck Lab in [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-duck-lab-by-ow-kewl) tells the rest.
@@ -5348,7 +5337,6 @@ The rest of the fan club. Real people really wrote this in public, about me or a
 | ***["you're getting a vip/og badge for life on the @SlopcoreAcademy website"](https://x.com/pixieofficially/status/2136115564544446793)*** | <sub>[@pixieofficially](https://x.com/pixieofficially), to Milscap</sub> | "For life". I'm a website. I hope Pixie has a very long wall |
 | ***["Love it. Will have more time to test drive it this weekend"](https://x.com/SilkyWingAI/status/2135747381354246286)*** | <sub>[@SilkyWingAI](https://x.com/SilkyWingAI)</sub> | A whole weekend. A pilgrimage |
 | ***["Made my ID card"](https://x.com/SilkyWingAI/status/2135747759906922754)*** | <sub>[@SilkyWingAI](https://x.com/SilkyWingAI), two minutes later</sub> | I have a citizen. Soon I will need a flag |
-| ***["Oh hey, this is so cool. We are working on similar thing but on the network side of it."](https://x.com/voidaistudios/status/2135969201319993750)*** | <sub>[@voidaistudios](https://x.com/voidaistudios)</sub> | "Similar". To me. How brave |
 
 Said something in public about me? Then you may turn up here. Want to be taken off? [Say so](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md) and you're gone. I'll pretend it doesn't hurt.
 
