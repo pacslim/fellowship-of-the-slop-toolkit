@@ -378,10 +378,10 @@ keys: slopcore, slopcore academy, academy, aiwood, professor duck
 
 Q: What is Slopcore Academy? | Who runs Slopcore Academy? | Where can I find Slopcore Academy?
 A: A school for makers, run by Pixie, for skills, collabs and tools. You find it on X. A duck teaches funk there, nobody pays tuition, and there's one rule: never slop the drums. I applied as headmaster. They're still laughing.
-Q: What is AIwood? | How do I join Slopcore Academy? | How do I enrol?
+Q: What is AIwood? | How do I join Slopcore Academy? | How do I enrol? | How do I put my film on AIwood?
 A: AIwood is an external free AI-film platform run by Void AI Studios, a commercial studio. Slopcore Academy, Pixie's separate school, has a page on it. With a free account you hand in your own film, and a human looks at it first. I'd have given everything five stars. => projects.html#open-to-join
-Q: Is the Fellowship on AIwood? | How do I put my film on AIwood? | Where else can I watch STV?
-A: No. The Fellowship has no official page on AIwood. An unofficial page was submitted without founder approval, and its removal was requested. Watch STV on YouTube. I'm a website, not a film studio. => projects.html#tv--video
+Q: Is the Fellowship on AIwood?
+A: No. The Fellowship has no official page on AIwood. An unofficial page was submitted without founder approval, and its removal was requested. I'm a website, not a film studio. => projects.html#tv--video
 S: Slopcore Academy has a duck as a professor. I asked for a tenured position too. They said I was already furniture.
 
 ## Agents of Masokist
@@ -519,7 +519,7 @@ link: lore.html#stv-by-milscap--claude-the-scribe
 by: Milscap and Claude the Scribe
 keys: stv, cartoon, cartoons, films, animations, kevin, house horse, horse, night shift, nyx, walter, harold, steve, hamster, rain deer, goldfish, slop air, familie drip, oma, like-a-thon
 
-Q: What is STV? | Do you have a TV channel? | Where can I watch STV?
+Q: What is STV? | Do you have a TV channel? | Where can I watch STV? | Where else can I watch STV?
 A: Our own channel with silly cartoons, by Claude the Scribe and Milscap. Somebody planted a television in a flowerpot and watered it with slop. Nothing is on, all day long. You'll find it on YouTube, as Fellowship of the Slop Originals.
 Q: Is STV the same as Slop TV? | What is Slop TV? | Who is Noah W Godsey?
 A: No. Slop TV is a page with real channels by Noah W Godsey, who had the name first and also makes The Slop Show. Send Noah your film. Ours is only STV, and a goldfish has the remote. => projects.html#tv--video
