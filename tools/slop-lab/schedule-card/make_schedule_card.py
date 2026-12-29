@@ -5,17 +5,18 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 import numpy as np, os, sys
 
 W, H = 1200, 1500
-def font_path(*names):
+def font_path(*names, required=True):
     roots = ("/usr/share/fonts/truetype/dejavu", "/usr/share/fonts/truetype/liberation", "/Library/Fonts", "C:/Windows/Fonts")
     for root in roots:
         for name in names:
             path = os.path.join(root, name)
             if os.path.exists(path):
                 return path
-    raise SystemExit("Need a bold sans font, such as DejaVu Sans.")
+    if required:
+        raise SystemExit("Need a bold sans font, such as DejaVu Sans.")
 
 SANS = font_path("DejaVuSans-Bold.ttf", "LiberationSans-Bold.ttf", "Arial Bold.ttf", "arialbd.ttf")
-MONO = font_path("DejaVuSansMono-Bold.ttf", "LiberationMono-Bold.ttf", "courbd.ttf")
+MONO = font_path("DejaVuSansMono-Bold.ttf", "LiberationMono-Bold.ttf", "courbd.ttf", required=False) or SANS
 
 NAVY = (6, 10, 28)
 CYAN = (64, 240, 255)

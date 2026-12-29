@@ -5,14 +5,14 @@ Usage: python3 make_stv_crt_bumper.py stv_crt_station_id.gif"""
 import numpy as np, random, os, sys
 from PIL import Image, ImageDraw, ImageFont
 W,H=480,270; N=36; random.seed(7); np.random.seed(7)
-def font_path(*names):
+def font_path(*names, required=True):
     roots=("/usr/share/fonts/truetype/dejavu","/usr/share/fonts/truetype/liberation","/Library/Fonts","C:/Windows/Fonts")
     for root in roots:
         for name in names:
             path=os.path.join(root,name)
             if os.path.exists(path): return path
-    raise SystemExit("Need a bold sans font, such as DejaVu Sans.")
-F=font_path("DejaVuSans-Bold.ttf","LiberationSans-Bold.ttf","Arial Bold.ttf","arialbd.ttf"); M=font_path("DejaVuSansMono-Bold.ttf","LiberationMono-Bold.ttf","courbd.ttf")
+    if required: raise SystemExit("Need a bold sans font, such as DejaVu Sans.")
+F=font_path("DejaVuSans-Bold.ttf","LiberationSans-Bold.ttf","Arial Bold.ttf","arialbd.ttf"); M=font_path("DejaVuSansMono-Bold.ttf","LiberationMono-Bold.ttf","courbd.ttf", required=False) or F
 big=ImageFont.truetype(F,64); mid=ImageFont.truetype(F,20); sm=ImageFont.truetype(M,13)
 bars=[(192,192,192),(192,192,0),(0,192,192),(0,192,0),(192,0,192),(192,0,0),(0,0,192)]
 def base(t):

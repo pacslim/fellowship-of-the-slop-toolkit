@@ -11,17 +11,18 @@ LW, LH = 120, 120
 SCALE = 4
 N = 20
 
-def font_path(*names):
+def font_path(*names, required=True):
     roots = ("/usr/share/fonts/truetype/dejavu", "/usr/share/fonts/truetype/liberation", "/Library/Fonts", "C:/Windows/Fonts")
     for root in roots:
         for name in names:
             path = os.path.join(root, name)
             if os.path.exists(path):
                 return path
-    raise SystemExit("Need a bold sans font, such as DejaVu Sans.")
+    if required:
+        raise SystemExit("Need a bold sans font, such as DejaVu Sans.")
 
 SANS = font_path("DejaVuSans-Bold.ttf", "LiberationSans-Bold.ttf", "Arial Bold.ttf", "arialbd.ttf")
-MONO = font_path("DejaVuSansMono-Bold.ttf", "LiberationMono-Bold.ttf", "courbd.ttf")
+MONO = font_path("DejaVuSansMono-Bold.ttf", "LiberationMono-Bold.ttf", "courbd.ttf", required=False) or SANS
 
 # palette
 BG = (10, 12, 32)
