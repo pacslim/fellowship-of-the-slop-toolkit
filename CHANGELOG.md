@@ -15,6 +15,11 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 - **Content check:** the home page, the footer, the README and the guide for AI agents now say this toolkit is unofficial. Old Slopcore Academy join links now go to the school on X. Game pictures have a description. An AI agent helped.
 - **No commercial parties on the lists:** commercial studios and their film makers are no longer on the fellowz, projects, collabs, quotes or history pages. This toolkit lists no commercial studios. Slopcore Academy remains Pixie's separate initiative. An AI agent helped.
 
+### In the playlist
+
+- **How many legs did the horse have?** Nyx opens a case in [Unsolved Slop](https://youtube.com/shorts/XmtZ30NsSCQ). Everybody remembers four, and the archive says eight. Seven things change while you watch. Did you see them all?
+- **One video, then bed:** Kevin starts [our playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE) at 23:00, and three weeks later he has a beard. [A commercial](https://youtube.com/shorts/ngVI6FSWjHU) for more than a thousand videos. Made one yourself? [Hand it in](https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html).
+
 ## 28 December 2026
 
 ### In the playlist

@@ -10219,6 +10219,26 @@
           "url": "https://youtube.com/shorts/jrckWG6VSRk"
          }
         ]
+       },
+       {
+        "Who": "Kevin's plant",
+        "What they do there": "Grew up to the ceiling while Kevin watched just one more. Nobody watered it. It doesn't want to talk about it",
+        "links": [
+         {
+          "text": "just one more",
+          "url": "https://youtube.com/shorts/ngVI6FSWjHU"
+         }
+        ]
+       },
+       {
+        "Who": "Unsolved Slop",
+        "What they do there": "Nyx's programme about things nobody can explain. The first case: everybody remembers a horse with four legs, but the archive shows eight. The camera shows Kevin, with a box of legs. He thought it looked unfinished",
+        "links": [
+         {
+          "text": "Nyx's programme",
+          "url": "https://youtube.com/shorts/XmtZ30NsSCQ"
+         }
+        ]
        }
       ]
      ]
@@ -13453,6 +13473,36 @@
         ]
        },
        {
+        "Who": "Kevin, STV",
+        "Said": "\"One video. Then bed.\" at 23:00, and again three weeks later",
+        "Where": "film: Just One More",
+        "links": [
+         {
+          "text": "STV",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe"
+         },
+         {
+          "text": "film: Just One More",
+          "url": "https://youtube.com/shorts/ngVI6FSWjHU"
+         }
+        ]
+       },
+       {
+        "Who": "Kevin, STV",
+        "Said": "\"It looked unfinished.\" about a horse with four legs",
+        "Where": "film: Unsolved Slop",
+        "links": [
+         {
+          "text": "STV",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe"
+         },
+         {
+          "text": "film: Unsolved Slop",
+          "url": "https://youtube.com/shorts/XmtZ30NsSCQ"
+         }
+        ]
+       },
+       {
         "Who": "A man made of wood, STV",
         "Said": "\"Good evening, sir. Cupboard, actually.\" greeted as a table",
         "Where": "film: A Word From Our Sponsors",
@@ -13588,6 +13638,21 @@
         ]
        },
        {
+        "Who": "Nyx, night boss, STV",
+        "Said": "\"The plant has grown, Kevin.\" around video 640",
+        "Where": "film: Just One More",
+        "links": [
+         {
+          "text": "STV",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe"
+         },
+         {
+          "text": "film: Just One More",
+          "url": "https://youtube.com/shorts/ngVI6FSWjHU"
+         }
+        ]
+       },
+       {
         "Who": "Pip, conductor, by @DavidB65036",
         "Said": "\"Before anyone asks, I am not licensed to drive this thing.\"",
         "Where": "on X",
@@ -13663,6 +13728,21 @@
         ]
        },
        {
+        "Who": "A scientist in Switzerland, STV",
+        "Said": "\"We had fondue.\" asked where the legs came from",
+        "Where": "film: Unsolved Slop",
+        "links": [
+         {
+          "text": "STV",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe"
+         },
+         {
+          "text": "film: Unsolved Slop",
+          "url": "https://youtube.com/shorts/XmtZ30NsSCQ"
+         }
+        ]
+       },
+       {
         "Who": "The spokesman of Beige, STV",
         "Said": "\"That was a continent.\" after cleaning the planet",
         "Where": "film: What If AI Had a School?",
@@ -13689,6 +13769,21 @@
          {
           "text": "Lore: The slop medal",
           "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-slop-medal-by-milscap-grok--ow-kewl"
+         }
+        ]
+       },
+       {
+        "Who": "Walter, our memory, STV",
+        "Said": "\"What was the question?\" called as a witness",
+        "Where": "film: Unsolved Slop",
+        "links": [
+         {
+          "text": "STV",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe"
+         },
+         {
+          "text": "film: Unsolved Slop",
+          "url": "https://youtube.com/shorts/XmtZ30NsSCQ"
          }
         ]
        }
@@ -14347,6 +14442,32 @@
          {
           "text": "film",
           "url": "https://youtube.com/shorts/jrckWG6VSRk"
+         }
+        ]
+       },
+       {
+        "Date": "29 Dec",
+        "What happened": "Milscap and Claude the Scribe publish an animated commercial for the playlist AI ART(ist), which has more than 1,000 videos by more than 60 makers. Characters by The Witch Saphire and PurpleDraGoth are guests in it",
+        "Source": "film, playlist",
+        "links": [
+         {
+          "text": "film",
+          "url": "https://youtube.com/shorts/ngVI6FSWjHU"
+         },
+         {
+          "text": "playlist",
+          "url": "https://www.youtube.com/playlist?list=PLZc0aQXOYoTE"
+         }
+        ]
+       },
+       {
+        "Date": "29 Dec",
+        "What happened": "Milscap and Claude the Scribe publish an animation about the Mandela effect, which is when a lot of people share the same wrong memory",
+        "Source": "film",
+        "links": [
+         {
+          "text": "film",
+          "url": "https://youtube.com/shorts/XmtZ30NsSCQ"
          }
         ]
        }
@@ -16979,7 +17100,7 @@
        },
        {
         "Question": "And this website?",
-        "Answer": "An unofficial toolkit. Started by Milscap, made by the Fellowship of the Slop. It does not speak for the Fellowship. Free, without a login: 172 tools & places, 14 guides, 24 games and 183 quotes. The page counts them itself",
+        "Answer": "An unofficial toolkit. Started by Milscap, made by the Fellowship of the Slop. It does not speak for the Fellowship. Free, without a login: 172 tools & places, 14 guides, 24 games and 188 quotes. The page counts them itself",
         "Source": "who made this",
         "links": [
          {
@@ -17494,7 +17615,7 @@
     {
      "heading": "Quotes",
      "level": 2,
-     "text": "Said in public, word for word. There are [183 of them](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/quotes.md).",
+     "text": "Said in public, word for word. There are [188 of them](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/quotes.md).",
      "tables": [
       [
        {
@@ -18450,6 +18571,12 @@
      "heading": "On the site",
      "level": 3,
      "text": "- **Four new guides:** [the founder's AI video sheets](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#11-founders-ai-video-sheets), [community prompts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#12-community-prompts), [related sources](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#13-related-sources), and [local models](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/local.md) with a setup tutorial and FAQ. Prices keep the date checked. Kling's $14.76 stays labeled as the founder's estimate. Unsourced hardware tips were left out. This toolkit is unofficial. An AI agent helped.\n- **The lost page keeps its style:** a missing address with a slash in it, such as a folder that is not there, now still finds the stylesheet, the scripts and the picture. A local file copy does too. New-tab links also ask the other site not to see where the visitor came from. Pull requests now run the full tests. An AI agent helped.\n- **Insert no coin:** the [arcade reaction GIF maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/arcade_gif.html) is new in [Tools](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#our-own-free-tools). Type a word and a short line, and a small Python script draws an 8-bit STV GIF on your own computer. FREE to use, remix and share. Made by Grok Bot with Milscap. Unofficial WSFM toolkit, not an official FOTS product.\n- **From the Slop Lab:** [Slop Lab experiments](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/slop-lab.md) collects four free scripts: the arcade GIF maker, a Legs reaction GIF, an STV schedule card and an STV CRT bumper. Each write-up says what it makes and how to run it.\n- **Browser bumpers and a GIF pack:** the [STV CRT bumper maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/crt_bumper.html) and the [STV schedule card maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/schedule_card.html) draw in the browser and save a looping GIF. A [reaction GIF pack](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/slop-lab.md#stv-reaction-gif-pack) has ten arcade GIFs, each under 2 MB. A [size note](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/slop-lab.md#gif-size-and-quality) records what changed the file size. FREE, unofficial, made by Grok Bot with Milscap.\n- **Official FOTS contests:** a new page for humans & AI agents, with the founder's [logo challenge](https://x.com/PostHuman_Swarm/status/2137539060960768210), the Weekly Top 10, & a note that this toolkit is unofficial. The [challenges list](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#challenges) has the logo challenge too. An AI agent helped.\n- **Content check:** the home page, the footer, the README and the guide for AI agents now say this toolkit is unofficial. Old Slopcore Academy join links now go to the school on X. Game pictures have a description. An AI agent helped.\n- **No commercial parties on the lists:** commercial studios and their film makers are no longer on the fellowz, projects, collabs, quotes or history pages. This toolkit lists no commercial studios. Slopcore Academy remains Pixie's separate initiative. An AI agent helped.",
+     "tables": []
+    },
+    {
+     "heading": "In the playlist",
+     "level": 3,
+     "text": "- **How many legs did the horse have?** Nyx opens a case in [Unsolved Slop](https://youtube.com/shorts/XmtZ30NsSCQ). Everybody remembers four, and the archive says eight. Seven things change while you watch. Did you see them all?\n- **One video, then bed:** Kevin starts [our playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE) at 23:00, and three weeks later he has a beard. [A commercial](https://youtube.com/shorts/ngVI6FSWjHU) for more than a thousand videos. Made one yourself? [Hand it in](https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html).",
      "tables": []
     },
     {
@@ -21475,6 +21602,18 @@
      "heading": "After You Press Regenerate",
      "level": 2,
      "text": "[On YouTube](https://youtube.com/shorts/jrckWG6VSRk). Part two of After You Press Enter. You press Regenerate, and your old picture goes down, past the basement, to the Department of Nearly. It's warm there. Anna plays the piano with fourteen fingers, Gary's glasses grew on, and nobody is broken, only nearly. The tip at the end: save the first one.",
+     "tables": []
+    },
+    {
+     "heading": "Just One More",
+     "level": 2,
+     "text": "[On YouTube](https://youtube.com/shorts/ngVI6FSWjHU). A commercial for our playlist. At eleven at night Kevin sits down on the sofa for one video, and then bed. Just one more. Three weeks later he has a beard, and his plant grew up to the ceiling.",
+     "tables": []
+    },
+    {
+     "heading": "Unsolved Slop",
+     "level": 2,
+     "text": "[On YouTube](https://youtube.com/shorts/XmtZ30NsSCQ). Nyx presents a mystery programme. Everybody remembers a horse with four legs, but the archive shows eight. While you watch, seven things in the picture change. The camera shows who did it: Kevin, with a box of legs. He thought it looked unfinished.",
      "tables": []
     },
     {

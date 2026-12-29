@@ -574,6 +574,8 @@ Looking for **Slop TV**? That's [a TV page with real channels](https://theslopsh
 | Nyx's cousin | Says it [isn't art](https://youtube.com/shorts/dnwxg9T5xgg). Then somebody made him one with his cat in it. Now he asks if it can have a cape |
 | The cat of Nyx's cousin | Astronaut, king and superhero, all in one [mailbag](https://youtube.com/shorts/dnwxg9T5xgg). It only said: finally |
 | The Department of Nearly | Where your old picture goes when you [press Regenerate](https://youtube.com/shorts/jrckWG6VSRk). It's warm down there. Anna plays the piano with fourteen fingers, Gary's glasses grew on, and the birthday twins are called D and D. Nobody is broken, only nearly |
+| Kevin's plant | Grew up to the ceiling while Kevin watched [just one more](https://youtube.com/shorts/ngVI6FSWjHU). Nobody watered it. It doesn't want to talk about it |
+| Unsolved Slop | [Nyx's programme](https://youtube.com/shorts/XmtZ30NsSCQ) about things nobody can explain. The first case: everybody remembers a horse with four legs, but the archive shows eight. The camera shows Kevin, with a box of legs. He thought it looked unfinished |
 
 They all want the planet, except the goldfish. During the [Like-a-thon](https://youtube.com/shorts/DkoTSKSAuXE) the phones never stopped ringing. They were bananas. One of them still wouldn't stop, so it's taped to this website now. Black tape, another page every time. If it rings, pick up.
 

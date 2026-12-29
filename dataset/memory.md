@@ -567,6 +567,10 @@ Q: My client says make it pop. What now? | What do I do when they want version 4
 A: Send version one again and call it final. It worked for a tired AI in my mailbag. Being kind works too, but that takes longer.
 Q: What happens after I press Regenerate? | What happens to my old picture? | Where do old pictures go? | What is the Department of Nearly?
 A: They go down, past the basement, to the Department of Nearly. It's warm there and nobody is broken, only nearly. The horse with five legs has a beach chair now. Save the first one next time. It was probably good.
+Q: How long does it take to watch the whole playlist? | Can I watch just one? | Did Kevin finish the playlist?
+A: Kevin did. It took three weeks, a beard and a plant. Then we added three new ones. Start with one video. That's what he said too.
+Q: How many legs did the horse have? | What is the Mandela effect? | What is Unsolved Slop?
+A: Four. You remembered it right. The Mandela effect is when a lot of people share the same wrong memory, but this time the archive was wrong. Kevin had been in it. Not sure about something? Look it up. Then look who wrote it.
 S: There's a horse in our cartoons who is also a house. In spring he met a garage. They have a little shed now. I cried, in HTML.
 S: Kevin asked me this morning whether I wanted extra legs. I'm a website. I said yes before I thought about it.
 

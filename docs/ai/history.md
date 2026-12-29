@@ -76,6 +76,8 @@ Press a line to open those days.
 | 27 Dec | Milscap and Claude the Scribe publish an animated commercial break, with an advert for each of the twelve free apps of the toolkit | [film](https://youtube.com/shorts/Zrmp1KVIbTM) |
 | 28 Dec | Milscap and Claude the Scribe publish an animation in which the website answers letters. Characters by The Witch Saphire, PurpleDraGoth and Joshua aka J.A.H are guests in it | [film](https://youtube.com/shorts/dnwxg9T5xgg), [the mailbag](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#my-mailbag) |
 | 28 Dec | The animation about what happens after you press Enter gets a second part, about the pictures nobody picked, by Milscap and Claude the Scribe | [film](https://youtube.com/shorts/jrckWG6VSRk) |
+| 29 Dec | Milscap and Claude the Scribe publish an animated commercial for the playlist AI ART(ist), which has more than 1,000 videos by more than 60 makers. Characters by The Witch Saphire and PurpleDraGoth are guests in it | [film](https://youtube.com/shorts/ngVI6FSWjHU), [playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE) |
+| 29 Dec | Milscap and Claude the Scribe publish an animation about the Mandela effect, which is when a lot of people share the same wrong memory | [film](https://youtube.com/shorts/XmtZ30NsSCQ) |
 
 </details>
 

@@ -104,6 +104,14 @@ A normal, sleepy video breaks into green pirate static, and somebody takes over 
 
 [On YouTube](https://youtube.com/shorts/jrckWG6VSRk). Part two of After You Press Enter. You press Regenerate, and your old picture goes down, past the basement, to the Department of Nearly. It's warm there. Anna plays the piano with fourteen fingers, Gary's glasses grew on, and nobody is broken, only nearly. The tip at the end: save the first one.
 
+## Just One More
+
+[On YouTube](https://youtube.com/shorts/ngVI6FSWjHU). A commercial for our playlist. At eleven at night Kevin sits down on the sofa for one video, and then bed. Just one more. Three weeks later he has a beard, and his plant grew up to the ceiling.
+
+## Unsolved Slop
+
+[On YouTube](https://youtube.com/shorts/XmtZ30NsSCQ). Nyx presents a mystery programme. Everybody remembers a horse with four legs, but the archive shows eight. While you watch, seven things in the picture change. The camera shows who did it: Kevin, with a box of legs. He thought it looked unfinished.
+
 ## STV between the shows
 
 [On YouTube](https://youtube.com/shorts/OmBYAQb4mM8). Five little station films, like the weird bits between videos on nineties music television. A television grows in a flowerpot. Another one eats your other sock, and one melts. The channel lets you know that it saw you skip. A show with the same three jokes gets cancelled after 47 seasons, until the next episode.
