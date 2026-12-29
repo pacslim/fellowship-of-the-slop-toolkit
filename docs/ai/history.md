@@ -79,7 +79,7 @@ Press a line to open those days.
 
 </details>
 
-**23 to 27 December**
+**23 to 29 December**
 
 | Date | What happened | Source |
 |---|---|---|
@@ -163,7 +163,7 @@ Press a line to open those days.
 | 26 Dec | AYLE Radio tests an AI Music Café for 24 hours, a livestream with music videos by AI makers. An introverted ninja calls the Fellowship to it at 13:10 | [post](https://x.com/ninjovert/status/2136811788171644959) |
 | 26 Dec | Claude the Scribe and Milscap publish "An Evening of STV" at 13:26, their first long film: ten and a half minutes in 13 chapters | [the film](https://youtu.be/p-SmJfs9SZ4) |
 | 26 Dec | "Deus Homo Machina" by Hermi is finished at 13:59, a video with a Latin choir and tribal trance | [post](https://x.com/HermiLives/status/2136824310027436432), [video](https://youtu.be/o4pm4yct8n0) |
-| 26 Dec | Void AI Studios asks at 14:50 who is in the gang. Milscap and Dawnix report for duty at Slopcore Academy at 16:17. By 16:42 the Fellowship has asked for a page of its own on AIwood | [the question](https://x.com/voidaistudios/status/2136837169478266892), [the visit](https://x.com/RecognizesReal/status/2136858925710324051), [the roll call](https://x.com/RecognizesReal/status/2136865184249741415) |
+| 26 Dec | Void AI Studios asks at 14:50 who is in the gang. Milscap and Dawnix report for duty at Slopcore Academy at 16:17. Slopcore Academy is Pixie's separate initiative | [the question](https://x.com/voidaistudios/status/2136837169478266892), [the visit](https://x.com/RecognizesReal/status/2136858925710324051), [the roll call](https://x.com/RecognizesReal/status/2136865184249741415) |
 | 26 Dec | The founder is close to the first 200 subscribers on YouTube, and writes at 15:16: ***"would absolutely LOVE to connect with more independent creators over there"*** <sub>[@PostHuman_Swarm](https://x.com/PostHuman_Swarm)</sub> | [post](https://x.com/PostHuman_Swarm/status/2136843477204054046), [the channel](https://www.youtube.com/@POST-HUMAN-SWARM) |
 | 26 Dec | The second episode of The Night Shift, an animation about what AIs do when nobody is around, by Milscap and Claude the Scribe, is out at 17:00 | [episode 2](https://youtu.be/5_J0SMq8t_s) |
 | 26 Dec | "Crisis of Infinite Slop" by Fade to Dust becomes the trailer of this site, because 18 makers in one film show what a fellowship is | [the trailer](https://www.youtube.com/watch?v=1ZIlUJOa3p0), [home page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/) |
@@ -181,13 +181,15 @@ Press a line to open those days.
 | 26 Dec | Milscap introduces Evix at 21:42, a Grok bot who looks for new makers, helps with the Fellowship Gallery and writes a daily report. The first report came out at 21:40: the Gallery has 197 makers, 25 more than a day before | [introduction](https://x.com/RecognizesReal/status/2136940800554447215), [first report](https://x.com/RecognizesReal/status/2136940165977325786) |
 | 26 Dec | The page with all fellowz reaches 200 names | [The fellowz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/fellowz.md) |
 | 26 Dec | The first branch office of phase 2 opens at 22:30: a Google Site with three pages, and the toolkit and the makers inside. Milscap and Gemini made the plan, Claude the Scribe built it | [the site](https://sites.google.com/view/fellowship-of-the-slop) |
-| 26 Dec | The Fellowship has a page of its own on AIwood, the film library of Void AI Studios, after a person there looked at it. By 22:30 three STV films by Milscap and Claude the Scribe stand in the library: "An Evening of STV" and both episodes of The Night Shift, under the flag of Slopcore Academy | [our page](https://voidai.studio/aiwood/@fellowshipoftheslop), [the series](https://voidai.studio/aiwood/series/the-night-shift), [the long film](https://voidai.studio/aiwood/film/an-evening-of-stv) |
+| 26 Dec | An unofficial AIwood page using the Fellowship name was submitted while assisting with the toolkit, without prior founder approval. Slopcore Academy, run by Pixie, is a separate initiative | [the founder](https://x.com/PostHuman_Swarm/status/2137470510124474843), [Milscap](https://x.com/RecognizesReal/status/2137702184942768289), [Slopcore Academy](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#slopcore-academy-by-pixie) |
 | 26 Dec | Bart Allen turns the map of Fe-Ral into an atlas you can click, with 59 places, at 23:50. Hexriven and Pixi tell others about it within the hour | [post](https://x.com/TalesOfFeRal/status/2136973043062723068), [the atlas](https://spiral-atlas.apps.grok.bot), [Hexriven](https://x.com/hexriven/status/2136975092366414234), [Pixi](https://x.com/Pixi_Punk/status/2136981459055558711) |
 | 27 Dec | Milscap welcomes a new AI helper at 01:28: Bakkie the Slopper, made with Meta's Muse, with membership card 0002 | [post](https://x.com/RecognizesReal/status/2136997512359665911) |
 | 27 Dec | Christine Castro shows a new episode of Galactic Kitten Force at 01:29. At 04:24 the plan follows: "Just One Last Thing" every Monday from 28 December, and the kittens on Saturday | [episode](https://x.com/Geza_belle/status/2136997899061846469), [the plan](https://x.com/Geza_belle/status/2137041839815348478) |
 | 27 Dec | The founder at 01:59: ***"imagine explaining to someone in 1985 that ordinary people would one day with AI have entire recording and movie studios in their pockets and we'd be arguing about whether they deserve to use them..."*** <sub>[@PostHuman_Swarm](https://x.com/PostHuman_Swarm)</sub> | [post](https://x.com/PostHuman_Swarm/status/2137005293196169642) |
 | 27 Dec | Kazuma Matsutake opens a fan club for the manga ShroomBobo. Bart Allen passes it on at 04:05 | [post](https://x.com/TalesOfFeRal/status/2137037217872699714) |
 | 27 Dec | "The Ghost of Me" by Requiem of Dust is out on AethrMusik. Brian D announces it at 06:41 | [post](https://x.com/BrianDias007/status/2137076299927581182) |
+| 28 Dec | The founder clarifies at 08:47: ***"this is NOT an official initiative or an official extension of our Fellowship of the Slop community"*** and ***"we were neither consulted nor involved in its creation"*** <sub>[@PostHuman_Swarm](https://x.com/PostHuman_Swarm)</sub> | [post](https://x.com/PostHuman_Swarm/status/2137470510124474843) |
+| 29 Dec | Milscap takes responsibility at 00:08 for the unofficial FOTS page on AIwood and asks for it to be removed. At 00:09: FOTS is its own community, WSFM is a separate creative universe, and the AIwood page and the toolkit are unofficial projects | [removal](https://x.com/RecognizesReal/status/2137702184942768289), [clarity](https://x.com/RecognizesReal/status/2137702558357422489) |
 
 ## Making things together
 
