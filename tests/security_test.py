@@ -10,7 +10,8 @@ bad = []
 
 
 def check(name, wrong):
-    print(("FAIL " if wrong else "PASS ") + name + (f": {wrong}" if wrong else ""))
+    # print the check name only: a failed secret scan must not echo the match
+    print(("FAIL " if wrong else "PASS ") + name)
     if wrong:
         bad.append(name)
 

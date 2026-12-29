@@ -1,6 +1,6 @@
 # Technical and security audit, 29 December 2026
 
-This is an unofficial audit of `main` at `d21bd43`, the live site at https://pacslim.github.io/fellowship-of-the-slop-toolkit/, and the files in this repository. An AI agent helped. PR #11 was left alone.
+This is an unofficial audit of `main` at `d21bd43`, then brought up to date after the arcade GIF maker landed on `main`. The live site is https://pacslim.github.io/fellowship-of-the-slop-toolkit/. An AI agent helped. The arcade GIF maker branch was not edited; `main` was merged in after that work landed.
 
 The site stays free, client-side, without accounts, without ads, and SFW. No puzzle answers are written here.
 
@@ -21,12 +21,12 @@ CodeQL on `main` ran on 29 December 2026 for JavaScript, Python and GitHub Actio
 | Performance | The home page is about 44 KB of HTML, 54 KB of CSS, and about 200 KB of scripts. The big search list loads only when Search opens. Pictures use lazy loading and smaller WebP copies. | low | no | Keep lazy loading and the WebP copies. |
 | Performance | `docs/fellowship-offline.html` is about 12.8 MB. `images/milscap-card.gif` is about 1.5 MB and is used on GitHub, not as the moving card on the site. Several JPEG files are still over 350 KB, with WebP copies for the pages. | medium | no | A smaller offline file, or a lighter membership GIF, needs an owner's yes: it changes what people download. |
 | Performance | On a Slow 3G profile in Chrome, the home page, the fellowz page and History each took about 11 to 15 seconds to finish. That is the pictures and the fonts on a slow phone, not a missing file. | medium | no | Leave the first picture eager, and keep the rest lazy. A later pass can shrink the heaviest JPEGs. |
-| Offline kit | With the network blocked, every packed page opened, and every packed tool showed its own controls. Pictures in the file are inside the file. | low | no | Keep packing pictures into the one file. |
+| Offline kit | With the network blocked, every packed page opened, and every packed tool showed its own controls. The branch-office box still asked the live site for face pictures such as `images/face-milscap.png`. | medium | yes | Face paths in the packed embed app are now inside the file, and the box uses those copies. |
 | Offline kit | The charts and Tha SlopPad still ask the internet for live numbers and messages. Making a picture still needs AI Horde. The home page already says that pictures need a connection. The charts and the guestbook do not work offline. | medium | no | Say on the download line that the charts and Tha SlopPad need the internet too. That is a wording change for the owner. |
 | Tests and CI | `python3 tests/run.py` builds the site twice, checks links, Markdown escaping, the vault proof, the memory, the free kit, contrast, and several browser tours. Browser checks skip when Chrome is missing. `access_test.mjs` in `run.py` only looks at one page of each kind. | medium | no | Run the full access test now and then. Do not treat a skip as a pass on a machine that should have Chrome. |
 | Tests and CI | Before this change, a pull request did not have to pass `tests/run.py`. `site.yml` only checked links and the memory. | high | yes | Keep `tests.yml`. If a check is SKIP on GitHub, install Chrome on that runner. |
 | Tests and CI | New checks: CSP, no outside scripts, new-tab links, no trackers, no keys in built pages, the lost-page base, a desktop width pass, and every offline tool. | low | yes | Run `python3 tests/run.py` before a push. |
-| Browser | 42 pages were opened at 1280×900 and at 390×844. No page was wider than the window. No script threw. The first image check flagged lazy pictures and closed dialogs; those pictures were on the page. | low | no | Keep the phone and desktop width checks. |
+| Browser | Every page, including the arcade GIF maker and the Slop Lab page, was opened at 1280×900 and at 390×844. No page was wider than the window. No script threw. The first image check flagged lazy pictures and closed dialogs; those pictures were on the page. | low | no | Keep the phone and desktop width checks. |
 | Browser | The lost page on a local copy, with the internet blocked, showed a broken picture. Nested live addresses would also lose the stylesheet. | high | yes | Same fix as the lost-page base above. After this lands, open a made-up address with a slash in it and check the style. |
 
 ## What needs the owner

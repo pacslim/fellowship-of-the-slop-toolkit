@@ -71,7 +71,7 @@ Fellowship of the Slop es una comunidad en línea de personas que hacen música,
 | Where? | A group chat on X, and in public under #FellowshipOfTheSlop. Joining is [free](JOIN.md) | [the hashtag](https://x.com/hashtag/FellowshipOfTheSlop) |
 | What do they make? | A Top 10 of AI music, radio, games, shared stories, and films such as the season finale of Tha Trenchez: 37 minutes, by one person | [Top 10](https://x.com/PostHuman_Swarm/status/2134329465413013679), [finale](https://x.com/BGriffinCreator/status/2134095627844030567), [more](PROJECTS.md) |
 | Why? | ***"the talent was always there. the access wasn't."*** <sub>[@PostHuman_Swarm](https://x.com/PostHuman_Swarm)</sub> | [post](https://x.com/PostHuman_Swarm/status/2136611071754653757) |
-| And this website? | Started by Milscap, made by the Fellowship of the Slop. Free, without a login: <!--n:tools-->161 tools & places, <!--n:guides-->10 guides, <!--n:games-->24 games and <!--n:quotes-->185 quotes. The page counts them itself | [who made this](WHO.md) |
+| And this website? | Started by Milscap, made by the Fellowship of the Slop. Free, without a login: <!--n:tools-->166 tools & places, <!--n:guides-->10 guides, <!--n:games-->24 games and <!--n:quotes-->185 quotes. The page counts them itself | [who made this](WHO.md) |
 
 ## Key dates, with proof
 

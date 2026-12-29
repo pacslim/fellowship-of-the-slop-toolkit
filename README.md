@@ -33,6 +33,7 @@ They run in your browser. Your pictures and characters are not uploaded. Only Ma
 Our own apps, all free, made in the house. Press one.
 
 <!-- ads: build_site.py makes these from the table in TOOLS.md -->
+<a href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/arcade_gif.html"><img src="images/stv-arcade-kewl.gif" width="24%" alt="Arcade reaction GIF: pink pixel letters spell KEWL above a yellow sun on a purple grid, with STV at the bottom" title="Type a word. Get a bouncing 8-bit GIF. The sun does the rest."></a>
 <a href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/embed.html"><img src="images/ad-branch-office.jpg" width="24%" alt="Branch office: a green slime with a huge grin looks out of a little wooden hut, all alone in the desert" title="Open a branch office. No rent, no boss, &amp; other faces every time."></a>
 <a href="https://pacslim.github.io/hatchlands/"><img src="images/ad-hatchlands.jpg" width="24%" alt="Hatchlands: four eggs with big eyes and wide grins in the grass" title="Hatch an egg. Teach it a word. Get ignored by something cute."></a>
 <a href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/platform_converter.html"><img src="images/ad-converter.jpg" width="24%" alt="Platform Converter: a mechanic presses a button on a big green machine that smiles back" title="Your character is moving house. We carry the boxes."></a>

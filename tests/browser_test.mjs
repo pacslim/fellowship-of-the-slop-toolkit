@@ -90,6 +90,10 @@ async function offline() {
     if (!await p.until(`document.body.dataset.page === '${app}' && document.querySelector('#main iframe.app')?.contentDocument?.querySelector('h1, h2, button, canvas, textarea, input')`, 4000)) dead.push(app);
   }
   check('every tool in the offline file opens', !dead.length, dead);
+  await p.js("location.hash = '#arcade_gif'");
+  check('the offline arcade page opens', await p.until("document.querySelector('#main iframe.app')?.contentDocument?.querySelector('a[href=\"tools.html#our-own-free-tools\"]')"));
+  await p.js("document.querySelector('#main iframe.app').contentDocument.querySelector('a[href=\"tools.html#our-own-free-tools\"]').click()");
+  check('its Tools link opens the offline Tools page', await p.until("document.body.dataset.page === 'tools' && document.getElementById('our-own-free-tools')"));
   const broken = await p.js("[...document.querySelectorAll('#main img, header img')].filter(i => !i.src.startsWith('data:')).length");
   check('the offline file shows every page', !bad.length, bad);
   check('every page there starts at the top', !low.length, low);

@@ -76,6 +76,8 @@ Continue only after `ALL PASS`. Commit the sources and `docs` together, push, wa
 | The talking Site | `dataset/memory.md`, `build_memory.py`, `site/assets/talk.js`, `tools/talking_site.html` | Answers from its memory first, and asks AI Horde only when it has to make something up |
 | The box for other websites | `tools/embed.html`, `feed()` and `LANES` in `build_site.py` | Shows `docs/creators.json`, which comes from `FELLOWZ.md`. Other sites have it in a frame, so keep its address and its options |
 | Picture maker | `site/assets/horde.js` | Uses AI Horde volunteers. No key in the code |
+| Arcade reaction GIF maker | `tools/arcade-gif/`, `tools/arcade_gif.html` | Python and Pillow, on your own computer. `pip install pillow`, then `python3 make_arcade_reaction.py "WORD" "SUBLINE" out.gif`. FREE to use, remix and share. Made by Grok Bot with Milscap. Unofficial WSFM toolkit, not an official FOTS product. Keep it SFW. House words: STV, kewl, fellowz, slopperz |
+| Slop Lab experiments | `SLOP_LAB.md`, `tools/slop-lab/` | Legs GIF, STV schedule card, STV CRT bumper, plus the arcade GIF maker. Each folder has a script, a README and example output. Legs needs Pillow. The card and the bumper also need numpy. Output path is the first argument. The full CRT GIF is large, so the repo keeps the preview and the keyframe. FREE, unofficial, WSFM-made |
 | Tha SlopPad and the contact form | `site/page-sloppad.html`, `const pad` in `app.js`, issue form 6 | Messages are GitHub issues. `#contact` opens the same form. Close one as "not planned" to hide it, after the owner agrees |
 | Sorting A to Z | `sort_lists.py` | Runs at the start of the build and edits the Markdown files |
 | Vault | `site/page-vault.html`, `site/vault.json` | A puzzle. Never write its answers anywhere |
@@ -85,7 +87,7 @@ Continue only after `ALL PASS`. Commit the sources and `docs` together, push, wa
 
 - **Locked files on Windows:** the build only writes files that changed and tries again when one is locked. Still stuck? Stop the local preview server.
 - **Old page after a push:** GitHub and browsers keep pages for about 10 minutes. Add `?n=1` to the address to see the new one.
-- **New page:** add a line to `PAGES`, `DECKS` and `ICONS` in `build_site.py`, to `TITLES` in `build_wiki.py`, and to `TABLES` in `sort_lists.py` if it has lists. A new word in the menu? Check that the menu still fits on one line.
+- **New page:** add a line to `PAGES`, `DECKS` and `ICONS` in `build_site.py`, to `TITLES` in `build_wiki.py`, and to `TABLES` in `sort_lists.py` if it has lists. A new word in the menu? Check that the menu still fits on one line. `SLOP_LAB.md` is a page, and it stays out of the menu.
 - **The lost page:** GitHub Pages uses `404.html` for a missing address. If that address has a slash, relative files break unless the page sets its `<base>`. Keep that script when you change the lost page.
 - **Collabs:** only what the makers showed in public. Name accounts the way the public post does.
 - **New outside address in a script:** the security policy in `build_site.py` must allow it.

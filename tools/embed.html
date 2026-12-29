@@ -105,7 +105,7 @@ const shuffle = l => { for (let i = l.length; i > 1;) { const j = Math.random() 
 if (self !== top) { root.dataset.framed = ''; document.head.append(el('base', '', { target: '_blank' })) }
 
 const face = m => {
-  if (m.face) return el('img', '', { src: SITE + m.face, alt: '', className: 'mug' });
+  if (m.face) return el('img', '', { src: m.face.startsWith('data:') ? m.face : SITE + m.face, alt: '', className: 'mug' });
   const c = el('canvas', '', { width: PUNKZ.N, height: PUNKZ.N }), g = c.getContext('2d'); c.setAttribute('aria-hidden', true);
   PUNKZ.faceOf(m.name, 'fellow').forEach((colour, i) => { g.fillStyle = colour; g.fillRect(i % PUNKZ.N, i / PUNKZ.N | 0, 1, 1) });
   return c;
