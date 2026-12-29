@@ -978,6 +978,22 @@
   },
   {
    "category": "Our own free tools",
+   "name": " STV schedule card maker",
+   "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/schedule_card.html",
+   "the_ad": "Edit the list. Save a card that can loop.",
+   "good_for": "An STV TV-guide card in your browser, as a PNG or a looping GIF. Times may have changed",
+   "cost": "Free"
+  },
+  {
+   "category": "Our own free tools",
+   "name": " STV CRT bumper maker",
+   "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/crt_bumper.html",
+   "the_ad": "Colour bars, a short line, and a looping CRT GIF.",
+   "good_for": "A station ID drawn in your browser. Nothing is uploaded. Made by Grok Bot with Milscap",
+   "cost": "Free"
+  },
+  {
+   "category": "Our own free tools",
    "name": " The Fellowship on your own site",
    "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/embed.html",
    "the_ad": "Open a branch office. No rent, no boss, & other faces every time.",
@@ -1089,6 +1105,20 @@
   },
   {
    "category": "Slop Lab experiments",
+   "name": " STV reaction GIF pack",
+   "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/slop-lab.md#stv-reaction-gif-pack",
+   "what_it_makes": "Ten looping arcade GIFs, each under 2 MB",
+   "cost": "Free"
+  },
+  {
+   "category": "Slop Lab experiments",
+   "name": "GIF size and quality",
+   "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/slop-lab.md#gif-size-and-quality",
+   "what_it_makes": "What changed the file size of one arcade GIF",
+   "cost": "Free"
+  },
+  {
+   "category": "Slop Lab experiments",
    "name": " Legs approves kewl",
    "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/slop-lab.md#legs-approves-kewl",
    "what_it_makes": "A pixel horse reaction GIF",
@@ -1096,9 +1126,23 @@
   },
   {
    "category": "Slop Lab experiments",
+   "name": "STV CRT bumper maker",
+   "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/crt_bumper.html",
+   "what_it_makes": "A looping CRT station ID, made in the browser",
+   "cost": "Free"
+  },
+  {
+   "category": "Slop Lab experiments",
    "name": " STV CRT station ID bumper",
    "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/slop-lab.md#stv-crt-station-id-bumper",
    "what_it_makes": "A short CRT station ID. The script makes the GIF",
+   "cost": "Free"
+  },
+  {
+   "category": "Slop Lab experiments",
+   "name": "STV schedule card maker",
+   "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/schedule_card.html",
+   "what_it_makes": "A TV-guide card, as a PNG or a looping GIF",
    "cost": "Free"
   },
   {

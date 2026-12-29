@@ -16,6 +16,7 @@ A quick guide for people and for AI agents. Links and licence warnings are in [T
 | Still image turned into video | Google Flow or Kling | Wan 2.2 on your own computer |
 | Captions and short clips | CapCut | Descript |
 | Short reaction GIF, no account | Our [arcade GIF maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/arcade_gif.html) | CapCut |
+| STV station ID or TV-guide card, in the browser | Our [CRT bumper maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/crt_bumper.html) or [schedule card maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/schedule_card.html) | The Python scripts on the [Slop Lab](SLOP_LAB.md) page |
 | Complete music video | CapCut with your own clips | slopcore toolkit, if you have the budget |
 | Checking your story for contradictions | NotebookLM | Claude |
 | Long coding sessions | Your coding agent with Caveman | A smaller model for simple steps |

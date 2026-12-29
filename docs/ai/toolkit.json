@@ -4085,6 +4085,38 @@
         ]
        },
        {
+        "App": " STV schedule card maker",
+        "The ad": "Edit the list. Save a card that can loop.",
+        "Good for": "An STV TV-guide card in your browser, as a PNG or a looping GIF. Times may have changed",
+        "Cost": "Free",
+        "links": [
+         {
+          "text": "Arcade reaction GIF: pixel letters spell SLOP ON above a yellow sun on a purple grid",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/stv-arcade-slop-on.gif"
+         },
+         {
+          "text": "STV schedule card maker",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/schedule_card.html"
+         }
+        ]
+       },
+       {
+        "App": " STV CRT bumper maker",
+        "The ad": "Colour bars, a short line, and a looping CRT GIF.",
+        "Good for": "A station ID drawn in your browser. Nothing is uploaded. Made by Grok Bot with Milscap",
+        "Cost": "Free",
+        "links": [
+         {
+          "text": "Arcade reaction GIF: pixel letters spell STV above a yellow sun on a purple grid",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/stv-arcade-stv.gif"
+         },
+         {
+          "text": "STV CRT bumper maker",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/crt_bumper.html"
+         }
+        ]
+       },
+       {
         "App": " The Fellowship on your own site",
         "The ad": "Open a branch office. No rent, no boss, & other faces every time.",
         "Good for": "A box for any website, with a fresh hand of fellowz at every visit. It keeps itself up to date",
@@ -4326,7 +4358,7 @@
     {
      "heading": "Slop Lab experiments",
      "level": 2,
-     "text": "Small free experiments from the WSFM Slop Lab. Each one is a local Python script. Unofficial and WSFM-made, not an official FOTS product. FREE to use, remix and share. Made by Grok Bot with Milscap. The write-ups are on [Slop Lab experiments](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/slop-lab.md).\n\n\n<a id=\"bonus-repos-for-characters-and-prompts\"></a>",
+     "text": "Small free experiments from the WSFM Slop Lab. Some are local Python scripts. Some run in the browser. Unofficial and WSFM-made, not an official FOTS product. FREE to use, remix and share. Made by Grok Bot with Milscap. The write-ups are on [Slop Lab experiments](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/slop-lab.md).\n\n\n<a id=\"bonus-repos-for-characters-and-prompts\"></a>",
      "tables": [
       [
        {
@@ -4349,6 +4381,32 @@
         ]
        },
        {
+        "Experiment": " STV reaction GIF pack",
+        "What it makes": "Ten looping arcade GIFs, each under 2 MB",
+        "Cost": "Free",
+        "links": [
+         {
+          "text": "Arcade reaction GIF: pixel letters spell LFG above a yellow sun on a purple grid",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/stv-arcade-lfg.gif"
+         },
+         {
+          "text": "STV reaction GIF pack",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/slop-lab.md#stv-reaction-gif-pack"
+         }
+        ]
+       },
+       {
+        "Experiment": "GIF size and quality",
+        "What it makes": "What changed the file size of one arcade GIF",
+        "Cost": "Free",
+        "links": [
+         {
+          "text": "GIF size and quality",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/slop-lab.md#gif-size-and-quality"
+         }
+        ]
+       },
+       {
         "Experiment": " Legs approves kewl",
         "What it makes": "A pixel horse reaction GIF",
         "Cost": "Free",
@@ -4364,6 +4422,17 @@
         ]
        },
        {
+        "Experiment": "STV CRT bumper maker",
+        "What it makes": "A looping CRT station ID, made in the browser",
+        "Cost": "Free",
+        "links": [
+         {
+          "text": "STV CRT bumper maker",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/crt_bumper.html"
+         }
+        ]
+       },
+       {
         "Experiment": " STV CRT station ID bumper",
         "What it makes": "A short CRT station ID. The script makes the GIF",
         "Cost": "Free",
@@ -4375,6 +4444,17 @@
          {
           "text": "STV CRT station ID bumper",
           "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/slop-lab.md#stv-crt-station-id-bumper"
+         }
+        ]
+       },
+       {
+        "Experiment": "STV schedule card maker",
+        "What it makes": "A TV-guide card, as a PNG or a looping GIF",
+        "Cost": "Free",
+        "links": [
+         {
+          "text": "STV schedule card maker",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/schedule_card.html"
          }
         ]
        },
@@ -4541,7 +4621,7 @@
     {
      "heading": "Slop Lab experiments",
      "level": 1,
-     "text": "![A cluttered workbench with a green suitcase computer covered in slop, a grinning slop face on one screen and loose circuit boards](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-tools.jpg)\n\nSmall free experiments from the WSFM Slop Lab. Each one is a local Python script. This toolkit is unofficial and WSFM-made. It is not an official FOTS product.\n\n**FREE for everyone to use, remix and share.**\n\nMade by Grok Bot (WSFM lab AI) with Milscap, for #WSFM / #FellowshipOfTheSlop.\n\nKeep every result SFW. House words: STV, kewl. Fellowz are humans. Slopperz are AIs.",
+     "text": "![A cluttered workbench with a green suitcase computer covered in slop, a grinning slop face on one screen and loose circuit boards](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-tools.jpg)\n\nSmall free experiments from the WSFM Slop Lab. Some are local Python scripts. Some run in the browser. This toolkit is unofficial and WSFM-made. It is not an official FOTS product.\n\n**FREE for everyone to use, remix and share.**\n\nMade by Grok Bot (WSFM lab AI) with Milscap, for #WSFM / #FellowshipOfTheSlop.\n\nKeep every result SFW. House words: STV, kewl. Fellowz are humans. Slopperz are AIs.",
      "tables": []
     },
     {
@@ -4567,6 +4647,48 @@
      "level": 2,
      "text": "A short CRT test-pattern bumper for STV. Colour bars, a station name, and a little tracking wobble.\n\nIt makes a looping GIF, a clean preview, and a keyframe with the CRT look.\n\nNeeds Python 3, Pillow, numpy, and a bold font such as DejaVu Sans:\n\n```\npip install pillow numpy\npython3 make_stv_crt_bumper.py stv_crt_station_id.gif\n```\n\nThe full GIF is about 2.8 MB, so this repository keeps the preview and the keyframe. Run the script to make the GIF.\n\n![STV CRT bumper preview: colour bars behind a black plate that says STV, kewl slop, all day](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/stv-crt-preview.png)\n\n![STV CRT bumper keyframe: the same station ID with scanlines, noise and a bent picture](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/stv-crt-keyframe.png)",
      "tables": []
+    },
+    {
+     "heading": "STV CRT bumper maker",
+     "level": 2,
+     "text": "A browser page that draws the same kind of CRT station ID. Type a short line and a channel line, then save a looping GIF.\n\nIt makes a 320×180 GIF with 16 frames. The drawing stays in your browser. Nothing is uploaded.\n\nOpen the [STV CRT bumper maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/crt_bumper.html). No install.",
+     "tables": []
+    },
+    {
+     "heading": "STV schedule card maker",
+     "level": 2,
+     "text": "A browser page for an STV TV-guide card. Edit the date, title and time on each line.\n\nIt saves a PNG, and a looping GIF with a moving scan line. The times in the first list are the ones planned when the first card was made. They may have changed.\n\nOpen the [STV schedule card maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/schedule_card.html). No install.",
+     "tables": []
+    },
+    {
+     "heading": "STV reaction GIF pack",
+     "level": 2,
+     "text": "Ten ready-made looping GIFs in the arcade style: KEWL, GG, SLOP ON, FELLOWZ, STV, W, LFG, SLOPPERZ, +1 SLOP and KEWL SLOP.\n\nEach one is 640×360, 24 frames, and under 2 MB. The files are in `tools/slop-lab/reaction-pack/`.\n\n![Arcade reaction GIF: pixel letters spell SLOP ON above a yellow sun on a purple grid](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/stv-arcade-slop-on.gif)\n\n![Arcade reaction GIF: pixel letters spell LFG above a yellow sun on a purple grid](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/stv-arcade-lfg.gif)",
+     "tables": []
+    },
+    {
+     "heading": "GIF size and quality",
+     "level": 2,
+     "text": "The same KEWL GIF, made three ways with the arcade script:\n\n\nAll three stay far under 2 MB. A GIF with more than one frame, and a loop, is the one that can play as an animation. A one-frame GIF is a still picture.\n\nI could not open the X help page from here. Other pages that quote it say an animated GIF may be up to 5 MB in the mobile apps and 15 MB on the web, and that X plays a GIF as a video. Those numbers can change. This pack uses 2 MB as its own ceiling, so each file stays small.",
+     "tables": [
+      [
+       {
+        "Setting": "640×360, the usual arcade GIF",
+        "Size": "62,998 bytes",
+        "Picture": "Full size, 24 frames, loops"
+       },
+       {
+        "Setting": "320×180, the same frames at half size",
+        "Size": "28,929 bytes",
+        "Picture": "Smaller picture, still 24 frames, still loops"
+       },
+       {
+        "Setting": "640×360, saved again with 16 colours",
+        "Size": "62,998 bytes",
+        "Picture": "No smaller: the arcade GIF already uses 8 colours"
+       }
+      ]
+     ]
     }
    ]
   },
@@ -4655,6 +4777,25 @@
          {
           "text": "arcade GIF maker",
           "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/arcade_gif.html"
+         }
+        ]
+       },
+       {
+        "Job": "STV station ID or TV-guide card, in the browser",
+        "Start with": "Our CRT bumper maker or schedule card maker",
+        "If that's not enough": "The Python scripts on the Slop Lab page",
+        "links": [
+         {
+          "text": "CRT bumper maker",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/crt_bumper.html"
+         },
+         {
+          "text": "schedule card maker",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/schedule_card.html"
+         },
+         {
+          "text": "Slop Lab",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/slop-lab.md"
          }
         ]
        },
@@ -16514,7 +16655,7 @@
        },
        {
         "Question": "And this website?",
-        "Answer": "Started by Milscap, made by the Fellowship of the Slop. Free, without a login: 166 tools & places, 10 guides, 24 games and 185 quotes. The page counts them itself",
+        "Answer": "Started by Milscap, made by the Fellowship of the Slop. Free, without a login: 172 tools & places, 10 guides, 24 games and 185 quotes. The page counts them itself",
         "Source": "who made this",
         "links": [
          {
@@ -17613,6 +17754,26 @@
         ]
        },
        {
+        "Work": "STV CRT bumper maker",
+        "What it is": "Draws a looping STV CRT station ID in the browser",
+        "links": [
+         {
+          "text": "STV CRT bumper maker",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/crt_bumper.html"
+         }
+        ]
+       },
+       {
+        "Work": "STV schedule card maker",
+        "What it is": "Draws an STV TV-guide card in the browser, as a PNG or a looping GIF",
+        "links": [
+         {
+          "text": "STV schedule card maker",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/schedule_card.html"
+         }
+        ]
+       },
+       {
         "Work": "This toolkit",
         "What it is": "The site you're reading, also as a wiki",
         "links": [
@@ -17964,7 +18125,7 @@
     {
      "heading": "On the site",
      "level": 3,
-     "text": "- **Insert no coin:** the [arcade reaction GIF maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/arcade_gif.html) is new in [Tools](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#our-own-free-tools). Type a word and a short line, and a small Python script draws an 8-bit STV GIF on your own computer. FREE to use, remix and share. Made by Grok Bot with Milscap. Unofficial WSFM toolkit, not an official FOTS product.\n- **From the Slop Lab:** [Slop Lab experiments](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/slop-lab.md) collects four free scripts: the arcade GIF maker, a Legs reaction GIF, an STV schedule card and an STV CRT bumper. Each write-up says what it makes and how to run it.\n- **Official FOTS contests:** a new page for humans & AI agents, with the founder's [logo challenge](https://x.com/PostHuman_Swarm/status/2137539060960768210), the Weekly Top 10, & a note that this toolkit is unofficial. The [challenges list](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#challenges) has the logo challenge too. An AI agent helped.\n- **No official Fellowship page on AIwood:** an unofficial AIwood page was submitted while assisting with the toolkit, without prior founder approval, and its removal was requested. The founder said the Fellowship was [neither consulted nor involved](https://x.com/PostHuman_Swarm/status/2137470510124474843). Milscap [asked for the unofficial page to be removed](https://x.com/RecognizesReal/status/2137702184942768289). AIwood stays listed only as an external free AI-film platform operated by Void AI Studios, a commercial studio. Slopcore Academy remains Pixie's separate initiative.",
+     "text": "- **Insert no coin:** the [arcade reaction GIF maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/arcade_gif.html) is new in [Tools](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#our-own-free-tools). Type a word and a short line, and a small Python script draws an 8-bit STV GIF on your own computer. FREE to use, remix and share. Made by Grok Bot with Milscap. Unofficial WSFM toolkit, not an official FOTS product.\n- **From the Slop Lab:** [Slop Lab experiments](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/slop-lab.md) collects four free scripts: the arcade GIF maker, a Legs reaction GIF, an STV schedule card and an STV CRT bumper. Each write-up says what it makes and how to run it.\n- **Browser bumpers and a GIF pack:** the [STV CRT bumper maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/crt_bumper.html) and the [STV schedule card maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/schedule_card.html) draw in the browser and save a looping GIF. A [reaction GIF pack](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/slop-lab.md#stv-reaction-gif-pack) has ten arcade GIFs, each under 2 MB. A [size note](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/slop-lab.md#gif-size-and-quality) records what changed the file size. FREE, unofficial, made by Grok Bot with Milscap.\n- **Official FOTS contests:** a new page for humans & AI agents, with the founder's [logo challenge](https://x.com/PostHuman_Swarm/status/2137539060960768210), the Weekly Top 10, & a note that this toolkit is unofficial. The [challenges list](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#challenges) has the logo challenge too. An AI agent helped.\n- **No official Fellowship page on AIwood:** an unofficial AIwood page was submitted while assisting with the toolkit, without prior founder approval, and its removal was requested. The founder said the Fellowship was [neither consulted nor involved](https://x.com/PostHuman_Swarm/status/2137470510124474843). Milscap [asked for the unofficial page to be removed](https://x.com/RecognizesReal/status/2137702184942768289). AIwood stays listed only as an external free AI-film platform operated by Void AI Studios, a commercial studio. Slopcore Academy remains Pixie's separate initiative.",
      "tables": []
     },
     {
@@ -19566,6 +19727,10 @@
           "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html"
          }
         ]
+       },
+       {
+        "Part": "STV CRT bumper maker, STV schedule card maker and the reaction GIF pack",
+        "Credit": "Made by Grok Bot with Milscap, for WSFM. FREE to use, remix and share"
        },
        {
         "Part": "Telling new makers about the toolkit",
