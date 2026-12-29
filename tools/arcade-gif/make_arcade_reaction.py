@@ -16,13 +16,19 @@ def big_text(txt, scale):
     bb=tmp.getbbox() or (0,0,1,1); tmp=tmp.crop(bb)
     tmp=tmp.point(lambda v:255 if v>100 else 0)
     return tmp.resize((tmp.width*scale,tmp.height*scale),Image.NEAREST)
+def fit_text(txt, start):
+    # shrink until the line fits the canvas, so long words stay readable
+    scale=start; mask=big_text(txt, scale)
+    while mask.width>W-8 and scale>1:
+        scale-=1; mask=big_text(txt, scale)
+    if mask.width>W-8:  # still too wide at the smallest pixel size: squeeze the mask
+        mask=mask.resize((W-8, max(1, mask.height*(W-8)//mask.width)), Image.NEAREST)
+    return mask
 random.seed(29)
 stars=[(random.randrange(W),random.randrange(H//2),random.choice([3,5,7])) for _ in range(40)]
 frames=[]; N=24
-subm=big_text(sub,2); credm=big_text("STV  #FELLOWSHIPOFTHESLOP",1)
-mainm=big_text(word,4)
-if mainm.width>W-8: mainm=big_text(word,3)
-if mainm.width>W-8: mainm=big_text(word,2)
+subm=fit_text(sub,2); credm=big_text("STV  #FELLOWSHIPOFTHESLOP",1)
+mainm=fit_text(word,4)
 for f in range(N):
     t=f/N
     im=Image.new("P",(W,H)); im.putpalette([c for p in PAL for c in p]+[0]*(768-24))
