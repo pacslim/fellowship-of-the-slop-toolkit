@@ -27,7 +27,7 @@ function go() {
   if (!pages.includes(page) && !apps[page]) page = '404';
   if (page !== current) {
     const main = $('#main'); current = page; document.body.dataset.page = page;
-    if (apps[page]) { const f = document.createElement('iframe'); f.className = 'app'; f.title = page.replace(/_/g, ' '); f.srcdoc = apps[page]; main.replaceChildren(f) }
+    if (apps[page]) { const f = document.createElement('iframe'); f.className = 'app'; f.title = page.replace(/_/g, ' '); f.srcdoc = apps[page]; f.addEventListener('load', () => f.contentDocument?.addEventListener('click', e => { const a = e.target.closest('a[href]'); if (!a || a.hasAttribute('download')) return; const m = a.getAttribute('href').match(/^([\w-]+)\.html(\?[^#]*)?(?:#(.*))?$/); if (!m || m[1] === 'fellowship-offline') return; e.preventDefault(); window.QUERY = m[2] || ''; if (m[2]) current = ''; const to = '#' + m[1] + (m[3] ? '/' + m[3] : ''); location.hash === to ? go() : location.hash = to })); main.replaceChildren(f) }
     else { const t = document.querySelector(`template[data-page="${page}"]`); main.replaceChildren(t.content.cloneNode(true)); $$('[data-pic]', main).forEach(i => i.src = pics[i.dataset.pic]); document.title = t.dataset.title; initPage() }
     $$('#menu a').forEach(a => a.getAttribute('href') === page + '.html' ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
     menu.classList.remove('open'); burger.setAttribute('aria-expanded', false);
