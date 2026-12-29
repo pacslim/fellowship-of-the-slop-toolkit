@@ -53,6 +53,8 @@ Free, all of it. More about the apps is in [Tools](TOOLS.md#our-own-free-tools).
 | [S.L.O.P. vs the 4A Alliance](LORE.md#slop-vs-the-4a-alliance-an-idea-by-gavin-gunhold) | A film poster for a film that doesn't exist, after an idea by Gavin gunhold |
 | [Second Life and OpenSim scripts](https://github.com/pacslim/Secondlife-s-LSL-Scripts) | Characters that chat, & a slop machine, in virtual worlds |
 | [Still to Loop](https://github.com/pacslim/still-to-loop) | Turns a still picture into a looping animation |
+| [STV CRT bumper maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/crt_bumper.html) | Draws a looping STV CRT station ID in the browser |
+| [STV schedule card maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/schedule_card.html) | Draws an STV TV-guide card in the browser, as a PNG or a looping GIF |
 | [This toolkit](https://github.com/pacslim/fellowship-of-the-slop-toolkit) | The site you're reading, also as a [wiki](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki) |
 | [WSFM front page](https://pacslim.github.io/) | The front door to all of this |
 | [WSFM Magick Lab](https://pacslim.github.io/wsfm-magick-lab/) | Thirteen small apps with divination, light & sound |

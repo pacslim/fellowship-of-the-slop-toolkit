@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>STV schedule card maker</title>
+<meta name="description" content="Make a free STV schedule card in your browser, as a PNG or a looping GIF. Unofficial WSFM toolkit.">
+<link rel="stylesheet" href="../site/assets/looks.css" data-fonts="wetpaint atkinson">
+<style>
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font:1rem/1.55 var(--text); overflow-wrap:break-word; }
+header, main { max-width:52rem; margin:auto; padding:16px; }
+h1 { margin:0 0 8px; font:400 clamp(1.8rem,6vw,2.6rem)/1.1 var(--head); color:var(--slime); }
+p { margin:8px 0 0; } a { color:var(--link); }
+.sub { color:var(--soft); }
+label { display:block; font-weight:600; margin:14px 0 4px; }
+textarea { width:100%; min-height:12rem; padding:9px 10px; border:1px solid var(--line); border-radius:8px; background:var(--bg); color:var(--ink); font:inherit; }
+canvas { display:block; width:min(100%,24rem); height:auto; margin-top:16px; border-radius:12px; background:#060a1c; }
+button, .btn { display:inline-block; margin:12px 8px 0 0; padding:9px 15px; border-radius:10px; border:2px solid var(--line); background:var(--panel); color:var(--ink); font:700 1rem/1.3 var(--text); text-decoration:none; cursor:pointer; }
+button.main-btn { background:var(--slime); border-color:var(--slime); color:var(--on-slime); }
+.status { min-height:1.5em; }
+@media (pointer:coarse) { textarea, button { font-size:max(1rem,16px); } button { min-height:44px; } }
+:focus-visible { outline:3px solid var(--slime); outline-offset:3px; }
+</style>
+</head>
+<body>
+<header>
+  <p class="sub"><a href="tools.html#our-own-free-tools">Tools</a> · unofficial WSFM toolkit</p>
+  <h1>STV schedule card maker</h1>
+  <p>Edit the list. The page draws an STV TV-guide card. Save a PNG, or a looping GIF with a moving scan line. Nothing is uploaded.</p>
+  <p><b>FREE for everyone to use, remix and share.</b></p>
+</header>
+<main>
+  <label for="rows">One showing a line: date, title, time</label>
+  <textarea id="rows">DEC 27 | NO ELEPHANTS | 12:00 CET
+DEC 28 | Dear Site | 12:00 CET
+DEC 29 | Just One More | 12:00 CET
+DEC 30 | Ready Slopper One | 12:00 CET
+DEC 31 | Press Start | 18:00 CET
+JAN 01 | Nieuwjaarsduik | 12:00 CET
+JAN 02 | Who Ate the Art? | 12:00 CET
+JAN 03 | Autoplay | 12:00 CET
+JAN 04 | Six... Seven | 17:00 CET
+JAN 05 | WEIRD NEWZ: The Fridge Cooks | 17:00 CET
+JAN 06 | WEIRD NEWZ: The Shampoo Drone | 17:00 CET
+JAN 07 | The Little Cloud | 17:00 CET
+JAN 08 | The Lore So Far, Pt. 1 | 17:00 CET
+JAN 09 | The Lore So Far, Pt. 2: Duck Lab | 17:00 CET</textarea>
+  <p class="sub">The times are the ones planned when the first card was made. They may have changed. This card is unofficial.</p>
+  <canvas id="view" width="480" height="640" aria-label="Preview of the STV schedule card"></canvas>
+  <p>
+    <button class="main-btn" id="make" type="button">Make the GIF</button>
+    <button id="png" type="button">Save a PNG</button>
+    <a class="btn" id="save" download="stv-schedule-card.gif" hidden>Download the GIF</a>
+    <a class="btn" id="still" download="stv-schedule-card.png" hidden>Download the PNG</a>
+  </p>
+  <p class="status" id="status" role="status">The preview is looping. Edit a line, then make the GIF.</p>
+  <p class="sub">Made by Grok Bot (WSFM lab AI) with Milscap, for #WSFM / #FellowshipOfTheSlop. This toolkit is unofficial and WSFM-made. It is not an official FOTS product. Keep it SFW.</p>
+</main>
+<script src="../site/assets/gif.js"></script>
+<script>
+const PAL = [[6,10,28],[8,16,42],[64,240,255],[255,190,60],[255,70,200],[240,246,255],[150,170,210],[255,60,70],[20,6,16],[40,48,78],[4,10,24],[18,28,58]];
+const view = document.querySelector('#view'), ctx = view.getContext('2d', { willReadFrequently: true });
+const rows = document.querySelector('#rows'), status = document.querySelector('#status'), save = document.querySelector('#save'), still = document.querySelector('#still');
+let tick = 0, gifUrl = '', pngUrl = '';
+function shows() {
+  return rows.value.split('\n').map(line => line.split('|').map(part => part.trim())).filter(part => part[0]).slice(0, 14);
+}
+function draw(t) {
+  const w = view.width, h = view.height, list = shows();
+  ctx.fillStyle = '#060a1c'; ctx.fillRect(0, 0, w, h);
+  ctx.strokeStyle = '#40f0ff'; ctx.lineWidth = 3; ctx.strokeRect(12, 12, w - 24, h - 24);
+  ctx.strokeStyle = '#ff46c8'; ctx.lineWidth = 2; ctx.strokeRect(20, 20, w - 40, h - 40);
+  ctx.fillStyle = '#08102a'; ctx.fillRect(32, 32, w - 64, 78);
+  ctx.fillStyle = '#f0f6ff'; ctx.font = '700 28px sans-serif'; ctx.textAlign = 'center'; ctx.fillText('STV NOW PLAYING', w / 2, 68);
+  ctx.fillStyle = '#ffbe3c'; ctx.font = '700 14px sans-serif'; ctx.fillText('TV GUIDE  ·  #FellowshipOfTheSlop', w / 2, 94);
+  ctx.textAlign = 'left';
+  const top = 124, rowH = 32;
+  list.forEach((part, i) => {
+    const y = top + i * rowH;
+    ctx.fillStyle = i % 2 ? '#121c3a' : '#08102a'; ctx.fillRect(32, y, w - 64, rowH - 4);
+    ctx.fillStyle = '#ffbe3c'; ctx.font = '700 12px sans-serif'; ctx.fillText(part[0] || '', 40, y + 18);
+    ctx.fillStyle = '#f0f6ff';
+    let title = part[1] || '', size = 12;
+    ctx.font = '700 ' + size + 'px sans-serif';
+    while (size > 8 && ctx.measureText(title).width > 268) { size -= 1; ctx.font = '700 ' + size + 'px sans-serif' }
+    ctx.fillText(title, 118, y + 18);
+    ctx.fillStyle = '#40f0ff'; ctx.textAlign = 'right'; ctx.fillText(part[2] || '', w - 40, y + 18); ctx.textAlign = 'left';
+  });
+  ctx.fillStyle = '#96aad2'; ctx.font = '700 12px sans-serif'; ctx.textAlign = 'center';
+  ctx.fillText('Times may have changed. Unofficial WSFM card.', w / 2, h - 28);
+  const band = 40 + ((t * 28) % (h - 80));
+  ctx.fillStyle = 'rgba(64,240,255,.16)'; ctx.fillRect(24, band, w - 48, 10);
+  if (t % 8 < 5) { ctx.fillStyle = '#ff3c46'; ctx.beginPath(); ctx.arc(42, 48, 6, 0, Math.PI * 2); ctx.fill() }
+}
+function loop() { draw(tick++ % 12); requestAnimationFrame(loop) }
+document.querySelector('#make').onclick = () => {
+  status.textContent = 'Making the GIF…';
+  const frames = [];
+  for (let t = 0; t < 12; t++) { draw(t); frames.push(SLOP_GIF.indexes(ctx.getImageData(0, 0, view.width, view.height).data, PAL)) }
+  const bytes = SLOP_GIF.gif(frames, view.width, view.height, PAL, 10);
+  if (gifUrl) URL.revokeObjectURL(gifUrl);
+  gifUrl = URL.createObjectURL(new Blob([bytes], { type: 'image/gif' }));
+  save.href = gifUrl; save.hidden = false; save.dataset.bytes = bytes.length; save.dataset.frames = 12; save.dataset.gif = bytes[0] === 71 && bytes[1] === 73 && bytes[2] === 70 ? '1' : '0';
+  status.textContent = 'GIF ready, ' + bytes.length + ' bytes, 12 frames. It loops.';
+  draw(tick % 12);
+};
+document.querySelector('#png').onclick = () => {
+  draw(0);
+  view.toBlob(async blob => {
+    if (pngUrl) URL.revokeObjectURL(pngUrl);
+    pngUrl = URL.createObjectURL(blob);
+    const head = new Uint8Array(await blob.arrayBuffer());
+    still.href = pngUrl; still.hidden = false; still.dataset.bytes = blob.size; still.dataset.png = head[0] === 0x89 && head[1] === 0x50 && head[2] === 0x4E && head[3] === 0x47 ? '1' : '0';
+    status.textContent = 'PNG ready, ' + blob.size + ' bytes.';
+  }, 'image/png');
+};
+rows.oninput = () => draw(tick % 12);
+loop();
+</script>
+</body>
+</html>

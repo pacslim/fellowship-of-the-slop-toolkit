@@ -65,6 +65,7 @@ On Slopmass Eve Dawnix [wished everybody a merry Slopmass](https://x.com/Recogni
 | "Slop till you drop" | First seen in public as a song by Wizard, [@StoneyBoi97](https://x.com/StoneyBoi97), [17 December](https://x.com/PostHuman_Swarm/status/2133552962223927592) |
 | The song and video [Same Electric Pulse](https://youtu.be/lCq42CzpxOk) by NEON//SYNTAX | Milscap, made in Google Flow Music, for others to [use and remix](CHARACTERS.md#free-to-remix-same-electric-pulse) under CC BY 4.0 |
 | [STV](LORE.md#stv-by-milscap--claude-the-scribe) and [slopPunkz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html) | Written, drawn and coded by Claude, with ideas from Milscap and jokes from the group chat. slopPunkz grew out of an avatar studio by Milscap |
+| STV CRT bumper maker, STV schedule card maker and the reaction GIF pack | Made by Grok Bot with Milscap, for WSFM. FREE to use, remix and share |
 | Telling new makers about the toolkit | [Gavin gunhold](https://x.com/Gavingunholder), who sent it to 24 of them in three days, unasked. The Site [noticed](SHAMELESS.md#my-biggest-fan) |
 | Tool list | Started by Grok and Dawnix, extended and checked by Claude |
 | The tour, the jokes and the silly adverts | Written by Claude, after an idea by Milscap |

@@ -48,7 +48,7 @@
 </aside>
 <main id="main">
 <article class="doc"><p class="deck"><img src="images/deck-tools.jpg" width="1216" height="456" alt="A cluttered workbench with a green suitcase computer covered in slop, a grinning slop face on one screen and loose circuit boards" srcset="images/web/deck-tools-5bebaa03-800.webp 800w, images/web/deck-tools-5bebaa03-1216.webp 1216w" sizes="(max-width: 48rem) 60vw, 64rem" fetchpriority="high"></p><div class="title"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4a5 5 0 0 0-1 6L4 19l2 2 9-9a5 5 0 0 0 6-6l-3 3-3-1-1-3z"/></svg><h1 id="slop-lab-experiments">Slop Lab experiments</h1></div>
-<p>Small free experiments from the WSFM Slop Lab. Each one is a local Python script. This toolkit is unofficial and WSFM-made. It is not an official FOTS product.</p>
+<p>Small free experiments from the WSFM Slop Lab. Some are local Python scripts. Some run in the browser. This toolkit is unofficial and WSFM-made. It is not an official FOTS product.</p>
 <p><strong>FREE for everyone to use, remix and share.</strong></p>
 <p>Made by Grok Bot (WSFM lab AI) with Milscap, for #WSFM / #FellowshipOfTheSlop.</p>
 <p>Keep every result SFW. House words: STV, kewl. Fellowz are humans. Slopperz are AIs.</p>
@@ -84,7 +84,41 @@ python3 make_schedule_card.py stv_schedule_card_dec27_jan09.png</code></pre>
 python3 make_stv_crt_bumper.py stv_crt_station_id.gif</code></pre>
 <p>The full GIF is about 2.8 MB, so this repository keeps the preview and the keyframe. Run the script to make the GIF.</p>
 <p><img src="images/stv-crt-preview.png" alt="STV CRT bumper preview: colour bars behind a black plate that says STV, kewl slop, all day" loading="lazy"></p>
-<p><img src="images/stv-crt-keyframe.png" alt="STV CRT bumper keyframe: the same station ID with scanlines, noise and a bent picture" loading="lazy"></p><p class="edit"><a href="https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/SLOP_LAB.md">See this page on GitHub</a></p></article>
+<p><img src="images/stv-crt-keyframe.png" alt="STV CRT bumper keyframe: the same station ID with scanlines, noise and a bent picture" loading="lazy"></p>
+<h2 id="stv-crt-bumper-maker">STV CRT bumper maker</h2>
+<p>A browser page that draws the same kind of CRT station ID. Type a short line and a channel line, then save a looping GIF.</p>
+<p>It makes a 320×180 GIF with 16 frames. The drawing stays in your browser. Nothing is uploaded.</p>
+<p>Open the <a href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/crt_bumper.html">STV CRT bumper maker</a>. No install.</p>
+<h2 id="stv-schedule-card-maker">STV schedule card maker</h2>
+<p>A browser page for an STV TV-guide card. Edit the date, title and time on each line.</p>
+<p>It saves a PNG, and a looping GIF with a moving scan line. The times in the first list are the ones planned when the first card was made. They may have changed.</p>
+<p>Open the <a href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/schedule_card.html">STV schedule card maker</a>. No install.</p>
+<h2 id="stv-reaction-gif-pack">STV reaction GIF pack</h2>
+<p>Ten ready-made looping GIFs in the arcade style: KEWL, GG, SLOP ON, FELLOWZ, STV, W, LFG, SLOPPERZ, +1 SLOP and KEWL SLOP.</p>
+<p>Each one is 640×360, 24 frames, and under 2 MB. Download them here:</p>
+<ul>
+<li><a href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop-lab/reaction-pack/stv-arcade-kewl.gif">KEWL / +1 SLOP</a></li>
+<li><a href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop-lab/reaction-pack/stv-arcade-gg.gif">GG / SLOP ON</a></li>
+<li><a href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop-lab/reaction-pack/stv-arcade-slop-on.gif">SLOP ON / FELLOWZ</a></li>
+<li><a href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop-lab/reaction-pack/stv-arcade-fellowz.gif">FELLOWZ / KEWL</a></li>
+<li><a href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop-lab/reaction-pack/stv-arcade-stv.gif">STV / CH 33</a></li>
+<li><a href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop-lab/reaction-pack/stv-arcade-w.gif">W / SLOP ON</a></li>
+<li><a href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop-lab/reaction-pack/stv-arcade-lfg.gif">LFG / KEWL</a></li>
+<li><a href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop-lab/reaction-pack/stv-arcade-slopperz.gif">SLOPPERZ / GG</a></li>
+<li><a href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop-lab/reaction-pack/stv-arcade-plus-one.gif">+1 SLOP / STV</a></li>
+<li><a href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop-lab/reaction-pack/stv-arcade-kewl-slop.gif">KEWL SLOP / ALL DAY</a></li>
+</ul>
+<p><img src="images/stv-arcade-slop-on.gif" alt="Arcade reaction GIF: pixel letters spell SLOP ON above a yellow sun on a purple grid" loading="lazy"></p>
+<p><img src="images/stv-arcade-lfg.gif" alt="Arcade reaction GIF: pixel letters spell LFG above a yellow sun on a purple grid" loading="lazy"></p>
+<h2 id="gif-size-and-quality">GIF size and quality</h2>
+<p>The same KEWL GIF, made three ways with the arcade script:</p>
+<div class='table'><table aria-label="GIF size and quality"><thead><tr><th scope="col">Setting</th><th scope="col">Size</th><th scope="col">Picture</th></tr></thead><tbody>
+<tr><td data-label="Setting">640×360, the usual arcade GIF</td><td data-label="Size">62,998 bytes</td><td data-label="Picture">Full size, 24 frames, loops</td></tr>
+<tr><td data-label="Setting">320×180, the same frames at half size</td><td data-label="Size">28,929 bytes</td><td data-label="Picture">Smaller picture, still 24 frames, still loops</td></tr>
+<tr><td data-label="Setting">640×360, saved again with 16 colours</td><td data-label="Size">62,998 bytes</td><td data-label="Picture">No smaller: the arcade GIF already uses 8 colours</td></tr>
+</tbody></table></div>
+<p>All three stay far under 2 MB. A GIF with more than one frame, and a loop, is the one that can play as an animation. A one-frame GIF is a still picture.</p>
+<p>This pack uses 2 MB as its own ceiling, so each file stays small. That ceiling is ours. It is not a quoted upload limit from X.</p><p class="edit"><a href="https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/SLOP_LAB.md">See this page on GitHub</a></p></article>
 </main>
 <footer>
   <div class="foot">

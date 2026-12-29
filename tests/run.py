@@ -9,7 +9,7 @@ STEPS = [[PY, "build_site.py"], [PY, "build_ai.py"], [PY, "build_offline.py"], [
          ["node", "tests/sitecount_test.mjs", APP], ["node", "tests/pad_test.mjs", APP],
          ["node", "tests/padwait_test.mjs", APP], ["node", "tests/share_test.mjs", "docs/assets/share.js"],
          ["node", "tests/fun_test.mjs", "docs/assets/fun.js"], ["node", "tests/doom_test.mjs", "docs/assets/doom.js"], ["node", "tests/talk_test.mjs", "docs/assets/talk.js"], ["node", "tests/voice_test.mjs", "docs/assets/voice.js"], ["node", "tests/play_test.mjs", "docs/assets"],
-         ["node", "tests/punk_test.mjs", "docs/slop_punkz.html"], ["node", "tests/browser_test.mjs"], ["node", "tests/access_test.mjs", "quick"]]
+         ["node", "tests/punk_test.mjs", "docs/slop_punkz.html"], ["node", "tests/gif_tools_test.mjs"], ["node", "tests/browser_test.mjs"], ["node", "tests/access_test.mjs", "quick"]]
 
 
 def run(step):
