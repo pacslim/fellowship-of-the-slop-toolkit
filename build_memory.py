@@ -59,7 +59,7 @@ def tables(name):
 
 
 def makers(cell):
-    """The people in a table cell: 'Music by Pixi, [@Pixi_Punk](…), video by Nisha, [@nishaaiceo](…)'. Gives (names, handle)."""
+    """The people in a table cell: 'Music by Pixi, [@Pixi_Punk](…), video by Ow Kewl, [@OwKewl](…)'. Gives (names, handle)."""
     at = 0
     for m in CREDIT.finditer(cell):
         words = re.sub(r"[\s,]+(?:by)?[\s,]*$", "", plain(cell[at:m.start()]))

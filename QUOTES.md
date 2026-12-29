@@ -87,7 +87,6 @@ Are you in the Fellowship and not in here yet? [Send us your best line](https://
 | Pandora Parallel, [@PandoraParallel](https://x.com/PandoraParallel) | ***"here's to all the beautiful things we never thought we'd get to create"*** | [on X](https://x.com/PandoraParallel/status/2136238960854913146) |
 | Paul Boyer, [@PaulRonaldBoyer](https://x.com/PaulRonaldBoyer) | ***"Imagine telling them theyre not REAL artists because the camera did all the work."*** | [on X](https://x.com/PaulRonaldBoyer/status/2136132689732182271) |
 | Peter Truax, [@peter_truax](https://x.com/peter_truax) | ***"IT work is like Hotel California."*** | [on X](https://x.com/peter_truax/status/2136566032223670727) |
-| Pixi, [@Pixi_Punk](https://x.com/Pixi_Punk) | ***"It was so much fun to collab with Nisha!"*** | [on X](https://x.com/Pixi_Punk/status/2135980916925157705) |
 | Pixie, [@pixieofficially](https://x.com/pixieofficially) | ***"we are so taking back all the platforms."*** | [on X](https://x.com/pixieofficially/status/2135908610278572261) |
 | Pixie, [@pixieofficially](https://x.com/pixieofficially) | ***"you're getting a vip/og badge for life"*** <sub>to Milscap</sub> | [on X](https://x.com/pixieofficially/status/2136115564544446793) |
 | Post-Human Swarm, founder, [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) | ***"AND SO THE FELLOWSHIP OF THE SLOP WAS BORN"*** | [on X](https://x.com/PostHuman_Swarm/status/2132969876943785988) |
@@ -136,7 +135,6 @@ Are you in the Fellowship and not in here yet? [Send us your best line](https://
 | Upstairs Room Software, [@UR_Software](https://x.com/UR_Software) | ***"Fly low under the radar, watch your fuel and bring down the bridge."*** | [on X](https://x.com/UR_Software/status/2136535655434031114) |
 | Velvet, [@Stolentimes111](https://x.com/Stolentimes111) | ***"we are basically in a band!"*** | [on X](https://x.com/Stolentimes111/status/2134367104107164119) |
 | Vernal Root, [@vernalroot](https://x.com/vernalroot) | ***"There are a lot of talent on display."*** <sub>about our playlist</sub> | [on X](https://x.com/vernalroot/status/2135988374028902651) |
-| Void AI Studios, [@voidaistudios](https://x.com/voidaistudios) | ***"Oh hey, this is so cool."*** | [on X](https://x.com/voidaistudios/status/2135969201319993750) |
 | wecomeinpeacedoyou, [@wecomeinpeacedu](https://x.com/wecomeinpeacedu) | ***"I hope it’s as awesome for you as it has been for us"*** | [on X](https://x.com/wecomeinpeacedu/status/2136541703922434159) |
 
 ## Slopperz

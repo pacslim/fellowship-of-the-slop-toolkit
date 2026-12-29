@@ -2,7 +2,7 @@
 
 ![A cluttered workbench with a green suitcase computer covered in slop, a grinning slop face on one screen and loose circuit boards](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-tools.jpg)
 
-Checked 23 December 2026: links tested, and licences of the open-source projects looked up on their own pages. Pixabay, Ko-fi and Chub block automatic checks.
+Checked 23 December 2026: links tested, and licences of the open-source projects looked up on their own pages. Pixabay, Ko-fi and Chub block automatic checks. Local runners and model licences checked 29 December 2026 are in [guide 13](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#13-related-sources) and [Local models](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/local.md).
 
 - **Free plan** means the service has offered free use. Limits change often, so check the site.
 - **Free plan does not mean commercial use.** Many music services allow that only on paid plans.

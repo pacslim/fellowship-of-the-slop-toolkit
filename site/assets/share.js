@@ -119,12 +119,12 @@ function sharePanel(thing) {
   const PASTE = 'Picture copied. Paste it in your post with Ctrl+V, or Cmd+V on a Mac.', SAVE = 'This browser cannot copy pictures. Save the picture and add it to your post yourself.';
   text.value = shareText(thing, last); at('[data-s=send]').hidden = !can; said.textContent = note || '';
   for (const [name, link] of Object.entries(file ? PEOPLE : { ...PEOPLE, ...PAGES_ONLY })) {
-    const a = document.createElement('a'); a.className = 'btn'; a.textContent = name; a.target = '_blank'; a.rel = 'noopener'; a.href = link(text.value, url);
+    const a = document.createElement('a'); a.className = 'btn'; a.textContent = name; a.target = '_blank'; a.rel = 'noopener noreferrer'; a.href = link(text.value, url);
     // a link cannot carry a picture, so it is copied first
     a.onclick = async e => {
       a.href = link(text.value, url);
       if (!file || copied) return;
-      e.preventDefault(); const ok = await copyPicture(), w = name === 'E-mail' ? (location.href = a.href) : open(a.href, '_blank');
+      e.preventDefault(); const ok = await copyPicture(), w = name === 'E-mail' ? (location.href = a.href) : open(a.href, '_blank', 'noopener,noreferrer');
       if (w?.opener) w.opener = null;
       copied = true; said.textContent = (ok ? PASTE : SAVE) + (w ? '' : ` Now press ${name} again.`);
     };

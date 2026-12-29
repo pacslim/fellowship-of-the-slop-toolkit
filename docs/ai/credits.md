@@ -42,6 +42,9 @@ On Slopmass Eve Dawnix [wished everybody a merry Slopmass](https://x.com/Recogni
 | Fellowship Gallery, YouTube collab playlist, #SlopPrompt | Milscap, [@RecognizesReal](https://x.com/RecognizesReal) |
 | THE FELLOWSHIP OF THE SLOP, the character chain and the group chat | [@PostHuman_Swarm](https://x.com/PostHuman_Swarm). [Birth](https://x.com/PostHuman_Swarm/status/2132969876943785988) and [launch](https://x.com/PostHuman_Swarm/status/2133993868911595798) |
 | [The Great Muffin War](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-great-muffin-war-by-milscap--dawnix) and Error 418, as told here | Milscap and Dawnix. [Ow Kewl](https://x.com/OwKewl/status/2135105857641742814) started the snowball fight, and the ducks and [Virtual Blue Beamed Muffins](https://youtu.be/fxsRfAng6hw) are his too. Macho Santa is by [Joshua](https://x.com/Renkasha/status/2135143827476492562) |
+| Guide 11, the founder's AI video sheets | The founder, [@PostHuman_Swarm](https://x.com/PostHuman_Swarm), [the cheat sheet](https://x.com/PostHuman_Swarm/status/2137679214513938812). Summarized by an AI agent. Public replies credited beside the sheet |
+| Guide 12, community prompts | The fellowz named beside each public post. Summarized by an AI agent |
+| Guide 13, related sources, and [Local models](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/local.md) | The projects named there, from their own public pages. Put together by an AI agent |
 | Guide 2, making a song sound finished | DoctorZorro, [@Doctorzorro11](https://x.com/Doctorzorro11/status/2136112747876135304) |
 | Guide 6, several AIs in one shared folder | [Ow Kewl](https://x.com/OwKewl), shortened by Claude |
 | Guides 1 to 4 and 7, and WHICH_TOOL.md | Written by Claude. Guides 1 and 4 build on answers by Grok, guide 1 also on points from Thomas Duder and Silky Wing |

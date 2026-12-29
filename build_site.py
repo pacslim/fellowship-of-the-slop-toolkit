@@ -17,6 +17,7 @@ PAGES = [
     ("WHICH_TOOL.md", "which-tool", "Which tool?", "Which free AI tool to pick for which job."),
     ("PROMPTS.md", "prompts", "Prompts", "Prompts and techniques you can copy, with notes on what was tested."),
     ("GUIDES.md", "guides", "Guides", "Short guides on characters, music, video, promotion and AI teamwork."),
+    ("LOCAL.md", "local", "Local models", "How to run AI models on your own computer, with a setup tutorial and FAQ."),
     ("PROJECTS.md", "projects", "Projects", "Radio, TV, games, music and challenges by makers around the Fellowship."),
     ("CONTESTS.md", "contests", "Contestz", "Unofficial summary of official FOTS contests, for humans and AI agents."),
     ("GAMES.md", "games", "Games", "Games by fellowz and free ones by others. Many of them play right on the page."),
@@ -54,6 +55,7 @@ DECKS = {
     "tools": ("deck-tools.jpg", "A cluttered workbench with a green suitcase computer covered in slop, a grinning slop face on one screen and loose circuit boards"),
     "slop-lab": ("deck-tools.jpg", "A cluttered workbench with a green suitcase computer covered in slop, a grinning slop face on one screen and loose circuit boards"),
     "guides": ("deck-guides.jpg", "A pile of cassettes, floppy drives, blank manuals and an old green computer next to a coffee mug"),
+    "local": ("deck-tools.jpg", "A cluttered workbench with a green suitcase computer covered in slop, a grinning slop face on one screen and loose circuit boards"),
     "lore": ("deck-lore.jpg", "A junkyard at night where a penguin stands on a glowing green television"),
     "projects": ("deck-projects.jpg", "A green robot fox with goggles tinkering at a cluttered workbench"),
     "contests": ("deck-projects.jpg", "A green robot fox with goggles tinkering at a cluttered workbench"),
@@ -91,6 +93,7 @@ ICONS = {
     "which-tool": "M12 3v18M5 5h12l3 2.5-3 2.5H5zM19 12H8l-3 2.5L8 17h11z",
     "prompts": "M3 4h18v16H3zM7 9l3 3-3 3M13 15h4",
     "guides": "M4 4h7l1 2 1-2h7v15h-7l-1 2-1-2H4zM12 6v15",
+    "local": "M4 5h16v11H4zM8 20h8M12 16v4",
     "projects": "M12 2c4 3 5 7 4 12H8C7 9 8 5 12 2zM8 10l-4 4v4l4-3M16 10l4 4v4l-4-3M10 18v3M14 18v3",
     "contests": "M8 4h8v3a4 4 0 0 1-8 0V4zM6 4H4v2a3 3 0 0 0 3 3M18 4h2v2a3 3 0 0 1-3 3M12 11v4M8 20h8M9 15h6",
     "games": "M7 7h10a5 5 0 0 1 5 5v2a3.500 3.500 0 0 1-6.500 2h-7A3.500 3.500 0 0 1 2 14v-2a5 5 0 0 1 5-5zM7 10v4M5 12h4M15.500 13v.01M18 11v.01",
@@ -364,7 +367,7 @@ def games(lines):
         a = slug(name)
         assert (ROOT / "images" / f"game-{a}.png").exists(), f"GAMES.md: {name} needs a picture, images/game-{a}.png. MAINTAINING.md tells how"
         go = "".join(f'<a class="btn{"" if n else " main-btn"}" href="{attr(link(url))}"' + (f' data-game="{how[text]}"' if text in how else "") + f'>{html.escape(text)}<span class="unseen">: {html.escape(name)}</span></a>' for n, (text, url) in enumerate(re.findall(r"\[([^\]]+)\]\(([^)]+)\)", links)))
-        yield a, name, f"{plain(by)} \u00b7 {plain(what)}", f'<article class="game"><img src="images/game-{a}.png" width="240" height="160" alt="" loading="lazy"><h3 id="{a}">{html.escape(name)}</h3><p class="by">{inline(by)}</p><p>{inline(what)}</p><p class="row">{go}</p></article>'
+        yield a, name, f"{plain(by)} \u00b7 {plain(what)}", f'<article class="game"><img src="images/game-{a}.png" width="240" height="160" alt="Screenshot of {html.escape(name)}" loading="lazy"><h3 id="{a}">{html.escape(name)}</h3><p class="by">{inline(by)}</p><p>{inline(what)}</p><p class="row">{go}</p></article>'
 
 
 def shots(lines):
@@ -650,6 +653,9 @@ def frame(page, title, desc, body, extra=""):
         t = t.replace('<main id="main">', news + '<main id="main">')
     for k, v in dict(TITLE=html.escape(title), DESC=html.escape(desc), URL=url, SITE=SITE, MENU=menu, FOOT=foot, REPO=REPO, PAGE=page, SLOP=SLOP.format(""), ISEARCH=icon("search"), IDICE=icon("dice"), ITOUR=icon("tour"), IDROP=icon("drop"), IEASY=icon("easy"), ISHARE=icon("share"), ISUN=icon("sun"), EXTRA=extra, OWN="".join(f'<script src="assets/{f}" defer></script>\n' for f in OWN_SCRIPT.get(page, [])), BODY=body).items():
         t = t.replace("{{" + k + "}}", v)
+    # GitHub Pages serves this file for a missing address such as /foo/bar. Relative files would then look under /foo/.
+    if page == "404":
+        t = t.replace("<head>", '<head>\n<script>(()=>{const b=document.createElement("base"),p=location.pathname,r="/fellowship-of-the-slop-toolkit/";b.href=location.protocol==="file:"?location.href.replace(/[^/]*$/,""):p.includes(r)?p.slice(0,p.indexOf(r)+r.length):"/";document.head.insertAdjacentElement("afterbegin",b)})()</script>', 1)
     save(OUT / f"{page}.html", with_csp(t, name=page))
 
 

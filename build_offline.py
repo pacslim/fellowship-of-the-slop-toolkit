@@ -55,9 +55,9 @@ def main():
         if f.name == NAME:
             continue
         if '<main id="main">' not in t:
-            packed = pack(t)
+            packed = pack(re.sub(r'"(images/face-[^"]+)"', lambda m: f'"data:image/png;base64,{b64(m[1])}"', t))
             packed = re.sub(r'href="(arcade-gif/[^"]+)"', lambda m: f'href="data:application/octet-stream;base64,{b64(m[1])}" download="{pathlib.Path(m[1]).name}"', packed)
-            apps[f.stem] = packed
+            apps[f.stem] = with_csp(packed)
             continue
         body = re.search(r'<main id="main">\n(.*?)\n</main>', t, re.S)[1].replace(SITE + '"', 'index.html"').replace(SITE + "images/", "images/").replace('href="images/', f'href="{SITE}images/')
         body = pack(re.sub(r' (?:srcset|sizes|fetchpriority)="[^"]*"', "", body))

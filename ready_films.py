@@ -25,7 +25,7 @@ FILMS = [
          swap=[("LORE.md", "So he isn't slop, he's Harold |", "So he isn't slop, he's Harold. [A night later](LINK) he counted the r's in strawberry, and now he has an office |")]),
     dict(id="rC_b8AORmcQ", name="What If AI Had a School?", day="26 Dec 2026", at="21:35", link="https://youtube.com/shorts/rC_b8AORmcQ",
          log="**Slop the planet!** Hacking it was easy, but then what? You open [a school](LINK). Lesson 1: hands. Group work: everybody gets credit, even the sandwich. A fan commercial for [Slopcore Academy](LORE.md#slopcore-academy-by-pixie), with the four steps to get in.",
-         history="Milscap and Claude the Scribe publish an unofficial fan commercial for Slopcore Academy at 21:35, with the four steps to get in | [film](LINK), [the school](https://voidai.studio/aiwood/@slopcoreacademy/join)",
+         history="Milscap and Claude the Scribe publish an unofficial fan commercial for Slopcore Academy at 21:35, with the four steps to get in | [film](LINK), [the school](https://x.com/SlopcoreAcademy)",
          lore=["The spokesman of the Department of Beige | Presents [a clean planet](LINK). He wiped it so well that a continent came off. Now there's slime on his head, and he says it's warm"],
          quotes=[("The spokesman of Beige", "That was a continent.", "after cleaning the planet"), ("Kevin", "Yes.", "asked how many fingers")],
          mind=["Q: What do you learn at Slopcore Academy? | What is lesson 1 at Slopcore Academy? | How many fingers does a hand have?\nA: Lesson 1 is hands. The professor asked how many fingers there were. Kevin said yes, and that was correct. The house rule: we don't slop the drums. And in group work everybody gets credit, even the sandwich. => lore.html#slopcore-academy-by-pixie"],

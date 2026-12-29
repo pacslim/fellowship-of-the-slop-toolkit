@@ -2,7 +2,7 @@
 
 # Fellowship of the Slop: open toolkit
 
-A home & a free kit for people who make art, music, video & games with AI: tools, prompts, guides, apps, characters, projects & lore. No account, no bill, no paid ads.
+A home & a free kit for people who make art, music, video & games with AI: tools, prompts, guides, apps, characters, projects & lore. No account, no bill, no paid ads. This toolkit is unofficial. It does not speak for the Fellowship.
 
 **[Open the website](https://pacslim.github.io/fellowship-of-the-slop-toolkit/)** · **[Join us](JOIN.md)** · [Submit something](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/new/choose) · [Wiki](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki) · [Download as one file](https://github.com/pacslim/fellowship-of-the-slop-toolkit/raw/main/docs/fellowship-offline.html)
 
@@ -86,6 +86,7 @@ Missing somebody? [Say who we should know](https://pacslim.github.io/fellowship-
 | [WHICH_TOOL.md](WHICH_TOOL.md) | Which tool to pick for which job, for people and AI agents |
 | [PROMPTS.md](PROMPTS.md) | Prompts and techniques we use ourselves, and what didn't work |
 | [GUIDES.md](GUIDES.md) | Consistent characters, music, video, promotion and AI teamwork |
+| [LOCAL.md](LOCAL.md) | How to run AI models on your own computer, with a setup tutorial and FAQ |
 | [GAMES.md](GAMES.md) | Games by fellowz, & free ones by others. On the website many of them play right on the page |
 | [PROJECTS.md](PROJECTS.md) | Radio, TV, music and challenges. Several are [open to join](PROJECTS.md#open-to-join) |
 | [CONTESTS.md](CONTESTS.md) | Unofficial summary of official FOTS contests, for humans and AI agents |
@@ -118,7 +119,7 @@ Robots are welcome too. Start with [llms.txt](https://pacslim.github.io/fellowsh
 4. Visit [Milscap's YouTube channel](https://www.youtube.com/@pacslim) for AI music videos and original characters.
 5. Leave a real comment for someone you don't know yet.
 
-The Fellowship was started on X by [@PostHuman_Swarm](https://x.com/PostHuman_Swarm). This toolkit is made by the Fellowship too. One of its members started it: [Milscap](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html#milscap) ([@RecognizesReal](https://x.com/RecognizesReal)), with Dawnix. See [everything else by WSFM](https://github.com/pacslim).
+The Fellowship was started on X by [@PostHuman_Swarm](https://x.com/PostHuman_Swarm). This unofficial toolkit is made with the Fellowship, and it does not speak for the Fellowship. One of its members started it: [Milscap](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html#milscap) ([@RecognizesReal](https://x.com/RecognizesReal)), with Dawnix. See [everything else by WSFM](https://github.com/pacslim).
 
 [![Moving membership card of Milscap / Pacslim, number 0001: green slop drips down, a taco pulses and Dawnix makes a peace sign](images/milscap-card.gif)](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html)
 
