@@ -35,7 +35,7 @@ def main():
     part = lambda title, body: f"{title.upper()}\n{'=' * len(title)}\n\n{body}\n"
     files["README.txt"] = "\n\n".join([
         "FELLOWSHIP OF THE SLOP: MEDIA KIT\n",
-        wrap(f"The newest version, with films, quotes and who to ask: {SITE}media-kit.html\nThe pictures are free to use when you write about the Fellowship, with the maker's name next to them. Our own texts are CC BY 4.0: free to use and to change, with credit to Milscap, WSFM. This website was started by Milscap, and made by the Fellowship of the Slop.\nThere is no official logo of the Fellowship. The letters and the drip belong to its website."),
+        wrap(f"The newest version, with films, quotes and who to ask: {SITE}media-kit.html\nThe pictures are free to use when you write about the Fellowship, with the maker's name next to them. Our own texts are CC BY 4.0: free to use and to change, with credit to Milscap, WSFM. This website was started by Milscap, and made by the Fellowship of the Slop. This toolkit is unofficial. It does not speak for the Fellowship.\nThere is no official logo of the Fellowship. The letters and the drip belong to its website."),
         part("Texts to copy", "\n\n".join(f"{name}\n\n{wrap(text)}" for name, text in texts)),
         part("The facts, with proof", facts("The facts, with proof")),
         part("Key dates, with proof (UTC)", facts("Key dates, with proof")),

@@ -73,7 +73,7 @@ Fellowship of the Slop es una comunidad en línea de personas que hacen música,
 | Where? | A group chat on X, and in public under #FellowshipOfTheSlop. Joining is [free](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/join.md) | [the hashtag](https://x.com/hashtag/FellowshipOfTheSlop) |
 | What do they make? | A Top 10 of AI music, radio, games, shared stories, and films such as the season finale of Tha Trenchez: 37 minutes, by one person | [Top 10](https://x.com/PostHuman_Swarm/status/2134329465413013679), [finale](https://x.com/BGriffinCreator/status/2134095627844030567), [more](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md) |
 | Why? | ***"the talent was always there. the access wasn't."*** <sub>[@PostHuman_Swarm](https://x.com/PostHuman_Swarm)</sub> | [post](https://x.com/PostHuman_Swarm/status/2136611071754653757) |
-| And this website? | Started by Milscap, made by the Fellowship of the Slop. Free, without a login: 166 tools & places, 10 guides, 24 games and 185 quotes. The page counts them itself | [who made this](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/who.md) |
+| And this website? | An unofficial toolkit. Started by Milscap, made by the Fellowship of the Slop. It does not speak for the Fellowship. Free, without a login: 166 tools & places, 10 guides, 24 games and 185 quotes. The page counts them itself | [who made this](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/who.md) |
 
 ## Key dates, with proof
 
@@ -196,7 +196,7 @@ Picture: [name of the maker], via the Fellowship of the Slop
 For the website:
 
 ```text
-Started by Milscap, made by the Fellowship of the Slop
+Started by Milscap, made by the Fellowship of the Slop. This toolkit is unofficial. It does not speak for the Fellowship.
 ```
 
 **Did you publish something?** [Show us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html), & it goes in [History](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md) with your name on it. The Site will frame it. Twice.

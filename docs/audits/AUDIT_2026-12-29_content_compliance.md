@@ -13,7 +13,7 @@ Main menu, footer menu and the offline kit use the same links. Contestz is in th
 | `site/page-index.html`, `docs/index.html` | The home page called the site a home of the Fellowship and did not say the toolkit is unofficial. | high | yes | Keep the line that this toolkit is unofficial and does not speak for the Fellowship. |
 | `site/frame.html` | The footer credit said the site was made by the Fellowship, with no unofficial note. | high | yes | Keep "This toolkit is unofficial" beside the existing credit. |
 | `README.md` | The README and the join note said the toolkit is made by the Fellowship, without saying it is unofficial. | high | yes | Keep the unofficial wording. |
-| `MEDIA_KIT.md` | The long text called it "the group's toolkit". | high | yes | Keep "an unofficial toolkit" and "does not speak for the Fellowship". |
+| `MEDIA_KIT.md`, `build_kit.py` | The long text called it "the group's toolkit". The fact table, the copy-ready credit and the downloadable zip still named the website without saying it is unofficial. | high | yes | Keep the credit, and say beside it that the toolkit is unofficial and does not speak for the Fellowship. |
 | `build_ai.py`, `docs/llms.txt`, `docs/llms-full.txt` | The guide for AI agents did not say the toolkit is unofficial. | high | yes | Keep the unofficial sentence in the opening. |
 | `WHO.md` | The Who page explained the Fellowship and did not say this website is unofficial. | medium | yes | Keep the unofficial sentence. |
 | `dataset/memory.md` | The Site's answer about this website did not say it is unofficial. | medium | yes | Keep "An unofficial toolkit". |
