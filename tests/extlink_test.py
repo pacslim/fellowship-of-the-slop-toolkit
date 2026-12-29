@@ -25,9 +25,12 @@ with tempfile.TemporaryDirectory() as folder:
     (root / "page.html").write_text('<a href="https://example.com/alive">ok</a><a href="https://example.com/missing">gone</a>', "utf-8")
     (root / "note.md").write_text("See [the tool](https://example.com/tool).\n", "utf-8")
     (root / "fellowship-offline.html").write_text('<a href="https://example.com/only-offline">skip</a>', "utf-8")
+    (root / "audits").mkdir()
+    (root / "audits" / "old.md").write_text("An old address: https://example.com/gone-later\n", "utf-8")
     found = extlinkcheck.collect(root)
     check("collects page and markdown links", sorted(found) != ["https://example.com/alive", "https://example.com/missing", "https://example.com/tool"])
     check("does not count the offline copy twice", "https://example.com/only-offline" in found)
+    check("does not treat an audit report as a live link", "https://example.com/gone-later" in found)
 
     def fake(url):
         return (404, "") if url.endswith("missing") else (200, "")
