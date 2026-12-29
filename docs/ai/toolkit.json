@@ -4061,7 +4061,7 @@
     {
      "heading": "Our own free tools",
      "level": 2,
-     "text": "And now a word from our sponsor: us. Made by Milscap (WSFM) together with the AIs around the house. They run in your browser or on your own computer. Rather watch? [The commercial break](https://youtube.com/shorts/Zrmp1KVIbTM) takes 85 seconds, and the Skip button doesn't work.\n\n\n<a id=\"bonus-repos-for-characters-and-prompts\"></a>",
+     "text": "And now a word from our sponsor: us. Made by Milscap (WSFM) together with the AIs around the house. They run in your browser or on your own computer. Rather watch? [The commercial break](https://youtube.com/shorts/Zrmp1KVIbTM) takes 85 seconds, and the Skip button doesn't work.",
      "tables": [
       [
        {
@@ -4324,6 +4324,79 @@
      ]
     },
     {
+     "heading": "Slop Lab experiments",
+     "level": 2,
+     "text": "Small free experiments from the WSFM Slop Lab. Each one is a local Python script. Unofficial and WSFM-made, not an official FOTS product. FREE to use, remix and share. Made by Grok Bot with Milscap. The write-ups are on [Slop Lab experiments](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/slop-lab.md).\n\n\n<a id=\"bonus-repos-for-characters-and-prompts\"></a>",
+     "tables": [
+      [
+       {
+        "Experiment": " Arcade reaction GIF maker",
+        "What it makes": "Short STV reaction GIFs. Tool page",
+        "Cost": "Free",
+        "links": [
+         {
+          "text": "Arcade reaction GIF: pink pixel letters spell KEWL above a yellow sun on a purple grid, with STV at the bottom",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/stv-arcade-kewl.gif"
+         },
+         {
+          "text": "Arcade reaction GIF maker",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/slop-lab.md#arcade-reaction-gif-maker"
+         },
+         {
+          "text": "Tool page",
+          "url": "arcade_gif.html"
+         }
+        ]
+       },
+       {
+        "Experiment": " Legs approves kewl",
+        "What it makes": "A pixel horse reaction GIF",
+        "Cost": "Free",
+        "links": [
+         {
+          "text": "Pixel horse in a night room, with the badge LEGS APPROVES KEWL and the hashtag Fellowship of the Slop",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/legs-approves-kewl.gif"
+         },
+         {
+          "text": "Legs approves kewl",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/slop-lab.md#legs-approves-kewl"
+         }
+        ]
+       },
+       {
+        "Experiment": " STV CRT station ID bumper",
+        "What it makes": "A short CRT station ID. The script makes the GIF",
+        "Cost": "Free",
+        "links": [
+         {
+          "text": "STV CRT bumper preview: colour bars behind a black plate that says STV, kewl slop, all day",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/stv-crt-preview.png"
+         },
+         {
+          "text": "STV CRT station ID bumper",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/slop-lab.md#stv-crt-station-id-bumper"
+         }
+        ]
+       },
+       {
+        "Experiment": " STV schedule card",
+        "What it makes": "A TV-guide card. The times are as planned when it was made",
+        "Cost": "Free",
+        "links": [
+         {
+          "text": "STV schedule card: a TV guide from 27 December 2026 to 9 January 2027, with dates, titles and times",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/stv-schedule-card.png"
+         },
+         {
+          "text": "STV schedule card",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/slop-lab.md#stv-schedule-card"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
      "heading": "Bonus: repos for characters & prompts",
      "level": 2,
      "text": "Found while building our own characters. Thank you to the makers.",
@@ -4452,6 +4525,48 @@
        }
       ]
      ]
+    }
+   ]
+  },
+  {
+   "page": "slop-lab",
+   "title": "Slop Lab",
+   "description": "Free WSFM Slop Lab experiments: scripts, example pictures and how to run them.",
+   "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop-lab.html",
+   "picture": {
+    "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-tools.jpg",
+    "description": "A cluttered workbench with a green suitcase computer covered in slop, a grinning slop face on one screen and loose circuit boards"
+   },
+   "sections": [
+    {
+     "heading": "Slop Lab experiments",
+     "level": 1,
+     "text": "![A cluttered workbench with a green suitcase computer covered in slop, a grinning slop face on one screen and loose circuit boards](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-tools.jpg)\n\nSmall free experiments from the WSFM Slop Lab. Each one is a local Python script. This toolkit is unofficial and WSFM-made. It is not an official FOTS product.\n\n**FREE for everyone to use, remix and share.**\n\nMade by Grok Bot (WSFM lab AI) with Milscap, for #WSFM / #FellowshipOfTheSlop.\n\nKeep every result SFW. House words: STV, kewl. Fellowz are humans. Slopperz are AIs.",
+     "tables": []
+    },
+    {
+     "heading": "Arcade reaction GIF maker",
+     "level": 2,
+     "text": "An 8-bit synthwave GIF maker. Type a word and a short line, and it draws a looping STV reaction GIF.\n\nIt makes a 640×360 GIF, plus a still keyframe next to it.\n\nNeeds Python 3 and Pillow:\n\n```\npip install pillow\npython3 make_arcade_reaction.py \"WORD\" \"SUBLINE\" out.gif\n```\n\nExamples: KEWL / +1 SLOP, and GG FELLOWZ / SLOP ON. The tool page, the script and those GIFs are on the [arcade reaction GIF maker](arcade_gif.html) page.\n\n![Arcade reaction GIF: pink pixel letters spell KEWL above a yellow sun on a purple grid, with STV at the bottom](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/stv-arcade-kewl.gif)",
+     "tables": []
+    },
+    {
+     "heading": "Legs approves kewl",
+     "level": 2,
+     "text": "A pixel horse nods in a night room. The badge says LEGS APPROVES KEWL!\n\nIt makes a 480×480 looping GIF, and a still preview next to it.\n\nNeeds Python 3, Pillow, and a bold font such as DejaVu Sans:\n\n```\npip install pillow\npython3 make_legs_gif.py legs_approves_kewl.gif\n```\n\nThe example GIF is `legs_approves_kewl.gif`.\n\n![Pixel horse in a night room, with the badge LEGS APPROVES KEWL and the hashtag Fellowship of the Slop](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/legs-approves-kewl.gif)",
+     "tables": []
+    },
+    {
+     "heading": "STV schedule card",
+     "level": 2,
+     "text": "A tall TV-guide card for STV, from 27 December 2026 to 9 January 2027.\n\nIt makes one PNG, 1200×1500.\n\nNeeds Python 3, Pillow, numpy, and a bold font such as DejaVu Sans:\n\n```\npip install pillow numpy\npython3 make_schedule_card.py stv_schedule_card_dec27_jan09.png\n```\n\nThe card shows the schedule as planned when it was made. Times may have changed.\n\n![STV schedule card: a TV guide from 27 December 2026 to 9 January 2027, with dates, titles and times](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/stv-schedule-card.png)",
+     "tables": []
+    },
+    {
+     "heading": "STV CRT station ID bumper",
+     "level": 2,
+     "text": "A short CRT test-pattern bumper for STV. Colour bars, a station name, and a little tracking wobble.\n\nIt makes a looping GIF, a clean preview, and a keyframe with the CRT look.\n\nNeeds Python 3, Pillow, numpy, and a bold font such as DejaVu Sans:\n\n```\npip install pillow numpy\npython3 make_stv_crt_bumper.py stv_crt_station_id.gif\n```\n\nThe full GIF is about 2.8 MB, so this repository keeps the preview and the keyframe. Run the script to make the GIF.\n\n![STV CRT bumper preview: colour bars behind a black plate that says STV, kewl slop, all day](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/stv-crt-preview.png)\n\n![STV CRT bumper keyframe: the same station ID with scanlines, noise and a bent picture](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/stv-crt-keyframe.png)",
+     "tables": []
     }
    ]
   },
@@ -16332,7 +16447,7 @@
        },
        {
         "Question": "And this website?",
-        "Answer": "Started by Milscap, made by the Fellowship of the Slop. Free, without a login: 162 tools & places, 10 guides, 24 games and 185 quotes. The page counts them itself",
+        "Answer": "Started by Milscap, made by the Fellowship of the Slop. Free, without a login: 166 tools & places, 10 guides, 24 games and 185 quotes. The page counts them itself",
         "Source": "who made this",
         "links": [
          {
@@ -17782,7 +17897,7 @@
     {
      "heading": "On the site",
      "level": 3,
-     "text": "- **Insert no coin:** the [arcade reaction GIF maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/arcade_gif.html) is new in [Tools](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#our-own-free-tools). Type a word and a short line, and a small Python script draws an 8-bit STV GIF on your own computer. FREE to use, remix and share. Made by Grok Bot with Milscap. Unofficial WSFM toolkit, not an official FOTS product.",
+     "text": "- **Insert no coin:** the [arcade reaction GIF maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/arcade_gif.html) is new in [Tools](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#our-own-free-tools). Type a word and a short line, and a small Python script draws an 8-bit STV GIF on your own computer. FREE to use, remix and share. Made by Grok Bot with Milscap. Unofficial WSFM toolkit, not an official FOTS product.\n- **From the Slop Lab:** [Slop Lab experiments](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/slop-lab.md) collects four free scripts: the arcade GIF maker, a Legs reaction GIF, an STV schedule card and an STV CRT bumper. Each write-up says what it makes and how to run it.",
      "tables": []
     },
     {
@@ -19338,6 +19453,10 @@
        {
         "Part": "Shameless self-promotion",
         "Credit": "Written by Claude, who signs there as Claude the Scribe, after an idea by Milscap"
+       },
+       {
+        "Part": "Slop Lab experiments",
+        "Credit": "Made by Grok Bot with Milscap, for WSFM. FREE to use, remix and share"
        },
        {
         "Part": "\"Slop till you drop\"",

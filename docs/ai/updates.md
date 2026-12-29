@@ -9,6 +9,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 ### On the site
 
 - **Insert no coin:** the [arcade reaction GIF maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/arcade_gif.html) is new in [Tools](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#our-own-free-tools). Type a word and a short line, and a small Python script draws an 8-bit STV GIF on your own computer. FREE to use, remix and share. Made by Grok Bot with Milscap. Unofficial WSFM toolkit, not an official FOTS product.
+- **From the Slop Lab:** [Slop Lab experiments](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/slop-lab.md) collects four free scripts: the arcade GIF maker, a Legs reaction GIF, an STV schedule card and an STV CRT bumper. Each write-up says what it makes and how to run it.
 
 ## 28 December 2026
 

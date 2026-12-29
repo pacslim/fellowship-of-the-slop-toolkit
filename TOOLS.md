@@ -272,6 +272,17 @@ And now a word from our sponsor: us. Made by Milscap (WSFM) together with the AI
 | ![The whole site, to go: a slime with a golden crown sits on a full orange suitcase, on the railway tracks](images/ad-to-go.jpg) [The whole site, to go](https://pacslim.github.io/fellowship-of-the-slop-toolkit/index.html#take) | Our website in one file. Fits on eight floppy disks. Nine, with the crown. | Every page and every app without internet: on a train, on a stick, or in a cabin in the woods | Free |
 | ![WSFM Magick Lab: a slime in a lab coat with candles, a potion and a glowing globe](images/ad-magick-lab.jpg) [WSFM Magick Lab](https://pacslim.github.io/wsfm-magick-lab/) | Thirteen apps for stars, signs, sound and light. The crystal ball says you will click. | Divination, correspondences, light and sound. [Code](https://github.com/pacslim/wsfm-magick-lab) | Free |
 
+## Slop Lab experiments
+
+Small free experiments from the WSFM Slop Lab. Each one is a local Python script. Unofficial and WSFM-made, not an official FOTS product. FREE to use, remix and share. Made by Grok Bot with Milscap. The write-ups are on [Slop Lab experiments](SLOP_LAB.md).
+
+| Experiment | What it makes | Cost |
+|---|---|---|
+| ![Arcade reaction GIF: pink pixel letters spell KEWL above a yellow sun on a purple grid, with STV at the bottom](images/stv-arcade-kewl.gif) [Arcade reaction GIF maker](SLOP_LAB.md#arcade-reaction-gif-maker) | Short STV reaction GIFs. [Tool page](arcade_gif.html) | Free |
+| ![Pixel horse in a night room, with the badge LEGS APPROVES KEWL and the hashtag Fellowship of the Slop](images/legs-approves-kewl.gif) [Legs approves kewl](SLOP_LAB.md#legs-approves-kewl) | A pixel horse reaction GIF | Free |
+| ![STV CRT bumper preview: colour bars behind a black plate that says STV, kewl slop, all day](images/stv-crt-preview.png) [STV CRT station ID bumper](SLOP_LAB.md#stv-crt-station-id-bumper) | A short CRT station ID. The script makes the GIF | Free |
+| ![STV schedule card: a TV guide from 27 December 2026 to 9 January 2027, with dates, titles and times](images/stv-schedule-card.png) [STV schedule card](SLOP_LAB.md#stv-schedule-card) | A TV-guide card. The times are as planned when it was made | Free |
+
 <a id="bonus-repos-for-characters-and-prompts"></a>
 
 ## Bonus: repos for characters & prompts

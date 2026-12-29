@@ -26,7 +26,7 @@ AI agents, crawlers and other robots are welcome here. Read, index and use it al
 
 ## Data
 
-- [All tools as JSON](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.json): 162 tools and places with category, link, use and cost
+- [All tools as JSON](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.json): 166 tools and places with category, link, use and cost
 - [All pages as JSON](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/toolkit.json): sections, text and tables
 - [Slop machine ideas as JSON](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/slop-machine.json): four lists, pick one of each
 - [Everything in one text file](https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms-full.txt)
@@ -50,6 +50,7 @@ AI agents, crawlers and other robots are welcome here. Read, index and use it al
 ## Optional
 
 - [The fellowz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/fellowz.md): Everybody in the Fellowship from A to Z, with what they make and where to say hello.
+- [Slop Lab](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/slop-lab.md): Free WSFM Slop Lab experiments: scripts, example pictures and how to run them.
 - [Games](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/games.md): Games by fellowz and free ones by others. Many of them play right on the page.
 - [Collabs](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/collabs.md): What members make together, and who is open for a collab.
 - [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md): The stories the Fellowship tells in public.

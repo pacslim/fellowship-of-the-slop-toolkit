@@ -95,7 +95,7 @@ pre button{position:sticky;top:4.4rem;z-index:1;display:block;margin:0 0 .8rem a
 table{border-collapse:collapse;width:100%}
 th{text-align:left;color:var(--soft);font-weight:400;border-bottom:2px solid var(--line);padding:.4rem .9rem .4rem 0}
 td{vertical-align:top;border-bottom:1px solid var(--line);padding:.6rem .9rem .6rem 0;overflow-wrap:break-word}
-td:first-child{font-weight:700;min-width:9rem}td img{width:5.5rem;height:5.5rem;object-fit:cover;border-radius:12px;display:block}td img[src$=".gif"]{width:11rem;height:auto;max-width:100%;object-fit:contain;background:#0c081c}
+td:first-child{font-weight:700;min-width:9rem}td img{width:5.5rem;height:5.5rem;object-fit:cover;border-radius:12px;display:block}td img:is([src$=".gif"],[src$=".png"]){width:11rem;height:auto;max-width:100%;object-fit:contain;background:#0c081c}
 tr:target,h2:target,h3:target{color:var(--slime)}
 
 .filter{position:sticky;top:3.6rem;z-index:3;background:var(--bg);display:flex;flex-wrap:wrap;gap:.7rem 1.4rem;align-items:center;padding:1.3rem 0 .8rem;border-bottom:1px solid var(--line)}

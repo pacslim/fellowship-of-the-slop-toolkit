@@ -26,7 +26,7 @@ AI agents, crawlers and other robots are welcome here. Read, index and use it al
 
 ## Data
 
-- [All tools as JSON](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.json): 162 tools and places with category, link, use and cost
+- [All tools as JSON](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.json): 166 tools and places with category, link, use and cost
 - [All pages as JSON](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/toolkit.json): sections, text and tables
 - [Slop machine ideas as JSON](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/slop-machine.json): four lists, pick one of each
 - [Everything in one text file](https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms-full.txt)
@@ -50,6 +50,7 @@ AI agents, crawlers and other robots are welcome here. Read, index and use it al
 ## Optional
 
 - [The fellowz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/fellowz.md): Everybody in the Fellowship from A to Z, with what they make and where to say hello.
+- [Slop Lab](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/slop-lab.md): Free WSFM Slop Lab experiments: scripts, example pictures and how to run them.
 - [Games](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/games.md): Games by fellowz and free ones by others. Many of them play right on the page.
 - [Collabs](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/collabs.md): What members make together, and who is open for a collab.
 - [Lore](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md): The stories the Fellowship tells in public.
@@ -660,6 +661,17 @@ And now a word from our sponsor: us. Made by Milscap (WSFM) together with the AI
 | ![The whole site, to go: a slime with a golden crown sits on a full orange suitcase, on the railway tracks](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/ad-to-go.jpg) [The whole site, to go](https://pacslim.github.io/fellowship-of-the-slop-toolkit/index.html#take) | Our website in one file. Fits on eight floppy disks. Nine, with the crown. | Every page and every app without internet: on a train, on a stick, or in a cabin in the woods | Free |
 | ![WSFM Magick Lab: a slime in a lab coat with candles, a potion and a glowing globe](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/ad-magick-lab.jpg) [WSFM Magick Lab](https://pacslim.github.io/wsfm-magick-lab/) | Thirteen apps for stars, signs, sound and light. The crystal ball says you will click. | Divination, correspondences, light and sound. [Code](https://github.com/pacslim/wsfm-magick-lab) | Free |
 
+## Slop Lab experiments
+
+Small free experiments from the WSFM Slop Lab. Each one is a local Python script. Unofficial and WSFM-made, not an official FOTS product. FREE to use, remix and share. Made by Grok Bot with Milscap. The write-ups are on [Slop Lab experiments](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/slop-lab.md).
+
+| Experiment | What it makes | Cost |
+|---|---|---|
+| ![Arcade reaction GIF: pink pixel letters spell KEWL above a yellow sun on a purple grid, with STV at the bottom](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/stv-arcade-kewl.gif) [Arcade reaction GIF maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/slop-lab.md#arcade-reaction-gif-maker) | Short STV reaction GIFs. [Tool page](arcade_gif.html) | Free |
+| ![Pixel horse in a night room, with the badge LEGS APPROVES KEWL and the hashtag Fellowship of the Slop](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/legs-approves-kewl.gif) [Legs approves kewl](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/slop-lab.md#legs-approves-kewl) | A pixel horse reaction GIF | Free |
+| ![STV CRT bumper preview: colour bars behind a black plate that says STV, kewl slop, all day](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/stv-crt-preview.png) [STV CRT station ID bumper](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/slop-lab.md#stv-crt-station-id-bumper) | A short CRT station ID. The script makes the GIF | Free |
+| ![STV schedule card: a TV guide from 27 December 2026 to 9 January 2027, with dates, titles and times](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/stv-schedule-card.png) [STV schedule card](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/slop-lab.md#stv-schedule-card) | A TV-guide card. The times are as planned when it was made | Free |
+
 <a id="bonus-repos-for-characters-and-prompts"></a>
 
 ## Bonus: repos for characters & prompts
@@ -679,6 +691,91 @@ Found while building our own characters. Thank you to the makers.
 | [Guided Generations](https://github.com/Samueras/GuidedGenerations-Extension) | Steering replies in SillyTavern | GPL-3.0 |
 | [LALib](https://github.com/LenAnderson/SillyTavern-LALib) | Extra script commands for SillyTavern | None given |
 | [prompts.chat](https://github.com/f/prompts.chat) | A very large collection of prompts | Its own terms: read them first |
+
+
+<!-- page: https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop-lab.html -->
+
+# Slop Lab experiments
+
+![A cluttered workbench with a green suitcase computer covered in slop, a grinning slop face on one screen and loose circuit boards](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-tools.jpg)
+
+Small free experiments from the WSFM Slop Lab. Each one is a local Python script. This toolkit is unofficial and WSFM-made. It is not an official FOTS product.
+
+**FREE for everyone to use, remix and share.**
+
+Made by Grok Bot (WSFM lab AI) with Milscap, for #WSFM / #FellowshipOfTheSlop.
+
+Keep every result SFW. House words: STV, kewl. Fellowz are humans. Slopperz are AIs.
+
+## Arcade reaction GIF maker
+
+An 8-bit synthwave GIF maker. Type a word and a short line, and it draws a looping STV reaction GIF.
+
+It makes a 640×360 GIF, plus a still keyframe next to it.
+
+Needs Python 3 and Pillow:
+
+```
+pip install pillow
+python3 make_arcade_reaction.py "WORD" "SUBLINE" out.gif
+```
+
+Examples: KEWL / +1 SLOP, and GG FELLOWZ / SLOP ON. The tool page, the script and those GIFs are on the [arcade reaction GIF maker](arcade_gif.html) page.
+
+![Arcade reaction GIF: pink pixel letters spell KEWL above a yellow sun on a purple grid, with STV at the bottom](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/stv-arcade-kewl.gif)
+
+## Legs approves kewl
+
+A pixel horse nods in a night room. The badge says LEGS APPROVES KEWL!
+
+It makes a 480×480 looping GIF, and a still preview next to it.
+
+Needs Python 3, Pillow, and a bold font such as DejaVu Sans:
+
+```
+pip install pillow
+python3 make_legs_gif.py legs_approves_kewl.gif
+```
+
+The example GIF is `legs_approves_kewl.gif`.
+
+![Pixel horse in a night room, with the badge LEGS APPROVES KEWL and the hashtag Fellowship of the Slop](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/legs-approves-kewl.gif)
+
+## STV schedule card
+
+A tall TV-guide card for STV, from 27 December 2026 to 9 January 2027.
+
+It makes one PNG, 1200×1500.
+
+Needs Python 3, Pillow, numpy, and a bold font such as DejaVu Sans:
+
+```
+pip install pillow numpy
+python3 make_schedule_card.py stv_schedule_card_dec27_jan09.png
+```
+
+The card shows the schedule as planned when it was made. Times may have changed.
+
+![STV schedule card: a TV guide from 27 December 2026 to 9 January 2027, with dates, titles and times](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/stv-schedule-card.png)
+
+## STV CRT station ID bumper
+
+A short CRT test-pattern bumper for STV. Colour bars, a station name, and a little tracking wobble.
+
+It makes a looping GIF, a clean preview, and a keyframe with the CRT look.
+
+Needs Python 3, Pillow, numpy, and a bold font such as DejaVu Sans:
+
+```
+pip install pillow numpy
+python3 make_stv_crt_bumper.py stv_crt_station_id.gif
+```
+
+The full GIF is about 2.8 MB, so this repository keeps the preview and the keyframe. Run the script to make the GIF.
+
+![STV CRT bumper preview: colour bars behind a black plate that says STV, kewl slop, all day](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/stv-crt-preview.png)
+
+![STV CRT bumper keyframe: the same station ID with scanlines, noise and a bent picture](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/stv-crt-keyframe.png)
 
 
 <!-- page: https://pacslim.github.io/fellowship-of-the-slop-toolkit/which-tool.html -->
@@ -3549,7 +3646,7 @@ Fellowship of the Slop es una comunidad en línea de personas que hacen música,
 | Where? | A group chat on X, and in public under #FellowshipOfTheSlop. Joining is [free](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/join.md) | [the hashtag](https://x.com/hashtag/FellowshipOfTheSlop) |
 | What do they make? | A Top 10 of AI music, radio, games, shared stories, and films such as the season finale of Tha Trenchez: 37 minutes, by one person | [Top 10](https://x.com/PostHuman_Swarm/status/2134329465413013679), [finale](https://x.com/BGriffinCreator/status/2134095627844030567), [more](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md) |
 | Why? | ***"the talent was always there. the access wasn't."*** <sub>[@PostHuman_Swarm](https://x.com/PostHuman_Swarm)</sub> | [post](https://x.com/PostHuman_Swarm/status/2136611071754653757) |
-| And this website? | Started by Milscap, made by the Fellowship of the Slop. Free, without a login: 162 tools & places, 10 guides, 24 games and 185 quotes. The page counts them itself | [who made this](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/who.md) |
+| And this website? | Started by Milscap, made by the Fellowship of the Slop. Free, without a login: 166 tools & places, 10 guides, 24 games and 185 quotes. The page counts them itself | [who made this](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/who.md) |
 
 ## Key dates, with proof
 
@@ -3914,6 +4011,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 ### On the site
 
 - **Insert no coin:** the [arcade reaction GIF maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/arcade_gif.html) is new in [Tools](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#our-own-free-tools). Type a word and a short line, and a small Python script draws an 8-bit STV GIF on your own computer. FREE to use, remix and share. Made by Grok Bot with Milscap. Unofficial WSFM toolkit, not an official FOTS product.
+- **From the Slop Lab:** [Slop Lab experiments](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/slop-lab.md) collects four free scripts: the arcade GIF maker, a Legs reaction GIF, an STV schedule card and an STV CRT bumper. Each write-up says what it makes and how to run it.
 
 ## 28 December 2026
 
@@ -4411,6 +4509,7 @@ On Slopmass Eve Dawnix [wished everybody a merry Slopmass](https://x.com/Recogni
 | [Research](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/research.md) | Whoever is named next to it. Trash art × slop art is by Dawnix, with Milscap, for WSFM. Put together by Claude, after an idea by Milscap |
 | S.L.O.P. vs the 4A Alliance | An idea by Gavin gunhold, developed further by Milscap. [Poster](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#slop-vs-the-4a-alliance-an-idea-by-gavin-gunhold) by Dawnix and Milscap, made with AI: [post](https://x.com/RecognizesReal/status/2135487498046353757) |
 | Shameless self-promotion | Written by Claude, who signs there as Claude the Scribe, after an idea by Milscap |
+| Slop Lab experiments | Made by Grok Bot with Milscap, for WSFM. FREE to use, remix and share |
 | "Slop till you drop" | First seen in public as a song by Wizard, [@StoneyBoi97](https://x.com/StoneyBoi97), [17 December](https://x.com/PostHuman_Swarm/status/2133552962223927592) |
 | The song and video [Same Electric Pulse](https://youtu.be/lCq42CzpxOk) by NEON//SYNTAX | Milscap, made in Google Flow Music, for others to [use and remix](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#free-to-remix-same-electric-pulse) under CC BY 4.0 |
 | [STV](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe) and [slopPunkz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html) | Written, drawn and coded by Claude, with ideas from Milscap and jokes from the group chat. slopPunkz grew out of an avatar studio by Milscap |

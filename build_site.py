@@ -13,6 +13,7 @@ PAGES = [
     ("JOIN.md", "join", "Join us", "How to join the Fellowship of the Slop and its group chat on X, in four small steps."),
     ("FELLOWZ.md", "fellowz", "The fellowz", "Everybody in the Fellowship from A to Z, with what they make and where to say hello."),
     ("TOOLS.md", "tools", "Tools", "Free and open tools for AI music, art, video and games."),
+    ("SLOP_LAB.md", "slop-lab", "Slop Lab", "Free WSFM Slop Lab experiments: scripts, example pictures and how to run them."),
     ("WHICH_TOOL.md", "which-tool", "Which tool?", "Which free AI tool to pick for which job."),
     ("PROMPTS.md", "prompts", "Prompts", "Prompts and techniques you can copy, with notes on what was tested."),
     ("GUIDES.md", "guides", "Guides", "Short guides on characters, music, video, promotion and AI teamwork."),
@@ -50,6 +51,7 @@ DECKS = {
     "join": ("deck-join.jpg", "A green bus, dripping with slime, stops in a rainy neon street. The sign above the front window says: One seat free"),
     "fellowz": ("deck-fellowz.jpg", "An old school photo: rows of grinning green slime creatures with big eyes on wooden benches, in front of a pink wall"),
     "tools": ("deck-tools.jpg", "A cluttered workbench with a green suitcase computer covered in slop, a grinning slop face on one screen and loose circuit boards"),
+    "slop-lab": ("deck-tools.jpg", "A cluttered workbench with a green suitcase computer covered in slop, a grinning slop face on one screen and loose circuit boards"),
     "guides": ("deck-guides.jpg", "A pile of cassettes, floppy drives, blank manuals and an old green computer next to a coffee mug"),
     "lore": ("deck-lore.jpg", "A junkyard at night where a penguin stands on a glowing green television"),
     "projects": ("deck-projects.jpg", "A green robot fox with goggles tinkering at a cluttered workbench"),
@@ -83,6 +85,7 @@ ICONS = {
     "rules": "M12 2l8 3v6c0 5-3 9-8 11-5-2-8-6-8-11V5zM8 12l3 3 5-6",
     "help": "M12 21C5 16 3 12 3 8a4.5 4.5 0 0 1 9-1 4.5 4.5 0 0 1 9 1c0 4-2 8-9 13z",
     "tools": "M14 4a5 5 0 0 0-1 6L4 19l2 2 9-9a5 5 0 0 0 6-6l-3 3-3-1-1-3z",
+    "slop-lab": "M14 4a5 5 0 0 0-1 6L4 19l2 2 9-9a5 5 0 0 0 6-6l-3 3-3-1-1-3z",
     "which-tool": "M12 3v18M5 5h12l3 2.5-3 2.5H5zM19 12H8l-3 2.5L8 17h11z",
     "prompts": "M3 4h18v16H3zM7 9l3 3-3 3M13 15h4",
     "guides": "M4 4h7l1 2 1-2h7v15h-7l-1 2-1-2H4zM12 6v15",
@@ -669,6 +672,8 @@ def main():
     shutil.copytree(ROOT / "images", OUT / "images", dirs_exist_ok=True, copy_function=lambda a, b: save(pathlib.Path(b), pathlib.Path(a).read_bytes()))
     if (ROOT / "tools" / "arcade-gif").is_dir():  # Python GIF maker: script, examples and README, next to the other tools
         shutil.copytree(ROOT / "tools" / "arcade-gif", OUT / "arcade-gif", dirs_exist_ok=True, copy_function=lambda a, b: save(pathlib.Path(b), pathlib.Path(a).read_bytes()))
+    if (ROOT / "tools" / "slop-lab").is_dir():  # other Slop Lab scripts and example pictures
+        shutil.copytree(ROOT / "tools" / "slop-lab", OUT / "slop-lab", dirs_exist_ok=True, copy_function=lambda a, b: save(pathlib.Path(b), pathlib.Path(a).read_bytes()))
     for md, page, name, desc in PAGES:
         body = render((ROOT / md).read_text("utf-8"), page, index)
         edit = f'<p class="edit"><a href="{REPO}/blob/main/{md}">See this page on GitHub</a></p>'

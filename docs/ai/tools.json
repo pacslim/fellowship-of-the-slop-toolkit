@@ -1081,6 +1081,34 @@
    "cost": "Free"
   },
   {
+   "category": "Slop Lab experiments",
+   "name": " Arcade reaction GIF maker",
+   "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/slop-lab.md#arcade-reaction-gif-maker",
+   "what_it_makes": "Short STV reaction GIFs. Tool page",
+   "cost": "Free"
+  },
+  {
+   "category": "Slop Lab experiments",
+   "name": " Legs approves kewl",
+   "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/slop-lab.md#legs-approves-kewl",
+   "what_it_makes": "A pixel horse reaction GIF",
+   "cost": "Free"
+  },
+  {
+   "category": "Slop Lab experiments",
+   "name": " STV CRT station ID bumper",
+   "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/slop-lab.md#stv-crt-station-id-bumper",
+   "what_it_makes": "A short CRT station ID. The script makes the GIF",
+   "cost": "Free"
+  },
+  {
+   "category": "Slop Lab experiments",
+   "name": " STV schedule card",
+   "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/slop-lab.md#stv-schedule-card",
+   "what_it_makes": "A TV-guide card. The times are as planned when it was made",
+   "cost": "Free"
+  },
+  {
    "category": "Bonus: repos for characters & prompts",
    "name": "AI Horde",
    "url": "https://github.com/Haidra-Org/AI-Horde",
