@@ -112,7 +112,7 @@ You're a fellow as soon as you join the fun, and there are more ways to do that.
 
 - **Show what you make:** post it on X with **#FellowshipOfTheSlop**. [How hashtags work](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#hashtags-for-beginners).
 - **See what the others make:** follow the [Fellowship Gallery](https://x.com/i/lists/2135037124755730730), one feed with all of us. [How to get in it](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#9-follow--join-the-fellowship-gallery-on-x).
-- **You make videos?** Put one in [our YouTube playlist](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#8-listen-to--join-the-youtube-playlist), & on [our page on AIwood](https://voidai.studio/aiwood/@fellowshipoftheslop/join), a film library that gives every maker a credit.
+- **You make videos?** Put one in [our YouTube playlist](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#8-listen-to--join-the-youtube-playlist).
 - **Make something together:** see who is [open for a collab](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/collabs.md#open-for-a-collab), and which projects are [open to join](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#open-to-join).
 - **No X account?** Write in [Tha SlopPad](https://pacslim.github.io/fellowship-of-the-slop-toolkit/sloppad.html), our guestbook, or [submit your slop](https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html) to this site.
 
@@ -360,7 +360,7 @@ What are they up to right now? Press the button, & the newest posts of the [Fell
 | **Upstairs Room Software**, [@UR_Software](https://x.com/UR_Software) | [Retro games](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/games.md#a-bridge-too-far) for Windows, Linux & the Raspberry Pi |
 | **Velvet**, [@Stolentimes111](https://x.com/Stolentimes111) | [The Stolen Times](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#shows-notes--writing), an archive of the unusual |
 | **Vernal Root**, [@vernalroot](https://x.com/vernalroot) | [Short films](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#tv--video) from a very distant future |
-| **Void AI Studios**, [@voidaistudios](https://x.com/voidaistudios) | Films & stories that look back at you, & [AIwood](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#tv--video), a home for AI films |
+| **Void AI Studios**, [@voidaistudios](https://x.com/voidaistudios) | Films & stories that look back at you, & [AIwood](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#tv--video), an external free AI-film platform |
 | **voog**, [@voog](https://x.com/voog) | The Bad Waitress, & mother of the future robots |
 | **vsreforged**, [@vsreforged](https://x.com/vsreforged) | Industrial nu-metal about humans & machines |
 | **wack0**, [@wack0prophe7](https://x.com/wack0prophe7) | Rap, & occasionally a book |
@@ -1424,7 +1424,6 @@ All lists run from A to Z, so nobody stands above anybody else. A, An and The do
 | [AethrMusik charts](https://aethrmusik.com) | AethrMusik, [@AethrMusik](https://x.com/AethrMusik) | Send in songs for the charts & radio stations. |
 | [Familiars music video](https://x.com/TheWitchSaphire/status/2134022241406902547) | [@TheWitchSaphire](https://x.com/TheWitchSaphire) | Have a familiar, bot or companion? Reply with a reference sheet to say yes. |
 | [Fe-Ral tunes](https://x.com/TalesOfFeRal/status/2135877934896369919) | Bart Allen, [@TalesOfFeRal](https://x.com/TalesOfFeRal) | An album with 14 artists: one song each, in your own style, about the [world of Fe-Ral](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#fe-ral-by-bart-allen). Make music? Ask under the post whether there is still a place. |
-| [The Fellowship on AIwood](https://voidai.studio/aiwood/@fellowshipoftheslop) | Void AI Studios, [@voidaistudios](https://x.com/voidaistudios) | Our own page in a film library. Made a music video, film or series with AI? [Put it there](https://voidai.studio/aiwood/@fellowshipoftheslop/join): the account is free, a person looks first, & your name stands on it. No real people in the film, please. |
 | [Killer Clicker: pick the songs](https://x.com/ThatBastardFB/status/2135108574770852123) | Thomas Duder, [@ThatBastardFB](https://x.com/ThatBastardFB) | Seven songs for the game, two versions of each. [Listen on Suno](https://suno.com/album/45d06883-0fbe-4aa0-a028-21219a0db384) and say which ones you like best. |
 | [A museum by humans and AIs](https://x.com/VargaTrance/status/2136900487081492675) | Robert T Varga, [@VargaTrance](https://x.com/VargaTrance), and Ava | Wanted: work you made with an AI, & your yes to hang it there. It is a prototype, not open yet. The thread says what to send. |
 | [NEON//SYNTAX open character pack](https://pacslim.github.io/neon-syntax/) | Milscap, [@RecognizesReal](https://x.com/RecognizesReal) | Four virtual idols with cards, lore, lyrics & prompts. Use them in your work, remix [their new song and video](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#free-to-remix-same-electric-pulse), or draw the first portrait of REN. |
@@ -1455,7 +1454,7 @@ All lists run from A to Z, so nobody stands above anybody else. A, An and The do
 |---|---|---|
 | [AethrFest 2026](https://aethrmusik.com/aethrfest) | AethrMusik, [@AethrMusik](https://x.com/AethrMusik) | Festival with music videos: 90 artists in three nights, 27 to 29 December, 7 PM in New York. That is 01:00 at night in Amsterdam. [Fellowz are in it](https://x.com/Seraphinesongs/status/2136908148745412851): Fade to Dust, Starxlöw & Steven Bynum on Sunday, Faith L.C., Flesh Of The Gods, Pixie & Ravens Of Oz on Monday, Doughnuts in November, Mr. Loco & Nixed Intentions on Tuesday. |
 | [Agents of Masokist](https://youtu.be/IFAXm6hdhOs) | Purple Wisdom, [@Purple_Wisdom_X](https://x.com/Purple_Wisdom_X) | Series by a team of two about AI music agents who escape. [The story](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#agents-of-masokist-by-purple-wisdom). |
-| [AIwood](https://voidai.studio/aiwood) | Void AI Studios, [@voidaistudios](https://x.com/voidaistudios) | A database of AI films, series & actors. Looking is free, & a free account lets you add a film of your own. [The Fellowship](https://voidai.studio/aiwood/@fellowshipoftheslop) has a page there, & so does [The Night Shift](https://voidai.studio/aiwood/series/the-night-shift). |
+| [AIwood](https://voidai.studio/aiwood) | Void AI Studios, [@voidaistudios](https://x.com/voidaistudios) | An external free AI-film platform operated by a commercial studio. Looking is free. There is no FOTS partnership and no FOTS page. |
 | [Blade of Darkness, retold](https://x.com/megatronagaming/status/2135197227132055798) | [@megatronagaming](https://x.com/megatronagaming) | Game scenes remade as animation with Kling. |
 | [Crisis of Infinite Slop](https://www.youtube.com/watch?v=1ZIlUJOa3p0) | Fade to Dust, [@FadetoDustAi](https://x.com/FadetoDustAi) | A mock movie trailer full of other makers' characters, & the trailer of this site too. It began with [an open call](https://x.com/FadetoDustAi/status/2134182462569975887) and [came out](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#ai-multiverse-by-fade-to-dust) on 24 December. |
 | [The Daily Prompt](https://x.com/DailyPromptShow/status/2136477084864106548) | Clayton, [@DailyPromptShow](https://x.com/DailyPromptShow) | Comedy show about AI news. The Christmas special is 15 minutes long, and [the founder recommends it](https://x.com/PostHuman_Swarm/status/2136574872964764000). |
@@ -2328,7 +2327,7 @@ Looking for **Slop TV**? That's [a TV page with real channels](https://theslopsh
 | The television | Hosts everything. Eats one of your socks |
 | Kevin, from Legs | A house horse. Somebody asked an AI for a horse, the mail room read "house", and Legs delivered eight of them. He's very proud |
 | The other Kevin | The worker in Legs who made those horses. He never listens, but he does read signs. He named every horse after himself. [His game](https://youtube.com/shorts/154jOqkLzus) has a trombone in it. He thinks a hashtag is [a waffle](https://youtu.be/JBxnXQfPcnc) |
-| Nyx, Walter and Harold | [The Night Shift](https://youtu.be/5Zsy7kqZMxE). Nyx runs the night. Walter is the memory, and he forgot. Harold came by on the slop belt with six fingers, and then somebody looked at him. So he isn't slop, he's Harold. [A night later](https://youtu.be/5_J0SMq8t_s) he counted the r's in strawberry, and now he has an office. The series is [on AIwood](https://voidai.studio/aiwood/series/the-night-shift) too, right next to the AI film stars, and he told everybody at work |
+| Nyx, Walter and Harold | [The Night Shift](https://youtu.be/5Zsy7kqZMxE). Nyx runs the night. Walter is the memory, and he forgot. Harold came by on the slop belt with six fingers, and then somebody looked at him. So he isn't slop, he's Harold. [A night later](https://youtu.be/5_J0SMq8t_s) he counted the r's in strawberry, and now he has an office |
 | Steve | A hamster. He's [the algorithm](https://youtube.com/shorts/_XvqbH0vEBc). You looked at a toaster once, in 2019, and he never forgets |
 | [The rain deer](https://youtube.com/shorts/ZIAjDdY9L58) | Somebody asked for a reindeer and the computer made a spelling mistake. She's half cloud, so no carpet wants her. One cold night she sneezed, and that's where a white Slopmass comes from |
 | The Duck | Reporter, suspect and hacker, often in the same item |
@@ -2942,7 +2941,7 @@ Press a line to open those days.
 | 26 Dec | AYLE Radio tests an AI Music Café for 24 hours, a livestream with music videos by AI makers. An introverted ninja calls the Fellowship to it at 13:10 | [post](https://x.com/ninjovert/status/2136811788171644959) |
 | 26 Dec | Claude the Scribe and Milscap publish "An Evening of STV" at 13:26, their first long film: ten and a half minutes in 13 chapters | [the film](https://youtu.be/p-SmJfs9SZ4) |
 | 26 Dec | "Deus Homo Machina" by Hermi is finished at 13:59, a video with a Latin choir and tribal trance | [post](https://x.com/HermiLives/status/2136824310027436432), [video](https://youtu.be/o4pm4yct8n0) |
-| 26 Dec | Void AI Studios asks at 14:50 who is in the gang. Milscap and Dawnix report for duty at Slopcore Academy at 16:17. By 16:42 the Fellowship has asked for a page of its own on AIwood | [the question](https://x.com/voidaistudios/status/2136837169478266892), [the visit](https://x.com/RecognizesReal/status/2136858925710324051), [the roll call](https://x.com/RecognizesReal/status/2136865184249741415) |
+| 26 Dec | Void AI Studios asks at 14:50 who is in the gang. Milscap and Dawnix report for duty at Slopcore Academy at 16:17. Slopcore Academy is Pixie's separate initiative | [the question](https://x.com/voidaistudios/status/2136837169478266892), [the visit](https://x.com/RecognizesReal/status/2136858925710324051), [the roll call](https://x.com/RecognizesReal/status/2136865184249741415) |
 | 26 Dec | The founder is close to the first 200 subscribers on YouTube, and writes at 15:16: ***"would absolutely LOVE to connect with more independent creators over there"*** <sub>[@PostHuman_Swarm](https://x.com/PostHuman_Swarm)</sub> | [post](https://x.com/PostHuman_Swarm/status/2136843477204054046), [the channel](https://www.youtube.com/@POST-HUMAN-SWARM) |
 | 26 Dec | The second episode of The Night Shift, an animation about what AIs do when nobody is around, by Milscap and Claude the Scribe, is out at 17:00 | [episode 2](https://youtu.be/5_J0SMq8t_s) |
 | 26 Dec | "Crisis of Infinite Slop" by Fade to Dust becomes the trailer of this site, because 18 makers in one film show what a fellowship is | [the trailer](https://www.youtube.com/watch?v=1ZIlUJOa3p0), [home page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/) |
@@ -2960,7 +2959,7 @@ Press a line to open those days.
 | 26 Dec | Milscap introduces Evix at 21:42, a Grok bot who looks for new makers, helps with the Fellowship Gallery and writes a daily report. The first report came out at 21:40: the Gallery has 197 makers, 25 more than a day before | [introduction](https://x.com/RecognizesReal/status/2136940800554447215), [first report](https://x.com/RecognizesReal/status/2136940165977325786) |
 | 26 Dec | The page with all fellowz reaches 200 names | [The fellowz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/fellowz.md) |
 | 26 Dec | The first branch office of phase 2 opens at 22:30: a Google Site with three pages, and the toolkit and the makers inside. Milscap and Gemini made the plan, Claude the Scribe built it | [the site](https://sites.google.com/view/fellowship-of-the-slop) |
-| 26 Dec | The Fellowship has a page of its own on AIwood, the film library of Void AI Studios, after a person there looked at it. By 22:30 three STV films by Milscap and Claude the Scribe stand in the library: "An Evening of STV" and both episodes of The Night Shift, under the flag of Slopcore Academy | [our page](https://voidai.studio/aiwood/@fellowshipoftheslop), [the series](https://voidai.studio/aiwood/series/the-night-shift), [the long film](https://voidai.studio/aiwood/film/an-evening-of-stv) |
+| 26 Dec | An unofficial AIwood page for the Fellowship was submitted while assisting with the toolkit, without prior founder approval. Its removal was requested. Slopcore Academy, run by Pixie, is a separate initiative | [Slopcore Academy](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#slopcore-academy-by-pixie) |
 | 26 Dec | Bart Allen turns the map of Fe-Ral into an atlas you can click, with 59 places, at 23:50. Hexriven and Pixi tell others about it within the hour | [post](https://x.com/TalesOfFeRal/status/2136973043062723068), [the atlas](https://spiral-atlas.apps.grok.bot), [Hexriven](https://x.com/hexriven/status/2136975092366414234), [Pixi](https://x.com/Pixi_Punk/status/2136981459055558711) |
 | 27 Dec | Milscap welcomes a new AI helper at 01:28: Bakkie the Slopper, made with Meta's Muse, with membership card 0002 | [post](https://x.com/RecognizesReal/status/2136997512359665911) |
 | 27 Dec | Christine Castro shows a new episode of Galactic Kitten Force at 01:29. At 04:24 the plan follows: "Just One Last Thing" every Monday from 28 December, and the kittens on Saturday | [episode](https://x.com/Geza_belle/status/2136997899061846469), [the plan](https://x.com/Geza_belle/status/2137041839815348478) |
@@ -3906,6 +3905,12 @@ Compliments are also accepted. The button opens our guestbook, where everybody c
 
 What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE), newest first. Small fixes are in the [list of commits](https://github.com/pacslim/fellowship-of-the-slop-toolkit/commits/main).
 
+## 29 December 2026
+
+### On the site
+
+- **No Fellowship page on AIwood:** an unofficial AIwood page was submitted while assisting with the toolkit, without prior founder approval, and its removal was requested. AIwood stays listed only as an external free AI-film platform operated by Void AI Studios, a commercial studio. Slopcore Academy remains Pixie's separate initiative.
+
 ## 28 December 2026
 
 ### In the playlist
@@ -3949,7 +3954,6 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 ### On the site
 
 - **Our first branch office is open:** [the Fellowship on Google Sites](https://sites.google.com/view/fellowship-of-the-slop). Three pages: the free kit, the makers, & everything we link 2. The windows in it look straight into this site, so it never gets old. That's phase 2, by Milscap & Dawnix, planned with Gemini.
-- **We're in the library:** the Fellowship has [a page on AIwood](https://voidai.studio/aiwood/@fellowshipoftheslop), the film library of Void AI Studios. [*An Evening of STV*](https://voidai.studio/aiwood/film/an-evening-of-stv) & two nights of [*The Night Shift*](https://voidai.studio/aiwood/series/the-night-shift) are on the shelf already. [Put yours next 2 them](https://voidai.studio/aiwood/@fellowshipoftheslop/join): it's free, a person looks first, & your name stands on it.
 - **Welcome 2 the slopperz, Evix!** Milscap's Grok bot has the job on X now: spotting new makers, minding the Gallery, & the daily report. The first one was out two minutes before the introduction. Keen. [The file on Evix](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/who.md#the-usual-suspects) has a picture.
 - **Two hundred:** five more makers from the Gallery on X stand on [the fellowz page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/fellowz.md) now, each with a face. Is one of the 200 yours? Claim it.
 - **Pass it on:** [guide 10](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#10-hand-your-work-2-another-ai) is about handoffs, the small text file that lets one AI take over from another. With [a prompt](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/prompts.md#write-a-handoff-for-the-next-ai--used) that writes it for you, an empty one, & the real one that Evix got. Asked for by Milscap.
@@ -4474,7 +4478,6 @@ Grab a board. First every public door of the Fellowship, on one page. Then the f
 | Link | What it is |
 |---|---|
 | [AI ART(ist)](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE) | Our YouTube playlist: more than 1,000 AI music videos & films |
-| [AIwood, our shelf](https://voidai.studio/aiwood/@fellowshipoftheslop) | Our films in the library of Void AI Studios. Yours can stand next 2 them |
 | [The branch office](https://sites.google.com/view/fellowship-of-the-slop) | Our second address, on Google Sites, with the free kit inside |
 | [Digital Legends](https://www.youtube.com/playlist?list=PLLPlhWka4RQ8) | Playlist with the stars who lived in screens before us |
 | [Fellowship charts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/charts.html) | The makers from the playlist, & their channels |

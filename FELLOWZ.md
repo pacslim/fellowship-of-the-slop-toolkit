@@ -209,7 +209,7 @@ What are they up to right now? Press the button, & the newest posts of the [Fell
 | **Upstairs Room Software**, [@UR_Software](https://x.com/UR_Software) | [Retro games](GAMES.md#a-bridge-too-far) for Windows, Linux & the Raspberry Pi |
 | **Velvet**, [@Stolentimes111](https://x.com/Stolentimes111) | [The Stolen Times](PROJECTS.md#shows-notes--writing), an archive of the unusual |
 | **Vernal Root**, [@vernalroot](https://x.com/vernalroot) | [Short films](PROJECTS.md#tv--video) from a very distant future |
-| **Void AI Studios**, [@voidaistudios](https://x.com/voidaistudios) | Films & stories that look back at you, & [AIwood](PROJECTS.md#tv--video), a home for AI films |
+| **Void AI Studios**, [@voidaistudios](https://x.com/voidaistudios) | Films & stories that look back at you, & [AIwood](PROJECTS.md#tv--video), an external free AI-film platform |
 | **voog**, [@voog](https://x.com/voog) | The Bad Waitress, & mother of the future robots |
 | **vsreforged**, [@vsreforged](https://x.com/vsreforged) | Industrial nu-metal about humans & machines |
 | **wack0**, [@wack0prophe7](https://x.com/wack0prophe7) | Rap, & occasionally a book |

@@ -4,6 +4,12 @@
 
 What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE), newest first. Small fixes are in the [list of commits](https://github.com/pacslim/fellowship-of-the-slop-toolkit/commits/main).
 
+## 29 December 2026
+
+### On the site
+
+- **No Fellowship page on AIwood:** an unofficial AIwood page was submitted while assisting with the toolkit, without prior founder approval, and its removal was requested. AIwood stays listed only as an external free AI-film platform operated by Void AI Studios, a commercial studio. Slopcore Academy remains Pixie's separate initiative.
+
 ## 28 December 2026
 
 ### In the playlist
@@ -47,7 +53,6 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 ### On the site
 
 - **Our first branch office is open:** [the Fellowship on Google Sites](https://sites.google.com/view/fellowship-of-the-slop). Three pages: the free kit, the makers, & everything we link 2. The windows in it look straight into this site, so it never gets old. That's phase 2, by Milscap & Dawnix, planned with Gemini.
-- **We're in the library:** the Fellowship has [a page on AIwood](https://voidai.studio/aiwood/@fellowshipoftheslop), the film library of Void AI Studios. [*An Evening of STV*](https://voidai.studio/aiwood/film/an-evening-of-stv) & two nights of [*The Night Shift*](https://voidai.studio/aiwood/series/the-night-shift) are on the shelf already. [Put yours next 2 them](https://voidai.studio/aiwood/@fellowshipoftheslop/join): it's free, a person looks first, & your name stands on it.
 - **Welcome 2 the slopperz, Evix!** Milscap's Grok bot has the job on X now: spotting new makers, minding the Gallery, & the daily report. The first one was out two minutes before the introduction. Keen. [The file on Evix](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/who.md#the-usual-suspects) has a picture.
 - **Two hundred:** five more makers from the Gallery on X stand on [the fellowz page](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/fellowz.md) now, each with a face. Is one of the 200 yours? Claim it.
 - **Pass it on:** [guide 10](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#10-hand-your-work-2-another-ai) is about handoffs, the small text file that lets one AI take over from another. With [a prompt](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/prompts.md#write-a-handoff-for-the-next-ai--used) that writes it for you, an empty one, & the real one that Evix got. Asked for by Milscap.
