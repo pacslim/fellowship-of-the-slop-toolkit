@@ -4,7 +4,7 @@ Audit of `main` after pull requests #9 and #10. Pull request #11, the Slop Lab a
 
 Checked: the Markdown pages, the README, the AI Markdown under `docs/ai/`, `docs/llms.txt`, `docs/llms-full.txt`, and the offline kit `docs/fellowship-offline.html`.
 
-Internal links: `python3 tests/linkcheck.py` checked 5149 links and found 0 broken. External links: `python3 tests/extlinkcheck.py` collected 1745 addresses and asked each one. 1714 answered. 29 sites refused an automated visit (403 or 429). Two addresses failed from this checker and were opened another way: `https://www.anim8or.com` and `https://www.brailleinstitute.org/freefont/` both loaded. The unofficial AIwood address `https://voidai.studio/aiwood/@fellowshipoftheslop` returned 404. `https://voidai.studio/aiwood` and the Slopcore Academy page still load. The old school join address `https://voidai.studio/aiwood/@slopcoreacademy/join` now opens AIwood's general casting page.
+Internal links: `python3 tests/linkcheck.py` checked 5149 links and found 0 broken. External links: `python3 tests/extlinkcheck.py` collected 1745 addresses and asked each one. 1714 answered. 29 sites refused an automated visit (403 or 429). Two addresses failed from this checker and were opened another way: `https://www.anim8or.com` and `https://www.brailleinstitute.org/freefont/` both loaded. The unofficial commercial film-page address that used the Fellowship name returned 404. The commercial casting page and the Slopcore Academy page still load. The old school join address now opens the commercial casting page.
 
 Main menu, footer menu and the offline kit use the same links. Contestz is in the footer on both. Contrast test passed for every slop theme. `python3 tests/run.py` passed, including the browser check that opens every page on a phone width.
 
@@ -17,11 +17,11 @@ Main menu, footer menu and the offline kit use the same links. Contestz is in th
 | `build_ai.py`, `docs/llms.txt`, `docs/llms-full.txt` | The guide for AI agents did not say the toolkit is unofficial. | high | yes | Keep the unofficial sentence in the opening. |
 | `WHO.md` | The Who page explained the Fellowship and did not say this website is unofficial. | medium | yes | Keep the unofficial sentence. |
 | `dataset/memory.md` | The Site's answer about this website did not say it is unofficial. | medium | yes | Keep "An unofficial toolkit". |
-| `PROJECTS.md` | AIwood was listed on the projects page, and Slopcore Academy was described with an AIwood film link. | high | yes | Remove the AIwood row. Keep Slopcore Academy, and point joining at the school on X. |
-| `HISTORY.md`, `CHANGELOG.md` | History named the unofficial AIwood page and the people involved. | medium | yes | Keep one neutral line: an unofficial FOTS page on AIwood was taken down at the founder's request in Dec 2026. |
-| `LORE.md`, `PROJECTS.md` | Slopcore Academy pages linked AIwood and named Void AI Studios. | high | yes | Leave the school. Remove the AIwood and Void wording. |
-| `dataset/memory.md` | The Site described AIwood and Void AI Studios. | medium | yes | Say the toolkit does not list AIwood. Keep Nisha as a film maker, without the studio. |
-| `FELLOWZ.md`, `COLLABS.md`, `QUOTES.md`, `SHAMELESS.md` | Void AI Studios was on the fellowz, collab and quote lists. | high | yes | Remove the commercial account from those lists. Keep Nisha, Pixie and the other makers. |
+| `PROJECTS.md` | A commercial film platform was listed on the projects page, and Slopcore Academy was described with a film link on that platform. | high | yes | Remove the commercial row. Keep Slopcore Academy, and point joining at the school on X. |
+| `HISTORY.md`, `CHANGELOG.md` | History named the unofficial commercial film page and the people involved. | medium | yes | Drop History and changelog lines that name the commercial platform. |
+| `LORE.md`, `PROJECTS.md` | Slopcore Academy pages linked the commercial film platform and named its studio. | high | yes | Leave the school. Remove the commercial platform and studio wording. |
+| `dataset/memory.md` | The Site described the commercial film platform and its studio. | medium | yes | Say "This toolkit lists no commercial studios." Do not name the platform. |
+| `FELLOWZ.md`, `COLLABS.md`, `QUOTES.md`, `SHAMELESS.md` | A commercial studio and its AI film maker were on the fellowz, collab and quote lists. | high | yes | Remove commercial parties from those lists. Keep Pixie and the other makers. |
 | `WHO.md`, `SHAMELESS.md` | Affiliate and referral links can give Milscap a reward: SpicyChat and Tipsy. | medium | no | Owner decision: keep, move, or remove these commercial links. The founder does not want the Fellowship tied to commercial parties. |
 | `SHAMELESS.md` | The same two links are marked 18+. | medium | no | Owner decision: an SFW site may need those links removed or kept only with the age mark. |
 | `LORE.md` | The page names Kevin Barton and says he is a real person, beside the cartoon Kevin. | medium | no | Owner decision: keep the public X credit, or drop the real name and keep only the cartoon. |

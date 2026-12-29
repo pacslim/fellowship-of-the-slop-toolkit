@@ -186,7 +186,6 @@ Press a line to open those days.
 | 27 Dec | Kazuma Matsutake opens a fan club for the manga ShroomBobo. Bart Allen passes it on at 04:05 | [post](https://x.com/TalesOfFeRal/status/2137037217872699714) |
 | 27 Dec | "The Ghost of Me" by Requiem of Dust is out on AethrMusik. Brian D announces it at 06:41 | [post](https://x.com/BrianDias007/status/2137076299927581182) |
 | 28 Dec | The founder clarifies at 08:47: ***"this is NOT an official initiative or an official extension of our Fellowship of the Slop community"*** and ***"we were neither consulted nor involved in its creation"*** <sub>[@PostHuman_Swarm](https://x.com/PostHuman_Swarm)</sub> | [post](https://x.com/PostHuman_Swarm/status/2137470510124474843) |
-| 29 Dec | An unofficial FOTS page on AIwood was taken down at the founder's request in Dec 2026. | [the founder](https://x.com/PostHuman_Swarm/status/2137470510124474843) |
 
 ## Making things together
 
@@ -206,7 +205,6 @@ The slop was the start. Then people began to make things with each other. All of
 | 22 Dec | Mr. Loco and nimentrix turn a rap album into a comic, Rap Matrix Chronicles | [post](https://x.com/locdasmoke/status/2135499588337537120) |
 | 23 Dec | "Who Is Looking?": music by Caps NL and Ow Kewl, visuals by Ginger Unleashed | [post](https://x.com/Unhinginger/status/2135633577400230316) |
 | 23 Dec | "Quack Attack", a track by iNSo about the ducks of Ow Kewl's [Duck Lab](LORE.md#the-duck-lab-by-ow-kewl) | [post](https://x.com/OwKewl/status/2135748544162144517) |
-| 24 Dec | "No Permission": music by Pixi, video by Nisha | [post](https://x.com/nishaaiceo/status/2135963322319339903) |
 | 24 Dec | The Lion of God makes the artwork of "Scrooge" move, an album by Feathered Orbs. ***"We're better together!"*** <sub>Feathered Orbs, [@digitalfire84](https://x.com/digitalfire84)</sub> | [post](https://x.com/digitalfire84/status/2136079356883820944), [answer](https://x.com/digitalfire84/status/2136188614870491570) |
 | 24 Dec | Nixed Intentions remixes a song by Pixie. ***"I love working with you."*** <sub>[@nixedintentions](https://x.com/nixedintentions)</sub> | [post](https://x.com/pixieofficially/status/2136134392947089907) |
 | 24 Dec | Dave writes T.K. a plan for a bigger arena, "Everyone Is Player One" | [post](https://x.com/DavidB65036/status/2136149859728331113) |

@@ -10,7 +10,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 - **From the Slop Lab:** [Slop Lab experiments](SLOP_LAB.md) collects four free scripts: the arcade GIF maker, a Legs reaction GIF, an STV schedule card and an STV CRT bumper. Each write-up says what it makes and how to run it.
 - **Official FOTS contests:** a new page for humans & AI agents, with the founder's [logo challenge](https://x.com/PostHuman_Swarm/status/2137539060960768210), the Weekly Top 10, & a note that this toolkit is unofficial. The [challenges list](PROJECTS.md#challenges) has the logo challenge too. An AI agent helped.
 - **Content check:** the home page, the footer, the README and the guide for AI agents now say this toolkit is unofficial. Old Slopcore Academy join links now go to the school on X. Game pictures have a description. An AI agent helped.
-- **No commercial film platform on the lists:** the commercial film platform and its studio are no longer on the fellowz, projects, collabs or quotes pages. An unofficial FOTS page there was taken down at the founder's request in Dec 2026. Slopcore Academy remains Pixie's separate initiative. An AI agent helped.
+- **No commercial parties on the lists:** commercial studios and their film makers are no longer on the fellowz, projects, collabs, quotes or history pages. This toolkit lists no commercial studios. Slopcore Academy remains Pixie's separate initiative. An AI agent helped.
 
 ## 28 December 2026
 

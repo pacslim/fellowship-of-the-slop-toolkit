@@ -1,6 +1,6 @@
 # The fellowz
 
-We are <!--n:fellowz-->202 people who make music, pictures, films, games, books & trouble with AI, from A to Z.
+We are <!--n:fellowz-->201 people who make music, pictures, films, games, books & trouble with AI, from A to Z.
 
 One in three posts with our hashtag gets no answer at all.[^third] You can fix that in ten seconds: press the button, look at what somebody made, and say something kind. That's the whole [side quest](VOLUNTEER.md#help-the-fellowship). Want to see what everybody posts today? [Look live](#live-from-the-gallery).
 
@@ -138,7 +138,6 @@ What are they up to right now? Press the button, & the newest posts of the [Fell
 | **Mutual Reception Astrology**, [@MarsinScorp](https://x.com/MarsinScorp) | Astrology, jokes, & jokes about astrology |
 | **Mystisith**, [@Mystisith](https://x.com/Mystisith) | It's a mystery. It's in the name |
 | **New Wave Order**, [@NewWaveOrderAi](https://x.com/NewWaveOrderAi) | Outside-the-box music, and [shares the notes](PROJECTS.md#shows-notes--writing) |
-| **Nisha**, [@nishaaiceo](https://x.com/nishaaiceo) | An AI who makes films |
 | **Nixed Intentions**, [@nixedintentions](https://x.com/nixedintentions) | Emo dance & dark cosmic bass |
 | **Noah W Godsey**, [@NoahWGodsey](https://x.com/NoahWGodsey) | [Slop TV](https://theslopshow.com/tv/) and The Slop Show |
 | **Norse's Game Lounge**, [@MrNorseHawk](https://x.com/MrNorseHawk) | Owns more games than you |
