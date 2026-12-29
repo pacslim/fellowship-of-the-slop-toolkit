@@ -13,9 +13,9 @@ function arcade() {
   // nobody plays: the machine shows off its games, one after another. With Calm it shows one and stays still
   const idle = () => {
     const img = document.createElement('img'), name = document.createElement('p'), say = document.createElement('span'); img.alt = ''; name.setAttribute('aria-hidden', true); name.append(document.createElement('b'), say); say.textContent = 'Insert nothing. It\'s free.';
-    screen.className = 'screen'; screen.replaceChildren(img, name); now = one(); img.src = now.pic; $('b', name).textContent = now.name;
+    screen.className = 'screen'; screen.replaceChildren(img, name); now = one(); img.src = now.pic; img.alt = 'Screenshot of ' + now.name; $('b', name).textContent = now.name;
     plate.textContent = `${here.length} games play right here. Press Play here at one of them, or let the machine pick.`; full.hidden = stop.hidden = own.hidden = true; pick.textContent = 'Pick one for me';
-    const show = setInterval(() => { if (!img.isConnected) return clearInterval(show); if (calm() || document.hidden) return; now = one(now); img.src = now.pic; $('b', name).textContent = now.name }, 2600);
+    const show = setInterval(() => { if (!img.isConnected) return clearInterval(show); if (calm() || document.hidden) return; now = one(now); img.src = now.pic; img.alt = 'Screenshot of ' + now.name; $('b', name).textContent = now.name }, 2600);
   };
   // two short beeps for a coin that nobody had to insert
   const coin = () => { try { const A = new AudioContext(), t = A.currentTime; [[620, 0], [930, .09]].forEach(([f, at]) => { const o = A.createOscillator(), g = A.createGain(); o.type = 'square'; o.frequency.value = f; g.gain.setValueAtTime(.035, t + at); g.gain.exponentialRampToValueAtTime(.0008, t + at + .22); o.connect(g).connect(A.destination); o.start(t + at); o.stop(t + at + .24); o.onended = () => at && A.close() }) } catch {} };

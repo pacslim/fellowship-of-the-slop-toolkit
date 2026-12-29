@@ -49,6 +49,7 @@ Continue only after `ALL PASS`. Commit the sources and `docs` together, push, wa
 | `blocked_test.py` | The warning for videos that don't play on other sites |
 | `contrast_test.py` | Every slop theme stays readable, and every easy access option is remembered |
 | `linkcheck.py` | Links and anchors inside the site |
+| `extlink_test.py` | The external link checker, without calling the internet. `python tests/extlinkcheck.py` asks the live addresses |
 | `memory_test.py` | The Site's memory: links that work, short answers, a valid dataset and card |
 | `talk_test.mjs` | The chat finds the right answer, knows the makers, and tells the AI nothing about the puzzle |
 | `pad_test.mjs` | Tha SlopPad shows text only, and hides links and spam |
