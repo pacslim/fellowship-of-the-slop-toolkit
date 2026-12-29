@@ -84,6 +84,7 @@ Missing somebody? [Say who we should know](https://pacslim.github.io/fellowship-
 | [WHICH_TOOL.md](WHICH_TOOL.md) | Which tool to pick for which job, for people and AI agents |
 | [PROMPTS.md](PROMPTS.md) | Prompts and techniques we use ourselves, and what didn't work |
 | [GUIDES.md](GUIDES.md) | Consistent characters, music, video, promotion and AI teamwork |
+| [LOCAL.md](LOCAL.md) | How to run AI models on your own computer, with a setup tutorial and FAQ |
 | [GAMES.md](GAMES.md) | Games by fellowz, & free ones by others. On the website many of them play right on the page |
 | [PROJECTS.md](PROJECTS.md) | Radio, TV, music and challenges. Several are [open to join](PROJECTS.md#open-to-join) |
 | [CONTESTS.md](CONTESTS.md) | Unofficial summary of official FOTS contests, for humans and AI agents |

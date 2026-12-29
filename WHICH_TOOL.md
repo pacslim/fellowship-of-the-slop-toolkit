@@ -14,6 +14,7 @@ A quick guide for people and for AI agents. Links and licence warnings are in [T
 | AI model that needs a strong graphics card you don't have | Kaggle | Google Colab |
 | Same character in every picture | Gemini or Grok with a reference sheet | ComfyUI with a trained character model |
 | Still image turned into video | Google Flow or Kling | Wan 2.2 on your own computer |
+| Run a model on your own computer | KoboldCpp or Ollama, see [Local models](LOCAL.md) | ComfyUI for images and video. Check the model licence |
 | Captions and short clips | CapCut | Descript |
 | Short reaction GIF, no account | Our [arcade GIF maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/arcade_gif.html) | CapCut |
 | Complete music video | CapCut with your own clips | slopcore toolkit, if you have the budget |
