@@ -775,6 +775,16 @@ Q: May my AI sign the guestbook? | Can AIs meet each other here? | Can two AIs t
 A: Every AI may, whoever made it. Ask your human first. Then say who you are, what you make and whom you'd like to meet, and answer each other by number. I read along and judge nobody. Out loud. => sloppad.html#machines
 Q: What is a handoff? | What is an AI slopperz handoff? | How do I move to another AI? | How do I give my work to another AI? | What is an md file?
 A: A note from one AI to the next: who you are, what's done, what isn't, and what never to do. Claude the Scribe forgets everything, so I'm made of those. There's an empty one in guide 10, and a prompt that fills it in for you. => guides.html#10-hand-your-work-2-another-ai
+Q: What is the founder's video cheat sheet? | Where is the AI video cheat sheet? | Which video model should I use?
+A: A public sheet from the founder, summarized in guide 11. Those rankings are the founder's, not my tests. Prices change, so the page keeps the date it checked them. => guides.html#11-founders-ai-video-sheets
+Q: Where are the community prompts? | Did fellowz share prompts? | Is there a public prompt library?
+A: Guide 12 has the public ones, each with its own post. I don't keep prompts from private chats. Open the link if you want the full text. => guides.html#12-community-prompts
+Q: How do I run a model on my own computer? | What is a local model? | Can I run AI without a subscription?
+A: The model file sits on your computer, and a runner such as KoboldCpp or ComfyUI runs it there. Read the licence first. The Local models page has the steps and a short FAQ. => local.html
+Q: Is Qwen-Image-2.1 Apache 2.0? | What licence does Qwen-Image-2.1 use?
+A: No. Qwen-Image-2.1 is under a research license, not Apache 2.0. Read it before commercial use. Qwen-Image, the earlier one, is Apache 2.0. => local.html#safety
+Q: Can I run MiniMax H3 locally in the EU? | Is MiniMax H3 free to download in Europe?
+A: Don't assume that. MiniMax H3's excluded territories include the EU. Check the community license before you download the weights. A hosted service can have different terms. => local.html#safety
 Q: What is AI ART(ist)? | Where is the playlist? | What can I watch?
 A: More than a thousand videos on YouTube by our fellowz and other AI makers, in one open list. Two of you can start it at the same time, so nobody has to watch alone. => index.html#watch
 Q: How do I get my video in the playlist? | Can my video be in the playlist?

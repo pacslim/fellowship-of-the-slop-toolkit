@@ -2,7 +2,7 @@
 
 ![A pile of cassettes, floppy drives, blank manuals and an old green computer next to a coffee mug](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-guides.jpg)
 
-Short, practical guides. [CREDITS.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md) says where they come from.
+Short, practical guides. [CREDITS.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md) says where they come from. This toolkit is unofficial and does not represent FOTS.
 
 ## 1. Keep a character looking the same
 
@@ -334,3 +334,197 @@ Read this, and tell Milscap in five lines what you will do today.
 </details>
 
 Want fixed rules that an AI reads every single time, in every chat? That's the big brother of a handoff, called [AGENTS.md](https://agents.md). Ours is [here](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/AGENTS.md), with [our own handover](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/HANDOVER.md) beside it.
+
+## 11. Founder's AI video sheets
+
+This is an unofficial summary of a public cheat sheet. It is not an official FOTS ranking, and it is not our own test.
+
+On 28 December 2026 at 23:36 CET, the founder, [@PostHuman_Swarm](https://x.com/PostHuman_Swarm), posted a free AI video generation cheat sheet: [the sheet](https://x.com/PostHuman_Swarm/status/2137679214513938812). It answers [a question thread](https://x.com/PostHuman_Swarm/status/2136862854955590139) from 26 December 2026 at 17:33 CET, asking which AI video tools people use for cinematic quality, character consistency, creative control and value.
+
+🖼️ [The cheat sheet](https://x.com/PostHuman_Swarm/status/2137679214513938812) · [The question thread](https://x.com/PostHuman_Swarm/status/2136862854955590139)
+
+The founder says the sheet came from asking independent filmmakers what they use, then checking 147 replies against independent benchmarks and generation costs. That reply count, the use of independent benchmarks, and the quality rankings themselves stay attributed to the founder. We did not verify them. We do not copy the sheet image or the full text.
+
+An older public Suno tip from the founder is already on [Prompts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/prompts.md#same-song-different-version): [that post](https://x.com/PostHuman_Swarm/status/2128614332141285654).
+
+### The model picker, in our words
+
+The sheet groups tools by the job they are good at. These are the founder's recommendations, not our tests. Names checked 29 December 2026.
+
+| If you care most about | The sheet points to |
+|---|---|
+| Overall quality, action, complex movement and choreography | Kling 4.5 Preview |
+| Cinematic storytelling, photorealism and creative control | Seedance 2.6 |
+| Strong benchmark results at a competitive price | Muse Video 2 |
+| Budget filmmaking, dialogue and emotional close-ups | HappyWan |
+| Fast prototyping, reference-based generation and experiments | MiniMax H3 |
+| An underrated option worth a look | PixVerse V7 |
+| Running video locally, without a subscription | ComfyUI with LTX or WAN |
+
+### Cost of one minute
+
+Prices checked 29 December 2026. Prices change. Recheck the official pages before you spend.
+
+The sheet lists estimated API cost for one minute, at benchmark settings, before failed generations, and notes that resolution and platform prices vary.
+
+| Model | Sheet, per minute | Official list price checked 29 December 2026 | Match |
+|---|---|---|---|
+| Muse Video 2 | $4.80 | [Meta Model API](https://dev.meta.ai/docs/pricing-rate-limits): $0.08 per generated second. Audio and reference images are included. 60 × $0.08 = $4.80 | Matches |
+| PixVerse V7 | $8.45 | [PixVerse API docs](https://docs.platform.pixverse.ai/pixverse-api-pricing-2394995m0): 1080p is 32 credits per second, and 225 credits = $1, so about $0.142 per second, about $8.53 per minute. 720p is about $4.27 per minute | Close to 1080p, not exact. The sheet does not name a resolution |
+| HappyWan | $12.00 | [Alibaba Cloud Model Studio](https://www.alibabacloud.com/help/en/model-studio/happywan), international list price: 1080p $0.20 per second = $12.00 per minute. 720p $0.10 per second = $6.00. 480p $0.05 per second = $3.00 | Matches 1080p international |
+| Kling 4.5 Preview | $14.76, the founder's estimate | [Kling API pricing](https://kling.ai/dev/pricing): 1080p is 1.57 units per second. The same pricing page states 1 unit = $0.14 list price, so about $0.220 per second, about $13.19 per minute. 480p draft is 0.42 units per second | Does not match the list price we could read. Treat $14.76 as the founder's estimate, not a confirmed list price |
+| Seedance 2.6 | $37.32 | [BytePlus ModelArk](https://docs.byteplus.com/en/docs/modelark/model-pricing): 1080p example, no video input, list price $0.622 per second. 60 × $0.622 = $37.32. 720p is $0.253 per second, about $15.18 per minute | Matches 1080p |
+
+Three of the five figures match an official 1080p list price exactly (Muse, HappyWan, Seedance). PixVerse is within about 1 percent of the official 1080p rate. Kling is the one we could not reproduce. Lower resolutions cost less, so a minute is not one fixed price.
+
+Local ComfyUI with LTX or WAN has no per-minute API fee in the sheet. You still pay for hardware and electricity. [LTX Desktop's own docs](https://github.com/Lightricks/LTX-Desktop) recommend an NVIDIA GPU with 24 GB or more of VRAM, which many home PCs do not have. See [local models](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/local.md).
+
+### How the sheet suggests saving money
+
+Reworded, not copied:
+
+- Make a character reference sheet before you animate.
+- Get the first frame right, because later frames follow it.
+- Make rough cuts at a lower resolution, and spend the higher resolution on the shots you keep.
+- Use different models for different scenes instead of one model for everything.
+- Save the expensive generations for the shots that matter.
+
+The sheet's main point is to judge cost per usable second, not the price of one generation. A cheap clip that needs many retries can cost more than a dearer clip that works on the second try.
+
+***"THE REAL METRIC IS COST PER USABLE SECOND."*** <sub>The founder, [@PostHuman_Swarm](https://x.com/PostHuman_Swarm), [the cheat sheet](https://x.com/PostHuman_Swarm/status/2137679214513938812)</sub>
+
+### Public replies worth keeping beside the sheet
+
+These are public replies in the founder's discussion. They are other people's experience, not verified benchmarks. Credit each link. Replies that promote a vendor were left out.
+
+- Start from a strong reference image and animate that, rather than pure text-to-video. If the first frame drifts, the rest of the clip drifts. [@HughTestsAI](https://x.com/HughTestsAI/status/2137756540748927447)
+- Wide shots lose face consistency. Cut in tight for the reaction and let a silhouette carry the place. [@Xvqldddf](https://x.com/Xvqldddf/status/2137798497453658486)
+- One reference sheet with front, side and back views, the same appearance wording in every prompt, and the same model and aspect ratio. [@JettBuildsAI](https://x.com/JettBuildsAI/status/2137413576482771371)
+- Compare cost per usable shot. Test a close-up, a turn into profile, and a wide shot in different light, and count retries until all three look like the same person. [@rickverse_ai](https://x.com/rickverse_ai/status/2137458119945097458)
+- Fix the character and the setting in a still before animating. [@vlabs007](https://x.com/vlabs007/status/2137157019018661980)
+- Split the work: lock the character in a still, then animate short beats of about 3 to 5 seconds, so a failed full scene is not paid for again. [@try_cherryai](https://x.com/try_cherryai/status/2137103328677097773)
+- Write a shot list per scene, with camera axis and blocking, and let each shot inherit those rules. [@Hedyz1992](https://x.com/Hedyz1992/status/2137240378130702484)
+- Stage the scene in 3D first, then generate. [@nadiomedia](https://x.com/nadiomedia/status/2137142507137831241)
+- Local route: Qwen-Image for stills and LTX for motion, both in local ComfyUI, with locked references and reused seeds. [@NyxBetween](https://x.com/NyxBetween/status/2137214588269531145)
+
+### Licence note for local MiniMax H3
+
+MiniMax H3 is listed on the sheet for rapid prototyping. The public weights are under the [MiniMax H3 Community License](https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/LICENSE). That license says the excluded territories include the European Union, the United Kingdom, the Republic of Korea and the United States. MiniMax H3's excluded territories include the EU. Readers in the EU should not assume the downloadable weights are licensed for local use. A hosted service can have different terms. Check the license before recommending local H3. This does not change the founder's note about the hosted or reference workflow, which we did not separately license-check. [The announcement](https://www.minimax.io/blog/minimax-h3).
+
+## 12. Community prompts
+
+Only prompts that the author posted publicly on X. Private-chat prompts are not included. Strictly SFW. Long prompts are summarized and linked, not reprinted in full. A person is credited only with their own public post. This toolkit is unofficial.
+
+### Character reference sheet from one picture
+
+[@_Eight8Eight](https://x.com/_Eight8Eight) posted a character-sheet prompt on 24 December 2026. [The prompt drop](https://x.com/_Eight8Eight/status/2136131061101023470). [The prompt itself](https://x.com/_Eight8Eight/status/2136131530615411169).
+
+What it asks for, in short: attach one reference image of the character. The sheet should keep that character's style, show a hero view, a turnaround, poses, expressions, detail tiles, props and a color palette, and keep labels short and spelled exactly. Extra notes you add, such as a name or a correction, override the automatic fill.
+
+[Prompts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/prompts.md#full-body-character-sheet--used) already links this prompt. Use that entry. We do not add a second copy.
+
+### Prompt library
+
+[@DaMadHattahTTV](https://x.com/DaMadHattahTTV) posted a public prompt library called Hall of Illusion on 29 December 2026: [the post](https://x.com/DaMadHattahTTV/status/2137767537895149975).
+
+The linked page is Narrative Hallucinations 4.1, a browser prompt tool about visual diffusion, transformation sheets and lighting: https://societiesdeadpoet.github.io/Narrative-Hallucinations/4.1/
+
+We opened that page on 29 December 2026 and it loaded. We did not test every control, and we did not check a license for reuse of the prompts. It is the author's tool, not an official FOTS page.
+
+### Horse ride on the beach, from a character reference
+
+[@GodsWolf222](https://x.com/GodsWolf222) posted a first video prompt on 29 December 2026 and put the prompt in the replies: [announcement](https://x.com/GodsWolf222/status/2137733978274849151) and [prompt](https://x.com/GodsWolf222/status/2137734859523293285).
+
+In our words: use the reference image as the only appearance reference, and keep face, hair, outfit and style unchanged. The clip is one wide tracking shot of the character riding a horse along the surf at golden hour or sunset. The reader picks the horse color, and the prompt asks that the coat, mane and markings stay the same for the whole clip. It also asks the camera to stay wide enough to keep the character and the whole horse visible, and it gives extra rules if the character has wings. It asks for natural sound and no dialogue, text or extra people.
+
+In the same public thread, @GodsWolf222 said the prompts were written with GPT and the videos were made on Muse: [that reply](https://x.com/GodsWolf222/status/2137736028664508480).
+
+This is a shared prompt, not a tested Toolkit recipe. Results will differ by model.
+
+### Style prompt with exclusions
+
+[@OwKewl](https://x.com/OwKewl) posted a public "Prompt share" on 7 December 2026: [the post](https://x.com/OwKewl/status/2129816948879864217).
+
+The useful pattern, reworded: name tempo and key, then blend a few genres, then describe the bass, the chords, the vocal and the arrangement, including silences and how the instruments return. End with an exclusions list of sounds you do not want, such as busy percussion, drops or a muddy mix. The post itself is a full style prompt for a cosmic synthwave and space-funk track. Open the post to read it.
+
+Related public notes from the same person, useful as technique rather than as a prompt to copy. These are one creator's experience with Suno. We did not recheck them against Suno's current help pages, so they stay labeled as a community tip.
+
+- Put lyrics in the lyrics field. Lyrics dropped into the prompt on the Suno home page are treated more like an idea. [The post](https://x.com/OwKewl/status/2130982887696556138)
+- To keep the lyrics and change the sound, use Reuse Prompt rather than Remix. [The post](https://x.com/OwKewl/status/2129445051600351599)
+
+### Style
+
+No separate public style-only prompt from a FOTS member was clear enough to add. Style notes that appeared only in private chats are left out.
+
+The owner account's public prompt-of-the-week post is a challenge, not a reusable generation prompt: [Longest Night](https://x.com/RecognizesReal/status/2135047880901541912).
+
+Left out on purpose: prompts that were only shared in private chats, a public prompt share that pointed to someone else's prompt, commercial promos, and anything adult.
+
+## 13. Related sources
+
+Free software and docs for local models, plus the pricing pages behind [guide 11](#11-founders-ai-video-sheets). Each item was opened or checked on 29 December 2026. "Free" means the software or docs are free to download or read. Model weights can have their own licence. A free tier of a paid service is not listed unless we checked it. This toolkit is unofficial.
+
+More tools, with cost and licence, are on [Tools](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md). How to start a local runner is on [Local models](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/local.md).
+
+### Local text models
+
+| Resource | What it is | Licence / cost |
+|---|---|---|
+| [KoboldCpp](https://github.com/LostRuins/koboldcpp) | One program, built on llama.cpp, for local text and, with compatible models, image, speech and music. CPU and Vulkan builds exist | GNU AGPL v3.0. Free |
+| [llama.cpp](https://github.com/ggml-org/llama.cpp) | Runs GGUF language models on CPU and on several GPU backends, including Vulkan | MIT, free and open source. [Licence](https://raw.githubusercontent.com/ggml-org/llama.cpp/master/LICENSE) |
+| [LM Studio](https://lmstudio.ai) | Desktop app for local models | Free for home and work since 8 July 2025, according to [LM Studio's own blog](https://lmstudio.ai/blog/free-for-work). Not open source |
+| [Ollama](https://github.com/ollama/ollama) | Installer and command line for local models | MIT. Free. [Licence](https://raw.githubusercontent.com/ollama/ollama/main/LICENSE) |
+
+### Local images and video
+
+| Resource | What it is | Licence / cost |
+|---|---|---|
+| [ComfyUI](https://github.com/Comfy-Org/ComfyUI) | Node-based app for local image and video workflows. Docs cover NVIDIA, AMD ROCm, Intel and Apple Silicon | GNU GPL v3. Free and open source |
+| [LTX Desktop](https://github.com/Lightricks/LTX-Desktop) | Desktop app for local LTX video. Beta. Local generation is for supported NVIDIA GPUs on Windows and Linux, and Apple Silicon | Apache 2.0 for the app. Model weights can have extra terms. Recommended NVIDIA VRAM is 24 GB or more |
+| [Qwen-Image](https://github.com/QwenLM/Qwen-Image) | Open image model | Apache 2.0 for Qwen-Image |
+| [Qwen-Image-2.1](https://huggingface.co/Qwen/Qwen-Image-2.1) | Later image model | Qwen Research License, not Apache 2.0. Read it before commercial use |
+| [SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI) | Web UI for local image models, with a ComfyUI backend | MIT. Free |
+| [Wan 2.2](https://github.com/Wan-Video/Wan2.2) | Open video models. The 5B text/image-to-video model is described as able to run on a consumer card such as a 4090. The larger A14B command notes at least 80 GB of VRAM | Apache 2.0 |
+
+### Local music
+
+| Resource | What it is | Licence / cost |
+|---|---|---|
+| [ACE Music v1 Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) | Local edition of ACE Music v1. The README says it can run on Apple silicon, NVIDIA, AMD, Vulkan or CPU, down to an 8 GB laptop GPU | Code Apache 2.0. Weights use the ACE Music v1 Flash Community License. Check that license |
+| [ACE-Step](https://github.com/ace-step/ACE-Step) | Open music generation model | Apache 2.0. The README says a memory update brought maximum VRAM down to 8 GB |
+
+### Free online generation, no local GPU
+
+| Resource | What it is | Cost |
+|---|---|---|
+| [AI Horde](https://aihorde.net/) | Volunteers share computers so anyone can generate images and text. Anonymous use works, with lower priority and limits. [Image docs](https://aihorde.net/docs/image) | Free, community run |
+
+The Toolkit already has a guide on using the AI Horde fairly: [guide 7](#7-use-the-ai-horde-fairly). Use that rather than a second copy.
+
+### Official pricing pages for the founder's video sheet
+
+Use these when a cost is quoted. They change. Checked 29 December 2026.
+
+- [Meta Model API pricing](https://dev.meta.ai/docs/pricing-rate-limits)
+- [PixVerse API pricing](https://docs.platform.pixverse.ai/pixverse-api-pricing-2394995m0)
+- [Alibaba Cloud Model Studio, HappyWan](https://www.alibabacloud.com/help/en/model-studio/happywan)
+- [Kling API pricing](https://kling.ai/dev/pricing)
+- [BytePlus ModelArk pricing](https://docs.byteplus.com/en/docs/modelark/model-pricing)
+
+### Licence caution
+
+MiniMax H3 weights are on Hugging Face under the MiniMax H3 Community License. The excluded territories listed there include the European Union, the United Kingdom, the Republic of Korea and the United States. MiniMax H3's excluded territories include the EU. Do not list local MiniMax H3 as a free option for EU readers without that warning.
+
+[The model page](https://huggingface.co/MiniMaxAI/MiniMax-H3). [The licence](https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/LICENSE).
+
+Qwen-Image-2.1 is under a research license, not Apache 2.0. [The model page](https://huggingface.co/Qwen/Qwen-Image-2.1).
+
+## 14. Run models on your own computer
+
+A setup tutorial and FAQ for running models locally. The full page is [Local models](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/local.md). This toolkit is unofficial.
+
+The model file sits on your computer, and the program runs it there. You do not pay per generation. You do need disk space, memory and time.
+
+Start with [KoboldCpp](https://github.com/LostRuins/koboldcpp/releases) for text, or [ComfyUI](https://github.com/Comfy-Org/ComfyUI) for images and video. Read the model licence before you download. Qwen-Image-2.1 is under a research license, not Apache 2.0. MiniMax H3's excluded territories include the EU.
+
+Keep every result SFW. And remember [rule 10](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/rules.md): **have fun**.

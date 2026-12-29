@@ -86,7 +86,7 @@ Continue only after `ALL PASS`. Commit the sources and `docs` together, push, wa
 
 - **Locked files on Windows:** the build only writes files that changed and tries again when one is locked. Still stuck? Stop the local preview server.
 - **Old page after a push:** GitHub and browsers keep pages for about 10 minutes. Add `?n=1` to the address to see the new one.
-- **New page:** add a line to `PAGES`, `DECKS` and `ICONS` in `build_site.py`, to `TITLES` in `build_wiki.py`, and to `TABLES` in `sort_lists.py` if it has lists. A new word in the menu? Check that the menu still fits on one line. `SLOP_LAB.md` is a page, and it stays out of the menu.
+- **New page:** add a line to `PAGES`, `DECKS` and `ICONS` in `build_site.py`, to `TITLES` in `build_wiki.py`, and to `TABLES` in `sort_lists.py` if it has lists. A new word in the menu? Check that the menu still fits on one line. `SLOP_LAB.md` and `LOCAL.md` are pages, and they stay out of the menu.
 - **Collabs:** only what the makers showed in public. Name accounts the way the public post does.
 - **New outside address in a script:** the security policy in `build_site.py` must allow it.
 - **Issue forms:** put quotes around text with a comma or colon, or the form opens empty.

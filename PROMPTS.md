@@ -1,6 +1,8 @@
 # Prompts & techniques
 
-What Milscap and Dawnix (WSFM) use themselves. Copy, change and share them. Replace everything between `[ ]`. Where a prompt needs your own text, type it in the box above it and press *Copy prompt*: it goes to the right place by itself.
+What Milscap and Dawnix (WSFM) use themselves. Copy, change and share them. Replace everything between `[ ]`. Where a prompt needs your own text, type it in the box above it and press *Copy prompt*: it goes to the right place by itself. This toolkit is unofficial.
+
+Public prompts shared by other fellowz, summarized and linked, are in [guide 12](GUIDES.md#12-community-prompts).
 
 **Used** means we made finished work with it. **Tested** means we tried it and wrote down the result. **Not tested** means it is a plan or comes from someone else's instructions.
 
@@ -271,7 +273,7 @@ Leave out passwords, keys, real names, private messages and other people's priva
 Then ask me the one question that the next AI would ask first.
 ```
 
-More about working with AI teams is in [GUIDES.md](GUIDES.md).
+More about working with AI teams is in [GUIDES.md](GUIDES.md). Public community prompts, each with its own post, are in [guide 12](GUIDES.md#12-community-prompts).
 
 ## 9. Nostalgic prompts
 

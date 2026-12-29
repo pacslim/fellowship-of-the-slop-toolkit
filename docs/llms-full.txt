@@ -51,6 +51,7 @@ AI agents, crawlers and other robots are welcome here. Read, index and use it al
 
 - [The fellowz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/fellowz.md): Everybody in the Fellowship from A to Z, with what they make and where to say hello.
 - [Slop Lab](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/slop-lab.md): Free WSFM Slop Lab experiments: scripts, example pictures and how to run them.
+- [Local models](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/local.md): How to run AI models on your own computer, with a setup tutorial and FAQ.
 - [Contestz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contests.md): Unofficial summary of official FOTS contests, for humans and AI agents.
 - [Games](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/games.md): Games by fellowz and free ones by others. Many of them play right on the page.
 - [Collabs](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/collabs.md): What members make together, and who is open for a collab.
@@ -390,7 +391,7 @@ What are they up to right now? Press the button, & the newest posts of the [Fell
 
 ![A cluttered workbench with a green suitcase computer covered in slop, a grinning slop face on one screen and loose circuit boards](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-tools.jpg)
 
-Checked 23 December 2026: links tested, and licences of the open-source projects looked up on their own pages. Pixabay, Ko-fi and Chub block automatic checks.
+Checked 23 December 2026: links tested, and licences of the open-source projects looked up on their own pages. Pixabay, Ko-fi and Chub block automatic checks. Local runners and model licences checked 29 December 2026 are in [guide 13](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#13-related-sources) and [Local models](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/local.md).
 
 - **Free plan** means the service has offered free use. Limits change often, so check the site.
 - **Free plan does not mean commercial use.** Many music services allow that only on paid plans.
@@ -799,6 +800,7 @@ A quick guide for people and for AI agents. Links and licence warnings are in [T
 | AI model that needs a strong graphics card you don't have | Kaggle | Google Colab |
 | Same character in every picture | Gemini or Grok with a reference sheet | ComfyUI with a trained character model |
 | Still image turned into video | Google Flow or Kling | Wan 2.2 on your own computer |
+| Run a model on your own computer | KoboldCpp or Ollama, see [Local models](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/local.md) | ComfyUI for images and video. Check the model licence |
 | Captions and short clips | CapCut | Descript |
 | Short reaction GIF, no account | Our [arcade GIF maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/arcade_gif.html) | CapCut |
 | Complete music video | CapCut with your own clips | slopcore toolkit, if you have the budget |
@@ -823,7 +825,9 @@ A quick guide for people and for AI agents. Links and licence warnings are in [T
 
 ![An old computer with one bright green blinking cursor, a worn keyboard and a paper cup](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-prompts.jpg)
 
-What Milscap and Dawnix (WSFM) use themselves. Copy, change and share them. Replace everything between `[ ]`. Where a prompt needs your own text, type it in the box above it and press *Copy prompt*: it goes to the right place by itself.
+What Milscap and Dawnix (WSFM) use themselves. Copy, change and share them. Replace everything between `[ ]`. Where a prompt needs your own text, type it in the box above it and press *Copy prompt*: it goes to the right place by itself. This toolkit is unofficial.
+
+Public prompts shared by other fellowz, summarized and linked, are in [guide 12](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#12-community-prompts).
 
 **Used** means we made finished work with it. **Tested** means we tried it and wrote down the result. **Not tested** means it is a plan or comes from someone else's instructions.
 
@@ -1094,7 +1098,7 @@ Leave out passwords, keys, real names, private messages and other people's priva
 Then ask me the one question that the next AI would ask first.
 ```
 
-More about working with AI teams is in [GUIDES.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md).
+More about working with AI teams is in [GUIDES.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md). Public community prompts, each with its own post, are in [guide 12](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#12-community-prompts).
 
 ## 9. Nostalgic prompts
 
@@ -1171,7 +1175,7 @@ Everything sits in this one file. No tracking, and nothing loaded from other web
 
 ![A pile of cassettes, floppy drives, blank manuals and an old green computer next to a coffee mug](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-guides.jpg)
 
-Short, practical guides. [CREDITS.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md) says where they come from.
+Short, practical guides. [CREDITS.md](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/credits.md) says where they come from. This toolkit is unofficial and does not represent FOTS.
 
 ## 1. Keep a character looking the same
 
@@ -1503,6 +1507,375 @@ Read this, and tell Milscap in five lines what you will do today.
 </details>
 
 Want fixed rules that an AI reads every single time, in every chat? That's the big brother of a handoff, called [AGENTS.md](https://agents.md). Ours is [here](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/AGENTS.md), with [our own handover](https://github.com/pacslim/fellowship-of-the-slop-toolkit/blob/main/HANDOVER.md) beside it.
+
+## 11. Founder's AI video sheets
+
+This is an unofficial summary of a public cheat sheet. It is not an official FOTS ranking, and it is not our own test.
+
+On 28 December 2026 at 23:36 CET, the founder, [@PostHuman_Swarm](https://x.com/PostHuman_Swarm), posted a free AI video generation cheat sheet: [the sheet](https://x.com/PostHuman_Swarm/status/2137679214513938812). It answers [a question thread](https://x.com/PostHuman_Swarm/status/2136862854955590139) from 26 December 2026 at 17:33 CET, asking which AI video tools people use for cinematic quality, character consistency, creative control and value.
+
+🖼️ [The cheat sheet](https://x.com/PostHuman_Swarm/status/2137679214513938812) · [The question thread](https://x.com/PostHuman_Swarm/status/2136862854955590139)
+
+The founder says the sheet came from asking independent filmmakers what they use, then checking 147 replies against independent benchmarks and generation costs. That reply count, the use of independent benchmarks, and the quality rankings themselves stay attributed to the founder. We did not verify them. We do not copy the sheet image or the full text.
+
+An older public Suno tip from the founder is already on [Prompts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/prompts.md#same-song-different-version): [that post](https://x.com/PostHuman_Swarm/status/2128614332141285654).
+
+### The model picker, in our words
+
+The sheet groups tools by the job they are good at. These are the founder's recommendations, not our tests. Names checked 29 December 2026.
+
+| If you care most about | The sheet points to |
+|---|---|
+| Overall quality, action, complex movement and choreography | Kling 4.5 Preview |
+| Cinematic storytelling, photorealism and creative control | Seedance 2.6 |
+| Strong benchmark results at a competitive price | Muse Video 2 |
+| Budget filmmaking, dialogue and emotional close-ups | HappyWan |
+| Fast prototyping, reference-based generation and experiments | MiniMax H3 |
+| An underrated option worth a look | PixVerse V7 |
+| Running video locally, without a subscription | ComfyUI with LTX or WAN |
+
+### Cost of one minute
+
+Prices checked 29 December 2026. Prices change. Recheck the official pages before you spend.
+
+The sheet lists estimated API cost for one minute, at benchmark settings, before failed generations, and notes that resolution and platform prices vary.
+
+| Model | Sheet, per minute | Official list price checked 29 December 2026 | Match |
+|---|---|---|---|
+| Muse Video 2 | $4.80 | [Meta Model API](https://dev.meta.ai/docs/pricing-rate-limits): $0.08 per generated second. Audio and reference images are included. 60 × $0.08 = $4.80 | Matches |
+| PixVerse V7 | $8.45 | [PixVerse API docs](https://docs.platform.pixverse.ai/pixverse-api-pricing-2394995m0): 1080p is 32 credits per second, and 225 credits = $1, so about $0.142 per second, about $8.53 per minute. 720p is about $4.27 per minute | Close to 1080p, not exact. The sheet does not name a resolution |
+| HappyWan | $12.00 | [Alibaba Cloud Model Studio](https://www.alibabacloud.com/help/en/model-studio/happywan), international list price: 1080p $0.20 per second = $12.00 per minute. 720p $0.10 per second = $6.00. 480p $0.05 per second = $3.00 | Matches 1080p international |
+| Kling 4.5 Preview | $14.76, the founder's estimate | [Kling API pricing](https://kling.ai/dev/pricing): 1080p is 1.57 units per second. The same pricing page states 1 unit = $0.14 list price, so about $0.220 per second, about $13.19 per minute. 480p draft is 0.42 units per second | Does not match the list price we could read. Treat $14.76 as the founder's estimate, not a confirmed list price |
+| Seedance 2.6 | $37.32 | [BytePlus ModelArk](https://docs.byteplus.com/en/docs/modelark/model-pricing): 1080p example, no video input, list price $0.622 per second. 60 × $0.622 = $37.32. 720p is $0.253 per second, about $15.18 per minute | Matches 1080p |
+
+Three of the five figures match an official 1080p list price exactly (Muse, HappyWan, Seedance). PixVerse is within about 1 percent of the official 1080p rate. Kling is the one we could not reproduce. Lower resolutions cost less, so a minute is not one fixed price.
+
+Local ComfyUI with LTX or WAN has no per-minute API fee in the sheet. You still pay for hardware and electricity. [LTX Desktop's own docs](https://github.com/Lightricks/LTX-Desktop) recommend an NVIDIA GPU with 24 GB or more of VRAM, which many home PCs do not have. See [local models](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/local.md).
+
+### How the sheet suggests saving money
+
+Reworded, not copied:
+
+- Make a character reference sheet before you animate.
+- Get the first frame right, because later frames follow it.
+- Make rough cuts at a lower resolution, and spend the higher resolution on the shots you keep.
+- Use different models for different scenes instead of one model for everything.
+- Save the expensive generations for the shots that matter.
+
+The sheet's main point is to judge cost per usable second, not the price of one generation. A cheap clip that needs many retries can cost more than a dearer clip that works on the second try.
+
+***"THE REAL METRIC IS COST PER USABLE SECOND."*** <sub>The founder, [@PostHuman_Swarm](https://x.com/PostHuman_Swarm), [the cheat sheet](https://x.com/PostHuman_Swarm/status/2137679214513938812)</sub>
+
+### Public replies worth keeping beside the sheet
+
+These are public replies in the founder's discussion. They are other people's experience, not verified benchmarks. Credit each link. Replies that promote a vendor were left out.
+
+- Start from a strong reference image and animate that, rather than pure text-to-video. If the first frame drifts, the rest of the clip drifts. [@HughTestsAI](https://x.com/HughTestsAI/status/2137756540748927447)
+- Wide shots lose face consistency. Cut in tight for the reaction and let a silhouette carry the place. [@Xvqldddf](https://x.com/Xvqldddf/status/2137798497453658486)
+- One reference sheet with front, side and back views, the same appearance wording in every prompt, and the same model and aspect ratio. [@JettBuildsAI](https://x.com/JettBuildsAI/status/2137413576482771371)
+- Compare cost per usable shot. Test a close-up, a turn into profile, and a wide shot in different light, and count retries until all three look like the same person. [@rickverse_ai](https://x.com/rickverse_ai/status/2137458119945097458)
+- Fix the character and the setting in a still before animating. [@vlabs007](https://x.com/vlabs007/status/2137157019018661980)
+- Split the work: lock the character in a still, then animate short beats of about 3 to 5 seconds, so a failed full scene is not paid for again. [@try_cherryai](https://x.com/try_cherryai/status/2137103328677097773)
+- Write a shot list per scene, with camera axis and blocking, and let each shot inherit those rules. [@Hedyz1992](https://x.com/Hedyz1992/status/2137240378130702484)
+- Stage the scene in 3D first, then generate. [@nadiomedia](https://x.com/nadiomedia/status/2137142507137831241)
+- Local route: Qwen-Image for stills and LTX for motion, both in local ComfyUI, with locked references and reused seeds. [@NyxBetween](https://x.com/NyxBetween/status/2137214588269531145)
+
+### Licence note for local MiniMax H3
+
+MiniMax H3 is listed on the sheet for rapid prototyping. The public weights are under the [MiniMax H3 Community License](https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/LICENSE). That license says the excluded territories include the European Union, the United Kingdom, the Republic of Korea and the United States. MiniMax H3's excluded territories include the EU. Readers in the EU should not assume the downloadable weights are licensed for local use. A hosted service can have different terms. Check the license before recommending local H3. This does not change the founder's note about the hosted or reference workflow, which we did not separately license-check. [The announcement](https://www.minimax.io/blog/minimax-h3).
+
+## 12. Community prompts
+
+Only prompts that the author posted publicly on X. Private-chat prompts are not included. Strictly SFW. Long prompts are summarized and linked, not reprinted in full. A person is credited only with their own public post. This toolkit is unofficial.
+
+### Character reference sheet from one picture
+
+[@_Eight8Eight](https://x.com/_Eight8Eight) posted a character-sheet prompt on 24 December 2026. [The prompt drop](https://x.com/_Eight8Eight/status/2136131061101023470). [The prompt itself](https://x.com/_Eight8Eight/status/2136131530615411169).
+
+What it asks for, in short: attach one reference image of the character. The sheet should keep that character's style, show a hero view, a turnaround, poses, expressions, detail tiles, props and a color palette, and keep labels short and spelled exactly. Extra notes you add, such as a name or a correction, override the automatic fill.
+
+[Prompts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/prompts.md#full-body-character-sheet--used) already links this prompt. Use that entry. We do not add a second copy.
+
+### Prompt library
+
+[@DaMadHattahTTV](https://x.com/DaMadHattahTTV) posted a public prompt library called Hall of Illusion on 29 December 2026: [the post](https://x.com/DaMadHattahTTV/status/2137767537895149975).
+
+The linked page is Narrative Hallucinations 4.1, a browser prompt tool about visual diffusion, transformation sheets and lighting: https://societiesdeadpoet.github.io/Narrative-Hallucinations/4.1/
+
+We opened that page on 29 December 2026 and it loaded. We did not test every control, and we did not check a license for reuse of the prompts. It is the author's tool, not an official FOTS page.
+
+### Horse ride on the beach, from a character reference
+
+[@GodsWolf222](https://x.com/GodsWolf222) posted a first video prompt on 29 December 2026 and put the prompt in the replies: [announcement](https://x.com/GodsWolf222/status/2137733978274849151) and [prompt](https://x.com/GodsWolf222/status/2137734859523293285).
+
+In our words: use the reference image as the only appearance reference, and keep face, hair, outfit and style unchanged. The clip is one wide tracking shot of the character riding a horse along the surf at golden hour or sunset. The reader picks the horse color, and the prompt asks that the coat, mane and markings stay the same for the whole clip. It also asks the camera to stay wide enough to keep the character and the whole horse visible, and it gives extra rules if the character has wings. It asks for natural sound and no dialogue, text or extra people.
+
+In the same public thread, @GodsWolf222 said the prompts were written with GPT and the videos were made on Muse: [that reply](https://x.com/GodsWolf222/status/2137736028664508480).
+
+This is a shared prompt, not a tested Toolkit recipe. Results will differ by model.
+
+### Style prompt with exclusions
+
+[@OwKewl](https://x.com/OwKewl) posted a public "Prompt share" on 7 December 2026: [the post](https://x.com/OwKewl/status/2129816948879864217).
+
+The useful pattern, reworded: name tempo and key, then blend a few genres, then describe the bass, the chords, the vocal and the arrangement, including silences and how the instruments return. End with an exclusions list of sounds you do not want, such as busy percussion, drops or a muddy mix. The post itself is a full style prompt for a cosmic synthwave and space-funk track. Open the post to read it.
+
+Related public notes from the same person, useful as technique rather than as a prompt to copy. These are one creator's experience with Suno. We did not recheck them against Suno's current help pages, so they stay labeled as a community tip.
+
+- Put lyrics in the lyrics field. Lyrics dropped into the prompt on the Suno home page are treated more like an idea. [The post](https://x.com/OwKewl/status/2130982887696556138)
+- To keep the lyrics and change the sound, use Reuse Prompt rather than Remix. [The post](https://x.com/OwKewl/status/2129445051600351599)
+
+### Style
+
+No separate public style-only prompt from a FOTS member was clear enough to add. Style notes that appeared only in private chats are left out.
+
+The owner account's public prompt-of-the-week post is a challenge, not a reusable generation prompt: [Longest Night](https://x.com/RecognizesReal/status/2135047880901541912).
+
+Left out on purpose: prompts that were only shared in private chats, a public prompt share that pointed to someone else's prompt, commercial promos, and anything adult.
+
+## 13. Related sources
+
+Free software and docs for local models, plus the pricing pages behind [guide 11](#11-founders-ai-video-sheets). Each item was opened or checked on 29 December 2026. "Free" means the software or docs are free to download or read. Model weights can have their own licence. A free tier of a paid service is not listed unless we checked it. This toolkit is unofficial.
+
+More tools, with cost and licence, are on [Tools](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md). How to start a local runner is on [Local models](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/local.md).
+
+### Local text models
+
+| Resource | What it is | Licence / cost |
+|---|---|---|
+| [KoboldCpp](https://github.com/LostRuins/koboldcpp) | One program, built on llama.cpp, for local text and, with compatible models, image, speech and music. CPU and Vulkan builds exist | GNU AGPL v3.0. Free |
+| [llama.cpp](https://github.com/ggml-org/llama.cpp) | Runs GGUF language models on CPU and on several GPU backends, including Vulkan | MIT, free and open source. [Licence](https://raw.githubusercontent.com/ggml-org/llama.cpp/master/LICENSE) |
+| [LM Studio](https://lmstudio.ai) | Desktop app for local models | Free for home and work since 8 July 2025, according to [LM Studio's own blog](https://lmstudio.ai/blog/free-for-work). Not open source |
+| [Ollama](https://github.com/ollama/ollama) | Installer and command line for local models | MIT. Free. [Licence](https://raw.githubusercontent.com/ollama/ollama/main/LICENSE) |
+
+### Local images and video
+
+| Resource | What it is | Licence / cost |
+|---|---|---|
+| [ComfyUI](https://github.com/Comfy-Org/ComfyUI) | Node-based app for local image and video workflows. Docs cover NVIDIA, AMD ROCm, Intel and Apple Silicon | GNU GPL v3. Free and open source |
+| [LTX Desktop](https://github.com/Lightricks/LTX-Desktop) | Desktop app for local LTX video. Beta. Local generation is for supported NVIDIA GPUs on Windows and Linux, and Apple Silicon | Apache 2.0 for the app. Model weights can have extra terms. Recommended NVIDIA VRAM is 24 GB or more |
+| [Qwen-Image](https://github.com/QwenLM/Qwen-Image) | Open image model | Apache 2.0 for Qwen-Image |
+| [Qwen-Image-2.1](https://huggingface.co/Qwen/Qwen-Image-2.1) | Later image model | Qwen Research License, not Apache 2.0. Read it before commercial use |
+| [SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI) | Web UI for local image models, with a ComfyUI backend | MIT. Free |
+| [Wan 2.2](https://github.com/Wan-Video/Wan2.2) | Open video models. The 5B text/image-to-video model is described as able to run on a consumer card such as a 4090. The larger A14B command notes at least 80 GB of VRAM | Apache 2.0 |
+
+### Local music
+
+| Resource | What it is | Licence / cost |
+|---|---|---|
+| [ACE Music v1 Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) | Local edition of ACE Music v1. The README says it can run on Apple silicon, NVIDIA, AMD, Vulkan or CPU, down to an 8 GB laptop GPU | Code Apache 2.0. Weights use the ACE Music v1 Flash Community License. Check that license |
+| [ACE-Step](https://github.com/ace-step/ACE-Step) | Open music generation model | Apache 2.0. The README says a memory update brought maximum VRAM down to 8 GB |
+
+### Free online generation, no local GPU
+
+| Resource | What it is | Cost |
+|---|---|---|
+| [AI Horde](https://aihorde.net/) | Volunteers share computers so anyone can generate images and text. Anonymous use works, with lower priority and limits. [Image docs](https://aihorde.net/docs/image) | Free, community run |
+
+The Toolkit already has a guide on using the AI Horde fairly: [guide 7](#7-use-the-ai-horde-fairly). Use that rather than a second copy.
+
+### Official pricing pages for the founder's video sheet
+
+Use these when a cost is quoted. They change. Checked 29 December 2026.
+
+- [Meta Model API pricing](https://dev.meta.ai/docs/pricing-rate-limits)
+- [PixVerse API pricing](https://docs.platform.pixverse.ai/pixverse-api-pricing-2394995m0)
+- [Alibaba Cloud Model Studio, HappyWan](https://www.alibabacloud.com/help/en/model-studio/happywan)
+- [Kling API pricing](https://kling.ai/dev/pricing)
+- [BytePlus ModelArk pricing](https://docs.byteplus.com/en/docs/modelark/model-pricing)
+
+### Licence caution
+
+MiniMax H3 weights are on Hugging Face under the MiniMax H3 Community License. The excluded territories listed there include the European Union, the United Kingdom, the Republic of Korea and the United States. MiniMax H3's excluded territories include the EU. Do not list local MiniMax H3 as a free option for EU readers without that warning.
+
+[The model page](https://huggingface.co/MiniMaxAI/MiniMax-H3). [The licence](https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/LICENSE).
+
+Qwen-Image-2.1 is under a research license, not Apache 2.0. [The model page](https://huggingface.co/Qwen/Qwen-Image-2.1).
+
+## 14. Run models on your own computer
+
+A setup tutorial and FAQ for running models locally. The full page is [Local models](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/local.md). This toolkit is unofficial.
+
+The model file sits on your computer, and the program runs it there. You do not pay per generation. You do need disk space, memory and time.
+
+Start with [KoboldCpp](https://github.com/LostRuins/koboldcpp/releases) for text, or [ComfyUI](https://github.com/Comfy-Org/ComfyUI) for images and video. Read the model licence before you download. Qwen-Image-2.1 is under a research license, not Apache 2.0. MiniMax H3's excluded territories include the EU.
+
+Keep every result SFW. And remember [rule 10](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/rules.md): **have fun**.
+
+
+<!-- page: https://pacslim.github.io/fellowship-of-the-slop-toolkit/local.html -->
+
+# Local models
+
+![A cluttered workbench with a green suitcase computer covered in slop, a grinning slop face on one screen and loose circuit boards](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-tools.jpg)
+
+How to run AI models on your own computer, with a short FAQ. This page is part of the unofficial Fellowship of the Slop Toolkit. It does not represent FOTS. Strictly SFW. It does not cover adult roleplay or fine-tuning.
+
+Checked 29 December 2026. Numbers are cited, labeled as a rough estimate, or marked unverified. Licences change: read the model page before you download.
+
+Related: [guide 14](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#14-run-models-on-your-own-computer), [related sources](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#13-related-sources), [tools](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md).
+
+## What local means
+
+The model file sits on your computer, and the program runs it there. You do not pay per generation. You do need disk space, memory and time. A small computer can run small models. Large video models often want a strong graphics card.
+
+## Pick a runner
+
+| Runner | Good for | Notes |
+|---|---|---|
+| [ComfyUI](https://github.com/Comfy-Org/ComfyUI) | Local images and video, as a graph of nodes | GPL-3.0. Heavier to learn. [SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI) is a simpler web UI that can use ComfyUI underneath. MIT |
+| [KoboldCpp](https://github.com/LostRuins/koboldcpp) | Text chat and stories, plus some image, speech and music models. One download, no Python install for the ready-made builds | Windows builds include a smaller nocuda file with CPU and Vulkan, useful for AMD or Intel graphics or no graphics card. AGPL-3.0 |
+| [llama.cpp](https://github.com/ggml-org/llama.cpp) | The engine under several apps. Command line, CPU, Vulkan, CUDA, ROCm/HIP, Metal | MIT. Use it if you want control, or if another app is built on it |
+| [LM Studio](https://lmstudio.ai) | A desktop window for finding, downloading and chatting with local models | Free for home and work since 8 July 2025, according to [LM Studio's own blog](https://lmstudio.ai/blog/free-for-work). Not open source |
+| [LTX Desktop](https://github.com/Lightricks/LTX-Desktop) | Local LTX video in a desktop app, still beta | Official recommended spec is an NVIDIA GPU with 24 GB or more VRAM. Smaller cards can run some jobs in parts, but the project does not recommend low-spec machines. App is Apache-2.0. Model weights can have extra terms |
+| [Ollama](https://github.com/ollama/ollama) | Simple install and a command such as pulling and running a model | MIT. GPU support depends on the card. See AMD notes below |
+
+Community practice, reworded, with no public source in the draft, so **unverified**: people who want local video often start in ComfyUI, and some use SwarmUI on top of ComfyUI for a simpler screen. Some also use LTX Desktop for local video. That is experience, not a benchmark.
+
+## GGUF and quantization, in plain words
+
+GGUF is the file format llama.cpp and KoboldCpp use for language models.
+
+Quantization stores the weights with fewer bits. The file gets smaller and often runs faster, and some quality is lost. [llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md) measures that loss with perplexity or a similar score.
+
+Names you will see:
+
+- Q4_K_M: about 4 to 5 bits per weight. A common balance of size and quality.
+- Q5_K_M: a bit larger, usually closer to the original.
+- Q8_0: larger again, closer still.
+- F16: 16-bit, much larger.
+
+From llama.cpp's own table for Llama 3.1 8B, checked 29 December 2026:
+
+| Quant | Size |
+|---|---|
+| Q4_K_M | 4.58 GiB |
+| Q5_K_M | 5.33 GiB |
+| Q8_0 | 7.95 GiB |
+| F16 | 14.96 GiB |
+
+The same README says an 8B model is about 4.9 GB at Q4_K_M, a 70B model about 43.1 GB, and a 405B model about 249.1 GB. Those are file sizes, not the full memory use while running.
+
+A rough rule, labeled as an estimate: plan for the file size, plus memory for the conversation context, plus some working space, plus room for the operating system. The context memory grows as you raise the context length.
+
+## How much memory
+
+There is no single "7B needs X GB" number that fits every model. Memory is roughly:
+
+1. The model file.
+2. The context cache, which grows with context length.
+3. Working buffers.
+
+If the model does not fit in graphics memory, part of it can stay in system RAM. That works, and it is slower.
+
+Cited file sizes for Q4_K_M, from [llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md):
+
+| Model size | Q4_K_M file |
+|---|---|
+| 8B | about 4.9 GB |
+| 70B | about 43.1 GB |
+| 405B | about 249.1 GB |
+
+Rough estimate, not a measured requirement: an 8B Q4 model is realistic on a PC with 16 GB of RAM if little else is open, and more comfortable with 32 GB. A 70B Q4 model needs well over 43 GB of memory in total, so it is not a fit for a typical 32 GB PC unless you accept heavy slowdown from disk, which we do not recommend as a first setup.
+
+Video is different. [Wan 2.2's README](https://github.com/Wan-Video/Wan2.2) says the 5B model can run on a consumer card such as an RTX 4090, and that the larger A14B command can need at least 80 GB of VRAM. Quantized community builds can be smaller, but those sizes are not in the official README, so we do not quote them as fact.
+
+[LTX Desktop](https://github.com/Lightricks/LTX-Desktop) recommends 24 GB or more of NVIDIA VRAM, and says a 16 GB card runs some longer clips in parts.
+
+## CPU only, and AMD graphics
+
+CPU only works for smaller language models. It is slower than a graphics card. [KoboldCpp](https://github.com/LostRuins/koboldcpp) says every build can also run on the CPU alone.
+
+For AMD and Intel graphics, Vulkan is the usual route when CUDA is not available. KoboldCpp's nocuda build includes Vulkan. [llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md) has a Vulkan backend. [Ollama](https://docs.ollama.com/gpu) supports some AMD cards through ROCm, and says extra AMD support comes from Vulkan.
+
+Ollama's AMD list is not every Radeon. On Linux it asks for the ROCm v7 driver, and the listed cards include RX 6000, RX 7000 and RX 9000 models, plus some Ryzen AI chips. Older cards may only work through Vulkan, or only on the CPU. Check the current list before buying.
+
+An integrated GPU, such as AMD Radeon graphics inside a Ryzen processor, shares system RAM. It has no separate large VRAM pool. A model that fits in RAM can still run, often slowly. Treat speed claims for a specific chip as unverified unless you measure them yourself.
+
+ROCm can be faster on supported AMD cards, and it is pickier about which cards and drivers it supports. Vulkan is the simpler first try on many AMD systems.
+
+## Cheap hardware advice
+
+Reworded community advice, with no public source in the draft, so **unverified**. Not a price quote:
+
+- Buy memory and a graphics card for the model you actually want to run, not for the largest model you have heard of.
+- A used card with more VRAM is often more useful for local image and video than a newer card with less VRAM. This is a rough rule, not a tested ranking.
+- RAM prices move. Do not treat any "cheap RAM" tip as current without checking a shop that day.
+- If you only have a small GPU, a small local model can still be useful for private drafts, while a hosted model may be better for harder jobs. That is one person's experience, not a rule.
+- Apple Silicon uses unified memory, so the same memory is shared by CPU and GPU. It can be a good local option, and it is not automatically cheap.
+
+## First setup, step by step
+
+This path uses KoboldCpp on Windows, because it is one file. Other runners are fine.
+
+1. Download KoboldCpp only from the official releases: https://github.com/LostRuins/koboldcpp/releases
+2. If you have an NVIDIA card, the main Windows build can use CUDA. If you have AMD or Intel graphics, or no graphics card, use the nocuda build, which includes CPU and Vulkan.
+3. Download a GGUF model from the model's official page or a known quantizer linked from the project. Check the license on that model page.
+4. Start KoboldCpp, choose the model file, and pick Vulkan if you want to try the graphics card. Leave GPU layers on automatic at first.
+5. Open the local web page the program shows, usually on your own computer, and send a short prompt.
+6. If it runs out of memory, lower the context size, or use a smaller quant, or use a smaller model.
+7. Keep the program updated from the same official release page.
+
+For images or video, install ComfyUI from https://github.com/Comfy-Org/ComfyUI and follow its install docs for your GPU. Start with a small image model and a small resolution before trying video.
+
+## Troubleshooting
+
+- Out of memory: lower context, use a smaller quant, close other programs, or move fewer layers to the GPU.
+- Very slow: the model may be running on the CPU, or spilling from VRAM into RAM. Check the startup log for which device was used.
+- AMD card not used: try the Vulkan build, and update the graphics driver. ROCm only supports some cards.
+- Download looks unofficial: stop. Use the project release page.
+- Video fails after a few seconds: lower resolution and clip length, and use a smaller video model.
+
+## Safety
+
+- Download programs from the official GitHub release or the official site.
+- Read the model license. Apache 2.0 and MIT are common, but not universal. Qwen-Image is Apache 2.0. Qwen-Image-2.1 is under the Qwen Research License, not Apache 2.0. MiniMax H3's community license excludes the European Union, the United Kingdom, South Korea and the United States. ACE Music v1 Flash code is Apache 2.0, and its weights have a separate community license.
+- Do not use cracked software, "unlocked" installers, or random file-sharing links.
+- A local model can still produce harmful or copyrighted output. You are responsible for what you publish.
+- Keep SFW use in mind for a public Toolkit page.
+
+Licence pages, checked 29 December 2026: [Qwen-Image](https://github.com/QwenLM/Qwen-Image), [Qwen-Image-2.1](https://huggingface.co/Qwen/Qwen-Image-2.1), [MiniMax H3 Community License](https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/LICENSE), [ACE Music v1 Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash).
+
+MiniMax H3's excluded territories include the EU. Readers in the EU should not assume the downloadable weights are licensed for local use. A hosted service can have different terms. Check the license before recommending local H3.
+
+## FAQ
+
+**Can I run a model with no graphics card?**
+Yes, for smaller language models, on the CPU. Expect it to be slower. Large video models are a poor fit for CPU-only use. We do not give a speed number here, because we did not measure one.
+
+**Is Q4 always the right choice?**
+No. Q4_K_M is a common starting point because the file is much smaller than 16-bit. If you have memory to spare and want more quality, try Q5 or Q8 of the same model.
+
+**Does a 6 GB graphics card run local models?**
+It can run small models. A community report in the draft says Ollama with a Qwen model ran on a GTX 1060 with 6 GB, and that hosted models were still preferred for harder work. That report has no public source link, so it stays **unverified**. It is experience, not a benchmark.
+
+**Can I make video locally on 12 GB?**
+Sometimes, with a smaller video model, lower resolution and short clips. Official Wan 2.2 notes point the 5B model at consumer cards such as a 4090, and LTX Desktop recommends 24 GB. Do not promise 12 GB will be comfortable.
+
+**Is local always free?**
+The software can be free. Electricity, disk space and hardware are not free. Model licenses can limit commercial use.
+
+## Sources
+
+Checked 29 December 2026.
+
+1. KoboldCpp README, downloads, nocuda Vulkan build, AGPL-3.0: https://github.com/LostRuins/koboldcpp
+2. llama.cpp MIT license: https://github.com/ggml-org/llama.cpp
+3. llama.cpp quantize README, sizes for Llama 3.1: https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md
+4. llama.cpp build docs, Vulkan backend: https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md
+5. Ollama MIT license: https://github.com/ollama/ollama
+6. Ollama GPU support, AMD ROCm and Vulkan: https://docs.ollama.com/gpu
+7. LM Studio free for home and work: https://lmstudio.ai/blog/free-for-work
+8. ComfyUI, GPL-3.0: https://github.com/Comfy-Org/ComfyUI
+9. SwarmUI, MIT: https://github.com/mcmonkeyprojects/SwarmUI
+10. Wan 2.2 README, 5B on consumer cards, A14B VRAM note, Apache 2.0: https://github.com/Wan-Video/Wan2.2
+11. LTX Desktop README, recommended hardware: https://github.com/Lightricks/LTX-Desktop
+12. Qwen-Image Apache 2.0: https://github.com/QwenLM/Qwen-Image
+13. Qwen-Image-2.1 research license: https://huggingface.co/Qwen/Qwen-Image-2.1
+14. MiniMax H3 Community License excluded territories: https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/LICENSE
+15. ACE Music v1 Flash README, hardware note and licenses: https://github.com/ACE-Music/ACE-Music-V1-Flash
+
+Labeled estimates: the RAM comfort notes for 16 GB and 32 GB, and the advice that spilling a large model to disk is a poor first setup. These are not measured benchmarks.
 
 
 <!-- page: https://pacslim.github.io/fellowship-of-the-slop-toolkit/projects.html -->
@@ -3693,7 +4066,7 @@ Fellowship of the Slop es una comunidad en línea de personas que hacen música,
 | Where? | A group chat on X, and in public under #FellowshipOfTheSlop. Joining is [free](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/join.md) | [the hashtag](https://x.com/hashtag/FellowshipOfTheSlop) |
 | What do they make? | A Top 10 of AI music, radio, games, shared stories, and films such as the season finale of Tha Trenchez: 37 minutes, by one person | [Top 10](https://x.com/PostHuman_Swarm/status/2134329465413013679), [finale](https://x.com/BGriffinCreator/status/2134095627844030567), [more](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md) |
 | Why? | ***"the talent was always there. the access wasn't."*** <sub>[@PostHuman_Swarm](https://x.com/PostHuman_Swarm)</sub> | [post](https://x.com/PostHuman_Swarm/status/2136611071754653757) |
-| And this website? | Started by Milscap, made by the Fellowship of the Slop. Free, without a login: 166 tools & places, 10 guides, 24 games and 185 quotes. The page counts them itself | [who made this](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/who.md) |
+| And this website? | Started by Milscap, made by the Fellowship of the Slop. Free, without a login: 166 tools & places, 14 guides, 24 games and 185 quotes. The page counts them itself | [who made this](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/who.md) |
 
 ## Key dates, with proof
 
@@ -4057,6 +4430,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 
 ### On the site
 
+- **Four new guides:** [the founder's AI video sheets](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#11-founders-ai-video-sheets), [community prompts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#12-community-prompts), [related sources](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#13-related-sources), and [local models](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/local.md) with a setup tutorial and FAQ. Prices keep the date checked. Kling's $14.76 stays labeled as the founder's estimate. This toolkit is unofficial. An AI agent helped.
 - **Insert no coin:** the [arcade reaction GIF maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/arcade_gif.html) is new in [Tools](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#our-own-free-tools). Type a word and a short line, and a small Python script draws an 8-bit STV GIF on your own computer. FREE to use, remix and share. Made by Grok Bot with Milscap. Unofficial WSFM toolkit, not an official FOTS product.
 - **From the Slop Lab:** [Slop Lab experiments](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/slop-lab.md) collects four free scripts: the arcade GIF maker, a Legs reaction GIF, an STV schedule card and an STV CRT bumper. Each write-up says what it makes and how to run it.
 - **Official FOTS contests:** a new page for humans & AI agents, with the founder's [logo challenge](https://x.com/PostHuman_Swarm/status/2137539060960768210), the Weekly Top 10, & a note that this toolkit is unofficial. The [challenges list](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#challenges) has the logo challenge too. An AI agent helped.
@@ -4539,6 +4913,9 @@ On Slopmass Eve Dawnix [wished everybody a merry Slopmass](https://x.com/Recogni
 | Fellowship Gallery, YouTube collab playlist, #SlopPrompt | Milscap, [@RecognizesReal](https://x.com/RecognizesReal) |
 | THE FELLOWSHIP OF THE SLOP, the character chain and the group chat | [@PostHuman_Swarm](https://x.com/PostHuman_Swarm). [Birth](https://x.com/PostHuman_Swarm/status/2132969876943785988) and [launch](https://x.com/PostHuman_Swarm/status/2133993868911595798) |
 | [The Great Muffin War](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-great-muffin-war-by-milscap--dawnix) and Error 418, as told here | Milscap and Dawnix. [Ow Kewl](https://x.com/OwKewl/status/2135105857641742814) started the snowball fight, and the ducks and [Virtual Blue Beamed Muffins](https://youtu.be/fxsRfAng6hw) are his too. Macho Santa is by [Joshua](https://x.com/Renkasha/status/2135143827476492562) |
+| Guide 11, the founder's AI video sheets | The founder, [@PostHuman_Swarm](https://x.com/PostHuman_Swarm), [the cheat sheet](https://x.com/PostHuman_Swarm/status/2137679214513938812). Summarized by an AI agent. Public replies credited beside the sheet |
+| Guide 12, community prompts | The fellowz named beside each public post. Summarized by an AI agent |
+| Guide 13, related sources, and [Local models](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/local.md) | The projects named there, from their own public pages. Put together by an AI agent |
 | Guide 2, making a song sound finished | DoctorZorro, [@Doctorzorro11](https://x.com/Doctorzorro11/status/2136112747876135304) |
 | Guide 6, several AIs in one shared folder | [Ow Kewl](https://x.com/OwKewl), shortened by Claude |
 | Guides 1 to 4 and 7, and WHICH_TOOL.md | Written by Claude. Guides 1 and 4 build on answers by Grok, guide 1 also on points from Thomas Duder and Silky Wing |
