@@ -1711,7 +1711,7 @@ Keep every result SFW. And remember [rule 10](https://pacslim.github.io/fellowsh
 
 How to run AI models on your own computer, with a short FAQ. This page is part of the unofficial Fellowship of the Slop Toolkit. It does not represent FOTS. Strictly SFW. It does not cover adult roleplay or fine-tuning.
 
-Checked 29 December 2026. Numbers are cited, labeled as a rough estimate, or marked unverified. Licences change: read the model page before you download.
+Checked 29 December 2026. Numbers are cited or labeled as a rough estimate. Licences change: read the model page before you download.
 
 Related: [guide 14](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#14-run-models-on-your-own-computer), [related sources](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#13-related-sources), [tools](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md).
 
@@ -1729,8 +1729,6 @@ The model file sits on your computer, and the program runs it there. You do not 
 | [LM Studio](https://lmstudio.ai) | A desktop window for finding, downloading and chatting with local models | Free for home and work since 8 July 2025, according to [LM Studio's own blog](https://lmstudio.ai/blog/free-for-work). Not open source |
 | [LTX Desktop](https://github.com/Lightricks/LTX-Desktop) | Local LTX video in a desktop app, still beta | Official recommended spec is an NVIDIA GPU with 24 GB or more VRAM. Smaller cards can run some jobs in parts, but the project does not recommend low-spec machines. App is Apache-2.0. Model weights can have extra terms |
 | [Ollama](https://github.com/ollama/ollama) | Simple install and a command such as pulling and running a model | MIT. GPU support depends on the card. See AMD notes below |
-
-Community practice, reworded, with no public source in the draft, so **unverified**: people who want local video often start in ComfyUI, and some use SwarmUI on top of ComfyUI for a simpler screen. Some also use LTX Desktop for local video. That is experience, not a benchmark.
 
 ## GGUF and quantization, in plain words
 
@@ -1794,16 +1792,6 @@ An integrated GPU, such as AMD Radeon graphics inside a Ryzen processor, shares 
 
 ROCm can be faster on supported AMD cards, and it is pickier about which cards and drivers it supports. Vulkan is the simpler first try on many AMD systems.
 
-## Cheap hardware advice
-
-Reworded community advice, with no public source in the draft, so **unverified**. Not a price quote:
-
-- Buy memory and a graphics card for the model you actually want to run, not for the largest model you have heard of.
-- A used card with more VRAM is often more useful for local image and video than a newer card with less VRAM. This is a rough rule, not a tested ranking.
-- RAM prices move. Do not treat any "cheap RAM" tip as current without checking a shop that day.
-- If you only have a small GPU, a small local model can still be useful for private drafts, while a hosted model may be better for harder jobs. That is one person's experience, not a rule.
-- Apple Silicon uses unified memory, so the same memory is shared by CPU and GPU. It can be a good local option, and it is not automatically cheap.
-
 ## First setup, step by step
 
 This path uses KoboldCpp on Windows, because it is one file. Other runners are fine.
@@ -1847,7 +1835,7 @@ Yes, for smaller language models, on the CPU. Expect it to be slower. Large vide
 No. Q4_K_M is a common starting point because the file is much smaller than 16-bit. If you have memory to spare and want more quality, try Q5 or Q8 of the same model.
 
 **Does a 6 GB graphics card run local models?**
-It can run small models. A community report in the draft says Ollama with a Qwen model ran on a GTX 1060 with 6 GB, and that hosted models were still preferred for harder work. That report has no public source link, so it stays **unverified**. It is experience, not a benchmark.
+It can run small models. [Ollama](https://docs.ollama.com/gpu) lists the GTX 1060 among supported NVIDIA cards. That is not a promise that every 6 GB card will feel comfortable, and large video models still want more memory.
 
 **Can I make video locally on 12 GB?**
 Sometimes, with a smaller video model, lower resolution and short clips. Official Wan 2.2 notes point the 5B model at consumer cards such as a 4090, and LTX Desktop recommends 24 GB. Do not promise 12 GB will be comfortable.
@@ -4430,7 +4418,7 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 
 ### On the site
 
-- **Four new guides:** [the founder's AI video sheets](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#11-founders-ai-video-sheets), [community prompts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#12-community-prompts), [related sources](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#13-related-sources), and [local models](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/local.md) with a setup tutorial and FAQ. Prices keep the date checked. Kling's $14.76 stays labeled as the founder's estimate. This toolkit is unofficial. An AI agent helped.
+- **Four new guides:** [the founder's AI video sheets](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#11-founders-ai-video-sheets), [community prompts](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#12-community-prompts), [related sources](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/guides.md#13-related-sources), and [local models](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/local.md) with a setup tutorial and FAQ. Prices keep the date checked. Kling's $14.76 stays labeled as the founder's estimate. Unsourced hardware tips were left out. This toolkit is unofficial. An AI agent helped.
 - **Insert no coin:** the [arcade reaction GIF maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/arcade_gif.html) is new in [Tools](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#our-own-free-tools). Type a word and a short line, and a small Python script draws an 8-bit STV GIF on your own computer. FREE to use, remix and share. Made by Grok Bot with Milscap. Unofficial WSFM toolkit, not an official FOTS product.
 - **From the Slop Lab:** [Slop Lab experiments](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/slop-lab.md) collects four free scripts: the arcade GIF maker, a Legs reaction GIF, an STV schedule card and an STV CRT bumper. Each write-up says what it makes and how to run it.
 - **Official FOTS contests:** a new page for humans & AI agents, with the founder's [logo challenge](https://x.com/PostHuman_Swarm/status/2137539060960768210), the Weekly Top 10, & a note that this toolkit is unofficial. The [challenges list](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md#challenges) has the logo challenge too. An AI agent helped.

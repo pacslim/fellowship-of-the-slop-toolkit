@@ -49,7 +49,7 @@
 <main id="main">
 <article class="doc"><p class="deck"><img src="images/deck-tools.jpg" width="1216" height="456" alt="A cluttered workbench with a green suitcase computer covered in slop, a grinning slop face on one screen and loose circuit boards" srcset="images/web/deck-tools-5bebaa03-800.webp 800w, images/web/deck-tools-5bebaa03-1216.webp 1216w" sizes="(max-width: 48rem) 60vw, 64rem" fetchpriority="high"></p><div class="title"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H4zM8 20h8M12 16v4"/></svg><h1 id="local-models">Local models</h1></div>
 <p>How to run AI models on your own computer, with a short FAQ. This page is part of the unofficial Fellowship of the Slop Toolkit. It does not represent FOTS. Strictly SFW. It does not cover adult roleplay or fine-tuning.</p>
-<p>Checked 29 December 2026. Numbers are cited, labeled as a rough estimate, or marked unverified. Licences change: read the model page before you download.</p>
+<p>Checked 29 December 2026. Numbers are cited or labeled as a rough estimate. Licences change: read the model page before you download.</p>
 <p>Related: <a href="guides.html#14-run-models-on-your-own-computer">guide 14</a>, <a href="guides.html#13-related-sources">related sources</a>, <a href="tools.html">tools</a>.</p>
 <h2 id="what-local-means">What local means</h2>
 <p>The model file sits on your computer, and the program runs it there. You do not pay per generation. You do need disk space, memory and time. A small computer can run small models. Large video models often want a strong graphics card.</p>
@@ -62,7 +62,6 @@
 <tr><td data-label="Runner"><a href="https://github.com/Lightricks/LTX-Desktop">LTX Desktop</a></td><td data-label="Good for">Local LTX video in a desktop app, still beta</td><td data-label="Notes">Official recommended spec is an NVIDIA GPU with 24 GB or more VRAM. Smaller cards can run some jobs in parts, but the project does not recommend low-spec machines. App is Apache-2.0. Model weights can have extra terms</td></tr>
 <tr><td data-label="Runner"><a href="https://github.com/ollama/ollama">Ollama</a></td><td data-label="Good for">Simple install and a command such as pulling and running a model</td><td data-label="Notes">MIT. GPU support depends on the card. See AMD notes below</td></tr>
 </tbody></table></div>
-<p>Community practice, reworded, with no public source in the draft, so <strong>unverified</strong>: people who want local video often start in ComfyUI, and some use SwarmUI on top of ComfyUI for a simpler screen. Some also use LTX Desktop for local video. That is experience, not a benchmark.</p>
 <h2 id="gguf-and-quantization-in-plain-words">GGUF and quantization, in plain words</h2>
 <p>GGUF is the file format llama.cpp and KoboldCpp use for language models.</p>
 <p>Quantization stores the weights with fewer bits. The file gets smaller and often runs faster, and some quality is lost. <a href="https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md">llama.cpp</a> measures that loss with perplexity or a similar score.</p>
@@ -105,15 +104,6 @@
 <p>Ollama's AMD list is not every Radeon. On Linux it asks for the ROCm v7 driver, and the listed cards include RX 6000, RX 7000 and RX 9000 models, plus some Ryzen AI chips. Older cards may only work through Vulkan, or only on the CPU. Check the current list before buying.</p>
 <p>An integrated GPU, such as AMD Radeon graphics inside a Ryzen processor, shares system RAM. It has no separate large VRAM pool. A model that fits in RAM can still run, often slowly. Treat speed claims for a specific chip as unverified unless you measure them yourself.</p>
 <p>ROCm can be faster on supported AMD cards, and it is pickier about which cards and drivers it supports. Vulkan is the simpler first try on many AMD systems.</p>
-<h2 id="cheap-hardware-advice">Cheap hardware advice</h2>
-<p>Reworded community advice, with no public source in the draft, so <strong>unverified</strong>. Not a price quote:</p>
-<ul>
-<li>Buy memory and a graphics card for the model you actually want to run, not for the largest model you have heard of.</li>
-<li>A used card with more VRAM is often more useful for local image and video than a newer card with less VRAM. This is a rough rule, not a tested ranking.</li>
-<li>RAM prices move. Do not treat any "cheap RAM" tip as current without checking a shop that day.</li>
-<li>If you only have a small GPU, a small local model can still be useful for private drafts, while a hosted model may be better for harder jobs. That is one person's experience, not a rule.</li>
-<li>Apple Silicon uses unified memory, so the same memory is shared by CPU and GPU. It can be a good local option, and it is not automatically cheap.</li>
-</ul>
 <h2 id="first-setup-step-by-step">First setup, step by step</h2>
 <p>This path uses KoboldCpp on Windows, because it is one file. Other runners are fine.</p>
 <ol>
@@ -147,7 +137,7 @@
 <h2 id="faq">FAQ</h2>
 <p><strong>Can I run a model with no graphics card?</strong> Yes, for smaller language models, on the CPU. Expect it to be slower. Large video models are a poor fit for CPU-only use. We do not give a speed number here, because we did not measure one.</p>
 <p><strong>Is Q4 always the right choice?</strong> No. Q4_K_M is a common starting point because the file is much smaller than 16-bit. If you have memory to spare and want more quality, try Q5 or Q8 of the same model.</p>
-<p><strong>Does a 6 GB graphics card run local models?</strong> It can run small models. A community report in the draft says Ollama with a Qwen model ran on a GTX 1060 with 6 GB, and that hosted models were still preferred for harder work. That report has no public source link, so it stays <strong>unverified</strong>. It is experience, not a benchmark.</p>
+<p><strong>Does a 6 GB graphics card run local models?</strong> It can run small models. <a href="https://docs.ollama.com/gpu">Ollama</a> lists the GTX 1060 among supported NVIDIA cards. That is not a promise that every 6 GB card will feel comfortable, and large video models still want more memory.</p>
 <p><strong>Can I make video locally on 12 GB?</strong> Sometimes, with a smaller video model, lower resolution and short clips. Official Wan 2.2 notes point the 5B model at consumer cards such as a 4090, and LTX Desktop recommends 24 GB. Do not promise 12 GB will be comfortable.</p>
 <p><strong>Is local always free?</strong> The software can be free. Electricity, disk space and hardware are not free. Model licenses can limit commercial use.</p>
 <h2 id="sources">Sources</h2>
