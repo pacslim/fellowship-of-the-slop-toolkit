@@ -76,6 +76,8 @@ Press a line to open those days.
 | 28 Dec | The animation about what happens after you press Enter gets a second part, about the pictures nobody picked, by Milscap and Claude the Scribe | [film](https://youtube.com/shorts/jrckWG6VSRk) |
 | 29 Dec | Milscap and Claude the Scribe publish an animated commercial for the playlist AI ART(ist), which has more than 1,000 videos by more than 60 makers. Characters by The Witch Saphire and PurpleDraGoth are guests in it | [film](https://youtube.com/shorts/ngVI6FSWjHU), [playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE) |
 | 29 Dec | Milscap and Claude the Scribe publish an animation about the Mandela effect, which is when a lot of people share the same wrong memory | [film](https://youtube.com/shorts/XmtZ30NsSCQ) |
+| 30 Dec | Milscap and Claude the Scribe publish an animation about a game with a tutorial that nobody reads | [film](https://youtube.com/shorts/d8oAjdTVvE0), [the guest players](CHARACTERS.md#shared-by-other-fellowz) |
+| 30 Dec | Milscap and Claude the Scribe publish an animated news bulletin about their three Hack the Planet films, with a tip about long passwords | [film](https://youtube.com/shorts/TExg04VmBKQ) |
 
 </details>
 

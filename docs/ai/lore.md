@@ -577,6 +577,9 @@ Looking for **Slop TV**? That's [a TV page with real channels](https://theslopsh
 | The Department of Nearly | Where your old picture goes when you [press Regenerate](https://youtube.com/shorts/jrckWG6VSRk). It's warm down there. Anna plays the piano with fourteen fingers, Gary's glasses grew on, and the birthday twins are called D and D. Nobody is broken, only nearly |
 | Kevin's plant | Grew up to the ceiling while Kevin watched [just one more](https://youtube.com/shorts/ngVI6FSWjHU). Nobody watered it. It doesn't want to talk about it |
 | Unsolved Slop | [Nyx's programme](https://youtube.com/shorts/XmtZ30NsSCQ) about things nobody can explain. The first case: everybody remembers a horse with four legs, but the archive shows eight. The camera shows Kevin, with a box of legs. He thought it looked unfinished |
+| Tutorial | A yellow arrow with a bow tie. It only ever wanted to point at things. Kevin skipped it for [eleven years](https://youtube.com/shorts/d8oAjdTVvE0), and it grew a beard. It still says excuse me |
+| Bob Default | Reads [the news](https://youtube.com/shorts/TExg04VmBKQ). Nobody ever changed his settings. Nothing happened today, there are no ducks, and the thing on his head is a hat. The hat quacks. Bob turned out to be three mice |
+| Anymouse | A group of hackers behind paper plates. Which mouse? Any mouse. They read the password on Kevin's wall, and said thank you |
 
 They all want the planet, except the goldfish. During the [Like-a-thon](https://youtube.com/shorts/DkoTSKSAuXE) the phones never stopped ringing. They were bananas. One of them still wouldn't stop, so it's taped to this website now. Black tape, another page every time. If it rings, pick up.
 

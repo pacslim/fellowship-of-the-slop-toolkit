@@ -10239,6 +10239,30 @@
           "url": "https://youtube.com/shorts/XmtZ30NsSCQ"
          }
         ]
+       },
+       {
+        "Who": "Tutorial",
+        "What they do there": "A yellow arrow with a bow tie. It only ever wanted to point at things. Kevin skipped it for eleven years, and it grew a beard. It still says excuse me",
+        "links": [
+         {
+          "text": "eleven years",
+          "url": "https://youtube.com/shorts/d8oAjdTVvE0"
+         }
+        ]
+       },
+       {
+        "Who": "Bob Default",
+        "What they do there": "Reads the news. Nobody ever changed his settings. Nothing happened today, there are no ducks, and the thing on his head is a hat. The hat quacks. Bob turned out to be three mice",
+        "links": [
+         {
+          "text": "the news",
+          "url": "https://youtube.com/shorts/TExg04VmBKQ"
+         }
+        ]
+       },
+       {
+        "Who": "Anymouse",
+        "What they do there": "A group of hackers behind paper plates. Which mouse? Any mouse. They read the password on Kevin's wall, and said thank you"
        }
       ]
      ]
@@ -13188,6 +13212,51 @@
         ]
        },
        {
+        "Who": "Anymouse, STV",
+        "Said": "\"Any mouse.\" asked which mouse",
+        "Where": "film: Nothing Happened Today",
+        "links": [
+         {
+          "text": "STV",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe"
+         },
+         {
+          "text": "film: Nothing Happened Today",
+          "url": "https://youtube.com/shorts/TExg04VmBKQ"
+         }
+        ]
+       },
+       {
+        "Who": "Bob Default, newsreader, STV",
+        "Said": "\"This is a hat.\" about the duck on his head",
+        "Where": "film: Nothing Happened Today",
+        "links": [
+         {
+          "text": "STV",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe"
+         },
+         {
+          "text": "film: Nothing Happened Today",
+          "url": "https://youtube.com/shorts/TExg04VmBKQ"
+         }
+        ]
+       },
+       {
+        "Who": "Bob Default, newsreader, STV",
+        "Said": "\"A loud hat.\" after the hat quacked",
+        "Where": "film: Nothing Happened Today",
+        "links": [
+         {
+          "text": "STV",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe"
+         },
+         {
+          "text": "film: Nothing Happened Today",
+          "url": "https://youtube.com/shorts/TExg04VmBKQ"
+         }
+        ]
+       },
+       {
         "Who": "The cat of Nyx's cousin, STV",
         "Said": "\"Finally.\" seeing itself with a cape",
         "Where": "film: Dear Site,",
@@ -13503,6 +13572,36 @@
         ]
        },
        {
+        "Who": "Kevin, STV",
+        "Said": "\"My sock is wet.\" when he had to say something nobody had said before",
+        "Where": "film: Ready Slopper One",
+        "links": [
+         {
+          "text": "STV",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe"
+         },
+         {
+          "text": "film: Ready Slopper One",
+          "url": "https://youtube.com/shorts/d8oAjdTVvE0"
+         }
+        ]
+       },
+       {
+        "Who": "Kevin, STV",
+        "Said": "\"It has a number in it.\" head of security, about a very strong password",
+        "Where": "film: Nothing Happened Today",
+        "links": [
+         {
+          "text": "STV",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe"
+         },
+         {
+          "text": "film: Nothing Happened Today",
+          "url": "https://youtube.com/shorts/TExg04VmBKQ"
+         }
+        ]
+       },
+       {
         "Who": "A man made of wood, STV",
         "Said": "\"Good evening, sir. Cupboard, actually.\" greeted as a table",
         "Where": "film: A Word From Our Sponsors",
@@ -13769,6 +13868,21 @@
          {
           "text": "Lore: The slop medal",
           "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-slop-medal-by-milscap-grok--ow-kewl"
+         }
+        ]
+       },
+       {
+        "Who": "Tutorial, STV",
+        "Said": "\"That was step one.\" about how to log out, eleven years later",
+        "Where": "film: Ready Slopper One",
+        "links": [
+         {
+          "text": "STV",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe"
+         },
+         {
+          "text": "film: Ready Slopper One",
+          "url": "https://youtube.com/shorts/d8oAjdTVvE0"
          }
         ]
        },
@@ -14468,6 +14582,32 @@
          {
           "text": "film",
           "url": "https://youtube.com/shorts/XmtZ30NsSCQ"
+         }
+        ]
+       },
+       {
+        "Date": "30 Dec",
+        "What happened": "Milscap and Claude the Scribe publish an animation about a game with a tutorial that nobody reads",
+        "Source": "film, the guest players",
+        "links": [
+         {
+          "text": "film",
+          "url": "https://youtube.com/shorts/d8oAjdTVvE0"
+         },
+         {
+          "text": "the guest players",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#shared-by-other-fellowz"
+         }
+        ]
+       },
+       {
+        "Date": "30 Dec",
+        "What happened": "Milscap and Claude the Scribe publish an animated news bulletin about their three Hack the Planet films, with a tip about long passwords",
+        "Source": "film",
+        "links": [
+         {
+          "text": "film",
+          "url": "https://youtube.com/shorts/TExg04VmBKQ"
          }
         ]
        }
@@ -17100,7 +17240,7 @@
        },
        {
         "Question": "And this website?",
-        "Answer": "An unofficial toolkit. Started by Milscap, made by the Fellowship of the Slop. It does not speak for the Fellowship. Free, without a login: 172 tools & places, 14 guides, 24 games and 188 quotes. The page counts them itself",
+        "Answer": "An unofficial toolkit. Started by Milscap, made by the Fellowship of the Slop. It does not speak for the Fellowship. Free, without a login: 172 tools & places, 14 guides, 24 games and 194 quotes. The page counts them itself",
         "Source": "who made this",
         "links": [
          {
@@ -17615,7 +17755,7 @@
     {
      "heading": "Quotes",
      "level": 2,
-     "text": "Said in public, word for word. There are [188 of them](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/quotes.md).",
+     "text": "Said in public, word for word. There are [194 of them](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/quotes.md).",
      "tables": [
       [
        {
@@ -18559,6 +18699,18 @@
      "heading": "Updates",
      "level": 1,
      "text": "![A yellow rubber duck in a paint bucket, next to a purple ladder. Fresh green and pink paint runs down the walls](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-updates.jpg)\n\nWhat changed on this site and in the [AI ART(ist) playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE), newest first. Small fixes are in the [list of commits](https://github.com/pacslim/fellowship-of-the-slop-toolkit/commits/main).",
+     "tables": []
+    },
+    {
+     "heading": "30 December 2026",
+     "level": 2,
+     "text": "",
+     "tables": []
+    },
+    {
+     "heading": "In the playlist",
+     "level": 3,
+     "text": "- **Nothing happened today.** [STV News](https://youtube.com/shorts/TExg04VmBKQ) denies all the hacks. There are no ducks, the building is still here, and this is a hat. One thing is true: a long password wins. Four silly words will do. Not on the wall, Kevin.\n- **My sock is wet:** Kevin puts on a headset, skips the tutorial and ends up [number one million](https://youtube.com/shorts/d8oAjdTVvE0). The toaster is first. It never talks about it.",
      "tables": []
     },
     {
@@ -21614,6 +21766,18 @@
      "heading": "Unsolved Slop",
      "level": 2,
      "text": "[On YouTube](https://youtube.com/shorts/XmtZ30NsSCQ). Nyx presents a mystery programme. Everybody remembers a horse with four legs, but the archive shows eight. While you watch, seven things in the picture change. The camera shows who did it: Kevin, with a box of legs. He thought it looked unfinished.",
+     "tables": []
+    },
+    {
+     "heading": "Ready Slopper One",
+     "level": 2,
+     "text": "[On YouTube](https://youtube.com/shorts/d8oAjdTVvE0). Kevin puts on a headset and skips the tutorial. Tutorial is a yellow arrow with a bow tie, who only wanted to point at things. The game takes four minutes, and Kevin needs eleven years. He ends up number one million, behind a toaster. His sock is wet, and nobody knows why.",
+     "tables": []
+    },
+    {
+     "heading": "Nothing Happened Today",
+     "level": 2,
+     "text": "[On YouTube](https://youtube.com/shorts/TExg04VmBKQ). The news with Bob Default. Nothing happened today, he says. There are no ducks, the building is still here, and the thing on his head is a hat. The hat quacks. A group of hackers behind paper plates found Kevin's password on the wall. In the end Bob turns out to be three mice. The lesson is real: a long password wins.",
      "tables": []
     },
     {

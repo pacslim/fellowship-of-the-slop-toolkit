@@ -2,6 +2,13 @@
 
 What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE), newest first. Small fixes are in the [list of commits](https://github.com/pacslim/fellowship-of-the-slop-toolkit/commits/main).
 
+## 30 December 2026
+
+### In the playlist
+
+- **Nothing happened today.** [STV News](https://youtube.com/shorts/TExg04VmBKQ) denies all the hacks. There are no ducks, the building is still here, and this is a hat. One thing is true: a long password wins. Four silly words will do. Not on the wall, Kevin.
+- **My sock is wet:** Kevin puts on a headset, skips the tutorial and ends up [number one million](https://youtube.com/shorts/d8oAjdTVvE0). The toaster is first. It never talks about it.
+
 ## 29 December 2026
 
 ### On the site

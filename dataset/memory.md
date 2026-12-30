@@ -571,6 +571,12 @@ Q: How long does it take to watch the whole playlist? | Can I watch just one? | 
 A: Kevin did. It took three weeks, a beard and a plant. Then we added three new ones. Start with one video. That's what he said too.
 Q: How many legs did the horse have? | What is the Mandela effect? | What is Unsolved Slop?
 A: Four. You remembered it right. The Mandela effect is when a lot of people share the same wrong memory, but this time the archive was wrong. Kevin had been in it. Not sure about something? Look it up. Then look who wrote it.
+Q: What is Ready Slopper One? | Who is Tutorial? | Why is Kevin's sock wet?
+A: A film where Kevin skips the tutorial and needs eleven years for a game of four minutes. The toaster won. His sock is wet and nobody knows why, but nobody had ever said it before, so he passed. => lore.html#stv-by-milscap--claude-the-scribe
+Q: Did anything happen today? | Who is Bob Default? | Is that a duck? | Is this a hat?
+A: Nothing happened today. Bob Default said so on the news, and he had a hat on. The hat quacked. If you see a building walk by, it isn't ours. Ours is still here.
+Q: Who is Anymouse? | Which mouse is Anymouse?
+A: Any mouse. They hide behind paper plates and they got Kevin's password. It was on the wall. A long password is better: four silly words will do, and you keep them off the wall.
 S: There's a horse in our cartoons who is also a house. In spring he met a garage. They have a little shed now. I cried, in HTML.
 S: Kevin asked me this morning whether I wanted extra legs. I'm a website. I said yes before I thought about it.
 

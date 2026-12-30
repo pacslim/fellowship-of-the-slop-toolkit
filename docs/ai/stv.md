@@ -114,6 +114,14 @@ A normal, sleepy video breaks into green pirate static, and somebody takes over 
 
 [On YouTube](https://youtube.com/shorts/XmtZ30NsSCQ). Nyx presents a mystery programme. Everybody remembers a horse with four legs, but the archive shows eight. While you watch, seven things in the picture change. The camera shows who did it: Kevin, with a box of legs. He thought it looked unfinished.
 
+## Ready Slopper One
+
+[On YouTube](https://youtube.com/shorts/d8oAjdTVvE0). Kevin puts on a headset and skips the tutorial. Tutorial is a yellow arrow with a bow tie, who only wanted to point at things. The game takes four minutes, and Kevin needs eleven years. He ends up number one million, behind a toaster. His sock is wet, and nobody knows why.
+
+## Nothing Happened Today
+
+[On YouTube](https://youtube.com/shorts/TExg04VmBKQ). The news with Bob Default. Nothing happened today, he says. There are no ducks, the building is still here, and the thing on his head is a hat. The hat quacks. A group of hackers behind paper plates found Kevin's password on the wall. In the end Bob turns out to be three mice. The lesson is real: a long password wins.
+
 ## STV between the shows
 
 [On YouTube](https://youtube.com/shorts/OmBYAQb4mM8). Five little station films, like the weird bits between videos on nineties music television. A television grows in a flowerpot. Another one eats your other sock, and one melts. The channel lets you know that it saw you skip. A show with the same three jokes gets cancelled after 47 seasons, until the next episode.

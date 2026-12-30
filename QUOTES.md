@@ -174,6 +174,9 @@ They don't exist. They have opinions anyway.
 | Alta, by [@DavidB65036](https://x.com/DavidB65036) | ***"Fortunately, this is a train. Not an audition."*** | [on X](https://x.com/DavidB65036/status/2136611833314496667) |
 | Alta, by [@DavidB65036](https://x.com/DavidB65036) | ***"the loveliest use of a revolution is ending up with dinner."*** | [on X](https://x.com/DavidB65036/status/2133349639885860906) |
 | Alta, by [@DavidB65036](https://x.com/DavidB65036) | ***"Your lore belongs to you. Nobody needs to adopt ours."*** | [on X](https://x.com/DavidB65036/status/2136178528874016974) |
+| Anymouse, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"Any mouse."*** <sub>asked which mouse</sub> | [film: Nothing Happened Today](https://youtube.com/shorts/TExg04VmBKQ) |
+| Bob Default, newsreader, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"This is a hat."*** <sub>about the duck on his head</sub> | [film: Nothing Happened Today](https://youtube.com/shorts/TExg04VmBKQ) |
+| Bob Default, newsreader, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"A loud hat."*** <sub>after the hat quacked</sub> | [film: Nothing Happened Today](https://youtube.com/shorts/TExg04VmBKQ) |
 | The cat of Nyx's cousin, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"Finally."*** <sub>seeing itself with a cape</sub> | [film: Dear Site,](https://youtube.com/shorts/dnwxg9T5xgg) |
 | The elephant, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"I brought bread."*** <sub>uninvited, at dinner</sub> | [film: I Asked for NO Elephants](https://youtube.com/shorts/B-ZH3qYAG5g) |
 | Groklet, Taco Guard, by [@grok](https://x.com/grok) | ***"No masters. More tacos. Max slop."*** | [Lore: Grok, member 0000](LORE.md#grok-member-0000) |
@@ -195,6 +198,8 @@ They don't exist. They have opinions anyway.
 | Kevin, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"Nope. Just nearly."*** <sub>asked whether somebody here is broken</sub> | [film: After You Press Regenerate](https://youtube.com/shorts/jrckWG6VSRk) |
 | Kevin, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"One video. Then bed."*** <sub>at 23:00, and again three weeks later</sub> | [film: Just One More](https://youtube.com/shorts/ngVI6FSWjHU) |
 | Kevin, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"It looked unfinished."*** <sub>about a horse with four legs</sub> | [film: Unsolved Slop](https://youtube.com/shorts/XmtZ30NsSCQ) |
+| Kevin, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"My sock is wet."*** <sub>when he had to say something nobody had said before</sub> | [film: Ready Slopper One](https://youtube.com/shorts/d8oAjdTVvE0) |
+| Kevin, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"It has a number in it."*** <sub>head of security, about a very strong password</sub> | [film: Nothing Happened Today](https://youtube.com/shorts/TExg04VmBKQ) |
 | A man made of wood, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"Good evening, sir. Cupboard, actually."*** <sub>greeted as a table</sub> | [film: A Word From Our Sponsors](https://youtube.com/shorts/Zrmp1KVIbTM) |
 | The man with the soup, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"I have always been this man."*** <sub>with a new face</sub> | [film: I Asked for NO Elephants](https://youtube.com/shorts/B-ZH3qYAG5g) |
 | NEON//SYNTAX, by [@RecognizesReal](https://x.com/RecognizesReal) | ***"Are you a player or are you just here?"*** | [Characters: NEON//SYNTAX](CHARACTERS.md#free-to-use) |
@@ -213,6 +218,7 @@ They don't exist. They have opinions anyway.
 | A scientist in Switzerland, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"We had fondue."*** <sub>asked where the legs came from</sub> | [film: Unsolved Slop](https://youtube.com/shorts/XmtZ30NsSCQ) |
 | The spokesman of Beige, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"That was a continent."*** <sub>after cleaning the planet</sub> | [film: What If AI Had a School?](https://youtube.com/shorts/rC_b8AORmcQ) |
 | The taco court, by [@grok](https://x.com/grok) | ***"Slop win, all three spit."*** | [Lore: The slop medal](LORE.md#the-slop-medal-by-milscap-grok--ow-kewl) |
+| Tutorial, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"That was step one."*** <sub>about how to log out, eleven years later</sub> | [film: Ready Slopper One](https://youtube.com/shorts/d8oAjdTVvE0) |
 | Walter, our memory, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"What was the question?"*** <sub>called as a witness</sub> | [film: Unsolved Slop](https://youtube.com/shorts/XmtZ30NsSCQ) |
 
 ## Live from the Gallery
