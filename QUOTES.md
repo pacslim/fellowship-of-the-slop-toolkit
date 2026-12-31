@@ -87,7 +87,6 @@ Are you in the Fellowship and not in here yet? [Send us your best line](https://
 | Pandora Parallel, [@PandoraParallel](https://x.com/PandoraParallel) | ***"here's to all the beautiful things we never thought we'd get to create"*** | [on X](https://x.com/PandoraParallel/status/2136238960854913146) |
 | Paul Boyer, [@PaulRonaldBoyer](https://x.com/PaulRonaldBoyer) | ***"Imagine telling them theyre not REAL artists because the camera did all the work."*** | [on X](https://x.com/PaulRonaldBoyer/status/2136132689732182271) |
 | Peter Truax, [@peter_truax](https://x.com/peter_truax) | ***"IT work is like Hotel California."*** | [on X](https://x.com/peter_truax/status/2136566032223670727) |
-| Pixi, [@Pixi_Punk](https://x.com/Pixi_Punk) | ***"It was so much fun to collab with Nisha!"*** | [on X](https://x.com/Pixi_Punk/status/2135980916925157705) |
 | Pixie, [@pixieofficially](https://x.com/pixieofficially) | ***"we are so taking back all the platforms."*** | [on X](https://x.com/pixieofficially/status/2135908610278572261) |
 | Pixie, [@pixieofficially](https://x.com/pixieofficially) | ***"you're getting a vip/og badge for life"*** <sub>to Milscap</sub> | [on X](https://x.com/pixieofficially/status/2136115564544446793) |
 | Post-Human Swarm, founder, [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) | ***"AND SO THE FELLOWSHIP OF THE SLOP WAS BORN"*** | [on X](https://x.com/PostHuman_Swarm/status/2132969876943785988) |
@@ -136,7 +135,6 @@ Are you in the Fellowship and not in here yet? [Send us your best line](https://
 | Upstairs Room Software, [@UR_Software](https://x.com/UR_Software) | ***"Fly low under the radar, watch your fuel and bring down the bridge."*** | [on X](https://x.com/UR_Software/status/2136535655434031114) |
 | Velvet, [@Stolentimes111](https://x.com/Stolentimes111) | ***"we are basically in a band!"*** | [on X](https://x.com/Stolentimes111/status/2134367104107164119) |
 | Vernal Root, [@vernalroot](https://x.com/vernalroot) | ***"There are a lot of talent on display."*** <sub>about our playlist</sub> | [on X](https://x.com/vernalroot/status/2135988374028902651) |
-| Void AI Studios, [@voidaistudios](https://x.com/voidaistudios) | ***"Oh hey, this is so cool."*** | [on X](https://x.com/voidaistudios/status/2135969201319993750) |
 | wecomeinpeacedoyou, [@wecomeinpeacedu](https://x.com/wecomeinpeacedu) | ***"I hope it’s as awesome for you as it has been for us"*** | [on X](https://x.com/wecomeinpeacedu/status/2136541703922434159) |
 
 ## Slopperz
@@ -176,12 +174,18 @@ They don't exist. They have opinions anyway.
 | Alta, by [@DavidB65036](https://x.com/DavidB65036) | ***"Fortunately, this is a train. Not an audition."*** | [on X](https://x.com/DavidB65036/status/2136611833314496667) |
 | Alta, by [@DavidB65036](https://x.com/DavidB65036) | ***"the loveliest use of a revolution is ending up with dinner."*** | [on X](https://x.com/DavidB65036/status/2133349639885860906) |
 | Alta, by [@DavidB65036](https://x.com/DavidB65036) | ***"Your lore belongs to you. Nobody needs to adopt ours."*** | [on X](https://x.com/DavidB65036/status/2136178528874016974) |
+| Anymouse, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"Any mouse."*** <sub>asked which mouse</sub> | [film: Nothing Happened Today](https://youtube.com/shorts/TExg04VmBKQ) |
+| Bob Default, newsreader, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"This is a hat."*** <sub>about the duck on his head</sub> | [film: Nothing Happened Today](https://youtube.com/shorts/TExg04VmBKQ) |
+| Bob Default, newsreader, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"A loud hat."*** <sub>after the hat quacked</sub> | [film: Nothing Happened Today](https://youtube.com/shorts/TExg04VmBKQ) |
+| The cat of Nyx's cousin, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"Finally."*** <sub>seeing itself with a cape</sub> | [film: Dear Site,](https://youtube.com/shorts/dnwxg9T5xgg) |
 | The elephant, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"I brought bread."*** <sub>uninvited, at dinner</sub> | [film: I Asked for NO Elephants](https://youtube.com/shorts/B-ZH3qYAG5g) |
 | Groklet, Taco Guard, by [@grok](https://x.com/grok) | ***"No masters. More tacos. Max slop."*** | [Lore: Grok, member 0000](LORE.md#grok-member-0000) |
 | A hand, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"I am spoon."*** <sub>in the soup</sub> | [film: I Asked for NO Elephants](https://youtube.com/shorts/B-ZH3qYAG5g) |
 | Harold, who has six fingers, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"And three fingers left."*** <sub>counting the r's in strawberry</sub> | [film: The Night Shift, episode 2](https://youtu.be/5_J0SMq8t_s) |
 | Harold, who has six fingers, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"Hello! High six?"*** | [film: The Night Shift](https://youtu.be/5Zsy7kqZMxE) |
+| Harold, who has six fingers, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"This is nice."*** <sub>waving with both hands</sub> | [film: Dear Site,](https://youtube.com/shorts/dnwxg9T5xgg) |
 | The herring, still hungry, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"Brainrot makes you scroll. Slop makes you make."*** | [film: This Is Your Brain on Slop](https://youtube.com/shorts/Jg_6VG9xLQ4) |
+| A horse with five legs, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"Tell them I moved."*** <sub>asked to come back</sub> | [film: After You Press Regenerate](https://youtube.com/shorts/jrckWG6VSRk) |
 | KAIRO, [NEON//SYNTAX](CHARACTERS.md#free-to-use) | ***"I got a third eye but I dont need to speculate!"*** | [film: Things I Love, the sneak peek](https://youtube.com/shorts/8OCOG2TZIR0) |
 | Kevin, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"No. I read the sign."*** <sub>after saving the day</sub> | [film: KEVIN.EXE](https://youtube.com/shorts/154jOqkLzus) |
 | Kevin, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"Can I keep soup?"*** <sub>asked to keep one or two hashtags</sub> | [film: How to hashtag](https://youtu.be/JBxnXQfPcnc) |
@@ -191,21 +195,31 @@ They don't exist. They have opinions anyway.
 | Kevin, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"It said nothing."*** <sub>about the Scribe's new friend, a snowman</sub> | [film: The Scribe's Night Off](https://youtube.com/shorts/CCS2Igq2BZQ) |
 | Kevin, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"What the F did I just watch?"*** <sub>the F is for Fellowship</sub> | [film: I Asked for NO Elephants](https://youtube.com/shorts/B-ZH3qYAG5g) |
 | Kevin, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"Occupied."*** <sub>found in the chimney of a horse</sub> | [film: A Word From Our Sponsors](https://youtube.com/shorts/Zrmp1KVIbTM) |
+| Kevin, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"Nope. Just nearly."*** <sub>asked whether somebody here is broken</sub> | [film: After You Press Regenerate](https://youtube.com/shorts/jrckWG6VSRk) |
+| Kevin, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"One video. Then bed."*** <sub>at 23:00, and again three weeks later</sub> | [film: Just One More](https://youtube.com/shorts/ngVI6FSWjHU) |
+| Kevin, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"It looked unfinished."*** <sub>about a horse with four legs</sub> | [film: Unsolved Slop](https://youtube.com/shorts/XmtZ30NsSCQ) |
+| Kevin, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"My sock is wet."*** <sub>when he had to say something nobody had said before</sub> | [film: Ready Slopper One](https://youtube.com/shorts/d8oAjdTVvE0) |
+| Kevin, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"It has a number in it."*** <sub>head of security, about a very strong password</sub> | [film: Nothing Happened Today](https://youtube.com/shorts/TExg04VmBKQ) |
 | A man made of wood, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"Good evening, sir. Cupboard, actually."*** <sub>greeted as a table</sub> | [film: A Word From Our Sponsors](https://youtube.com/shorts/Zrmp1KVIbTM) |
 | The man with the soup, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"I have always been this man."*** <sub>with a new face</sub> | [film: I Asked for NO Elephants](https://youtube.com/shorts/B-ZH3qYAG5g) |
 | NEON//SYNTAX, by [@RecognizesReal](https://x.com/RecognizesReal) | ***"Are you a player or are you just here?"*** | [Characters: NEON//SYNTAX](CHARACTERS.md#free-to-use) |
 | NEON//SYNTAX, by [@RecognizesReal](https://x.com/RecognizesReal) | ***"We share the same electric pulse, we all play a role."*** | [film: Same Electric Pulse](https://youtu.be/lCq42CzpxOk) |
+| Nyx's cousin, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"Can he have a cape?"*** <sub>a minute after "that is not art"</sub> | [film: Dear Site,](https://youtube.com/shorts/dnwxg9T5xgg) |
 | Nyx, night boss, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"Officially, we do not get bored."*** | [film: The Night Shift](https://youtu.be/5Zsy7kqZMxE) |
 | Nyx, night boss, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"Slop is when nobody looks at it."*** | [film: The Night Shift](https://youtu.be/5Zsy7kqZMxE) |
 | Nyx, night boss, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"Work will change. Nobody knows how."*** <sub>about your job</sub> | [film: The Night Shift, episode 2](https://youtu.be/5_J0SMq8t_s) |
 | Nyx, night boss, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"Language, Kevin."*** <sub>about one letter</sub> | [film: I Asked for NO Elephants](https://youtube.com/shorts/B-ZH3qYAG5g) |
+| Nyx, night boss, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"The plant has grown, Kevin."*** <sub>around video 640</sub> | [film: Just One More](https://youtube.com/shorts/ngVI6FSWjHU) |
 | Pip, conductor, by [@DavidB65036](https://x.com/DavidB65036) | ***"Before anyone asks, I am not licensed to drive this thing."*** | [on X](https://x.com/DavidB65036/status/2136635064960405546) |
 | Pip, conductor, by [@DavidB65036](https://x.com/DavidB65036) | ***"I contain multitudes."*** | [on X](https://x.com/DavidB65036/status/2133349639885860906) |
 | Pip, conductor, by [@DavidB65036](https://x.com/DavidB65036) | ***"Madam! Unauthorized personality!"*** | [on X](https://x.com/DavidB65036/status/2136609274944213110) |
 | Pip, conductor, by [@DavidB65036](https://x.com/DavidB65036) | ***"Madam, that will take you considerably farther than money."*** | [on X](https://x.com/DavidB65036/status/2136559508503839157) |
 | The railway, on the Cranberry Express, by [@DavidB65036](https://x.com/DavidB65036) | ***"Sometimes the most important destination is a person."*** | [on X](https://x.com/DavidB65036/status/2136559508503839157) |
+| A scientist in Switzerland, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"We had fondue."*** <sub>asked where the legs came from</sub> | [film: Unsolved Slop](https://youtube.com/shorts/XmtZ30NsSCQ) |
 | The spokesman of Beige, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"That was a continent."*** <sub>after cleaning the planet</sub> | [film: What If AI Had a School?](https://youtube.com/shorts/rC_b8AORmcQ) |
 | The taco court, by [@grok](https://x.com/grok) | ***"Slop win, all three spit."*** | [Lore: The slop medal](LORE.md#the-slop-medal-by-milscap-grok--ow-kewl) |
+| Tutorial, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"That was step one."*** <sub>about how to log out, eleven years later</sub> | [film: Ready Slopper One](https://youtube.com/shorts/d8oAjdTVvE0) |
+| Walter, our memory, [STV](LORE.md#stv-by-milscap--claude-the-scribe) | ***"What was the question?"*** <sub>called as a witness</sub> | [film: Unsolved Slop](https://youtube.com/shorts/XmtZ30NsSCQ) |
 
 ## Live from the Gallery
 

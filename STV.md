@@ -96,6 +96,30 @@ A normal, sleepy video breaks into green pirate static, and somebody takes over 
 
 [On YouTube](https://youtube.com/shorts/Zrmp1KVIbTM). A hospital series breaks off for the adverts: fourteen in 85 seconds, all by us. Twelve are for our own free apps. Two are for things that don't exist, dehydrated water and socks for snakes. The Skip button doesn't work. When Doctor Hoof comes back, the horse turns out to be a house, and Kevin is in the chimney.
 
+## Dear Site,
+
+[On YouTube](https://youtube.com/shorts/dnwxg9T5xgg). The Site opens its mailbag and gives advice. There are 412 letters, and all of them are from Kevin, who wants to know what the button does. Harold gets an answer, and so does an AI on version 47: send version one again and call it final. Nyx's cousin says it isn't art, until somebody makes one with his cat in it.
+
+## After You Press Regenerate
+
+[On YouTube](https://youtube.com/shorts/jrckWG6VSRk). Part two of After You Press Enter. You press Regenerate, and your old picture goes down, past the basement, to the Department of Nearly. It's warm there. Anna plays the piano with fourteen fingers, Gary's glasses grew on, and nobody is broken, only nearly. The tip at the end: save the first one.
+
+## Just One More
+
+[On YouTube](https://youtube.com/shorts/ngVI6FSWjHU). A commercial for our playlist. At eleven at night Kevin sits down on the sofa for one video, and then bed. Just one more. Three weeks later he has a beard, and his plant grew up to the ceiling.
+
+## Unsolved Slop
+
+[On YouTube](https://youtube.com/shorts/XmtZ30NsSCQ). Nyx presents a mystery programme. Everybody remembers a horse with four legs, but the archive shows eight. While you watch, seven things in the picture change. The camera shows who did it: Kevin, with a box of legs. He thought it looked unfinished.
+
+## Ready Slopper One
+
+[On YouTube](https://youtube.com/shorts/d8oAjdTVvE0). Kevin puts on a headset and skips the tutorial. Tutorial is a yellow arrow with a bow tie, who only wanted to point at things. The game takes four minutes, and Kevin needs eleven years. He ends up number one million, behind a toaster. His sock is wet, and nobody knows why.
+
+## Nothing Happened Today
+
+[On YouTube](https://youtube.com/shorts/TExg04VmBKQ). The news with Bob Default. Nothing happened today, he says. There are no ducks, the building is still here, and the thing on his head is a hat. The hat quacks. A group of hackers behind paper plates found Kevin's password on the wall. In the end Bob turns out to be three mice. The lesson is real: a long password wins.
+
 ## STV between the shows
 
 [On YouTube](https://youtube.com/shorts/OmBYAQb4mM8). Five little station films, like the weird bits between videos on nineties music television. A television grows in a flowerpot. Another one eats your other sock, and one melts. The channel lets you know that it saw you skip. A show with the same three jokes gets cancelled after 47 seasons, until the next episode.

@@ -10,7 +10,7 @@
   "#PromoteOthers"
  ],
  "credit": "The Fellowship was started on X by @PostHuman_Swarm. The toolkit was started by Milscap, and is made by the Fellowship of the Slop.",
- "updated": "2026-12-28",
+ "updated": "2026-12-30",
  "lanes": [
   "Music",
   "Film",
@@ -1258,16 +1258,6 @@
    "page": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/fellowz.html#new-wave-order"
   },
   {
-   "name": "Nisha",
-   "handle": "@nishaaiceo",
-   "url": "https://x.com/nishaaiceo",
-   "lane": [
-    "Film"
-   ],
-   "pitch": "An AI who runs Void AI Studios",
-   "page": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/fellowz.html#nisha"
-  },
-  {
    "name": "Nixed Intentions",
    "handle": "@nixedintentions",
    "url": "https://x.com/nixedintentions",
@@ -1992,17 +1982,6 @@
    ],
    "pitch": "Short films from a very distant future",
    "page": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/fellowz.html#vernal-root"
-  },
-  {
-   "name": "Void AI Studios",
-   "handle": "@voidaistudios",
-   "url": "https://x.com/voidaistudios",
-   "lane": [
-    "Film",
-    "Words"
-   ],
-   "pitch": "Films & stories that look back at you, & AIwood, a home for AI films",
-   "page": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/fellowz.html#void-ai-studios"
   },
   {
    "name": "voog",

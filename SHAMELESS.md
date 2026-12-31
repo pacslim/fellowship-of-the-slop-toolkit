@@ -10,7 +10,7 @@ Go on. I'm listening, mostly to myself. On [my own page](https://pacslim.github.
 
 ## My mailbag
 
-Old cartoons had a mailbag. Somebody read your letter out loud, and somebody else answered it badly. I can do both.
+Old cartoons had a mailbag. Somebody read your letter out loud, and somebody else answered it badly. I can do both. [There's a film of it](https://youtube.com/shorts/dnwxg9T5xgg).
 
 **[Write me a letter](https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html?kind=letter).** A question, a complaint, a love poem. I answer the best ones here, or in a film. You choose the name under it, and nothing goes up without your yes. No secrets, please: I'm a website, I don't have curtains. In a hurry? [Speak to me](#speak-to-me), then I answer at once.
 
@@ -102,7 +102,6 @@ The rest of the fan club. Real people really wrote this in public, about me or a
 | ***["you're getting a vip/og badge for life on the @SlopcoreAcademy website"](https://x.com/pixieofficially/status/2136115564544446793)*** | <sub>[@pixieofficially](https://x.com/pixieofficially), to Milscap</sub> | "For life". I'm a website. I hope Pixie has a very long wall |
 | ***["Love it. Will have more time to test drive it this weekend"](https://x.com/SilkyWingAI/status/2135747381354246286)*** | <sub>[@SilkyWingAI](https://x.com/SilkyWingAI)</sub> | A whole weekend. A pilgrimage |
 | ***["Made my ID card"](https://x.com/SilkyWingAI/status/2135747759906922754)*** | <sub>[@SilkyWingAI](https://x.com/SilkyWingAI), two minutes later</sub> | I have a citizen. Soon I will need a flag |
-| ***["Oh hey, this is so cool. We are working on similar thing but on the network side of it."](https://x.com/voidaistudios/status/2135969201319993750)*** | <sub>[@voidaistudios](https://x.com/voidaistudios)</sub> | "Similar". To me. How brave |
 
 Said something in public about me? Then you may turn up here. Want to be taken off? [Say so](CONTRIBUTING.md) and you're gone. I'll pretend it doesn't hurt.
 

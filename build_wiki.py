@@ -3,7 +3,7 @@ import pathlib, re, sys
 from build_site import PAGES, REPO, SITE, number_notes
 
 ROOT, OUT = pathlib.Path(__file__).parent, pathlib.Path(sys.argv[1])
-TITLES = {"JOIN.md": "Join-in", "FELLOWZ.md": "The-fellowz", "TOOLS.md": "Tools", "WHICH_TOOL.md": "Which-tool", "PROMPTS.md": "Prompts", "GUIDES.md": "Guides", "PROJECTS.md": "Projects", "COLLABS.md": "Collabs", "SURF.md": "Kewl-linkz", "LORE.md": "Lore",
+TITLES = {"JOIN.md": "Join-in", "FELLOWZ.md": "The-fellowz", "TOOLS.md": "Tools", "WHICH_TOOL.md": "Which-tool", "PROMPTS.md": "Prompts", "GUIDES.md": "Guides", "LOCAL.md": "Local-models", "PROJECTS.md": "Projects", "COLLABS.md": "Collabs", "SURF.md": "Kewl-linkz", "LORE.md": "Lore",
           "CHARACTERS.md": "Characters", "HISTORY.md": "History", "RESEARCH.md": "Research", "QUOTES.md": "Quotes", "WHO.md": "Who-the-F-made-this", "CHANGELOG.md": "Updates", "IDEAS.md": "Ideas", "CREDITS.md": "Credits", "STV.md": "STV-in-wordz", "ACCESS.md": "Easy-access", "CONTRIBUTING.md": "Add-or-fix", "VOLUNTEER.md": "How-to-help", "MAINTAINING.md": "Keep-it-running", "SHAMELESS.md": "Shameless-self-promotion", "CODE_OF_CONDUCT.md": "House-rules", "README.md": "Home"}
 for md, *_ in PAGES:  # a new page needs no line here
     TITLES.setdefault(md, md[:-3].capitalize().replace("_", "-"))

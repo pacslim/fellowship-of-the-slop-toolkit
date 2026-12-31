@@ -26,7 +26,7 @@ jobs:
         run: python3 ready_films.py put
       - run: python3 build_site.py && python3 build_ai.py && python3 build_offline.py
       - name: Check the links and the memory
-        run: python3 tests/linkcheck.py && python3 tests/memory_test.py
+        run: python3 tests/linkcheck.py && python3 tests/memory_test.py && python3 tests/security_test.py
       - name: Save the new site
         run: |
           git add docs dataset site "*.md"

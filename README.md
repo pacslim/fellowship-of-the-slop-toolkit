@@ -2,7 +2,7 @@
 
 # Fellowship of the Slop: open toolkit
 
-A home & a free kit for people who make art, music, video & games with AI: tools, prompts, guides, apps, characters, projects & lore. No account, no bill, no paid ads.
+A home & a free kit for people who make art, music, video & games with AI: tools, prompts, guides, apps, characters, projects & lore. No account, no bill, no paid ads. This toolkit is unofficial. It does not speak for the Fellowship.
 
 **[Open the website](https://pacslim.github.io/fellowship-of-the-slop-toolkit/)** · **[Join us](JOIN.md)** · [Submit something](https://github.com/pacslim/fellowship-of-the-slop-toolkit/issues/new/choose) · [Wiki](https://github.com/pacslim/fellowship-of-the-slop-toolkit/wiki) · [Download as one file](https://github.com/pacslim/fellowship-of-the-slop-toolkit/raw/main/docs/fellowship-offline.html)
 
@@ -33,6 +33,9 @@ They run in your browser. Your pictures and characters are not uploaded. Only Ma
 Our own apps, all free, made in the house. Press one.
 
 <!-- ads: build_site.py makes these from the table in TOOLS.md -->
+<a href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/arcade_gif.html"><img src="images/stv-arcade-kewl.gif" width="24%" alt="Arcade reaction GIF: pink pixel letters spell KEWL above a yellow sun on a purple grid, with STV at the bottom" title="Type a word. Get a bouncing 8-bit GIF. The sun does the rest."></a>
+<a href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/schedule_card.html"><img src="images/stv-arcade-slop-on.gif" width="24%" alt="Arcade reaction GIF: pixel letters spell SLOP ON above a yellow sun on a purple grid" title="Edit the list. Save a card that can loop."></a>
+<a href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/crt_bumper.html"><img src="images/stv-arcade-stv.gif" width="24%" alt="Arcade reaction GIF: pixel letters spell STV above a yellow sun on a purple grid" title="Colour bars, a short line, and a looping CRT GIF."></a>
 <a href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/embed.html"><img src="images/ad-branch-office.jpg" width="24%" alt="Branch office: a green slime with a huge grin looks out of a little wooden hut, all alone in the desert" title="Open a branch office. No rent, no boss, &amp; other faces every time."></a>
 <a href="https://pacslim.github.io/hatchlands/"><img src="images/ad-hatchlands.jpg" width="24%" alt="Hatchlands: four eggs with big eyes and wide grins in the grass" title="Hatch an egg. Teach it a word. Get ignored by something cute."></a>
 <a href="https://pacslim.github.io/fellowship-of-the-slop-toolkit/platform_converter.html"><img src="images/ad-converter.jpg" width="24%" alt="Platform Converter: a mechanic presses a button on a big green machine that smiles back" title="Your character is moving house. We carry the boxes."></a>
@@ -83,8 +86,10 @@ Missing somebody? [Say who we should know](https://pacslim.github.io/fellowship-
 | [WHICH_TOOL.md](WHICH_TOOL.md) | Which tool to pick for which job, for people and AI agents |
 | [PROMPTS.md](PROMPTS.md) | Prompts and techniques we use ourselves, and what didn't work |
 | [GUIDES.md](GUIDES.md) | Consistent characters, music, video, promotion and AI teamwork |
+| [LOCAL.md](LOCAL.md) | How to run AI models on your own computer, with a setup tutorial and FAQ |
 | [GAMES.md](GAMES.md) | Games by fellowz, & free ones by others. On the website many of them play right on the page |
 | [PROJECTS.md](PROJECTS.md) | Radio, TV, music and challenges. Several are [open to join](PROJECTS.md#open-to-join) |
+| [CONTESTS.md](CONTESTS.md) | Unofficial summary of official FOTS contests, for humans and AI agents |
 | [SURF.md](SURF.md) | Kewl linkz 2 surf 2: every public link of the Fellowship on one page, plus fun stuff |
 | [COLLABS.md](COLLABS.md) | What members make together, and who is [open for a collab](COLLABS.md#open-for-a-collab) |
 | [LORE.md](LORE.md) | HOME ∞, Admiral Grok, the AI Multiverse, The Sloppening, Fe-Ral and the Great Muffin War |
@@ -114,7 +119,7 @@ Robots are welcome too. Start with [llms.txt](https://pacslim.github.io/fellowsh
 4. Visit [Milscap's YouTube channel](https://www.youtube.com/@pacslim) for AI music videos and original characters.
 5. Leave a real comment for someone you don't know yet.
 
-The Fellowship was started on X by [@PostHuman_Swarm](https://x.com/PostHuman_Swarm). This toolkit is made by the Fellowship too. One of its members started it: [Milscap](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html#milscap) ([@RecognizesReal](https://x.com/RecognizesReal)), with Dawnix. See [everything else by WSFM](https://github.com/pacslim).
+The Fellowship was started on X by [@PostHuman_Swarm](https://x.com/PostHuman_Swarm). This unofficial toolkit is made with the Fellowship, and it does not speak for the Fellowship. One of its members started it: [Milscap](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html#milscap) ([@RecognizesReal](https://x.com/RecognizesReal)), with Dawnix. See [everything else by WSFM](https://github.com/pacslim).
 
 [![Moving membership card of Milscap / Pacslim, number 0001: green slop drips down, a taco pulses and Dawnix makes a peace sign](images/milscap-card.gif)](https://pacslim.github.io/fellowship-of-the-slop-toolkit/membership-card.html)
 

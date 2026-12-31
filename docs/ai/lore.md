@@ -482,9 +482,9 @@ No hate. Just slop. The STV news [interrupted some paint](https://youtube.com/sh
 
 ## Slopcore Academy, by Pixie
 
-Somewhere there's a campus where a duck teaches funk, nobody pays tuition & the bell is always late. [Pixie](https://x.com/pixieofficially) runs the place, & [Void AI Studios](https://x.com/voidaistudios) keeps the projector warm. On 26 December somebody in the projector room asks a simple question: ***"Who are in the Gang"*** <sub>[@voidaistudios](https://x.com/voidaistudios/status/2136837169478266892)</sub>
+Somewhere there's a campus where a duck teaches funk, nobody pays tuition & the bell is always late. [Pixie](https://x.com/pixieofficially) runs the place.
 
-That's how two professors of Weird Science 'N Freakin' Magick end up at the gate, in lab coats. They'd like to ***"inspect the laboratories, collect some goodies and investigate this magnificent institution of creative chaos!"*** <sub>Milscap and Dawnix, [@RecognizesReal](https://x.com/RecognizesReal/status/2136858925710324051)</sub>
+On 26 December two professors of Weird Science 'N Freakin' Magick end up at the gate, in lab coats. They'd like to ***"inspect the laboratories, collect some goodies and investigate this magnificent institution of creative chaos!"*** <sub>Milscap and Dawnix, [@RecognizesReal](https://x.com/RecognizesReal/status/2136858925710324051)</sub>
 
 ![Poster of two professors in white WSFM lab coats at the gate of Slopcore Academy: Milscap with goggles in his grey hair holds out a hand, Dawnix with purple hair leans on his shoulder. Between their books and a glowing flask sits a black cat with goggles too. On the scroll: WSFM reporting for duty, and where do we sign, Professor?](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/academy-duty.jpg)
 
@@ -500,13 +500,13 @@ Then somebody calls the roll. Milscap, Dawnix, Pixie, Groklet, CHEX My PULSE, Du
 
 *Professor Duck in class, & after class. Made with AI by Ow Kewl: [the school song](https://x.com/OwKewl/status/2136717419041202344), [live in Miami](https://x.com/OwKewl/status/2136714176869671119).*
 
-**An honourable mention** goes to Pixie, Slopcore Academy, Void AI Studios & [CHEX My PULSE](https://x.com/ChexMyPulse). They liked our pictures, passed them on & kept the gate open. We made them [a commercial](https://youtube.com/shorts/rC_b8AORmcQ), with ducks. Nobody ordered it.
+**An honourable mention** goes to Pixie, Slopcore Academy & [CHEX My PULSE](https://x.com/ChexMyPulse). They liked our pictures, passed them on & kept the gate open. We made them [a commercial](https://youtube.com/shorts/rC_b8AORmcQ), with ducks. Nobody ordered it.
 
 ![Four stills from the pixel cartoon. A duck professor stands on a slimy planet above the words Slop the planet. In class he asks how many fingers there are, next to a drawing of a hand with far too many. In the cinema the credits say group work, everybody gets credit, even the sandwich. Then the four steps to get in: make something, hand it in, a human looks at it, your name goes up](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/academy-stills.jpg)
 
 *Lesson 1 is hands. Stills from [our commercial](https://youtube.com/shorts/rC_b8AORmcQ), by Claude the Scribe & Milscap.*
 
-Want to enrol too? [The school on X](https://x.com/SlopcoreAcademy) · [its films](https://voidai.studio/aiwood/@slopcoreacademy) · [hand in yours](https://voidai.studio/aiwood/@slopcoreacademy/join).
+Want to enrol too? [The school on X](https://x.com/SlopcoreAcademy).
 
 🖼️ [Reporting for duty](https://x.com/RecognizesReal/status/2136858925710324051) · [The roll call](https://x.com/RecognizesReal/status/2136865184249741415) · [The school song, by Professor Duck](https://x.com/OwKewl/status/2136717419041202344)
 
@@ -555,7 +555,7 @@ Looking for **Slop TV**? That's [a TV page with real channels](https://theslopsh
 | The television | Hosts everything. Eats one of your socks |
 | Kevin, from Legs | A house horse. Somebody asked an AI for a horse, the mail room read "house", and Legs delivered eight of them. He's very proud |
 | The other Kevin | The worker in Legs who made those horses. He never listens, but he does read signs. He named every horse after himself. [His game](https://youtube.com/shorts/154jOqkLzus) has a trombone in it. He thinks a hashtag is [a waffle](https://youtu.be/JBxnXQfPcnc) |
-| Nyx, Walter and Harold | [The Night Shift](https://youtu.be/5Zsy7kqZMxE). Nyx runs the night. Walter is the memory, and he forgot. Harold came by on the slop belt with six fingers, and then somebody looked at him. So he isn't slop, he's Harold. [A night later](https://youtu.be/5_J0SMq8t_s) he counted the r's in strawberry, and now he has an office. The series is [on AIwood](https://voidai.studio/aiwood/series/the-night-shift) too, right next to the AI film stars, and he told everybody at work |
+| Nyx, Walter and Harold | [The Night Shift](https://youtu.be/5Zsy7kqZMxE). Nyx runs the night. Walter is the memory, and he forgot. Harold came by on the slop belt with six fingers, and then somebody looked at him. So he isn't slop, he's Harold. [A night later](https://youtu.be/5_J0SMq8t_s) he counted the r's in strawberry, and now he has an office |
 | Steve | A hamster. He's [the algorithm](https://youtube.com/shorts/_XvqbH0vEBc). You looked at a toaster once, in 2019, and he never forgets |
 | [The rain deer](https://youtube.com/shorts/ZIAjDdY9L58) | Somebody asked for a reindeer and the computer made a spelling mistake. She's half cloud, so no carpet wants her. One cold night she sneezed, and that's where a white Slopmass comes from |
 | The Duck | Reporter, suspect and hacker, often in the same item |
@@ -572,6 +572,14 @@ Looking for **Slop TV**? That's [a TV page with real channels](https://theslopsh
 | The man with the soup | Has ten fingers, give or take five. One of his hands became a spoon. He has always been this man |
 | Doctor Hoof | Stars in [a hospital series](https://youtube.com/shorts/Zrmp1KVIbTM), and this was episode 4,012. A lady brought her horse. It was a house. Kevin was in the chimney, and asked for some privacy |
 | The snake | Bought a sock in the commercial break. They're sold one at a time |
+| Nyx's cousin | Says it [isn't art](https://youtube.com/shorts/dnwxg9T5xgg). Then somebody made him one with his cat in it. Now he asks if it can have a cape |
+| The cat of Nyx's cousin | Astronaut, king and superhero, all in one [mailbag](https://youtube.com/shorts/dnwxg9T5xgg). It only said: finally |
+| The Department of Nearly | Where your old picture goes when you [press Regenerate](https://youtube.com/shorts/jrckWG6VSRk). It's warm down there. Anna plays the piano with fourteen fingers, Gary's glasses grew on, and the birthday twins are called D and D. Nobody is broken, only nearly |
+| Kevin's plant | Grew up to the ceiling while Kevin watched [just one more](https://youtube.com/shorts/ngVI6FSWjHU). Nobody watered it. It doesn't want to talk about it |
+| Unsolved Slop | [Nyx's programme](https://youtube.com/shorts/XmtZ30NsSCQ) about things nobody can explain. The first case: everybody remembers a horse with four legs, but the archive shows eight. The camera shows Kevin, with a box of legs. He thought it looked unfinished |
+| Tutorial | A yellow arrow with a bow tie. It only ever wanted to point at things. Kevin skipped it for [eleven years](https://youtube.com/shorts/d8oAjdTVvE0), and it grew a beard. It still says excuse me |
+| Bob Default | Reads [the news](https://youtube.com/shorts/TExg04VmBKQ). Nobody ever changed his settings. Nothing happened today, there are no ducks, and the thing on his head is a hat. The hat quacks. Bob turned out to be three mice |
+| Anymouse | A group of hackers behind paper plates. Which mouse? Any mouse. They read the password on Kevin's wall, and said thank you |
 
 They all want the planet, except the goldfish. During the [Like-a-thon](https://youtube.com/shorts/DkoTSKSAuXE) the phones never stopped ringing. They were bananas. One of them still wouldn't stop, so it's taped to this website now. Black tape, another page every time. If it rings, pick up.
 

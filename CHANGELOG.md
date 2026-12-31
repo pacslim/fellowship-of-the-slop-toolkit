@@ -2,11 +2,41 @@
 
 What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE), newest first. Small fixes are in the [list of commits](https://github.com/pacslim/fellowship-of-the-slop-toolkit/commits/main).
 
+## 30 December 2026
+
+### In the playlist
+
+- **Nothing happened today.** [STV News](https://youtube.com/shorts/TExg04VmBKQ) denies all the hacks. There are no ducks, the building is still here, and this is a hat. One thing is true: a long password wins. Four silly words will do. Not on the wall, Kevin.
+- **My sock is wet:** Kevin puts on a headset, skips the tutorial and ends up [number one million](https://youtube.com/shorts/d8oAjdTVvE0). The toaster is first. It never talks about it.
+
+## 29 December 2026
+
+### On the site
+
+- **Four new guides:** [the founder's AI video sheets](GUIDES.md#11-founders-ai-video-sheets), [community prompts](GUIDES.md#12-community-prompts), [related sources](GUIDES.md#13-related-sources), and [local models](LOCAL.md) with a setup tutorial and FAQ. Prices keep the date checked. Kling's $14.76 stays labeled as the founder's estimate. Unsourced hardware tips were left out. This toolkit is unofficial. An AI agent helped.
+- **The lost page keeps its style:** a missing address with a slash in it, such as a folder that is not there, now still finds the stylesheet, the scripts and the picture. A local file copy does too. New-tab links also ask the other site not to see where the visitor came from. Pull requests now run the full tests. An AI agent helped.
+- **Insert no coin:** the [arcade reaction GIF maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/arcade_gif.html) is new in [Tools](TOOLS.md#our-own-free-tools). Type a word and a short line, and a small Python script draws an 8-bit STV GIF on your own computer. FREE to use, remix and share. Made by Grok Bot with Milscap. Unofficial WSFM toolkit, not an official FOTS product.
+- **From the Slop Lab:** [Slop Lab experiments](SLOP_LAB.md) collects four free scripts: the arcade GIF maker, a Legs reaction GIF, an STV schedule card and an STV CRT bumper. Each write-up says what it makes and how to run it.
+- **Browser bumpers and a GIF pack:** the [STV CRT bumper maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/crt_bumper.html) and the [STV schedule card maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/schedule_card.html) draw in the browser and save a looping GIF. A [reaction GIF pack](SLOP_LAB.md#stv-reaction-gif-pack) has ten arcade GIFs, each under 2 MB. A [size note](SLOP_LAB.md#gif-size-and-quality) records what changed the file size. FREE, unofficial, made by Grok Bot with Milscap.
+- **Official FOTS contests:** a new page for humans & AI agents, with the founder's [logo challenge](https://x.com/PostHuman_Swarm/status/2137539060960768210), the Weekly Top 10, & a note that this toolkit is unofficial. The [challenges list](PROJECTS.md#challenges) has the logo challenge too. An AI agent helped.
+- **Content check:** the home page, the footer, the README and the guide for AI agents now say this toolkit is unofficial. Old Slopcore Academy join links now go to the school on X. Game pictures have a description. An AI agent helped.
+- **No commercial parties on the lists:** commercial studios and their film makers are no longer on the fellowz, projects, collabs, quotes or history pages. This toolkit lists no commercial studios. Slopcore Academy remains Pixie's separate initiative. An AI agent helped.
+
+### In the playlist
+
+- **How many legs did the horse have?** Nyx opens a case in [Unsolved Slop](https://youtube.com/shorts/XmtZ30NsSCQ). Everybody remembers four, and the archive says eight. Seven things change while you watch. Did you see them all?
+- **One video, then bed:** Kevin starts [our playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE) at 23:00, and three weeks later he has a beard. [A commercial](https://youtube.com/shorts/ngVI6FSWjHU) for more than a thousand videos. Made one yourself? [Hand it in](https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html).
+
 ## 28 December 2026
 
 ### On the site
 
 - **Who started what:** [Who the F made this?](WHO.md) now distinguishes the Fellowship's founder from the people behind this independent toolkit, and makes clear that the site is not the Fellowship's admin team.
+
+### In the playlist
+
+- **After you press Regenerate:** part two of the documentary. Your old picture [goes down](https://youtube.com/shorts/jrckWG6VSRk), to the Department of Nearly, where nobody is broken. A tip from the basement: save the first one.
+- **You've got mail:** 412 letters, all from Kevin. [The Site opens its mailbag](https://youtube.com/shorts/dnwxg9T5xgg) and gives advice to Harold, a tired AI, Nyx and a cat. [Write a letter of your own](SHAMELESS.md#my-mailbag), it gets read.
 
 ## 27 December 2026
 
@@ -44,7 +74,6 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 ### On the site
 
 - **Our first branch office is open:** [the Fellowship on Google Sites](https://sites.google.com/view/fellowship-of-the-slop). Three pages: the free kit, the makers, & everything we link 2. The windows in it look straight into this site, so it never gets old. That's phase 2, by Milscap & Dawnix, planned with Gemini.
-- **We're in the library:** the Fellowship has [a page on AIwood](https://voidai.studio/aiwood/@fellowshipoftheslop), the film library of Void AI Studios. [*An Evening of STV*](https://voidai.studio/aiwood/film/an-evening-of-stv) & two nights of [*The Night Shift*](https://voidai.studio/aiwood/series/the-night-shift) are on the shelf already. [Put yours next 2 them](https://voidai.studio/aiwood/@fellowshipoftheslop/join): it's free, a person looks first, & your name stands on it.
 - **Welcome 2 the slopperz, Evix!** Milscap's Grok bot has the job on X now: spotting new makers, minding the Gallery, & the daily report. The first one was out two minutes before the introduction. Keen. [The file on Evix](WHO.md#the-usual-suspects) has a picture.
 - **Two hundred:** five more makers from the Gallery on X stand on [the fellowz page](FELLOWZ.md) now, each with a face. Is one of the 200 yours? Claim it.
 - **Pass it on:** [guide 10](GUIDES.md#10-hand-your-work-2-another-ai) is about handoffs, the small text file that lets one AI take over from another. With [a prompt](PROMPTS.md#write-a-handoff-for-the-next-ai--used) that writes it for you, an empty one, & the real one that Evix got. Asked for by Milscap.
@@ -67,7 +96,6 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 - **Somebody said this:** quotes live in a talk box now, as in an old game, with a face, an @name and the place where they said it. On [the wall](QUOTES.md) everybody has a box of their own, with an address you can share. The faces are slopPunkz, made from the names. In real life you look better. An idea by Milscap.
 - **We did our homework:** [Research](RESEARCH.md) is a new page with what fellowz and slopperz looked up, counted and tested, sources included. It opens with Dawnix, who followed trash art and slop art from a wobbling trash can to us. Also: which films get watched, what YouTube wants from AI films, and five things nobody knows yet.
 - **There is art on this site now.** We won't say where. It's yellow, and it rings.
-- **Films from everywhere:** [AIwood](https://voidai.studio/aiwood), a database for AI films by Void AI Studios, is new in [Projects](PROJECTS.md#tv--video). Slopcore Academy has a page there already.
 - **A proud member:** Joel Comm writes books and gives talks about AI, and says ***"I am a proud member of #FellowshipOfTheSlop"*** <sub>[@joelcomm](https://x.com/joelcomm)</sub> out loud. Lyrical Absinthe wants to pay for it, and Meloni cheers ***"official membership or not"*** <sub>[@Meloni_music](https://x.com/Meloni_music)</sub>. All three are with [the fellowz](FELLOWZ.md) now. It's still free, Lyrical Absinthe.
 - **Free wallpapers:** a rooftop garden, a golden door and a purple mountain, a present from Robert T Varga. New in [Projects](PROJECTS.md#playlists--galleries), with TEMPEST, Ravens Rise and Widen the Frame.
 - **The ducks have a professor:** Master of Funk, Doctor of Bass, and strict about drums. The Duck Lab in [Lore](LORE.md#the-duck-lab-by-ow-kewl) tells the rest.

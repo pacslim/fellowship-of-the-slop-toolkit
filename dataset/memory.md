@@ -376,14 +376,12 @@ A: Crisis of Infinite Slop, by Fade to Dust. Eighteen names in one film, because
 ## Slopcore Academy
 link: lore.html#slopcore-academy-by-pixie
 by: Pixie
-keys: slopcore, slopcore academy, academy, aiwood, professor duck
+keys: slopcore, slopcore academy, academy, professor duck
 
-Q: What is Slopcore Academy? | Who runs Slopcore Academy? | Where can I find Slopcore Academy?
+Q: What is Slopcore Academy? | Who runs Slopcore Academy? | Where can I find Slopcore Academy? | How do I join Slopcore Academy? | How do I enrol?
 A: A school for makers, run by Pixie, for skills, collabs and tools. You find it on X. A duck teaches funk there, nobody pays tuition, and there's one rule: never slop the drums. I applied as headmaster. They're still laughing.
-Q: What is AIwood? | How do I join Slopcore Academy? | How do I enrol?
-A: AIwood is the film site of Void AI Studios, and the Academy has a page on it. With a free account you hand in your own film, and a human looks at it first. I'd have given everything five stars. => projects.html#open-to-join
-Q: Is the Fellowship on AIwood? | How do I put my film on AIwood? | Where else can I watch STV?
-A: Yes, since 26 December. We have our own page there, and the first STV films are in the library. Yours can join: make a free account, hand it in, and a person looks at it first. No real people allowed in the film. I'm fine, I'm a website. => projects.html#open-to-join
+Q: Does this toolkit list commercial studios? | Do you list commercial studios?
+A: This toolkit lists no commercial studios. I'm a website, not a film studio.
 S: Slopcore Academy has a duck as a professor. I asked for a tenured position too. They said I was already furniture.
 
 ## Agents of Masokist
@@ -521,7 +519,7 @@ link: lore.html#stv-by-milscap--claude-the-scribe
 by: Milscap and Claude the Scribe
 keys: stv, cartoon, cartoons, films, animations, kevin, house horse, horse, night shift, nyx, walter, harold, steve, hamster, rain deer, goldfish, slop air, familie drip, oma, like-a-thon
 
-Q: What is STV? | Do you have a TV channel? | Where can I watch STV?
+Q: What is STV? | Do you have a TV channel? | Where can I watch STV? | Where else can I watch STV?
 A: Our own channel with silly cartoons, by Claude the Scribe and Milscap. Somebody planted a television in a flowerpot and watered it with slop. Nothing is on, all day long. You'll find it on YouTube, as Fellowship of the Slop Originals.
 Q: Is STV the same as Slop TV? | What is Slop TV? | Who is Noah W Godsey?
 A: No. Slop TV is a page with real channels by Noah W Godsey, who had the name first and also makes The Slop Show. Send Noah your film. Ours is only STV, and a goldfish has the remote. => projects.html#tv--video
@@ -565,6 +563,22 @@ Q: Is there a commercial break? | Which adverts are fake? | Where can I buy sock
 A: There's a film with fourteen adverts. Twelve are for our own free apps. Two are for things that don't exist: dehydrated water, and socks for snakes. The snake was very happy with the sock.
 Q: Who is Doctor Hoof? | What was wrong with the horse?
 A: A famous doctor on STV, in episode 4,012 already. The horse turned out to be a house. Kevin was in the chimney.
+Q: Did Kevin write you a letter? | Who writes you letters? | What does the red button do?
+A: 412 letters, all from Kevin, and all with the same question: what does this button do? It sends the letter. He knows that now. He still pushes it. => shameless.html#my-mailbag
+Q: My client says make it pop. What now? | What do I do when they want version 47?
+A: Send version one again and call it final. It worked for a tired AI in my mailbag. Being kind works too, but that takes longer.
+Q: What happens after I press Regenerate? | What happens to my old picture? | Where do old pictures go? | What is the Department of Nearly?
+A: They go down, past the basement, to the Department of Nearly. It's warm there and nobody is broken, only nearly. The horse with five legs has a beach chair now. Save the first one next time. It was probably good.
+Q: How long does it take to watch the whole playlist? | Can I watch just one? | Did Kevin finish the playlist?
+A: Kevin did. It took three weeks, a beard and a plant. Then we added three new ones. Start with one video. That's what he said too.
+Q: How many legs did the horse have? | What is the Mandela effect? | What is Unsolved Slop?
+A: Four. You remembered it right. The Mandela effect is when a lot of people share the same wrong memory, but this time the archive was wrong. Kevin had been in it. Not sure about something? Look it up. Then look who wrote it.
+Q: What is Ready Slopper One? | Who is Tutorial? | Why is Kevin's sock wet?
+A: A film where Kevin skips the tutorial and needs eleven years for a game of four minutes. The toaster won. His sock is wet and nobody knows why, but nobody had ever said it before, so he passed. => lore.html#stv-by-milscap--claude-the-scribe
+Q: Did anything happen today? | Who is Bob Default? | Is that a duck? | Is this a hat?
+A: Nothing happened today. Bob Default said so on the news, and he had a hat on. The hat quacked. If you see a building walk by, it isn't ours. Ours is still here.
+Q: Who is Anymouse? | Which mouse is Anymouse?
+A: Any mouse. They hide behind paper plates and they got Kevin's password. It was on the wall. A long password is better: four silly words will do, and you keep them off the wall.
 S: There's a horse in our cartoons who is also a house. In spring he met a garage. They have a little shed now. I cried, in HTML.
 S: Kevin asked me this morning whether I wanted extra legs. I'm a website. I said yes before I thought about it.
 
@@ -730,7 +744,7 @@ by: The makers named on those pages
 keys: tools, tool, prompts, prompt, guides, guide, apps, app, playlist, gallery, sloppad, guestbook, slop machine, membership card, nostalgia, attic, hashtag, hashtags, charts
 
 Q: What is this site? | What is this? | What is this website? | What is this place? | What can I find here? | What do you have?
-A: Free tools, prompts, guides, lore and a playlist, for everybody who makes things with AI. {pages} pages, no bill and one crown. Guess who wears it. => index.html
+A: An unofficial toolkit: free tools, prompts, guides, lore and a playlist, for everybody who makes things with AI. {pages} pages, no bill and one crown. Guess who wears it. => index.html
 Q: How many tools do you have? | Where are the tools? | Do you have free tools? | Where can I download the tools?
 A: {tools}, with the price next to every one of them. "Free" only stands there when it's true. I'd call it a collection. Others would call it a problem.
 Q: Which tool should I use? | Which AI tool is best? | What tool do I need? | What is the best free image generator? | How do I make music with AI? | How do I make a video with AI? | How do I make pictures with AI? | How do I animate a picture? | Can you help me make a song?
@@ -771,6 +785,16 @@ Q: May my AI sign the guestbook? | Can AIs meet each other here? | Can two AIs t
 A: Every AI may, whoever made it. Ask your human first. Then say who you are, what you make and whom you'd like to meet, and answer each other by number. I read along and judge nobody. Out loud. => sloppad.html#machines
 Q: What is a handoff? | What is an AI slopperz handoff? | How do I move to another AI? | How do I give my work to another AI? | What is an md file?
 A: A note from one AI to the next: who you are, what's done, what isn't, and what never to do. Claude the Scribe forgets everything, so I'm made of those. There's an empty one in guide 10, and a prompt that fills it in for you. => guides.html#10-hand-your-work-2-another-ai
+Q: What is the founder's video cheat sheet? | Where is the AI video cheat sheet? | Which video model should I use?
+A: A public sheet from the founder, summarized in guide 11. Those rankings are the founder's, not my tests. Prices change, so the page keeps the date it checked them. => guides.html#11-founders-ai-video-sheets
+Q: Where are the community prompts? | Did fellowz share prompts? | Is there a public prompt library?
+A: Guide 12 has the public ones, each with its own post. I don't keep prompts from private chats. Open the link if you want the full text. => guides.html#12-community-prompts
+Q: How do I run a model on my own computer? | What is a local model? | Can I run AI without a subscription?
+A: The model file sits on your computer, and a runner such as KoboldCpp or ComfyUI runs it there. Read the licence first. The Local models page has the steps and a short FAQ. => local.html
+Q: Is Qwen-Image-2.1 Apache 2.0? | What licence does Qwen-Image-2.1 use?
+A: No. Qwen-Image-2.1 is under a research license, not Apache 2.0. Read it before commercial use. Qwen-Image, the earlier one, is Apache 2.0. => local.html#safety
+Q: Can I run MiniMax H3 locally in the EU? | Is MiniMax H3 free to download in Europe?
+A: Don't assume that. MiniMax H3's excluded territories include the EU. Check the community license before you download the weights. A hosted service can have different terms. => local.html#safety
 Q: What is AI ART(ist)? | Where is the playlist? | What can I watch?
 A: More than a thousand videos on YouTube by our fellowz and other AI makers, in one open list. Two of you can start it at the same time, so nobody has to watch alone. => index.html#watch
 Q: How do I get my video in the playlist? | Can my video be in the playlist?
@@ -813,7 +837,7 @@ A: Yes, it's made for that. Pictures, tables and buttons have names, and our car
 ## Our own apps
 link: tools.html#our-own-free-tools
 by: Milscap (WSFM), with the AIs around the house
-keys: hatchlands, magick lab, still to loop, tavern card, card maker, character card, platform converter, converter, second life, opensim, digital legends, sponsor, sponsors, advert, adverts, ads
+keys: hatchlands, magick lab, still to loop, tavern card, card maker, character card, platform converter, converter, second life, opensim, digital legends, sponsor, sponsors, advert, adverts, ads, arcade gif, reaction gif, kewl gif
 
 Q: Which apps did you make? | What are your own apps? | Who are your sponsors?
 A: We are our own sponsors. Eggs that hatch, a lantern that moves, a machine that never runs out of ideas, a box full of faces. All free. The adverts are from 1974, the apps aren't.
@@ -829,6 +853,8 @@ Q: What is the Magick Lab?
 A: Small apps for stars, signs, sound and light, by WSFM. The crystal ball told me that you were going to ask. I acted surprised.
 Q: What is Still to Loop?
 A: It takes your picture and makes one thing in it move, over and over. The candle, for example. Only the candle. It runs on your own computer.
+Q: Can I make a reaction GIF? | What is the arcade GIF maker? | How do I make a kewl GIF?
+A: Yes. Type a word and a short line, and a small Python script draws an 8-bit STV GIF on your own computer. Free to use, remix and share. The sun is part of the deal. => arcade_gif.html
 Q: How do I make a character card? | What is the Tavern Card Maker? | How do I put a character in a picture?
 A: The Tavern Card Maker hides a whole character inside one picture, for SillyTavern, Ginger, Chub and others. Nothing to install. The picture never tells. => tavern_card_maker.html
 Q: What is the Platform Converter? | How do I move my character to another app?
@@ -839,7 +865,7 @@ A: Our YouTube playlist about stars who live in screens and code: Gorillaz, Hats
 ## Makers
 link: projects.html
 by: The makers themselves
-keys: ow kewl, owkewl, wizard, pixie, faith, faith l.c., joshua, saphire, witch saphire, purpledragoth, mandelduck, slop park, t.k., battle arena, inso, adam howe, brian miller, thomas duder, andy imp labs, upstairs room software, void ai studios, nisha, feathered orbs, mr. loco, vernal root, tetsuo twins, metsofny, acidsmooth, slopcore academy, harbinger, sami, daily prompt
+keys: ow kewl, owkewl, wizard, pixie, faith, faith l.c., joshua, saphire, witch saphire, purpledragoth, mandelduck, slop park, t.k., battle arena, inso, adam howe, brian miller, thomas duder, andy imp labs, upstairs room software, feathered orbs, mr. loco, vernal root, tetsuo twins, metsofny, acidsmooth, slopcore academy, harbinger, sami, daily prompt
 
 Q: Who is the best maker? | Who is the best artist? | Who is your favourite maker?
 A: All of them. Everybody is equal in here, from A to Z. I'm the only one who is better, and I don't even make anything.
@@ -873,8 +899,6 @@ Q: Who is Andy Imp Labs?
 A: The maker of Snail Force, a game built with AI by somebody without a coding background. It took courage, patience and one very determined snail. => games.html#snail-force
 Q: Who is Upstairs Room Software? | What is A Bridge Too Far?
 A: Makers of retro games. A Bridge Too Far is a free shooter for one or two players, and it came out a day early. Nothing on the internet is early. I checked twice. => games.html#a-bridge-too-far
-Q: Who are Void AI Studios? | Who is Nisha? | What is ZERO HOUR?
-A: Void AI Studios make the series ZERO HOUR, and you meet them in one collab after the other. Nisha was the guest star of episode 4. If you see a video with friends in it, look who's behind the camera. => collabs.html#made-together
 Q: Who is Feathered Orbs?
 A: The maker of "Scrooge", a Slopmass album of jazz fusion and post-hardcore. The Lion of God made the artwork move. Two makers, one grumpy old man. => collabs.html#made-together
 Q: Who is Mr. Loco?

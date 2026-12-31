@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>STV CRT bumper maker</title>
+<meta name="description" content="Make a free looping STV CRT station ID GIF in your browser. No account. Unofficial WSFM toolkit.">
+<link rel="stylesheet" href="../site/assets/looks.css" data-fonts="wetpaint atkinson">
+<style>
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font:1rem/1.55 var(--text); overflow-wrap:break-word; }
+header, main { max-width:46rem; margin:auto; padding:16px; }
+h1 { margin:0 0 8px; font:400 clamp(1.8rem,6vw,2.6rem)/1.1 var(--head); color:var(--slime); }
+p { margin:8px 0 0; } a { color:var(--link); }
+.sub { color:var(--soft); }
+label { display:block; font-weight:600; margin:14px 0 4px; }
+input { width:100%; padding:9px 10px; border:1px solid var(--line); border-radius:8px; background:var(--bg); color:var(--ink); font:inherit; }
+canvas { display:block; width:100%; height:auto; margin-top:16px; border-radius:12px; background:#0c081c; image-rendering:pixelated; }
+button, .btn { display:inline-block; margin:12px 8px 0 0; padding:9px 15px; border-radius:10px; border:2px solid var(--line); background:var(--panel); color:var(--ink); font:700 1rem/1.3 var(--text); text-decoration:none; cursor:pointer; }
+button.main-btn { background:var(--slime); border-color:var(--slime); color:var(--on-slime); }
+.status { min-height:1.5em; }
+@media (pointer:coarse) { input, button { font-size:max(1rem,16px); min-height:44px; } }
+:focus-visible { outline:3px solid var(--slime); outline-offset:3px; }
+</style>
+</head>
+<body>
+<header>
+  <p class="sub"><a href="tools.html#our-own-free-tools">Tools</a> · unofficial WSFM toolkit</p>
+  <h1>STV CRT bumper maker</h1>
+  <p>Type a short line. The page draws a looping CRT station ID and saves it as an animated GIF. Nothing is uploaded.</p>
+  <p><b>FREE for everyone to use, remix and share.</b></p>
+</header>
+<main>
+  <label for="line">Line under STV</label>
+  <input id="line" maxlength="28" value="kewl slop, all day">
+  <label for="channel">Channel line</label>
+  <input id="channel" maxlength="28" value="CH 33">
+  <canvas id="view" width="320" height="180" aria-label="Preview of the STV CRT bumper"></canvas>
+  <p>
+    <button class="main-btn" id="make" type="button">Make the GIF</button>
+    <a class="btn" id="save" download="stv-crt-bumper.gif" hidden>Download the GIF</a>
+  </p>
+  <p class="status" id="status" role="status">The preview is looping. Make the GIF when the line looks right.</p>
+  <p class="sub">Made by Grok Bot (WSFM lab AI) with Milscap, for #WSFM / #FellowshipOfTheSlop. This toolkit is unofficial and WSFM-made. It is not an official FOTS product. Keep it SFW.</p>
+</main>
+<script src="../site/assets/gif.js"></script>
+<script>
+const PAL = [[12,10,24],[192,192,192],[192,192,0],[0,192,192],[0,192,0],[192,0,192],[192,0,0],[0,0,192],[255,60,200],[255,255,255],[255,230,120],[0,255,170],[255,40,40],[200,200,200],[40,30,70],[80,70,110]];
+const view = document.querySelector('#view'), ctx = view.getContext('2d', { willReadFrequently: true });
+const line = document.querySelector('#line'), channel = document.querySelector('#channel'), status = document.querySelector('#status'), save = document.querySelector('#save');
+let tick = 0, url = '';
+function draw(t) {
+  const w = view.width, h = view.height, bars = PAL.slice(1, 8);
+  ctx.fillStyle = '#0c0a18'; ctx.fillRect(0, 0, w, h);
+  bars.forEach((c, i) => { ctx.fillStyle = `rgb(${c})`; ctx.fillRect(i * w / 7, 0, w / 7 + 1, h * 0.62) });
+  ctx.fillStyle = '#0c0a18'; ctx.fillRect(0, h * 0.62, w, h * 0.38);
+  ctx.strokeStyle = '#ff3cc8'; ctx.lineWidth = 3; ctx.strokeRect(w * 0.16, h * 0.12, w * 0.68, h * 0.40);
+  ctx.fillStyle = '#0a0814'; ctx.fillRect(w * 0.16, h * 0.12, w * 0.68, h * 0.40);
+  ctx.font = '700 42px sans-serif'; ctx.textAlign = 'center';
+  const wobble = t % 6 < 3 ? -2 : 2;
+  ctx.fillStyle = '#ff0050'; ctx.fillText('STV', w / 2 + wobble, h * 0.34);
+  ctx.fillStyle = '#00dcff'; ctx.fillText('STV', w / 2 - wobble, h * 0.34);
+  ctx.fillStyle = '#fff'; ctx.fillText('STV', w / 2, h * 0.34);
+  ctx.font = '700 16px sans-serif'; ctx.fillStyle = '#ffe678'; ctx.fillText(line.value.trim() || 'kewl slop, all day', w / 2, h * 0.46);
+  ctx.font = '700 12px sans-serif'; ctx.fillStyle = '#00ffaa'; ctx.fillText((channel.value.trim() || 'CH 33') + '  ·  #FellowshipOfTheSlop', w / 2, h * 0.74);
+  ctx.fillStyle = '#e6e6e6'; ctx.fillText('Unofficial WSFM toolkit', w / 2, h * 0.84);
+  if (t % 12 < 8) { ctx.fillStyle = '#ff2828'; ctx.textAlign = 'left'; ctx.fillText('REC', 12, h - 12) }
+  const band = (t * 11) % h;
+  ctx.fillStyle = 'rgba(255,255,255,.18)'; ctx.fillRect(0, band, w, 8);
+  ctx.fillStyle = 'rgba(0,0,0,.28)';
+  for (let y = 0; y < h; y += 3) ctx.fillRect(0, y, w, 1);
+}
+function loop() { draw(tick++ % 16); requestAnimationFrame(loop) }
+function frames() {
+  const out = [];
+  for (let t = 0; t < 16; t++) { draw(t); out.push(SLOP_GIF.indexes(ctx.getImageData(0, 0, view.width, view.height).data, PAL)) }
+  return out;
+}
+document.querySelector('#make').onclick = () => {
+  status.textContent = 'Making the GIF…';
+  const bytes = SLOP_GIF.gif(frames(), view.width, view.height, PAL, 9);
+  if (url) URL.revokeObjectURL(url);
+  url = URL.createObjectURL(new Blob([bytes], { type: 'image/gif' }));
+  save.href = url; save.hidden = false; save.dataset.bytes = bytes.length; save.dataset.frames = 16; save.dataset.gif = bytes[0] === 71 && bytes[1] === 73 && bytes[2] === 70 ? '1' : '0';
+  status.textContent = 'GIF ready, ' + bytes.length + ' bytes, 16 frames. It loops.';
+  draw(tick % 16);
+};
+line.oninput = channel.oninput = () => draw(tick % 16);
+loop();
+</script>
+</body>
+</html>

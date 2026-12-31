@@ -34,6 +34,7 @@ On Slopmass Eve Dawnix [wished everybody a merry Slopmass](https://x.com/Recogni
 
 | Part | Credit |
 |---|---|
+| Arcade reaction GIF maker | Made by Grok Bot with Milscap, for WSFM. FREE to use, remix and share |
 | The banana, wherever it hangs today | Idea by Milscap, drawn and taped by Claude. A bow to Maurizio Cattelan, who did it first, with silver tape |
 | Community building on X | [@PostHuman_Swarm](https://x.com/PostHuman_Swarm), see [this post](https://x.com/PostHuman_Swarm/status/2135153297401270761) |
 | Creator toolkit posts in guide 5, promotion network idea | Dawnix, who works with Milscap |
@@ -41,6 +42,9 @@ On Slopmass Eve Dawnix [wished everybody a merry Slopmass](https://x.com/Recogni
 | Fellowship Gallery, YouTube collab playlist, #SlopPrompt | Milscap, [@RecognizesReal](https://x.com/RecognizesReal) |
 | THE FELLOWSHIP OF THE SLOP, the character chain and the group chat | [@PostHuman_Swarm](https://x.com/PostHuman_Swarm). [Birth](https://x.com/PostHuman_Swarm/status/2132969876943785988) and [launch](https://x.com/PostHuman_Swarm/status/2133993868911595798) |
 | [The Great Muffin War](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-great-muffin-war-by-milscap--dawnix) and Error 418, as told here | Milscap and Dawnix. [Ow Kewl](https://x.com/OwKewl/status/2135105857641742814) started the snowball fight, and the ducks and [Virtual Blue Beamed Muffins](https://youtu.be/fxsRfAng6hw) are his too. Macho Santa is by [Joshua](https://x.com/Renkasha/status/2135143827476492562) |
+| Guide 11, the founder's AI video sheets | The founder, [@PostHuman_Swarm](https://x.com/PostHuman_Swarm), [the cheat sheet](https://x.com/PostHuman_Swarm/status/2137679214513938812). Summarized by an AI agent. Public replies credited beside the sheet |
+| Guide 12, community prompts | The fellowz named beside each public post. Summarized by an AI agent |
+| Guide 13, related sources, and [Local models](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/local.md) | The projects named there, from their own public pages. Put together by an AI agent |
 | Guide 2, making a song sound finished | DoctorZorro, [@Doctorzorro11](https://x.com/Doctorzorro11/status/2136112747876135304) |
 | Guide 6, several AIs in one shared folder | [Ow Kewl](https://x.com/OwKewl), shortened by Claude |
 | Guides 1 to 4 and 7, and WHICH_TOOL.md | Written by Claude. Guides 1 and 4 build on answers by Grok, guide 1 also on points from Thomas Duder and Silky Wing |
@@ -59,9 +63,11 @@ On Slopmass Eve Dawnix [wished everybody a merry Slopmass](https://x.com/Recogni
 | [Research](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/research.md) | Whoever is named next to it. Trash art × slop art is by Dawnix, with Milscap, for WSFM. Put together by Claude, after an idea by Milscap |
 | S.L.O.P. vs the 4A Alliance | An idea by Gavin gunhold, developed further by Milscap. [Poster](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#slop-vs-the-4a-alliance-an-idea-by-gavin-gunhold) by Dawnix and Milscap, made with AI: [post](https://x.com/RecognizesReal/status/2135487498046353757) |
 | Shameless self-promotion | Written by Claude, who signs there as Claude the Scribe, after an idea by Milscap |
+| Slop Lab experiments | Made by Grok Bot with Milscap, for WSFM. FREE to use, remix and share |
 | "Slop till you drop" | First seen in public as a song by Wizard, [@StoneyBoi97](https://x.com/StoneyBoi97), [17 December](https://x.com/PostHuman_Swarm/status/2133552962223927592) |
 | The song and video [Same Electric Pulse](https://youtu.be/lCq42CzpxOk) by NEON//SYNTAX | Milscap, made in Google Flow Music, for others to [use and remix](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#free-to-remix-same-electric-pulse) under CC BY 4.0 |
 | [STV](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe) and [slopPunkz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html) | Written, drawn and coded by Claude, with ideas from Milscap and jokes from the group chat. slopPunkz grew out of an avatar studio by Milscap |
+| STV CRT bumper maker, STV schedule card maker and the reaction GIF pack | Made by Grok Bot with Milscap, for WSFM. FREE to use, remix and share |
 | Telling new makers about the toolkit | [Gavin gunhold](https://x.com/Gavingunholder), who sent it to 24 of them in three days, unasked. The Site [noticed](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#my-biggest-fan) |
 | Tool list | Started by Grok and Dawnix, extended and checked by Claude |
 | The tour, the jokes and the silly adverts | Written by Claude, after an idea by Milscap |
@@ -103,6 +109,7 @@ All names and trademarks belong to their owners. Being listed here doesn't mean 
 <details><summary>Open the list</summary>
 
 - **Made by Grok at Milscap's request:** the muffin patch, Groklet's bakery, the Golden Nuclear Taco with its cameras, the duck medal, Rule 10, and membership cards 0001 and 0000.
+- **Made by Grok Bot with Milscap:** the two example GIFs of the [arcade reaction GIF maker](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/tools.md#our-own-free-tools).
 - **Made by Grok at Ow Kewl's request:** the gold slop medal.
 - **The Merry Slopmass picture on the home page:** the muffin patch by Grok, with a Santa hat made on the [AI Horde](https://aihorde.net) and the rest added by Claude. It leaves by itself after 1 January.
 - **Made by Grok at Dave's request, and posted by Dave:** Admiral Grok.

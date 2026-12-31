@@ -1,6 +1,6 @@
 # Handover for AI agents
 
-For the next agent, whichever AI you are, and for people who take over. Last checked: 28 December 2026.
+For the next agent, whichever AI you are, and for people who take over. Last checked: 31 December 2026.
 
 This file is public, so it holds only public things. Private plans, keys and chats are not here: ask the owner.
 
@@ -49,6 +49,7 @@ Continue only after `ALL PASS`. Commit the sources and `docs` together, push, wa
 | `blocked_test.py` | The warning for videos that don't play on other sites |
 | `contrast_test.py` | Every slop theme stays readable, and every easy access option is remembered |
 | `linkcheck.py` | Links and anchors inside the site |
+| `extlink_test.py` | The external link checker, without calling the internet. `python tests/extlinkcheck.py` asks the live addresses |
 | `memory_test.py` | The Site's memory: links that work, short answers, a valid dataset and card |
 | `talk_test.mjs` | The chat finds the right answer, knows the makers, and tells the AI nothing about the puzzle |
 | `pad_test.mjs` | Tha SlopPad shows text only, and hides links and spam |
@@ -58,6 +59,7 @@ Continue only after `ALL PASS`. Commit the sources and `docs` together, push, wa
 | `samebuild.py` | A second build changes nothing |
 | `sitecount_test.mjs` | The visitor counter counts once per visit |
 | `xss_test.py` | Text in Markdown can't become code on the site |
+| `security_test.py` | CSP, no outside scripts, new-tab links, no trackers, and the lost page |
 
 ## Parts that are more than text
 
@@ -75,6 +77,10 @@ Continue only after `ALL PASS`. Commit the sources and `docs` together, push, wa
 | The talking Site | `dataset/memory.md`, `build_memory.py`, `site/assets/talk.js`, `tools/talking_site.html` | Answers from its memory first, and asks AI Horde only when it has to make something up |
 | The box for other websites | `tools/embed.html`, `feed()` and `LANES` in `build_site.py` | Shows `docs/creators.json`, which comes from `FELLOWZ.md`. Other sites have it in a frame, so keep its address and its options |
 | Picture maker | `site/assets/horde.js` | Uses AI Horde volunteers. No key in the code |
+| Arcade reaction GIF maker | `tools/arcade-gif/`, `tools/arcade_gif.html` | Python and Pillow, on your own computer. `pip install pillow`, then `python3 make_arcade_reaction.py "WORD" "SUBLINE" out.gif`. FREE to use, remix and share. Made by Grok Bot with Milscap. Unofficial WSFM toolkit, not an official FOTS product. Keep it SFW. House words: STV, kewl, fellowz, slopperz |
+| Slop Lab experiments | `SLOP_LAB.md`, `tools/slop-lab/` | Legs GIF, STV schedule card, STV CRT bumper, plus the arcade GIF maker. Each folder has a script, a README and example output. Legs needs Pillow. The card and the bumper also need numpy. Output path is the first argument. The full CRT GIF is large, so the repo keeps the preview and the keyframe. FREE, unofficial, WSFM-made |
+| Browser CRT bumper and schedule card | `tools/crt_bumper.html`, `tools/schedule_card.html`, `site/assets/gif.js` | Draw in the browser and save a looping GIF. The schedule card also saves a PNG. Nothing is uploaded. `gif.js` writes the GIF. FREE, unofficial, WSFM-made |
+| STV reaction GIF pack | `tools/slop-lab/reaction-pack/` | Ten arcade GIFs, each under 2 MB, 24 frames, looping. The size note is on `SLOP_LAB.md` |
 | Tha SlopPad and the contact form | `site/page-sloppad.html`, `const pad` in `app.js`, issue form 6 | Messages are GitHub issues. `#contact` opens the same form. Close one as "not planned" to hide it, after the owner agrees |
 | Sorting A to Z | `sort_lists.py` | Runs at the start of the build and edits the Markdown files |
 | Vault | `site/page-vault.html`, `site/vault.json` | A puzzle. Never write its answers anywhere |
@@ -86,7 +92,8 @@ Continue only after `ALL PASS`. Commit the sources and `docs` together, push, wa
 - **Chromium tests:** in CI or as root, the browser harness adds `--no-sandbox` and `--disable-dev-shm-usage`.
 - **Browser test load:** `tests/run.py` runs its browser checks last and one at a time so other checks don't slow their interactions down.
 - **Old page after a push:** GitHub and browsers keep pages for about 10 minutes. Add `?n=1` to the address to see the new one.
-- **New page:** add a line to `PAGES`, `DECKS` and `ICONS` in `build_site.py`, to `TITLES` in `build_wiki.py`, and to `TABLES` in `sort_lists.py` if it has lists. A new word in the menu? Check that the menu still fits on one line.
+- **New page:** add a line to `PAGES`, `DECKS` and `ICONS` in `build_site.py`, to `TITLES` in `build_wiki.py`, and to `TABLES` in `sort_lists.py` if it has lists. A new word in the menu? Check that the menu still fits on one line. `SLOP_LAB.md` and `LOCAL.md` are pages, and they stay out of the menu.
+- **The lost page:** GitHub Pages uses `404.html` for a missing address. If that address has a slash, relative files break unless the page sets its `<base>`. Keep that script when you change the lost page.
 - **Collabs:** only what the makers showed in public. Name accounts the way the public post does.
 - **New outside address in a script:** the security policy in `build_site.py` must allow it.
 - **Issue forms:** put quotes around text with a comma or colon, or the form opens empty.
@@ -98,7 +105,7 @@ Releases, repository settings, merging, answering people, closing messages, post
 
 ## Open work
 
-- **AIwood links:** the site and Fellowship page could not be checked on 28 December 2026 because `voidai.studio` failed DNS resolution in the shell and browser. This does not prove the pages are gone. Recheck the AIwood links when the domain resolves; remove or update only pages confirmed missing.
+- **AIwood links:** the site and Fellowship page could not be checked on 28 December 2026 because `voidai.studio` failed DNS resolution in the shell and browser. This does not prove the pages are gone. The links have since been removed; recheck them before considering their return.
 - The YouTube numbers in the charts need the owner's API key, as a repository secret. See [MAINTAINING.md](MAINTAINING.md#turn-on-the-charts).
 - **Until about 2 January 2027** the usual agent may be away. The site keeps going: films of ours open on YouTube by themselves until 6 January, and GitHub puts their lines on the site (`ready_films.py`, "Build the site" in the Actions tab). Is a run red there? Read its last lines. It's most likely a dead link or a text in `dataset/memory.md`. Repair that, and run `python tests/run.py`.
 - After New Year: take the Christmas things off the site. Slopmass stays in [History](HISTORY.md).

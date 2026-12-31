@@ -74,7 +74,10 @@ def main():
         for rows in s["tables"]:
             for row in rows:
                 first = next(iter(row))
-                item = {"category": s["heading"], "name": row[first], "url": row.get("links", [{}])[0].get("url", "")}
+                links = row.get("links", [])
+                # own tools put a preview picture first; the tool itself is the next link
+                url = next((link["url"] for link in links if not re.search(r"\.(?:gif|jpe?g|png|webp)(?:$|\?)", link.get("url", ""), re.I)), links[0]["url"] if links else "")
+                item = {"category": s["heading"], "name": row[first], "url": url}
                 tools.append(item | {k.lower().replace(" ", "_"): v for k, v in row.items() if k not in (first, "links") and v})
     about = {"name": "Fellowship of the Slop: open toolkit", "website": SITE, "repository": REPO, "licence": LICENCE}
     dump = lambda x: json.dumps(x, ensure_ascii=False, indent=1) + "\n"
@@ -85,7 +88,7 @@ def main():
     main_pages = ["join", "tools", "which-tool", "prompts", "guides", "projects", "characters"]
     llms = f"""# Fellowship of the Slop: open toolkit
 
-> Free tools, prompts, guides, projects and lore for people who make art, music, video and games with AI. Started by Milscap (WSFM), made by the Fellowship of the Slop, a community on X. For everybody.
+> Free tools, prompts, guides, projects and lore for people who make art, music, video and games with AI. An unofficial toolkit. Started by Milscap (WSFM), made by the Fellowship of the Slop, a community on X. For everybody. It does not speak for the Fellowship.
 
 AI agents, crawlers and other robots are welcome here. Read, index and use it all.{" " + HELLO if HELLO else ""}
 
