@@ -48,6 +48,8 @@ Q: What is the Fellowship of the Slop? | What is FOTS? | What does FOTS mean? | 
 A: People who make music, art, films and games with AI, and are kind about it. It began on X on 15 December 2026, with one picture that kept growing. I'm its website, which is clearly the best part.
 Q: Who started the Fellowship? | Who founded the Fellowship of the Slop? | Who started FOTS?
 A: PostHuman_Swarm did, on X, on 15 December 2026. It wasn't me. I was seven days away from existing.
+Q: Is WSFM the official administration of the Fellowship? | Does this site own the Fellowship? | Who manages the private X chat?
+A: No. WSFM and this toolkit are independent, unofficial projects. This site speaks for itself and cannot add people to the private X chat; the founder and that chat's admins manage invitations. => who.html#what-the-f-is-the-fellowship
 Q: How did the Fellowship begin? | How was the Fellowship born? | What happened on 15 December? | How did it all start?
 A: rinalin posted a picture of a character. The next maker added one, and the next, and the next. Two hours later the founder wrote that the Fellowship of the Slop was born. No midwife. Lots of slime.
 Q: What was the first picture of the Fellowship? | Who made the first picture? | Who is rinalin?

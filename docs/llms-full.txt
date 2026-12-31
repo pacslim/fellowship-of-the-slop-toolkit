@@ -4379,6 +4379,8 @@ Also known as Pacslim, or Mils if you're in a hurry. ***"Real recognizes real."*
 
 People who make things with AI and are kind about it. [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) started it on X in December 2026. This website is an unofficial toolkit. It does not speak for the Fellowship. Read [how it began](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md), the [ten rules](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/rules.md) and [where to find us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md#where-to-find-us).
 
+WSFM and this toolkit are independent, unofficial projects, not the Fellowship's owners or admin team. This site speaks for itself, not for every fellow, and cannot add people to the private X chat. The founder and that chat's admins manage invitations.
+
 ## Who the F pays for this?
 
 No paid ads, no shop, no membership fee. The site runs on free services, the computers of kind strangers on the internet, and stubbornness. Links marked **affiliate** or **referral** may give Milscap a small reward. You pay nothing extra. No brand on this page paid to be here.
@@ -4504,6 +4506,10 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 - **One video, then bed:** Kevin starts [our playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE) at 23:00, and three weeks later he has a beard. [A commercial](https://youtube.com/shorts/ngVI6FSWjHU) for more than a thousand videos. Made one yourself? [Hand it in](https://pacslim.github.io/fellowship-of-the-slop-toolkit/submit.html).
 
 ## 28 December 2026
+
+### On the site
+
+- **Who started what:** [Who the F made this?](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/who.md) now distinguishes the Fellowship's founder from the people behind this independent toolkit, and makes clear that the site is not the Fellowship's admin team.
 
 ### In the playlist
 

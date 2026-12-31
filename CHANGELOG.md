@@ -29,6 +29,10 @@ What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.
 
 ## 28 December 2026
 
+### On the site
+
+- **Who started what:** [Who the F made this?](WHO.md) now distinguishes the Fellowship's founder from the people behind this independent toolkit, and makes clear that the site is not the Fellowship's admin team.
+
 ### In the playlist
 
 - **After you press Regenerate:** part two of the documentary. Your old picture [goes down](https://youtube.com/shorts/jrckWG6VSRk), to the Department of Nearly, where nobody is broken. A tip from the basement: save the first one.

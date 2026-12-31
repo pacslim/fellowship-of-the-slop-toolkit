@@ -26,6 +26,7 @@ def run(step):
 # The builds and samebuild change docs, so they go one by one. The rest only reads and runs together.
 good = [run(s) for s in STEPS[:4]]
 with ThreadPoolExecutor() as pool:
-    good += pool.map(run, STEPS[4:])
+    good += pool.map(run, STEPS[4:-2])
+good += [run(s) for s in STEPS[-2:]]
 print("ALL PASS" if all(good) else f"{good.count(False)} FAILED")
 raise SystemExit(0 if all(good) else 1)

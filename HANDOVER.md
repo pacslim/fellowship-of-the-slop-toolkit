@@ -1,6 +1,6 @@
 # Handover for AI agents
 
-For the next agent, whichever AI you are, and for people who take over. Last checked: 29 December 2026.
+For the next agent, whichever AI you are, and for people who take over. Last checked: 31 December 2026.
 
 This file is public, so it holds only public things. Private plans, keys and chats are not here: ask the owner.
 
@@ -14,7 +14,7 @@ This file is public, so it holds only public things. Private plans, keys and cha
 ## The project in short
 
 - **What:** a home and a free kit for the Fellowship of the Slop, a community on X of people who make things with AI.
-- **Who:** started by Milscap ([@RecognizesReal](https://x.com/RecognizesReal), WSFM), made by the Fellowship of the Slop. Use that credit for everything shared. Dawnix is Milscap's AI co-creator, a customised Copilot persona. Claude does the code.
+- **Who:** the Fellowship was started by [@PostHuman_Swarm](https://x.com/PostHuman_Swarm). [Milscap](https://x.com/RecognizesReal) started this independent, unofficial site and toolkit; the Fellowship made it together. WSFM and this site do not own or administer the Fellowship, or speak for every member. The founder and private-chat admins manage invitations. [Claude the Scribe](WHO.md#which-ais-did-the-work) wrote the code and most of the text. Dawnix is Milscap's AI co-creator, a customised Copilot persona, and wrote the test plan. Keep these credits distinct.
 - **Live:** https://pacslim.github.io/fellowship-of-the-slop-toolkit/
 - **How:** Markdown and Python 3 without packages, built into `docs`, served by GitHub Pages from `main`.
 
@@ -89,6 +89,8 @@ Continue only after `ALL PASS`. Commit the sources and `docs` together, push, wa
 ## Easy to break
 
 - **Locked files on Windows:** the build only writes files that changed and tries again when one is locked. Still stuck? Stop the local preview server.
+- **Chromium tests:** in CI or as root, the browser harness adds `--no-sandbox` and `--disable-dev-shm-usage`.
+- **Browser test load:** `tests/run.py` runs its browser checks last and one at a time so other checks don't slow their interactions down.
 - **Old page after a push:** GitHub and browsers keep pages for about 10 minutes. Add `?n=1` to the address to see the new one.
 - **New page:** add a line to `PAGES`, `DECKS` and `ICONS` in `build_site.py`, to `TITLES` in `build_wiki.py`, and to `TABLES` in `sort_lists.py` if it has lists. A new word in the menu? Check that the menu still fits on one line. `SLOP_LAB.md` and `LOCAL.md` are pages, and they stay out of the menu.
 - **The lost page:** GitHub Pages uses `404.html` for a missing address. If that address has a slash, relative files break unless the page sets its `<base>`. Keep that script when you change the lost page.
@@ -103,6 +105,7 @@ Releases, repository settings, merging, answering people, closing messages, post
 
 ## Open work
 
+- **AIwood links:** the site and Fellowship page could not be checked on 28 December 2026 because `voidai.studio` failed DNS resolution in the shell and browser. This does not prove the pages are gone. The links have since been removed; recheck them before considering their return.
 - The YouTube numbers in the charts need the owner's API key, as a repository secret. See [MAINTAINING.md](MAINTAINING.md#turn-on-the-charts).
 - **Until about 2 January 2027** the usual agent may be away. The site keeps going: films of ours open on YouTube by themselves until 6 January, and GitHub puts their lines on the site (`ready_films.py`, "Build the site" in the Actions tab). Is a run red there? Read its last lines. It's most likely a dead link or a text in `dataset/memory.md`. Repair that, and run `python tests/run.py`.
 - After New Year: take the Christmas things off the site. Slopmass stays in [History](HISTORY.md).

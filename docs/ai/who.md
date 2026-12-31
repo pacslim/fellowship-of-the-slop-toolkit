@@ -34,6 +34,8 @@ Also known as Pacslim, or Mils if you're in a hurry. ***"Real recognizes real."*
 
 People who make things with AI and are kind about it. [@PostHuman_Swarm](https://x.com/PostHuman_Swarm) started it on X in December 2026. This website is an unofficial toolkit. It does not speak for the Fellowship. Read [how it began](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/history.md), the [ten rules](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/rules.md) and [where to find us](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/contributing.md#where-to-find-us).
 
+WSFM and this toolkit are independent, unofficial projects, not the Fellowship's owners or admin team. This site speaks for itself, not for every fellow, and cannot add people to the private X chat. The founder and that chat's admins manage invitations.
+
 ## Who the F pays for this?
 
 No paid ads, no shop, no membership fee. The site runs on free services, the computers of kind strangers on the internet, and stubbornness. Links marked **affiliate** or **referral** may give Milscap a small reward. You pay nothing extra. No brand on this page paid to be here.
