@@ -120,6 +120,14 @@ A normal, sleepy video breaks into green pirate static, and somebody takes over 
 
 [On YouTube](https://youtube.com/shorts/TExg04VmBKQ). The news with Bob Default. Nothing happened today, he says. There are no ducks, the building is still here, and the thing on his head is a hat. The hat quacks. A group of hackers behind paper plates found Kevin's password on the wall. In the end Bob turns out to be three mice. The lesson is real: a long password wins.
 
+## Press Start
+
+[On YouTube](https://youtube.com/shorts/WPYO79vyQ4o). A game show. Kevin and Nyx review a whole arcade machine, and it can hear them. Marks are out of ten, but nobody told Kevin: he gives nine out of paper. The arcade buys sunglasses and stops giving autographs. Then somebody's very first game comes on, and it takes the glasses off again.
+
+## Be Kind, Rewind
+
+[On YouTube](https://youtube.com/shorts/OpKbo8bVp98). Six more little station films. A tape rewinds too far, a modem sings until somebody picks up the phone, and the test card has a cold. The goldfish counts down to the new year. It gets as far as two, twice, and asks what we were counting.
+
 ## STV between the shows
 
 [On YouTube](https://youtube.com/shorts/OmBYAQb4mM8). Five little station films, like the weird bits between videos on nineties music television. A television grows in a flowerpot. Another one eats your other sock, and one melts. The channel lets you know that it saw you skip. A show with the same three jokes gets cancelled after 47 seasons, until the next episode.

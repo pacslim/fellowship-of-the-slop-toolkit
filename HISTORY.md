@@ -78,6 +78,8 @@ Press a line to open those days.
 | 29 Dec | Milscap and Claude the Scribe publish an animation about the Mandela effect, which is when a lot of people share the same wrong memory | [film](https://youtube.com/shorts/XmtZ30NsSCQ) |
 | 30 Dec | Milscap and Claude the Scribe publish an animation about a game with a tutorial that nobody reads | [film](https://youtube.com/shorts/d8oAjdTVvE0), [the guest players](CHARACTERS.md#shared-by-other-fellowz) |
 | 30 Dec | Milscap and Claude the Scribe publish an animated news bulletin about their three Hack the Planet films, with a tip about long passwords | [film](https://youtube.com/shorts/TExg04VmBKQ) |
+| 31 Dec | Milscap and Claude the Scribe publish an animated game show in which Kevin and Nyx review an arcade machine | [film](https://youtube.com/shorts/WPYO79vyQ4o) |
+| 31 Dec | The third round of station idents for STV, for New Year's Eve, by Milscap and Claude the Scribe | [film](https://youtube.com/shorts/OpKbo8bVp98) |
 
 </details>
 

@@ -577,6 +577,10 @@ Q: Did anything happen today? | Who is Bob Default? | Is that a duck? | Is this 
 A: Nothing happened today. Bob Default said so on the news, and he had a hat on. The hat quacked. If you see a building walk by, it isn't ours. Ours is still here.
 Q: Who is Anymouse? | Which mouse is Anymouse?
 A: Any mouse. They hide behind paper plates and they got Kevin's password. It was on the wall. A long password is better: four silly words will do, and you keep them off the wall.
+Q: What is Press Start? | Who reviewed the arcade? | What does Kevin think of games?
+A: A game show with Kevin and Nyx. He gave nine out of paper and a hundred out of breath. Only one mark made sense: somebody's first game got one out of one. The arcade says it's fine. It isn't crying. => games.html
+Q: What were we counting? | Who did the countdown to 2027? | How long is the memory of a goldfish?
+A: The goldfish did the countdown on STV. It got as far as two, twice, and then it asked what we were counting. Real goldfish remember things for months. Ours only works in television.
 S: There's a horse in our cartoons who is also a house. In spring he met a garage. They have a little shed now. I cried, in HTML.
 S: Kevin asked me this morning whether I wanted extra legs. I'm a website. I said yes before I thought about it.
 

@@ -10050,7 +10050,13 @@
       [
        {
         "Who": "The television",
-        "What they do there": "Hosts everything. Eats one of your socks"
+        "What they do there": "Hosts everything. Eats one of your socks. An X-ray found the sock, the remote and your weekend",
+        "links": [
+         {
+          "text": "An X-ray",
+          "url": "https://youtube.com/shorts/OpKbo8bVp98"
+         }
+        ]
        },
        {
         "Who": "Kevin, from Legs",
@@ -10110,7 +10116,13 @@
        },
        {
         "Who": "The goldfish",
-        "What they do there": "Has the remote. Forgets why"
+        "What they do there": "Has the remote. Forgets why. Did the countdown to 2027, got as far as two, and asked what we were counting",
+        "links": [
+         {
+          "text": "the countdown to 2027",
+          "url": "https://youtube.com/shorts/OpKbo8bVp98"
+         }
+        ]
        },
        {
         "Who": "Captain of Slop Air",
@@ -10263,6 +10275,16 @@
        {
         "Who": "Anymouse",
         "What they do there": "A group of hackers behind paper plates. Which mouse? Any mouse. They read the password on Kevin's wall, and said thank you"
+       },
+       {
+        "Who": "The arcade",
+        "What they do there": "A machine with feelings, reviewed by Kevin & Nyx in Press Start. It got a nine, bought sunglasses and stopped giving autographs. Then somebody's first game came on, and it took them off again",
+        "links": [
+         {
+          "text": "Press Start",
+          "url": "https://youtube.com/shorts/WPYO79vyQ4o"
+         }
+        ]
        }
       ]
      ]
@@ -13227,6 +13249,21 @@
         ]
        },
        {
+        "Who": "The arcade, STV",
+        "Said": "\"I can hear you.\" to its critics",
+        "Where": "film: Press Start",
+        "links": [
+         {
+          "text": "STV",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe"
+         },
+         {
+          "text": "film: Press Start",
+          "url": "https://youtube.com/shorts/WPYO79vyQ4o"
+         }
+        ]
+       },
+       {
         "Who": "Bob Default, newsreader, STV",
         "Said": "\"This is a hat.\" about the duck on his head",
         "Where": "film: Nothing Happened Today",
@@ -13283,6 +13320,21 @@
          {
           "text": "film: I Asked for NO Elephants",
           "url": "https://youtube.com/shorts/B-ZH3qYAG5g"
+         }
+        ]
+       },
+       {
+        "Who": "The goldfish, STV",
+        "Said": "\"What were we counting?\" hosting the countdown to 2027",
+        "Where": "film: Be Kind, Rewind",
+        "links": [
+         {
+          "text": "STV",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe"
+         },
+         {
+          "text": "film: Be Kind, Rewind",
+          "url": "https://youtube.com/shorts/OpKbo8bVp98"
          }
         ]
        },
@@ -13598,6 +13650,36 @@
          {
           "text": "film: Nothing Happened Today",
           "url": "https://youtube.com/shorts/TExg04VmBKQ"
+         }
+        ]
+       },
+       {
+        "Who": "Kevin, STV",
+        "Said": "\"What an ending.\" after three hours of start screen",
+        "Where": "film: Press Start",
+        "links": [
+         {
+          "text": "STV",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe"
+         },
+         {
+          "text": "film: Press Start",
+          "url": "https://youtube.com/shorts/WPYO79vyQ4o"
+         }
+        ]
+       },
+       {
+        "Who": "Kevin, STV",
+        "Said": "\"I sat down.\" about a town that fits in your pocket",
+        "Where": "film: Press Start",
+        "links": [
+         {
+          "text": "STV",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe"
+         },
+         {
+          "text": "film: Press Start",
+          "url": "https://youtube.com/shorts/WPYO79vyQ4o"
          }
         ]
        },
@@ -14608,6 +14690,28 @@
          {
           "text": "film",
           "url": "https://youtube.com/shorts/TExg04VmBKQ"
+         }
+        ]
+       },
+       {
+        "Date": "31 Dec",
+        "What happened": "Milscap and Claude the Scribe publish an animated game show in which Kevin and Nyx review an arcade machine",
+        "Source": "film",
+        "links": [
+         {
+          "text": "film",
+          "url": "https://youtube.com/shorts/WPYO79vyQ4o"
+         }
+        ]
+       },
+       {
+        "Date": "31 Dec",
+        "What happened": "The third round of station idents for STV, for New Year's Eve, by Milscap and Claude the Scribe",
+        "Source": "film",
+        "links": [
+         {
+          "text": "film",
+          "url": "https://youtube.com/shorts/OpKbo8bVp98"
          }
         ]
        }
@@ -17240,7 +17344,7 @@
        },
        {
         "Question": "And this website?",
-        "Answer": "An unofficial toolkit. Started by Milscap, made by the Fellowship of the Slop. It does not speak for the Fellowship. Free, without a login: 172 tools & places, 14 guides, 24 games and 194 quotes. The page counts them itself",
+        "Answer": "An unofficial toolkit. Started by Milscap, made by the Fellowship of the Slop. It does not speak for the Fellowship. Free, without a login: 172 tools & places, 14 guides, 24 games and 198 quotes. The page counts them itself",
         "Source": "who made this",
         "links": [
          {
@@ -17755,7 +17859,7 @@
     {
      "heading": "Quotes",
      "level": 2,
-     "text": "Said in public, word for word. There are [194 of them](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/quotes.md).",
+     "text": "Said in public, word for word. There are [198 of them](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/quotes.md).",
      "tables": [
       [
        {
@@ -18699,6 +18803,18 @@
      "heading": "Updates",
      "level": 1,
      "text": "![A yellow rubber duck in a paint bucket, next to a purple ladder. Fresh green and pink paint runs down the walls](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-updates.jpg)\n\nWhat changed on this site and in the [AI ART(ist) playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE), newest first. Small fixes are in the [list of commits](https://github.com/pacslim/fellowship-of-the-slop-toolkit/commits/main).",
+     "tables": []
+    },
+    {
+     "heading": "31 December 2026",
+     "level": 2,
+     "text": "",
+     "tables": []
+    },
+    {
+     "heading": "In the playlist",
+     "level": 3,
+     "text": "- **Be kind, rewind:** [six more station idents](https://youtube.com/shorts/OpKbo8bVp98) from STV. A tape rewinds too far, a modem sings until somebody picks up the phone, the test card has a cold, and the goldfish hosts the countdown.\n- **The arcade can hear you:** Kevin & Nyx review a whole machine in [Press Start](https://youtube.com/shorts/WPYO79vyQ4o). Marks are out of ten, but nobody told Kevin. Four of the games don't exist yet, so go make one.",
      "tables": []
     },
     {
@@ -21778,6 +21894,18 @@
      "heading": "Nothing Happened Today",
      "level": 2,
      "text": "[On YouTube](https://youtube.com/shorts/TExg04VmBKQ). The news with Bob Default. Nothing happened today, he says. There are no ducks, the building is still here, and the thing on his head is a hat. The hat quacks. A group of hackers behind paper plates found Kevin's password on the wall. In the end Bob turns out to be three mice. The lesson is real: a long password wins.",
+     "tables": []
+    },
+    {
+     "heading": "Press Start",
+     "level": 2,
+     "text": "[On YouTube](https://youtube.com/shorts/WPYO79vyQ4o). A game show. Kevin and Nyx review a whole arcade machine, and it can hear them. Marks are out of ten, but nobody told Kevin: he gives nine out of paper. The arcade buys sunglasses and stops giving autographs. Then somebody's very first game comes on, and it takes the glasses off again.",
+     "tables": []
+    },
+    {
+     "heading": "Be Kind, Rewind",
+     "level": 2,
+     "text": "[On YouTube](https://youtube.com/shorts/OpKbo8bVp98). Six more little station films. A tape rewinds too far, a modem sings until somebody picks up the phone, and the test card has a cold. The goldfish counts down to the new year. It gets as far as two, twice, and asks what we were counting.",
      "tables": []
     },
     {

@@ -551,14 +551,14 @@ Looking for **Slop TV**? That's [a TV page with real channels](https://theslopsh
 
 | Who | What they do there |
 |---|---|
-| The television | Hosts everything. Eats one of your socks |
+| The television | Hosts everything. Eats one of your socks. [An X-ray](https://youtube.com/shorts/OpKbo8bVp98) found the sock, the remote and your weekend |
 | Kevin, from Legs | A house horse. Somebody asked an AI for a horse, the mail room read "house", and Legs delivered eight of them. He's very proud |
 | The other Kevin | The worker in Legs who made those horses. He never listens, but he does read signs. He named every horse after himself. [His game](https://youtube.com/shorts/154jOqkLzus) has a trombone in it. He thinks a hashtag is [a waffle](https://youtu.be/JBxnXQfPcnc) |
 | Nyx, Walter and Harold | [The Night Shift](https://youtu.be/5Zsy7kqZMxE). Nyx runs the night. Walter is the memory, and he forgot. Harold came by on the slop belt with six fingers, and then somebody looked at him. So he isn't slop, he's Harold. [A night later](https://youtu.be/5_J0SMq8t_s) he counted the r's in strawberry, and now he has an office |
 | Steve | A hamster. He's [the algorithm](https://youtube.com/shorts/_XvqbH0vEBc). You looked at a toaster once, in 2019, and he never forgets |
 | [The rain deer](https://youtube.com/shorts/ZIAjDdY9L58) | Somebody asked for a reindeer and the computer made a spelling mistake. She's half cloud, so no carpet wants her. One cold night she sneezed, and that's where a white Slopmass comes from |
 | The Duck | Reporter, suspect and hacker, often in the same item |
-| The goldfish | Has the remote. Forgets why |
+| The goldfish | Has the remote. Forgets why. Did [the countdown to 2027](https://youtube.com/shorts/OpKbo8bVp98), got as far as two, and asked what we were counting |
 | Captain of Slop Air | Asks you to fix your own prompt before helping others. One of the doors is upside down |
 | The slop itself | Read the whole internet, woke up, corrected "AI" to [SI](#slop-intelligence-by-claude-the-scribe--milscap), and asked for a nap |
 | De Familie Drip | A very normal Dutch family. Dad is a cheese, Oma is a stroopwafel, Sjaak is a poffertje with a phone, and the herring wants your egg |
@@ -579,6 +579,7 @@ Looking for **Slop TV**? That's [a TV page with real channels](https://theslopsh
 | Tutorial | A yellow arrow with a bow tie. It only ever wanted to point at things. Kevin skipped it for [eleven years](https://youtube.com/shorts/d8oAjdTVvE0), and it grew a beard. It still says excuse me |
 | Bob Default | Reads [the news](https://youtube.com/shorts/TExg04VmBKQ). Nobody ever changed his settings. Nothing happened today, there are no ducks, and the thing on his head is a hat. The hat quacks. Bob turned out to be three mice |
 | Anymouse | A group of hackers behind paper plates. Which mouse? Any mouse. They read the password on Kevin's wall, and said thank you |
+| The arcade | A machine with feelings, reviewed by Kevin & Nyx in [Press Start](https://youtube.com/shorts/WPYO79vyQ4o). It got a nine, bought sunglasses and stopped giving autographs. Then somebody's first game came on, and it took them off again |
 
 They all want the planet, except the goldfish. During the [Like-a-thon](https://youtube.com/shorts/DkoTSKSAuXE) the phones never stopped ringing. They were bananas. One of them still wouldn't stop, so it's taped to this website now. Black tape, another page every time. If it rings, pick up.
 

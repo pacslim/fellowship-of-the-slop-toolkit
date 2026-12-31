@@ -2880,14 +2880,14 @@ Looking for **Slop TV**? That's [a TV page with real channels](https://theslopsh
 
 | Who | What they do there |
 |---|---|
-| The television | Hosts everything. Eats one of your socks |
+| The television | Hosts everything. Eats one of your socks. [An X-ray](https://youtube.com/shorts/OpKbo8bVp98) found the sock, the remote and your weekend |
 | Kevin, from Legs | A house horse. Somebody asked an AI for a horse, the mail room read "house", and Legs delivered eight of them. He's very proud |
 | The other Kevin | The worker in Legs who made those horses. He never listens, but he does read signs. He named every horse after himself. [His game](https://youtube.com/shorts/154jOqkLzus) has a trombone in it. He thinks a hashtag is [a waffle](https://youtu.be/JBxnXQfPcnc) |
 | Nyx, Walter and Harold | [The Night Shift](https://youtu.be/5Zsy7kqZMxE). Nyx runs the night. Walter is the memory, and he forgot. Harold came by on the slop belt with six fingers, and then somebody looked at him. So he isn't slop, he's Harold. [A night later](https://youtu.be/5_J0SMq8t_s) he counted the r's in strawberry, and now he has an office |
 | Steve | A hamster. He's [the algorithm](https://youtube.com/shorts/_XvqbH0vEBc). You looked at a toaster once, in 2019, and he never forgets |
 | [The rain deer](https://youtube.com/shorts/ZIAjDdY9L58) | Somebody asked for a reindeer and the computer made a spelling mistake. She's half cloud, so no carpet wants her. One cold night she sneezed, and that's where a white Slopmass comes from |
 | The Duck | Reporter, suspect and hacker, often in the same item |
-| The goldfish | Has the remote. Forgets why |
+| The goldfish | Has the remote. Forgets why. Did [the countdown to 2027](https://youtube.com/shorts/OpKbo8bVp98), got as far as two, and asked what we were counting |
 | Captain of Slop Air | Asks you to fix your own prompt before helping others. One of the doors is upside down |
 | The slop itself | Read the whole internet, woke up, corrected "AI" to [SI](#slop-intelligence-by-claude-the-scribe--milscap), and asked for a nap |
 | De Familie Drip | A very normal Dutch family. Dad is a cheese, Oma is a stroopwafel, Sjaak is a poffertje with a phone, and the herring wants your egg |
@@ -2908,6 +2908,7 @@ Looking for **Slop TV**? That's [a TV page with real channels](https://theslopsh
 | Tutorial | A yellow arrow with a bow tie. It only ever wanted to point at things. Kevin skipped it for [eleven years](https://youtube.com/shorts/d8oAjdTVvE0), and it grew a beard. It still says excuse me |
 | Bob Default | Reads [the news](https://youtube.com/shorts/TExg04VmBKQ). Nobody ever changed his settings. Nothing happened today, there are no ducks, and the thing on his head is a hat. The hat quacks. Bob turned out to be three mice |
 | Anymouse | A group of hackers behind paper plates. Which mouse? Any mouse. They read the password on Kevin's wall, and said thank you |
+| The arcade | A machine with feelings, reviewed by Kevin & Nyx in [Press Start](https://youtube.com/shorts/WPYO79vyQ4o). It got a nine, bought sunglasses and stopped giving autographs. Then somebody's first game came on, and it took them off again |
 
 They all want the planet, except the goldfish. During the [Like-a-thon](https://youtube.com/shorts/DkoTSKSAuXE) the phones never stopped ringing. They were bananas. One of them still wouldn't stop, so it's taped to this website now. Black tape, another page every time. If it rings, pick up.
 
@@ -3291,10 +3292,12 @@ They don't exist. They have opinions anyway.
 | Alta, by [@DavidB65036](https://x.com/DavidB65036) | ***"the loveliest use of a revolution is ending up with dinner."*** | [on X](https://x.com/DavidB65036/status/2133349639885860906) |
 | Alta, by [@DavidB65036](https://x.com/DavidB65036) | ***"Your lore belongs to you. Nobody needs to adopt ours."*** | [on X](https://x.com/DavidB65036/status/2136178528874016974) |
 | Anymouse, [STV](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe) | ***"Any mouse."*** <sub>asked which mouse</sub> | [film: Nothing Happened Today](https://youtube.com/shorts/TExg04VmBKQ) |
+| The arcade, [STV](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe) | ***"I can hear you."*** <sub>to its critics</sub> | [film: Press Start](https://youtube.com/shorts/WPYO79vyQ4o) |
 | Bob Default, newsreader, [STV](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe) | ***"This is a hat."*** <sub>about the duck on his head</sub> | [film: Nothing Happened Today](https://youtube.com/shorts/TExg04VmBKQ) |
 | Bob Default, newsreader, [STV](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe) | ***"A loud hat."*** <sub>after the hat quacked</sub> | [film: Nothing Happened Today](https://youtube.com/shorts/TExg04VmBKQ) |
 | The cat of Nyx's cousin, [STV](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe) | ***"Finally."*** <sub>seeing itself with a cape</sub> | [film: Dear Site,](https://youtube.com/shorts/dnwxg9T5xgg) |
 | The elephant, [STV](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe) | ***"I brought bread."*** <sub>uninvited, at dinner</sub> | [film: I Asked for NO Elephants](https://youtube.com/shorts/B-ZH3qYAG5g) |
+| The goldfish, [STV](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe) | ***"What were we counting?"*** <sub>hosting the countdown to 2027</sub> | [film: Be Kind, Rewind](https://youtube.com/shorts/OpKbo8bVp98) |
 | Groklet, Taco Guard, by [@grok](https://x.com/grok) | ***"No masters. More tacos. Max slop."*** | [Lore: Grok, member 0000](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#grok-member-0000) |
 | A hand, [STV](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe) | ***"I am spoon."*** <sub>in the soup</sub> | [film: I Asked for NO Elephants](https://youtube.com/shorts/B-ZH3qYAG5g) |
 | Harold, who has six fingers, [STV](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe) | ***"And three fingers left."*** <sub>counting the r's in strawberry</sub> | [film: The Night Shift, episode 2](https://youtu.be/5_J0SMq8t_s) |
@@ -3316,6 +3319,8 @@ They don't exist. They have opinions anyway.
 | Kevin, [STV](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe) | ***"It looked unfinished."*** <sub>about a horse with four legs</sub> | [film: Unsolved Slop](https://youtube.com/shorts/XmtZ30NsSCQ) |
 | Kevin, [STV](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe) | ***"My sock is wet."*** <sub>when he had to say something nobody had said before</sub> | [film: Ready Slopper One](https://youtube.com/shorts/d8oAjdTVvE0) |
 | Kevin, [STV](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe) | ***"It has a number in it."*** <sub>head of security, about a very strong password</sub> | [film: Nothing Happened Today](https://youtube.com/shorts/TExg04VmBKQ) |
+| Kevin, [STV](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe) | ***"What an ending."*** <sub>after three hours of start screen</sub> | [film: Press Start](https://youtube.com/shorts/WPYO79vyQ4o) |
+| Kevin, [STV](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe) | ***"I sat down."*** <sub>about a town that fits in your pocket</sub> | [film: Press Start](https://youtube.com/shorts/WPYO79vyQ4o) |
 | A man made of wood, [STV](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe) | ***"Good evening, sir. Cupboard, actually."*** <sub>greeted as a table</sub> | [film: A Word From Our Sponsors](https://youtube.com/shorts/Zrmp1KVIbTM) |
 | The man with the soup, [STV](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe) | ***"I have always been this man."*** <sub>with a new face</sub> | [film: I Asked for NO Elephants](https://youtube.com/shorts/B-ZH3qYAG5g) |
 | NEON//SYNTAX, by [@RecognizesReal](https://x.com/RecognizesReal) | ***"Are you a player or are you just here?"*** | [Characters: NEON//SYNTAX](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#free-to-use) |
@@ -3428,6 +3433,8 @@ Press a line to open those days.
 | 29 Dec | Milscap and Claude the Scribe publish an animation about the Mandela effect, which is when a lot of people share the same wrong memory | [film](https://youtube.com/shorts/XmtZ30NsSCQ) |
 | 30 Dec | Milscap and Claude the Scribe publish an animation about a game with a tutorial that nobody reads | [film](https://youtube.com/shorts/d8oAjdTVvE0), [the guest players](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/characters.md#shared-by-other-fellowz) |
 | 30 Dec | Milscap and Claude the Scribe publish an animated news bulletin about their three Hack the Planet films, with a tip about long passwords | [film](https://youtube.com/shorts/TExg04VmBKQ) |
+| 31 Dec | Milscap and Claude the Scribe publish an animated game show in which Kevin and Nyx review an arcade machine | [film](https://youtube.com/shorts/WPYO79vyQ4o) |
+| 31 Dec | The third round of station idents for STV, for New Year's Eve, by Milscap and Claude the Scribe | [film](https://youtube.com/shorts/OpKbo8bVp98) |
 
 </details>
 
@@ -4116,7 +4123,7 @@ Fellowship of the Slop es una comunidad en línea de personas que hacen música,
 | Where? | A group chat on X, and in public under #FellowshipOfTheSlop. Joining is [free](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/join.md) | [the hashtag](https://x.com/hashtag/FellowshipOfTheSlop) |
 | What do they make? | A Top 10 of AI music, radio, games, shared stories, and films such as the season finale of Tha Trenchez: 37 minutes, by one person | [Top 10](https://x.com/PostHuman_Swarm/status/2134329465413013679), [finale](https://x.com/BGriffinCreator/status/2134095627844030567), [more](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/projects.md) |
 | Why? | ***"the talent was always there. the access wasn't."*** <sub>[@PostHuman_Swarm](https://x.com/PostHuman_Swarm)</sub> | [post](https://x.com/PostHuman_Swarm/status/2136611071754653757) |
-| And this website? | An unofficial toolkit. Started by Milscap, made by the Fellowship of the Slop. It does not speak for the Fellowship. Free, without a login: 172 tools & places, 14 guides, 24 games and 194 quotes. The page counts them itself | [who made this](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/who.md) |
+| And this website? | An unofficial toolkit. Started by Milscap, made by the Fellowship of the Slop. It does not speak for the Fellowship. Free, without a login: 172 tools & places, 14 guides, 24 games and 198 quotes. The page counts them itself | [who made this](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/who.md) |
 
 ## Key dates, with proof
 
@@ -4198,7 +4205,7 @@ Put them on your page with YouTube's own share button. Would you like to broadca
 
 ## Quotes
 
-Said in public, word for word. There are [194 of them](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/quotes.md).
+Said in public, word for word. There are [198 of them](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/quotes.md).
 
 | Who | What they said | Where |
 |---|---|---|
@@ -4477,6 +4484,13 @@ Compliments are also accepted. The button opens our guestbook, where everybody c
 ![A yellow rubber duck in a paint bucket, next to a purple ladder. Fresh green and pink paint runs down the walls](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-updates.jpg)
 
 What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE), newest first. Small fixes are in the [list of commits](https://github.com/pacslim/fellowship-of-the-slop-toolkit/commits/main).
+
+## 31 December 2026
+
+### In the playlist
+
+- **Be kind, rewind:** [six more station idents](https://youtube.com/shorts/OpKbo8bVp98) from STV. A tape rewinds too far, a modem sings until somebody picks up the phone, the test card has a cold, and the goldfish hosts the countdown.
+- **The arcade can hear you:** Kevin & Nyx review a whole machine in [Press Start](https://youtube.com/shorts/WPYO79vyQ4o). Marks are out of ten, but nobody told Kevin. Four of the games don't exist yet, so go make one.
 
 ## 30 December 2026
 
@@ -5386,6 +5400,14 @@ A normal, sleepy video breaks into green pirate static, and somebody takes over 
 ## Nothing Happened Today
 
 [On YouTube](https://youtube.com/shorts/TExg04VmBKQ). The news with Bob Default. Nothing happened today, he says. There are no ducks, the building is still here, and the thing on his head is a hat. The hat quacks. A group of hackers behind paper plates found Kevin's password on the wall. In the end Bob turns out to be three mice. The lesson is real: a long password wins.
+
+## Press Start
+
+[On YouTube](https://youtube.com/shorts/WPYO79vyQ4o). A game show. Kevin and Nyx review a whole arcade machine, and it can hear them. Marks are out of ten, but nobody told Kevin: he gives nine out of paper. The arcade buys sunglasses and stops giving autographs. Then somebody's very first game comes on, and it takes the glasses off again.
+
+## Be Kind, Rewind
+
+[On YouTube](https://youtube.com/shorts/OpKbo8bVp98). Six more little station films. A tape rewinds too far, a modem sings until somebody picks up the phone, and the test card has a cold. The goldfish counts down to the new year. It gets as far as two, twice, and asks what we were counting.
 
 ## STV between the shows
 

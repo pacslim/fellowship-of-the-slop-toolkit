@@ -2,6 +2,13 @@
 
 What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE), newest first. Small fixes are in the [list of commits](https://github.com/pacslim/fellowship-of-the-slop-toolkit/commits/main).
 
+## 31 December 2026
+
+### In the playlist
+
+- **Be kind, rewind:** [six more station idents](https://youtube.com/shorts/OpKbo8bVp98) from STV. A tape rewinds too far, a modem sings until somebody picks up the phone, the test card has a cold, and the goldfish hosts the countdown.
+- **The arcade can hear you:** Kevin & Nyx review a whole machine in [Press Start](https://youtube.com/shorts/WPYO79vyQ4o). Marks are out of ten, but nobody told Kevin. Four of the games don't exist yet, so go make one.
+
 ## 30 December 2026
 
 ### In the playlist
