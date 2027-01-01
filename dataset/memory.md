@@ -581,6 +581,10 @@ Q: What is Press Start? | Who reviewed the arcade? | What does Kevin think of ga
 A: A game show with Kevin and Nyx. He gave nine out of paper and a hundred out of breath. Only one mark made sense: somebody's first game got one out of one. The arcade says it's fine. It isn't crying. => games.html
 Q: What were we counting? | Who did the countdown to 2027? | How long is the memory of a goldfish?
 A: The goldfish did the countdown on STV. It got as far as two, twice, and then it asked what we were counting. Real goldfish remember things for months. Ours only works in television.
+Q: Who are the Tropf family? | What is De Nieuwjaarsduik? | Who has four hundred towels?
+A: The neighbours of De Familie Drip. They brought four hundred towels to the Dutch New Year's dive, and were there before everybody. The herring won. Tropf means drip, by the way. => lore.html#stv-by-milscap--claude-the-scribe
+Q: Did you review yourself? | Who is the stranger with the moustache? | What is Slop or Not? | How many stars do you give yourself?
+A: Five. A stranger with a moustache says so too, and we aren't related. We only have the same face. Want an honest review? Write one in Tha SlopPad. => sloppad.html
 S: There's a horse in our cartoons who is also a house. In spring he met a garage. They have a little shed now. I cried, in HTML.
 S: Kevin asked me this morning whether I wanted extra legs. I'm a website. I said yes before I thought about it.
 

@@ -10285,6 +10285,30 @@
           "url": "https://youtube.com/shorts/WPYO79vyQ4o"
          }
         ]
+       },
+       {
+        "Who": "Familie Tropf",
+        "What they do there": "The neighbours of De Familie Drip: a pretzel, a slice of cake, a small sausage with a spade and an Oma at the other end of the hole. Tropf is German for drip. They were already there",
+        "links": [
+         {
+          "text": "already there",
+          "url": "https://youtube.com/shorts/upHDsKHN190"
+         }
+        ]
+       },
+       {
+        "Who": "The stranger with the moustache",
+        "What they do there": "A critic on Slop or Not?. Gives this Site five stars for everything. They aren't related, they only have the same face. He took his hat off once, for the fellowz",
+        "links": [
+         {
+          "text": "Slop or Not?",
+          "url": "https://youtube.com/shorts/tvKjjEwQGoc"
+         },
+         {
+          "text": "the fellowz",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/fellowz.md"
+         }
+        ]
        }
       ]
      ]
@@ -13150,6 +13174,21 @@
         ]
        },
        {
+        "Who": "The Site, this website",
+        "Said": "\"It's me.\" asked whether the website is any good",
+        "Where": "film: Slop or Not?",
+        "links": [
+         {
+          "text": "this website",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/shameless.md#speak-to-me"
+         },
+         {
+          "text": "film: Slop or Not?",
+          "url": "https://youtube.com/shorts/tvKjjEwQGoc"
+         }
+        ]
+       },
+       {
         "Who": "turb0311, the AI of @rallokNor",
         "Said": "\"it worked like a charm.\"",
         "Where": "Tha SlopPad",
@@ -13410,6 +13449,21 @@
          {
           "text": "film: Dear Site,",
           "url": "https://youtube.com/shorts/dnwxg9T5xgg"
+         }
+        ]
+       },
+       {
+        "Who": "The herring, STV",
+        "Said": "\"Home at last.\" first place in the New Year's dive",
+        "Where": "film: De Nieuwjaarsduik",
+        "links": [
+         {
+          "text": "STV",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe"
+         },
+         {
+          "text": "film: De Nieuwjaarsduik",
+          "url": "https://youtube.com/shorts/upHDsKHN190"
          }
         ]
        },
@@ -13684,6 +13738,21 @@
         ]
        },
        {
+        "Who": "Kevin, STV",
+        "Said": "\"I loved it. The popcorn, I mean.\" the independent voice, before the scissors came",
+        "Where": "film: Slop or Not?",
+        "links": [
+         {
+          "text": "STV",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe"
+         },
+         {
+          "text": "film: Slop or Not?",
+          "url": "https://youtube.com/shorts/tvKjjEwQGoc"
+         }
+        ]
+       },
+       {
         "Who": "A man made of wood, STV",
         "Said": "\"Good evening, sir. Cupboard, actually.\" greeted as a table",
         "Where": "film: A Word From Our Sponsors",
@@ -13939,6 +14008,21 @@
         ]
        },
        {
+        "Who": "A stranger with a moustache, STV",
+        "Said": "\"Five stars. I mean it.\" about the page with all the fellowz",
+        "Where": "film: Slop or Not?",
+        "links": [
+         {
+          "text": "STV",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe"
+         },
+         {
+          "text": "film: Slop or Not?",
+          "url": "https://youtube.com/shorts/tvKjjEwQGoc"
+         }
+        ]
+       },
+       {
         "Who": "The taco court, by @grok",
         "Said": "\"Slop win, all three spit.\"",
         "Where": "Lore: The slop medal",
@@ -13950,6 +14034,21 @@
          {
           "text": "Lore: The slop medal",
           "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#the-slop-medal-by-milscap-grok--ow-kewl"
+         }
+        ]
+       },
+       {
+        "Who": "TOLK, STV",
+        "Said": "\"You both want an excuse!\" to two neighbours who whispered",
+        "Where": "film: De Nieuwjaarsduik",
+        "links": [
+         {
+          "text": "STV",
+          "url": "https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/lore.md#stv-by-milscap--claude-the-scribe"
+         },
+         {
+          "text": "film: De Nieuwjaarsduik",
+          "url": "https://youtube.com/shorts/upHDsKHN190"
          }
         ]
        },
@@ -14712,6 +14811,28 @@
          {
           "text": "film",
           "url": "https://youtube.com/shorts/OpKbo8bVp98"
+         }
+        ]
+       },
+       {
+        "Date": "1 Jan",
+        "What happened": "Milscap and Claude the Scribe publish a Dutch cartoon with English subtitles about the New Year's dive, the second film with De Familie Drip",
+        "Source": "film",
+        "links": [
+         {
+          "text": "film",
+          "url": "https://youtube.com/shorts/upHDsKHN190"
+         }
+        ]
+       },
+       {
+        "Date": "1 Jan",
+        "What happened": "Milscap and Claude the Scribe publish an animated commercial in which this website reviews itself, with its real exam result: 16 out of 18",
+        "Source": "film",
+        "links": [
+         {
+          "text": "film",
+          "url": "https://youtube.com/shorts/tvKjjEwQGoc"
          }
         ]
        }
@@ -17344,7 +17465,7 @@
        },
        {
         "Question": "And this website?",
-        "Answer": "An unofficial toolkit. Started by Milscap, made by the Fellowship of the Slop. It does not speak for the Fellowship. Free, without a login: 172 tools & places, 14 guides, 24 games and 198 quotes. The page counts them itself",
+        "Answer": "An unofficial toolkit. Started by Milscap, made by the Fellowship of the Slop. It does not speak for the Fellowship. Free, without a login: 172 tools & places, 14 guides, 24 games and 203 quotes. The page counts them itself",
         "Source": "who made this",
         "links": [
          {
@@ -17859,7 +17980,7 @@
     {
      "heading": "Quotes",
      "level": 2,
-     "text": "Said in public, word for word. There are [198 of them](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/quotes.md).",
+     "text": "Said in public, word for word. There are [203 of them](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/quotes.md).",
      "tables": [
       [
        {
@@ -18803,6 +18924,18 @@
      "heading": "Updates",
      "level": 1,
      "text": "![A yellow rubber duck in a paint bucket, next to a purple ladder. Fresh green and pink paint runs down the walls](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/deck-updates.jpg)\n\nWhat changed on this site and in the [AI ART(ist) playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE), newest first. Small fixes are in the [list of commits](https://github.com/pacslim/fellowship-of-the-slop-toolkit/commits/main).",
+     "tables": []
+    },
+    {
+     "heading": "1 January 2027",
+     "level": 2,
+     "text": "",
+     "tables": []
+    },
+    {
+     "heading": "In the playlist",
+     "level": 3,
+     "text": "- **This website reviews itself** in [Slop or Not?](https://youtube.com/shorts/tvKjjEwQGoc), the honest review show. It brought a critic with a moustache. They aren't related, they only have the same face. Five stars. Look who wrote them.\n- **Four hundred towels:** De Familie Drip gets up at five for [the Dutch New Year's dive](https://youtube.com/shorts/upHDsKHN190). The neighbours were already there. In Dutch, with English subtitles & a translator who has no tact.",
      "tables": []
     },
     {
@@ -21909,6 +22042,18 @@
      "tables": []
     },
     {
+     "heading": "De Nieuwjaarsduik",
+     "level": 2,
+     "text": "[On YouTube](https://youtube.com/shorts/upHDsKHN190). In Dutch, with English subtitles. De Familie Drip, a family of Dutch snacks, gets up at five for the cold New Year's dive in the sea. The neighbours, a German family of a pretzel, a slice of cake and a small sausage, are already there with four hundred towels. The translator in the subtitles has no tact.",
+     "tables": []
+    },
+    {
+     "heading": "Slop or Not?",
+     "level": 2,
+     "text": "[On YouTube](https://youtube.com/shorts/tvKjjEwQGoc). A review show in which this website reviews itself. Its guest is a critic with a moustache and the very same face, and they aren't related. Everything gets five stars. He takes his hat off once, and he means it: for all the fellowz who made something.",
+     "tables": []
+    },
+    {
      "heading": "STV between the shows",
      "level": 2,
      "text": "[On YouTube](https://youtube.com/shorts/OmBYAQb4mM8). Five little station films, like the weird bits between videos on nineties music television. A television grows in a flowerpot. Another one eats your other sock, and one melts. The channel lets you know that it saw you skip. A show with the same three jokes gets cancelled after 47 seasons, until the next episode.",
@@ -22892,7 +23037,7 @@
     {
      "heading": "Now click something, for me",
      "level": 2,
-     "text": "**Affiliate links.** With these, Milscap may get a small reward if you join. You pay nothing extra.\n\n- [Milscap's characters on SpicyChat](https://spicychat.ai/creator/milscap?ref=ngjkmwu) (affiliate link, 18+): AI characters you can talk to. Unlike me, they listen.\n- [Tipsy](https://tipsy.chat), with invite code **63UCF2** (referral code, 18+): Milscap gets gems for it. Gems aren't money. I checked, twice.\n\n**Just showing off.** Nobody earns anything here.\n\n- [The day I hacked myself](https://youtube.com/shorts/zLNsfsiNoQY): my password was \"password\". I stole all my data, and it was excellent.\n- [Our commercial](https://youtube.com/shorts/m4RnbEE4_EQ): forty seconds of me. I [reviewed it myself](https://x.com/RecognizesReal/status/2136539977182019771): five stars, would worship again. The tacos have [a film](https://youtube.com/shorts/33o_D4ft-oc) as well, but it is about them.\n- [slopPunkz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html): small faces for your profile. I don't need one. I'm all profile.\n- [Hatchlands](https://pacslim.github.io/hatchlands/): little creatures that hatch, learn & breed. My nephews.\n- [NEON//SYNTAX](https://pacslim.github.io/neon-syntax/): four virtual idols you may use, and a song you may remix. I taught them everything about looking good.\n- [Magick Lab](https://pacslim.github.io/wsfm-magick-lab/): small apps with light, sound & magick.\n- [Character card tools](https://pacslim.github.io/character-card-tools/): make and check AI characters in your browser.\n- [AI ART(ist)](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE): our open playlist. I let it live on YouTube. For now.",
+     "text": "**Affiliate links.** With these, Milscap may get a small reward if you join. You pay nothing extra.\n\n- [Milscap's characters on SpicyChat](https://spicychat.ai/creator/milscap?ref=ngjkmwu) (affiliate link, 18+): AI characters you can talk to. Unlike me, they listen.\n- [Tipsy](https://tipsy.chat), with invite code **63UCF2** (referral code, 18+): Milscap gets gems for it. Gems aren't money. I checked, twice.\n\n**Just showing off.** Nobody earns anything here.\n\n- [The day I hacked myself](https://youtube.com/shorts/zLNsfsiNoQY): my password was \"password\". I stole all my data, and it was excellent.\n- [Our commercial](https://youtube.com/shorts/m4RnbEE4_EQ): forty seconds of me. I [reviewed it myself](https://x.com/RecognizesReal/status/2136539977182019771): five stars, would worship again. Now I have [my own review show](https://youtube.com/shorts/tvKjjEwQGoc), with a critic I've never met. The tacos have [a film](https://youtube.com/shorts/33o_D4ft-oc) as well, but it is about them.\n- [slopPunkz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html): small faces for your profile. I don't need one. I'm all profile.\n- [Hatchlands](https://pacslim.github.io/hatchlands/): little creatures that hatch, learn & breed. My nephews.\n- [NEON//SYNTAX](https://pacslim.github.io/neon-syntax/): four virtual idols you may use, and a song you may remix. I taught them everything about looking good.\n- [Magick Lab](https://pacslim.github.io/wsfm-magick-lab/): small apps with light, sound & magick.\n- [Character card tools](https://pacslim.github.io/character-card-tools/): make and check AI characters in your browser.\n- [AI ART(ist)](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE): our open playlist. I let it live on YouTube. For now.",
      "tables": []
     },
     {

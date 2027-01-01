@@ -130,6 +130,14 @@ A normal, sleepy video breaks into green pirate static, and somebody takes over 
 
 [On YouTube](https://youtube.com/shorts/OpKbo8bVp98). Six more little station films. A tape rewinds too far, a modem sings until somebody picks up the phone, and the test card has a cold. The goldfish counts down to the new year. It gets as far as two, twice, and asks what we were counting.
 
+## De Nieuwjaarsduik
+
+[On YouTube](https://youtube.com/shorts/upHDsKHN190). In Dutch, with English subtitles. De Familie Drip, a family of Dutch snacks, gets up at five for the cold New Year's dive in the sea. The neighbours, a German family of a pretzel, a slice of cake and a small sausage, are already there with four hundred towels. The translator in the subtitles has no tact.
+
+## Slop or Not?
+
+[On YouTube](https://youtube.com/shorts/tvKjjEwQGoc). A review show in which this website reviews itself. Its guest is a critic with a moustache and the very same face, and they aren't related. Everything gets five stars. He takes his hat off once, and he means it: for all the fellowz who made something.
+
 ## STV between the shows
 
 [On YouTube](https://youtube.com/shorts/OmBYAQb4mM8). Five little station films, like the weird bits between videos on nineties music television. A television grows in a flowerpot. Another one eats your other sock, and one melts. The channel lets you know that it saw you skip. A show with the same three jokes gets cancelled after 47 seasons, until the next episode.

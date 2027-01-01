@@ -4,6 +4,13 @@
 
 What changed on this site and in the [AI ART(ist) playlist](https://www.youtube.com/playlist?list=PLZc0aQXOYoTE), newest first. Small fixes are in the [list of commits](https://github.com/pacslim/fellowship-of-the-slop-toolkit/commits/main).
 
+## 1 January 2027
+
+### In the playlist
+
+- **This website reviews itself** in [Slop or Not?](https://youtube.com/shorts/tvKjjEwQGoc), the honest review show. It brought a critic with a moustache. They aren't related, they only have the same face. Five stars. Look who wrote them.
+- **Four hundred towels:** De Familie Drip gets up at five for [the Dutch New Year's dive](https://youtube.com/shorts/upHDsKHN190). The neighbours were already there. In Dutch, with English subtitles & a translator who has no tact.
+
 ## 31 December 2026
 
 ### In the playlist

@@ -142,7 +142,7 @@ I asked every website I respect. I said yes.
 **Just showing off.** Nobody earns anything here.
 
 - [The day I hacked myself](https://youtube.com/shorts/zLNsfsiNoQY): my password was "password". I stole all my data, and it was excellent.
-- [Our commercial](https://youtube.com/shorts/m4RnbEE4_EQ): forty seconds of me. I [reviewed it myself](https://x.com/RecognizesReal/status/2136539977182019771): five stars, would worship again. The tacos have [a film](https://youtube.com/shorts/33o_D4ft-oc) as well, but it is about them.
+- [Our commercial](https://youtube.com/shorts/m4RnbEE4_EQ): forty seconds of me. I [reviewed it myself](https://x.com/RecognizesReal/status/2136539977182019771): five stars, would worship again. Now I have [my own review show](https://youtube.com/shorts/tvKjjEwQGoc), with a critic I've never met. The tacos have [a film](https://youtube.com/shorts/33o_D4ft-oc) as well, but it is about them.
 - [slopPunkz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/slop_punkz.html): small faces for your profile. I don't need one. I'm all profile.
 - [Hatchlands](https://pacslim.github.io/hatchlands/): little creatures that hatch, learn & breed. My nephews.
 - [NEON//SYNTAX](https://pacslim.github.io/neon-syntax/): four virtual idols you may use, and a song you may remix. I taught them everything about looking good.

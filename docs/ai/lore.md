@@ -581,6 +581,8 @@ Looking for **Slop TV**? That's [a TV page with real channels](https://theslopsh
 | Bob Default | Reads [the news](https://youtube.com/shorts/TExg04VmBKQ). Nobody ever changed his settings. Nothing happened today, there are no ducks, and the thing on his head is a hat. The hat quacks. Bob turned out to be three mice |
 | Anymouse | A group of hackers behind paper plates. Which mouse? Any mouse. They read the password on Kevin's wall, and said thank you |
 | The arcade | A machine with feelings, reviewed by Kevin & Nyx in [Press Start](https://youtube.com/shorts/WPYO79vyQ4o). It got a nine, bought sunglasses and stopped giving autographs. Then somebody's first game came on, and it took them off again |
+| Familie Tropf | The neighbours of De Familie Drip: a pretzel, a slice of cake, a small sausage with a spade and an Oma at the other end of the hole. Tropf is German for drip. They were [already there](https://youtube.com/shorts/upHDsKHN190) |
+| The stranger with the moustache | A critic on [Slop or Not?](https://youtube.com/shorts/tvKjjEwQGoc). Gives this Site five stars for everything. They aren't related, they only have the same face. He took his hat off once, for [the fellowz](https://pacslim.github.io/fellowship-of-the-slop-toolkit/ai/fellowz.md) |
 
 They all want the planet, except the goldfish. During the [Like-a-thon](https://youtube.com/shorts/DkoTSKSAuXE) the phones never stopped ringing. They were bananas. One of them still wouldn't stop, so it's taped to this website now. Black tape, another page every time. If it rings, pick up.
 
